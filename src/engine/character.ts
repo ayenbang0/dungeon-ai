@@ -68,8 +68,15 @@ export function resolveRaceBonuses(data: GameData, raceName: string): { asi: Rec
   const traits: string[] = [];
   const languages = new Set<string>();
   const proficiencies = new Set<string>();
-  for (const r of chain) {
+  // A subrace either adds to its parent's increases (Hill Dwarf: +1 WIS on top of +2 CON) or restates them as a replacement
+  // (Tiefling variants, Volo's Aasimar, Shadar-kai, Variant Human). A replacement repeats one of the parent's increases with the
+  // same value, or is a "Variant" of the parent; then only the subrace's increases apply.
+  const parentAsi = chain[1]?.abilityScoreIncrease ?? {};
+  const replaces = chain.length > 1 && (/^variant\b/i.test(race.name) || Object.entries(race.abilityScoreIncrease).some(([k, v]) => k !== "choice" && parentAsi[k] === v));
+  for (const r of replaces ? [race] : chain) {
     for (const [k, v] of Object.entries(r.abilityScoreIncrease)) asi[k] = (asi[k] ?? 0) + v;
+  }
+  for (const r of chain) {
     for (const t of r.traits) traits.push(t.name);
     for (const l of r.languages) languages.add(l);
     for (const p of r.proficiencies) proficiencies.add(p);

@@ -445,17 +445,20 @@ export interface StartOptions {
   weather?: Environment["weather"];
   /** This side is surprised: no action or movement on its first turn. */
   surprised?: "party" | "foes";
+  /** Exact deployment cells (index-aligned with `party` / `foes`), e.g. when fighting on an explored floor instead of an arena. */
+  placement?: { party: readonly Pos[]; foes: readonly Pos[] };
 }
 
 /** Starts a battle: party deploys on the left edge, foes on the right, initiative rolled (DEX mod; ties by DEX score then id). */
 export function startCombat(ctx: Ctx, party: readonly Character[], foes: readonly Monster[], opts: StartOptions = {}): CombatState {
   if (party.length === 0 || foes.length === 0) throw new Error("combat needs at least one combatant per side");
   const env = opts.env ?? generateArena(ctx.rng, { theme: opts.theme, night: opts.night, weather: opts.weather, height: Math.max(14, Math.max(party.length, foes.length) * 2 + 2) });
-  const pSpawn = spawnCells(env, "party", party.length);
-  const fSpawn = spawnCells(env, "foes", foes.length);
+  if (opts.placement && (opts.placement.party.length !== party.length || opts.placement.foes.length !== foes.length)) throw new Error("placement must give one cell per combatant");
+  const pSpawn = opts.placement ? opts.placement.party : spawnCells(env, "party", party.length);
+  const fSpawn = opts.placement ? opts.placement.foes : spawnCells(env, "foes", foes.length);
   const combatants: Combatant[] = [];
-  party.forEach((ch, i) => combatants.push(characterCombatant(ctx.data, ch, `p${i + 1}`, pSpawn[i] as Pos)));
-  foes.forEach((m, i) => combatants.push(monsterCombatant(m, `m${i + 1}`, fSpawn[i] as Pos)));
+  party.forEach((ch, i) => combatants.push(characterCombatant(ctx.data, ch, `p${i + 1}`, { ...(pSpawn[i] as Pos) })));
+  foes.forEach((m, i) => combatants.push(monsterCombatant(m, `m${i + 1}`, { ...(fSpawn[i] as Pos) })));
   const counts = new Map<string, number>();
   for (const c of combatants) if (c.kind === "monster") counts.set(c.name, (counts.get(c.name) ?? 0) + 1);
   for (const [name, n] of counts) if (n > 1) { let k = 0; for (const c of combatants) if (c.kind === "monster" && c.name === name) c.name = `${name} ${String.fromCharCode(65 + k++)}`; }
