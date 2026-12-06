@@ -1,0 +1,63 @@
+# Steady Aim slice lines 12-74
+[p63 s9.8] STEADY AIM
+[p63 s9.4] 3rd-level rogue feature
+[p63 s9.4] As a bonus action, you give yourself advantage on
+[p63 s9.4] your next attack roll on the current turn. You can
+[p63 s9.4] use this bonus action only if you haven't moved
+[p63 s9.4] during this turn, and after you use the bonus action,
+[p63 s9.4] your speed is 0 until the end of the current turn.
+[p63 s5.5] A DROW ROGUE
+[p63 s5.5] Tt\l<E S A I M .
+[p63 s7.2] 62
+[p63 s7.2] CH APTER I I CHARACTER OPTIONS
+[p63 s12.9] ROGUISH ARCHETYPES
+[p63 s9.4] At 3rd level, a rogue gains the Roguish Archetype
+[p63 s9.4] feature, which offers you the choice of a subclass.
+[p63 s9.4] The following options are available to you when
+[p63 s9.4] making that choice: the Phantom and the Soulknife.
+[p63 s9.8] PHANTOM
+[p63 s9.6] (ollecfi111 the olAh of yo1Ar cAefeAfe'* foe i111 everylAAy
+[p63 s9.6] objech-whAt A 100& ilAeA. Tho1A1h1 I'& probAbly 111eecA
+[p63 s9.6] Al'I e111cyclopdiA to holcA All MY A111ti-AIAMirer .
+[p63 s13.9] TASHA ·
+[p63 s9.4] Many rogues walk a fine line between life and
+[p63 s9.4] death, risking their own lives and taking the lives of
+[p63 s9.4] others. While adventuring on that line, some rogues
+[p63 s9.4] discover a mystical connection to death itself. These
+[p63 s9.4] rogues take knowledge from the dead and become
+[p63 s9.4] immersed in negative energy, eventually becoming
+[p63 s9.4] like ghosts. Thieves' guilds value them as highly ef
+[p63 s9.4] fective information gatherers and spies.
+[p63 s9.4] Many shadar-kai of the Shadowfell are masters
+[p63 s9.4] of these macabre techniques, and some are willing
+[p63 s9.4] to teach this path. In places like Thay in the Forgot
+[p63 s9.4] ten Realms and Karrnath in Eberron, where many
+[p63 s9.4] necromancers practice their craft, a Phantom can
+[p63 s9.4] become a wizard's confidant and right hand. In tem
+[p63 s9.4] ples of gods of death, the Phantom might work as
+[p63 s9.4] an agent to track down those who try to cheat death
+[p63 s9.4] and to recover knowledge that might otherwise be
+[p63 s9.4] lost to the grave.
+[p63 s9.4] How did you discover this grim power? Did
+[p63 s9.4] you sleep in a graveyard and awaken to your new
+[p63 s9.4] abilities? Or did you cultivate them in a temple or
+[p63 s9.4] thieves' guild dedicated to a deity of death?
+[p63 s9.4] WHISPERS OF THE DEAD
+[p63 s9.4] 3rd-level Phantom feature
+[p63 s9.4] Echoes of those who have died cling to you. When
+[p63 s9.4] ever you finish a short or long rest, you can choose
+[p63 s9.4] one skill or tool proficiency that you lack and gain
+[p63 s9.4] it, as a ghostly presence shares its knowledge with
+[p63 s9.4] you. You lose this proficiency when you use this fea
+[p63 s9.4] ture to choose a different proficiency that you lack.
+[p63 s9.4] WAILS FROM THE GRAVE
+[p63 s9.4] 3rd-level Phantom feature
+[p63 s9.4] As you nudge someone closer to the grave, you can
+[p63 s9.4] channel the power of death to harm someone else
+[p63 s9.4] as well. Immediately after you deal your Sneak
+[p63 s9.4] Attack damage to a creature on your turn, you can
+[p63 s9.4] target a second creature that you can see within
+[p63 s9.4] 30 feet of the first creature. Roll half the number of
+[p63 s9.4] Sneak Attack dice for your level (round up), and the
+[p63 s9.4] second creature takes necrotic damage equal to the
+

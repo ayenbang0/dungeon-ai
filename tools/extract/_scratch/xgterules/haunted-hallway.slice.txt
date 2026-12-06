@@ -1,0 +1,80 @@
+# Haunted Hallway slice lines 0-79
+[p187 s12.9] HAUNTED HALLWAY
+[p187 s9.4] Difficulty: Hard
+[p187 s9.4] Many unquiet spirits linger in the world because
+[p187 s9.4] they can't bare to leave something behind. In this
+[p187 s9.4] puzzle, finding the solution also means helping a
+[p187 s9.4] lost soul find peace.
+[p187 s8.1] Six alcoves line this hall, each one numbered from one
+[p187 s8.1] to six. On the floor of each alcove, a lit candle gen-
+[p187 s8.1] tly flickers.
+[p187 s8.1] From the hall's far end drifts a low moan. There,
+[p187 s8.1] barely visible, sobs the apparition of a small girl hov
+[p187 s8.1] ering over a discarded rag doll. "Names, names,"
+[p187 s8.1] she cries. "I can remember them all except the
+[p187 s8.1] one I need."
+[p187 s9.4] The spirit, Dolora, is a harmless apparition who
+[p187 s9.4] won't engage the party in combat. If threatened, she
+[p187 s9.4] vanishes and reappears at the opposite end of the
+[p187 s9.4] hall, sobbing anew.
+[p187 s9.4] If approached with compassion, Dolora bemoans
+[p187 s9.4] the fact that she can't pick up her doll until she
+[p187 s9.4] speaks its name, which she has forgotten. She re
+[p187 s9.4] fuses to leave this place without the doll.
+[p187 s9.4] Dolora, who only recalls fragmented memories
+[p187 s9.4] of her life, can't answer many questions. This is
+[p187 s9.4] particularly true about the messages associated
+[p187 s7.2] 186
+[p187 s7.2] CHAPTER 4 I DUNGEON M ASTER'S TOOLS
+[p187 s9.4] with the alcoves in the hall (see "Alcoves" later
+[p187 s9.4] in this section). While Dolora can't answer vague
+[p187 s9.4] questions about the candles' clues (such as "Who
+[p187 s9.4] is this talking about?"), she can provide the names
+[p187 s9.4] of specific people when prompted. For example, if
+[p187 s9.4] a character asks directly, "What was your mother's
+[p187 s9.4] name?" Dolora provides the correct response. She
+[p187 s9.4] also spells out the name, which is a clue that the
+[p187 s9.4] spelling is important.
+[p187 s9.8] PUZZLE FEATURES
+[p187 s9.4] Dolora can't leave the hall and avoids the alcoves.
+[p187 s11.2] ALCOVES
+[p187 s11.2] The hall is lined with six alcoves, each one with a
+[p187 s11.2] unique numeral between 1 and 6 carved above it. A
+[p187 s11.2] verse scratched into the back wall of each alcove is
+[p187 s11.2] made visible by the candlelight. Each verse is pre
+[p187 s11.2] sented below, accompanied by a parenthetical expla
+[p187 s11.2] nation that shouldn't be shared with the players or
+[p187 s11.2] their characters:
+[p187 s9.1] Verse 1. "Not his keeper, nor he mine; loved and
+[p187 s9.4] hated at the same time." (This refers to Dolora's
+[p187 s9.4] brother, whose name was Sam.)
+[p187 s9.4] Verse 2. "My first vision: her hazel eyes. My first
+[p187 s9.4] sound: her lullabies." (This refers to Dolora's
+[p187 s9.4] mother, whose name was Delia.)
+[p187 s9.4] Verse 3. "Her lives she lost, all three by three, and
+[p187 s9.4] through the dark this hunter sees." (This refers to
+[p187 s9.4] Dolora's cat, whose name was Fifi.)
+[p187 s9.4] Verse 4. "Lines in his face of life lived long; stories
+[p187 s9.4] were his paternal song." (This refers to Dolora's
+[p187 s9.4] grandfather, whose name was Tobias.)
+[p187 s9.4] Verse 5. "Mentor and guide, her lessons learned.
+[p187 s9.4] Knowledge measured by letters I earned."
+[p187 s9.4] (This refers to Dolora's teacher, whose name
+[p187 s9.4] was Johana.)
+[p187 s9.4] Verse 6. "Loved to eat hay, just as her friends did;
+[p187 s9.4] Jived in one room with a shoat and a kid." (This re
+[p187 s9.4] fers to Dolora's horse, whose name was Alexia.)
+[p187 s9.4] Each verse describes someone who was close to
+[p187 s9.4] Dolora. Once the characters determine who a verse
+[p187 s9.4] is talking about, they may ask Dolora to provide
+[p187 s9.4] the correct name. For example, "What is your cat's
+[p187 s9.4] name?" is a valid question for verse 3. The spirit
+[p187 s9.4] then answers, "Fifi," and she spells it aloud.
+[p187 s11.2] CANDLES
+[p187 s11.2] Each candle is a simple, 6-inch-tall wax taper. While
+[p187 s11.2] in this hall, the candles never melt down and can't
+[p187 s11.2] be extinguished.
+[p187 s11.2] RAG DOLL
+[p187 s11.2] If the characters examine the rag doll or ask Dolora
+[p187 s11.2] about it, she imparts the following information:
+

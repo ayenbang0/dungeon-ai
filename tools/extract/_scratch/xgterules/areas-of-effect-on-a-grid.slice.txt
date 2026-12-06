@@ -1,0 +1,95 @@
+# Areas of Effect on a Grid slice lines 13-107
+[p87 s11.2] AREAS OF EFFECT ON A GRID
+[p87 s9.8] The Dungeon Master's Guide includes the following
+[p87 s9.8] short rule for using areas of effect on a grid.
+[p87 s9.6] Choose an intersection of squares as the point of
+[p87 s9.6] origin of an area of effect, then follow the rules for that
+[p87 s9.6] kind of area as normal (see the "Areas of Effect" section
+[p87 s9.6] in chapter 10 of the Player's Handbook). If an area of ef-
+[p87 s9.6] fect is circular and covers at least half a square, it affects
+[p87 s9.6] that square.
+[p87 s9.8] That rule works, but it can require a fair amount of
+[p87 s9.8] on-the-spot adjudication. This section offers two alterna-
+[p87 s9.8] tives for determining the exact location of an area: the
+[p87 s9.8] template method and the token method. Both of these
+[p87 s9.8] methods assume you're using a grid and miniatures of
+[p87 s9.8] some sort. Because these methods can yield different
+[p87 s9.5] res ults for the number of squares in a given area, it's
+[p87 s9.5] not recommended that they be combined at the table-
+[p87 s9.5] choose whichever method you and your players find eas-
+[p87 s9.5] ier or more intuitive.
+[p87 s8.9] TEMPLATE METHOD
+[p87 s8.9] The template method uses two-dimensional shapes
+[p87 s8.9] that represent different areas of effect. The aim of the
+[p87 s8.9] method is to accurately portray the length and width
+[p87 s8.9] of each area on the grid and to leave little doubt about
+[p87 s8.9] which creatures are affected by it. You'll need to make
+[p87 s8.9] these templates or find premade ones.
+[p87 s10.0] Making a Template. Making a template is s imple. Get
+[p87 s10.0] a piece of paper or card stock, and cut it in the shape of
+[p87 s10.0] the area of effect you're using. Every 5 feet of the area
+[p87 s10.0] equals 1 inch of the template's size. For example, the
+[p87 s10.0] 20-foot-radius sphere of the fireball spell, which has a
+[p87 s10.0] 40-foot diameter, would translate into a circula r tem-
+[p87 s10.0] plate with an 8-inch diameter.
+[p87 s9.2] Using a Template. To use an area-of-effect template,
+[p87 s9.2] apply it to the grid. If the terrain is flat, you can lay it on
+[p87 s9.2] the surface; otherwise, hold the template above the sur-
+[p87 s9.2] face and take note of which squares it covers or partially
+[p87 s9.2] covers. If any part of a square is under the template, that
+[p87 s9.2] square is included in the area of effect. If a creature's
+[p87 s9.4] miniature is in a n affected square, that creature is in
+[p87 s9.4] the area. Being adjacent to the edge of the template
+[p87 s9.4] isn't enough for a square to be included in the area of
+[p87 s9.4] effect; the square must be entirely or partly covered by
+[p87 s9.4] the template.
+[p87 s9.1] You can also use this method without a grid. If you do
+[p87 s9.1] so, a creature is included in an area of effect if any part
+[p87 s9.1] of the miniature's base is overlapped by the template.
+[p87 s7.1] CHAPTER 2 I DUNCEON MA STER'S TOOLS
+[p87 s5.3] O tl\GRl\M 2. 1:
+[p87 s5.9] CONE TEMPLATE
+[p87 s5.8] SPHERE T EMPL ATE
+[p87 s5.8] DIAGRAM 2 .3 : SQ.Ul\RE
+[p87 s5.8] AREA USING TOKEN S
+[p87 s5.8] DtAGRAM 2. 4 : 5Q.UARE
+[p87 s5.8] AREA WI T H T OTAL CovER
+[p88 s6.0] DIAGRAM 2.5 : CONES US ING T OKENS
+[p88 s6.1] DIAGRAM 2.G: LI NES USING TOKENS
+[p88 s9.9] When you place a template, follow all the rules in the
+[p88 s9.9] Player's Handbook for placing the associated area of
+[p88 s9.9] effect. If an area of effect, s uch as a cone or a line, origi-
+[p88 s9.9] nates from a spellcaster, the template s hould extend out
+[p88 s9.9] from the caster a nd be positioned however the caster
+[p88 s9.9] likes within the bounds of the rules.
+[p88 s9.5] Diagrams 2.1 and 2.2 show the template method
+[p88 s9.5] in action.
+[p88 s9.4] TOKEN M ETHOD
+[p88 s9.4] The token method is meant to make areas of effect
+[p88 s9.4] tactile and fun. To use this method, grab some dice or
+[p88 s9.4] other tokens, which you're going to use to represent your
+[p88 s9.4] areas of effect.
+[p88 s10.0] Rather than faithfully representing the s hapes of the
+[p88 s10.0] different areas of effect, this method gives you a way to
+[p88 s10.0] create square-edged versions of them on a grid easily, as
+[p88 s10.0] described in the following subsections.
+[p88 s9.8] Using Tokens. Every 5-foot squa re of an area of effect
+[p88 s9.8] becomes a die or other token that you place on the grid.
+[p88 s9.8] Each token goes inside a square, not at a n intersection
+[p88 s9.8] of lines. If a n area's token is in a square, that square is
+[p88 s9.8] included in the area of effect. It's that simple.
+[p88 s9.5] Diagrams 2.3 through 2.6 s how this method in action,
+[p88 s9.5] using dice as the tokens.
+[p88 s9.7] Circles. This method depicts everything using
+[p88 s9.7] squa res, and a circula r a rea of effect becomes square in
+[p88 s9.5] it, whether the area is a sphere, cylinder, or radius. For
+[p88 s9.5] ins ta nce, the 10-foot radius of flame strike, which bas a
+[p88 s9.5] diameter of 20 feet, is expressed as a square that is 20
+[p88 s9.5] feet on a side, as s hown in diagram 2.3. Diagram 2.4
+[p88 s9.5] s hows that area with tota l cover inside it.
+[p88 s9.8] Cones. A cone is represented by rows of tokens on the
+[p88 s9.8] grid, extending from the cone's point of origin. In the
+[p88 s9.8] rows, the squares are adjoining side by side or corner to
+[p88 s9.8] corner, as shown in diagram 2.5. To determine the num-
+[p88 s7.0] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+

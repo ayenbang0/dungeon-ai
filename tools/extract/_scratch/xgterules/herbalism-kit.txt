@@ -1,0 +1,129 @@
+# Herbalism Kit (xanathar-s-guide-to-everything pp83-83) tables=[{'kind': 'dc', 'name': 'Herbalism Kit'}]
+[p83 s8.9] GLASSBLOWER'S TOOLS
+[p83 s8.9] Someone who is proficient with glassblower's tools
+[p83 s8.9] has not only the ability to shape glass, but also spe-
+[p83 s8.9] cia lized knowledge of the methods used to produce
+[p83 s8.9] glass objects.
+[p83 s10.2] Components. The tools include a blowpipe, a small
+[p83 s10.2] marver, blocks, and tweezers. You need a source of heat
+[p83 s10.2] to work glass.
+[p83 s10.1] Arcana, History. Your knowledge of glassmaking
+[p83 s10.1] techniques a ids you when you examine glass objects,
+[p83 s10.1] s uch as potion bottles or glass items found in a treasure
+[p83 s9.4] hoard. For instance, you can study how a glass potion
+[p83 s9.4] bottle has been changed by its contents to help deter-
+[p83 s9.4] mine a potion's effects. (A potion might leave behind a
+[p83 s9.4] residue, deform the glass, or stain it.)
+[p83 s9.9] Investigation. When you study an area, your knowl-
+[p83 s9.9] edge can aid you if the clues include broken glass or
+[p83 s9.9] glass objects.
+[p83 s10.2] Identify Weakness. With 1 minute of study, you can
+[p83 s10.2] identify the weak points in a glass object. Any damage
+[p83 s10.2] dealt to the object by striking a weak spot is doubled.
+[p83 s8.3] GLASSBLOWER'S TOOLS
+[p83 s8.3] Activity
+[p83 s8.3] identify source of glass
+[p83 s8.3] Determine what a glass object once held
+[p83 s9.1] HERBALISM KIT
+[p83 s9.1] DC
+[p83 s8.8] 10
+[p83 s8.8] 20
+[p83 s9.5] Proficiency with an herbalism kit allows you to identify
+[p83 s9.5] plants and safely collect their useful elements.
+[p83 s10.1] Components. An herbalism kit includes pouches to
+[p83 s10.1] s tore herbs, clippers and leather gloves for collecting
+[p83 s10.1] plants, a mortar and pestle, and several glass jars.
+[p83 s10.1] Arcana. Your knowledge of the nature and uses of
+[p83 s10.1] herbs can add insight to your magical studies that deal
+[p83 s10.1] with plants and your attempts to identify potions.
+[p83 s9.9] Investigation. When you ins pect an area overgrown
+[p83 s9.9] with plants, your proficiency can help you pick out de-
+[p83 s9.9] tails and clues that others might miss.
+[p83 s10.0] Medicine. Your mastery of herbalism improves your
+[p83 s10.0] ability to treat illnesses and wounds by augmenting your
+[p83 s10.0] methods of care with medicinal plants.
+[p83 s10.1] Nature and Survival. When you travel in the wild,
+[p83 s10.1] your skill in herbalism makes it easier to identify plants
+[p83 s10.1] and spot sources of food that others might overlook.
+[p83 s10.2] Identify Plants. You can identify most plants with a
+[p83 s10.2] quick inspection of their appearance and smell.
+[p83 s8.5] HERBALISM KIT
+[p83 s8.3] Activity
+[p83 s8.3] Find plants
+[p83 s8.3] identify poison
+[p83 s8.9] JEWELER'S TOOLS
+[p83 s9.0] DC
+[p83 s8.3] 15
+[p83 s8.3] 20
+[p83 s9.7] Training with jeweler's tools includes the basic tech-
+[p83 s9.7] niques needed to beautify gems. It also gives you exper-
+[p83 s9.7] tise in identifying precious stones.
+[p83 s10.1] Components. Jeweler's tools consist of a small saw
+[p83 s10.1] and hammer, files, pliers, and tweezers.
+[p83 s10.0] Arcana. Proficiency with jeweler's tools grants you
+[p83 s10.0] knowledge about the reputed mystical uses of gems.
+[p83 s7.5] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p83 s9.8] This insight proves handy when you make Arcana
+[p83 s9.8] checks related to gems or gem-encrusted items.
+[p83 s9.9] Investigation. When you inspect jeweled objects, your
+[p83 s9.9] proficiency with jeweler's tools aids you in picking out
+[p83 s9.9] clues they might hold.
+[p83 s10.2] Identify Gems. You can identify gems a nd determine
+[p83 s10.2] their value at a glance.
+[p83 s8.1] JEWELER'S TOOLS
+[p83 s8.3] Activity
+[p83 s8.3] Modify a gem's appearance
+[p83 s8.3] Determine a gem's history
+[p83 s9.2] LAND AND WATER VEHICLES
+[p83 s9.0] DC
+[p83 s8.3] 15
+[p83 s8.3] 20
+[p83 s9.4] Proficiency with land vehicles covers a wide range of op-
+[p83 s9.4] tions, from chariots and howdahs to wagons and carts.
+[p83 s9.4] Proficiency with water vehicles covers anything that nav-
+[p83 s9.4] igates waterways. Proficiency with vehicles grants the
+[p83 s9.4] knowledge needed to handle vehicles of that type, along
+[p83 s9.4] with knowledge of how to repair and maintain them.
+[p83 s10.2] In addition, a character proficient with water vehicles
+[p83 s10.2] is knowledgeable about anything a professional sailor
+[p83 s10.2] would be familiar with, such as information about the
+[p83 s10.2] sea and islands, tying knots, and assessing weather and
+[p83 s10.2] sea conditions.
+[p83 s10.1] Arcana. When you study a magic vehicle, this tool pro-
+[p83 s10.1] ficiency aids you in uncovering lore or determining how
+[p83 s10.1] the vehicle operates.
+[p83 s9.9] Investigation, Perception. When you inspect a vehi-
+[p83 s9.9] cle for clues or hidden information, your proficiency aids
+[p83 s9.9] you in noticing things that others might miss.
+[p83 s9.8] Vehicle Handling. When piloting a vehicle, you can
+[p83 s9.8] apply your proficiency bonus to the vehicle's AC a nd sav-
+[p83 s9.8] ing throws.
+[p83 s8.3] VEHICLES
+[p83 s8.3] Activity
+[p83 s8.3] Navigate rough terrain or waters
+[p83 s8.3] Assess a vehicle's condition
+[p83 s8.3] Take a tight corner at high speed
+[p83 s9.0] LEATHERWORKER'S TOOLS
+[p83 s9.0] DC
+[p83 s8.8] 10
+[p83 s8.8] 15
+[p83 s8.8] 20
+[p83 s9.6] Knowledge of leatherworking extends to lore concern-
+[p83 s9.6] ing animal hides a nd their properties. It also confers
+[p83 s9.6] knowledge of leather armor and similar goods.
+[p83 s10.1] Components. Leatherworker's tools include a knife,
+[p83 s10.1] a small mallet, an edger, a hole punch, thread, and
+[p83 s10.1] leather scraps.
+[p83 s10.0] Arcana. Your expertise in working with leather grants
+[p83 s10.0] you added insight when you inspect magic items crafted
+[p83 s9.5] from leather, such as boots and some cloaks.
+[p83 s9.9] Investigation. You gain added insight when studying
+[p83 s9.9] leather items or clues related to them, as you draw on
+[p83 s9.9] your knowledge of leather to pick out details that others
+[p83 s9.9] would overlook.
+[p83 s10.2] Identify Hides. When looking at a hide or a leather
+[p83 s10.2] item, you can determine the source of the leather and
+[p83 s10.2] any special techniques used to treat it. For example,
+[p83 s10.2] you can spot the difference between leather crafted
+[p83 s10.2] using dwarven methods and leather crafted using half-
+[p83 s10.2] ling methods.

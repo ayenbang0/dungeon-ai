@@ -1,26 +1,383 @@
 {
-  "Griffon's Rest (Uncommon)": {"summary": "Hand-and-a-half longsword with a carved griffon's head in the pommel. Grants a +1 bonus to attack and damage rolls."},
-  "Griffon's Rest (Rare)": {"summary": "Still a +1 longsword with a marble griffon pommel. Smite spells deal an extra d6 radiant damage. Once per long rest, cast thunderous smite from the weapon (spell attack +4, save DC 12)."},
-  "Griffon's Rest (Very Rare)": {"summary": "Onyx-studded griffon pommel and a +1 bonus. Smites add d6 radiant damage, and once per long rest the weapon casts thunderous smite (spell attack +4, DC 12)."},
-  "Griffon's Rest (Legendary)": {"summary": "Golden-glowing marble griffon pommel and a +3 bonus. Smites add d6 radiant damage and once per long rest the weapon casts thunderous smite (DC 12). Action: a minute-long war cry gives allies within 30 ft advantage on Wisdom saves and immunity to frightened; a short or long rest renews it."},
-  "Keshykiin Ilmaa (Uncommon)": {"summary": "Glaive inscribed with Draconic runes. When hit by a melee attack you can see, use your reaction to add 1 to AC. At 0 hit points, make one weapon attack before falling unconscious."},
-  "Keshykiin Ilmaa (Rare)": {"summary": "Glaive with ice-blue glowing runes. Same reaction (+1 AC) and last-attack at 0 hit points as the uncommon form, plus proficiency in Dexterity saving throws."},
-  "Keshykiin Ilmaa (Very Rare)": {"summary": "Reaction now adds 2 to AC. Grants Dexterity saving throw proficiency and lets you reroll weapon damage dice, but you must use the new result. Keeps the 0 hit points attack."},
-  "Keshykiin Ilmaa (Legendary)": {"summary": "Reaction adds 3 to AC; damage dice rerolls use the second result; Dexterity saves with advantage against visible sources. Once per long rest, spend up to half hit dice to heal. Once per rest, +5 ft range and +d4 damage for a minute."},
-  "Staff of the Homing Tree (Uncommon)": {"summary": "Quarterstaff carved from a singed homing-tree branch. Once per long rest, cast charm person from it (DC 12). On a hit of 19 or 20, the target must succeed on a DC 14 Wisdom save or be frightened for a minute."},
-  "Staff of the Homing Tree (Rare)": {"summary": "Burnt-branch quarterstaff whose attacks deal an extra d6 necrotic damage. Once per long rest casts charm person (DC 12). Same 19-20 frightened effect as the uncommon form."},
-  "Staff of the Homing Tree (Very Rare)": {"summary": "Constantly smouldering quarterstaff: attacks deal an extra d6 necrotic damage. Once per long rest casts confusion (DC 16). Same 19-20 frightened effect."},
-  "Staff of the Homing Tree (Legendary)": {"summary": "Ember-inset quarterstaff: attacks deal an extra 2d6 necrotic damage. Once per long rest casts confusion (DC 16). Same 19-20 frightened effect."},
-  "The Windblade (Uncommon)": {"summary": "Curved shortsword that counts as a spellcasting focus. Being within 5 feet of a hostile creature does not impose disadvantage on your ranged attacks."},
-  "The Windblade (Rare)": {"summary": "Rune-etched shortsword with the same focus and ranged-attack rule. Once per long rest, cast lightning bolt from it as an action (DC 14)."},
-  "The Windblade (Very Rare)": {"summary": "Storm-charged runes; same focus rule. Once per long rest casts lightning bolt (DC 14). You have resistance to lightning damage."},
-  "The Windblade (Legendary)": {"summary": "Runes that slice the air; same focus rule. Once per long rest casts lightning bolt (DC 14). Resistance to lightning damage and truesight while holding it."},
-  "Mind Blade": {"summary": "Nonmagical sword a mind flayer converts into a magic weapon. Only its intended wielder (a specific mind flayer or thrall) gets the bonus: an extra 2d6 psychic damage on hits. Others use it as a normal sword."},
-  "Mind Carapace Armor": {"summary": "Heavy armor a mind flayer converts. For its intended wearer it grants advantage on Intelligence, Wisdom and Charisma saves and immunity to the frightened condition. For anyone else it is normal armor."},
-  "Mind Lash": {"summary": "Whip for a mind flayer. Hits deal an extra 2d4 psychic damage, and a target must succeed on a DC 15 Wisdom save or have disadvantage on Intelligence, Wisdom and Charisma saves for a minute, repeating the save each turn. Others use it as a plain whip."},
-  "Shield of Far Sight": {"summary": "Shield with a harvested eye set into it that has darkvision to 60 feet. While on the same plane, its creator sees through the eye and can use Mind Blast as if standing behind the shield. Destroying it blinds the creator for 2d12 hours."},
-  "Greater Silver Sword": {"summary": "Legendary +3 greatsword for a psionic creature. Grants advantage on Intelligence, Wisdom and Charisma saves, immunity to charm, and psychic resistance. A critical hit on an astral body can sever its silver cord instead of dealing damage."},
-  "Silver Sword": {"summary": "Githyanki knights' +3 greatsword, a conduit for physical and psychic attacks. On the Astral Plane, a strike against a traveler tied by a silver cord can sever it and kill instantly. Non-githyanki holders draw knight squads to recover it."},
-  "Infernal Tack": {"summary": "Legendary wondrous item of bridle, bit, reins, saddle, stirrups and spurs. Requires attunement by an evil creature. With an action the wearer summons the bound nightmare as an ally for a day; if it dies it reforms in the Nine Hells within 24 hours."},
-  "Wand of Orcus": {"summary": "Wand with 7 charges and save DC 18. Orcus can cast animate dead, blight or speak with dead, or spend charges on circle of death (1), finger of death (1) or power word kill (2). Regains 1d4+3 charges at dawn. Once per dawn it can conjure undead totalling up to 500 hit points."}
+ "Griffon's Rest (Uncommon)": {
+  "summary": "Hand-and-a-half longsword with a carved griffon's head in the pommel. Grants a +1 bonus to attack and damage rolls."
+ },
+ "Griffon's Rest (Rare)": {
+  "summary": "Still a +1 longsword with a marble griffon pommel. Smite spells deal an extra d6 radiant damage. Once per long rest, cast thunderous smite from the weapon (spell attack +4, save DC 12)."
+ },
+ "Griffon's Rest (Very Rare)": {
+  "summary": "Onyx-studded griffon pommel and a +1 bonus. Smites add d6 radiant damage, and once per long rest the weapon casts thunderous smite (spell attack +4, DC 12)."
+ },
+ "Griffon's Rest (Legendary)": {
+  "summary": "Golden-glowing marble griffon pommel and a +3 bonus. Smites add d6 radiant damage and once per long rest the weapon casts thunderous smite (DC 12). Action: a minute-long war cry gives allies within 30 ft advantage on Wisdom saves and immunity to frightened; a short or long rest renews it."
+ },
+ "Keshykiin Ilmaa (Uncommon)": {
+  "summary": "Glaive inscribed with Draconic runes. When hit by a melee attack you can see, use your reaction to add 1 to AC. At 0 hit points, make one weapon attack before falling unconscious."
+ },
+ "Keshykiin Ilmaa (Rare)": {
+  "summary": "Glaive with ice-blue glowing runes. Same reaction (+1 AC) and last-attack at 0 hit points as the uncommon form, plus proficiency in Dexterity saving throws."
+ },
+ "Keshykiin Ilmaa (Very Rare)": {
+  "summary": "Reaction now adds 2 to AC. Grants Dexterity saving throw proficiency and lets you reroll weapon damage dice, but you must use the new result. Keeps the 0 hit points attack."
+ },
+ "Keshykiin Ilmaa (Legendary)": {
+  "summary": "Reaction adds 3 to AC; damage dice rerolls use the second result; Dexterity saves with advantage against visible sources. Once per long rest, spend up to half hit dice to heal. Once per rest, +5 ft range and +d4 damage for a minute."
+ },
+ "Staff of the Homing Tree (Uncommon)": {
+  "summary": "Quarterstaff carved from a singed homing-tree branch. Once per long rest, cast charm person from it (DC 12). On a hit of 19 or 20, the target must succeed on a DC 14 Wisdom save or be frightened for a minute."
+ },
+ "Staff of the Homing Tree (Rare)": {
+  "summary": "Burnt-branch quarterstaff whose attacks deal an extra d6 necrotic damage. Once per long rest casts charm person (DC 12). Same 19-20 frightened effect as the uncommon form."
+ },
+ "Staff of the Homing Tree (Very Rare)": {
+  "summary": "Constantly smouldering quarterstaff: attacks deal an extra d6 necrotic damage. Once per long rest casts confusion (DC 16). Same 19-20 frightened effect."
+ },
+ "Staff of the Homing Tree (Legendary)": {
+  "summary": "Ember-inset quarterstaff: attacks deal an extra 2d6 necrotic damage. Once per long rest casts confusion (DC 16). Same 19-20 frightened effect."
+ },
+ "The Windblade (Uncommon)": {
+  "summary": "Curved shortsword that counts as a spellcasting focus. Being within 5 feet of a hostile creature does not impose disadvantage on your ranged attacks."
+ },
+ "The Windblade (Rare)": {
+  "summary": "Rune-etched shortsword with the same focus and ranged-attack rule. Once per long rest, cast lightning bolt from it as an action (DC 14)."
+ },
+ "The Windblade (Very Rare)": {
+  "summary": "Storm-charged runes; same focus rule. Once per long rest casts lightning bolt (DC 14). You have resistance to lightning damage."
+ },
+ "The Windblade (Legendary)": {
+  "summary": "Runes that slice the air; same focus rule. Once per long rest casts lightning bolt (DC 14). Resistance to lightning damage and truesight while holding it."
+ },
+ "Mind Blade": {
+  "summary": "Nonmagical sword a mind flayer converts into a magic weapon. Only its intended wielder (a specific mind flayer or thrall) gets the bonus: an extra 2d6 psychic damage on hits. Others use it as a normal sword."
+ },
+ "Mind Carapace Armor": {
+  "summary": "Heavy armor a mind flayer converts. For its intended wearer it grants advantage on Intelligence, Wisdom and Charisma saves and immunity to the frightened condition. For anyone else it is normal armor."
+ },
+ "Mind Lash": {
+  "summary": "Whip for a mind flayer. Hits deal an extra 2d4 psychic damage, and a target must succeed on a DC 15 Wisdom save or have disadvantage on Intelligence, Wisdom and Charisma saves for a minute, repeating the save each turn. Others use it as a plain whip."
+ },
+ "Shield of Far Sight": {
+  "summary": "Shield with a harvested eye set into it that has darkvision to 60 feet. While on the same plane, its creator sees through the eye and can use Mind Blast as if standing behind the shield. Destroying it blinds the creator for 2d12 hours."
+ },
+ "Greater Silver Sword": {
+  "summary": "Legendary +3 greatsword for a psionic creature. Grants advantage on Intelligence, Wisdom and Charisma saves, immunity to charm, and psychic resistance. A critical hit on an astral body can sever its silver cord instead of dealing damage."
+ },
+ "Silver Sword": {
+  "summary": "Githyanki knights' +3 greatsword, a conduit for physical and psychic attacks. On the Astral Plane, a strike against a traveler tied by a silver cord can sever it and kill instantly. Non-githyanki holders draw knight squads to recover it."
+ },
+ "Infernal Tack": {
+  "summary": "Legendary wondrous item of bridle, bit, reins, saddle, stirrups and spurs. Requires attunement by an evil creature. With an action the wearer summons the bound nightmare as an ally for a day; if it dies it reforms in the Nine Hells within 24 hours."
+ },
+ "Wand of Orcus": {
+  "summary": "Wand with 7 charges and save DC 18. Orcus can cast animate dead, blight or speak with dead, or spend charges on circle of death (1), finger of death (1) or power word kill (2). Regains 1d4+3 charges at dawn. Once per dawn it can conjure undead totalling up to 500 hit points."
+ },
+ "Griffon's Rest": {
+  "summary": "Ancestral hand-and-a-half longsword with a griffon's head on the pommel, forged in Secomber and named for a battle won against the odds. It grows with its wielder in four versions (uncommon, rare, very rare, legendary): a +1 blade that gains radiant smite damage, a stored thunderous smite, then a +3 bonus and a rallying war cry."
+ },
+ "Keshykiin Ilmaa": {
+  "summary": "Ancestral glaive of a dragonborn tribe, carved with Draconic runes and handed down for seven generations. Its four versions (uncommon to legendary) grant a reaction that raises AC when hit, a last attack at 0 hit points, Dexterity save proficiency and damage rerolls, and at the top tier self-healing and extended reach."
+ },
+ "Staff of the Homing Tree": {
+  "summary": "Ancestral quarterstaff carved from the Homing Tree of the Feywild after Shadowfell rot and a lightning strike shattered it. Its four versions (uncommon to legendary) cast charm person and later confusion, frighten foes on a 19 or 20, and add necrotic damage."
+ },
+ "The Windblade": {
+  "summary": "Ancestral shortsword of the Winter family of wizards, forged during a storm. Its four versions (uncommon to legendary) act as a spellcasting focus, let you make ranged attacks without disadvantage near foes, cast lightning bolt, and at higher tiers grant lightning resistance and truesight."
+ },
+ "Guild Keyrune": {
+  "summary": "Stone ceremonial key of one Ravnican guild, a badge of authority that can be given at renown 25. An action with the command word turns it into a guild creature that obeys you; each guild's keyrune has its own creature, duration and rarity.",
+  "properties": [
+   {
+    "name": "Transform",
+    "text": "Action: speak the command word and set it in an unoccupied space within 5 feet; it becomes a creature friendly to you, your companions and your guild, understands your languages and obeys spoken commands (Dodges if given none)."
+   },
+   {
+    "name": "Revert",
+    "text": "Reverts at the end of its duration, at 0 hit points, or when you touch it and speak the command word as an action; it can't transform again for 36 hours."
+   }
+  ]
+ },
+ "Azorius Keyrune": {
+  "summary": "White marble and lapis keyrune shaped like a bird of prey that becomes a giant eagle for up to 1 hour. Within 1 mile you can speak telepathically with it, and as an action you can use its senses (and keen sight) until the start of your next turn, deaf and blind to your own."
+ },
+ "Boros Keyrune": {
+  "summary": "Red sandstone and white granite keyrune shaped like a legion soldier that becomes a veteran (human) for up to 8 hours; it fights for you and offers usually sound tactical advice, but is plainly artificial on close inspection."
+ },
+ "Dimir Keyrune": {
+  "summary": "Black stone and steel keyrune that becomes an intellect devourer shaped like the Dimir symbol for up to 24 hours. It pursues one mission you give it, usually taking over someone's body to impersonate them or steal secrets, then reports back and reverts."
+ },
+ "Golgari Keyrune": {
+  "summary": "Green-black jade keyrune with an insect shape that becomes a giant scorpion for up to 6 hours. It has Intelligence 4 and can speak telepathically with you within 60 feet, mostly about nearby prey."
+ },
+ "Gruul Keyrune": {
+  "summary": "Crude keyrune of rubble, glass, bone and hair that becomes a ceratok (rhinoceros statistics) for 1 hour."
+ },
+ "Izzet Keyrune": {
+  "summary": "Red and blue stone keyrune wired with cable that becomes a galvanice weird for 3 hours, serving as bodyguard, porter or test subject."
+ },
+ "Orzhov Keyrune": {
+  "summary": "White marble keyrune veined with black and topped with a gold-faced thrull head that becomes a winged thrull for up to 2 hours; it serves anyone not of an Orzhov oligarch family only grudgingly, mocking them as it obeys."
+ },
+ "Rakdos Keyrune": {
+  "summary": "Dark granite keyrune with scarlet veins and a leering demon face that becomes a cackler for up to 1 hour."
+ },
+ "Selesnya Keyrune": {
+  "summary": "White and green marble wolf-head keyrune that becomes a dire wolf for 8 hours, with Intelligence 6, understanding Elvish and Sylvan; within 1 mile you and it can speak telepathically."
+ },
+ "Simic Keyrune": {
+  "summary": "Coral, mother-of-pearl and chrome keyrune that becomes a category 1 krasis with the Grabber and Stabilizing Legs adaptations for up to 5 hours."
+ },
+ "Guild Signet": {
+  "summary": "Uncommon ring bearing a guild's symbol, sometimes awarded at renown 5; it marks the guild's favor and casts that guild's spell.",
+  "properties": [
+   {
+    "name": "Charges",
+    "text": "3 charges, regains 1d3 expended charges daily at dawn; expend 1 to cast the guild's spell (save DC 13)."
+   },
+   {
+    "name": "Spells by guild",
+    "text": "Azorius ensnaring strike; Boros heroism; Dimir disguise self; Golgari entangle; Gruul compelled duel; Izzet chaos bolt; Orzhov command; Rakdos hellish rebuke; Selesnya charm person; Simic expeditious retreat."
+   }
+  ]
+ },
+ "Illusionist's Bracers": {
+  "summary": "Very rare bracers first made by a Dimir illusionist: whenever you cast a cantrip, you can cast it a second time as a bonus action on the same turn."
+ },
+ "Mizzium Apparatus": {
+  "summary": "Izzet harness of straps, tubes and mizzium fittings (8 pounds) that works as an arcane focus and lets you try to cast a spell you don't know or haven't prepared, at the risk of a random different spell.",
+  "properties": [
+   {
+    "name": "Improvised casting",
+    "text": "The spell must be on your class list and of a level you have a slot for; spend the slot and components, then make an Intelligence (Arcana) check, DC 10 + twice the slot level. On a failure you cast a random spell from the table for that slot level (5th-level table for 6th+ slots). An unknown cantrip uses DC 10 and simply fails on a miss."
+   },
+   {
+    "name": "Random spells",
+    "text": "1st: burning hands, chaos bolt, color spray, faerie fire, fog cloud, thunderwave. 2nd: blur, gust of wind, heat metal, Melf's acid arrow, scorching ray, shatter. 3rd: fear, feign death, fireball, gaseous form, sleet storm, stinking cloud. 4th (d4): confusion, conjure minor elementals, Evard's black tentacles, ice storm. 5th (d4): animate objects, cloudkill, cone of cold, flame strike."
+   }
+  ]
+ },
+ "Mizzium Armor": {
+  "summary": "Rare armor reinforced with Izzet mizzium: critical hits against you become normal hits, and when a magical effect lets you make a Strength or Constitution save for half damage, you take no damage on a success."
+ },
+ "Mizzium Mortar": {
+  "summary": "Two-foot Izzet tube with a glowing ball of molten metal at its back end while it holds charges; it sprays or lobs molten mizzium.",
+  "properties": [
+   {
+    "name": "Charges",
+    "text": "4 charges, regains 1d4 expended charges daily at dawn."
+   },
+   {
+    "name": "Molten Spray",
+    "text": "1 charge, action: 30-foot cone, DC 15 Dexterity save, 5d4 fire damage on a failure or half on a success."
+   },
+   {
+    "name": "Mizzium Bombard",
+    "text": "3 charges, action: 20-foot-radius, 40-foot-high cylinder centered on a point within 60 feet, DC 15 Dexterity save, 5d8 fire damage on a failure or half on a success."
+   }
+  ]
+ },
+ "Moodmark Paint": {
+  "summary": "Common jar of black face paint, enough for one creature. After 1 minute of applying it, for 8 hours the marks show your mood: a creature that sees you and passes a DC 10 Wisdom (Insight) check learns your emotion and its main cause (dark elves have advantage)."
+ },
+ "Pariah's Shield": {
+  "summary": "Rare Boros shield sculpted with a grieving face. You gain +1 AC for every two allies within 5 feet (up to +3) on top of the shield's normal bonus, and as a reaction you can take damage dealt to a creature you can see within 5 feet, the damage becoming force damage."
+ },
+ "Peregrine Mask": {
+  "summary": "Very rare winged helm: while wearing it you have a flying speed of 60 feet and advantage on initiative rolls."
+ },
+ "Pyroconverger": {
+  "summary": "Uncommon Izzet flamethrower that risks malfunction with every use.",
+  "properties": [
+   {
+    "name": "Flame",
+    "text": "Action: 10-foot cone, DC 13 Dexterity save, 4d6 fire damage on a failure or half on a success."
+   },
+   {
+    "name": "Malfunction",
+    "text": "Each use, roll a d10 and add the number of earlier uses since your last long rest; on 11 or higher you take 4d6 fire damage and can't use it again until you finish a long rest."
+   }
+  ]
+ },
+ "Rakdos Riteknife": {
+  "summary": "Legendary serrated +1 dagger with a demonic hilt that traps the souls of creatures it kills (up to five); they can be restored to life only by wish, and they whisper in your dreams while it is within 5 feet.",
+  "properties": [
+   {
+    "name": "Stored souls",
+    "text": "Attacks with it deal an extra 1d4 necrotic damage on a hit for each soul held."
+   },
+   {
+    "name": "Siphon Vitality",
+    "text": "Bonus action: release any number of souls to regain 1d10 hit points per soul."
+   },
+   {
+    "name": "Annihilation",
+    "text": "With five souls held, as a reaction right after you hit and damage a creature, release all five: if the target now has fewer than 75 hit points it must succeed on a DC 15 Constitution save or die. If it dies, you can't use this again until you finish a long rest."
+   }
+  ]
+ },
+ "Skyblinder Staff": {
+  "summary": "Uncommon +1 quarterstaff that also gives +1 to spell attack rolls while held. When a flying creature you can see within 30 feet attacks you, you can use your reaction to make it flare: the attack has disadvantage and the attacker must succeed on a DC 15 Constitution save or be blinded until the start of its next turn."
+ },
+ "Spies' Murmur": {
+  "summary": "Uncommon dark-metal ear piece. You can speak telepathically with a creature you know that wears another spies' murmur within 1 mile, and as a bonus action let it hear everything you hear for 1 hour (ended as a bonus action or if you are incapacitated)."
+ },
+ "Sunforger": {
+  "summary": "Rare +2 warhammer. As an action you hurl it up to 120 feet to a point you can see, where it explodes: each creature in a 20-foot-radius sphere makes a DC 15 Dexterity save, taking 6d6 fire damage on a failure or half on a success. An action recalls it to your empty hand; it can't explode again until you finish a short or long rest, and if not recalled it reappears where it exploded after 24 hours or when your attunement ends."
+ },
+ "Sword of the Paruns": {
+  "summary": "Very rare +1 longsword. Once on each of your turns while holding it, right after you take the Attack, Dash or Dodge action, one creature within 60 feet can use its reaction to make one weapon attack, move up to its speed, or gain the benefits of Dodge, respectively."
+ },
+ "Voyager Staff": {
+  "summary": "Very rare +1 quarterstaff for spellcasters that also gives +1 to spell attack rolls and casts travel spells with its charges.",
+  "properties": [
+   {
+    "name": "Charges",
+    "text": "10 charges, regains 1d6 + 4 expended charges daily at dawn; if you expend the last charge, roll a d20 and on a 1 the staff vanishes forever."
+   },
+   {
+    "name": "Spells",
+    "text": "Using your spell save DC: banishment (4 charges), blink (3), misty step (2), passwall (5), teleport (7)."
+   }
+  ]
+ },
+ "Imbued Wood": {
+  "summary": "Common arcane focus (wand, staff or rod) of wood from a manifest zone: +1 to damage rolls of spells that deal its wood's damage type.",
+  "properties": [
+   {
+    "name": "Woods",
+    "text": "Fernian ash fire; Irian rosewood radiant; Kythrian manchineel acid or poison; Lamannian oak lightning or thunder; Mabaran ebony necrotic; Quori beech or Xorian wenge psychic; Risian pine cold; Shavarran birch force."
+   }
+  ]
+ },
+ "Orb of Shielding": {
+  "summary": "Common crystal or stone orb aligned to a plane: while you hold it, damage of its energy type that you take is reduced by 1d4.",
+  "properties": [
+   {
+    "name": "Materials",
+    "text": "Fernian basalt fire; Irian quartz radiant; Kythrian skarn acid or poison; Lamannian flint lightning or thunder; Mabaran obsidian necrotic; Quori celestine or Xorian marble psychic; Risian shale cold; Shavaran chert force."
+   }
+  ]
+ },
+ "Band of Loyalty": {
+  "summary": "Common ring favored by spies: if you are reduced to 0 hit points while attuned to it, you die instantly."
+ },
+ "Cleansing Stone": {
+  "summary": "Common foot-wide engraved stone sphere; touching it, an action removes dirt and grime from you and your clothes. Often set in public squares or fine inns."
+ },
+ "Everbright Lantern": {
+  "summary": "Common bullseye lantern holding an Eberron dragonshard with continual flame: bright light in a 60-foot cone and dim light in a 120-foot cone, can be shuttered, and its flame never goes out."
+ },
+ "Feather Token": {
+  "summary": "Common metal disk engraved with a feather; while you carry it you can cast feather fall as a bonus action, once, after which it loses its power."
+ },
+ "Glamerweave": {
+  "summary": "Common clothing woven with cosmetic illusions, such as a gown that seems wreathed in flame; purely cosmetic, with no effect in combat."
+ },
+ "Shiftweave": {
+  "summary": "Common clothing holding up to five outfits; an action and command word switches between them. Its price is the value of its outfits plus 25 gp."
+ },
+ "Spellshard": {
+  "summary": "Common palm-sized polished Eberron dragonshard holding a written work you can read in your mind by holding it and concentrating; a simple ritual adds content. A caster can use it as a spellbook (1 gp per page)."
+ },
+ "Bag of Bounty": {
+  "summary": "Uncommon dragonmark focus sack lined with Siberys shards: with the Mark of Hospitality, an action casts create food and water from it, up to three times a day (then not until the next dawn).",
+  "properties": [
+   {
+    "name": "Fine fare",
+    "text": "Plain food needs no check; better food needs a Charisma check (add cook's utensils proficiency): modest DC 10, comfortable 13, wealthy 15, aristocratic 18. A failure gives a sour, squalid meal."
+   }
+  ]
+ },
+ "Inquisitive's Goggles": {
+  "summary": "Uncommon goggles with Siberys-shard lenses; only a creature with the Mark of Finding can attune.",
+  "properties": [
+   {
+    "name": "Insight",
+    "text": "Add your Hunter's Intuition die to Wisdom (Insight) checks."
+   },
+   {
+    "name": "Read auras",
+    "text": "Examining an object, a Wisdom (Perception) check (DC 13 + days since the last contact) reveals the species of the last living creature to touch it, and you can then use Imprint Prey on that creature."
+   }
+  ]
+ },
+ "Keycharm": {
+  "summary": "Common House Kundarak focus: with the Mark of Warding, you can tie alarm, arcane lock, glyph of warding or similar abjurations to it. Whoever holds the keycharm counts as their owner, gets alarm's warning, can avoid the glyph and can turn the effect off."
+ },
+ "Rings of Shared Suffering": {
+  "summary": "Uncommon linked pair of rings. With the Mark of Sentinel, a bonus action links you to the creature wearing the other ring: when it takes damage it takes half and you take the rest, at any range, until you end it as a bonus action or either ring is removed. A creature can be attuned to only one."
+ },
+ "Scribe's Pen": {
+  "summary": "Common quill: with the Mark of Scribing you can write on any surface, visibly in glowing lines or invisibly to anyone without the mark (detect magic, see invisibility or true seeing reveal it). Marked creatures can reveal or hide the writing as an action; marks on living creatures fade within a week."
+ },
+ "Wheel of Wind and Water": {
+  "summary": "Uncommon helm for an elemental galleon or airship: a character with the Mark of Storm can telepathically control the bound elemental. On a mundane sailing ship, such a character can raise its speed by 5 miles per hour."
+ },
+ "Dimensional Seal": {
+  "summary": "Legendary eldritch machine: a huge rune-carved stone slab projecting a 2-mile-radius field that blocks conjuration, teleportation and planar travel and negates manifest zones. Seals in the Eldeen Reaches and Shadow Marches help keep the daelkyr bound."
+ },
+ "Mabaran Resonator": {
+  "summary": "Legendary eldritch machine drawing on Mabar: while active, any creature that dies within 2 miles rises a round later as a zombie under the control of the creature attuned to it (stronger creatures may return as other undead)."
+ },
+ "Master's Call": {
+  "summary": "Legendary eldritch machine built from Mournland wreckage that grants power over warforged while you are attuned and within 1 mile of it.",
+  "properties": [
+   {
+    "name": "Sense",
+    "text": "Sense the presence and location of all warforged within 10 miles, and gain advantage on Charisma checks against warforged."
+   },
+   {
+    "name": "Command",
+    "text": "Action: send a telepathic message of up to 25 words to a warforged within 10 miles of the device; on a failed Wisdom save (DC 14 + your Intelligence modifier) it is affected by suggestion for 8 hours with no concentration, until you end it or the task is done. Up to eight warforged at once."
+   }
+  ]
+ },
+ "Spell Sink": {
+  "summary": "Legendary eldritch machine that creates an antimagic field in a 3-mile radius around itself; its form depends on its maker, such as a twisted living tree or a vessel of dragonshards."
+ },
+ "Storm Spire": {
+  "summary": "Very rare eldritch machine of House Lyrandar; attunement needs the Greater Mark of Storms.",
+  "properties": [
+   {
+    "name": "Forecast",
+    "text": "Sense weather within 100 miles of the spire and predict it accurately for 24 hours."
+   },
+   {
+    "name": "Spells",
+    "text": "Within 60 feet: an action casts call lightning or gust of wind as 5th-level spells, using Intelligence. Within 5 feet: a ten-minute ritual casts control weather on a point up to 100 miles away (10-mile radius, concentration)."
+   },
+   {
+    "name": "Local weather",
+    "text": "An action shapes the weather within 10 miles of the spire itself, without concentration and alongside distant control."
+   }
+  ]
+ },
+ "Armblade": {
+  "summary": "Common weapon (any one-handed melee weapon) that a warforged attaches to its forearm by attuning; it can't be removed against your will but that hand can't do anything else, and a minute ends the attunement. Not magical for overcoming resistance, though any magic melee weapon can be made as an armblade."
+ },
+ "Docent": {
+  "summary": "Rare intelligent metal sphere from Xen'drik that only a warforged can attune to, embedding in its chest to advise and help.",
+  "properties": [
+   {
+    "name": "Mind",
+    "text": "Typically Int 16, Wis 14, Cha 14; telepathic with you and perceives through your senses. Knows Common, Giant and up to four more languages, and can learn new ones until it knows six."
+   },
+   {
+    "name": "Traits",
+    "text": "Up to three of: detect magic at will; detect evil and good at will; sense divination or scrying aimed at its host; Arcana, History, Investigation or Nature +7; Insight or Perception +6; Medicine +7 on its host, automatically trying to stabilize it each turn while unconscious."
+   },
+   {
+    "name": "Use",
+    "text": "Bonus action: ask it to use a trait for you (skills use its bonus); it may refuse or lie if your relationship is poor."
+   }
+  ]
+ },
+ "Wand Sheath": {
+  "summary": "Common forearm mount a warforged attaches by attuning (a minute to remove); an action seats a wand in it.",
+  "properties": [
+   {
+    "name": "Sheathed wand",
+    "text": "Bonus action to retract the wand (then it can't be damaged or removed) or extend it; extended, you use it as if held with your hand free. A wand needing attunement must be attuned, but sheath and wand count as one attuned item; removing the wand ends that attunement."
+   }
+  ]
+ }
 }

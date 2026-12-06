@@ -40,6 +40,22 @@ export interface Character {
   inventory: InventoryEntry[];
   equipment: Equipment;
   attuned: string[];
+  /** Background mementos with no game rules (an insignia, a letter from a dead colleague), as the book lists them. */
+  keepsakes?: string[];
+  /** Fighting style adopted with the Fighting Style feature ("Defense", "Great Weapon Fighting"...). */
+  fightingStyle?: string;
+  /** Dragon type chosen for a Draconic Ancestry trait ("Red"). */
+  ancestry?: string;
+  /** Uses spent of limited-use features since their last refresh ("Rage": 1, "Ki": 3). */
+  featureUses?: Record<string, number>;
+  /** Sorcerer Metamagic options known ("Quickened Spell"); absent in saves from before options existed. */
+  metamagic?: string[];
+  /** Warlock Pact Boon ("Blade", "Chain", "Tome", "Talisman"). */
+  pactBoon?: string;
+  /** Warlock Eldritch Invocations known ("Agonizing Blast"). */
+  invocations?: string[];
+  /** Battle Master maneuvers known ("Trip Attack"). */
+  maneuvers?: string[];
 }
 
 export interface CreationChoices {
@@ -68,8 +84,15 @@ export function resolveRaceBonuses(data: GameData, raceName: string): { asi: Rec
   const traits: string[] = [];
   const languages = new Set<string>();
   const proficiencies = new Set<string>();
-  for (const r of chain) {
+  // A subrace either adds to its parent's increases (Hill Dwarf: +1 WIS on top of +2 CON) or restates them as a replacement
+  // (Tiefling variants, Volo's Aasimar, Shadar-kai, Variant Human). A replacement repeats one of the parent's increases with the
+  // same value, or is a "Variant" of the parent; then only the subrace's increases apply.
+  const parentAsi = chain[1]?.abilityScoreIncrease ?? {};
+  const replaces = chain.length > 1 && (/^variant\b/i.test(race.name) || Object.entries(race.abilityScoreIncrease).some(([k, v]) => k !== "choice" && parentAsi[k] === v));
+  for (const r of replaces ? [race] : chain) {
     for (const [k, v] of Object.entries(r.abilityScoreIncrease)) asi[k] = (asi[k] ?? 0) + v;
+  }
+  for (const r of chain) {
     for (const t of r.traits) traits.push(t.name);
     for (const l of r.languages) languages.add(l);
     for (const p of r.proficiencies) proficiencies.add(p);
@@ -102,7 +125,8 @@ export function createCharacter(data: GameData, c: CreationChoices): Character {
   const race = resolveRaceBonuses(data, c.raceName);
   if (c.classSkills.length !== cls.skillChoices.count) throw new Error(`${cls.name} needs exactly ${cls.skillChoices.count} class skills, got ${c.classSkills.length}`);
   const allowed = new Set(cls.skillChoices.from.map((s) => s.toLowerCase()));
-  for (const s of c.classSkills) if (!allowed.has(s.toLowerCase()) && !allowed.has("any")) throw new Error(`skill "${s}" is not a ${cls.name} choice`);
+  const any = cls.skillChoices.from.some((s) => /^any\b/i.test(s));
+  for (const s of c.classSkills) if (!allowed.has(s.toLowerCase()) && !any) throw new Error(`skill "${s}" is not a ${cls.name} choice`);
   const abilities = { ...c.abilities };
   const choicesWanted = race.asi["choice"] ?? 0;
   const picks = c.racialChoices ?? [];
@@ -220,7 +244,9 @@ export function armorClass(data: GameData, ch: Character): number {
   } else if (ch.className === "Barbarian") ac = 10 + dex + abilityMod(ch.abilities.con);
   else if (ch.className === "Monk" && shieldBonus === 0) ac = 10 + dex + abilityMod(ch.abilities.wis);
   else ac = 10 + dex;
-  return ac + shieldBonus;
+  // Fighting Style: Defense, +1 AC while wearing armor.
+  const defense = ch.fightingStyle === "Defense" && armor?.armor ? 1 : 0;
+  return ac + shieldBonus + defense;
 }
 
 /** Money helpers. Throws when funds are insufficient. */
@@ -283,10 +309,12 @@ export function shortRestHeal(ch: Character, dice: number, hitDie: number, rng: 
   return ch.hp.current - before;
 }
 
-/** Long rest: full HP, regain half (min 1) of max hit dice, all slots. */
+/** Long rest: full HP, regain half (min 1) of max hit dice, all slots and all feature uses. */
 export function longRest(ch: Character): void {
   ch.hp.current = ch.hp.max;
   ch.hp.temp = 0;
   ch.hitDiceLeft = Math.min(ch.level, ch.hitDiceLeft + Math.max(1, Math.floor(ch.level / 2)));
   ch.slotsUsed = new Array<number>(9).fill(0);
+  // Every limited-use class/race feature returns on a long rest.
+  delete ch.featureUses;
 }

@@ -355,7 +355,7 @@
     {
      "level": 1,
      "name": "Divine Magic",
-     "text": "Learn sorcerer spells and cantrips from the cleric list, plus one affinity spell by moral outlook that does not count against spells known."
+     "text": "Learn sorcerer spells and cantrips from the cleric list as well. Also choose an affinity and learn its spell, which does not count against spells known: good, cure wounds; evil, inflict wounds; law, bless; chaos, bane; neutrality, protection from evil and good."
     },
     {
      "level": 1,
@@ -378,18 +378,7 @@
      "text": "As a bonus action below half hit points, regain hit points equal to half your maximum. Recharges on a long rest."
     }
    ],
-   "grantedSpells": [
-    {
-     "level": 1,
-     "spells": [
-      "cure wounds",
-      "inflict wounds",
-      "bless",
-      "bane",
-      "protection from evil and good"
-     ]
-    }
-   ],
+   "grantedSpells": [],
    "summary": "A sorcerer with heaven in the blood. You cast from the cleric list, cheat fate with divine favor, empower others' healing, sprout alignment-marked wings, and rise from near-death whole.",
    "source": {
     "book": "xanathar-s-guide-to-everything",
@@ -1381,28 +1370,28 @@
      ]
     },
     {
-     "level": 2,
+     "level": 3,
      "spells": [
       "flaming sphere",
       "lesser restoration"
      ]
     },
     {
-     "level": 3,
+     "level": 5,
      "spells": [
       "daylight",
       "revivify"
      ]
     },
     {
-     "level": 4,
+     "level": 7,
      "spells": [
       "guardian of faith",
       "wall of fire"
      ]
     },
     {
-     "level": 5,
+     "level": 9,
      "spells": [
       "flame strike",
       "greater restoration"
@@ -1460,28 +1449,28 @@
      ]
     },
     {
-     "level": 2,
+     "level": 3,
      "spells": [
       "blur",
       "branding smite"
      ]
     },
     {
-     "level": 3,
+     "level": 5,
      "spells": [
       "blink",
       "elemental weapon"
      ]
     },
     {
-     "level": 4,
+     "level": 7,
      "spells": [
       "phantasmal killer",
       "staggering smite"
      ]
     },
     {
-     "level": 5,
+     "level": 9,
      "spells": [
       "banishing smite",
       "cone of cold"

@@ -1,0 +1,21 @@
+# Invalid Spell Targets slice lines 115-135
+[p86 s11.1] INVALID SPELL TARGETS
+[p86 s9.4] A spell specifies what a caster can target with it: any
+[p86 s9.4] type of creature, a creature of a certain type (humanoid
+[p86 s9.4] or beast, for instance), an object, an area, the caster,
+[p86 s9.4] or something else. But w hat happens if a spell tar-
+[p86 s9.4] gets something that isn't a valid target? For example,
+[p86 s7.6] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p87 s9.7] someone might cast charm person on a creature be-
+[p87 s9.7] lieved to be a humanoid, not knowing that the target is
+[p87 s9.7] in fact a vampire. If this issue comes up, handle it using
+[p87 s9.7] the following rule.
+[p87 s11.0] If you cast a spell on someone or something that can't
+[p87 s11.0] be affected by the spell, nothing happens to that target,
+[p87 s11.0] but if you used a spell s lot to cast the spell, the s lot is
+[p87 s11.0] still expended. If the spell normally has no effect on a
+[p87 s9.6] target that succeeds on a saving throw, the invalid target
+[p87 s9.6] appears to have succeeded on its saving throw, even
+[p87 s9.6] though it didn't attempt one (giving no hint that the crea-
+[p87 s9.6] ture is in fact an invalid target). Otherwise, you perceive
+[p87 s9.6] that the spell did nothing to the target.

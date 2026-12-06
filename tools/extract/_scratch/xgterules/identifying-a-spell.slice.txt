@@ -1,0 +1,24 @@
+# Identifying a Spell slice lines 92-115
+[p86 s11.3] IDENTIFYING A SPELL
+[p86 s9.8] Sometimes a character wants to identify a spell that
+[p86 s9.8] someone else is casting or that was already cast. To do
+[p86 s9.8] so, a character can use their reaction to identify a spell
+[p86 s9.8] as it's being cast, or they can use an action on their turn
+[p86 s9.8] to identify a spell by its effect after it is cast.
+[p86 s10.2] If the character perceived the casting, the spell's ef-
+[p86 s10.2] fect, or both, the character can make an Intelligence (Ar-
+[p86 s10.2] cana) check with the reaction or action. The DC equals
+[p86 s9.5] 15 + the spel l's level. If the spell is cast as a class spell
+[p86 s9.5] and the character is a member of that class, the check
+[p86 s9.5] is made with advantage. For example, if the spellcaster
+[p86 s9.5] casts a spell as a cleric, another cleric has advantage on
+[p86 s9.5] the check to identify the spell. Some spells aren't asso-
+[p86 s9.5] ciated with any class when they're cast, such as when a
+[p86 s9.5] monster uses its Innate Spellcasting trait.
+[p86 s9.9] This Intelligence (Arcana) check represents the fact
+[p86 s9.9] that identifying a spell requires a quick mind and famil-
+[p86 s9.9] iarity with.the theory and practice of casting. This is
+[p86 s9.9] true even for a character whose spellcasting ability is
+[p86 s9.9] Wisdom or Charisma. Being able to cast spells doesn't
+[p86 s9.9] by itself make you adept at deducing exactly what others
+[p86 s9.9] are doing when they cast their spells.

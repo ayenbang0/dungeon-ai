@@ -1,0 +1,109 @@
+# Bear Trap (xanathar-s-guide-to-everything pp115-115) tables=[]
+[p115 s7.9] MAKING TRAPS MEANIN G FUL
+[p115 s7.9] If you want to improve the chance that the characters will
+[p115 s7.9] come up against the traps you've set for them in an en-
+[p115 s7.9] counter or an adventure, it can be tempting to use a large
+[p115 s7.9] number of traps. Doing so ensures that the characters will
+[p115 s7.9] have to deal with at least one or two of them, but it's better
+[p115 s7.9] to fight that urge.
+[p115 s8.7] If your encounters or adventures are sown with too
+[p115 s8.7] many traps, and if the characters are victimized over and
+[p115 s8.7] over again as a result, they are likely to take steps to pre-
+[p115 s8.7] vent further bad things from happening. Because of their
+[p115 s8.7] recent experience, the characters can become overly cau-
+[p115 s8.7] tious, and you run the risk of the action grinding to a halt
+[p115 s8.7] as the players search every square inch of the dungeon for
+[p115 s8.7] trip wires and pressure plates.
+[p115 s8.7] Traps are most effective when their presence comes as a
+[p115 s8.7] surprise, not when they appear so often that the characters
+[p115 s8.7] spend all their effort watching out for the next one.
+[p115 s11.3] EXAMPLE SIMPLE TRAPS
+[p115 s10.1] The following simple traps can be used to populate your
+[p115 s10.1] adventures or as models for your own creations.
+[p115 s9.1] BEAR TRAP
+[p115 s9.1] Simple trap (level 1-4, dangerous threat)
+[p115 s9.6] A bear trap resembles a set of iron jaws that springs
+[p115 s9.6] shut when stepped on, clamping down on a creature's
+[p115 s9.6] leg. The trap is spiked in the ground, leaving the victim
+[p115 s9.6] immobilized.
+[p115 s10.1] Trigger. A creature that steps on the bear trap
+[p115 s10.1] triggers it.
+[p115 s10.4] Effect. The trap makes an attack against the trigger-
+[p115 s10.4] ing creature. The attack has a +8 attack bonus and deals
+[p115 s10.4] 5 (ldlO) piercing damage on a hit. This attack can't gain
+[p115 s10.4] advantage or disadvantage. A creature hit by the trap
+[p115 s10.4] has its speed reduced to 0. It can't move until it breaks
+[p115 s10.4] free of the trap, which requires a s uccessful DC 15
+[p115 s10.4] Strength check by the creature or another creature adja-
+[p115 s10.4] cent to the trap.
+[p115 s10.3] Countermeasures. A successful DC 10 Wisdom
+[p115 s10.3] (Perception) check reveals the trap. A s uccessful DC 10
+[p115 s10.3] Dexterity check using thieves' tools disables it.
+[p115 s8.9] CROSSBOW TRAP
+[p115 s8.9] Simple trap (Jevel l -4, dangerous threat)
+[p115 s10.0] The crossbow trap is a favorite of kobolds and other
+[p115 s10.0] creatures that rely on traps to defend their lairs. It
+[p115 s10.0] consists of a trip wire strung across a hallway and con-
+[p115 s9.6] nected to a pair of hidden heavy crossbows. The cross-
+[p115 s9.6] bows are aimed to fire down the hallway at anyone who
+[p115 s9.6] disturbs the trip wire.
+[p115 s10.1] Trigger. A creature that walks through the trip wire
+[p115 s10.1] triggers the trap.
+[p115 s10.1] Effect. The trap makes two attacks against the trig-
+[p115 s10.1] gering creature. Each attack has a +8 attack bonus and
+[p115 s10.1] deals 5 (ldlO) piercing damage on a hit. This attack
+[p115 s10.1] can't gain advantage or disadvantage.
+[p115 s10.3] Countermeasures. A s uccessful DC 15 Wisdom
+[p115 s10.3] (Perception) check reveals the trip wire. A successful
+[p115 s10.3] DC 15 Dexterity check using thieves' tools disables the
+[p115 s10.3] trip wire, and a check with a total of 5 or lower trig-
+[p115 s10.3] gers the trap.
+[p115 s7.6] CHAPTER 2 I DUNGEON MASTER' S TOOLS
+[p115 s9.0] FALLING PORTCULLIS
+[p115 s9.0] Simple trap (Jevel 1-4, moderate threat)
+[p115 s9.0] Some folk who build dungeons, such as mad wizards
+[p115 s9.6] in search of new victims, have no intention of allowing
+[p115 s9.6] their visitors to make an easy escape. A falling portcullis
+[p115 s9.6] trap can be especially devious ii it causes a portcullis
+[p115 s9.6] to drop some distance away from the pressure plate
+[p115 s9.6] that activates the trap. Although the trap is deep in the
+[p115 s9.6] dungeon, the portcullis closes off the dungeon entrance,
+[p115 s9.6] which is hundreds of feet away, meaning that adventur-
+[p115 s9.6] ers don't know they are trapped until they decide to head
+[p115 s9.6] for the exit.
+[p115 s10.1] Trigger. A creature that steps on the pressure plate
+[p115 s10.1] triggers the trap.
+[p115 s10.1] Effect. An iron portcullis drops from the ceiling,
+[p115 s10.1] blocking an exit or a passageway.
+[p115 s10.3] Countermeasures. A successful DC 20 Wisdom (Per-
+[p115 s10.3] ception) check reveals the pressure plate. A successful
+[p115 s10.3] DC 20 Dexterity check using thieves' tools disables it,
+[p115 s10.3] and a check with a total of 5 or lower triggers the trap.
+[p115 s9.0] FIERY BLAST
+[p115 s9.0] Simple trap (level 5-10, dangerous threat)
+[p115 s9.0] The temple of Pyremius, a god of fire, is threatened by
+[p115 s9.0] thieves who seek to steal the fire opals displayed there
+[p115 s9.0] by the priests in tribute to their god. A mosaic on the
+[p115 s9.0] floor of the entryway to the inner sanctum delivers a
+[p115 s9.0] fiery rebuke to intruders.
+[p115 s10.1] Trigger. Anyone who steps on the mosaic causes fire
+[p115 s10.1] to erupt from it. Those who openly wear holy symbols of
+[p115 s10.1] Pyremius don't trigger this trap.
+[p115 s10.3] Effect. A 15-foot cube of fire erupts, covering the pres-
+[p115 s10.3] sure plate and the area around it. Each creature in the
+[p115 s10.3] area must make a DC 15 Dexterity saving throw, taking
+[p115 s10.3] 24 (7d6) fire damage on a failed save, or ha lf as much
+[p115 s10.3] damage on a s uccessful one.
+[p115 s10.3] Countermeasures. A successful DC 15 Wisdom
+[p115 s10.3] (Perception) check reveals the presence of ash and faint
+[p115 s10.3] burn marks in the area affected by this trap. A success-
+[p115 s10.3] ful DC 15 Intelligence (Religion) check enables a crea-
+[p115 s10.3] ture to destroy the trap by defacing a key rune on the
+[p115 s10.3] perimeter of the mosaic that is within reach; failing this
+[p115 s10.3] check causes the trap to activate. A successful dispel
+[p115 s10.3] magic (DC 15) cast on the runes destroys the trap.
+[p115 s9.3] NET TRAP
+[p115 s9.3] Simple trap (level l-4, dangerous threat)
+[p115 s9.6] Goblins, with their propensity to enslave their enemies,
+[p115 s9.6] prefer traps that leave intruders intact so the victims can
+[p115 s9.6] be put to work in the mines or elsewhere.

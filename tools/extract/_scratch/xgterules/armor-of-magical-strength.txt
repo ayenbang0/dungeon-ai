@@ -1,0 +1,80 @@
+# Armor of Magical Strength (tasha-s-cauldron-of-everything pp21-21) tables=[]
+[p21 s9.4] EXTRA ATTACK
+[p21 s9.4] 5th-level Battle Smith feature
+[p21 s9.4] You can attack twice, rather than once, whenever
+[p21 s9.4] you take the Attack action on your turn.
+[p21 s9.4] ARCANE JOLT
+[p21 s9.4] 9th-level Battle Smith feature
+[p21 s9.4] You've learned new ways to channel arcane energy
+[p21 s9.4] to harm or heal. When either you hit a target with
+[p21 s9.4] a magic weapon attack or your steel defender hits a
+[p21 s9.4] target, you can channel magical energy through the
+[p21 s9.4] strike to create one of the following effects:
+[p21 s2.8] • The target takes an extra 2d6 force damage.
+[p21 s2.8] • Choose one creature or object you can see within
+[p21 s2.8] 30 feet of the target. Healing energy flows into the
+[p21 s2.8] chosen recipient, restoring 2d6 hit points to it.
+[p21 s9.4] You can use this energy a number of times equal
+[p21 s9.4] to your Intelligence modifier (minimum of once), but
+[p21 s9.4] you can do so no more than once on a turn. You re
+[p21 s9.4] gain all expended uses when you finish a long rest.
+[p21 s9.4] IMPROVED DEFENDER
+[p21 s9.4] 15th-level Battle Smith feature
+[p21 s9.4] Your Arcane jolt and steel defender have become
+[p21 s9.4] more powerful:
+[p21 s2.8] • The extra damage and the healing of your Arcane
+[p21 s2.8] Jolt both increase to 4d6.
+[p21 s2.8] • Your steel defender gains a +2 bonus to
+[p21 s2.8] Armor Class.
+[p21 s2.8] • Whenever your steel defender uses its Deflect At
+[p21 s2.8] tack, the attacker takes force damage equal to 1d4
+[p21 s2.8] + your Intelligence modifier.
+[p21 s7.2] 20
+[p21 s7.2] C HAPTER 1 I CHARACTER OPTIONS
+[p21 s12.9] ARTIFICER INFUSIONS
+[p21 s9.4] Artificer infusions are extraordinary processes that
+[p21 s9.4] rapidly turn a nonmagical object into a magic item.
+[p21 s9.4] The description of each of the following infusions
+[p21 s9.4] details the type of object that can receive it, along
+[p21 s9.4] with whether the resulting magic item requires
+[p21 s9.4] attunement.
+[p21 s9.4] Some infusions specify a minimum artificer level.
+[p21 s9.4] You can't learn such an infusion until you are at
+[p21 s9.4] least that level.
+[p21 s9.4] Unless an infusion's description says otherwise,
+[p21 s9.4] you can't learn an infusion more than once.
+[p21 s9.4] ARCANE PROPULSION ARMOR
+[p21 s9.4] Prerequisite: 14th-level artificer
+[p21 s9.4] Item: A suit of armor (requires attunement)
+[p21 s9.4] The wearer of this armor gains these benefits:
+[p21 s2.8] • The wearer's walking speed increases by 5 feet.
+[p21 s2.8] • The armor includes gauntlets, each of which is
+[p21 s2.8] a magic melee weapon that can be wielded only
+[p21 s2.8] when the hand is holding nothing. The wearer is
+[p21 s2.8] proficient with the gauntlets, and each one deals
+[p21 s9.4] 1d8 force damage on a hit and has the thrown
+[p21 s9.4] property, with a normal range of 20 feet and a
+[p21 s9.4] long range of 60 feet. When thrown, the gauntlet
+[p21 s9.4] detaches and flies at the attack's target, then im
+[p21 s9.4] mediately returns to the wearer and reattaches.
+[p21 s2.8] • The armor can't be removed against the
+[p21 s2.8] wearer's will.
+[p21 s2.8] • If the wearer is missing any limbs, the armor
+[p21 s2.8] replaces those limbs-hands, arms, feet, legs, or
+[p21 s2.8] similar appendages. The replacements function
+[p21 s2.8] identically to the body parts they replace.
+[p21 s9.4] ARMOR OF MAGICAL STRENGTH
+[p21 s9.4] Item: A suit of armor (requires attunement)
+[p21 s9.4] This armor has 6 charges. The wearer can expend
+[p21 s9.4] the armor's charges in the following ways:
+[p21 s2.8] • When the wearer makes a Strength check or a
+[p21 s2.8] Strength saving throw, it can expend 1 charge
+[p21 s2.8] to add a bonus to the roll equal to its Intelli
+[p21 s2.8] gence modifier.
+[p21 s9.4] If the creature would be knocked prone, it can
+[p21 s9.4] use its reaction to expend 1 charge to avoid being
+[p21 s9.4] knocked prone.
+[p21 s9.4] The armor regains 1d6 expended charges
+[p21 s9.4] daily at dawn.
+[p21 s5.5] GNOME BATTLE S M I T H
+[p21 s5.5] W I T H S T E E L DEFENDER

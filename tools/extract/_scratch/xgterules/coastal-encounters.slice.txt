@@ -1,0 +1,449 @@
+# Coastal Encounters slice lines -1-448
+[p94 s30.8] -
+[p94 s8.8] dlOO
+[p94 s8.8] Encounter
+[p94 s8.8] 54-55
+[p94 s8.8] 56-57
+[p94 s8.8] 58-60
+[p94 s8.2] 61-65
+[p94 s9.1] 66-68
+[p94 s9.1] 69-72
+[p94 s8.8] 73-75
+[p94 s8.8] 76-80
+[p94 s8.8] 81-82
+[p94 s8.8] 83-84
+[p94 s8.8] 85-86
+[p94 s8.8] 87-88
+[p94 s8.8] 89-90
+[p94 s8.8] 91-92
+[p94 s8.8] 93-94
+[p94 s8.8] 95-96
+[p94 s8.8] 97-98
+[p94 s8.8] 99
+[p94 s8.8] 00
+[p94 s8.8] 2d4 griffons
+[p94 s8.8] 1d4 veterans
+[p94 s8.8] 1 bandit captain with 1 druid, 1d3 berserkers, and
+[p94 s8.8] 2d10 + 5 bandits
+[p94 s8.8] 1d4 hours of extreme cold (see chapter 5 of the
+[p94 s8.8] Dungeon Master's Guide)
+[p94 s8.8] 1 young remorhaz
+[p94 s8.8] 1 ore Eye ofGruumsh with 1d6 orogs and 2d8 + 6
+[p94 s8.8] ores
+[p94 s8.8] 1 revenant
+[p94 s8.8] A howl that echoes over the land fo r 1d3 minutes
+[p94 s8.9] 1d3 mammoths
+[p94 s8.9] 1 young white dragon
+[p94 s8.9] 2d4 winter wolves
+[p94 s8.9] 1d6 + 2 yetis
+[p94 s8.9] 1d2 frost giants
+[p94 s8.9] 1d3 werebears
+[p94 s8.9] 1d4 trolls
+[p94 s8.9] 1 abominable yeti
+[p94 s8.9] 1 remorhaz
+[p94 s8.9] 1 roe
+[p94 s8.9] 2d4 young remorhazes
+[p94 s8.3] ARCTIC ENCOUNTERS {LEVELS 11-16)
+[p94 s8.8] dlOO
+[p94 s8.8] Encounter
+[p94 s8.4] 01
+[p94 s8.4] 1 abominable yeti
+[p94 s8.4] 02-04
+[p94 s8.4] 1d6 revenants
+[p94 s8.4] 05-10
+[p94 s8.4] 1d4 + 1 werebears
+[p94 s8.0] 11-20
+[p94 s8.0] 1d3 young white dragons
+[p94 s8.0] 21-25
+[p94 s8.0] A blizzard that reduces visibility to 5 feet fo r 1d6
+[p94 s8.0] hours
+[p94 s8.0] 26-35
+[p94 s8.0] 1 roe
+[p94 s8.0] 36-40
+[p94 s8.0] A herd of 3d20 + 60 caribou (deer) moving through
+[p94 s8.0] the snow
+[p94 s8.0] 41-50
+[p94 s8.0] 1d4 mammoths
+[p94 s8.3] 51-60
+[p94 s8.3] 1d8 + 1 trolls
+[p94 s8.2] 61-65
+[p94 s8.2] A mile-wide frozen lake in which the preserved
+[p94 s8.2] corpses of strange creatures can be seen
+[p94 s8.2] 66-75
+[p94 s8.2] 2d4 young remorhazes
+[p94 s8.2] 76-80
+[p94 s8.2] A crumbling ice castle littered with the frozen bod-
+[p94 s8.2] ies of blue-skinned humanoids
+[p94 s8.3] 81-90
+[p94 s8.3] 1 adult white dragon
+[p94 s8.2] 91-96
+[p94 s8.2] 1d8 + 1 frost giants
+[p94 s8.2] 97-99
+[p94 s8.2] 1d4 remorhazes
+[p94 s8.2] 00
+[p94 s8.2] 1 ancient white dragon
+[p94 s25.8] 0
+[p94 s25.8] Crc,i.'1 tki ...... ~1 k"'W"' c,l( tk• ti .... <.
+[p94 s10.1] t{o'-" "'-•v•r k"'ow wkc,l's ~'-"s t c,ro"""'J.
+[p94 s10.1] tk• cor,,...tr or btki"'J. tkc,t ).oor or
+[p94 s10.6] ).ow"' '"' tkc,t tit wk•r• \ tkrtw
+[p94 s10.6] c,l( tkol< ).wc,rvtl. 'Dw;rv•l ""'i~kl b•
+[p94 s9.8] ).ow"' l k•r• slit(. ~''1 rt kc,rJ.;-
+[p94 s8.8] ~''1 bo'-""'Ct. So""'tli""'tl.
+[p94 s8.3] ARCTIC ENCOUNTERS {LEVELS l]-20)
+[p94 s8.8] dlOO
+[p94 s8.4] 01-02
+[p94 s8.4] 03-04
+[p94 s8.4] 05-06
+[p94 s8.4] 07-08
+[p94 s8.4] 09-10
+[p94 s7.8] 11-20
+[p94 s7.8] 21-25
+[p94 s8.9] 26-35
+[p94 s8.9] 36-40
+[p94 s8.8] 41-50
+[p94 s8.8] 51-60
+[p94 s8.8] 61-65
+[p94 s8.8] 66-75
+[p94 s8.8] 76-80
+[p94 s8.8] 81-90
+[p94 s8.8] Encounter
+[p94 s8.8] 2d10 revenants
+[p94 s8.8] 2d8 trolls
+[p94 s8.8] 2d10 werebears
+[p94 s8.8] 1 frost giant
+[p94 s8.8] 2d4 young remorhazes
+[p94 s8.8] 1d4 frost giants
+[p94 s8.8] A circular patch of black ice on the ground. The air
+[p94 s8.8] temperature around the patch is warmer than in
+[p94 s8.8] the surrounding area, and characters who inspect
+[p94 s8.8] the ice find bits of machinery frozen within.
+[p94 s8.8] 1 ancient white dragon
+[p94 s8.8] An adventurer frozen 6 feet under the ice; 50%
+[p94 s8.8] chance the corpse has a rare magic item of the
+[p94 s8.8] DM's choice
+[p94 s8.8] 1d3 abominable yetis
+[p94 s8.8] 1d4 remorhazes
+[p94 s8.8] A 500-foot-high wall of ice that is 300 feet thick and
+[p94 s8.8] spread across 1d4 miles
+[p94 s8.8] 1d4 roes
+[p94 s8.8] The likeness of a stern woman with long, flowing
+[p94 s8.8] hair, carved into the side of a mountain
+[p94 s8.8] 1dl0 frost giants with 2d4 polar bears
+[p94 s8.8] 91-96
+[p94 s8.8] 1d3 adult white dragons
+[p94 s8.8] 97-99
+[p94 s8.8] 2d4 abominable yetis
+[p94 s8.8] 00
+[p94 s8.8] 1 ancient white dragon with 1d3 young white
+[p94 s8.8] dragons
+[p94 s8.2] COASTAL ENCOUNTERS {LEVELS 1-4)
+[p94 s8.8] dlOO
+[p94 s8.4] 01
+[p94 s8.4] 02-05
+[p94 s8.4] 06-10
+[p94 s7.7] 11
+[p94 s7.7] 12-13
+[p94 s8.6] 14-15
+[p94 s8.6] 16-18
+[p94 s8.6] 19-20
+[p94 s8.2] 21-25
+[p94 s8.8] Encounter
+[p94 s8.8] 1 pseudodragon
+[p94 s8.8] 2d8 crabs
+[p94 s8.8] 2d6 fishers (commoners)
+[p94 s8.8] 1d3 poisonous snakes
+[p94 s8.8] 1d6 guards protecting a stranded noble
+[p94 s8.8] 2d4 scouts
+[p94 s8.8] 2d10 merfolk
+[p94 s8.8] 1d6 + 2 sahuagin
+[p94 s8.8] 1 cl4 ghouls feeding on corpses aboard the wreck-
+[p94 s8.8] age of a merchant ship. A search uncovers 2d6
+[p94 s8.8] bolts of ruined silk, a SO-foot length of rope, and a
+[p94 s8.8] barrel of salted herring.
+[p94 s8.8] 26-27
+[p94 s8.8] 1d4 winged kobolds with 1d6 + 1 kobolds
+[p94 s8.8] 28-29
+[p94 s8.8] 2d6 tribal warriors
+[p94 s8.8] 30-31
+[p94 s8.8] 3d4 kobolds
+[p94 s8.8] 32-33
+[p94 s8.8] 2d4 + 5 blood hawks
+[p94 s8.8] 34-35
+[p94 s8.8] 1d8 + 1 pteranodons
+[p94 s8.8] 36-40
+[p94 s8.8] A few dozen baby turtles struggling to make their
+[p94 s8.8] way to the sea
+[p94 s8.2] 41-42
+[p94 s8.2] 1d6 + 2 giant lizards
+[p94 s7.5] CHAPTER 2 I DUNGEON MASTER 'S TOOLS
+[p95 s8.8] dlOO
+[p95 s8.8] 43-44
+[p95 s8.8] 45-46
+[p95 s8.8] 47-48
+[p95 s8.8] 49-53
+[p95 s8.8] 54-55
+[p95 s8.8] 56-60
+[p95 s8.8] 61-65
+[p95 s8.8] 66-70
+[p95 s8.8] 71-75
+[p95 s8.8] 76-80
+[p95 s8.3] 81
+[p95 s8.3] 82
+[p95 s8.3] 83
+[p95 s8.3] 84
+[p95 s8.3] 85
+[p95 s8.3] 86
+[p95 s8.3] 87
+[p95 s8.3] 88
+[p95 s8.3] 89
+[p95 s8.3] 90
+[p95 s8.3] 91-92
+[p95 s8.3] 93-94
+[p95 s9.1] 95-96
+[p95 s9.1] 97-98
+[p95 s8.8] 99
+[p95 s8.8] 00
+[p95 s8.8] Encounter
+[p95 s8.8] 1d6 + 4 giant crabs
+[p95 s8.8] 2d4 stirges
+[p95 s8.8] 2d6 + 3 bandits
+[p95 s8.8] 2d4 sahuagin
+[p95 s8.8] 1d6 + 2 scouts
+[p95 s8.8] l sea hag
+[p95 s8.6] A momentary formation in the waves that looks
+[p95 s7.9] like an enormous humanoid face
+[p95 s7.9] l druid
+[p95 s7.9] 1d4 harpies
+[p95 s7.9] A lone hermit (acolyte) sitting on the beach, con-
+[p95 s7.9] templating the meaning of the multiverse
+[p95 s9.2] 1d4 berserkers
+[p95 s9.2] 1d6 giant eagles
+[p95 s9.2] 2d4 giant toads
+[p95 s9.2] 1d4 ogres or 1d4 merrow
+[p95 s9.2] 3d6 sahuagin
+[p95 s9.2] 1d4 veterans
+[p95 s9.2] 1d2 plesiosauruses
+[p95 s9.2] l bandit captain with 2d6 bandits
+[p95 s9.2] 1d3 manticores
+[p95 s9.2] l banshee
+[p95 s9.2] 1d4 + 3 griffons
+[p95 s9.2] l sahuagin priestess with 1d3 merrow and 2d6
+[p95 s9.2] sahuagin
+[p95 s9.2] l sahuagin baron
+[p95 s9.2] l water elemental
+[p95 s9.2] l cyclops
+[p95 s9.2] l young bronze dragon
+[p95 s8.2] COASTAL ENCOUNTERS (LEVELS 5-10)
+[p95 s8.8] dlOO
+[p95 s8.8] Encounter
+[p95 s8.6] 01
+[p95 s8.6] 2d8 giant wolf spiders
+[p95 s8.6] 02-03
+[p95 s8.6] 3d6 pteranodons
+[p95 s8.6] 04-05
+[p95 s8.6] 2d4 scouts
+[p95 s8.6] 06-07
+[p95 s8.6] 1d6 + 2 sahuagin
+[p95 s8.6] 08
+[p95 s8.6] l sea hag
+[p95 s8.6] 09-10
+[p95 s8.6] 1d4 + l giant toads
+[p95 s8.0] 11-15
+[p95 s8.0] 3d6 sahuagin
+[p95 s8.0] 16-20
+[p95 s8.0] 2d6 giant eagles
+[p95 s8.2] 21-25
+[p95 s8.2] A pseudodragon chasing gulls through the air
+[p95 s8.2] 26-29
+[p95 s8.2] 1d2 druids
+[p95 s8.2] 30-32
+[p95 s8.2] 2d4 + 1 giant toads
+[p95 s8.2] 33-35
+[p95 s8.2] l commoner singing a dirge {day only) or
+[p95 s8.2] l banshee {night only)
+[p95 s8.8] dlOO
+[p95 s8.8] 36-40
+[p95 s8.2] 41-43
+[p95 s8.2] 44-46
+[p95 s8.2] 47-50
+[p95 s8.2] 51-53
+[p95 s8.2] 54-56
+[p95 s8.2] 57-60
+[p95 s8.2] 61-65
+[p95 s8.2] 66-70
+[p95 s8.2] 71-75
+[p95 s9.1] 76-80
+[p95 s9.1] 81-82
+[p95 s9.1] 83-84
+[p95 s9.1] 85-86
+[p95 s9.1] 87-88
+[p95 s9.1] 89-90
+[p95 s8.2] 91-93
+[p95 s8.2] 94-95
+[p95 s8.2] 96
+[p95 s8.8] 97
+[p95 s8.8] 98
+[p95 s8.8] 99
+[p95 s8.8] 00
+[p95 s8.8] Encounter
+[p95 s8.8] A stoppered bottle containing an illegible note and
+[p95 s8.8] half buried in the sand
+[p95 s8.8] 3 sea hags
+[p95 s8.8] 1d8 + l harpies
+[p95 s8.8] 1d4 plesiosauruses
+[p95 s8.8] 1d4 manticores
+[p95 s8.8] 2d4 ogres
+[p95 s8.8] ldlO griffons
+[p95 s8.6] A battle at sea between two galleons
+[p95 s8.6] 1d4 + 3 merrow
+[p95 s8.6] A pirate crew consisting of l bandit captain, l
+[p95 s8.6] druid, 2 berserkers, and 2dl2 bandits, all searching
+[p95 s8.6] for buried treasure
+[p95 s8.6] A severed humanoid hand tangled in a net
+[p95 s8.8] l water elemental
+[p95 s8.8] l cyclops
+[p95 s8.8] 1d4 banshees {night only)
+[p95 s8.8] 2d4 veterans
+[p95 s8.8] l young bronze dragon
+[p95 s8.8] 1d3 cyclopes
+[p95 s8.8] l young blue dragon
+[p95 s8.8] l sahuagin baron with 1d3 sahuagin priestesses
+[p95 s8.8] and 2d8 sahuagin
+[p95 s8.8] l djinni
+[p95 s8.1] l roe
+[p95 s8.1] l marid
+[p95 s8.1] l storm giant
+[p95 s8.2] COASTAL ENCOUNTERS (LEVELS 11-16)
+[p95 s8.7] dlOO
+[p95 s8.7] Encounter
+[p95 s8.4] 01
+[p95 s8.4] 1d4 banshees (night only)
+[p95 s8.4] 02-04
+[p95 s8.4] l cyclops
+[p95 s8.4] 05-08
+[p95 s8.4] 1d6 + 2 manticores
+[p95 s8.4] 09-10
+[p95 s8.4] 1d8 + 2 veterans
+[p95 s8.4] 11-20
+[p95 s8.4] l young blue dragon
+[p95 s8.4] 21-25
+[p95 s8.4] A nest of 1d6 dragon turtle eggs
+[p95 s8.4] 26-35
+[p95 s8.4] 1d4 sahuagin barons
+[p95 s8.4] 36-40
+[p95 s8.4] A trident partially buried in the sand
+[p95 s8.2] 41-50
+[p95 s8.2] l young bronze dragon
+[p95 s8.0] 51-55
+[p95 s8.0] l marid
+[p95 s8.0] 56-60
+[p95 s8.0] 1d6 water elementals
+[p95 s8.0] 61-65
+[p95 s8.0] 2d6 ghasts crawling over 1d6 wrecked ships and
+[p95 s8.0] feeding on the dead
+[p95 s8.0] 66-70
+[p95 s8.0] 1 djinni
+[p95 s8.2] 71-75
+[p95 s8.2] 1d3 young bronze dragons
+[p95 s8.2] 76-80
+[p95 s8.2] A beached whale, dead and bloated. If it takes any
+[p95 s8.2] damage, it explodes, and each creature within
+[p95 s8.3] 81-82
+[p95 s8.3] 83-84
+[p95 s8.3] 85-86
+[p95 s8.8] 30 feet of it must make a DC 15 Dexterity saving
+[p95 s8.8] throw, taking 5d6 bludgeoning damage on a failed
+[p95 s8.8] save, or half as much damage on a successful one.
+[p95 s8.8] 2d4 cyclopes
+[p95 s8.8] l storm giant
+[p95 s8.8] 1d3 young blue dragons
+[p96 s8.8] dlOO
+[p96 s8.8] Encounter
+[p96 s8.8] 87-88
+[p96 s8.8] 1 adult bronze dragon
+[p96 s8.8] 89-90
+[p96 s8.8] 1 adult blue dragon
+[p96 s8.2] 91-93
+[p96 s8.2] 1d3 roes
+[p96 s8.2] 94-97
+[p96 s8.2] 1 dragon turtle
+[p96 s8.2] 98-99
+[p96 s8.2] 1 ancient bronze dragon
+[p96 s8.2] 00
+[p96 s8.2] 1 ancient blue dragon
+[p96 s7.5] C O ASTAL ENCOUNTERS (LEVELS l]-20)
+[p96 s8.8] dl OO
+[p96 s8.8] Encounter
+[p96 s8.8] 01-10
+[p96 s8.8] 1 roe
+[p96 s7.8] 11-20
+[p96 s8.0] 21-25
+[p96 s9.1] 26-40
+[p96 s8.2] 41-50
+[p96 s8.2] 51-60
+[p96 s8.2] 61-70
+[p96 s8.2] 71-75
+[p96 s8.6] 76-80
+[p96 s8.8] 81-90
+[p96 s8.8] 91-96
+[p96 s8.8] 97-99
+[p96 s8.8] 00
+[p96 s8.8] 1 storm giant
+[p96 s8.8] An adult bronze dragon fighting an adult blue
+[p96 s8.8] dragon to the death
+[p96 s8.8] 2d6 cyclopes
+[p96 s8.8] 1 adult bronze dragon or 1 adult blue dragon
+[p96 s8.8] 1d3 djinn or 1d3 marids
+[p96 s8.8] 1 dragon turtle
+[p96 s8.8] 1d3 roes
+[p96 s8.8] 1d6 + 2 waterspouts that dance on the water before
+[p96 s8.8] stopping abruptly
+[p96 s8.8] 1d6 young blue dragons
+[p96 s8.8] 1 ancient bronze dragon
+[p96 s8.8] 1 ancient blue dragon
+[p96 s8.8] 1d3 + 1 storm giants
+[p96 s8.1] DESERT ENCOUNTERS (LEVELS 1-4)
+[p96 s8.7] dlOO
+[p96 s8.7] Encounter
+[p96 s8.2] 01
+[p96 s8.2] 3d8 scorpions
+[p96 s8.2] 02
+[p96 s8.2] 2d4 vultures
+[p96 s8.2] 03
+[p96 s8.2] 1 abandoned mule
+[p96 s8.2] 04
+[p96 s8.3] OS
+[p96 s8.3] 06
+[p96 s8.3] 07
+[p96 s8.8] 08
+[p96 s8.8] 09
+[p96 s8.8] 10
+[p96 s8.8] 11-13
+[p96 s8.6] 14-15
+[p96 s8.6] 16-17
+[p96 s8.6] 18-20
+[p96 s8.6] 21-25
+[p96 s8.6] 26-27
+[p96 s8.6] 28-29
+[p96 s8.6] 30-31
+[p96 s8.8] 2d6 commoners with 2d4 camels bound for a dis-
+[p96 s8.8] tant city
+[p96 s8.8] 1d6 flying snakes
+[p96 s8.8] 2d6 hyenas or 2d6 jackals
+[p96 s8.8] 1d6 guards escorting a noble to the edge of the
+[p96 s8.8] desert, all of them astride camels
+[p96 s8.8] 1d6 cats
+[p96 s8.8] 1 pseudodragon
+[p96 s8.8] 1d4 poisonous snakes
+[p96 s8.8] 2d4 stirges
+[p96 s8.8] 1d6 + 2 giant wolf spiders
+[p96 s8.8] 1 scout
+[p96 s8.8] 2d4 giant poisonous snakes
+[p96 s8.8] Single-file tracks marching deeper into the desert
+[p96 s8.8] 4d4 kobolds
+[p96 s8.8] 1 jackalwere
+[p96 s8.8] 3d6 tribal warriors
+[p96 s7.5] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p96 s37.7] (
+

@@ -1,0 +1,20 @@
+# Bear Trap slice lines 21-40
+[p115 s9.1] BEAR TRAP
+[p115 s9.1] Simple trap (level 1-4, dangerous threat)
+[p115 s9.6] A bear trap resembles a set of iron jaws that springs
+[p115 s9.6] shut when stepped on, clamping down on a creature's
+[p115 s9.6] leg. The trap is spiked in the ground, leaving the victim
+[p115 s9.6] immobilized.
+[p115 s10.1] Trigger. A creature that steps on the bear trap
+[p115 s10.1] triggers it.
+[p115 s10.4] Effect. The trap makes an attack against the trigger-
+[p115 s10.4] ing creature. The attack has a +8 attack bonus and deals
+[p115 s10.4] 5 (ldlO) piercing damage on a hit. This attack can't gain
+[p115 s10.4] advantage or disadvantage. A creature hit by the trap
+[p115 s10.4] has its speed reduced to 0. It can't move until it breaks
+[p115 s10.4] free of the trap, which requires a s uccessful DC 15
+[p115 s10.4] Strength check by the creature or another creature adja-
+[p115 s10.4] cent to the trap.
+[p115 s10.3] Countermeasures. A successful DC 10 Wisdom
+[p115 s10.3] (Perception) check reveals the trap. A s uccessful DC 10
+[p115 s10.3] Dexterity check using thieves' tools disables it.

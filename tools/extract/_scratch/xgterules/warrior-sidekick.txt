@@ -1,0 +1,187 @@
+# Warrior (tasha-s-cauldron-of-everything pp147-148) tables=[{'kind': 'grid', 'name': 'The Warrior', 'columns': ['Level', 'Proficiency Bonus', 'Features']}]
+[p147 s9.4] learns more spells of your choice. Each of the spells
+[p147 s9.4] in the Spells Known column must be of a level for
+[p147 s9.4] which the sidekick has spell slots, as shown on the
+[p147 s9.4] table. For instance, when the sidekick reaches 5th
+[p147 s9.4] level in this class, it can learn one new spell of 1st or
+[p147 s9.4] 2nd level.
+[p147 s9.4] Additionally, when the sidekick gains a level in
+[p147 s9.4] this class, you can choose one of the spells it knows
+[p147 s9.4] from this class and replace it with another spell
+[p147 s9.4] from its spell list. The new spell must be a cantrip
+[p147 s9.4] or of a level for which the sidekick has spell slots.
+[p147 s8.4] Spellcasting Ability. The sidekick's spellcasting
+[p147 s8.4] ability for these spells depends on the choice you
+[p147 s8.4] made on the Spellcasting table.
+[p147 s9.4] The sidekick uses its spellcasting ability whenever
+[p147 s9.4] a spell refers to that ability. In addition, it uses its
+[p147 s9.4] spellcasting ability modifier when setting the saving
+[p147 s9.4] throw DC for a spell it casts and when making an
+[p147 s9.4] attack roll with one.
+[p147 s10.6] Spell save DC = 8 + sidekick's proficiency bonus +
+[p147 s8.2] spellcasting ability modifier
+[p147 s8.2] Spell attack modifier = sidekick's proficiency bonus +
+[p147 s8.2] spellcasting ability modifier
+[p147 s8.4] Spellcasting Focus. The sidekick can use a focus
+[p147 s8.4] for its spells depending on the choice you made on
+[p147 s8.4] the Spellcasting table. A Mage can use an arcane
+[p147 s8.4] focus, a Priest can use a holy symbol, and a Prodigy
+[p147 s8.4] can use an arcane focus or a musical instrument.
+[p147 s11.3] ABILITY SCORE IMPROVEMENT
+[p147 s9.4] 4th-level Spellcaster feature
+[p147 s9.4] At 4th level and again at 8th, 12th, 16th, and 18th
+[p147 s9.4] level, the sidekick increases one ability score of your
+[p147 s9.4] choice by 2, or the sidekick increases two ability
+[p147 s9.4] scores of your choice by 1. The sidekick can't in
+[p147 s9.4] crease an ability score above 20 using this feature.
+[p147 s11.3] POTENT CANTRIPS
+[p147 s11.3] 6th-level Spellcaster feature
+[p147 s9.4] The sidekick can add its spellcasting ability modifier
+[p147 s9.4] to the damage it deals with any cantrip.
+[p147 s11.3] EMPOWERED SPELLS
+[p147 s11.3] 14th-level Spellcaster feature
+[p147 s9.4] Choose one school of magic. Whenever the sidekick
+[p147 s9.4] casts a spell of that school by expending a spell slot,
+[p147 s9.4] the sidekick can add its spellcasting ability modifier
+[p147 s9.4] to the spell's damage roll or healing roll, if any.
+[p147 s11.3] FOCUSED CASTING
+[p147 s11.3] 20th-level Spellcaster feature
+[p147 s9.4] Taking damage can't break the sidekick's concentra
+[p147 s9.4] tion on a spell.
+[p147 s7.2] 146
+[p147 s7.2] CHAPTER 4 I DUNGEON M ASTER'S TOOLS
+[p147 s9.8] WARRIOR
+[p147 s9.4] A Warrior sidekick grows in martial prowess as
+[p147 s9.4] it fights by your side. It might be a soldier, a town
+[p147 s9.4] guard, a battle-trained beast, or any other creature
+[p147 s9.4] honed for combat.
+[p147 s9.4] A sidekick gains the following class features as
+[p147 s9.4] it gains levels in this class, as summarized on the
+[p147 s9.4] Warrior table.
+[p147 s11.3] BONUS PROFICIENCIES
+[p147 s11.3] 1st-level Warrior feature
+[p147 s9.4] The sidekick gains proficiency in one saving throw
+[p147 s9.4] of your choice: Strength, Dexterity, or Constitution.
+[p147 s9.4] In addition, the sidekick gains proficiency in two
+[p147 s9.4] skills of your choice from the following list: Acro
+[p147 s9.4] batics, Animal Handling, Athletics, Intimidation,
+[p147 s9.4] Nature, Perception, and Survival.
+[p147 s9.4] The sidekick gains proficiency with all armor,
+[p147 s9.4] and if it is a humanoid or has a simple or martial
+[p147 s9.4] weapon in its stat block, it gains proficiency with
+[p147 s9.4] shields and all simple and martial weapons.
+[p147 s11.3] MARTIAL ROLE
+[p147 s11.3] 1st-level Warrior feature
+[p147 s9.4] Each warrior focuses on offense or defense in their
+[p147 s9.4] training. Choose one of the following options:
+[p147 s9.1] Attacker. The sidekick gains a +2 bonus to all
+[p147 s9.4] attack rolls.
+[p147 s9.4] Defender. The sidekick can use its reaction to im
+[p147 s9.4] pose disadvantage on the attack roll of a creature
+[p147 s9.4] within 5 feet of it whose target isn't the sidekick,
+[p147 s9.4] provided the sidekick can see the attacker.
+[p147 s11.3] SECOND WIND
+[p147 s11.3] 2nd-level Warrior feature
+[p147 s9.4] The sidekick can use a bonus action on its turn to
+[p147 s9.4] regain hit points equal to 1d10 + its level in this
+[p147 s9.4] class. Once it uses this feature, it must finish a short
+[p147 s9.4] or long rest before it can use it again.
+[p147 s9.4] The sidekick can use this feature twice between
+[p147 s9.4] rests starting at 20th level.
+[p147 s11.3] IMPROVED CRITICAL
+[p147 s11.3] 3rd-level Warrior feature
+[p147 s9.4] The sidekick's attack rolls score a critical hit on a
+[p147 s9.4] roll of 19 or 20 on the d20.
+[p147 s11.3] ABILITY SCORE IMPROVEMENT
+[p147 s9.4] 4th-level Warrior feature
+[p147 s9.4] At 4th level and again at 8th, 12th, 14th, 16th, and
+[p147 s9.4] 19th level, the sidekick increases one ability score of
+[p147 s9.4] your choice by 2, or the sidekick increases two abil
+[p147 s9.4] ity scores of your choice by 1. The sidekick can't in
+[p147 s9.4] crease an ability score above 20 using this feature.
+[p148 s11.2] EXTRA ATTACK
+[p148 s11.2] 6th-level Warrior feature
+[p148 s9.4] The sidekick can attack twice, instead of once,
+[p148 s9.4] whenever it takes the Attack action on its turn.
+[p148 s9.4] The number of attacks increases to three when
+[p148 s9.4] the sidekick reaches 15th level.
+[p148 s9.4] If the sidekick has the Multiattack action, it can
+[p148 s9.4] use Extra Attack or Multiattack on a turn, not both.
+[p148 s11.2] BATTLE READINESS
+[p148 s9.4] 7th-level Warrior feature
+[p148 s9.4] The sidekick has advantage on initiative rolls.
+[p148 s11.2] IMPROVED DEFENSE
+[p148 s11.2] 10th-level Warrior feature
+[p148 s9.4] The sidekick's Armor Class increases by 1.
+[p148 s11.2] INDOMITABLE
+[p148 s11.2] 11th-level Warrior feature
+[p148 s9.4] The sidekick can reroll a saving throw that it fails,
+[p148 s9.4] but it must use the new roll. When it uses this fea
+[p148 s9.4] ture, it can't use the feature again until it finishes a
+[p148 s9.4] long rest.
+[p148 s9.4] The sidekick can use this feature twice between
+[p148 s9.4] long rests starting at 18th level.
+[p148 s10.6] TH E WAR RIOR
+[p148 s10.6] Proficiency
+[p148 s10.6] Level
+[p148 s10.6] Bonus
+[p148 s8.1] 1st
+[p148 s8.1] +2
+[p148 s8.1] 2nd
+[p148 s8.1] +2
+[p148 s8.1] 3rd
+[p148 s8.1] +2
+[p148 s8.1] 4th
+[p148 s8.1] +2
+[p148 s8.1] 5th
+[p148 s8.1] +3
+[p148 s8.1] 6th
+[p148 s8.1] +3
+[p148 s8.1] 7th
+[p148 s8.1] +3
+[p148 s8.1] 8th
+[p148 s8.1] +3
+[p148 s8.1] 9th
+[p148 s8.1] +4
+[p148 s8.1] 10th
+[p148 s8.1] +4
+[p148 s8.1] 1 1th
+[p148 s8.1] +4
+[p148 s8.1] 1 2th
+[p148 s8.1] +4
+[p148 s8.1] 13th
+[p148 s8.1] +5
+[p148 s8.1] 14th
+[p148 s8.1] +5
+[p148 s8.1] 1 5th
+[p148 s8.1] +5
+[p148 s8.1] 1 6th
+[p148 s8.1] +5
+[p148 s8.1] 1 7th
+[p148 s8.1] +6
+[p148 s8.1] 1 8th
+[p148 s8.1] +6
+[p148 s8.1] 19th
+[p148 s8.1] +6
+[p148 s8.1] 20th
+[p148 s8.1] +6
+[p148 s5.5] WARRIORS, LEFT TO R I G H T : AN
+[p148 s5.5] f\ASIMAR, A FIRBOLG, ANO A WOLF
+[p148 s10.6] Features
+[p148 s8.1] Bonus Proficiencies, Martial Role
+[p148 s8.1] Second Wind (1 use)
+[p148 s8.1] Improved Critical
+[p148 s8.1] Ability Score Improvement
+[p148 s8.1] Extra Attack (1 extra)
+[p148 s8.1] Battle Readiness
+[p148 s8.1] Ability Score Improvement
+[p148 s8.1] Improved Defense
+[p148 s8.1] Indomitable (1 use)
+[p148 s8.1] Ability Score Improvement
+[p148 s8.1] Ability Score I mprovement
+[p148 s8.1] Extra Attack (2 extra)
+[p148 s8.1] Ability Score Improvement
+[p148 s8.1] Indomitable (2 uses)
+[p148 s8.1] Ability Score Improvement
+[p148 s8.1] Second Wind (2 uses)
+[p148 s7.2] CHAPTER 4 I DUNGEON MASTER'S TOOLS

@@ -64,3 +64,15 @@ describe("AI battles", () => {
     expect(failures).toEqual([]);
   }, 300_000);
 });
+
+describe("AI in darkness", () => {
+  // If this fails: combatants that cannot see each other both Dodge forever, so a fight in a dark room never ends.
+  it("adjacent sightless enemies still fight to a finish", () => {
+    for (let i = 0; i < 12; i++) {
+      const ctx = { data, rng: createRng(`dark${i}`) };
+      const s = startCombat(ctx, [fighter("a", 1)], [data.monsters.require("Eagle"), data.monsters.require("Eagle")], { theme: "dungeon" });
+      for (let guard = 0; guard < 200 && !s.over; guard++) { playAiTurn(ctx, s); if (s.over) break; endTurn(ctx, s); }
+      expect(s.over, `seed dark${i} stalemated`).toBeTruthy();
+    }
+  });
+});

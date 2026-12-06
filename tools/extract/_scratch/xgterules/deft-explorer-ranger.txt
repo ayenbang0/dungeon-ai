@@ -1,0 +1,67 @@
+# Deft Explorer (tasha-s-cauldron-of-everything pp57-57) tables=[]
+[p57 s17.8] RANGER
+[p57 s9.4] The ranger class receives new features and sub
+[p57 s9.4] classes .in this section.
+[p57 s12.9] OPTIONAL CLASS FEATURES
+[p57 s9.4] You gain class features in the Player's Handbook
+[p57 s9.4] when you reach certain levels in your class. This
+[p57 s9.4] section offers additional features that you can gain
+[p57 s9.4] as a ranger. Unlike the features in the Player's
+[p57 s9.4] Handbook, you don't gain the features here automat
+[p57 s9.4] ically. Consulting with your DM, you decide whether
+[p57 s9.4] to gain a feature in this section if you meet the level
+[p57 s9.4] requirement noted in the feature's description.
+[p57 s9.4] These features can be selected separately from one
+[p57 s9.4] another; you can use some, all, or none of them.
+[p57 s9.4] If you take a feature that replaces another feature,
+[p57 s9.4] you gain no benefit from the replaced one and don't
+[p57 s9.4] qualify for anything in the game that requires it.
+[p57 s9.8] DEFT EXPLORER
+[p57 s9.4] 1st-level ranger feature, which replaces the Natural
+[p57 s9.4] Explorer feature
+[p57 s9.4] You are an unsurpassed explorer and survivor, both
+[p57 s9.4] in the wilderness and in dealing with others on your
+[p57 s9.4] travels. You gain the Canny benefit below, and you
+[p57 s9.4] gain an additional benefit below when you reach 6th
+[p57 s9.4] level and 10th level in this class.
+[p57 s9.4] CANNY (lsT LEVEL)
+[p57 s9.4] Choose one of your skill proficiencies. Your profi
+[p57 s9.4] ciency bonus is doubled for any ability check you
+[p57 s9.4] make that uses the chosen skill.
+[p57 s9.4] You can also speak, read, and write two additional
+[p57 s9.4] languages of your choice.
+[p57 s9.4] ROVING (6TH LEVEL)
+[p57 s9.4] Your walking speed increases by 5, and you gain
+[p57 s9.4] a climbing speed and a swimming speed equal to
+[p57 s9.4] your walking speed.
+[p57 s9.4] TIRELESS (10TH LEVEL)
+[p57 s9.4] As an action, you can give yourself a number of
+[p57 s9.4] temporary hit points equal to 1d8 + your Wisdom
+[p57 s9.4] modifier (minimum of 1 temporary hit point). You
+[p57 s9.4] can use this action a number of times equal to your
+[p57 s9.4] proficiency bonus, and you regain all expended uses
+[p57 s9.4] when you finish a long rest.
+[p57 s9.4] In addition, whenever you finish a short rest, your
+[p57 s9.4] exhaustion level, if any, is decreased by 1.
+[p57 s9.8] FAVORED FOE
+[p57 s9.4] 1st-level ranger feature, which replaces the Favored
+[p57 s9.4] Enemy feature and works with the Foe Slayer
+[p57 s9.4] feature
+[p57 s9.4] When you hit a creature with an attack roll, you can
+[p57 s9.4] call on your mystical bond with nature to mark the
+[p57 s9.4] target as your favored enemy for 1 minute or until
+[p57 s9.4] you lose your concentration (as if you were concen
+[p57 s9.4] trating on a spell).
+[p57 s9.4] The first time on each of your turns that you hit
+[p57 s9.4] the favored enemy and deal damage to it, includ
+[p57 s9.4] ing when you mark it, you can increase that dam
+[p57 s9.4] age by 1d4.
+[p57 s9.4] You can use this feature to mark a favored enemy
+[p57 s9.4] a number of times equal to your proficiency bonus,
+[p57 s9.4] and you regain all expended uses when you finish a
+[p57 s9.4] long rest.
+[p57 s9.4] This feature's extra damage increases when you
+[p57 s9.4] reach certain levels in this class: to 1d6 at 6th level
+[p57 s9.4] and to 1d8 at 14th level.
+[p57 s5.5] A HALFLING RANGER
+[p57 s5.5] E XPLORES T H E WILDS.

@@ -1,0 +1,216 @@
+# Path of Blades tables=[]
+[p119 s11.3] COMPLEX TRAPS
+[p119 s9.4] A complex trap poses multiple dangers to adventurers.
+[p119 s9.4] After a complex trap activates, it remains dangerous
+[p119 s9.7] round after round until the characters avoid it or disable
+[p119 s9.7] it. Some complex traps become more dangerous over
+[p119 s9.7] time, as they accumulate power or gain speed.
+[p119 s9.6] Complex traps are also more difficult to disable than
+[p119 s9.6] simple ones. A single check is not enough. Instead, a se-
+[p119 s9.6] ries of checks is required to s lowly disengage the trap's
+[p119 s9.6] components. The trap's effect degrades with each suc-
+[p119 s9.6] cessful check until the characters finally deactivate it.
+[p119 s9.6] Most complex traps are designed so that they can be
+[p119 s9.6] disarmed only by someone who is exposed to the trap's
+[p119 s9.6] effect. For example, the mechanism that controls a hall-
+[p119 s9.6] way filled with scything blades is on the opposite end
+[p119 s9.6] from the entrance, or a statue that bathes an area in ne-
+[p119 s9.6] crotic energy can be disabled only by someone standing
+[p119 s9.6] in the affected area.
+[p119 s9.1] DESCRIBING A COMPLEX TRAP
+[p119 s9.1] A complex trap has all the elements of a simple trap,
+[p119 s9.1] plus special characteristics that make the trap a more
+[p119 s9.1] dynamic threat.
+[p119 s10.4] Level and Threat. A complex trap uses the same level
+[p119 s10.4] and severity designations that a simple trap does.
+[p119 s9.9] Trigger. Just like a simple trap, a complex trap has a
+[p119 s9.9] trigger. Some complex traps have multiple triggers.
+[p119 s9.9] Initiative. A complex trap takes turns as a creature
+[p119 s9.9] does, because it functions over a period of time. Thjs
+[p119 s9.9] part of a trap's description tells whether the trap is slow
+[p119 s9.9] (acts on initiative count 10), fast (acts on initiative count
+[p119 s9.9] 20), or very fast (acts on initiative count 20 and also ini-
+[p119 s9.9] tiative count 10). A trap always acts after creatures that
+[p119 s9.9] have the same initiative count.
+[p119 s10.2] Active Elements. On a trap's turn, it produces specific
+[p119 s10.2] effects that are detailed in this part of its description.
+[p119 s10.2] The trap might have multiple active elements, a table
+[p119 s10.2] you roll on to determine its effect at random, or options
+[p119 s9.4] for you to choose from.
+[p119 s10.2] Dynamic Elements. A dynamic element is a threat
+[p119 s10.2] that arises or evolves while the trap functions. Usually,
+[p119 s10.2] changes involving dramatic elements take effect at the
+[p119 s10.2] end of each of the trap's turns or in response to the char-
+[p119 s10.2] acters' actions.
+[p119 s10.2] Constant Elements. A complex trap poses a threat
+[p119 s10.2] even when it is not taking its turn. The constant ele-
+[p119 s10.2] ments describe how these parts of the trap function.
+[p119 s10.2] Most make an attack or force a saving throw against any
+[p119 s10.2] creature that ends its turn within a certain area.
+[p119 s10.2] Countermeasures. A trap can be defeated in a variety
+[p119 s10.2] of ways. A trap's description details the checks or spells
+[p119 s10.2] that can detect or dfaable it. It also specifies what hap-
+[p119 s10.2] pens, if anything, on a failed attempt to disable it.
+[p119 s9.6] Disabling a complex trap is like disarming a simple
+[p119 s9.6] trap, except that a complex trap requires more checks.
+[p119 s9.6] It typically takes three successful checks to disable
+[p119 s9.6] one of a complex trap's elements. Many of these traps
+[p119 s9.6] have multiple elements, requiring a lot of work to shut
+[p119 s9.6] down every part of the trap. Usually, a successful check
+[p119 s9.6] reduces a trap element's effectiveness even if it doesn't
+[p119 s9.6] disable the trap.
+[p119 s7.1] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p119 s9.2] RUNNING A COMPLEX TRAP
+[p119 s9.2] A complex trap functions in play much like a legendary
+[p119 s9.2] monster. When it is activated, the trap's active elements
+[p119 s9.2] act according to its initiative. On each of its initiative
+[p119 s9.2] counts, after all creatures with that same initiative count
+[p119 s9.2] have acted, the trap's features activate. Apply the effects
+[p119 s9.2] detailed in the trap's description.
+[p119 s9.5] After resolving the effects of the trap's active elements,
+[p119 s9.5] check its dynamic elements to see if anytrung changes
+[p119 s9.5] about the trap. Many complex traps have effects that
+[p119 s9.5] vary during an encounter. A magical aura might do more
+[p119 s9.5] damage the longer it is active, or a swinging blade might
+[p119 s9.5] change which area of a chamber it attacks.
+[p119 s10.0] The trap's constant elements a llow it to have effects
+[p119 s10.0] when it isn't the trap's turn. At the end of each creature's
+[p119 s10.0] turn, look at the trap's constant elements to see if any of
+[p119 s10.0] their effects are triggered.
+[p119 s9.1] EXPERIENCE FOR COMPLEX TRAPS
+[p119 s9.1] Overcoming a complex trap merits an experience point
+[p119 s9.1] award, depending on the danger it poses.judging
+[p119 s9.1] whether a party has overcome a trap requires some
+[p119 s9.1] amount of adjudication. As a rule of thumb, if the char-
+[p119 s9.1] acters disable a complex trap or are exposed to its ef-
+[p119 s9.1] fects and survive, award them experience points for the
+[p119 s9.1] effort according to the table below.
+[p119 s8.4] COMPLEX TRAP EXPERIENCE AWARDS
+[p119 s7.9] Trap Level
+[p119 s9.7] 1-4
+[p119 s9.7] 5-10
+[p119 s9.7] 11-16
+[p119 s9.7] 17-20
+[p119 s7.9] Experience Points
+[p119 s8.6] 650
+[p119 s8.6] 3,850
+[p119 s7.9] 11,100
+[p119 s7.9] 21,500
+[p119 s11.2] EXAMPLE COMPLEX TRAPS
+[p119 s9.9] The following complex traps can be used to challenge
+[p119 s9.9] characters or to inspire your own creations.
+[p119 s8.5] PATH OF BLADES
+[p119 s8.5] Complex trap (level 1-4, dangerous threat)
+[p119 s9.6] Hidden within a buried pyramid that marks the location
+[p119 s9.6] of the Lost City of Cynidicea is the tomb of King Alexan-
+[p119 s9.6] der and Queen Zenobia. The entrance to their tomb is a
+[p119 s9.6] long hallway riddled with traps, accessible only by cun-
+[p119 s9.6] ningly hidden secret doors. The hallway is 20 feet wide
+[p119 s9.6] and 160 feet long. It is mostly clear. After 80 feet, the
+[p119 s9.6] floor is broken and cracked, becoming difficult terrain
+[p119 s9.6] until the 130-foot mark.
+[p119 s9.9] Trigger. This trap activates as soon as a non-undead
+[p119 s9.9] creature enters the hallway, and it remains active while
+[p119 s9.9] any non-undead creature is within the hall.
+[p119 s9.9] Initiative. The trap acts on initiative count 20 and ini-
+[p119 s9.9] tiative count 10.
+[p119 s10.1] Active Elements. The Path of Blades includes a set of
+[p119 s10.1] whirling blades along the first 80 feet of the trap, crush-
+[p119 s10.1] ing pillars that slam down from the ceiling to the floor
+[p119 s10.1] before rising back up to the ceiling in the next 50 feet,
+[p119 s10.1] and a rune of fear in its final 30 feet.
+[p119 s9.8] Whirling Blades (Initiative 20). The blades attack
+[p119 s9.7] each creature in the first 80 feet of the hallway, with
+[p120 s9.4] a +5 bonus to the attack roU and dealing 11 (2dl0)
+[p120 s9.4] slashing damage on a hit.
+[p120 s9.4] Crushing Pillars (Initiative 10). Each creature in the
+[p120 s9.4] SO-foot-long area beyond the first 80 feet of the hall-
+[p120 s9.4] way mus t make a DC 15 Dexterity saving throw. On
+[p120 s9.4] a failed save, a creature takes 11 (2d10) bludgeoning
+[p120 s9.4] damage and is knocked prone. On a successful save,
+[p120 s9.4] the creature takes half as much damage and is n't
+[p120 s9.4] knocked prone.
+[p120 s9.4] Rune of Fear (Initiative 10). Each creature in the
+[p120 s9.4] 30-foot-long a rea beyond the Crushing Pillars mus t
+[p120 s9.4] make a DC 15 Wisdom saving throw. On a fa iled
+[p120 s9.4] saving throw, the creature becomes frightened by
+[p120 s9.4] the rune, and it must immediately use its reaction
+[p120 s9.4] to move its s peed in the direction of the pillars. The
+[p120 s9.4] frightened creature can't move closer to the far end
+[p120 s9.4] of the hallway until it uses its action to make a DC
+[p120 s9.5] 15 Wis dom saving throw, which ends the frightened
+[p120 s9.5] condition on itself on a s uccess.
+[p120 s9.9] Dynamic Elements. The blades and the rune become
+[p120 s9.9] more da ngerous the longer the trap remains active.
+[p120 s9.8] Blades Accelerate. The blades move with increasing
+[p120 s9.4] s peed, slowing only when they hit a target. Each
+[p120 s9.4] time the blades miss with an attack, their next at-
+[p120 s9.4] tack becomes harder to avoid. After each miss, the
+[p120 s9.4] blades' attack bonus increases by 2, and their dam-
+[p120 s9.4] age increases by 3 (1d6). These benefits apply until
+[p120 s9.4] the blades hit a target, after which the values return
+[p120 s9.4] to normal.
+[p120 s9.4] Rune's Defense. Tampering with the Rune of Fear in-
+[p120 s9.4] creases the trap's power. Each successful check on
+[p120 s9.4] an attempt to disable the rune increases the damage
+[p120 s9.4] of the blades a nd the crushing pillars by 5 (ldlO)
+[p120 s9.4] and increases the rune's saving throw DC by 1.
+[p120 s9.8] Constant Elements. The Whirling Blades and the
+[p120 s9.8] Rune of Fear affect each creature that ends its turn in
+[p120 s9.8] an area affected by these elements.
+[p120 s9.6] Whirling Blades. Any creature that ends its turn in
+[p120 s9.5] the blades' area is targeted by an attack: +5 attack
+[p120 s9.5] bonus; 5 (ldlO) slashing damage on a hit.
+[p120 s9.5] Rune of Fear. Any creature that ends its turn within
+[p120 s9.8] 30 feet of the far end of the corridor must ma ke a
+[p120 s9.8] saving throw agains t the Rune of Fear effect.
+[p120 s9.9] Countermeasures. Each of the trap's active elements
+[p120 s9.9] can be thwarted by particular countermeasures.
+[p120 s9.6] Whirling Blades. Characters can smash the blades,
+[p120 s9.4] damage their components, or discern how to
+[p120 s9.4] avoid them. The blades are disabled if their attack
+[p120 s9.4] bonus is reduced to -8. Ways to reduce it are de-
+[p120 s9.4] scribed below.
+[p120 s9.9] Intelligence (In vestigation), DC 15. As an action, a
+[p120 s9.4] creature that can see the blades can attempt an In-
+[p120 s9.4] telligence (Investigation) check. A successful check
+[p120 s9.4] means that the character bas learned how to antici-
+[p120 s9.4] pate the blades' movement, imposing disadvantage
+[p120 s9.4] on the blades' attacks against the creature while it
+[p120 s9.4] is n't incapacitated.
+[p120 s9.4] Attack. A creature in the area can ready an attack to
+[p120 s9.4] s trike at one of the blades as it goes by. The blade
+[p120 s9.4] gains advantage on its attack against the creature.
+[p120 s9.4] The creature then attacks. Each blade has AC 15
+[p120 s9.4] and 15 hit points. Destroying a blade reduces the
+[p120 s9.4] Whirling Blades attack bonus by 2.
+[p120 s9.4] Dexterity check using thieves' tools, DC 15. Creatures
+[p120 s10.0] can use thieves' tools in the area attacked by the
+[p120 s10.0] blades to foil their mecha nis m. A successful check
+[p120 s10.0] reduces the Whirling Blades attack bonus by 2.
+[p120 s9.6] Crushing Pillars. The pillars are not susceptible to
+[p120 s9.7] countermeasures.
+[p120 s9.7] Rune of Fear. T he rune can be disabled with three
+[p120 s9.4] successful DC 15 Intelligence (Arcana) checks.
+[p120 s9.4] Each check requires an action. A creature must be
+[p120 s9.4] at the end of the hallway to attempt the check, and
+[p120 s9.4] only one creature can work on this task at once.
+[p120 s9.4] Once a creature attempts a check for this purpose,
+[p120 s9.4] no other cha racter can do so until the end of that
+[p120 s9.4] creature's next turn. Alternatively, the rune can be
+[p120 s9.4] disabled with three successful castings of dispel
+[p120 s9.4] magic (DC 13) targeting the rune.
+[p120 s9.0] SPHERE OF CRUSHING D OOM
+[p120 s9.0] Complex.trap (level 5-10, deadly threat)
+[p120 s9.7] The court jester devised a deadly trap to foil anyone who
+[p120 s9.7] sought to steal his magic fool's cap. The jester's tomb
+[p120 s9.7] is located at the end of a 10-foot-wide, 150-foot-long
+[p120 s9.7] hallway that descends sharply from north to south. The
+[p120 s9.7] entrance to the tomb is a door on the eastern wall at the
+[p120 s9.7] bottom of the s lope, at the south end of the hall.
+[p120 s9.6] Trigger. This trap activates as soon as the door lead-
+[p120 s9.6] ing to the jester's coffin is opened. A magic portal opens
+[p120 s9.6] at the northern end of the ha! I way and disgorges a n
+[p120 s9.6] enormous steel s phere, which hurtles down the s lope.
+[p120 s9.6] When it reaches the bottom of the slope, a second portal
+[p120 s7.0] CHAPTER 2 J DUNGEON MASTER'S TOOLS

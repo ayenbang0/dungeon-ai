@@ -1,0 +1,107 @@
+# Ancient Being Quests (tasha-s-cauldron-of-everything pp89-89) tables=[{'kind': 'roll', 'name': 'Ancient Being Quests', 'die': 6}]
+[p89 s10.6] d6 Contact
+[p89 s8.1] 3
+[p89 s8.1] Magical Message Drop. Magically recorded mes
+[p89 s8.1] sages from your contact or your patron appear in
+[p89 s8.1] odd places. You know to check a predetermined
+[p89 s8.1] location, such as a crack in an ancient monolith or a
+[p89 s8.1] specific grave, for instructions.
+[p89 s8.1] 4
+[p89 s8.1] Visions. Your patron doesn't use intermediaries, in
+[p89 s8.1] stead speaking to you in dreams, omens, or visions.
+[p89 s8.1] The being appears in your mind as you sleep, taking
+[p89 s8.1] control of your dreams to deliver instructions that
+[p89 s8.1] become difficult to ignore.
+[p89 s8.1] 5
+[p89 s8.1] Ephemeral Echo. Your contact never physically re
+[p89 s8.1] veals itself to you. Perhaps it is the ghost of a dead
+[p89 s8.1] person, an entity that appears outside the flow of
+[p89 s8.1] time, or a projected illusion of a being that never
+[p89 s8.1] leaves your patron's hidden sanctum.
+[p89 s8.1] 6
+[p89 s8.1] The Mouthpiece. The ancient being's voice whispers
+[p89 s8.1] through the lips of an ordinary person. You patron
+[p89 s8.1] might posses the body of a stranger or a party
+[p89 s8.1] member to converse with you.
+[p89 s11.2] ANCIENT BEING OPERATIVES
+[p89 s9.4] Consider the overarching goals of your group's an
+[p89 s9.4] cient being patron when determining who they re
+[p89 s9.4] cruit as agents. In what arenas does that being likely
+[p89 s9.4] hold sway? A powerful lich recruits other ambitious
+[p89 s9.4] spellcasters, as well as skilled warriors to serve as
+[p89 s9.4] bodyguards. A dragon values socially adept agents
+[p89 s9.4] and those who influence society's decision-makers.
+[p89 s9.4] Consider how your capabilities and interests align
+[p89 s9.4] directly with those of the ancient being, or how you
+[p89 s9.4] unwittingly fell into the patron's service.
+[p89 s9.4] The Ancient Being Operative Roles table suggests
+[p89 s9.4] a variety of parts you can play within an ancient
+[p89 s9.4] being's schemes and the backgrounds frequently
+[p89 s9.4] associated with each role.
+[p89 s10.6] ANCIENT BEING OPERATIVE ROLES
+[p89 s10.6] Role
+[p89 s8.1] Devotee
+[p89 s8.1] Infiltrator
+[p89 s8.1] Mouthpiece
+[p89 s8.1] Pupil
+[p89 s8.1] Guardian
+[p89 s8.1] Offspring
+[p89 s10.6] Backgrounds
+[p89 s8.1] Acolyte, Hermit, Noble, Outlander,
+[p89 s8.1] Sage
+[p89 s8.1] Charlatan, Criminal, Hermit, Soldier,
+[p89 s8.1] Urchin
+[p89 s8.1] Charlatan, Entertainer, Folk Hero,
+[p89 s8.1] Hermit, Sage
+[p89 s8.1] Acolyte, Entertainer, Folk Hero, Guild
+[p89 s8.1] Artisan, Sage
+[p89 s8.1] Acolyte, Folk Hero, Hermit,
+[p89 s8.1] Outlander, Soldier
+[p89 s8.1] Any
+[p89 s8.9] 88
+[p89 s8.9] C H A PTER 2 I GROUP PATRONS
+[p89 s11.2] ANCIENT BEING QUESTS
+[p89 s11.2] Though their work remains mysterious, ancient be
+[p89 s11.2] ings send their agents to exact their will in myriad
+[p89 s11.2] ways. Servants of other powerful beings try to sty
+[p89 s11.2] mie your patron's plans, while misguided (or entirely
+[p89 s11.2] justified) monster hunters seek to rid the world of
+[p89 s9.4] their ancient foe. An ancient being's lengthy history
+[p89 s9.4] inspires unusual and potent enemies.
+[p89 s9.4] The Ancient Being Quests table presents a
+[p89 s9.4] few options for the sorts of work your patron ex
+[p89 s9.4] pects from you.
+[p89 s10.6] ANCIENT BEING QU ESTS
+[p89 s10.6] d6 Quest
+[p89 s10.6] Rescue. A wayward agent went missing while gath
+[p89 s8.1] ering information or materials. You must discover
+[p89 s8.1] their fate and recover them and their findings.
+[p89 s8.1] 2
+[p89 s8.1] Sabotage. You must destroy an aspect of a rival's
+[p89 s8.1] organization, either assassinating a key minion or
+[p89 s8.1] destroying a critical object.
+[p89 s8.1] 3
+[p89 s8.1] Artifice. Your specialized skills are instrumental to
+[p89 s8.1] assembling components for a powerful magic ritual
+[p89 s8.1] or object.
+[p89 s8.1] 4
+[p89 s8.1] Treachery. A high-profile minion of another power
+[p89 s8.1] ful figure is in a position to betray their master, to
+[p89 s8.1] the benefit of your patron. You must convince them
+[p89 s8.1] to defect to your organization or extract them from
+[p89 s8.1] now-hostile territory.
+[p89 s8.1] 5
+[p89 s8.1] Culling. A respected agent of your patron (possibly
+[p89 s8.1] an ally or a mentor for your group) has been com
+[p89 s8.1] promised. Perhaps they are defecting to a rival,
+[p89 s8.1] attempting to seize the ancient being's power.
+[p89 s8.1] Whatever the case, you must catch them to end
+[p89 s8.1] their threat.
+[p89 s8.1] 6
+[p89 s8.1] Astral Heist. A powerful rival of your patron stores
+[p89 s8.1] their secrets in a mind vault on the Astral Plane.
+[p89 s8.1] That means they can't be tricked or coerced into
+[p89 s8.1] revealing anything, nor can their thoughts be read.
+[p89 s8.1] You must find the vault and travel through the ri
+[p89 s8.1] val's deadly memories to find the knowledge your
+[p89 s8.1] patron desires.

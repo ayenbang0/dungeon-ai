@@ -1,0 +1,19 @@
+# Languages slice lines 62-80
+[p8 s9.8] LANGUAGES
+[p8 s9.4] Your character's race includes languages that your
+[p8 s9.4] character is assumed to know, usually Common
+[p8 s9.4] and the language of your ancestors. For example, a
+[p8 s9.4] halfling adventurer is assumed to know Common
+[p8 s9.4] and Halfling. Here's the thing: D&D adventurers are
+[p8 s9.4] extraordinary, and your character might have grown
+[p8 s9.4] up speaking languages different from the ones in
+[p8 s9.4] your Languages trait.
+[p8 s9.4] To customize the languages you know, you may
+[p8 s9.4] replace each language in your Languages trait with
+[p8 s9.4] a language from the following list: Abyssal, Celes
+[p8 s9.4] tial, Common, Deep Speech, Draconic, Dwarvish,
+[p8 s9.4] Elvish, Giant, Gnomish, Goblin, Halfling, Infernal,
+[p8 s9.4] Ore, Primordial, Sylvan, or Undercommon.
+[p8 s9.4] Your DM may add or remove languages from that
+[p8 s9.4] list, depending on what languages are appropriate
+[p8 s9.4] for your campaign.

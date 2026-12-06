@@ -250,7 +250,9 @@ def build_expected(pgs):
     INLINE_RX = re.compile(r"^(\d{1,2}\s*(?:-\s*\d{1,2})?)\s+([A-Z].*)$")
     JUNK_RX = re.compile(r"^d[l1]\s*o+\s*$|^Magic Item$|^Result$|^MAGIC ITEM TABLE.*|^CHAPTER.*|.*TREASURE.*|^T?\d{1,3}$", re.I)
     ROW_RX = re.compile(r"^[A-Z][a-z][A-Za-z0-9 ,'\-+()]*$")
-    TABLE_FIX = {"Potion of invu lnerabil ity": "Potion of Invulnerability",
+    TABLE_FIX = {"Oath bow": "Oathbow",  # table H p.148 prints "Oathbow" (image-checked)
+                 "Rod of the pact keeper, + 1": "Rod of the pact keeper, +1",
+                 "Potion of invu lnerabil ity": "Potion of Invulnerability",
                  "Potion of fl ying": "Potion of Flying",
                  "Magic armor (roll dl2)": "Magic armor (roll d12)"}
     DROP_N = {re.sub(r"[^a-z0-9]+", " ", t.lower()).strip() for t in TABLE_DROP}
@@ -293,7 +295,36 @@ def build_expected(pgs):
     return sorted(set(names) | set(heads), key=str.lower)
 
 
-ROD_CAT = {"Rod of the Pact Keeper": "Rod, uncommon (+1), rare (+2), or very rare (+3)",
+# Variant entries for the table-listed versions of one heading (rarity/score/bonus from the
+# heading's own table or type line). Each copies the parent's kind and attunement; summary and
+# properties come from summaries/items-dmg-magic-l-r.json under the variant name.
+# Potion of Healing p.188 table; Potion of Giant Strength p.187 table (image-checked);
+# Ring of Elemental Command p.190-191; Rod of the Pact Keeper p.197 type line.
+VARIANTS = {
+    "Potion of Greater Healing": {"parent": "Potion of Healing", "rarity": "uncommon"},
+    "Potion of Superior Healing": {"parent": "Potion of Healing", "rarity": "rare"},
+    "Potion of Supreme Healing": {"parent": "Potion of Healing", "rarity": "very rare"},
+    "Potion of Hill Giant Strength": {"parent": "Potion of Giant Strength", "rarity": "uncommon"},
+    "Potion of Frost Giant Strength": {"parent": "Potion of Giant Strength", "rarity": "rare"},
+    "Potion of Stone Giant Strength": {"parent": "Potion of Giant Strength", "rarity": "rare"},
+    "Potion of Fire Giant Strength": {"parent": "Potion of Giant Strength", "rarity": "rare"},
+    "Potion of Cloud Giant Strength": {"parent": "Potion of Giant Strength", "rarity": "very rare"},
+    "Potion of Storm Giant Strength": {"parent": "Potion of Giant Strength", "rarity": "legendary"},
+    "Ring of Air Elemental Command": {"parent": "Ring of Elemental Command", "rarity": "legendary"},
+    "Ring of Earth Elemental Command": {"parent": "Ring of Elemental Command", "rarity": "legendary"},
+    "Ring of Fire Elemental Command": {"parent": "Ring of Elemental Command", "rarity": "legendary"},
+    "Ring of Water Elemental Command": {"parent": "Ring of Elemental Command", "rarity": "legendary"},
+    "Rod of the Pact Keeper, +1": {"parent": "Rod of the Pact Keeper", "rarity": "uncommon", "bonus": 1},
+    "Rod of the Pact Keeper, +2": {"parent": "Rod of the Pact Keeper", "rarity": "rare", "bonus": 2},
+    "Rod of the Pact Keeper, +3": {"parent": "Rod of the Pact Keeper", "rarity": "very rare", "bonus": 3},
+}
+# The plain "Potion of healing" row of the Potions of Healing table (p.188) is the common
+# 2d4 + 2 potion; the stronger rows are VARIANTS above.
+RARITY_OVERRIDE = {"Potion of Healing": "common"}
+
+# p.197 rod type lines are garbled; read from the page image. The Pact Keeper's attunement
+# wraps onto a second line ("requires attunement by a warlock)").
+ROD_CAT = {"Rod of the Pact Keeper": "Rod, uncommon (+1), rare (+2), or very rare (+3) (requires attunement by a warlock)",
            "Rod of Resurrection": "Rod, legendary (requires attunement by a cleric, druid, or paladin)",
            "Rod of Rulership": "Rod, rare (requires attunement)"}
 
@@ -314,6 +345,7 @@ def main():
             kind, rarity = "artifact", "artifact"
         if name == "Moonblade":
             kind = "sentient"
+        rarity = RARITY_OVERRIDE.get(name, rarity)
         bonus, charges = parse_mechanics(body, kind)
         if "bonus" in s:
             bonus = s["bonus"]
@@ -343,6 +375,25 @@ def main():
         entry["summary"] = s.get("summary", "TODO")
         entry["source"] = {"book": BOOK, "page": h["page"]}
         entries.append(entry)
+    by_name = {e["name"]: e for e in entries}
+    for vname, v in VARIANTS.items():
+        par = by_name[v["parent"]]
+        s = sums[vname]
+        ve = {"name": vname, "kind": par["kind"], "rarity": v["rarity"]}
+        if "attunement" in par:
+            ve["attunement"] = dict(par["attunement"])
+        magic = {}
+        if "bonus" in v:
+            magic["bonus"] = v["bonus"]
+        if par.get("magic", {}).get("charges"):
+            magic["charges"] = dict(par["magic"]["charges"])
+        if s.get("properties"):
+            magic["properties"] = s["properties"]
+        if magic:
+            ve["magic"] = magic
+        ve["summary"] = s["summary"]
+        ve["source"] = dict(par["source"])
+        entries.append(ve)
     expected = build_expected(pgs)
     # table-only redirects with no heading are documented, not expected
     expected = [e for e in expected if e not in ("Magic armor (roll d12)", "Plate armor of resistance")]

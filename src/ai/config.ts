@@ -21,14 +21,17 @@ import {
 } from "./openai.js";
 import { ClaudeCodeProvider, createOpenAiViaClaudeCode, type SpawnFn } from "./claudeCode.js";
 import { MockProvider } from "./mock.js";
-import { assertNever, PROVIDER_IDS, type FetchFn, type GmProvider, type ProviderId } from "./types.js";
+import { assertNever, normalizeProviderId, PROVIDER_IDS, type FetchFn, type GmProvider, type ProviderId } from "./types.js";
 
 /**
  * Zod schema for the config document; defaults fill every section so `{}` is valid.
  * Pre: input is parsed JSON. Post: a complete AiConfig. Throws: ZodError on bad shapes.
  */
 export const AiConfigSchema = z.object({
-  provider: z.enum(PROVIDER_IDS).default("mock"),
+  // Accepts the spec's underscore spellings (`anthropic_key`) as well as the ids.
+  provider: z
+    .preprocess((v) => (v === undefined ? v : (normalizeProviderId(v) ?? v)), z.enum(PROVIDER_IDS))
+    .default("mock"),
   models: z
     .object({
       anthropic: z.string().min(1).default(ANTHROPIC_DEFAULT_MODEL),
@@ -141,7 +144,7 @@ export async function loadConfig(explicitDir?: string): Promise<AiConfig> {
 export async function saveConfig(config: AiConfig, explicitDir?: string): Promise<string> {
   const validated = AiConfigSchema.parse(config);
   const dir = resolveConfigDir(explicitDir);
-  await mkdir(dir, { recursive: true });
+  await mkdir(dir, { recursive: true, mode: 0o700 });
   const path = join(dir, "config.json");
   const tmp = join(dir, `config.json.${process.pid}.tmp`);
   await writeFile(tmp, `${JSON.stringify(validated, null, 2)}\n`, { mode: 0o600 });

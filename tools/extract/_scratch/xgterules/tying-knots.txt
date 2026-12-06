@@ -1,0 +1,117 @@
+# Tying Knots (xanathar-s-guide-to-everything pp79-79) tables=[]
+[p79 s9.8] When you finish a long rest during which you slept in
+[p79 s9.8] medium or heavy armor, you regain only one quarter of
+[p79 s9.8] your spent Hit Dice (minimum of one die). If you have
+[p79 s9.8] any levels of exhaustion, the rest doesn't reduce your
+[p79 s9.8] exhaustion level.
+[p79 s11.6] GOING WITHOUT A LONG REST
+[p79 s9.6] A long rest is never ma ndatory, but going without sleep
+[p79 s9.6] does have its consequences. If you want to account for
+[p79 s9.6] the effects of sleep deprivation on characters and crea-
+[p79 s9.6] tures, use these rules.
+[p79 s9.7] Whenever you end a 24-hour period without finishing
+[p79 s9.7] a long rest, you must s ucceed on a DC 10 Constitution
+[p79 s9.7] saving throw or s uffer one level of exhaustion.
+[p79 s9.8] It becomes harder to fight off exhaustion if you stay
+[p79 s9.8] awake for multiple days. After the first 24 hours, the
+[p79 s9.8] DC increases by 5 for each consecutive 24-hour period
+[p79 s9.8] without a long rest. The DC resets to 10 when you finish
+[p79 s9.8] a long rest.
+[p79 s14.9] ADAMANTINE WEAPONS
+[p79 s9.8] Adamantine is an ultrahard metal found in meteorites
+[p79 s9.8] and extraordinary mineral veins. In addition to being
+[p79 s9.8] used to craft adamantine armor, the metal is a lso used
+[p79 s9.8] for weapons.
+[p79 s9.6] Melee weapons and ammunition made of or coated
+[p79 s9.6] with adamantine are unusually effective when used
+[p79 s9.6] to break objects. Whenever an adamantine weapon
+[p79 s9.6] or piece of ammunition hits a n object, the hit is a
+[p79 s9.6] critical hit.
+[p79 s9.9] The adamantine version of a melee weapon or of
+[p79 s9.9] ten pieces of ammunition costs 500 gp more than the
+[p79 s9.9] normal version, whether the weapon or ammunition is
+[p79 s9.9] made of the metal or coated with it.
+[p79 s14.9] TYING KNOTS
+[p79 s14.9] The rules are purposely open-ended concerning mun-
+[p79 s10.0] dane tasks like tying knots, but sometimes knowing
+[p79 s10.0] how well a knot was fashioned is important in a dra-
+[p79 s10.0] matic scene when someone is trying to untie a knot or
+[p79 s10.0] slip out of one. Here's an optional rule for determining
+[p79 s9.7] the effectiveness of a knot.
+[p79 s10.0] The creature who ties the knot makes an Intelligence
+[p79 s10.0] (Sleight of Hand) check when doing so. The total of the
+[p79 s10.0] check becomes the DC for an attempt to untie the knot
+[p79 s10.0] with an Intelligence (Sleight of Hand) check or to slip
+[p79 s10.0] out of it with a Dexterity (Acrobatics) check.
+[p79 s9.7] This rule intentionally links Sleight of Hand with
+[p79 s9.7] Intelligence, rather than Dexterity. This is an example
+[p79 s9.7] of how to apply the rule in the "Varia nt: Skills with
+[p79 s9.7] Different Abilities" section in chapter 7 of the Play-
+[p79 s9.7] er's Handbook.
+[p79 s15.0] TOOL PROFICIENCIES
+[p79 s15.0] Tool proficiencies are a useful way to highlight a charac-
+[p79 s15.0] ter's background and talents. At the game table, though,
+[p79 s15.0] the use of tools sometimes overlaps with the use of
+[p79 s15.0] skills, and it can be unclear bow to use them together in
+[p79 s15.0] certain situations. This section offers various ways that
+[p79 s15.0] tools can be used in the game.
+[p79 s11.3] TOOLS AND SKILLS TOGETHER
+[p79 s9.6] Tools have more s pecific applications than skills. The
+[p79 s9.6] History skill applies to any event in the past. A tool such
+[p79 s9.6] as a forgery kit is used to make fake objects and little
+[p79 s9.6] else. Thus, why would a character who has the opportu-
+[p79 s9.6] nity to acquire one or the other want to gain a tool profi-
+[p79 s9.6] ciency instead of proficiency in a skill?
+[p79 s9.6] To make tool proficiencies more attractive choices for
+[p79 s9.6] the characters, you can use the methods outlined below.
+[p79 s9.9] Advantage. If the use of a tool and the use of a skill
+[p79 s9.9] both apply to a check, and a character is proficient with
+[p79 s9.9] the tool and the skill, consider allowing the character
+[p79 s9.9] to make the check with advantage. This simple benefit
+[p79 s9.9] can go a long way toward encouraging players to pick
+[p79 s9.9] up tool proficiencies. In the tool descriptions that follow,
+[p79 s9.9] this benefit is often expressed as additional insight (or
+[p79 s9.9] something similar), which translates into a n increased
+[p79 s9.9] chance that the check will be a success.
+[p79 s10.3] Added Benefit. In addition, consider giving characters
+[p79 s10.3] who have both a relevant skill and a relevant tool profi-
+[p79 s10.3] ciency an added benefit on a s uccessful check. This ben-
+[p79 s10.3] efit might be in the form of more detailed information or
+[p79 s10.3] could simulate the effect of a different sort of successful
+[p79 s10.3] check. For example, a character proficient with mason's
+[p79 s10.3] tools makes a successful Wisdom (Perception) check to
+[p79 s10.3] find a secret door in a stone wall. Not only does the char-
+[p79 s10.3] acter notice the door's presence, but you decide that the
+[p79 s10.3] tool proficiency entitles the character to an automatic
+[p79 s10.3] success on an Intelligence (Investigation) check to deter-
+[p79 s10.3] mine how to open the door.
+[p79 s11.5] TOOL DESCRIPTIONS
+[p79 s10.0] The following sections go into detail about the tools pre-
+[p79 s10.0] sented in the Player's Handbook, offering advice on how
+[p79 s9.6] to use the m in a campaign.
+[p79 s10.1] Components. The first paragraph in each description
+[p79 s10.1] gives details on what a set of supplies or tools is made
+[p79 s10.1] up of. A character who is proficient with a tool knows
+[p79 s10.1] how to use all of its component parts.
+[p79 s10.2] Skills. Every tool potentially provides advantage on a
+[p79 s10.2] check when used in conjunction with certain skills, pro-
+[p79 s10.2] vided a character is proficient with the tool a nd the skill.
+[p79 s10.2] As DM, you can allow a character to make a check using
+[p79 s10.2] the indicated skill with advantage. Paragraphs that be-
+[p79 s10.2] gin with skill names discuss these possibilities. In each
+[p79 s10.2] of these paragraphs, the benefits apply only to someone
+[p79 s10.2] who has proficiency with the tool, not someone who sim-
+[p79 s10.2] ply owns it.
+[p79 s9.7] With respect to skills, the system is mildly abstract in
+[p79 s9.7] terms of what a tool proficiency represents; essentially,
+[p79 s9.7] it assumes that a character who has proficiency with a
+[p79 s9.7] tool also has learned about facets of the trade or pro-
+[p79 s9.7] fession that are not necessarily associated with the use
+[p79 s9.7] of the tool.
+[p79 s9.8] In addition, you can consider giving a character extra
+[p79 s9.8] information or an added benefit on a skill check. The
+[p79 s9.8] text provides some examples a nd ideas when this oppor-
+[p79 s9.8] tunity is relevant.
+[p79 s10.0] Special Use. Proficiency with a tool usually brings
+[p79 s10.0] with it a particula r benefit in the form of a special use,
+[p79 s10.0] as described in this paragraph.

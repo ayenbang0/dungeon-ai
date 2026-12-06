@@ -1,0 +1,19 @@
+# Scything Blade slice lines 55-73
+[p116 s8.4] S CYT H I NG B LADE
+[p116 s8.4] Simple trap (level 5-10, dangerous threat)
+[p116 s8.4] This trap uses moving blades that sweep down through
+[p116 s9.4] a chamber, threatening anyone nearby. Typically, a
+[p116 s9.4] scything blade trap is activated by manipulating a lever
+[p116 s9.4] or some other s imple device. Kobolds especially like this
+[p116 s9.4] kind of trap, since it can take down bigger creatures.
+[p116 s9.9] Trigger. When the lever is pulled, the trap activates.
+[p116 s9.9] Effect. Each Medium or larger creature in a 5-foot-
+[p116 s9.9] wide, 20-foot-long area must make a DC 15 Dexterity
+[p116 s9.9] saving throw, taking 14 (4d6) slashing damage on a
+[p116 s9.9] failed s ave, or half as much da mage on a s uccessful one.
+[p116 s10.1] Countermeasures. The lever isn't hidden. A success-
+[p116 s10.1] ful DC 15 Wis dom (Perception) check involving the
+[p116 s10.1] s urfaces in the trap's area of effect reveals scrape ma rks
+[p116 s10.1] and bloodstains on the wa lls and floor. A s uccessful
+[p116 s10.1] DC 15 Dexterity check us ing thieves' tools disables
+[p116 s10.1] the lever.

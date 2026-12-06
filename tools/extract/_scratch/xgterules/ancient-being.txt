@@ -1,0 +1,289 @@
+# Ancient Being (tasha-s-cauldron-of-everything pp87-89) tables=[{'kind': 'patron', 'name': 'Ancient Being'}]
+[p87 s10.6] ACADEMY FACTOTUM ROLES
+[p87 s10.6] Role
+[p87 s10.6] Backgrounds
+[p87 s8.1] Student
+[p87 s8.1] Acolyte, Guild Artisan, Noble,
+[p87 s8.1] Outlander, Sage, Urchin
+[p87 s8.1] Groundskeeper
+[p87 s8.1] . Charlatan, Hermit, Outlander,
+[p87 s8.1] Soldier, Urchin
+[p87 s8.1] Professor
+[p87 s8.1] Acolyte, Entertainer, Folk Hero,
+[p87 s8.1] Noble, Sage
+[p87 s8.1] Researcher
+[p87 s8.1] Financier
+[p87 s8.1] Expert Speaker
+[p87 s8.1] Acolyte, Charlatan, Guild Artisan,
+[p87 s8.1] Hermit, Sage
+[p87 s8.1] Charlatan, Criminal, Noble, Sailor,
+[p87 s8.1] U rchin
+[p87 s8.1] Any
+[p87 s11.2] ACADEMY QUESTS
+[p87 s9.4] The focus of your study and the academy's research
+[p87 s9.4] defines the missions you undertake. Academics
+[p87 s9.4] struggle to keep one step ahead of their scholarly
+[p87 s9.4] rivals, making many of them suspicious of-even
+[p87 s9.4] hostile toward-other intellectuals. Beyond rivals
+[p87 s9.4] within their own profession, academics face chal
+[p87 s9.4] lenges from their subjects (whether members of
+[p87 s9.4] lost civilizations or magical beings) or suspicious
+[p87 s9.4] anti-intellectuals. Not everyone wants to be the sub
+[p87 s9.4] ject of scholarly scrutiny or thinks that solving the
+[p87 s9.4] world's mysteries is important or desirable.
+[p87 s9.4] The Academy Quests table presents a few of the
+[p87 s9.4] sort of endeavors your work or studies lead you to
+[p87 s9.4] undertake.
+[p87 s10.6] ACADEMY QUESTS
+[p87 s10.6] d6 Quest
+[p87 s10.6] Aberrant Zoology. You undertake expeditions to
+[p87 s8.1] document, capture, and explain beings antithetical
+[p87 s8.1] to the natural order.
+[p87 s8.1] 2
+[p87 s8.1] Arcanodynamics. You investigate the ways magic
+[p87 s8.1] underpins existence, exploring its flows and seeking
+[p87 s8.1] ways to harness its nexuses.
+[p87 s8.1] 3
+[p87 s8.1] Forbidden History. You reveal the lost truths of the
+[p87 s8.1] world's darkest ages, pursuing the history of pur
+[p87 s8.1] posefully hidden or taboo eras.
+[p87 s8.1] 4
+[p87 s8.1] Cryptogeography. You search for proof of a hidden
+[p87 s8.1] land or that the world isn't structured as commonly
+[p87 s8.1] assumed.
+[p87 s6.9] S
+[p87 s6.9] Restorative Antiquarianism. You track clues leading
+[p87 s8.1] to plundered artifacts and then restore them to
+[p87 s8.1] their rightful owners.
+[p87 s8.1] 6
+[p87 s8.1] Evolutionary Divinity. You dare to explore what no
+[p87 s8.1] mortal was meant to know: the origins of divinity.
+[p87 s8.9] 86
+[p87 s8.9] CHAPTER 2 I GROUP PATRONS
+[p87 s9.8] ANCIENT BEING
+[p87 s9.6] A y tiǻe A IA fAthomAbly pol'{erf1AI e tit)
+[p87 s9.6] '
+[p87 s9.6] \weepl
+[p87 s9.6] i A ll 0Her1 1olllike rewArll1 i ret!Arn for j1Alt A few
+[p87 s9.6] tee \Ǽ fAvor\1 it'1 A \mm.
+[p87 s9.6] v 1e11 it'1 me. I'll ever t'ie to yCllA, reiǽller lleAre1t.
+[p87 s13.9] TASHA
+[p87 s9.4] Your group is bound to the designs of an ancient be
+[p87 s9.4] ing of tremendous power and influence. You might
+[p87 s9.4] serve as the creature's eyes and ears in the world,
+[p87 s9.4] carrying information back to it. Or perhaps you
+[p87 s9.4] work as its direct agents, enacting its will. Whether
+[p87 s9.4] you chose this arrangement or were tricked into
+[p87 s9.4] it, you can count on the strange resources of your
+[p87 s9.4] benefactor as long as you serve its purpose.
+[p87 s11.2] TYPES OF ANCIENT BEINGS
+[p87 s11.2] From brooding dragons to unfathomable voices
+[p87 s11.2] whispering from the dark, ancient beings guide
+[p87 s11.2] and empower mortals for inscrutable reasons. The
+[p87 s11.2] relationship your group has to its patron might be
+[p87 s11.2] a clearly defined exchange, or it could be uncertain
+[p87 s11.2] or forceful. Whatever the nature of the being, as
+[p87 s11.2] long as your group fulfills its role, the being of-
+[p87 s11.2] fers rewards.
+[p87 s9.4] Roll or pick from the Ancient Being table to deter
+[p87 s9.4] mine the being your group serves.
+[p87 s10.6] ANCIENT BEING
+[p87 s10.6] d6 Ancient Being
+[p87 s10.6] Elder Dragon. An ancient dragon seeks knowledge
+[p87 s8.1] or power. It wishes to gather greater wealth for its
+[p87 s8.1] hoard, its ambitions expanding in its advancing
+[p87 s8.1] years.
+[p87 s8.1] 2
+[p87 s8.1] Lich. An undead spellcaster of immense power em
+[p87 s8.1] ploys your group. Its interests are strangely diverse
+[p87 s8.1] and seemingly benign. Perhaps it's not as evil as
+[p87 s8.1] conventional adventuring wisdom suggests?
+[p87 s8.1] 3
+[p87 s8.1] Bound Fiend. This fiend is bound to a location,
+[p87 s8.1] either in its true form or as a possessing spirit.
+[p87 s8.1] Whether trapped in an unbreakable circle of binding
+[p87 s8.1] sigils or sealed as a spirit within a gigantic statue,
+[p87 s8.1] the fiend's influence drives your group.
+[p87 s8.1] 4
+[p87 s8.1] Guardian Celestial. An angel or another powerful
+[p87 s8.1] celestial takes an interest in a specific region of the
+[p87 s8.1] Material Plane. It cultivates a network of mortal in
+[p87 s8.1] formants and agents to serve its agenda.
+[p88 s10.6] d6 Ancient Being
+[p88 s8.1] 5
+[p88 s8.1] The Endless. This person has lived many lifetimes
+[p88 s8.1] because they can't die-at least not permanently.
+[p88 s8.1] No matter the cause of their demise, they return. To
+[p88 s8.1] all appearances, they are alive and mortal, but they
+[p88 s8.1] control the amassed resources of an immortal.
+[p88 s8.1] 6
+[p88 s8.1] Primal Manifestation. Its existence defies mortal
+[p88 s8.1] understanding; the being simply is. It could be a pri
+[p88 s8.1] . mordial force of nature awakened to self-awareness
+[p88 s8.1] that now inhabits the landscape or an alien intellect
+[p88 s8.1] that whispers through proxies, omens, and idols.
+[p88 s11.2] ANCIENT BEING PERKS
+[p88 s11.2] With the ancient being as your group's patron, you
+[p88 s11.2] gain the following perks.
+[p88 s8.4] Equipment. Your patron's network has access
+[p88 s8.4] to certain magic items. You can purchase common
+[p88 s8.4] magic items from your patron contact. The DM de
+[p88 s8.4] termines the available stock or can call for a group
+[p88 s8.4] Intelligence (Investigation) check to ascertain if the
+[p88 s8.4] ancient being's network can successfully locate a
+[p88 s8.4] desired item. The DC for this check is 10 in a city,
+[p88 s9.4] 15 in a town, and 20 in a village. If the check fails,
+[p88 s9.4] 1d8 days must pass before the same item can be
+[p88 s9.4] searched for again in that community.
+[p88 s9.4] The DM sets the price of a common magic item
+[p88 s9.4] or determines it randomly: 2d4 x 10 gp, or half
+[p88 s9.4] as much for a consumable item such as a potion
+[p88 s9.4] or scroll.
+[p88 s8.4] Research. Relying on an ancient being's network
+[p88 s8.4] of contacts, the being's vast collection of lore, or per
+[p88 s8.4] haps the being's direct teaching helps you unearth
+[p88 s8.4] hidden secrets. If you can contact your patron or
+[p88 s8.4] their agents, your group makes ability checks made
+[p88 s8.4] to research lore related to your patron's interests
+[p88 s8.4] and influence with advantage.
+[p88 s8.4] Sanctuary. Your patron's agents have safe houses
+[p88 s8.4] or other secure gatherings spread across a wide re
+[p88 s8.4] gion. Your group knows how to locate these friendly
+[p88 s8.4] enclaves and can maintain a modest lifestyle in one
+[p88 s8.4] for no cost. In return, you must defend the sanctu
+[p88 s8.4] ary or protect the secret of its existence.
+[p88 s8.4] Strange Gifts. Your patron grants your group a
+[p88 s8.4] small measure of esoteric power. At 5th level, and
+[p88 s8.4] again at 13th, you gain one supernatural gift as de
+[p88 s8.4] scribed in the treasure chapter of the Dungeon Mas
+[p88 s8.4] ter's Guide. The DM determines which supernatural
+[p88 s8.4] gifts are available.
+[p88 s5.5] A1.AL I N , T H E LICH,
+[p88 s5.5] SPIES O N CASTLE
+[p88 s5.5] RAVEN LOFT.
+[p88 s11.2] ANCIENT BEING CONTACT
+[p88 s11.2] The organizational contact who dispenses assign
+[p88 s11.2] ments or delivers the word of your patron runs the
+[p88 s11.2] gamut from prosaic to otherworldly. Roll or pick
+[p88 s11.2] from the Ancient Being Contact table to determine
+[p88 s11.2] who or what conveys your patron's will.
+[p88 s10.6] ANCIENT BEING CONTACT
+[p88 s10.6] d6 Contact
+[p88 s10.6] Employer. An established member of local society
+[p88 s8.1] acts as the interface between you and the patron
+[p88 s8.1] and provides the cover of legitimate employment.
+[p88 s8.1] They could be a bartender, shopkeeper, local offi
+[p88 s8.1] cial, or noble.
+[p88 s8.1] 2
+[p88 s8.1] Back-Room Dealers. An exclusive area in an other
+[p88 s8.1] wise-ordinary establishment requires a password or
+[p88 s8.1] token to gain entry. There you meet and communi
+[p88 s8.1] cate with shadowy agents of your patron.
+[p88 s7.2] C H A PTER 2 I GROUP PATRONS
+[p88 s7.2] 87
+[p89 s10.6] d6 Contact
+[p89 s8.1] 3
+[p89 s8.1] Magical Message Drop. Magically recorded mes
+[p89 s8.1] sages from your contact or your patron appear in
+[p89 s8.1] odd places. You know to check a predetermined
+[p89 s8.1] location, such as a crack in an ancient monolith or a
+[p89 s8.1] specific grave, for instructions.
+[p89 s8.1] 4
+[p89 s8.1] Visions. Your patron doesn't use intermediaries, in
+[p89 s8.1] stead speaking to you in dreams, omens, or visions.
+[p89 s8.1] The being appears in your mind as you sleep, taking
+[p89 s8.1] control of your dreams to deliver instructions that
+[p89 s8.1] become difficult to ignore.
+[p89 s8.1] 5
+[p89 s8.1] Ephemeral Echo. Your contact never physically re
+[p89 s8.1] veals itself to you. Perhaps it is the ghost of a dead
+[p89 s8.1] person, an entity that appears outside the flow of
+[p89 s8.1] time, or a projected illusion of a being that never
+[p89 s8.1] leaves your patron's hidden sanctum.
+[p89 s8.1] 6
+[p89 s8.1] The Mouthpiece. The ancient being's voice whispers
+[p89 s8.1] through the lips of an ordinary person. You patron
+[p89 s8.1] might posses the body of a stranger or a party
+[p89 s8.1] member to converse with you.
+[p89 s11.2] ANCIENT BEING OPERATIVES
+[p89 s9.4] Consider the overarching goals of your group's an
+[p89 s9.4] cient being patron when determining who they re
+[p89 s9.4] cruit as agents. In what arenas does that being likely
+[p89 s9.4] hold sway? A powerful lich recruits other ambitious
+[p89 s9.4] spellcasters, as well as skilled warriors to serve as
+[p89 s9.4] bodyguards. A dragon values socially adept agents
+[p89 s9.4] and those who influence society's decision-makers.
+[p89 s9.4] Consider how your capabilities and interests align
+[p89 s9.4] directly with those of the ancient being, or how you
+[p89 s9.4] unwittingly fell into the patron's service.
+[p89 s9.4] The Ancient Being Operative Roles table suggests
+[p89 s9.4] a variety of parts you can play within an ancient
+[p89 s9.4] being's schemes and the backgrounds frequently
+[p89 s9.4] associated with each role.
+[p89 s10.6] ANCIENT BEING OPERATIVE ROLES
+[p89 s10.6] Role
+[p89 s8.1] Devotee
+[p89 s8.1] Infiltrator
+[p89 s8.1] Mouthpiece
+[p89 s8.1] Pupil
+[p89 s8.1] Guardian
+[p89 s8.1] Offspring
+[p89 s10.6] Backgrounds
+[p89 s8.1] Acolyte, Hermit, Noble, Outlander,
+[p89 s8.1] Sage
+[p89 s8.1] Charlatan, Criminal, Hermit, Soldier,
+[p89 s8.1] Urchin
+[p89 s8.1] Charlatan, Entertainer, Folk Hero,
+[p89 s8.1] Hermit, Sage
+[p89 s8.1] Acolyte, Entertainer, Folk Hero, Guild
+[p89 s8.1] Artisan, Sage
+[p89 s8.1] Acolyte, Folk Hero, Hermit,
+[p89 s8.1] Outlander, Soldier
+[p89 s8.1] Any
+[p89 s8.9] 88
+[p89 s8.9] C H A PTER 2 I GROUP PATRONS
+[p89 s11.2] ANCIENT BEING QUESTS
+[p89 s11.2] Though their work remains mysterious, ancient be
+[p89 s11.2] ings send their agents to exact their will in myriad
+[p89 s11.2] ways. Servants of other powerful beings try to sty
+[p89 s11.2] mie your patron's plans, while misguided (or entirely
+[p89 s11.2] justified) monster hunters seek to rid the world of
+[p89 s9.4] their ancient foe. An ancient being's lengthy history
+[p89 s9.4] inspires unusual and potent enemies.
+[p89 s9.4] The Ancient Being Quests table presents a
+[p89 s9.4] few options for the sorts of work your patron ex
+[p89 s9.4] pects from you.
+[p89 s10.6] ANCIENT BEING QU ESTS
+[p89 s10.6] d6 Quest
+[p89 s10.6] Rescue. A wayward agent went missing while gath
+[p89 s8.1] ering information or materials. You must discover
+[p89 s8.1] their fate and recover them and their findings.
+[p89 s8.1] 2
+[p89 s8.1] Sabotage. You must destroy an aspect of a rival's
+[p89 s8.1] organization, either assassinating a key minion or
+[p89 s8.1] destroying a critical object.
+[p89 s8.1] 3
+[p89 s8.1] Artifice. Your specialized skills are instrumental to
+[p89 s8.1] assembling components for a powerful magic ritual
+[p89 s8.1] or object.
+[p89 s8.1] 4
+[p89 s8.1] Treachery. A high-profile minion of another power
+[p89 s8.1] ful figure is in a position to betray their master, to
+[p89 s8.1] the benefit of your patron. You must convince them
+[p89 s8.1] to defect to your organization or extract them from
+[p89 s8.1] now-hostile territory.
+[p89 s8.1] 5
+[p89 s8.1] Culling. A respected agent of your patron (possibly
+[p89 s8.1] an ally or a mentor for your group) has been com
+[p89 s8.1] promised. Perhaps they are defecting to a rival,
+[p89 s8.1] attempting to seize the ancient being's power.
+[p89 s8.1] Whatever the case, you must catch them to end
+[p89 s8.1] their threat.
+[p89 s8.1] 6
+[p89 s8.1] Astral Heist. A powerful rival of your patron stores
+[p89 s8.1] their secrets in a mind vault on the Astral Plane.
+[p89 s8.1] That means they can't be tricked or coerced into
+[p89 s8.1] revealing anything, nor can their thoughts be read.
+[p89 s8.1] You must find the vault and travel through the ri
+[p89 s8.1] val's deadly memories to find the knowledge your
+[p89 s8.1] patron desires.

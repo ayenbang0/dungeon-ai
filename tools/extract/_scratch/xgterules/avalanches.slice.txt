@@ -1,0 +1,32 @@
+# Avalanches slice lines 96-127
+[p170 s11.2] AVALANCHES
+[p170 s11.2] A typical avalanche (or rockslide) is 300 feet wide,
+[p170 s9.4] 150 feet long, and 30 feet thick. Creatures in the
+[p170 s9.4] path of an avalanche can avoid it or escape it if
+[p170 s9.4] they're close to its edge, but outrunning one is al
+[p170 s9.4] most impossible.
+[p170 s9.4] When an avalanche occurs, all nearby creatures
+[p170 s9.4] must roll initiative. Twice each round, on initiative
+[p170 s9.4] counts 10 and 0, the avalanche travels 300 feet until
+[p170 s9.4] it can travel no more. When an avalanche moves,
+[p170 s9.4] any creature in its space moves along with it and
+[p170 s9.4] falls prone, and the creature must make a DC 15
+[p170 s9.4] Strength saving throw, taking ldlO bludgeoning
+[p170 s9.4] damage on a failed save, or half as much damage on
+[p170 s9.4] a successful one.
+[p170 s9.4] When an avalanche stops, the snow and other
+[p170 s9.4] debris settle and bury creatures. A creature buried
+[p170 s9.4] in this way is blinded and restrained, and it has total
+[p170 s9.4] cover. The creature gains 1 level of exhaustion for
+[p170 s9.4] every 5 minutes it spends buried. It can try to dig it
+[p170 s9.4] self free as an action, breaking the surface and end
+[p170 s9.4] ing the blinded and restrained conditions on itself
+[p170 s7.2] CHAPT E R 4 I DUNGEON MASTER'S TOOLS
+[p170 s7.2] 169
+[p171 s9.4] with a successful DC 15 Strength (Athletics) check.
+[p171 s9.4] A creature that fails this check three times can't at
+[p171 s9.4] tempt to dig itself out again.
+[p171 s9.4] A creature that is not restrained or incapacitated
+[p171 s9.4] can spend 1 minute freeing a buried creature. Once
+[p171 s9.4] free, that creature is no longer blinded or restrained
+[p171 s9.4] by the avalanche.

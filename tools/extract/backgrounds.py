@@ -36,6 +36,25 @@ WINDOWS = {
     "tomb-of-annihilation": (192, 193),
 }
 
+# Backgrounds whose page text layer is unusable (WGtE duplicates/drops lines),
+# transcribed by hand from the rendered page image (raw/_img/, PDF pp94-95).
+# Field values are the book's own lists; see notes/backgrounds.md.
+MANUAL = [
+    {"name": "House Agent", "book": "wayfinders-guide-to-eberron", "source_page": 94,
+     "variant_of": None,
+     "skills": ["Investigation", "Persuasion"],
+     "tools": ["Two tools set by your house: Cannith alchemist's supplies and tinker's tools; "
+               "Deneith one gaming set and vehicles (land); Ghallanda brewer's supplies and cook's utensils; "
+               "Jorasco alchemist's supplies and herbalism kit; Kundarak tinker's tools and thieves' tools; "
+               "Lyrandar vehicles (sea/air) and navigator's tools; Medani thieves' tools and disguise kit; "
+               "Orien vehicles (land) and one gaming set; Phiarlan disguise kit and one musical instrument; "
+               "Sivis calligrapher's tools and forgery kit; Tharashk thieves' tools and one gaming set; "
+               "Thuranni poisoner's kit and one musical instrument; Vadalis vehicles (land) and herbalism kit"],
+     "languages": "",
+     "equipment": ["A set of fine clothes", "House signet ring", "ID papers", "A purse containing 20 gp"],
+     "feature_name": "House Connections"},
+]
+
 # Normalized titles that look like all-caps headings but are sidebars/tables/
 # feature fragments/footers, never background entries.
 STOPS = {
@@ -531,6 +550,8 @@ def suggested(e):
         return "Use the %s background tables (Player's Handbook), adapted." % base
     if e["book"] == "guildmasters-guide-to-ravnica":
         return "Guild-specific d8/d6 personality, ideal, bond, flaw tables in the book."
+    if e["name"] == "House Agent":
+        return "d8 house roles and d8 personality traits plus d6 ideal, bond, flaw tables in the book."
     if e["book"] == "tomb-of-annihilation":
         return "d6/d6 personality, ideal, bond, flaw tables in the book."
     return ""
@@ -588,11 +609,50 @@ def main():
         # keeps all parsed base mechanics except these overrides.
         deltas = {"Investigator": {"skills": ["Insight", "Investigation"]},
                   "Knight": {"feature_name": "Retainers"},
+                  # PHB p134: a guild merchant may take navigator's tools or an
+                  # extra language instead of artisan's tools, and a mule and
+                  # cart instead of the artisan's tools in the equipment.
+                  "Guild Merchant": {
+                      "tools": ["One type of artisan's tools, or navigator's tools or one extra language instead"],
+                      "equipment": ["A set of artisan's tools (one of your choice), or a mule and a cart instead",
+                                    "A letter of introduction from your guild",
+                                    "A set of traveler's clothes", "A belt pouch containing 15 gp"]},
                   }
+        # Equipment the label parser splits or misses (see notes/backgrounds.md).
+        equip_fix = {
+            # SCAG p152: "a signet, banner or seal representing your place or
+            # rank" is one item; the comma split made it two.
+            "Knight of the Order": [("A signet", None),
+                                    ("Banner or seal representing your place or rank in the order",
+                                     "A signet, banner, or seal representing your place or rank in the order")],
+        }
+        for e in todo:
+            for old_item, new_item in equip_fix.get(e["name"], []):
+                assert old_item in e["equipment"], (e["name"], old_item)
+                i = e["equipment"].index(old_item)
+                if new_item is None:
+                    del e["equipment"][i]
+                else:
+                    e["equipment"][i] = new_item
+        # PHB p132: a gladiator may replace the musical instrument with an
+        # inexpensive but unusual weapon.
+        for e in todo:
+            if e["name"] == "Gladiator":
+                k = e["equipment"].index("A musical instrument (one of your choice)")
+                e["equipment"] = list(e["equipment"])
+                e["equipment"][k] = ("A musical instrument (one of your choice), or an inexpensive "
+                                     "but unusual weapon such as a trident or net instead")
+        # ToA p193: a dust digger also keeps one signature item (d8 table).
+        for e in todo:
+            if e["name"] == "Dust Digger":
+                e["equipment"] = list(e["equipment"]) + [
+                    "A signature item rolled or chosen from the book's d8 Signature Item table"]
         for e in todo:
             for k, v in deltas.get(e["name"], {}).items():
                 e[k] = list(v) if isinstance(v, list) else v
         entries.extend(todo)
+    for m in MANUAL:
+        entries.append(dict(m))
     out = []
     for e in entries:
         name = e["name"]
@@ -619,6 +679,8 @@ def main():
     expected = []
     for book in books:
         expected.extend(f["name"] for f in found_all[book])
+    expected.extend(m["name"] for m in MANUAL)
+    books = sorted(set(books) | {m["book"] for m in MANUAL})
     write_unit("backgrounds", UNIT, books, expected, out)
 
 

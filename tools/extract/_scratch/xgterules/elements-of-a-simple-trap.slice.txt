@@ -1,0 +1,28 @@
+# Elements of a Simple Trap slice lines 15-42
+[p114 s9.0] ELEMENTS OF A SIMPLE TRAP
+[p114 s9.0] The description of a s imple trap begins with a line that
+[p114 s9.0] gives the trap's level and the severity of the threat it
+[p114 s9.0] poses. Following a general note on what the trap looks
+[p114 s9.0] like and how it functions are three paragraphs that tell
+[p114 s9.0] how the trap works in the game.
+[p114 s10.0] Level and Threat. A trap's level is actually a range of
+[p114 s10.0] levels, equivalent to one of the tiers of play (levels 1-4,
+[p114 s10.0] 5-10, 11-16, and 17-20), indicating the appropriate time
+[p114 s10.0] to use the trap in your campaign. Additionally, each trap
+[p114 s10.0] poses either a moderate, da ngerous, or deadly threat,
+[p114 s10.0] based on its particular details.
+[p114 s9.7] Trigger. A s imple trap activates when an event occurs
+[p114 s9.7] that triggers it. This entry in a trap's description gives
+[p114 s9.4] the location of the trigger and the activity that causes
+[p114 s9.4] the trap to activate.
+[p114 s9.6] Effect. A trap's effect occurs after it activates. The
+[p114 s9.6] trap might fire a dart, unleash a cloud of poison gas,
+[p114 s9.6] cause a bidden enclosure to open, and so on. This en-
+[p114 s9.6] try specifies what the trap targets, its attack bonus or
+[p114 s9.6] saving throw DC, and what happens on a hit or a failed
+[p114 s9.6] saving throw.
+[p114 s9.9] Countermeasures. Traps can be detected or defeated
+[p114 s9.9] in a variety of ways by using ability checks or magic.
+[p114 s9.9] This entry in a trap's description gives the means for
+[p114 s9.9] counteracting the trap. It also specifies what happens, if
+[p114 s9.9] anything, on a failed attempt to disable it.

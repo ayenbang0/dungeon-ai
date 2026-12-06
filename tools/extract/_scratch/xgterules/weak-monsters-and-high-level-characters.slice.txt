@@ -1,0 +1,369 @@
+# Weak Monsters and High-Level Characters slice lines 42-410
+[p90 s9.0] WEAK MONSTERS AND HIGH-LEVEL
+[p90 s8.9] CHARACTERS
+[p90 s8.9] To save space on the tables and keep them simple, some
+[p90 s8.9] of the lower challenge ratings are missing from the high-
+[p90 s8.9] er-level tables. For low challenge ratings not appearing
+[p90 s8.9] on the table, assume a 1:12 ratio, indicating that twelve
+[p90 s8.9] creatures of those challenge ratings are equivalent to
+[p90 s8.9] one character of a specific level.
+[p90 s10.2] STEP 4: SELECT MONSTERS
+[p90 s9.5] After using the tables from the previous step to deter-
+[p90 s9.5] mine the challenge ratings of the monsters in your en-
+[p90 s9.5] counter, you're ready to pick individual monsters. This
+[p90 s9.5] process is more of an art than a science.
+[p90 s9.5] In addition to assessing monsters by challenge rating,
+[p90 s9.5] it's important to look at how certain monsters might
+[p90 s5.0] IA,/\c,"'c,~i"'~ c, tol o{ .,,..i..,.io"'s is IAc.rJ..
+[p90 s8.7] l\01.A ,..,.J. I.At ~·Ui"'~ ,,,,.,J. .,..,.J. •c.ti"'~ IAc.t{ o{ llA ........
+[p90 s8.7] ll' s tc,sitr if '101.A cc,"' Lu1t G"' ''1' o"' <c,clA o"''·
+[p90 s9.7] So stick witlA l,.._, <l<v<"' lots· 0
+[p91 s8.4] MULTIPLE MONSTERS: lST-STH LEVEL
+[p91 s8.9] Character
+[p91 s8.9] ---------...hallenge Rating·-------
+[p91 s8.8] Level
+[p91 s8.8] 1st
+[p91 s8.8] 2nd
+[p91 s8.6] 3rd
+[p91 s8.6] 4th
+[p91 s8.6] 5th
+[p91 s9.2] 1/8
+[p91 s8.5] 1:2
+[p91 s8.5] 1:3
+[p91 s8.5] 1:5
+[p91 s8.5] 1:8
+[p91 s8.5] 1 :12
+[p91 s8.3] 1 /4
+[p91 s8.3] 1/2
+[p91 s8.3] 1
+[p91 s7.9] 5:1
+[p91 s7.9] 3:1
+[p91 s8.1] 2
+[p91 s8.1] 3
+[p91 s8.3] 1 :1
+[p91 s8.5] 1:2
+[p91 s8.5] 1:2
+[p91 s8.5] 1:4
+[p91 s8.5] 1:8
+[p91 s8.1] 3:1
+[p91 s8.6] 1 :1
+[p91 s8.6] 6:1
+[p91 s8.6] 1 :1
+[p91 s8.6] 2:1
+[p91 s8.6] 4:1
+[p91 s8.6] 6:1
+[p91 s8.6] 1:2
+[p91 s8.6] 1:1
+[p91 s8.6] 2:1
+[p91 s8.6] 4:1
+[p91 s8.5] 1:4
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.4] MULTIPLE MONSTERS: 6TH-10TH LEVEL
+[p91 s7.8] 4
+[p91 s8.0] 6:1
+[p91 s7.9] 3:1
+[p91 s8.1] 5
+[p91 s8.5] 5:1
+[p91 s8.5] 6
+[p91 s8.2] 6:1
+[p91 s8.9] Character
+[p91 s8.9] ------------Challenge Rating·------------
+[p91 s8.8] Level
+[p91 s8.5] 6th
+[p91 s8.5] 7th
+[p91 s8.5] 8th
+[p91 s8.5] 9th
+[p91 s8.5] 10th
+[p91 s9.1] 1/8
+[p91 s9.1] 1 :12
+[p91 s9.1] 1:12
+[p91 s8.5] 1:12
+[p91 s8.5] 1 :12
+[p91 s8.5] 1 :12
+[p91 s9.1] 1/4
+[p91 s9.1] 1:9
+[p91 s9.1] 1:12
+[p91 s8.5] 1:12
+[p91 s8.5] 1:12
+[p91 s8.5] 1:12
+[p91 s8.8] 1/2
+[p91 s8.8] 1:5
+[p91 s8.8] 1:6
+[p91 s8.5] 1:7
+[p91 s8.5] 1:8
+[p91 s8.5] 1:10
+[p91 s8.3] 1
+[p91 s8.5] 1:2
+[p91 s8.5] 1:3
+[p91 s8.5] 1:4
+[p91 s8.5] 1:4
+[p91 s8.5] 1:5
+[p91 s8.1] 2
+[p91 s8.6] 1 :1
+[p91 s8.6] l :1
+[p91 s8.5] 1:2
+[p91 s8.5] 1:2
+[p91 s8.5] 1:2
+[p91 s8.4] MULTIPLE MONSTERS: llTH-lSTH LEVEL
+[p91 s8.4] 3
+[p91 s8.4] 4
+[p91 s8.4] 5
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 4:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 1 :1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s7.9] 1:1
+[p91 s7.9] 1:1
+[p91 s7.9] 2:1
+[p91 s8.6] 1 :1
+[p91 s8.6] 1 :1
+[p91 s8.6] 2:1
+[p91 s8.5] 6
+[p91 s8.5] 5:1
+[p91 s8.2] 4:1
+[p91 s8.1] 3:1
+[p91 s8.1] 3:1
+[p91 s8.2] 2:1
+[p91 s8.5] 7
+[p91 s8.0] 6:1
+[p91 s8.1] 5:1
+[p91 s8.2] 4:1
+[p91 s8.2] 4:1
+[p91 s7.9] 3:1
+[p91 s8.4] 8
+[p91 s8.2] 6:1
+[p91 s7.9] 5:1
+[p91 s8.0] 4:1
+[p91 s8.1] 9
+[p91 s8.0] 6:1
+[p91 s7.9] 5:1
+[p91 s8.7] 10
+[p91 s8.0] 6:1
+[p91 s8.9] Character
+[p91 s8.9] Level
+[p91 s16.3] --------------\.hallenge Rating•-------------
+[p91 s8.4] 1
+[p91 s8.4] 2
+[p91 s8.4] 3
+[p91 s8.4] 4
+[p91 s8.4] 5
+[p91 s8.4] 6
+[p91 s8.0] 2:1
+[p91 s8.0] 2:1
+[p91 s8.6] 1 :1
+[p91 s8.6] 1 :1
+[p91 s8.1] 1 :1
+[p91 s9.1] 7
+[p91 s9.1] 8
+[p91 s9.1] 9
+[p91 s9.1] 10
+[p91 s9.1] 11
+[p91 s9.1] 12
+[p91 s9.1] 13
+[p91 s9.1] 14
+[p91 s9.1] 15
+[p91 s8.8] 11th
+[p91 s8.8] 12th
+[p91 s8.8] 13th
+[p91 s8.8] 14th
+[p91 s8.5] 15th
+[p91 s8.5] 1:6
+[p91 s8.5] 1:3
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 4:1
+[p91 s8.5] 5:1
+[p91 s8.5] 6:1
+[p91 s8.5] 1:8
+[p91 s8.5] 1:3
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 3:1
+[p91 s8.5] 4:1
+[p91 s8.5] 5:1
+[p91 s8.5] 6:1
+[p91 s8.1] 5:1
+[p91 s8.2] 4:1
+[p91 s8.2] 4:1
+[p91 s8.5] 1:9
+[p91 s8.5] 1:4
+[p91 s8.5] 1:2
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 3:1
+[p91 s8.5] 4:1
+[p91 s8.5] 6:1
+[p91 s7.9] 5:1
+[p91 s7.9] 5:1
+[p91 s7.9] 1:10
+[p91 s7.9] 1:4
+[p91 s7.9] 1:3
+[p91 s7.9] 1:2
+[p91 s7.9] 1:1
+[p91 s7.9] 1:12
+[p91 s7.9] 1:5
+[p91 s7.9] 1:3
+[p91 s7.9] 1:2
+[p91 s7.9] 1:1
+[p91 s8.3] MULTIPLE MONSTERS: 16TH-20TH LEVEL
+[p91 s8.5] 2:1
+[p91 s8.5] 1 :1
+[p91 s7.9] 2:1
+[p91 s7.9] 2:1
+[p91 s8.1] 3:1
+[p91 s8.0] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 4:1
+[p91 s7.9] 3:1
+[p91 s7.9] 3:1
+[p91 s8.0] 6:1
+[p91 s7.9] 5:1
+[p91 s7.9] 6:1
+[p91 s8.9] Character
+[p91 s8.7] Level
+[p91 s8.9] -----------------Challenge Rating·-----------------
+[p91 s8.4] 2
+[p91 s8.4] 3
+[p91 s8.4] 4
+[p91 s8.4] 5
+[p91 s8.4] 6
+[p91 s8.4] 7
+[p91 s8.4] 8
+[p91 s8.2] 2:1
+[p91 s8.6] 1 :1
+[p91 s8.1] 1 :1
+[p91 s8.3] l :1
+[p91 s8.6] 1 :1
+[p91 s8.3] 9
+[p91 s8.3] 10
+[p91 s8.3] 11
+[p91 s8.3] 12
+[p91 s8.3] 13
+[p91 s8.3] 14
+[p91 s7.9] 5:1
+[p91 s8.2] 4:1
+[p91 s8.2] 4:1
+[p91 s7.9] 3:1
+[p91 s7.9] 3:1
+[p91 s8.5] 15
+[p91 s7.9] 5:1
+[p91 s7.9] 4:1
+[p91 s8.2] 4:1
+[p91 s8.5] 4:1
+[p91 s7.9] 3:1
+[p91 s8.8] 16
+[p91 s8.2] 6:1
+[p91 s8.1] 5:1
+[p91 s7.9] 5:1
+[p91 s8.2] 4:1
+[p91 s8.2] 4:1
+[p91 s8.7] 17
+[p91 s8.7] 18
+[p91 s8.7] 19
+[p91 s8.7] 20
+[p91 s8.5] 16th
+[p91 s8.5] 17th
+[p91 s8.5] 18th
+[p91 s8.5] 19th
+[p91 s8.6] 20th
+[p91 s8.5] 1:5
+[p91 s8.5] 1:3
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 4:1
+[p91 s8.5] 4:1
+[p91 s8.5] 1:7
+[p91 s8.5] 1:4
+[p91 s8.5] 1:3
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 3:1
+[p91 s8.5] 6:1
+[p91 s8.0] 6:1
+[p91 s8.1] 5:1
+[p91 s8.0] 4:1
+[p91 s8.5] 1:7
+[p91 s8.5] 1:5
+[p91 s8.5] 1:3
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 3:1
+[p91 s8.5] 6:1
+[p91 s8.0] 6:1
+[p91 s7.9] 5:1
+[p91 s7.9] 1:8
+[p91 s7.9] 1:5
+[p91 s7.9] 1:3
+[p91 s7.9] 1:2
+[p91 s7.9] 1:2
+[p91 s7.9] 1:1
+[p91 s7.9] 1:1
+[p91 s7.9] 2:1
+[p91 s7.9] 2:1
+[p91 s7.9] 2:1
+[p91 s7.9] 3:1
+[p91 s7.9] 6:1
+[p91 s8.5] 5:1
+[p91 s8.5] 1:9
+[p91 s8.5] 1 :6
+[p91 s8.5] 1 :4
+[p91 s8.5] 1:2
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 6:1
+[p91 s9.9] stack up against your group. Hit points, attacks, and
+[p91 s9.9] saving throws are all usefuJ indicators. Compare the
+[p91 s9.9] damage a monster can deal to the hit point maximum of
+[p91 s9.9] each character. Be wary of any monster that is capable
+[p91 s9.9] of dropping a character with a single attack, unless you
+[p91 s9.9] are designing the fight to be especially deadly.
+[p91 s9.6] In the same way, compare the monsters' hit points to
+[p91 s9.6] the damage output of the party's strongest characters,
+[p91 s9.6] again looking for targets that can be killed with one
+[p91 s9.6] blow. Having a significant number of foes drop in the
+[p91 s9.6] first rounds of combat can make an encounter too easy.
+[p91 s9.7] Likewise, look at whether a monster's deadliest
+[p91 s9.7] abilities call for saving throws that most of the party
+[p91 s9.7] members are weak with, and compare the characters'
+[p91 s9.7] offensive abilities to the monsters' saving throws.
+[p91 s11.0] If the only creatures you can choose from at the de-
+[p91 s11.0] sired challenge rating aren't a good match for the char-
+[p91 s11.0] acters' statistics, don't be afraid to go back to step 3. By
+[p91 s11.0] altering your challenge rating targets and adjusting the
+[p91 s7.1] CHAPTER 2

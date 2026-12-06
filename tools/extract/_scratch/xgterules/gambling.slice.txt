@@ -1,0 +1,61 @@
+# Gambling slice lines 94-154
+[p131 s9.1] GAMBLI NG
+[p131 s9.1] Games of cha nce a re a way to ma ke a fortune-and per-
+[p131 s9.1] haps a better way to Jose one.
+[p131 s10.5] Resources. This activity requires one workweek of ef-
+[p131 s10.5] fort plus a stake of at least 10 gp, to a maximum of 1,000
+[p131 s10.5] gp or more, as you see fit.
+[p131 s9.8] R esolution. The cha racter must ma ke a series of
+[p131 s9.8] checks, with a DC determined at ra ndom based on the
+[p131 s9.8] quality of the competition that the character runs into.
+[p131 s9.8] Par t of the risk of gambling is that one never knows who
+[p131 s9.8] might end up sitting across the table.
+[p131 s9.6] The cha racter makes three checks: Wisdom (Insight),
+[p131 s9.6] Cha risma (Deception), and Charisma (Intimidation).
+[p131 s9.6] If the character has proficiency with a n appropriate
+[p131 s9.6] gaming set, that tool proficiency can replace the rele-
+[p131 s9.6] vant ski ll in any of the checks. The DC for each of the
+[p131 s9.6] checks is 5 + 2d10; generate a separate DC for each
+[p131 s9.6] one. Cons ult the Gambling Results table to see how the
+[p131 s9.6] character did.
+[p131 s8.7] GAMBLING RESULTS
+[p131 s8.6] Result
+[p131 s8.6] 0 successes
+[p131 s8.6] 1 success
+[p131 s8.6] 2 successes
+[p131 s8.6] 3 successes
+[p131 s8.6] Value
+[p131 s8.6] Lose all the money you bet, and accrue a
+[p131 s8.6] debt equal to that amount.
+[p131 s8.6] Lose ha lf the money you bet.
+[p131 s8.6] Gain the amount you bet plus half again
+[p131 s8.6] more.
+[p131 s8.6] Gain double the amount you bet.
+[p131 s10.2] Complications. Gambling tends to attract unsavory
+[p131 s10.2] individuals. The potential complications involved come
+[p131 s10.2] from run-ins with the law and associations with various
+[p131 s10.2] criminals tied to the activity. Every workweek spent
+[p131 s10.2] gambling brings a 10 percent chance of a complication,
+[p131 s10.2] examples of which a re on the Gambling Complica-
+[p131 s10.2] tions table.
+[p132 s8.6] GA M BLING CO MPLICAT ION S
+[p132 s8.1] d6
+[p132 s8.1] Complication
+[p132 s8.6] 2
+[p132 s8.5] 3
+[p132 s8.0] 4
+[p132 s8.3] 5
+[p132 s8.1] 6
+[p132 s8.1] You are accused of cheating. You decide whether
+[p132 s8.1] you actually did cheat or were framed.'~
+[p132 s8.3] The town guards raid the gambling hall and throw
+[p132 s8.1] you in jail/'
+[p132 s8.1] A noble in town loses badly to you and loudly vows
+[p132 s8.1] to get revenge.*
+[p132 s8.1] You won a sum from a low-ranking member of a
+[p132 s8.1] thieves' guild, and the guild wants its money back.
+[p132 s8.1] A local crime boss insists you start frequenting the
+[p132 s8.1] boss's gambling parlor and no others.
+[p132 s8.1] A high-stakes gambler comes to town and insists
+[p132 s8.1] that you take part in a game.
+[p132 s8.3] *Might involve a rival

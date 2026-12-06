@@ -1,0 +1,424 @@
+# Optional Class Features (Sorcerer) (tasha-s-cauldron-of-everything pp66-70) tables=[]
+[p66 s9.4] psychic blade as a bonus action on the same
+[p66 s9.4] turn, provided your other hand is free to create
+[p66 s9.4] it. The damage die of this bonus attack is 1d4, in
+[p66 s9.4] stead of 1d6.
+[p66 s9.4] SOUL BLADES ·
+[p66 s9.4] 9th-level Soulknife feature
+[p66 s9.4] Your Psychic Blades are now an expression of your
+[p66 s9.4] psi-suffused soul, giving you these powers that use
+[p66 s9.4] your Psionic Energy dice:
+[p66 s8.4] Homing Strikes. If you make an attack roll with
+[p66 s8.4] your Psychic Blades and miss the target, you can
+[p66 s9.4] roll one Psionic Energy die and add the number
+[p66 s9.4] rolled to the attack roll. If this causes the attack to
+[p66 s9.4] hit, you expend the Psionic Energy die.
+[p66 s8.4] Psychic Teleportation. As a bonus action, you
+[p66 s8.4] manifest one of your Psychic Blades, expend one
+[p66 s8.4] Psionic Energy die and roll it, and throw the blade at
+[p66 s8.4] an unoccupied space you can see, up to a number of
+[p66 s8.4] feet away equal to 10 times the number rolled. You
+[p66 s8.4] then teleport to that space, and the blade vanishes.
+[p66 s9.4] PSYCHIC VEIL
+[p66 s9.4] 13th-level Soulknife feature
+[p66 s9.4] You can weave a veil of psychic static to mask
+[p66 s9.4] yourself. As an action, you can magically become
+[p66 s9.4] invisible, along with anything you are wearing or
+[p66 s9.4] carrying, for 1 hour or until you dismiss this effect
+[p66 s9.4] (no action required). This invisibility ends early im
+[p66 s9.4] mediately after you deal damage to a creature or you
+[p66 s9.4] force a creature to make a saving throw.
+[p66 s9.4] Once you use this feature, you can't do so again
+[p66 s9.4] until you finish a long rest, unless you expend a
+[p66 s9.4] Psionic Energy die to use this feature again.
+[p66 s9.4] REND MIND
+[p66 s9.4] 17th-level Soulknife feature
+[p66 s9.4] You can sweep your Psychic Blades directly through
+[p66 s9.4] a creature's mind. When you use your Psychic
+[p66 s9.4] Blades to deal Sneak Attack damage to a creature,
+[p66 s9.4] you can force that target to make a Wisdom saving
+[p66 s9.4] throw (DC equal to 8 + your proficiency bonus +
+[p66 s9.4] your Dexterity modifier). If the save fails, the target
+[p66 s9.4] is stunned for 1 minute. The stunned target can re
+[p66 s9.4] peat the saving throw at the end of each of its turns,
+[p66 s9.4] ending the effect on itself on a success.
+[p66 s9.4] Once you use this feature, you can't do so again
+[p66 s9.4] until you finish a long rest, unless you expend three
+[p66 s9.4] Psionic Energy dice to use it again.
+[p66 s22.8] jl
+[p66 s17.8] SORCERER
+[p66 s9.4] The sorcerer class receives new features and sub
+[p66 s9.4] classes in this section.
+[p66 s12.9] OPTIONAL CLASS FEATURE S
+[p66 s9.4] You gain class features in the Player's Handbook
+[p66 s9.4] when you reach certain levels in your class. This
+[p66 s9.4] section offers additional features that you can gain
+[p66 s9.4] as a sorcerer. Unlike the features in the Player's
+[p66 s9.4] Handbook, you don't gain the features here automat
+[p66 s9.4] ically. Consulting with your DM, you decide whether
+[p66 s9.4] to gain a feature in this section if you meet the level
+[p66 s9.4] requirement noted in the feature's description.
+[p66 s9.4] These features can be selected separately from one
+[p66 s9.4] another; you can use some, all, or none of them.
+[p66 s9.8] ADDITIONAL SORCERER SPELLS
+[p66 s9.4] 1st-level sorcerer feature
+[p66 s9.4] The spells in the following list expand the sorcerer
+[p66 s9.4] spell list in the Player's Handbook. The list is orga
+[p66 s9.4] nized by spell level, not character level. If a spell can
+[p66 s9.4] be cast as a ritual, the ritual tag appears after the
+[p66 s9.4] spell's name. Each spell is in the Player's Handbook,
+[p66 s9.4] unless it has an asterisk (a spell in chapter 3). Xana
+[p66 s9.4] thar's Guide to Everything also offers more spells.
+[p66 s7.7] CA N TR I P (o LEVEL)
+[p66 s7.7] Booming blade'"
+[p66 s7.7] Green-flame blade''
+[p66 s7.7] Lightning lure'"
+[p66 s7.7] Mind sliver''
+[p66 s7.7] Sword burst"'
+[p66 s7.7] l ST LEVEL
+[p66 s7.7] Grease
+[p66 s7.7] Tasha's caustic brew"'
+[p66 s7.7] 2 N D LEVEL
+[p66 s7.7] Flame blade
+[p66 s7.7] Flaming sphere
+[p66 s7.7] Magic weapon
+[p66 s7.7] Tasha's mind whip''
+[p66 s7.7] 3RD LEVEL
+[p66 s7.7] Intellect fortress"'
+[p66 s7.7] Vampiric touch
+[p66 s7.7] 4TH LEVEL
+[p66 s7.7] Fire shield
+[p66 s7.7] STH LEVEL
+[p66 s7.7] Bigby's hand
+[p66 s7.7] 6TH LEVEL
+[p66 s7.7] Flesh to stone
+[p66 s7.7] Otiluke's freezing sphere
+[p66 s7.7] Tasha's otherworldly guise*
+[p66 s7.7] ]TH LEVEL
+[p66 s9.4] Dream of the blue veil*
+[p66 s7.7] 8TH LEVEL
+[p66 s7.7] Demi plane
+[p66 s7.7] 9TH LEVEL
+[p66 s7.7] Blade of disaster'"
+[p66 s7.2] CHAPTER 1 I CHARACTER OPTIONS
+[p66 s7.2] 65
+[p67 s9.8] METAMAGIC OPTIONS
+[p67 s9.4] 3rd-level sorcerer feature
+[p67 s9.4] When you choose Metamagic options, you have ac
+[p67 s9.4] cess to the following additional options.
+[p67 s9.4] SEEKING SPELL
+[p67 s9.4] If you make an attack roll for a spell and miss, you
+[p67 s9.4] can spend 2 sorcery points to reroll the d20, and
+[p67 s9.4] you must use the new roll.
+[p67 s9.4] You can use Seeking Spell even if you have al
+[p67 s9.4] ready used a different Metamagic option during the
+[p67 s9.4] casting of the spell.
+[p67 s9.4] TRANSMUTED SPELL
+[p67 s9.4] When you cast a spell that deals a type of damage
+[p67 s9.4] from the following list, you can spend 1 sorcery
+[p67 s9.4] point to change that damage type to one of the
+[p67 s9.4] other listed types: acid, cold, fire, lightning, poi
+[p67 s9.4] son, thunder.
+[p67 s9.8] SORCEROUS VERSATILITY
+[p67 s9.4] 4th-level sorcerer feature
+[p67 s9.4] Whenever you reach a level in this class that grants
+[p67 s9.4] the Ability Score Improvement feature, you can do
+[p67 s9.4] one of the following, representing the magic within
+[p67 s9.4] you flowing in new ways:
+[p67 s2.8] • Replace one of the options you chose for the
+[p67 s2.8] Metamagic feature with a different Metamagic op
+[p67 s2.8] tion available to you.
+[p67 s2.8] • Replace one cantrip you learned from this class's
+[p67 s2.8] Spellcasting feature with another cantrip from the
+[p67 s2.8] sorcerer spell list.
+[p67 s9.8] MAGICAL GUIDANCE
+[p67 s9.4] 5th-level sorcerer feature
+[p67 s9.4] You can tap into your inner wellspring of magic to
+[p67 s9.4] try to conjure success from failure. When you make
+[p67 s9.4] an ability check that fails, you can spend 1
+[p67 s9.4] sorcery point to reroll the d20, and you must
+[p67 s9.4] use the new roll, potentially turning the fail-
+[p67 s9.4] ure into a success.
+[p67 s7.2] 66
+[p67 s7.2] CHAPTER l I CHA RACTER OPTIONS
+[p67 s12.9] SORCEROUS ORIGINS
+[p67 s9.4] At 1st level, a sorcerer gains the Sorcerous Origin
+[p67 s9.4] feature, which offers you the choice of a subclass.
+[p67 s9.4] The following options are available to you when
+[p67 s9.4] making that choice: the Aberrant Mind and the
+[p67 s9.4] Clockwork Soul.
+[p67 s9.8] ABERRANT MIND
+[p67 s9.6] Te tAcle\1 p\ychic power\, bei \ froM beyo ci the
+[p67 s9.6] \fAY\-o e per\o '\ bAci cireAM i\ AMfher per\o '\
+[p67 s9.6] ooci tiMe.
+[p67 s13.9] TASNA ·
+[p67 s9.4] An alien influence has wrapped its tendrils around
+[p67 s9.4] your mind, giving you psionic power. You can now
+[p67 s9.4] touch other minds with that power and alter the
+[p67 s9.4] world around you by using it to control the magical
+[p67 s9.4] energy of the multiverse. Will this power shine from
+[p67 s9.4] you as a hopeful beacon to others? Or will you be a
+[p67 s9.4] source of terror to those who feel the stab of your
+[p67 s9.4] mind and witness the strange manifestations of
+[p67 s9.4] your might?
+[p67 s5.5] A SORCERER USES
+[p67 s5.5] TRANSMUTED SPELL.
+[p68 s9.4] As an Aberrant Mind sorcerer, you decide how you
+[p68 s9.4] acquired your powers. Were you born with them?
+[p68 s9.4] Or did an event later in life leave you shining with
+[p68 s9.4] psionic awareness? Consult the Aberrant Origins
+[p68 s9.4] table for a possible origin of your power.
+[p68 s10.6] ABERRANT ORIGINS
+[p68 s10.6] d6
+[p68 s10.6] Origin
+[p68 s8.1] You were exposed to the Far Realm's warping in
+[p68 s8.1] fluence. You are convinced that a tentacle is now
+[p68 s8.1] growing on you, but no one else can see it.
+[p68 s8.1] 2
+[p68 s8.1] A psychic wind from the Astral Plane carried
+[p68 s8.1] psionic energy to you. When you use your powers,
+[p68 s8.1] faint motes of light sparkle around you.
+[p68 s8.1] 3
+[p68 s8.1] You once suffered the dominating powers of an
+[p68 s8.1] aboleth, leaving a psychic splinter in your mind.
+[p68 s8.1] 4
+[p68 s8.1] You were implanted with a mind flayer tadpole, but
+[p68 s8.1] the ceremorphosis never completed. And now its
+[p68 s8.1] psionic power is yours. When you use it, your flesh
+[p68 s8.1] shines with a strange mucus.
+[p68 s8.1] 5
+[p68 s8.1] As a child, you had an imaginary friend that looked
+[p68 s8.1] like a flu mph or a strange platypus-like creature.
+[p68 s8.1] One day, it gifted you with psionic powers, which
+[p68 s8.1] have ended up being not so imaginary.
+[p68 s8.1] 6
+[p68 s8.1] Your nightmares whisper the truth to you: your
+[p68 s8.1] psionic powers are not your own. You draw them
+[p68 s8.1] from your parasitic twin!
+[p68 s11.2] Ps10N1c SPELLS
+[p68 s11.2] 1st-level Aberrant Mind feature
+[p68 s9.4] You learn additional spells when you reach certain
+[p68 s9.4] levels in this class, as shown on the Psionic Spells
+[p68 s9.4] table. Each of these spells counts as a sorcerer spell
+[p68 s9.4] for you, but it doesn't count against the number of
+[p68 s9.4] sorcerer spells you know.
+[p68 s9.4] Whenever you gain a sorcerer level, you can re
+[p68 s9.4] place one spell you gained from this feature with
+[p68 s9.4] another spell of the same level. The new spell must
+[p68 s9.4] be a divination or an enchantment spell from the
+[p68 s9.4] sorcerer, warlock, or wizard spell list.
+[p68 s10.6] PSIONIC SPELLS
+[p68 s10.6] Sorcerer Level Spells
+[p68 s8.1] l st
+[p68 s8.1] arms of Hadar, dissonant whispers,
+[p68 s9.4] mind sliver
+[p68 s8.1] 3rd
+[p68 s8.1] calm emotions, detect thoughts
+[p68 s8.1] 5th
+[p68 s8.1] hunger of Hadar, sending
+[p68 s8.1] 7th
+[p68 s8.1] Evard's black tentacles, summon aberration
+[p68 s8.1] (a spell in chapter 3)
+[p68 s8.1] 9th
+[p68 s8.1] Rary's telepathic bond, telekinesis
+[p68 s9.4] TELEPATHIC SPEECH
+[p68 s9.4] 1st-level Aberrant Mind feature
+[p68 s5.5] T1E F C I N G
+[p68 s5.5] ABERRl\NT M I N O
+[p68 s9.4] You can form a telepathic connection between your
+[p68 s9.4] mind and the mind of another. As a bonus action,
+[p68 s9.4] choose one creature you can see within 30 feet
+[p68 s9.4] of you. You and the chosen creature can speak
+[p68 s9.4] telepathically with each other while the two of you
+[p68 s9.4] are within a number of miles of each other equal to
+[p68 s9.4] your Charisma modifier (minimum of 1 mile). To un
+[p68 s9.4] derstand each other, you each must speak mentally
+[p68 s9.4] in a language the other knows.
+[p68 s9.4] The telepathic connection lasts for a number of
+[p68 s9.4] minutes equal to your sorcerer level. It ends early if
+[p68 s9.4] you are incapacitated or die or if you use this ability
+[p68 s9.4] to form a connection with a different creature.
+[p68 s7.2] CHAPTER 1 I C H A RACTER OPTIONS
+[p68 s7.2] 67
+[p69 s11.2] PSIONIC SORCERY
+[p69 s11.2] 6th-level Aberrant Mind feature
+[p69 s9.4] When you cast any spell of 1st level or higher from
+[p69 s9.4] your Psionic Spells feature, you can cast it by ex
+[p69 s9.4] pending a spell sl()t as normal or by spending a
+[p69 s9.4] number of sorcery points equal to the spell's level.
+[p69 s9.4] If you cast the spell using sorcery points, it requires
+[p69 s9.4] no verbal or somatic components, and it requires no
+[p69 s9.4] material components, unless they are consumed by
+[p69 s9.4] the spell.
+[p69 s11.2] PSYCHIC DEFENSES
+[p69 s11.2] 6th-level Aberrant Mind feature
+[p69 s9.4] You gain resistance to psychic damage, and you
+[p69 s9.4] have advantage on saving throws against being
+[p69 s9.4] charmed or frightened.
+[p69 s11.2] REVELATION IN FLESH
+[p69 s11.2] 14th-level Aberrant Mind feature
+[p69 s9.4] You can unleash the aberrant truth hidden within
+[p69 s9.4] yourself. As a bonus action, you can spend 1 or
+[p69 s9.4] more sorcery points to magically transform your
+[p69 s9.4] body for 10 minutes. For each sorcery point you
+[p69 s9.4] spend, you can gain one of the following benefits of
+[p69 s9.4] your choice, the effects of which last until the trans
+[p69 s9.4] formation ends:
+[p69 s2.8] • You can see any invisible creature within 60 feet
+[p69 s2.8] of you, provided it isn't behind total cover. Your
+[p69 s2.8] eyes also turn black or become writhing sen
+[p69 s2.8] sory tendrils.
+[p69 s2.8] • You gain a flying speed equal to your walking
+[p69 s2.8] speed, and you can hover. As you fly, your skin
+[p69 s2.8] glistens with mucus or shines with an other
+[p69 s2.8] worldly light.
+[p69 s2.8] • You gain a swimming speed equal to twice your
+[p69 s2.8] walking speed, and you can breathe underwa
+[p69 s2.8] ter. Moreover, gills grow from your neck or fan
+[p69 s2.8] out from behind your ears, your fingers become
+[p69 s2.8] webbed, or you grow writhing cilia that extend
+[p69 s2.8] through your clothing.
+[p69 s2.8] • Your body, along with any equipment you are
+[p69 s2.8] wearing or carrying, becomes slimy and pliable.
+[p69 s2.8] You can move through any space as narrow as
+[p69 s9.4] 1 inch without squeezing, and you can spend 5
+[p69 s9.4] feet of movement to escape from nonmagical re
+[p69 s9.4] straints or being grappled.
+[p69 s11.2] WARPING IMPLOSION
+[p69 s9.4] 18th-level Aberrant Mind feature
+[p69 s9.4] You can unleash yqur aberrant power as a
+[p69 s9.4] space-warping anomaly. As an action, you can tele
+[p69 s9.4] port to an unoccupied space you can see within 120
+[p69 s9.4] feet of you. Immediately after you disappear, each
+[p69 s9.4] creature within 30 feet of the space you left must
+[p69 s9.4] make a Strength saving throw. On a failed save,
+[p69 s9.4] a creature takes 3d10 force damage and is pulled
+[p69 s7.2] 68
+[p69 s7.2] CHAPTER 1 I CHARACTER OPTIONS
+[p69 s9.4] straight toward the space you left, ending in an
+[p69 s9.4] unoccupied space as close to your former space as
+[p69 s9.4] possible. On a successful save, the creature takes
+[p69 s9.4] half as much damage and isn't pulled.
+[p69 s9.4] Once you use this feature, you can't do so again
+[p69 s9.4] until you finish a long rest, unless you spend 5 sor
+[p69 s9.4] cery points to use it again.
+[p69 s9.8] CLOCKWORK SOUL
+[p69 s8.9] I rimly tell people I lpeAk MoEro becl.\IA\e1 i vAriAbly,
+[p69 s8.9] they j1A1t WI.\ + to leAr how to <_1Ar\e1 \o let'1 et tht\
+[p69 s8.9] 01At of the WAY MW.
+[p69 s9.6] èe\\o o e: "beep boop" " E other 1IAM\.
+[p69 s9.4] The cosmic force of order has suffused you with
+[p69 s9.4] magic. That power arises from Mechanus or a
+[p69 s9.4] realm like it-a plane of existence shaped entirely by
+[p69 s9.4] clockwork efficiency. You, or someone from your lin
+[p69 s9.4] eage, might have become entangled in the machina
+[p69 s9.4] tions of the modrons, the orderly beings who inhabit
+[p69 s9.4] Mechanus. Perhaps your ancestor even took part in
+[p69 s9.4] the Great Modron March. Whatever its origin within
+[p69 s9.4] you, the power of order can seem strange to others,
+[p69 s9.4] but for you, it is part of a vast and glorious system.
+[p69 s11.2] CLOCKWORK MAGIC
+[p69 s11.2] 1st-level Clockwork Soul feature
+[p69 s9.4] You learn additional spells when you reach certain
+[p69 s9.4] levels in this class, as shown on the Clockwork
+[p69 s9.4] Spells table. Each of these spells counts as a sor
+[p69 s9.4] cerer spell for you, but it doesn't count against the
+[p69 s9.4] number of sorcerer spells you know.
+[p69 s9.4] Whenever you gain a sorcerer level, you can re
+[p69 s9.4] place one spell you gained from this feature with
+[p69 s9.4] another spell of the same level. The new spell must
+[p69 s9.4] be an abjuration or a transmutation spell from the
+[p69 s9.4] sorcerer, warlock, or wizard spell list.
+[p69 s10.6] CLOCKWORK SPELLS
+[p69 s10.6] Sorcerer Level
+[p69 s10.6] Spells
+[p69 s8.1] 1 st
+[p69 s8.1] alarm, protection from evil and good
+[p69 s8.1] 3rd
+[p69 s8.1] aid, lesser restoration
+[p69 s8.1] 5th
+[p69 s8.1] dispel magic, protection from energy
+[p69 s8.1] 7th
+[p69 s8.1] freedom of movement, summon construct
+[p69 s8.1] (a spell in chapter 3)
+[p69 s8.1] 9th
+[p69 s8.1] greater restoration, wall of force
+[p69 s9.4] In addition, consult the Manifestations of Order
+[p69 s9.4] table and choose or randomly determine a way your
+[p69 s9.4] connection to order manifests while you are casting
+[p69 s9.4] any of your sorcerer spells.
+[p70 s10.6] MANI FESTATIONS OF ORDER
+[p70 s10.6] d6 Manifestation
+[p70 s8.1] Spectral cogwheels hover behind you.
+[p70 s8.1] 2
+[p70 s8.1] The hands of a clock spin in your eyes.
+[p70 s8.1] 3
+[p70 s8.1] Your skin glows with a brassy sheen.
+[p70 s6.9] 4
+[p70 s6.9] Floating equations and geometric objects overlay
+[p70 s8.1] your body.
+[p70 s8.1] 5
+[p70 s8.1] Your spellcasting focus temporarily takes the form
+[p70 s8.1] of a Tiny clockwork mechanism.
+[p70 s8.1] 6
+[p70 s8.1] The ticking of gears or ringing of a clock can be
+[p70 s8.1] heard by you and those affected by your magic.
+[p70 s11.2] RESTORE BALANCE
+[p70 s11.2] 1st-level Clockwork Soul feature
+[p70 s9.4] Your connection to the plane of absolute order al
+[p70 s9.4] lows you to equalize chaotic moments. When a crea
+[p70 s9.4] ture you can see within 60 feet of you is about to roll
+[p70 s9.4] a d20 with advantage or disadvantage, you can use
+[p70 s9.4] your reaction to prevent the roll from being affected
+[p70 s9.4] by advantage and disadvantage.
+[p70 s9.4] You can use this feature a number of times equal
+[p70 s9.4] to your proficiency bonus, and you regain all ex
+[p70 s9.4] pended uses when you finish a long rest.
+[p70 s11.2] BASTION OF LAW
+[p70 s11.2] 6th-level Clockwork Soul feature
+[p70 s9.4] You can tap into the grand equation of existence to
+[p70 s9.4] imbue a creature with a shimmering shield of order.
+[p70 s9.4] As an action, you can expend 1 to 5 sorcery points
+[p70 s9.4] to create a magical ward around yourself or another
+[p70 s9.4] creature you can see within 30 feet of you. The ward
+[p70 s9.4] lasts until you finish a long rest or until you use this
+[p70 s9.4] feature again.
+[p70 s9.4] The ward is represented by a number of d8s equal
+[p70 s9.4] to the number of sorcery points spent to create it.
+[p70 s9.4] When the warded creature takes damage, it can ex
+[p70 s9.4] pend a number of those dice, roll them, and reduce
+[p70 s9.4] the damage taken by the total rolled on those dice.
+[p70 s11.2] TRANCE OF ORDER
+[p70 s11.2] 14th-level Clockwork Soul feature
+[p70 s9.4] You gain the ability to align your consciousness to
+[p70 s9.4] the endless calculations of Mechanus. As a bonus
+[p70 s9.4] action, you can enter this state for 1 minute. For the
+[p70 s9.4] duration, attack rolls against you can't benefit from
+[p70 s9.4] advantage, and whenever you make an attack roll,
+[p70 s9.4] an ability check, or a saving throw, you can treat a
+[p70 s9.4] roll of 9 or lower on the d20 as a 10.
+[p70 s9.4] Once you.use .this bonus action, you can't use it
+[p70 s9.4] again until you finish a long rest, unless you spend 5
+[p70 s9.4] sorcery points to use it again.
+[p70 s5.5] liuMAN C cocKWORK Souc
+[p70 s11.2] CLOCKWORK CAVALCADE
+[p70 s11.2] 18th-level Clockwork Soul feature
+[p70 s9.4] You summon spirits of order to expunge disorder
+[p70 s9.4] around you. As an action, you summon the spirits in
+[p70 s9.4] a 30-foot cube originating from you. The spirits look
+[p70 s9.4] like modrons or other constructs of your choice.
+[p70 s9.4] The spirits are intangible and invulnerable, and they
+[p70 s9.4] create the following effects within the cube before
+[p70 s9.4] vanishing:
+[p70 s2.8] • The spirits restore up to 100 hit points, divided
+[p70 s2.8] as you choose among any number of creatures of
+[p70 s2.8] your choice in the cube.
+[p70 s2.8] • Any damaged objects entirely in the cube are re
+[p70 s2.8] paired instantly.
+[p70 s2.8] • Every spell of 6th level or lower ends on creatures
+[p70 s2.8] and objects of your choice in the cube.
+[p70 s9.4] Once you use this action, you can't use it again un
+[p70 s9.4] til you finish a long rest, unless you spend 7 sorcery
+[p70 s9.4] points to use it again.
+[p70 s7.2] C H A PTER 1 I CHARACTER OPTIONS
+[p70 s7.2] 69

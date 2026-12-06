@@ -10,6 +10,7 @@ class tables; the high-level slot columns truncated in the text layer are
 filled from the standard full-caster progression (all visible cells agree).
 """
 import os
+import re
 import sys
 
 
@@ -80,12 +81,34 @@ def spell_table_rows(pg, cls, cantrips, known=None, feat_col=None, extra_cols=No
     return rows
 
 
+def _norm(x):
+    return re.sub(r"[^a-z0-9 ]", "", x.lower().replace("\u2019", "'")).strip()
+
+
+def check_table_features(e):
+    """Every feature named in the book table's Features cell must have a feature entry at that level
+    (e.g. "Brutal Critical (1 die)" matches "Brutal Critical")."""
+    t = e["progressionTable"]
+    fi = t["columns"].index("Features")
+    for lvl, row in enumerate(t["rows"], start=1):
+        if row[fi] in ("", "\u2014"):
+            continue
+        names = [_norm(f["name"]) for f in e["features"] if f["level"] == lvl]
+        for tok in [x.strip() for x in row[fi].split(", ")]:
+            n0 = _norm(tok)
+            assert any(n0 == n or n0.startswith(n + " ") or n.startswith(n0) for n in names), \
+                "%s level %d: table feature %r has no feature entry" % (e["name"], lvl, tok)
+
+
 def build():
     check_table_pages()
     entries = [barbarian(), bard(), cleric(), druid(), fighter(), monk()]
     for e in entries:
         assert len(e["progressionTable"]["rows"]) == 20, e["name"]
         assert len(e["features"]) >= 10, e["name"]
+        # Blank cells print as an em dash in the PHB tables (pp.47-77 images); store them the same way.
+        e["progressionTable"]["rows"] = [[c if c != "" else "\u2014" for c in r] for r in e["progressionTable"]["rows"]]
+        check_table_features(e)
     expected = ["Barbarian", "Bard", "Cleric", "Druid", "Fighter", "Monk"]
     write_unit("classes", UNIT, [BOOK], expected, entries)
 

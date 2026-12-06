@@ -1,124 +1,76 @@
 {
  "Acid Splash": {
-  "classes": [
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Hurl acid at one foe in range, or two standing close; Dexterity save or take acid damage. Damage grows at higher caster level.",
   "higherLevels": "Damage rises to 2d6 at 5th level, 3d6 at 11th, 4d6 at 17th."
  },
  "Aid": {
-  "classes": [
-   "Cleric",
-   "Paladin"
-  ],
   "summary": "Bolster up to three allies: current and maximum hit points rise by 5 for 8 hours.",
-  "higherLevels": "The increase grows by 5 for each slot above 2nd."
+  "higherLevels": "The increase grows by 5 for each slot above 2nd.",
+  "stats": {
+   "m": "a tiny strip of white cloth"
+  }
  },
  "Alarm": {
-  "classes": [
-   "Ranger",
-   "Wizard"
-  ],
   "summary": "Ward a door, window, or 20-foot area for 8 hours. You choose mental or audible alert; named creatures never trigger it."
  },
  "Alter Self": {
-  "classes": [
-   "Sorcerer",
-   "Wizard"
-  ],
-  "summary": "Reshape your body while concentrating: breathe underwater with a swim speed, change appearance, or grow fangs and claws. Swap options with an action."
+  "summary": "Reshape your body while concentrating: breathe underwater with a swim speed, change appearance, or grow fangs and claws. Swap options with an action.",
+  "stats": {
+   "duration": "Concentration, up to 1 hour"
+  }
  },
  "Animal Friendship": {
-  "classes": [
-   "Bard",
-   "Druid",
-   "Ranger"
-  ],
   "summary": "Charm a beast of low intelligence that sees and hears you for a day. The charm ends if the beast is harmed.",
   "higherLevels": "One extra beast for each slot above 1st."
  },
  "Animal Messenger": {
-  "classes": [
-   "Bard",
-   "Druid",
-   "Ranger"
-  ],
   "summary": "Send a Tiny beast as a courier to a place you have visited, carrying a short spoken message. It travels toward the target for up to a day."
  },
  "Animal Shapes": {
-  "classes": [
-   "Druid"
-  ],
   "summary": "Turn willing creatures you see into beasts of challenge 4 or lower, choosing new forms with your action. Lasts a day with concentration.",
   "mech": {
    "conditions": null
   }
  },
  "Animate Dead": {
-  "classes": [
-   "Cleric",
-   "Wizard"
-  ],
   "summary": "Raise bones or a corpse as a skeleton or zombie servant. Command your creations with a bonus action; recast to keep control.",
   "higherLevels": "Animate or retain two more undead for each slot above 3rd."
  },
  "Animate Objects": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Bring up to ten loose objects to life as constructs that obey your bonus-action commands while you concentrate.",
   "higherLevels": "Four more objects for each slot above 5th."
  },
  "Antilife Shell": {
-  "classes": [
-   "Druid"
-  ],
-  "summary": "A 10-foot barrier moves with you, blocking living creatures from passing while letting undead, constructs, spells, and long weapons through."
+  "summary": "A 10-foot barrier moves with you, blocking living creatures from passing while letting undead, constructs, spells, and long weapons through.",
+  "stats": {
+   "range": "Self (10-foot radius)"
+  }
  },
  "Antimagic Field": {
-  "classes": [
-   "Cleric",
-   "Wizard"
-  ],
   "summary": "A 10-foot sphere around you suppresses all magic: spells fail, summoned beings vanish, items turn mundane. It moves with you while you concentrate.",
   "mech": {
    "area": "10-foot-radius sphere"
+  },
+  "stats": {
+   "range": "Self (10-foot-radius sphere)"
   }
  },
  "Antipathy/Sympathy": {
-  "classes": [
-   "Druid",
-   "Wizard"
-  ],
-  "summary": "Invest a target with an aura that attracts or repels a chosen kind of creature for 10 days; victims save or obey the pull."
+  "summary": "Invest a target with an aura that attracts or repels a chosen kind of creature for 10 days; victims save or obey the pull.",
+  "stats": {
+   "m": "either a lump of alum soaked in vinegar for the antipathy effect or a drop of honey for the sympathy effect"
+  }
  },
  "Arcane Eye": {
-  "classes": [
-   "Wizard"
-  ],
   "summary": "Create an invisible scrying eye with darkvision; move it with your action and see through it for up to an hour of concentration."
  },
  "Arcane Gate": {
-  "classes": [
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Open two linked teleportation rings up to 500 feet apart; creatures stepping into one emerge from the other while you concentrate."
  },
  "Arcane Lock": {
-  "classes": [
-   "Wizard"
-  ],
   "summary": "Magically lock a door or container until dispelled; you choose who may pass and can set a bypass password. Knock suppresses it briefly."
  },
  "Armor of Agathys": {
-  "classes": [
-   "Warlock"
-  ],
   "summary": "Gain 5 temporary hit points for an hour; attackers who hit you in melee take 5 cold damage while the ward lasts.",
   "higherLevels": "Ward and damage both rise by 5 for each slot above 1st.",
   "mech": {
@@ -134,596 +86,380 @@
   }
  },
  "Arms of Hadar": {
-  "classes": [
-   "Warlock"
-  ],
   "summary": "Dark tendrils lash creatures within 10 feet; Strength save or take necrotic damage and lose reactions until next turn, half on success.",
   "higherLevels": "Damage rises by 1d6 for each slot above 1st."
  },
  "Astral Projection": {
-  "classes": [
-   "Cleric",
-   "Warlock",
-   "Wizard"
-  ],
-  "summary": "Project yourself and companions as astral bodies, leaving material forms in suspended animation until the cord is cut or you return."
+  "summary": "Project yourself and companions as astral bodies, leaving material forms in suspended animation until the cord is cut or you return.",
+  "stats": {
+   "m": "for each creature you affect with this spell, you must provide one jacinth worth at least 1,000 gp and one ornately carved bar of silver worth at least 100 gp, all of which the spell consumes"
+  }
  },
  "Augury": {
-  "classes": [
-   "Cleric"
-  ],
   "summary": "Receive a weal-or-woe omen about a course of action planned within 30 minutes; unclear futures read as nothing."
  },
  "Aura of Life": {
-  "classes": [
-   "Paladin"
-  ],
   "summary": "A 30-foot aura grants necrotic resistance, protects hit point maximums, and revives fallen allies at 1 hit point on their turns."
  },
  "Aura of Purity": {
-  "classes": [
-   "Paladin"
-  ],
   "summary": "A 30-foot aura purifies the air and grants poison resistance plus saving help against several debilitating conditions while you concentrate.",
   "mech": {
    "conditions": null
   }
  },
  "Aura of Vitality": {
-  "classes": [
-   "Paladin"
-  ],
   "summary": "Sustain a 30-foot healing aura; spend a bonus action each round to restore hit points to a creature inside while concentrating."
  },
  "Awaken": {
-  "classes": [
-   "Bard",
-   "Druid"
-  ],
   "summary": "Grant a beast or plant humanlike intelligence and speech; it stays friendly if you treat it well. Costs a precious agate, consumed."
  },
  "Bane": {
-  "classes": [
-   "Bard",
-   "Cleric"
-  ],
   "summary": "Curse up to three foes to subtract 1d4 from attacks and saving throws while you concentrate.",
   "higherLevels": "One more target for each slot above 1st."
  },
  "Banishing Smite": {
-  "classes": [
-   "Paladin"
-  ],
   "summary": "Charge a weapon strike with force damage; a weakened target you hit is banished to its home plane while you concentrate."
  },
  "Banishment": {
-  "classes": [
-   "Cleric",
-   "Paladin",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Exile a creature you see; outsiders vanish for a minute while natives leave entirely. Dropped concentration returns them.",
-  "higherLevels": "One more target for each slot above 4th."
+  "higherLevels": "One more target for each slot above 4th.",
+  "mech": {
+   "conditions": [
+    "incapacitated"
+   ]
+  },
+  "stats": {
+   "m": "an item distasteful to the target"
+  }
  },
  "Barkskin": {
-  "classes": [
-   "Druid",
-   "Ranger"
-  ],
-  "summary": "Toughen a willing creature so its armor class cannot drop below 16 while you concentrate."
+  "summary": "Toughen a willing creature so its armor class cannot drop below 16 while you concentrate.",
+  "stats": {
+   "m": "a handful of oak bark"
+  }
  },
  "Beacon of Hope": {
-  "classes": [
-   "Cleric"
-  ],
   "summary": "Bless allies with advantage on death and Wisdom saves, and let them recover full hit points from healing dice while you concentrate.",
   "mech": {
    "save": null
   }
  },
  "Beast Sense": {
-  "classes": [
-   "Druid",
-   "Ranger"
-  ],
   "summary": "Touch a willing beast and see and hear through its senses for up to an hour while concentrating."
  },
  "Bestow Curse": {
-  "classes": [
-   "Bard",
-   "Cleric",
-   "Wizard"
-  ],
   "summary": "Lay a curse on a foe: crippled ability, wasted actions, or your own strikes empowered against it. Wisdom save resists.",
   "higherLevels": "Longer durations at higher slots, lasting until dispelled with a 9th-level slot."
  },
  "Bigby's Hand": {
-  "classes": [
-   "Wizard"
-  ],
   "summary": "Conjure a Huge force hand you direct with a bonus action to strike, shove, grapple, or shield allies while concentrating.",
-  "higherLevels": "More damage and toughness for each slot above 5th."
+  "higherLevels": "More damage and toughness for each slot above 5th.",
+  "mech": {
+   "scaling": {
+    "perSlotLevelDice": "2d8"
+   }
+  }
  },
  "Blade Barrier": {
-  "classes": [
-   "Cleric"
-  ],
   "summary": "Raise a long wall of whirling blades; crossing creatures take slashing damage, halved on a Dexterity save. Lasts 10 minutes concentrating."
  },
  "Blade Ward": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Take a warding stance: bludgeoning, piercing, and slashing damage against you is halved until your next turn ends."
  },
  "Bless": {
-  "classes": [
-   "Cleric",
-   "Paladin"
-  ],
   "summary": "Bless three allies to add 1d4 to attack rolls and saving throws while you concentrate.",
   "higherLevels": "One more target for each slot above 1st."
  },
  "Blight": {
-  "classes": [
-   "Druid",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Drain a creature for necrotic damage, worse against plants; Constitution save halves it.",
   "higherLevels": "Damage rises by 1d8 for each slot above 4th."
  },
  "Blinding Smite": {
-  "classes": [
-   "Paladin"
-  ],
   "summary": "Charge a strike with radiant damage that can blind the foe; Constitution save resists the blindness while you concentrate."
  },
  "Blindness/Deafness": {
-  "classes": [
-   "Bard",
-   "Cleric",
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Blind or deafen a foe until it saves at the end of one of its turns.",
   "higherLevels": "One more target for each slot above 2nd."
  },
  "Blink": {
-  "classes": [
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Flicker to the Ethereal Plane at each of your turns' ends and return nearby; attacks against you often miss outright."
  },
  "Blur": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Warp your outline so attackers strike with disadvantage while you concentrate."
  },
  "Branding Smite": {
-  "classes": [
-   "Paladin"
-  ],
   "summary": "Strike with radiant damage that outlines an invisible foe and stops it hiding while you concentrate.",
   "mech": {
-   "area": null
-  }
+   "area": null,
+   "damage": [
+    {
+     "dice": "2d6",
+     "type": "radiant"
+    }
+   ],
+   "scaling": {
+    "perSlotLevelDice": "1d6"
+   }
+  },
+  "stats": {
+   "duration": "Concentration, up to 1 minute"
+  },
+  "higherLevels": "The extra radiant damage rises by 1d6 for each slot level above 2nd."
  },
  "Burning Hands": {
-  "classes": [
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Hurl a 15-foot cone of flame; Dexterity save halves the fire damage.",
   "higherLevels": "Damage rises by 1d6 for each slot above 1st."
  },
  "Call Lightning": {
-  "classes": [
-   "Druid",
-   "Ranger"
-  ],
   "summary": "Call bolts from a storm cloud onto points you see; Dexterity save halves lightning damage. Call a new bolt each round while concentrating.",
-  "higherLevels": "Damage rises by 1d10 for each slot above 3rd."
+  "higherLevels": "Damage rises by 1d10 for each slot above 3rd.",
+  "mech": {
+   "area": "5-foot radius"
+  },
+  "stats": {
+   "duration": "Concentration, up to 10 minutes"
+  }
  },
  "Calm Emotions": {
-  "classes": [
-   "Bard",
-   "Cleric"
-  ],
   "summary": "Soothe strong feelings in a group, ending charm and fear or turning foes indifferent. Targets may fail willingly; Charisma save resists.",
   "mech": {
    "conditions": null
+  },
+  "stats": {
+   "duration": "Concentration, up to 1 minute"
   }
  },
  "Chain Lightning": {
-  "classes": [
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Hurl lightning that arcs from one target to three more nearby; Dexterity save halves the damage.",
-  "higherLevels": "One more arc target for each slot above 6th."
+  "higherLevels": "One more arc target for each slot above 6th.",
+  "stats": {
+   "m": "a bit of fur; a piece of amber, glass, or a crystal rod; and three silver pins"
+  }
  },
  "Charm Person": {
-  "classes": [
-   "Bard",
-   "Druid",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Charm a humanoid that fails its Wisdom save; it sees you as a friend until you harm it. It knows it was charmed afterward.",
   "higherLevels": "One more target for each slot above 1st."
  },
  "Chill Touch": {
-  "classes": [
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "A ghostly hand strikes with a ranged spell attack for necrotic damage, blocks healing, and gives undead attack disadvantage.",
   "higherLevels": "Damage grows to 2d8 at 5th level, 3d8 at 11th, 4d8 at 17th."
  },
  "Chromatic Orb": {
-  "classes": [
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Hurl an orb of chosen energy with a ranged spell attack for heavy damage. Casting needs a diamond.",
-  "higherLevels": "Damage rises by 1d8 for each slot above 1st."
+  "higherLevels": "Damage rises by 1d8 for each slot above 1st.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "3d8",
+     "type": "acid/cold/fire/lightning/poison/thunder"
+    }
+   ],
+   "scaling": {
+    "perSlotLevelDice": "1d8"
+   }
+  }
  },
  "Circle of Death": {
-  "classes": [
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Burst negative energy through a huge sphere; Constitution save halves necrotic damage.",
   "higherLevels": "Damage rises by 2d6 for each slot above 6th."
  },
  "Circle of Power": {
-  "classes": [
-   "Paladin"
-  ],
-  "summary": "A 30-foot aura shields allies from hostile magic: advantage on spell saves, and successful half-damage saves take none while concentrating."
+  "summary": "A 30-foot aura shields allies from hostile magic: advantage on spell saves, and successful half-damage saves take none while concentrating.",
+  "stats": {
+   "duration": "Concentration, up to 10 minutes"
+  }
  },
  "Clairvoyance": {
-  "classes": [
-   "Bard",
-   "Cleric",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Plant an invisible sensor miles away to see or hear through for up to 10 minutes concentrating. Needs a focus worth gold."
  },
  "Clone": {
-  "classes": [
-   "Wizard"
-  ],
   "summary": "Grow an inert duplicate body in a sealed vessel over 120 days as a safeguard; your soul moves there on death. Costly gems and vessel required."
  },
  "Cloud of Daggers": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Fill a 5-foot cube with spinning daggers; creatures inside take slashing damage while you concentrate.",
   "higherLevels": "Damage rises by 2d4 for each slot above 2nd."
  },
  "Cloudkill": {
-  "classes": [
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "A 20-foot poisonous fog drifts and heavily obscures; Constitution save halves poison damage each exposure while concentrating.",
   "higherLevels": "Damage rises by 1d8 for each slot above 5th."
  },
  "Color Spray": {
-  "classes": [
-   "Sorcerer",
-   "Wizard"
-  ],
-  "summary": "Flash dazzling light in a 15-foot cone; the weakest creatures in the rolled hit-point total are blinded."
+  "summary": "Flash dazzling light in a 15-foot cone; the weakest creatures in the rolled hit-point total are blinded.",
+  "mech": {
+   "conditions": [
+    "blinded"
+   ]
+  },
+  "stats": {
+   "duration": "1 round"
+  }
  },
  "Command": {
-  "classes": [
-   "Bard",
-   "Cleric",
-   "Paladin"
-  ],
   "summary": "Speak a one-word order a creature must obey or resist with Wisdom; undead and self-harm orders fail.",
   "higherLevels": "One more target for each slot above 1st."
  },
  "Commune": {
-  "classes": [
-   "Cleric"
-  ],
-  "summary": "Ask your deity up to three yes-or-no questions and receive true answers within a minute."
+  "summary": "Ask your deity up to three yes-or-no questions and receive true answers within a minute.",
+  "stats": {
+   "range": "Self"
+  }
  },
  "Commune with Nature": {
-  "classes": [
-   "Druid",
-   "Ranger"
-  ],
   "summary": "Become one with the wilds and learn three facts about the surrounding lands, waters, and inhabitants."
  },
  "Compelled Duel": {
-  "classes": [
-   "Paladin"
-  ],
   "summary": "Compel a foe to face you: disadvantage against others and a Wisdom save to move away. Ends if you strike others."
  },
  "Comprehend Languages": {
-  "classes": [
-   "Bard",
-   "Druid",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Understand any spoken tongue and read writing you touch for an hour; hidden secrets stay hidden."
  },
  "Compulsion": {
-  "classes": [
-   "Bard"
-  ],
-  "summary": "Drive chosen creatures that hear you to march in a direction you dictate with bonus actions while concentrating. Wisdom save resists."
+  "summary": "Drive chosen creatures that hear you to march in a direction you dictate with bonus actions while concentrating. Wisdom save resists.",
+  "mech": {
+   "conditions": null
+  }
  },
  "Cone of Cold": {
-  "classes": [
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Blast a 60-foot cone of cold; Constitution save halves damage, and the slain freeze solid.",
   "higherLevels": "Damage rises by 1d8 for each slot above 5th."
  },
  "Confusion": {
-  "classes": [
-   "Bard",
-   "Druid",
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Twist minds in a sphere; victims act randomly or stand snarling each turn. Wisdom save resists."
  },
  "Conjure Animals": {
-  "classes": [
-   "Druid",
-   "Ranger"
-  ],
   "summary": "Summon fey spirits as beasts of chosen number and strength to fight beside you while concentrating.",
-  "higherLevels": "Twice as many with a 5th-level slot, three times with 7th, four times with 9th."
+  "higherLevels": "Twice as many with a 5th-level slot, three times with 7th, four times with 9th.",
+  "stats": {
+   "duration": "Concentration, up to 1 hour"
+  }
  },
  "Conjure Barrage": {
-  "classes": [
-   "Ranger"
-  ],
-  "summary": "Flourish a weapon to loose a 60-foot cone of duplicates; Dexterity save halves damage of the weapon's type."
+  "summary": "Flourish a weapon to loose a 60-foot cone of duplicates; Dexterity save halves damage of the weapon's type.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "3d8",
+     "type": "same type as the weapon or ammunition"
+    }
+   ]
+  }
  },
  "Conjure Celestial": {
-  "classes": [
-   "Cleric"
-  ],
   "summary": "Summon a celestial of challenge 4 or lower that obeys your orders while concentrating up to an hour."
  },
  "Conjure Elemental": {
-  "classes": [
-   "Druid",
-   "Wizard"
-  ],
   "summary": "Call an elemental of challenge 5 or lower from matching matter; it serves while you concentrate, turning wild if control lapses.",
-  "higherLevels": "Challenge rises by 1 for each slot above 5th."
+  "higherLevels": "Challenge rises by 1 for each slot above 5th.",
+  "mech": {
+   "area": null
+  },
+  "stats": {
+   "m": "burning incense for air, soft clay for earth, sulfur and phosphorus for fire, or water and sand for water"
+  }
  },
  "Conjure Fey": {
-  "classes": [
-   "Druid",
-   "Warlock"
-  ],
-  "summary": "Summon a fey creature that obeys commands not against its nature while concentrating.",
+  "summary": "Summon a fey creature of challenge rating 6 or lower, or a fey spirit shaped as a beast of challenge rating 6 or lower. It is friendly and obeys commands that fit its alignment; if your concentration breaks it turns hostile and stays for up to an hour.",
   "higherLevels": "Challenge rises by 1 for each slot above 6th."
  },
  "Conjure Minor Elementals": {
-  "classes": [
-   "Druid",
-   "Wizard"
-  ],
   "summary": "Summon elementals of chosen number and strength to fight for you while concentrating.",
   "higherLevels": "Twice as many with a 6th-level slot, three times with 8th."
  },
  "Conjure Volley": {
-  "classes": [
-   "Ranger"
-  ],
-  "summary": "Rain hundreds of weapon duplicates in a wide cylinder; Dexterity save halves damage of the weapon's type."
+  "summary": "Rain hundreds of weapon duplicates in a wide cylinder; Dexterity save halves damage of the weapon's type.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "8d8",
+     "type": "same type as the weapon or ammunition"
+    }
+   ]
+  }
  },
  "Conjure Woodland Beings": {
-  "classes": [
-   "Druid",
-   "Ranger"
-  ],
   "summary": "Summon fey of chosen number and strength to aid you while concentrating.",
   "higherLevels": "Twice as many with a 6th-level slot, three times with 8th."
  },
  "Contact Other Plane": {
-  "classes": [
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Question an extraplanar mind up to five times; failing the Intellect save brings psychic damage and madness."
  },
  "Contagion": {
-  "classes": [
-   "Cleric",
-   "Druid"
-  ],
-  "summary": "Infect with a chosen disease by touch; repeated failed Constitution saves lock it in for a week, three successes purge it."
+  "summary": "Infect with a chosen disease by touch; repeated failed Constitution saves lock it in for a week, three successes purge it.",
+  "mech": {
+   "attack": "melee"
+  }
  },
  "Contingency": {
-  "classes": [
-   "Wizard"
-  ],
   "summary": "Store a low-level spell on yourself with a trigger; it casts itself when the circumstance occurs. Lasts 10 days."
  },
  "Continual Flame": {
-  "classes": [
-   "Cleric",
-   "Wizard"
-  ],
   "summary": "Kindle a heatless, oxygen-free flame on an object that burns until dispelled. Consumes ruby dust."
  },
  "Control Water": {
-  "classes": [
-   "Cleric",
-   "Druid",
-   "Wizard"
-  ],
-  "summary": "Shape water in a huge cube: flood shores, part seas, redirect flow, or hurl a crushing wave while concentrating."
+  "summary": "Shape water in a huge cube: flood shores, part seas, redirect flow, or hurl a crushing wave while concentrating.",
+  "stats": {
+   "m": "a drop of water and a pinch of dust"
+  }
  },
  "Control Weather": {
-  "classes": [
-   "Cleric",
-   "Druid",
-   "Wizard"
-  ],
   "summary": "Seize the weather for miles, shifting precipitation, temperature, and wind over minutes while concentrating outdoors."
  },
  "Cordon of Arrows": {
-  "classes": [
-   "Ranger"
-  ],
   "summary": "Enchant buried ammunition to strike intruders for piercing damage, Dexterity save avoids. Ends when spent."
  },
  "Counterspell": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Interrupt a seen spellcaster as a reaction; higher magic demands a spellcasting check.",
   "higherLevels": "Stops spells of its level or lower without a check."
  },
  "Create Food and Water": {
-  "classes": [
-   "Cleric",
-   "Paladin"
-  ],
   "summary": "Conjure bland food and clean water to feed over a dozen people for a day."
  },
  "Create or Destroy Water": {
-  "classes": [
-   "Cleric",
-   "Druid"
-  ],
   "summary": "Create or destroy up to 10 gallons, or shape rain and fog in a cube.",
   "higherLevels": "10 more gallons for each slot above 1st."
  },
  "Create Undead": {
-  "classes": [
-   "Cleric",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Raise corpses as ghouls at night under your command; stronger vessels with higher slots.",
-  "higherLevels": "Raise ghasts with a 7th-level slot, wights with 8th, mummies with 9th."
+  "higherLevels": "Raise ghasts with a 7th-level slot, wights with 8th, mummies with 9th.",
+  "stats": {
+   "m": "one clay pot filled with grave dirt, one clay pot filled with brackish water, and one 150 gp black onyx stone for each corpse"
+  }
  },
  "Creation": {
-  "classes": [
-   "Sorcerer",
-   "Wizard"
-  ],
-  "summary": "Weave shadow into a seen object up to a 5-foot cube; rarer materials fade faster."
+  "summary": "Weave shadow into a seen object up to a 5-foot cube; rarer materials fade faster.",
+  "mech": {
+   "area": null
+  }
  },
  "Crown of Madness": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Charm a humanoid to strike a chosen foe each turn while you keep concentrating. Wisdom save resists."
  },
  "Crusader's Mantle": {
-  "classes": [
-   "Paladin"
-  ],
   "summary": "Radiate holy power so allies nearby deal extra radiant damage with weapon hits while concentrating."
  },
  "Cure Wounds": {
-  "classes": [
-   "Bard",
-   "Cleric",
-   "Druid",
-   "Paladin",
-   "Ranger"
-  ],
   "summary": "Touch to restore hit points; useless on undead and constructs.",
   "higherLevels": "Healing rises by 1d8 for each slot above 1st."
  },
  "Dancing Lights": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Shape up to four torch-bright lights you can move 60 feet with a bonus action while concentrating. Linked lights stay close.",
   "mech": {
    "area": null
   }
  },
  "Darkness": {
-  "classes": [
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Fill a 15-foot sphere with magical darkness that darkvision cannot pierce; cover the source to block it while concentrating."
  },
  "Darkvision": {
-  "classes": [
-   "Druid",
-   "Ranger",
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Grant a touched creature darkvision out to 60 feet for 8 hours."
  },
  "Daylight": {
-  "classes": [
-   "Cleric",
-   "Druid",
-   "Paladin",
-   "Ranger",
-   "Sorcerer"
-  ],
   "summary": "Kindle a 60-foot sphere of true light that moves with its object and dispels magical darkness of equal level."
  },
  "Death Ward": {
-  "classes": [
-   "Cleric",
-   "Paladin"
-  ],
   "summary": "Ward a creature for 8 hours: the first drop to zero hit points becomes 1 instead, and instant death is negated."
  },
  "Delayed Blast Fireball": {
-  "classes": [
-   "Sorcerer",
-   "Wizard"
-  ],
   "mech": {
    "damage": [
     {
@@ -733,112 +469,68 @@
    ]
   },
   "summary": "Grow a glowing bead that stores power while you concentrate, then bursts for gathered fire damage; Dexterity save halves.",
-  "higherLevels": "Base damage rises by 1d6 for each slot above 7th."
+  "higherLevels": "Base damage rises by 1d6 for each slot above 7th.",
+  "stats": {
+   "m": "a tiny ball of bat guano and sulfur"
+  }
  },
  "Demiplane": {
-  "classes": [
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Open a shadowy door to a furnished 30-foot room that traps contents when it closes; recast to revisit the same plane."
  },
  "Destructive Wave": {
-  "classes": [
-   "Paladin"
-  ],
   "mech": {
-   "area": "30-foot radius"
+   "area": "30-foot radius",
+   "damage": [
+    {
+     "dice": "5d6",
+     "type": "thunder"
+    },
+    {
+     "dice": "5d6",
+     "type": "radiant/necrotic"
+    }
+   ]
   },
   "summary": "Strike the ground with divine force: chosen foes nearby take thunder plus radiant or necrotic damage and fall prone on failed Constitution saves."
  },
  "Detect Evil and Good": {
-  "classes": [
-   "Cleric",
-   "Paladin"
-  ],
   "summary": "Sense aberrations, celestials, elementals, fey, fiends, undead, and consecrated ground within 30 feet through most barriers while concentrating."
  },
  "Detect Magic": {
-  "classes": [
-   "Bard",
-   "Cleric",
-   "Druid",
-   "Paladin",
-   "Ranger",
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Sense nearby magic and, with effort, see auras and learn schools through most barriers while concentrating."
  },
  "Detect Poison and Disease": {
-  "classes": [
-   "Cleric",
-   "Druid",
-   "Paladin",
-   "Ranger"
-  ],
-  "summary": "Sense and identify poisons, poisonous creatures, and diseases within 30 feet through most barriers while concentrating."
+  "summary": "Sense and identify poisons, poisonous creatures, and diseases within 30 feet through most barriers while concentrating.",
+  "stats": {
+   "duration": "Concentration, up to 10 minutes"
+  }
  },
  "Detect Thoughts": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Read surface thoughts of a speaking creature nearby, or probe deeper with contested effort; deep probes risk discovery while concentrating."
  },
  "Dimension Door": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Teleport yourself and carried gear anywhere in range you can see or describe, bringing one willing companion."
  },
  "Disguise Self": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Reshape your appearance and garb for an hour; touch and inspection pierce the illusion."
  },
  "Disintegrate": {
-  "classes": [
-   "Sorcerer",
-   "Wizard"
-  ],
-  "summary": "Fire a green ray for heavy force damage; Dexterity save avoids, and victims dropped to zero turn to dust."
+  "summary": "Fire a green ray for heavy force damage; Dexterity save avoids, and victims dropped to zero turn to dust.",
+  "mech": {
+   "area": null
+  }
  },
  "Dispel Evil and Good": {
-  "classes": [
-   "Cleric",
-   "Paladin"
-  ],
   "mech": {
    "conditions": null
   },
   "summary": "Shield yourself from fey, undead, and planar foes while concentrating, or end the spell to break their hold on an ally."
  },
  "Dispel Magic": {
-  "classes": [
-   "Bard",
-   "Cleric",
-   "Druid",
-   "Paladin",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "End spells on a target outright, or test your skill against higher magic.",
   "higherLevels": "Automatically ends spells of its level or lower."
  },
  "Dissonant Whispers": {
-  "classes": [
-   "Bard"
-  ],
   "summary": "Whisper pain only one foe hears: Wisdom save or take psychic damage and flee at full speed; deafened foes resist.",
   "higherLevels": "Damage rises by 1d6 for each slot above 1st.",
   "mech": {
@@ -846,65 +538,30 @@
   }
  },
  "Divination": {
-  "classes": [
-   "Cleric"
-  ],
   "summary": "Burn an offering to ask one question about the coming week and receive a truthful, if cryptic, reply. Consumes the offering."
  },
  "Divine Favor": {
-  "classes": [
-   "Paladin"
-  ],
   "summary": "Bless your weapon strikes with extra radiant damage while concentrating."
  },
  "Divine Word": {
-  "classes": [
-   "Cleric"
-  ],
   "summary": "Speak creation's word: hearers suffer worse banes the fewer hit points they hold, down to instant death. Exiles weak planar foes."
  },
  "Dominate Beast": {
-  "classes": [
-   "Druid",
-   "Sorcerer"
-  ],
   "summary": "Charm a beast and command it telepathically while concentrating; fighting it grants advantage to resist."
  },
  "Dominate Monster": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Charm any creature and command it telepathically while concentrating up to an hour; fighting it grants advantage to resist."
  },
  "Dominate Person": {
-  "classes": [
-   "Bard",
-   "Sorcerer",
-   "Wizard"
-  ],
   "summary": "Charm a humanoid and command it telepathically while concentrating; fighting it grants advantage to resist."
  },
  "Drawmij's Instant Summons": {
-  "classes": [
-   "Wizard"
-  ],
   "summary": "Mark an item and attune a sapphire to it; crush the gem later to summon the item to your hand across any distance."
  },
  "Dream": {
-  "classes": [
-   "Bard",
-   "Warlock",
-   "Wizard"
-  ],
   "summary": "Enter a known sleeper's dreams as a messenger, shaping events or turning them to nightmare over 8 hours."
  },
  "Druidcraft": {
-  "classes": [
-   "Druid"
-  ],
   "summary": "Work minor nature wonders within range: foretell tomorrow's weather, bloom plants, or craft tiny harmless sensations."
  }
 }

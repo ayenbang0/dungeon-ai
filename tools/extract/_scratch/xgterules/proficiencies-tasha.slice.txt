@@ -1,0 +1,24 @@
+# Proficiencies slice lines 80-103
+[p8 s9.8] PROFICIENCIES
+[p8 s9.4] Some races and subraces grant proficiencies. These
+[p8 s9.4] proficiencies are usually cultural, and your charac
+[p8 s9.4] ter might not have any connection with the culture
+[p8 s9.4] in question or might have pursued different training.
+[p8 s9.4] You can replace each of those proficiencies with a
+[p8 s9.4] different one of your choice, following the restric
+[p8 s9.4] tions on the Proficiency Swaps table.
+[p8 s10.6] PROFICIENCY SWAPS
+[p8 s10.6] Proficiency
+[p8 s8.1] Skill
+[p8 s8.1] Armor
+[p8 s8.1] Simple weapon
+[p8 s8.1] Martial weapon
+[p8 s8.1] Tool
+[p8 s10.6] Replacement Proficiency
+[p8 s8.1] Skill
+[p8 s8.1] Simple/martial weapon or tool
+[p8 s8.1] Simple weapon or tool
+[p8 s8.1] Simple/martial weapon or tool
+[p8 s8.1] Tool or simple weapon
+[p8 s7.2] CHAPTER 1 I C HARACTER OPTIONS
+

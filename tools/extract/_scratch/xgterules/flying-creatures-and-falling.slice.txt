@@ -1,0 +1,28 @@
+# Flying Creatures and Falling slice lines 55-82
+[p78 s11.1] FLYING CREATURES AND FALLING
+[p78 s9.4] A flying creature in flight falls if it is knocked prone, if
+[p78 s9.4] its speed is reduced to 0 feet, or if it otherwise loses the
+[p78 s9.4] ability to move, unless it can hover or it is being held
+[p78 s9.4] aloft by magic, s uch as the fly spell.
+[p78 s10.8] If you'd like a flying creature to have a better chance of
+[p78 s10.8] s urviving a fall than a non-flying creature does, use this
+[p78 s9.5] rule: s ubtract the creature's current flying speed from
+[p78 s9.5] the distance it fell before calculating falling damage.
+[p78 s9.5] T his rule is helpful to a flier that is knocked prone but
+[p78 s9.4] is still conscious and has a current flying speed that is
+[p78 s9.4] greater than 0 feet. T he rule is designed to sim ulate the
+[p78 s9.4] creature flapping its wings furiously or taking s imilar
+[p78 s9.4] measures to slow the velocity of its fall.
+[p78 s10.5] If you use the rule for rate of falling in the previous
+[p78 s10.5] section, a flying creature descends 500 feet on the turn
+[p78 s10.5] when it falls, just as other creatures do. But if that crea-
+[p78 s10.5] ture starts any of its later turns s till falling and is prone,
+[p78 s10.5] it can ha lt the fall on its turn by spending half its flying
+[p78 s10.5] speed to counter the prone condition (as if it were stand-
+[p78 s10.5] ing up in midair).
+[p78 s14.1] SLEEP
+[p78 s9.5] Just as in the real world, D&D characters spend many
+[p78 s9.4] hours s leeping, most often as part of a long rest. Most
+[p78 s9.4] monsters also need to sleep. While a creature s leeps,
+[p78 s9.4] it is s ubjected to the unconscious condition. Here are a
+[p78 s9.4] few rules that expand on that basic fact.

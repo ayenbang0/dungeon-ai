@@ -1,0 +1,18 @@
+# Radiant Weapon slice lines 68-85
+[p23 s9.4] RADIANT WEAPON
+[p23 s9.4] Prerequisite: 6th-level artificer
+[p23 s9.4] Item: A simple or martial weapon (requires
+[p23 s9.4] attunement)
+[p23 s9.4] This magic weapon grants a + 1 bonus to attack and
+[p23 s9.4] damage rolls made with it. While holding it, the
+[p23 s9.4] wielder can take a bonus action to cause it to shed
+[p23 s9.4] bright light in a 30-foot radius and dim light for an
+[p23 s9.4] additional 30 feet. The wielder can extinguish the
+[p23 s9.4] light as a bonus action.
+[p23 s9.4] The weapon has 4 charges. As a reaction immedi
+[p23 s9.4] ately after being hit by an attack, the wielder can ex
+[p23 s9.4] pend 1 charge and cause the attacker to be blinded
+[p23 s9.4] until the end of the attacker's next turn, unless the
+[p23 s9.4] attacker succeeds on a Constitution saving throw
+[p23 s9.4] against your spell save DC. The weapon regains 1d4
+[p23 s9.4] expended charges daily at dawn.

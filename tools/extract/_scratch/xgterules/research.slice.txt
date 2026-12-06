@@ -1,0 +1,75 @@
+# Research slice lines 52-126
+[p133 s9.0] RESEARCH
+[p133 s9.0] Forewarned is forearmed. The research downtime ac-
+[p133 s9.0] tivity allows a character to delve into lore concerning a
+[p133 s9.0] monster, a location, a magic item, or some other partic-
+[p133 s9.0] ular topic.
+[p133 s10.5] Resources. Typically, a character needs access to a
+[p133 s10.5] library or a sage to conduct research. Assuming such
+[p133 s10.5] access is available, conducting research requires one
+[p133 s10.5] workweek of effort and at least 50 gp spent on materials,
+[p133 s10.5] bribes, gifts, and other expenses.
+[p133 s10.6] Resolution. The character declares the focus of the
+[p133 s10.6] research-a specific person, place, or thing. After one
+[p133 s10.6] workweek, the character makes an Intelligence check
+[p133 s10.6] with a +1 bonus per 100 gp s pent beyond the initial
+[p133 s9.7] 100 gp, to a maximum of +6. In addition, a character
+[p133 s9.7] who has access to a particularly well-stocked library
+[p133 s9.7] or knowledgeable sages gains advantage on this check.
+[p133 s9.7] Determine how much lore a cha racter learns using the
+[p133 s9.7] Research Outcomes table.
+[p133 s8.1] RESEARCH OUTCOMES
+[p133 s8.6] Check
+[p133 s8.6] Total
+[p133 s8.4] 1-5
+[p133 s8.6] 6-10
+[p133 s7.8] 11-20
+[p133 s8.6] 21+
+[p133 s8.8] Outcome
+[p133 s8.6] No effect.
+[p133 s8.6] You learn one piece of lore.
+[p133 s8.6] You learn two pieces of lore.
+[p133 s8.6] You learn three pieces of lore.
+[p133 s9.9] Each piece of lore is the equivalent of one true state-
+[p133 s9.9] ment about a person, place, or thing. Examples include
+[p133 s9.9] knowledge of a creature's resistances, the password
+[p133 s9.9] needed to enter a sealed dungeon level, the spells com-
+[p133 s9.9] monly prepared by an order of wizards, a nd so on.
+[p133 s9.6] As DM, you are the fina l arbiter concerning exactly
+[p133 s9.6] what a character learns. For a monster or an NPC, you
+[p133 s9.6] can reveal elements of statistics or personality. For a lo-
+[p133 s9.6] cation, you can reveal secrets about it, such as a hidden
+[p133 s9.6] entrance, the answer to a riddle, or the nature of a crea-
+[p133 s9.6] ture that guards the place.
+[p133 s10.0] Complications. The greatest risk in research is un-
+[p133 s10.0] covering false information. Not all lore is accurate or
+[p134 s9.5] truthful, and a rival with a scholarly bent might try to
+[p134 s9.5] lead the character astray, especially if the object of the
+[p134 s9.5] research is known to the rival. The rival might plant
+[p134 s9.5] false information, bribe sages to give bad advice, or steal
+[p134 s9.5] key tomes needed to find the truth.
+[p134 s9.6] In addition, a character might run into other com-
+[p134 s9.6] plications during research. Every workweek spent in
+[p134 s9.6] research brings a 10 percent chance of a complication,
+[p134 s9.6] examples of which are on the Research Complica-
+[p134 s9.6] tions table.
+[p134 s8.0] RESEARCH COMPLICATIONS
+[p134 s8.7] d6
+[p134 s8.7] Complication
+[p134 s8.4] You accidentally damage a rare book.
+[p134 s7.3] 2
+[p134 s7.3] You offend a sage, who demands an extravagant
+[p134 s7.3] gift.*
+[p134 s8.5] 3
+[p134 s8.5] If you had known that book was cursed, you never
+[p134 s8.5] would have opened it.
+[p134 s8.5] 4
+[p134 s8.5] A sage becomes obsessed with convincing you of a
+[p134 s8.5] number of strange t heories about reality."'
+[p134 s8.5] 5
+[p134 s8.5] Your actions cause you to be banned from a library
+[p134 s8.4] until you make reparations.*
+[p134 s8.4] 6
+[p134 s8.4] You uncovered useful lore, but only by promising
+[p134 s8.4] to complete a dangerous task in return.
+[p134 s5.0] '~Might involve a rival

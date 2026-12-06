@@ -313,14 +313,6 @@
     "name": "Giant table",
     "text": "Hill 21 (uncommon); frost/stone 23 (rare); fire 25 (rare); cloud 27 (very rare); storm 29 (legendary). No effect if your Strength already equals or tops the score."
    }
-  ],
-  "aliases": [
-   "Potion of hill giant strength",
-   "Potion of frost giant strength",
-   "Potion of stone giant strength",
-   "Potion of fire giant strength",
-   "Potion of cloud giant strength",
-   "Potion of storm giant strength"
   ]
  },
  "Potion of Growth": {
@@ -328,17 +320,12 @@
   "properties": []
  },
  "Potion of Healing": {
-  "summary": "Red glimmering potion restoring hit points by rarity from 2d4+2 up to 10d4+20.",
+  "summary": "Red potion whose liquid glimmers when shaken; drinking it restores 2d4 + 2 hit points. Stronger potions (greater, superior, supreme) are separate entries.",
   "properties": [
    {
     "name": "Potency table",
     "text": "Healing (common) 2d4 + 2; greater (uncommon) 4d4 + 4; superior (rare) 8d4 + 8; supreme (very rare) 10d4 + 20."
    }
-  ],
-  "aliases": [
-   "Potion of greater healing",
-   "Potion of superior healing",
-   "Potion of supreme healing"
   ]
  },
  "Potion of Heroism": {
@@ -454,12 +441,6 @@
     "name": "Charges",
     "text": "5 charges, regains 1d4 + 1 daily at dawn; spell save DC 17. Advantage striking linked elementals; they suffer disadvantage against you."
    }
-  ],
-  "aliases": [
-   "Ring of air elemental command",
-   "Ring of earth elemental command",
-   "Ring of fire elemental command",
-   "Ring of water elemental command"
   ],
   "charges": {
    "max": 5,
@@ -757,11 +738,6 @@
     "name": "Pact bonus",
     "text": "Hold for bonus to warlock spell attacks and save DCs: +1 uncommon, +2 rare, +3 very rare. Recover one warlock slot as an action, once per long rest."
    }
-  ],
-  "aliases": [
-   "Rod of the pact keeper, +1",
-   "Rod of the pact keeper, +2",
-   "Rod of the pact keeper, +3"
   ]
  },
  "Rope of Climbing": {
@@ -817,5 +793,125 @@
    "max": 7,
    "recharge": "1d4 + 3 expended charges daily at dawn"
   }
+ },
+ "Potion of Greater Healing": {
+  "summary": "Stronger potion of healing; drinking it restores 4d4 + 4 hit points."
+ },
+ "Potion of Superior Healing": {
+  "summary": "Potent potion of healing; drinking it restores 8d4 + 8 hit points."
+ },
+ "Potion of Supreme Healing": {
+  "summary": "Most potent potion of healing; drinking it restores 10d4 + 20 hit points."
+ },
+ "Potion of Hill Giant Strength": {
+  "summary": "Drinking it makes your Strength score 21 for 1 hour; it does nothing if your Strength is already 21 or higher. A sliver of a hill giant's fingernail floats in the clear liquid."
+ },
+ "Potion of Frost Giant Strength": {
+  "summary": "Drinking it makes your Strength score 23 for 1 hour; it does nothing if your Strength is already 23 or higher. A sliver of a frost giant's fingernail floats in the clear liquid."
+ },
+ "Potion of Stone Giant Strength": {
+  "summary": "Drinking it makes your Strength score 23 for 1 hour; it does nothing if your Strength is already 23 or higher. A sliver of a stone giant's fingernail floats in the clear liquid."
+ },
+ "Potion of Fire Giant Strength": {
+  "summary": "Drinking it makes your Strength score 25 for 1 hour; it does nothing if your Strength is already 25 or higher. A sliver of a fire giant's fingernail floats in the clear liquid."
+ },
+ "Potion of Cloud Giant Strength": {
+  "summary": "Drinking it makes your Strength score 27 for 1 hour; it does nothing if your Strength is already 27 or higher. A sliver of a cloud giant's fingernail floats in the clear liquid."
+ },
+ "Potion of Storm Giant Strength": {
+  "summary": "Drinking it makes your Strength score 29 for 1 hour; it does nothing if your Strength is already 29 or higher. A sliver of a storm giant's fingernail floats in the clear liquid."
+ },
+ "Ring of Air Elemental Command": {
+  "summary": "Ring of elemental command linked to the Elemental Plane of Air: commands air elementals and grows stronger once you help slay one.",
+  "properties": [
+   {
+    "name": "Linked plane",
+    "text": "Advantage on attack rolls against elementals of the linked plane, and they have disadvantage on attack rolls against you."
+   },
+   {
+    "name": "Charges",
+    "text": "5 charges, regains 1d4 + 1 daily at dawn. Spells cast from the ring have save DC 17."
+   },
+   {
+    "name": "Command",
+    "text": "Spend 2 charges to cast dominate monster on a air elemental. Also: when you fall you descend 60 feet per round and take no falling damage; you can speak and understand Auran."
+   },
+   {
+    "name": "After slaying",
+    "text": "Once you help slay a air elemental while attuned: resistance to lightning damage; a flying speed equal to your walking speed and you can hover; cast chain lightning (3 charges), gust of wind (2 charges) or wind wall (1 charge)."
+   }
+  ]
+ },
+ "Ring of Earth Elemental Command": {
+  "summary": "Ring of elemental command linked to the Elemental Plane of Earth: commands earth elementals and grows stronger once you help slay one.",
+  "properties": [
+   {
+    "name": "Linked plane",
+    "text": "Advantage on attack rolls against elementals of the linked plane, and they have disadvantage on attack rolls against you."
+   },
+   {
+    "name": "Charges",
+    "text": "5 charges, regains 1d4 + 1 daily at dawn. Spells cast from the ring have save DC 17."
+   },
+   {
+    "name": "Command",
+    "text": "Spend 2 charges to cast dominate monster on a earth elemental. Also: difficult terrain made of rubble, rocks or dirt costs you no extra movement; you can speak and understand Terran."
+   },
+   {
+    "name": "After slaying",
+    "text": "Once you help slay a earth elemental while attuned: resistance to acid damage; move through solid earth or rock as difficult terrain (ending a turn inside shunts you to the last unoccupied space); cast stone shape (2 charges), stoneskin (3 charges) or wall of stone (3 charges)."
+   }
+  ]
+ },
+ "Ring of Fire Elemental Command": {
+  "summary": "Ring of elemental command linked to the Elemental Plane of Fire: commands fire elementals and grows stronger once you help slay one.",
+  "properties": [
+   {
+    "name": "Linked plane",
+    "text": "Advantage on attack rolls against elementals of the linked plane, and they have disadvantage on attack rolls against you."
+   },
+   {
+    "name": "Charges",
+    "text": "5 charges, regains 1d4 + 1 daily at dawn. Spells cast from the ring have save DC 17."
+   },
+   {
+    "name": "Command",
+    "text": "Spend 2 charges to cast dominate monster on a fire elemental. Also: resistance to fire damage; you can speak and understand Ignan."
+   },
+   {
+    "name": "After slaying",
+    "text": "Once you help slay a fire elemental while attuned: immunity to fire damage; cast burning hands (1 charge), fireball (2 charges) or wall of fire (3 charges)."
+   }
+  ]
+ },
+ "Ring of Water Elemental Command": {
+  "summary": "Ring of elemental command linked to the Elemental Plane of Water: commands water elementals and grows stronger once you help slay one.",
+  "properties": [
+   {
+    "name": "Linked plane",
+    "text": "Advantage on attack rolls against elementals of the linked plane, and they have disadvantage on attack rolls against you."
+   },
+   {
+    "name": "Charges",
+    "text": "5 charges, regains 1d4 + 1 daily at dawn. Spells cast from the ring have save DC 17."
+   },
+   {
+    "name": "Command",
+    "text": "Spend 2 charges to cast dominate monster on a water elemental. Also: you can stand on and walk across liquid surfaces as if they were solid ground; you can speak and understand Aquan."
+   },
+   {
+    "name": "After slaying",
+    "text": "Once you help slay a water elemental while attuned: breathe underwater and a swimming speed equal to your walking speed; cast create or destroy water (1 charge), control water (3 charges), ice storm (2 charges) or wall of ice (3 charges)."
+   }
+  ]
+ },
+ "Rod of the Pact Keeper, +1": {
+  "summary": "Warlock rod (uncommon) giving a +1 bonus to spell attack rolls and to the save DCs of your warlock spells while held; once per long rest, an action regains one warlock spell slot."
+ },
+ "Rod of the Pact Keeper, +2": {
+  "summary": "Warlock rod (rare) giving a +2 bonus to spell attack rolls and to the save DCs of your warlock spells while held; once per long rest, an action regains one warlock spell slot."
+ },
+ "Rod of the Pact Keeper, +3": {
+  "summary": "Warlock rod (very rare) giving a +3 bonus to spell attack rolls and to the save DCs of your warlock spells while held; once per long rest, an action regains one warlock spell slot."
  }
 }

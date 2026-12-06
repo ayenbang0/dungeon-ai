@@ -1,0 +1,124 @@
+# Blessed Radiance slice lines 45-168
+[p151 s11.2] BLESSED RADIANCE
+[p151 s11.2] The grace of the Upper Planes touches this region.
+[p151 s9.4] Consider rolling on the Blessed Radiance Effects
+[p151 s9.4] table when the following circumstances occur in
+[p151 s9.4] the region:
+[p151 s7.2] 150
+[p151 s7.2] C H A PTER 4 I DUNGEON MASTER'S TOOLS
+[p151 s2.8] • A creature succeeds on a saving throw compelled
+[p151 s2.8] by the abilities of a fiend or an undead
+[p151 s2.8] • A creature is the target of a cleric or paladin spell
+[p151 s2.8] of 3rd level or higher
+[p151 s2.8] A creature scores a critical hit against a fiend
+[p151 s2.8] or an undead
+[p151 s2.8] • A creature experiences an epiphany or inspiring
+[p151 s2.8] triumph in the service of righteousness or in defi
+[p151 s2.8] ance of wickedness
+[p151 s10.6] BLESSED RADIANCE EFFECTS
+[p151 s10.6] dlOO
+[p151 s10.6] Effect
+[p151 s8.1] 01-06
+[p151 s8.1] Golden light fills a 20-foot-radius, 40-foot-high
+[p151 s8.1] cylinder centered on one character in the re
+[p151 s8.1] gion and then fades. That character and their
+[p151 s8.1] friends in the cylinder gain the benefits of the
+[p151 s8.1] divine favor spell for l hour.
+[p151 s8.1] 07-12
+[p151 s8.1] Radiant energy erupts in a 10-foot-radius
+[p151 s8.1] sphere centered on one random creature in
+[p151 s8.1] the region. Each creature in the sphere that
+[p151 s8.1] isn't undead regains 3d6 hit points. Each un
+[p151 s8.1] dead creature in the sphere takes 3d6 radiant
+[p151 s8.1] damage.
+[p151 s8.1] 1 3-18
+[p151 s8.1] Aberrations, fiends, and undead in the region
+[p151 s8.1] have disadvantage on attack rolls and ability
+[p151 s8.1] checks for the next 24 hours.
+[p151 s8.1] 1 9-24
+[p151 s8.1] Each creature carrying the holy symbol of a
+[p151 s8.1] deity from a non-evil plane while in the region
+[p151 s8.1] gains advantage on saving throws for the next
+[p151 s8.1] 24 hours.
+[p151 s8.1] 25-30
+[p151 s8.1] One character in the region is suffused with
+[p151 s8.1] celestial power. For l minute, the character's
+[p151 s8.1] melee attacks deal an extra 2d6 radiant dam
+[p151 s8.1] age on a hit.
+[p151 s8.1] 31-36
+[p151 s8.1] One simple or martial weapon that is nonmag
+[p151 s8.1] ical and carried by one character in the region
+[p151 s8.1] gains the properties of a mace of disruption for
+[p151 s8.1] 24 hours.
+[p151 s8.1] 37-42
+[p151 s8.1] A flying, gleaming sword (use the flying sword
+[p151 s8.1] stat block in the Monster Manual) appears
+[p151 s8.1] within 60 feet of an aberration, a fiend, or an
+[p151 s8.1] undead, which becomes the sword's target.
+[p151 s8.1] The sword deals radiant damage instead of
+[p151 s8.1] slashing damage and knows the exact location
+[p151 s8.1] of its target while the target is within the re
+[p151 s8.1] gion. The sword vanishes when i.t or its target
+[p151 s8.1] is reduced to 0 hit points.
+[p151 s8.1] 43-48
+[p151 s8.1] One character in the region hears whispers
+[p151 s8.1] from celestial beings or refrains of celestial
+[p151 s8.1] choirs. The character can ask those voices one
+[p151 s8.1] question as if using the commune spell.
+[p152 s8.1] 49-54
+[p152 s8.1] Aberrations, fiends, and undead in the region
+[p152 s8.1] give off a crimson glow for 1 minute. The crea
+[p152 s8.1] tures shed dim light in a 10-foot radius, attacks
+[p152 s8.1] against them have advantage if the attacker can
+[p152 s8.1] see them, and the creatures can't benefit from
+[p152 s8.1] being invisible.
+[p152 s8.1] 55-60
+[p152 s8.1] Celestial power explodes in a 30-foot-radius
+[p152 s8.1] sphere of divine light centered on an aberra
+[p152 s8.1] tion, a fiend, or an undead creature within the
+[p152 s8.1] region. Each creature in the sphere must make
+[p152 s8.1] a DC 1 5 Constitution saving throw. On a fail
+[p152 s8.1] ure, the creature takes 4d6 radiant damage and
+[p152 s8.1] is blinded. On a success, it takes half damage
+[p152 s8.1] and isn't blinded.
+[p152 s8.1] 61-66
+[p152 s8.1] One character in the region feels a profound
+[p152 s8.1] sense of purpose and gains the benefit of the
+[p152 s8.1] bless spell for 1 minute. They can choose two
+[p152 s8.1] other creatures they can see to gain the spell's
+[p152 s8.1] benefits as well.
+[p152 s8.1] 67-72
+[p152 s8.1] A booming voice thunders in Celestial and can
+[p152 s8.1] be heard throughout the region. Each creature
+[p152 s8.1] in the region must make a DC 1 5 Constitution
+[p152 s8.1] saving throw. On a success, the creature gains
+[p152 s8.1] 2dl0 temporary hit points. On a failure, the
+[p152 s8.1] creature is deafened for 1 minute.
+[p152 s8.1] 73-78
+[p152 s8.1] One character in the region gains the ability to
+[p152 s8.1] cure afflictions for 1 hour. As an action, they
+[p152 s8.1] can cast lesser restoration or greater restoration
+[p152 s8.1] without expending a spell slot and requiring no
+[p152 s8.1] material components.
+[p152 s8.1] 79-84
+[p152 s8.1] The effects of a hallow spell (save DC 17). with
+[p152 s8.1] one of its extra effects (DM's choice), settle
+[p152 s8.1] over the region for 24 hours.
+[p152 s8.1] 85-90
+[p152 s8.1] An angelic voice rings throughout the region.
+[p152 s8.1] Each creature there must succeed on a DC 1 5
+[p152 s8.1] Wisdom saving throw or perform the grovel
+[p152 s8.1] option of the command spell.
+[p152 s8.1] 91-95
+[p152 s8.1] One character in the region permanently gains
+[p152 s8.1] resistance to necrotic damage. Reroll if you've
+[p152 s8.1] already rolled this effect.
+[p152 s8.1] 96-00
+[p152 s8.1] One character in the region gains the ability
+[p152 s8.1] to use the Divine I ntervention cleric feature,
+[p152 s8.1] which succeeds automatically. The character
+[p152 s8.1] can use the feature granted in this way only
+[p152 s8.1] once and must use it within 7 days. Reroll if
+[p152 s8.1] you've already rolled this effect.
+[p152 s7.2] CHAPTER 4 I DUNGEON M ASTER'S TOOLS
+[p152 s7.2] 1 5 1

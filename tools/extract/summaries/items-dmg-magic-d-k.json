@@ -504,7 +504,7 @@
   "properties": [
    {
     "name": "Play",
-    "text": "Bard-only; the unworthy take 2d4 psychic on DC 15 Wisdom to even play. Action casts one listed spell per dawn with the player's save, and charm spells from it suffer disadvantage. Seven colleges span uncommon Doss, Fochlucan, and Mac-Fuimidh through rare Canaith and Cli to very rare Anstruth and legendary Ollamh."
+    "text": "Bard-only; the unworthy take 2d4 psychic on DC 15 Wisdom to even play. Action casts one listed spell per dawn with the player's save, and charm spells from it suffer disadvantage. Seven colleges span uncommon Doss, Fochlucan, and Mac-Fuirmidh through rare Canaith and Cli to very rare Anstruth and legendary Ollamh."
    },
    {
     "name": "Common",
@@ -582,5 +582,132 @@
    }
   ],
   "summary": "The lich-god's severed eye and hand, grafting godlike sight and ruin onto hosts they slowly devour."
+ },
+ "Horn of Valhalla (Silver)": {
+  "summary": "Silver horn of Valhalla: as an action, summons 2d4 + 2 berserker spirits from Ysgard within 60 feet for 1 hour (or until they drop to 0 hit points); usable once every 7 days.",
+  "properties": [
+   {
+    "name": "Requirement",
+    "text": "Needs no requirement. If you blow it without meeting the requirement, the berserkers attack you; otherwise they are friendly and follow your commands."
+   }
+  ]
+ },
+ "Horn of Valhalla (Brass)": {
+  "summary": "Brass horn of Valhalla: as an action, summons 3d4 + 3 berserker spirits from Ysgard within 60 feet for 1 hour (or until they drop to 0 hit points); usable once every 7 days.",
+  "properties": [
+   {
+    "name": "Requirement",
+    "text": "Needs proficiency with all simple weapons. If you blow it without meeting the requirement, the berserkers attack you; otherwise they are friendly and follow your commands."
+   }
+  ]
+ },
+ "Horn of Valhalla (Bronze)": {
+  "summary": "Bronze horn of Valhalla: as an action, summons 4d4 + 4 berserker spirits from Ysgard within 60 feet for 1 hour (or until they drop to 0 hit points); usable once every 7 days.",
+  "properties": [
+   {
+    "name": "Requirement",
+    "text": "Needs proficiency with all medium armor. If you blow it without meeting the requirement, the berserkers attack you; otherwise they are friendly and follow your commands."
+   }
+  ]
+ },
+ "Horn of Valhalla (Iron)": {
+  "summary": "Iron horn of Valhalla: as an action, summons 5d4 + 5 berserker spirits from Ysgard within 60 feet for 1 hour (or until they drop to 0 hit points); usable once every 7 days.",
+  "properties": [
+   {
+    "name": "Requirement",
+    "text": "Needs proficiency with all martial weapons. If you blow it without meeting the requirement, the berserkers attack you; otherwise they are friendly and follow your commands."
+   }
+  ]
+ },
+ "Instrument of the Bards (Anstruth Harp)": {
+  "summary": "The Anstruth instrument of the bards: an attuned bard can use an action to play it and cast one of its spells, each spell once per dawn.",
+  "properties": [
+   {
+    "name": "Spells",
+    "text": "Fly, invisibility, levitate, and protection from evil and good, plus control weather, cure wounds (5th level), wall of thorns. Uses your spellcasting ability and save DC; targets have disadvantage on saves against charm effects from it."
+   },
+   {
+    "name": "Unattuned",
+    "text": "A creature that tries to play it without being attuned must succeed on a DC 15 Wisdom saving throw or take 2d4 psychic damage."
+   }
+  ]
+ },
+ "Instrument of the Bards (Canaith Mandolin)": {
+  "summary": "The Canaith instrument of the bards: an attuned bard can use an action to play it and cast one of its spells, each spell once per dawn.",
+  "properties": [
+   {
+    "name": "Spells",
+    "text": "Fly, invisibility, levitate, and protection from evil and good, plus cure wounds (3rd level), dispel magic, protection from energy (lightning only). Uses your spellcasting ability and save DC; targets have disadvantage on saves against charm effects from it."
+   },
+   {
+    "name": "Unattuned",
+    "text": "A creature that tries to play it without being attuned must succeed on a DC 15 Wisdom saving throw or take 2d4 psychic damage."
+   }
+  ]
+ },
+ "Instrument of the Bards (Cli Lyre)": {
+  "summary": "The Cli instrument of the bards: an attuned bard can use an action to play it and cast one of its spells, each spell once per dawn.",
+  "properties": [
+   {
+    "name": "Spells",
+    "text": "Fly, invisibility, levitate, and protection from evil and good, plus stone shape, wall of fire, wind wall. Uses your spellcasting ability and save DC; targets have disadvantage on saves against charm effects from it."
+   },
+   {
+    "name": "Unattuned",
+    "text": "A creature that tries to play it without being attuned must succeed on a DC 15 Wisdom saving throw or take 2d4 psychic damage."
+   }
+  ]
+ },
+ "Instrument of the Bards (Doss Lute)": {
+  "summary": "The Doss instrument of the bards: an attuned bard can use an action to play it and cast one of its spells, each spell once per dawn.",
+  "properties": [
+   {
+    "name": "Spells",
+    "text": "Fly, invisibility, levitate, and protection from evil and good, plus animal friendship, protection from energy (fire only), protection from poison. Uses your spellcasting ability and save DC; targets have disadvantage on saves against charm effects from it."
+   },
+   {
+    "name": "Unattuned",
+    "text": "A creature that tries to play it without being attuned must succeed on a DC 15 Wisdom saving throw or take 2d4 psychic damage."
+   }
+  ]
+ },
+ "Instrument of the Bards (Fochlucan Bandore)": {
+  "summary": "The Fochlucan instrument of the bards: an attuned bard can use an action to play it and cast one of its spells, each spell once per dawn.",
+  "properties": [
+   {
+    "name": "Spells",
+    "text": "Fly, invisibility, levitate, and protection from evil and good, plus entangle, faerie fire, shillelagh, speak with animals. Uses your spellcasting ability and save DC; targets have disadvantage on saves against charm effects from it."
+   },
+   {
+    "name": "Unattuned",
+    "text": "A creature that tries to play it without being attuned must succeed on a DC 15 Wisdom saving throw or take 2d4 psychic damage."
+   }
+  ]
+ },
+ "Instrument of the Bards (Mac-Fuirmidh Cittern)": {
+  "summary": "The Mac-Fuirmidh instrument of the bards: an attuned bard can use an action to play it and cast one of its spells, each spell once per dawn.",
+  "properties": [
+   {
+    "name": "Spells",
+    "text": "Fly, invisibility, levitate, and protection from evil and good, plus barkskin, cure wounds, fog cloud. Uses your spellcasting ability and save DC; targets have disadvantage on saves against charm effects from it."
+   },
+   {
+    "name": "Unattuned",
+    "text": "A creature that tries to play it without being attuned must succeed on a DC 15 Wisdom saving throw or take 2d4 psychic damage."
+   }
+  ]
+ },
+ "Instrument of the Bards (Ollamh Harp)": {
+  "summary": "The Ollamh instrument of the bards: an attuned bard can use an action to play it and cast one of its spells, each spell once per dawn.",
+  "properties": [
+   {
+    "name": "Spells",
+    "text": "Fly, invisibility, levitate, and protection from evil and good, plus confusion, control weather, fire storm. Uses your spellcasting ability and save DC; targets have disadvantage on saves against charm effects from it."
+   },
+   {
+    "name": "Unattuned",
+    "text": "A creature that tries to play it without being attuned must succeed on a DC 15 Wisdom saving throw or take 2d4 psychic damage."
+   }
+  ]
  }
 }

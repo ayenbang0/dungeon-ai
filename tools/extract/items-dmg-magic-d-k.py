@@ -104,21 +104,7 @@ ALIASES = {
         "Figurine of Wondrous Power (Silver Raven)",
         "Figurine of Wondrous Power (Obsidian Steed)",
     ],
-    "Horn of Valhalla": [
-        "Horn of Valhalla (Silver or Brass)", "Horn of Valhalla (Bronze)",
-        "Horn of Valhalla (Iron)",
-    ],
-    "Instrument of the Bards": [
-        "Anstruth Harp", "Canaith Mandolin", "Cli Lyre", "Doss Lute",
-        "Fochlucan Bandore", "Mac-Fuimidh Cittern", "Ollamh Harp",
-        "Instrument of the Bards (Anstruth Harp)",
-        "Instrument of the Bards (Canaith Mandolin)",
-        "Instrument of the Bards (Cli Lyre)",
-        "Instrument of the Bards (Doss Lute)",
-        "Instrument of the Bards (Fochlucan Bandore)",
-        "Instrument of the Bards (Mac-Fuimidh Cittern)",
-        "Instrument of the Bards (Ollamh Harp)",
-    ],
+    "Horn of Valhalla": ["Horn of Valhalla (Silver or Brass)"],
     "Ioun Stone": [
         "Ioun Stone (Absorption)", "Ioun Stone (Agility)", "Ioun Stone (Awareness)",
         "Ioun Stone (Fortitude)", "Ioun Stone (Greater Absorption)",
@@ -127,6 +113,25 @@ ALIASES = {
         "Ioun Stone (Reserve)", "Ioun Stone (Strength)", "Ioun Stone (Sustenance)",
     ],
     "Eye and Hand of Vecna": ["Eye of Vecna", "Hand of Vecna"],
+}
+
+# Variant entries for the versions listed in one heading's own table, each with its own rarity
+# (Horn of Valhalla type line + table p.175; Instrument of the Bards table p.176, both
+# image-checked). They copy the parent's kind/attunement/page; text is in the summaries file.
+VARIANTS = {
+    "Horn of Valhalla (Silver)": {"parent": "Horn of Valhalla", "rarity": "rare"},
+    "Horn of Valhalla (Brass)": {"parent": "Horn of Valhalla", "rarity": "rare"},
+    "Horn of Valhalla (Bronze)": {"parent": "Horn of Valhalla", "rarity": "very rare"},
+    "Horn of Valhalla (Iron)": {"parent": "Horn of Valhalla", "rarity": "legendary"},
+    "Instrument of the Bards (Anstruth Harp)": {"parent": "Instrument of the Bards", "rarity": "very rare", "aliases": ["Anstruth Harp"]},
+    "Instrument of the Bards (Canaith Mandolin)": {"parent": "Instrument of the Bards", "rarity": "rare", "aliases": ["Canaith Mandolin"]},
+    "Instrument of the Bards (Cli Lyre)": {"parent": "Instrument of the Bards", "rarity": "rare", "aliases": ["Cli Lyre"]},
+    "Instrument of the Bards (Doss Lute)": {"parent": "Instrument of the Bards", "rarity": "uncommon", "aliases": ["Doss Lute"]},
+    "Instrument of the Bards (Fochlucan Bandore)": {"parent": "Instrument of the Bards", "rarity": "uncommon", "aliases": ["Fochlucan Bandore"]},
+    "Instrument of the Bards (Mac-Fuirmidh Cittern)": {"parent": "Instrument of the Bards", "rarity": "uncommon",
+        # p.176 table prints "Mac-Fuirmidh"; Magic Item Table F (p.146) prints "Mac-Fuimidh" (image-checked)
+        "aliases": ["Mac-Fuirmidh Cittern", "Instrument of the Bards (Mac-Fuimidh Cittern)", "Mac-Fuimidh Cittern"]},
+    "Instrument of the Bards (Ollamh Harp)": {"parent": "Instrument of the Bards", "rarity": "legendary", "aliases": ["Ollamh Harp"]},
 }
 
 RARITIES = ["common", "uncommon", "rare", "very rare", "legendary", "artifact", "varies"]
@@ -287,8 +292,8 @@ def main():
     pgs = pages(BOOK)
     by_page = {p["page"]: p for p in pgs}
     summaries = load_summaries(UNIT)
-    assert set(summaries) == set(CATALOG), (
-        f"summaries/catalog mismatch: {sorted(set(CATALOG) ^ set(summaries))}"
+    assert set(summaries) == set(CATALOG) | set(VARIANTS), (
+        f"summaries/catalog mismatch: {sorted((set(CATALOG) | set(VARIANTS)) ^ set(summaries))}"
     )
 
     # --- verify every catalog entry against its raw type line ---
@@ -339,6 +344,10 @@ def main():
     for n in CATALOG:
         canon[norm(n)] = (n, n)
         for a in ALIASES.get(n, []):
+            canon.setdefault(norm(a), (n, a))
+    for n, v in VARIANTS.items():
+        canon[norm(n)] = (n, n)
+        for a in v.get("aliases", []):
             canon.setdefault(norm(a), (n, a))
     canon_nospace = {}
     for k, v in canon.items():
@@ -397,6 +406,18 @@ def main():
         if magic:
             e["magic"] = magic
         entries.append(e)
+
+    by_name = {e["name"]: e for e in entries}
+    for vname, v in VARIANTS.items():
+        par = by_name[v["parent"]]
+        s = summaries[vname]
+        ve = {"name": vname, "aliases": v.get("aliases", []), "kind": par["kind"],
+              "rarity": v["rarity"], "summary": s["summary"], "source": dict(par["source"])}
+        if "attunement" in par:
+            ve["attunement"] = dict(par["attunement"])
+        if s.get("properties"):
+            ve["magic"] = {"properties": s["properties"]}
+        entries.append(ve)
 
     # pre-validate expected coverage like validate_unit.ts does
     have = set()

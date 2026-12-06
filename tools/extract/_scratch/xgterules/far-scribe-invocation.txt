@@ -1,0 +1,79 @@
+# Far Scribe (tasha-s-cauldron-of-everything pp72-72) tables=[]
+[p72 s11.2] ELDRITCH MIND
+[p72 s11.2] You have advantage on Constitution saving throws
+[p72 s9.4] that you make to maintain your concentration
+[p72 s9.4] on a spell.
+[p72 s11.2] FAR SCRIBE
+[p72 s11.2] Prerequisite: 5th-level warlock, Pact of the Tome
+[p72 s11.2] feature
+[p72 s9.4] A new page appears in your Book of Shadows. With
+[p72 s9.4] your permission, a creature can use its action to
+[p72 s9.4] write its name on that page, which can contain a
+[p72 s9.4] number of names equal to your proficiency bonus.
+[p72 s9.4] You can cast the sending spell, targeting a crea
+[p72 s9.4] ture whose name is on the page, without using a
+[p72 s9.4] spell slot and without using material components.
+[p72 s9.4] To do so, you must write the message on the page.
+[p72 s9.4] The target hears the message in their mind, and
+[p72 s9.4] if the target replies, their message appears on the
+[p72 s9.4] page, rather than in your mind. The writing disap
+[p72 s9.4] pears after 1 minute.
+[p72 s9.4] As an action, you can magically erase a name on
+[p72 s9.4] the page by touching it.
+[p72 s11.2] GIFT OF THE PROTECTORS
+[p72 s11.2] Prerequisite: 9th-level warlock, Pact of the Tome
+[p72 s11.2] feature
+[p72 s9.4] A new page appears in your Book of Shadows. With
+[p72 s9.4] your permission, a creature can use its action to
+[p72 s9.4] write its name on that page, which can contain a
+[p72 s9.4] number of names equal to your proficiency bonus.
+[p72 s9.4] When any creature whose name is on the page
+[p72 s9.4] is reduced to 0 hit points but not killed outright,
+[p72 s9.4] the creature magically drops to 1 hit point instead.
+[p72 s9.4] Once this magic is triggered, no creature can benefit
+[p72 s9.4] from it until you finish a long rest.
+[p72 s9.4] As an action, you can magically erase a name on
+[p72 s9.4] the page by touching it.
+[p72 s11.2] INVESTMENT OF THE CHAIN MASTER
+[p72 s11.2] Prerequisite: Pact of the Chain feature
+[p72 s9.4] When you cast find familiar, you infuse the sum
+[p72 s9.4] moned familiar with a measure of your eldritch
+[p72 s9.4] power, granting the creature the following benefits:
+[p72 s2.8] • The familiar gains either a flying speed or a swim
+[p72 s2.8] ming speed (your choice) of 40 feet.
+[p72 s2.8] • As a bonus action, you can command the familiar
+[p72 s2.8] to take the Attack action.
+[p72 s2.8] • The familiar's weapon attacks are considered
+[p72 s2.8] magical for the purpose of overcoming immunity
+[p72 s2.8] and resistance to nonmagical attacks.
+[p72 s2.8] • If the familiar forces a creature to make a saving
+[p72 s2.8] throw, it uses your spell save DC.
+[p72 s2.8] • When the familiar takes damage, you can use
+[p72 s2.8] your reaction to grant it resistance against
+[p72 s2.8] that damage.
+[p72 s11.2] PROTECTION OF THE TALISMAN
+[p72 s5.5] A T I E FL I NG WARLOCK
+[p72 s5.5] CALLS O N THE POWER
+[p72 s5.5] O F H I S TAL I SMAN.
+[p72 s9.4] Prerequisite: 7th-level warlock, Pact of the Talisman
+[p72 s9.4] feature
+[p72 s9.4] When the wearer of your talisman fails a saving
+[p72 s9.4] throw, they can add a d4 to the roll, potentially turn
+[p72 s9.4] ing the save into a success. This benefit can be used
+[p72 s9.4] a number of times equal to your proficiency bonus,
+[p72 s9.4] and all expended uses are restored when you finish
+[p72 s9.4] a long rest.
+[p72 s11.2] REBUKE OF THE TALISMAN
+[p72 s11.2] Prerequisite: Pact of the Talisman feature
+[p72 s9.4] When the wearer of your talisman is hit by an at
+[p72 s9.4] tacker you can see within 30 feet of you, you can use
+[p72 s9.4] your reaction to deal psychic damage to the attacker
+[p72 s9.4] equal to your proficiency bonus and push it up to 10
+[p72 s9.4] feet away from the talisman's wearer.
+[p72 s11.2] UNDYING SERVITUDE
+[p72 s11.2] Prerequisite: 5th-level warlock
+[p72 s9.4] You can cast animate dead without using a spell
+[p72 s9.4] slot. Once you do so, you can't cast it in this way
+[p72 s9.4] again until you finish a long rest.
+[p72 s7.2] CHAPTER 1 I CHARACTER OPTIONS
+[p72 s7.2] 71

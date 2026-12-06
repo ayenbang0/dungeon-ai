@@ -1,0 +1,166 @@
+# Subclasses (xanathar-s-guide-to-everything pp8-8) tables=[{'kind': 'grid', 'name': 'Subclasses', 'columns': ['Class', 'Subclass', 'Level Available', 'Description']}]
+[p8 s20.3] CHAPTER 1
+[p8 s20.1] CHARACTER OPTIONS
+[p8 s6.8] H E MAI N FIGURES I N ANY D&D CAMPAI GN
+[p8 s6.8] a re the cha racters created by the players.
+[p8 s6.8] The heroics, folly, righteous ness, and po-
+[p8 s9.5] tential villainy of your cha racters are at the
+[p8 s9.5] heart of the story. This chapter provides a
+[p8 s9.5] variety of new options for the m, focusing
+[p8 s9.5] on additiona l subclasses for each of the
+[p8 s9.5] classes in the Player's Handbook.
+[p8 s9.8] Each class offers a character-defining choice at 1st,
+[p8 s9.8] 2nd, or 3rd level that unlocks a series of special fea-
+[p8 s9.8] tures, not available to the class as a whole. That choice
+[p8 s9.8] is called a subclass. Each class has a collective term
+[p8 s9.8] that describes its subclasses; in the fighter, for instance,
+[p8 s9.8] the subclasses are called martial archetypes, a nd in the
+[p8 s9.8] paladin, they're sacred oaths. The table below identifies
+[p8 s8.2] SUB C LASSES
+[p8 s8.6] Class
+[p8 s8.6] Subclass
+[p8 s8.6] Level Available
+[p8 s8.6] Barbarian
+[p8 s8.6] Path of the Ancestral Guardian
+[p8 s8.6] 3rd
+[p8 s8.6] Barbarian
+[p8 s8.6] Path of the Storm Herald
+[p8 s8.6] 3rd
+[p8 s8.6] Barbarian
+[p8 s8.6] Path of the Zealot
+[p8 s8.6] 3rd
+[p8 s8.6] Bard
+[p8 s8.6] College of Glamour
+[p8 s8.6] 3rd
+[p8 s8.6] Bard
+[p8 s8.6] College of Swords
+[p8 s8.6] 3rd
+[p8 s8.6] Bard
+[p8 s8.6] College of Whispers
+[p8 s8.6] 3rd
+[p8 s8.6] Cleric
+[p8 s8.6] Forge Domain
+[p8 s8.6] 1st
+[p8 s8.4] Cleric
+[p8 s8.4] Grave Domain
+[p8 s8.4] 1st
+[p8 s8.4] Druid
+[p8 s8.4] Circle of Dreams
+[p8 s8.4] 2nd
+[p8 s8.4] Druid
+[p8 s8.4] Circle of the Shepherd
+[p8 s8.4] 2nd
+[p8 s8.4] Fighter
+[p8 s8.4] Arcane Archer
+[p8 s8.4] 3rd
+[p8 s8.4] Fighter
+[p8 s8.4] Cavalier
+[p8 s8.4] 3rd
+[p8 s8.4] Fighter
+[p8 s8.4] Samurai
+[p8 s8.4] 3rd
+[p8 s8.4] Monk
+[p8 s8.4] Way of the Drunken Master
+[p8 s8.4] 3rd
+[p8 s8.6] Monk
+[p8 s8.6] Way of the Kensei
+[p8 s8.6] 3rd
+[p8 s8.6] Monk
+[p8 s8.6] Way of the Sun Soul
+[p8 s8.6] 3rd
+[p8 s8.6] Paladin
+[p8 s8.6] Oath of Conquest
+[p8 s8.6] 3rd
+[p8 s8.6] Paladin
+[p8 s8.6] O ath of Redemption
+[p8 s8.6] 3rd
+[p8 s8.6] Ranger
+[p8 s8.6] Gloom Stalker
+[p8 s8.6] 3rd
+[p8 s8.6] Ranger
+[p8 s8.6] Horizon Wal ker
+[p8 s8.6] 3rd
+[p8 s8.6] Ranger
+[p8 s8.6] Monster Slayer
+[p8 s8.6] 3rd
+[p8 s8.6] Rogue
+[p8 s8.6] Inquisitive
+[p8 s8.6] 3rd
+[p8 s8.6] Rogue
+[p8 s8.6] Mastermind
+[p8 s8.6] 3rd
+[p8 s8.6] Rogue
+[p8 s8.6] Scout
+[p8 s8.6] 3rd
+[p8 s8.6] Rogue
+[p8 s8.6] Swashbuckler
+[p8 s8.6] 3rd
+[p8 s8.6] Sorcerer
+[p8 s8.6] Divine Soul
+[p8 s8.6] 1st
+[p8 s8.6] Sorcerer
+[p8 s8.6] Shadow Magic
+[p8 s8.6] 1st
+[p8 s8.6] Sorcerer
+[p8 s8.6] Storm Sorcery
+[p8 s8.6] 1st
+[p8 s8.6] Warlock
+[p8 s8.6] The Celestial
+[p8 s8.6] 1st
+[p8 s8.6] Warlock
+[p8 s8.6] The Hexblade
+[p8 s8.6] 1st
+[p8 s8.6] Wizard
+[p8 s8.6] War Magic
+[p8 s8.6] 2nd
+[p8 s6.8] I
+[p8 s4.6] ;
+[p8 s9.9] each of the subclasses in this book. In addition, the sec-
+[p8 s9.9] tion for druids presents details on how the Wild Shape
+[p8 s9.9] feature works, and the warlock receives a collection of
+[p8 s9.9] new choices for the class's E ldritch Invocations feature.
+[p8 s9.8] Each of the class presentations leads off with advice
+[p8 s9.8] on how to add depth and detail to your character's per-
+[p8 s9.8] sonality. You can use the tables in these sections as a
+[p8 s9.8] source of inspiration, or roll a die to randomly deter-
+[p8 s9.8] mine a result if desired.
+[p8 s9.8] Following the subclasses, the section called "This Is
+[p8 s9.8] Your Life" presents a series of tables for adding deta il to
+[p8 s9.8] your character's backstory.
+[p8 s9.9] The chapter concludes with a selection of feats for the
+[p8 s9.9] races in the Player's Handbook, offering ways to delve
+[p8 s9.9] deeper into a character's racial identity.
+[p8 s8.6] Description
+[p8 s8.6] Calls on the spirits of honored ancestors to protect others
+[p8 s8.6] Filled with a rage that channels the primal magic of the storm
+[p8 s8.6] Fueled by a religious zeal that visits destruction on foes
+[p8 s8.6] Wields the beguiling, glorious magic of the Feywild
+[p8 s8.6] Entertains and slays with daring feats of weapon prowess
+[p8 s8.6] Plants fear and doubt in the minds of others
+[p8 s8.6] Clad in heavy armor, serves a god of the forge or c reation
+[p8 s8.6] Opposes the blight of undeath
+[p8 s8.6] Mends wounds, guards the weary, and strides through dreams
+[p8 s8.6] Summons nature spirits to bolster friends and harry foes
+[p8 s8.6] Imbues arrows with spectacular magical effects
+[p8 s8.6] Defends allies and knocks down enemies, often on horseback
+[p8 s8.6] Combines resilience with courtly elegance and mighty strikes
+[p8 s8.6] Co nfounds foes through a martial arts tradition inspired by the
+[p8 s8.6] swaying of a drunkard
+[p8 s8.6] Channels ki through a set of mastered weapons
+[p8 s8.6] Tra nsforms ki into bursts of fire and searing bolts of light
+[p8 s8.6] Strikes terror in enemies and crushes the forces of chaos
+[p8 s8.6] Offers redemption to the wo rthy and destruction to those who
+[p8 s8.6] refuse mercy or righteousness
+[p8 s8.6] Unafraid of the dark, relentlessly stalks and ambushes foes
+[p8 s8.6] Finds portals to other worlds and channels planar magic
+[p8 s8.6] Hunts down creatures of the night and wielders of grim magic
+[p8 s8.6] Roots out secrets, akin to a masterful detective
+[p8 s8.6] A master tactician, man ipulates others
+[p8 s8.6] Combines stealth with a knack for survival
+[p8 s8.6] Delivers deadly strikes with speed and panache
+[p8 s8.6] Harnesses magic bestowed by a god or other divine source
+[p8 s8.6] Wields the grim magic of the Shadowfell
+[p8 s8.6] Crackles with the power of the storm
+[p8 s8.6] Forges a pact with a being from celestial realms
+[p8 s8.6] Serves a shadowy e ntity that bestows dread curses
+[p8 s8.6] Mixes evocation and abjuration magic to dominate the battlefield

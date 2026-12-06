@@ -1,0 +1,8 @@
+# Cantrip Versatility slice lines 6-13
+[p32 s9.8] CANTRIP VERSATILITY
+[p32 s9.4] 4th-level cleric feature
+[p32 s9.4] Whenever you reach a level in this class that grants
+[p32 s9.4] the Ability Score Improvement feature, you can
+[p32 s9.4] replace one cantrip you learned from this class's
+[p32 s9.4] Spellcasting feature with another cantrip from the
+[p32 s9.4] cleric spell list.

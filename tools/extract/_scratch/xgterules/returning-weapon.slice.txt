@@ -1,0 +1,8 @@
+# Returning Weapon slice lines 129-136
+[p24 s9.4] RETURNING WEAPON
+[p24 s9.4] Item: A simple or martial weapon with the thrown
+[p24 s9.4] property
+[p24 s9.4] This magic weapon grants a + 1 bonus to attack
+[p24 s9.4] and damage rolls made with it, and it returns to the
+[p24 s9.4] wielder's hand immediately after it is used to make
+[p24 s9.4] a ranged attack.

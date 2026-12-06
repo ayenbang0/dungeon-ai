@@ -1,0 +1,8 @@
+# Enhanced Arcane Focus slice lines 8-15
+[p22 s9.4] ENHANCED ARCANE Focus
+[p22 s9.4] Item: A rod, staff, or wand (requires attunement)
+[p22 s9.4] While holding this item, a creature gains a + 1 bonus
+[p22 s9.4] to spell attack rolls. In addition, the creature ignores
+[p22 s9.4] half cover when making a spell attack.
+[p22 s9.4] The bonus increases to +2 when you reach 10th
+[p22 s9.4] level in this class.

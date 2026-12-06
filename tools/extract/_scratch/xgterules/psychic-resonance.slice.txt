@@ -1,0 +1,58 @@
+# Psychic Resonance slice lines 0-57
+[p161 s11.2] PSYCHIC RESONANCE
+[p161 s11.2] In an area of psychic resonance, magic imposes
+[p161 s11.2] strange effects on creatures and objects. These
+[p161 s11.2] manifestations stem from strong emotions com
+[p161 s11.2] bined with magic use or from the presence of
+[p161 s11.2] psionic creatures.
+[p161 s9.4] Consider rolling on the Psychic Resonance Effects
+[p161 s9.4] table when the following circumstances occur in
+[p161 s9.4] the region:
+[p161 s2.8] • A creature endures a powerful emotional
+[p161 s2.8] experience.
+[p161 s2.8] • A creature takes an amount of psychic damage
+[p161 s2.8] greater than its Constitution score.
+[p161 s2.8] • A creature becomes charmed or frightened.
+[p161 s2.8] • A creature experiences telepathic communication.
+[p161 s10.6] PSYCHIC RESONANCE EFFECTS
+[p161 s10.6] dlOO
+[p161 s10.6] Effect
+[p161 s8.1] 01-06
+[p161 s8.1] One random creature in the region gains the
+[p161 s8.1] ability to cast the detect thoughts spell (save
+[p161 s8.1] DC 1 3) once over the next 24 hours, requiring
+[p161 s8.1] no components. Intelligence is the spellcasting
+[p161 s8.1] ability for this spell.
+[p161 s8.1] 07-12
+[p161 s8.1] One random creature in the region is affected
+[p161 s8.1] by the mind blank spell for the next 24 hours.
+[p161 s7.2] 160
+[p161 s7.2] C H A PTER 4 I DUNGEON MASTER'S TOOLS
+[p161 s10.6] dlOO
+[p161 s10.6] Effect
+[p161 s8.1] 1 3-1 8
+[p161 s8.1] For l minute on initiative count 20 (losing all
+[p161 s8.1] ties), Tiny and Small objects in the region that
+[p161 s8.1] aren't being worn or carried are flung by an
+[p161 s8.1] unseen force. One random creature in the re
+[p161 s8.1] gion m ust succeed on a DC 1 5 Dexterity saving
+[p161 s8.1] throw or take 2d4 bludgeoning damage from
+[p161 s8.1] the flung objects.
+[p161 s8.1] 1 9-24
+[p161 s8.1] Memories become sharp and clear for l hour.
+[p161 s8.1] During this time, each creature in the region
+[p161 s8.1] adds double its proficiency bonus to I ntelli
+[p161 s8.1] gence checks made to recall information.
+[p161 s8.1] 25-34
+[p161 s8.1] Headaches and nosebleeds plague humanoids
+[p161 s8.1] in the region, imposing disadvantage on Wis
+[p161 s8.1] dom (Perception) checks for l hour.
+[p161 s8.1] 35-40
+[p161 s8.1] Psychic power builds in the mind of one ran
+[p161 s8.1] dom creature in the region. Once within the
+[p161 s8.1] next minute, the creature can use a bonus
+[p161 s8.1] action to magically assault the mind of another
+[p161 s8.1] creature it can see. The target must succeed on
+[p161 s8.1] a DC 14 Intelligence saving throw or take 4dl0
+[p161 s8.1] psychic damage.
+

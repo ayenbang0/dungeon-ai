@@ -6,10 +6,15 @@
  ],
  "expected": [
   "Evil Mage",
+  "Ghoul (Lost Mine of Phandelver)",
   "Mormesk the Wraith",
   "Nezznar the Black Spider",
+  "Ochre Jelly (Lost Mine of Phandelver)",
   "Redbrand Ruffian",
-  "Sildar Hallwinter"
+  "Sildar Hallwinter",
+  "Skeleton (Lost Mine of Phandelver)",
+  "Spectator (Lost Mine of Phandelver)",
+  "Venomfang"
  ],
  "entries": [
   {
@@ -61,20 +66,15 @@
    ],
    "cr": "1",
    "xp": 200,
-   "source": {
-    "book": "lost-mine-of-phandelver",
-    "page": 57
-   },
    "traits": [
     {
      "name": "Spellcasting",
-     "text": "Casts as a 4th-level wizard (Intelligence, save DC 13, +5 to hit). Cantrips: light, mage hand, shocking grasp. 1st level (4 slots): charm person, magic missile. 2nd level (3 slots): hold person, misty step."
+     "text": "It is a 4th-level wizard whose spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks), with these spells known. Cantrips (at will): light, mage hand, shocking grasp. 1st level (4 slots): charm person, magic missile. 2nd level (3 slots): hold person, misty step."
     }
    ],
    "actions": [
     {
      "name": "Quarterstaff",
-     "text": "Feeble fallback swing (+1 to hit, reach 5 ft.); 3 (1d8 - 1) bludgeoning damage. Only used when cornered.",
      "attack": {
       "kind": "melee",
       "toHit": 1,
@@ -85,9 +85,11 @@
         "type": "bludgeoning"
        }
       ]
-     }
+     },
+     "text": "Melee weapon attack, +1 to hit, reach 5 ft. Hit: 1d8-1 bludgeoning damage."
     }
    ],
+   "bonusActions": [],
    "reactions": [],
    "spellcasting": {
     "ability": "int",
@@ -95,28 +97,125 @@
     "attackBonus": 5,
     "casterLevel": 4,
     "atWill": [
-     "Light",
-     "Mage Hand",
-     "Shocking Grasp"
+     "light",
+     "mage hand",
+     "shocking grasp"
     ],
+    "perDay": {},
     "bySlotLevel": {
      "1": {
       "slots": 4,
       "spells": [
-       "Charm Person",
-       "Magic Missile"
+       "charm person",
+       "magic missile"
       ]
      },
      "2": {
       "slots": 3,
       "spells": [
-       "Hold Person",
-       "Misty Step"
+       "hold person",
+       "misty step"
       ]
      }
     }
    },
-   "summary": "Human spellcaster serving a villain as lieutenant or bodyguard; hangs back behind allies, locking foes down with hold person and finishing them with magic missile."
+   "summary": "A wizard hungry for arcane power who lives somewhere isolated to carry out terrible magical experiments undisturbed.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 57
+   }
+  },
+  {
+   "name": "Ghoul (Lost Mine of Phandelver)",
+   "aliases": [],
+   "size": "medium",
+   "type": "undead",
+   "tags": [],
+   "alignment": "chaotic evil",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 22,
+    "dice": "5d8"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 15,
+    "con": 10,
+    "int": 7,
+    "wis": 10,
+    "cha": 6
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "charmed",
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [
+    "Common"
+   ],
+   "cr": "1",
+   "xp": 200,
+   "traits": [],
+   "actions": [
+    {
+     "name": "Bite",
+     "attack": {
+      "kind": "melee",
+      "toHit": 2,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+2",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +2 to hit, reach 5 ft. Hit: 2d6+2 piercing damage."
+    },
+    {
+     "name": "Claws",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d4+2",
+        "type": "slashing"
+       }
+      ],
+      "extra": "a creature other than an elf or undead must succeed on a DC 10 Constitution saving throw or be paralyzed for 1 minute, repeating the save at the end of each of its turns"
+     },
+     "save": {
+      "ability": "con",
+      "dc": 10,
+      "effect": "paralyzed for 1 minute; elves and undead are immune"
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 2d4+2 slashing damage. A creature other than an elf or undead must succeed on a DC 10 Constitution saving throw or be paralyzed for 1 minute, repeating the save at the end of each of its turns."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A ravenous undead that roams by night in packs, craving humanoid flesh and thriving wherever decay and death gather. This is the adventure's printing; unlike the Monster Manual ghoul it lists no immunity to exhaustion.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 58
+   }
   },
   {
    "name": "Mormesk the Wraith",
@@ -178,24 +277,19 @@
    ],
    "cr": "3",
    "xp": 700,
-   "source": {
-    "book": "lost-mine-of-phandelver",
-    "page": 59
-   },
    "traits": [
     {
      "name": "Incorporeal Movement",
-     "text": "Can move through objects and other creatures, but cannot end its movement inside one."
+     "text": "It can move through other creatures and objects but can't end its move inside one."
     },
     {
      "name": "Sunlight Sensitivity",
-     "text": "In sunlight, has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+     "text": "In sunlight it has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
     }
    ],
    "actions": [
     {
      "name": "Life Drain",
-     "text": "Spectral touch (+5 to hit, reach 5 ft.); 16 (3d8 + 3) necrotic damage, and the target's hit point maximum shrinks by the damage taken unless it makes a DC 13 Constitution save. A target reduced to 0 maximum hit points dies; the loss lasts until a long rest.",
      "attack": {
       "kind": "melee",
       "toHit": 5,
@@ -205,16 +299,24 @@
         "dice": "3d8+3",
         "type": "necrotic"
        }
-      ]
+      ],
+      "extra": "the target must succeed on a DC 13 Constitution saving throw or have its hit point maximum reduced by the damage taken until it finishes a long rest; a target whose maximum drops to 0 dies"
      },
      "save": {
       "ability": "con",
-      "dc": 13
-     }
+      "dc": 13,
+      "effect": "hit point maximum reduced by the damage taken until a long rest"
+     },
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 3d8+3 necrotic damage. The target must succeed on a DC 13 Constitution saving throw or have its hit point maximum reduced by the damage taken until it finishes a long rest; a target whose maximum drops to 0 dies."
     }
    ],
+   "bonusActions": [],
    "reactions": [],
-   "summary": "Wraith haunting Wave Echo Cave; drifts through walls to ambush intruders and wears them down with life drain."
+   "summary": "A wraith, the incorporeal remnant of a hateful being; unlike most wraiths, Mormesk chooses not to raise its victims as spectral servants.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 59
+   }
   },
   {
    "name": "Nezznar the Black Spider",
@@ -267,36 +369,31 @@
    ],
    "cr": "2",
    "xp": 450,
-   "source": {
-    "book": "lost-mine-of-phandelver",
-    "page": 59
-   },
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Carries a spider staff that he fights with."
+     "text": "He carries a spider staff."
     },
     {
      "name": "Fey Ancestry",
-     "text": "Has advantage on saves against being charmed, and magic cannot put him to sleep."
+     "text": "Advantage on saving throws against being charmed, and magic can't put him to sleep."
     },
     {
      "name": "Sunlight Sensitivity",
-     "text": "Has disadvantage on attack rolls while he or his target stands in sunlight."
+     "text": "He has disadvantage on attack rolls when he or his target is in sunlight."
     },
     {
      "name": "Innate Spellcasting",
-     "text": "Innately casts dancing lights at will, plus darkness and faerie fire (save DC 12) once per day each, requiring no material components."
+     "text": "Without material components he can cast dancing lights at will and darkness and faerie fire (save DC 12) once per day each."
     },
     {
      "name": "Spellcasting",
-     "text": "Casts as a 4th-level wizard (Intelligence, save DC 13, +5 to hit). Cantrips: mage hand, ray of frost, shocking grasp. 1st level (4 slots): mage armor, magic missile, shield. 2nd level (3 slots): invisibility, suggestion."
+     "text": "He is a 4th-level wizard whose spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks), with these spells prepared. Cantrips (at will): mage hand, ray of frost, shocking grasp. 1st level (4 slots): mage armor, magic missile, shield. 2nd level (3 slots): invisibility, suggestion."
     }
    ],
    "actions": [
     {
      "name": "Spider Staff",
-     "text": "Staff jab (+1 to hit, reach 5 ft.); 2 (1d6 - 1) bludgeoning damage plus 3 (1d6) poison damage.",
      "attack": {
       "kind": "melee",
       "toHit": 1,
@@ -311,9 +408,11 @@
         "type": "poison"
        }
       ]
-     }
+     },
+     "text": "Melee weapon attack, +1 to hit, reach 5 ft. Hit: 1d6-1 bludgeoning plus 1d6 poison damage."
     }
    ],
+   "bonusActions": [],
    "reactions": [],
    "spellcasting": {
     "ability": "int",
@@ -321,29 +420,134 @@
     "attackBonus": 5,
     "casterLevel": 4,
     "atWill": [
-     "Mage Hand",
-     "Ray of Frost",
-     "Shocking Grasp"
+     "dancing lights",
+     "mage hand",
+     "ray of frost",
+     "shocking grasp"
     ],
+    "perDay": {
+     "1/day": [
+      "darkness",
+      "faerie fire"
+     ]
+    },
     "bySlotLevel": {
      "1": {
       "slots": 4,
       "spells": [
-       "Mage Armor",
-       "Magic Missile",
-       "Shield"
+       "mage armor",
+       "magic missile",
+       "shield"
       ]
      },
      "2": {
       "slots": 3,
       "spells": [
-       "Invisibility",
-       "Suggestion"
+       "invisibility",
+       "suggestion"
       ]
      }
     }
    },
-   "summary": "Drow wizard behind the mine scheme; opens with invisibility or suggestion from safety, warded by mage armor and shield, and stings with his venomous spider staff."
+   "summary": "A male drow wizard, the Black Spider, who seeks Wave Echo Cave; drow are scheming, matriarchal worshippers of Lolth in which males are mostly warriors, and only a few, like Nezznar, become wizards.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 59
+   }
+  },
+  {
+   "name": "Ochre Jelly (Lost Mine of Phandelver)",
+   "aliases": [],
+   "size": "large",
+   "type": "ooze",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 8
+   },
+   "hp": {
+    "average": 45,
+    "dice": "6d10+12"
+   },
+   "speed": {
+    "walk": 10,
+    "climb": 10
+   },
+   "abilities": {
+    "str": 15,
+    "dex": 6,
+    "con": 14,
+    "int": 2,
+    "wis": 6,
+    "cha": 1
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [
+    "acid"
+   ],
+   "immunities": [
+    "lightning",
+    "slashing"
+   ],
+   "conditionImmunities": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "frightened",
+    "prone"
+   ],
+   "senses": [
+    "blindsight 60 ft. (blind beyond this radius)"
+   ],
+   "passivePerception": 8,
+   "languages": [],
+   "cr": "2",
+   "xp": 450,
+   "traits": [
+    {
+     "name": "Amorphous",
+     "text": "It can squeeze through a space as narrow as 1 inch without penalty."
+    },
+    {
+     "name": "Spider Climb",
+     "text": "It can climb difficult surfaces, even upside down on ceilings, without an ability check."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Pseudopod",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+2",
+        "type": "bludgeoning"
+       },
+       {
+        "dice": "1d6",
+        "type": "acid"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 2d6+2 bludgeoning plus 1d6 acid damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [
+    {
+     "name": "Split",
+     "text": "When a jelly of Medium size or larger with at least 10 hit points takes lightning or slashing damage, it splits into two new jellies one size smaller, each with half the original's hit points (rounded down)."
+    }
+   ],
+   "summary": "An amoeba-like ooze that hunts and digests organic creatures, cunning enough to avoid large groups. This is the adventure's printing; unlike the Monster Manual ochre jelly it lists no immunity to exhaustion.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 60
+   }
   },
   {
    "name": "Redbrand Ruffian",
@@ -388,19 +592,14 @@
    ],
    "cr": "1/2",
    "xp": 100,
-   "source": {
-    "book": "lost-mine-of-phandelver",
-    "page": 61
-   },
    "traits": [],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "Strikes twice with its shortsword."
+     "text": "Two melee attacks."
     },
     {
      "name": "Shortsword",
-     "text": "Quick slash (+4 to hit, reach 5 ft.); 5 (1d6 + 2) piercing damage.",
      "attack": {
       "kind": "melee",
       "toHit": 4,
@@ -411,11 +610,17 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+2 piercing damage."
     }
    ],
+   "bonusActions": [],
    "reactions": [],
-   "summary": "Low-ranking human thug of the Redbrand gang; menaces in numbers, cutting twice with a shortsword."
+   "summary": "A petty thug and enforcer of the Redbrands, skilled at intimidation and violence and working for coin without scruples.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 61
+   }
   },
   {
    "name": "Sildar Hallwinter",
@@ -463,19 +668,14 @@
    ],
    "cr": "1",
    "xp": 200,
-   "source": {
-    "book": "lost-mine-of-phandelver",
-    "page": 61
-   },
    "traits": [],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "Swings his longsword twice."
+     "text": "Two melee attacks."
     },
     {
      "name": "Longsword",
-     "text": "Knightly cut (+3 to hit, reach 5 ft.); 5 (1d8 + 1) slashing damage.",
      "attack": {
       "kind": "melee",
       "toHit": 3,
@@ -486,11 +686,11 @@
         "type": "slashing"
        }
       ]
-     }
+     },
+     "text": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1d8+1 slashing damage."
     },
     {
      "name": "Heavy Crossbow",
-     "text": "Ranged shot (+2 to hit, 100/400 ft.); 5 (1d10) piercing damage.",
      "attack": {
       "kind": "ranged",
       "toHit": 2,
@@ -501,16 +701,329 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Ranged weapon attack, +2 to hit, range 100/400 ft. Hit: 1d10 piercing damage."
     }
    ],
+   "bonusActions": [],
    "reactions": [
     {
      "name": "Parry",
-     "text": "When a visible attacker hits him with a melee attack, rolls 1d6 and adds it to his AC against that attack, provided he is wielding a melee weapon."
+     "text": "When an attacker he can see hits him with a melee attack while he wields a melee weapon, he rolls 1d6 and adds the result to his AC against that attack."
     }
    ],
-   "summary": "Wounded but capable human knight the party rescues; fights beside them with sword and crossbow, turning aside blows with his parry."
+   "summary": "A retired soldier and sellsword from Neverwinter and a loyal member of the Lords' Alliance, the political league of the North's free cities and towns.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 61
+   }
+  },
+  {
+   "name": "Skeleton (Lost Mine of Phandelver)",
+   "aliases": [],
+   "size": "medium",
+   "type": "undead",
+   "tags": [],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 13,
+    "note": "armor scraps"
+   },
+   "hp": {
+    "average": 13,
+    "dice": "2d8+4"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 10,
+    "dex": 14,
+    "con": 15,
+    "int": 6,
+    "wis": 8,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [
+    "bludgeoning"
+   ],
+   "resistances": [],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 9,
+   "languages": [
+    "understands languages it knew in life but can't speak"
+   ],
+   "cr": "1/4",
+   "xp": 50,
+   "traits": [],
+   "actions": [
+    {
+     "name": "Shortsword",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+2 piercing damage."
+    },
+    {
+     "name": "Shortbow",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 4,
+      "range": "80/320 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Ranged weapon attack, +4 to hit, range 80/320 ft. Hit: 1d6+2 piercing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Animated bones that obey whoever raised them, or rise on their own in places steeped in deathly magic. This is the adventure's printing; unlike the Monster Manual skeleton it lists no immunity to exhaustion.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 62
+   }
+  },
+  {
+   "name": "Spectator (Lost Mine of Phandelver)",
+   "aliases": [],
+   "size": "medium",
+   "type": "aberration",
+   "tags": [],
+   "alignment": "lawful neutral",
+   "ac": {
+    "value": 14,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 39,
+    "dice": "6d8+12"
+   },
+   "speed": {
+    "walk": 0,
+    "fly": 30
+   },
+   "abilities": {
+    "str": 8,
+    "dex": 14,
+    "con": 14,
+    "int": 13,
+    "wis": 14,
+    "cha": 11
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 6
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [
+    "prone"
+   ],
+   "senses": [
+    "darkvision 120 ft."
+   ],
+   "passivePerception": 16,
+   "languages": [
+    "Deep Speech",
+    "Undercommon"
+   ],
+   "cr": "3",
+   "xp": 700,
+   "traits": [
+    {
+     "name": "Hover",
+     "text": "It hovers as long as it is alive."
+    },
+    {
+     "name": "Telepathy",
+     "text": "It can communicate telepathically with any creature within 100 feet that understands a language."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "attack": {
+      "kind": "melee",
+      "toHit": 1,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4-1",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +1 to hit, reach 5 ft. Hit: 1d4-1 piercing damage."
+    },
+    {
+     "name": "Eye Rays",
+     "text": "It uses two different eye rays (each at most once per turn), each at a creature it can see within 90 feet. Confusion Ray: DC 13 Wisdom save or the target can't take reactions until the end of its next turn, and on its turn it doesn't move and uses its action to attack a random creature in range (doing nothing if it can't). Paralyzing Ray: DC 13 Constitution save or paralyzed for 1 minute, repeating the save at the end of each of its turns. Fear Ray: DC 13 Wisdom save or frightened for 1 minute, repeating the save at the end of each of its turns (with disadvantage while the spectator is visible). Wounding Ray: DC 13 Constitution save, taking 3d10 necrotic damage on a failure or half as much on a success."
+    },
+    {
+     "name": "Create Food and Water",
+     "text": "It creates enough food and water to sustain itself for 24 hours."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [
+    {
+     "name": "Spell Reflection",
+     "text": "If it succeeds on a saving throw against a spell or a spell misses it, it can redirect the spell to another creature it can see within 30 feet."
+    }
+   ],
+   "summary": "A floating spherical eye-monster bound to guard a treasure for up to 101 years; if the treasure is stolen or destroyed it returns to its home plane, otherwise it never leaves its post. This is the adventure's printing, which differs from the Monster Manual spectator: a shorter telepathy range, a smaller bite die and hovering given as a trait.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 62
+   }
+  },
+  {
+   "name": "Venomfang",
+   "aliases": [
+    "Young Green Dragon (Lost Mine of Phandelver)"
+   ],
+   "size": "large",
+   "type": "dragon",
+   "tags": [],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 18,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 136,
+    "dice": "16d10+48"
+   },
+   "speed": {
+    "walk": 40,
+    "fly": 60,
+    "swim": 40
+   },
+   "abilities": {
+    "str": 19,
+    "dex": 12,
+    "con": 17,
+    "int": 16,
+    "wis": 13,
+    "cha": 15
+   },
+   "saves": {
+    "dex": 4,
+    "con": 6,
+    "wis": 4,
+    "cha": 5
+   },
+   "skills": {
+    "Deception": 5,
+    "Perception": 7,
+    "Stealth": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "poisoned"
+   ],
+   "senses": [
+    "blindsight 30 ft.",
+    "darkvision 120 ft."
+   ],
+   "passivePerception": 17,
+   "languages": [
+    "Common",
+    "Draconic"
+   ],
+   "cr": "8",
+   "xp": 3900,
+   "traits": [
+    {
+     "name": "Amphibious",
+     "text": "It can breathe air and water."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Three attacks: one with its bite and two with its claws."
+    },
+    {
+     "name": "Bite",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "reach": "10 ft.",
+      "damage": [
+       {
+        "dice": "2d10+4",
+        "type": "piercing"
+       },
+       {
+        "dice": "2d6",
+        "type": "poison"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +7 to hit, reach 10 ft. Hit: 2d10+4 piercing plus 2d6 poison damage."
+    },
+    {
+     "name": "Claw",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+4",
+        "type": "slashing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 2d6+4 slashing damage."
+    },
+    {
+     "name": "Poison Breath",
+     "save": {
+      "ability": "con",
+      "dc": 16,
+      "effect": "half damage on a successful save"
+     },
+     "recharge": "5-6",
+     "text": "It exhales poison gas in a 30-foot cone; each creature in it makes a DC 16 Constitution saving throw, taking 12d6 poison damage on a failure or half as much on a success."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Venomfang, the young green dragon that has claimed the ruined tower in Thundertree: a thoroughly evil wyrm that delights in corrupting the good-hearted and lairs in ancient forests. This adventure's printing gives it a slower flying speed and a harder poison-breath save than the Monster Manual's young green dragon.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 63
+   }
   }
  ]
 }

@@ -1,0 +1,34 @@
+# Training slice lines 19-52
+[p135 s9.3] TRAINING
+[p135 s9.4] Giveo enough free time and the services of an instruc-
+[p135 s9.4] tor, a character can learn a language or pick up profi-
+[p135 s9.4] ciency with a tool.
+[p135 s9.9] Resources. Receiving training in a language or tool
+[p135 s9.9] typically takes at least ten workweeks, but this time is
+[p135 s9.9] reduced by a number of workweeks equal to the cha r-
+[p135 s9.9] acter's Intelligence modifier (an Intelligence penalty
+[p135 s9.9] doesn't increase the time needed). Training costs 25 gp
+[p135 s9.9] per workweek.
+[p135 s10.3] Complications. Complications that arise while train-
+[p135 s10.3] ing typically involve the teacher. Every ten workweeks
+[p135 s10.3] spent in training brings a 10 percent chance of a compli-
+[p135 s10.3] cation, examples of which are on the Training Complica-
+[p135 s10.3] tions table.
+[p135 s7.1] CHAPTER 2 I DUNGEON MASTER·s TOOLS
+[p135 s8.4] TRAI N ING CO M PLICATIONS
+[p135 s8.8] d6
+[p135 s8.8] Complication
+[p135 s8.6] Your instructor disappears, forcing you to spend
+[p135 s8.6] one workweek finding a new one.*
+[p135 s8.6] 2
+[p135 s8.6] Your teacher instructs you in rare, archaic meth-
+[p135 s8.6] ods, which draw comments from others.
+[p135 s8.6] 3
+[p135 s8.6] Your teacher is a spy sent to learn your plans.*
+[p135 s8.6] 4
+[p135 s8.6] Your teacher is a wanted criminal.
+[p135 s8.6] 5
+[p135 s8.6] Your teacher is a cruel taskmaster.
+[p135 s8.6] 6
+[p135 s8.6] Your teacher asks for help dealing with a threat.
+[p135 s3.7] '~M ight involve a rival

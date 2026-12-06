@@ -1,0 +1,22 @@
+# Musical Instruments slice lines 27-48
+[p84 s9.1] MUSICAL INSTRUMENTS
+[p84 s9.0] DC
+[p84 s9.1] 10
+[p84 s9.1] 15
+[p84 s9.6] Proficiency with a musical instrument indicates you are
+[p84 s9.6] familiar with the techniques used to play it. You also
+[p84 s9.6] have knowledge of some songs commonly performed
+[p84 s9.6] with that instrument.
+[p84 s9.9] History. Your expertise aids you in recalling lore re-
+[p84 s9.9] lated to your instrument.
+[p84 s10.1] Performance. Your ability to put on a good s how
+[p84 s10.1] is improved when you incorporate an instrument
+[p84 s10.1] into your act.
+[p84 s10.2] Compose a Tune. As part of a long rest, you can
+[p84 s10.2] compose a new tune and lyrics for your instrument. You
+[p84 s10.2] might use this ability to impress a noble or spread scan-
+[p84 s10.2] dalous rumors w ith a catchy tune.
+[p84 s8.4] MUSICAL INSTRUMENT
+[p84 s8.4] Activity
+[p84 s8.4] Identify a tune
+[p84 s8.4] Improvise a tune

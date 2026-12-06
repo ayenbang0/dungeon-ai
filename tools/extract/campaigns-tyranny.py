@@ -75,6 +75,80 @@ def find_chapter_pages(want):
     return found
 
 
+# Episode content that the book places before the episode's own header page
+# (the Rise of Tiamat introduction, pp5-18, is folded into the Council chapter).
+SPAN_START = {"rise-council-of-waterdeep": 5}
+
+
+def _flat(t):
+    return re.sub(r"[^a-z0-9]", "", despace(t).lower())
+
+
+def _name_forms(name):
+    k = re.sub(r"[^a-z0-9]", "", name.lower())
+    forms = {k, k[:-1] if k.endswith("s") else k}
+    if k.endswith("y"):
+        forms.add(k[:-1] + "ies")
+    if k.endswith("f"):
+        forms.add(k[:-1] + "ves")
+    if k.endswith("us"):
+        forms.add(k[:-2] + "i")  # fungus -> fungi
+    words = name.lower().split()
+    if len(words) >= 3 and words[1] == "of":
+        forms.add(re.sub(r"[^a-z0-9]", "", words[0] + "s" + "".join(words[1:])))  # swarms of rats
+    first = re.sub(r"[^a-z0-9]", "", name.split()[0].lower())
+    if len(first) >= 6 and first[0].isalpha() and name[0].isupper():
+        forms.add(first)  # proper names: "Pharblex Spattergoo" -> "pharblex"
+    return forms
+
+
+def cross_check(book, chapters):
+    """Independent checks of the authored chapters against the raw page text:
+    (1) every encounter creature name (or its plural / a named NPC's first
+    name) occurs on the encounter's page +-1 or elsewhere in the episode;
+    (2) every page is inside its episode's page span;
+    (3) heading census: every keyed area heading (bold or large block starting
+    with a key such as '12.' or '1A,') in the episode's span is covered by a
+    location whose name carries that key."""
+    P = {pg["page"]: pg for pg in pages(book)}
+    flat = {n: _flat(" ".join(b.get("text", "") for b in pg["blocks"])) for n, pg in P.items()}
+    problems = []
+    for i, ch in enumerate(chapters):
+        start = SPAN_START.get(ch["id"], ch["page"])
+        end = chapters[i + 1]["page"] if i + 1 < len(chapters) else max(P)
+        span_txt = "".join(flat.get(n, "") for n in range(start, end + 1))
+        for loc in ch["locations"]:
+            if not start <= loc["page"] <= end:
+                problems.append("%s: location %r page %d outside p%d-%d" % (ch["id"], loc["name"], loc["page"], start, end))
+        for enc in ch["encounters"]:
+            if not start <= enc["page"] <= end:
+                problems.append("%s: encounter %s page %d outside p%d-%d" % (ch["id"], enc["id"], enc["page"], start, end))
+            near = "".join(flat.get(n, "") for n in range(enc["page"] - 1, enc["page"] + 2))
+            for m in enc["monsters"]:
+                forms = _name_forms(m["name"])
+                if not any(f in near for f in forms) and not any(f in span_txt for f in forms):
+                    problems.append("%s: %s creature %r not in page text" % (ch["id"], enc["id"], m["name"]))
+        heads = set()
+        for n in range(start, end + 1):
+            for b in P.get(n, {"blocks": []})["blocks"]:
+                if not (b.get("bold") or b.get("size", 0) > 10):
+                    continue
+                t = despace(b.get("text", ""))
+                t = re.sub(r"^\s*I(?=[A-Z0-9]\b|[A-Z][,\.])", "1", t)  # OCR 'IB' -> '1B'
+                mm = re.match(r"\s*(\d{1,2}[A-Z]?)\s*[\.,]", t)
+                if mm:
+                    heads.add(mm.group(1))
+        keys = set()
+        for loc in ch["locations"]:
+            keys.update(re.findall(r"(?<![A-Za-z0-9])(\d{1,2}[A-Z]?)(?=[\.,\-]| and)", loc["name"]))
+        for h in sorted(heads - keys):
+            problems.append("%s: keyed heading %s has no location" % (ch["id"], h))
+        print("check %s: %d keyed headings, %d location keys, %d locations, %d encounters"
+              % (ch["id"], len(heads), len(keys), len(ch["locations"]), len(ch["encounters"])))
+    if problems:
+        raise RuntimeError("cross-check failed:\n  " + "\n  ".join(problems))
+
+
 def toc_expected():
     """Build the expected name list from the books' own Table of Contents
     pages (PDF p4 in both books): adventure titles + every Episode title.
@@ -149,11 +223,10 @@ def main():
     expected = [entries[0]["title"], entries[1]["title"]] + [
         c["title"] for e in entries for c in e["chapters"]
     ]
-    # Cross-check: heading census heuristic on raw text (letterspaced-aware).
-    for book, blob in ((HOARD, "hoard"), (RISE, "rise")):
-        full = " ".join(page_text(pg) for pg in pages(book))
-        hits = len(re.findall(r"Episode\s+\d", full))
-        print("%s: raw 'Episode N' mentions=%d chapters=%d" % (blob, hits, len(data[blob]["chapters"])))
+    # Cross-checks against the raw page text (creature names, page spans,
+    # keyed-heading census); raises on any gap.
+    for e in entries:
+        cross_check(e["book"], e["chapters"])
 
     write_unit(
         "campaigns",

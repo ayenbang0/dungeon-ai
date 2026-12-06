@@ -1,125 +1,2648 @@
 {
- "dungeon-masters-tools": {
-  "text": "Chapter 2 of Xanathar's gives optional rules and refined tools for running adventures and campaigns, supplementing the Dungeon Master's Guide: simultaneous effects, falling, sleep, tool proficiencies, spellcasting options, encounter building, random encounters, traps, magic item awarding, and downtime. Use what helps and customize the rest; the rules serve you."
+ "xgte-this-is-your-life": {
+  "title": "This Is Your Life",
+  "book": "x",
+  "page": 62,
+  "tags": [
+   "character-creation",
+   "backstory"
+  ],
+  "text": "Tables and advice for building a character's backstory: the years between birth and the start of an adventuring career (birth, family, formative influences). The DM can draw on the result for later scenarios. The tables are ideas, not a rules system: use as much or as little as you like, in any order. Roll when you are happy to let the dice decide, or simply choose an entry; ignore a roll that conflicts with an earlier result, and treat any instruction to roll on a table as optional. The tables have no fixed step in the Player's Handbook creation process (parents can be settled right after race, or later once class, ability scores and alignment are known). Four sections follow: Origins (parents, siblings, upbringing), Personal Decisions (why you chose your background and class), Life Events (memorable happenings so far) and Supplemental Tables (details such as race, class or occupation for anyone a result mentions)."
  },
- "simultaneous-effects": {
-  "text": "Most effects resolve in succession, but when two or more things happen at the same time on a creature's turn, the person controlling that creature (player or DM) decides the order. For example, if two effects end on a PC's turn, that player picks which resolves first."
+ "xgte-origins": {
+  "title": "Origins",
+  "book": "x",
+  "page": 62,
+  "tags": [
+   "character-creation",
+   "backstory"
+  ],
+  "text": "Settles who your parents were, where you were born, your siblings and how you grew up. Parents: roll once, or separately for mother and father, and use the supplemental tables (especially Class, Occupation and Alignment) for details; half-elves, half-orcs and tieflings can roll the race of each parent on their own tables. Birthplace: change or reroll a result that contradicts your parents, then roll percentile dice: on a 00 a strange event coincided with your birth (for example the moon turning red briefly, milk spoiling within a mile, water freezing in midsummer, the iron in the home rusting or turning to silver, or another oddity you choose). Siblings: roll on Number of Siblings, subtracting 2 if you are a dwarf or an elf, then Birth Order for each sibling; you can also give each sibling of suitable age an Occupation, choose or roll an Alignment, roll a Status, roll a Relationship (siblings may differ in how they see you) and decide any other details. Family and friends: the Family table says who raised you; if you know your parents but the result leaves one or both out, use Absent Parent. Family Lifestyle gives the general circumstances of your upbringing (see PHB chapter 5 on lifestyles) and a modifier that applies to your d100 roll on Childhood Home. Finish with Childhood Memories (3d6 + your Charisma modifier) for how other youngsters treated you. The Relationship, Race, Occupation and Alignment supplemental tables can flesh out family members and guardians."
  },
- "falling": {
-  "text": "Falling uses the PHB rule: 1d6 bludgeoning damage per 10 feet fallen, to a maximum of 20d6, and you land prone unless you somehow avoid taking damage. Two optional rules expand on this: rate of falling and flying creatures falling."
+ "xgte-personal-decisions": {
+  "title": "Personal Decisions",
+  "book": "x",
+  "page": 65,
+  "tags": [
+   "character-creation",
+   "backstory",
+   "backgrounds",
+   "classes"
+  ],
+  "text": "Explains how you came to your background and class. Background: roll a d6 on your background's table when you choose it (or later); if the background has its own decision point, such as a folk hero's defining event or a criminal's or sage's specialty, settle that first. Class training: pick your class with your background and other details in mind, then roll a d6 on that class's table to learn how you became a member of it."
  },
- "rate-of-falling": {
-  "text": "Optional rule for high-altitude falls. When you fall from a great height, you instantly descend up to 500 feet. If still falling on your next turn, you descend up to 500 feet at the end of that turn, repeating until the fall ends by landing or being halted."
+ "xgte-life-events": {
+  "title": "Life Events",
+  "book": "x",
+  "page": 70,
+  "tags": [
+   "character-creation",
+   "backstory"
+  ],
+  "text": "Life events are the notable happenings of your life so far: tragedies, boons, conflicts, successes and encounters with the unusual. If you already know your starting age, read the number of life events for that age from the Life Events by Age table; otherwise roll d100 on it for both your age and the number of events. Then roll once on the Life Events table per event; many results send you to a further table (Adventures, Arcane Matters, Boons, Crime and Punishment, Supernatural Events, Tragedies, War, Weird Stuff)."
  },
- "flying-creatures-and-falling": {
-  "text": "A flying creature falls if knocked prone, if its speed drops to 0 feet, or if it otherwise cannot move, unless it can hover or is held aloft by magic such as the fly spell. Optional: subtract the creature's current flying speed from the distance fallen before computing damage (helps a conscious prone flier). If also using the rate-of-falling rule, the flier descends 500 feet on the turn it falls but can halt the fall on a later turn by spending half its flying speed to counter the prone condition, as if standing up in midair."
+ "xgte-supplemental-tables": {
+  "title": "Supplemental Tables",
+  "book": "x",
+  "page": 72,
+  "tags": [
+   "character-creation",
+   "backstory",
+   "npcs"
+  ],
+  "text": "Quick tables for traits and facts about the people in your character's life, used when another table points to them or whenever you want a detail fast: Alignment, Cause of Death, Class, Occupation, Race, Relationship and Status (in alphabetical order)."
  },
- "waking-someone": {
-  "text": "A naturally sleeping creature (not magically or chemically asleep) wakes if it takes any damage, if someone uses an action to shake or slap it awake, or on a sudden loud noise such as yelling, thunder, or a ringing bell. Whispers wake a sleeper only with passive Wisdom (Perception) 20 or higher within 10 feet. Normal speech wakes a sleeper only in an otherwise silent environment with passive Wisdom (Perception) 15 or higher."
+ "xgte-simultaneous-effects": {
+  "title": "Simultaneous Effects",
+  "book": "x",
+  "page": 78,
+  "tags": [
+   "rules-clarification",
+   "timing"
+  ],
+  "text": "Effects normally happen one after another, but some happen at the same moment, often at the start or end of a turn. When two or more things happen at the same time on a creature's turn, whoever controls that creature (its player, or the DM for a monster) decides their order; for example, a player chooses which of two end-of-turn effects resolves first."
  },
- "sleeping-in-armor": {
-  "text": "Sleeping in light armor has no adverse effect. Finishing a long rest while wearing medium or heavy armor (having slept in it) restores only one quarter of spent Hit Dice (minimum one die), and any exhaustion levels are not reduced."
+ "xgte-falling": {
+  "title": "Falling",
+  "book": "x",
+  "page": 78,
+  "tags": [
+   "falling",
+   "damage"
+  ],
+  "text": "Recap of the Player's Handbook rule: after a fall you take 1d6 bludgeoning damage per 10 feet fallen, up to 20d6, and you land prone unless you somehow take no damage from the fall. The next two sections add optional detail."
  },
- "going-without-a-long-rest": {
-  "text": "Optional sleep-deprivation rule. Each 24-hour period ended without a long rest forces a DC 10 Constitution saving throw or one level of exhaustion. After the first 24 hours the DC rises by 5 per consecutive 24-hour period without a long rest; it resets to 10 on finishing a long rest."
+ "xgte-rate-of-falling": {
+  "title": "Rate of Falling",
+  "book": "x",
+  "page": 78,
+  "tags": [
+   "falling",
+   "optional-rule"
+  ],
+  "text": "Optional rule for very long drops: a falling creature instantly drops up to 500 feet. If it is still falling on its next turn, it drops up to another 500 feet at the end of that turn, and so on until it lands or the fall ends."
  },
- "adamantine-weapons": {
-  "text": "Melee weapons and ammunition made of or coated with adamantine crit when they hit an object, making them unusually effective at breaking objects. An adamantine melee weapon or ten pieces of adamantine ammunition costs 500 gp more than the normal version."
+ "xgte-flying-creatures-and-falling": {
+  "title": "Flying Creatures and Falling",
+  "book": "x",
+  "page": 78,
+  "tags": [
+   "falling",
+   "flying",
+   "optional-rule"
+  ],
+  "text": "A flier falls when knocked prone, when its speed drops to 0 feet, or when it otherwise can't move, unless it can hover or magic such as fly holds it up. Optional rule: subtract the creature's current flying speed from the distance fallen before working out falling damage. With the rate-of-falling rule, a flier still drops 500 feet on the turn it falls, but if it starts a later turn still falling and prone, it can stop the fall by spending half its flying speed to end being prone, as if standing up in midair."
  },
- "tying-knots": {
-  "text": "Optional rule: the knot-tier makes an Intelligence (Sleight of Hand) check, and the total becomes the DC to untie the knot with Intelligence (Sleight of Hand) or slip out with Dexterity (Acrobatics). This deliberately pairs Sleight of Hand with Intelligence, an example of skills with different abilities (PHB ch. 7)."
+ "xgte-sleep": {
+  "title": "Sleep",
+  "book": "x",
+  "page": 78,
+  "tags": [
+   "sleep",
+   "resting"
+  ],
+  "text": "Characters sleep for hours, usually during a long rest. The following rules cover waking sleepers, resting in armor and going without sleep."
  },
- "tool-proficiencies": {
-  "text": "Tool proficiencies spotlight background and talents, but their use overlaps skills. This section offers ways to combine tools and skills (advantage and added benefits) plus detailed guidance for each PHB tool: components, skill interactions, special uses, and sample DCs."
+ "xgte-waking-someone": {
+  "title": "Waking Someone",
+  "book": "x",
+  "page": 78,
+  "tags": [
+   "sleep",
+   "perception"
+  ],
+  "text": "A creature in natural (not magical or chemical) sleep wakes if it takes any damage, if someone uses an action to shake or slap it, or at a sudden loud noise such as yelling, thunder or a ringing bell. Whispers wake a sleeper only if they are within 10 feet and the sleeper's passive Wisdom (Perception) is 20 or higher. Speech at normal volume wakes a sleeper with passive Perception 15 or higher if the surroundings are otherwise silent (no wind, birdsong, insects, street noise and the like)."
  },
- "tools-and-skills-together": {
-  "text": "To make tools attractive: Advantage - when a tool and a skill both apply and the character is proficient with both, grant advantage on the check. Added Benefit - on a success with both proficiencies, add extra value such as more detailed information or an automatic success on a follow-up check (e.g. mason's tools turning a successful Wisdom (Perception) find of a secret stone door into an automatic Intelligence (Investigation) success to open it)."
+ "xgte-sleeping-in-armor": {
+  "title": "Sleeping in Armor",
+  "book": "x",
+  "page": 78,
+  "tags": [
+   "sleep",
+   "armor",
+   "resting"
+  ],
+  "text": "Light armor has no effect on sleep. If you sleep in medium or heavy armor during a long rest, at the end of that rest you regain only one quarter of your spent Hit Dice (minimum one die), and the rest does not reduce your exhaustion level."
  },
- "tool-descriptions": {
-  "text": "Each tool entry lists Components (what the kit contains; proficiency means knowing every part), Skills (which checks gain advantage with dual proficiency; benefits need tool proficiency, not just ownership), Special Use (a particular benefit of proficiency), and Sample DCs (a table of activities and check DCs). Proficiency also implies trade knowledge beyond the tool itself, and the DM may grant extra information or benefits on skill checks."
+ "xgte-going-without-a-long-rest": {
+  "title": "Going without a Long Rest",
+  "book": "x",
+  "page": 79,
+  "tags": [
+   "sleep",
+   "exhaustion",
+   "resting"
+  ],
+  "text": "Each time you end a 24-hour period without having finished a long rest, make a DC 10 Constitution saving throw or gain one level of exhaustion. After the first 24 hours the DC rises by 5 for each further consecutive 24-hour period without a long rest. Finishing a long rest resets the DC to 10."
  },
- "alchemists-supplies": {
-  "text": "Alchemist's supplies produce concoctions such as acid or alchemist's fire. Components: two glass beakers, frame, stirring rod, mortar and pestle, and common ingredients (salt, powdered iron, purified water). Arcana reveals more about potions; Investigation grants insight into chemicals at a scene. Alchemical Crafting: stock raw materials (1 pound per 50 gp spent); as part of a long rest, craft one dose of acid, alchemist's fire, antitoxin, oil, perfume, or soap, subtracting half the item's value from carried raw materials."
+ "xgte-adamantine-weapons": {
+  "title": "Adamantine Weapons",
+  "book": "x",
+  "page": 79,
+  "tags": [
+   "equipment",
+   "weapons",
+   "objects"
+  ],
+  "text": "Adamantine weapons and ammunition, whether made of the metal or coated with it, are especially good at breaking things: whenever one hits an object, the hit is a critical hit. The adamantine version of a melee weapon, or of ten pieces of ammunition, costs 500 gp more than the normal version."
  },
- "brewers-supplies": {
-  "text": "Brewing purifies water and takes weeks of fermentation but only hours of work. Components: large glass jug, hops, siphon, tubing. History covers alcohol-related events; Medicine helps alcohol poisoning and dulling pain; Persuasion to ply drink and mellow moods. Potable Water: purify up to 6 gallons as part of a long rest, or 1 gallon as part of a short rest."
+ "xgte-tying-knots": {
+  "title": "Tying Knots",
+  "book": "x",
+  "page": 79,
+  "tags": [
+   "skills",
+   "ability-checks"
+  ],
+  "text": "Optional rule for how good a knot is: whoever ties it makes an Intelligence (Sleight of Hand) check. The total becomes the DC to untie the knot with an Intelligence (Sleight of Hand) check or to slip free with a Dexterity (Acrobatics) check. Pairing Sleight of Hand with Intelligence is deliberate, an example of the PHB variant of using skills with different abilities."
  },
- "calligraphers-supplies": {
-  "text": "Calligraphy treats writing as art that is hard to forge, and trains the eye to judge scripts' legitimacy. Components: ink, a dozen parchment sheets, three quills. Arcana can identify who wrote a magical script; History aids analyzing ancient writings and runes. Decipher Treasure Map: an Intelligence check reveals a map's age, hidden messages, and similar facts."
+ "xgte-tool-proficiencies": {
+  "title": "Tool Proficiencies",
+  "book": "x",
+  "page": 79,
+  "tags": [
+   "tools",
+   "proficiency"
+  ],
+  "text": "Tool proficiencies show off a character's background and talents. This section expands on how tools work alongside skills and details each tool from the Player's Handbook."
  },
- "carpenters-tools": {
-  "text": "Build wooden structures (houses, shacks, cabinets). Components: saw, hammer, nails, hatchet, square, ruler, adze, plane, chisel. History identifies wooden buildings' origin; Investigation finds concealed areas in wooden structures; Perception spots irregularities hiding trapdoors and secret passages; Stealth avoids creaky floor spots. Fortify: 1 minute plus materials raises a door or window's forced-entry DC by 5. Temporary Shelter: a long-rest lean-to that collapses 1d3 days after assembly."
+ "xgte-tools-and-skills-together": {
+  "title": "Tools and Skills Together",
+  "book": "x",
+  "page": 79,
+  "tags": [
+   "tools",
+   "skills",
+   "advantage"
+  ],
+  "text": "To make tools worth choosing over skills: when both a tool and a skill apply to a check and the character is proficient in both, consider granting advantage on the check. You can also give an added benefit on a success, for example a character with mason's tools who finds a secret door in a stone wall with Wisdom (Perception) also automatically learns how to open it, as if they had succeeded on the Intelligence (Investigation) check."
  },
- "cartographers-tools": {
-  "text": "Draft accurate maps from mountain ranges to dungeon levels. Components: quill, ink, parchment, compasses, calipers, ruler. Arcana, History, or Religion checks yield detail such as hidden messages or the map's age; Nature answers terrain questions; Survival finds paths, predicts settlements, and avoids getting lost. Craft a Map while traveling without forgoing other activity."
+ "xgte-tool-descriptions": {
+  "title": "Tool Descriptions",
+  "book": "x",
+  "page": 79,
+  "tags": [
+   "tools"
+  ],
+  "text": "Each tool entry gives: Components (what the kit contains; a proficient user can use all of it); skill paragraphs naming skills with which the DM may grant advantage when the character is proficient with both the tool and the skill (owning the tool is not enough), plus ideas for extra information on success; a Special Use the proficiency grants; and a table of sample activities with suggested DCs. The individual tools follow as separate entries."
  },
- "cobblers-tools": {
-  "text": "Good boots matter; the trade covers hides, leather armor, and goods. Components: hammer, awl, knife, shoe stand, cutter, spare leather, thread. Arcana and History identify enchanted boots and their past; Investigation reads wear and dirt to learn where someone has been. Maintain Shoes: during a long rest, treat shoes so up to six chosen creatures can travel 10 hours a day for 24 hours without exhaustion saves. Craft Hidden Compartment: 8 hours adds a shoe compartment (3 inches by 1 by 1); your Intelligence check with the tools sets the Intelligence (Investigation) DC to find it."
+ "xgte-tool-alchemists-supplies": {
+  "title": "Alchemist's Supplies",
+  "book": "x",
+  "page": 80,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: two glass beakers, a metal frame to hold a beaker over an open flame, a glass stirring rod, a small mortar and pestle, and a pouch of common alchemical ingredients such as salt, powdered iron and purified water. Arcana: more information on checks about potions and similar materials. Investigation: extra insight into chemicals or other substances used in an area. Alchemical Crafting: you can make alchemical items; raw materials bought with money weigh 1 pound per 50 gp spent. During a long rest you can make one dose of acid, alchemist's fire, antitoxin, oil, perfume or soap, subtracting half the item's value from the gp worth of raw materials you carry."
  },
- "cooks-utensils": {
-  "text": "A cook beats hardtack and dried fruit. Components: metal pot, knives, forks, stirring spoon, ladle. History reads cultures' eating habits; Medicine sweetens bitter remedies; Survival forages nourishing meals from scraps. Prepare Meals: as part of a short rest, you and up to five chosen creatures regain 1 extra hit point per Hit Die spent, with utensils and sufficient food."
+ "xgte-tool-brewers-supplies": {
+  "title": "Brewer's Supplies",
+  "book": "x",
+  "page": 80,
+  "tags": [
+   "tools"
+  ],
+  "text": "Brewing makes beer and purifies water; beer takes weeks to ferment but only a few hours of work. Components: a large glass jug, a quantity of hops, a siphon and several feet of tubing. History: insight on Intelligence (History) checks about events in which alcohol played a significant role. Medicine: insight when treating alcohol poisoning or using alcohol to dull pain. Persuasion: you can ply someone with just enough drink to mellow their mood. Potable Water: you can purify up to 6 gallons of water during a long rest, or 1 gallon during a short rest."
  },
- "disguise-kit": {
-  "text": "Adopt false identities for trickery. Components: cosmetics, hair dye, small props, spare clothing. Deception weaves better lies; Intimidation frightens (plague victim, bully); Performance delights audiences; Persuasion trades on uniforms and authority. Create Disguise: build one during a long rest (1 minute to don; one worn at a time without drawing attention unless hidden, e.g. bag of holding; 1 pound each). Otherwise crafting takes 10 minutes for moderate changes, 30 minutes for extensive ones."
+ "xgte-tool-calligraphers-supplies": {
+  "title": "Calligrapher's Supplies",
+  "book": "x",
+  "page": 80,
+  "tags": [
+   "tools"
+  ],
+  "text": "Calligraphy produces beautiful, hard-to-forge writing, and the training lets you judge whether scripts are genuine. Components: ink, a dozen sheets of parchment and three quills. Arcana: can help identify who wrote magical writing, though not decipher it. History: improves analysis of ancient writings, scrolls, runes carved in stone and messages in frescoes. Decipher Treasure Map: expertise with maps; you can make an Intelligence check to learn a map's age, whether it hides messages, or similar facts."
  },
- "forgery-kit": {
-  "text": "Duplicate documents and copy seals and signatures. Components: inks, parchments, quills, seals and sealing wax, gold and silver leaf, wax-sculpting tools. Arcana tests magic items' authenticity; Deception gains credence from fine forgeries; History fakes or authenticates old documents; Investigation judges how objects were made. Other Tools: combine with tools like cartographer's for fake maps. Quick Fake: one page per short rest, up to four pages per long rest; your Intelligence check with the kit sets others' Intelligence (Investigation) DC to spot the fake."
+ "xgte-tool-carpenters-tools": {
+  "title": "Carpenter's Tools",
+  "book": "x",
+  "page": 81,
+  "tags": [
+   "tools"
+  ],
+  "text": "Carpentry builds wooden structures such as houses, shacks and cabinets. Components: a saw, a hammer, nails, a hatchet, a square, a ruler, an adze, a plane and a chisel. History: identify the use and origin of wooden buildings and large wooden objects. Investigation: insight inside wooden structures, since you know construction tricks that hide spaces. Perception: spot irregularities in wooden walls or floors, making trapdoors and secret passages easier to find. Stealth: judge weak, creaky spots in a wooden floor. Fortify: with 1 minute of work and raw materials, increase the DC to force open a door or window by 5. Temporary Shelter: during a long rest you can build a lean-to that keeps the group dry and shaded for the rest; it collapses 1d3 days after it is built."
  },
- "gaming-set": {
-  "text": "Proficiency covers one game (e.g. Three-Dragon Ante, dice games). Components: the pieces for that game (deck, board and tokens). History recalls the game's past and figures; Insight reads opponents' lies and moods across the table. Sleight of Hand cheats (swap pieces, palm cards, alter rolls) or creates a dexterous distraction for pickpocketing."
+ "xgte-tool-cartographers-tools": {
+  "title": "Cartographer's Tools",
+  "book": "x",
+  "page": 81,
+  "tags": [
+   "tools"
+  ],
+  "text": "Cartographers make accurate maps, from mountain ranges to dungeon levels. Components: a quill, ink, parchment, a pair of compasses, calipers and a ruler. Arcana, History, Religion: map knowledge reveals more detail, such as hidden messages or when a map was made. Nature: answer questions about the surrounding terrain. Survival: find paths to civilization, predict where settlements lie and avoid getting lost. Craft a Map: you can draw a map while traveling in addition to other activity."
  },
- "glassblowers-tools": {
-  "text": "Shape glass and know glassmaking methods. Components: blowpipe, marver, blocks, tweezers, plus a heat source. Arcana and History examine glass objects (a potion bottle's residue, deformation, or stains hint at its effects); Investigation follows clues in broken glass. Identify Weakness: 1 minute of study doubles damage dealt to a glass object by striking a weak spot."
+ "xgte-tool-cobblers-tools": {
+  "title": "Cobbler's Tools",
+  "book": "x",
+  "page": 81,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: a hammer, an awl, a knife, a shoe stand, a cutter, spare leather and thread. Arcana, History: identify the magic or history of boots. Investigation: wear and dirt on shoes reveal where someone has been, and you can tell where shoe damage came from. Maintain Shoes: during a long rest you repair companions' shoes; for the next 24 hours up to six creatures of your choice wearing them can travel up to 10 hours a day without saving throws against exhaustion. Craft Hidden Compartment: with 8 hours of work you add a compartment to a pair of shoes holding an object up to 3 inches long and 1 inch wide and deep; your Intelligence check with the tools sets the Intelligence (Investigation) DC to find it."
  },
- "herbalism-kit": {
-  "text": "Identify plants and safely harvest useful parts. Components: herb pouches, clippers, leather gloves, mortar and pestle, glass jars. Arcana aids plant magic and potion identification; Investigation picks out clues in overgrown areas; Medicine treats illness and wounds with medicinal plants; Nature and Survival find plants and wild food. Identify Plants by appearance and smell with a quick inspection."
+ "xgte-tool-cooks-utensils": {
+  "title": "Cook's Utensils",
+  "book": "x",
+  "page": 81,
+  "tags": [
+   "tools",
+   "resting"
+  ],
+  "text": "Components: a metal pot, knives, forks, a stirring spoon and a ladle. History: assess the social patterns behind a culture's eating habits. Medicine: make bitter or sour medicine pleasant. Survival: turn scavenged ingredients into nourishing meals others couldn't. Prepare Meals: during a short rest, with your utensils and enough food, you and up to five creatures of your choice regain 1 extra hit point per Hit Die spent during that rest."
  },
- "jewelers-tools": {
-  "text": "Beautify gems and appraise precious stones. Components: small saw and hammer, files, pliers, tweezers. Arcana recalls gems' reputed mystical uses for checks on gems and gem-encrusted items; Investigation picks clues from jeweled objects. Identify Gems and their value at a glance."
+ "xgte-tool-disguise-kit": {
+  "title": "Disguise Kit",
+  "book": "x",
+  "page": 82,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: cosmetics, hair dye, small props and a few pieces of clothing. Deception: a disguise can make lies more convincing. Intimidation: look more fearsome, for example as a plague victim or a bully. Performance: a well-designed disguise improves an audience's enjoyment. Persuasion: people tend to trust someone dressed as an authority figure. Create Disguise: during a long rest you can create a disguise that then takes 1 minute to put on; you can carry only one such disguise without drawing attention unless you have a bag of holding or similar; each weighs 1 pound. At other times, a disguise with moderate changes takes 10 minutes to craft and one with extensive changes takes 30 minutes."
  },
- "leatherworkers-tools": {
-  "text": "Work hides into leather armor and goods. Components: knife, small mallet, edger, hole punch, thread, leather scraps. Arcana inspects leather magic items (boots, cloaks); Investigation studies leather clues. Identify Hides: name a hide's source animal and treatment (e.g. dwarven vs. halfling methods)."
+ "xgte-tool-forgery-kit": {
+  "title": "Forgery Kit",
+  "book": "x",
+  "page": 82,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: several inks, various parchments and papers, several quills, seals and sealing wax, gold and silver leaf, and small tools for sculpting wax to imitate a seal. Arcana: tell whether a magic item is real or fake. Deception: forged papers lend credence to a lie. History: create fake historical documents or judge an old document's authenticity. Investigation: determine how an object was made and whether it is genuine. Other Tools: combining tool proficiencies makes forgeries more convincing, such as a fake map with cartographer's tools. Quick Fake: during a short rest you can forge a document of up to one page, during a long rest one of up to four pages; your Intelligence check sets the DC of someone's Intelligence (Investigation) check to spot it."
  },
- "masons-tools": {
-  "text": "Craft stone structures from brick walls to buildings. Components: trowel, hammer, chisel, brushes, square. History dates stone buildings and names builders; Investigation searches stone areas; Perception spots irregularities hiding trapdoors and secret passages. Demolition: spot weak points in brick walls and deal double damage to them with weapon attacks."
+ "xgte-tool-gaming-set": {
+  "title": "Gaming Set",
+  "book": "x",
+  "page": 82,
+  "tags": [
+   "tools"
+  ],
+  "text": "Proficiency covers one type of game, such as Three-Dragon Ante or dice games of chance. Components: all the pieces needed for that game, such as a deck of cards or a board and tokens. History: knowledge of the game's history and related events and figures. Insight: playing with someone helps you read their mood and tell their lies from truth. Sleight of Hand: useful for cheating (swapping pieces, palming cards, altering a die) or for distracting a target during a pickpocketing attempt."
  },
- "navigators-tools": {
-  "text": "Plot a true course by the stars and read charts with a developed sense of direction. Components: sextant, compass, calipers, ruler, parchment, ink, quill. Survival avoids getting lost and predicts roads and settlements. Sighting: careful measurements fix your position on a nautical chart and the time of day."
+ "xgte-tool-glassblowers-tools": {
+  "title": "Glassblower's Tools",
+  "book": "x",
+  "page": 83,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: a blowpipe, a small marver, blocks and tweezers; you also need a heat source. Arcana, History: help examine glass objects, for example studying how a potion bottle was changed by its contents (residue, warping, staining) to help determine the potion's effect. Investigation: helps when clues include broken glass or glass objects. Identify Weakness: with 1 minute of study you find a glass object's weak points; damage dealt by striking a weak spot is doubled."
  },
- "painters-supplies": {
-  "text": "Paint, draw, and know art history. Components: easel, canvas, paints, brushes, charcoal, palette. Arcana, History, or Religion unlock lore in art (a painting's magic, a dungeon mural's origin); Investigation and Perception read technique for clues. Painting and Drawing: produce a simple work during a short or long rest, capturing a scene or copying seen art."
+ "xgte-tool-herbalism-kit": {
+  "title": "Herbalism Kit",
+  "book": "x",
+  "page": 83,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: pouches for herbs, clippers and leather gloves, a mortar and pestle, and several glass jars. Arcana: insight into magical studies involving plants and into identifying potions. Investigation: pick out details in areas overgrown with plants. Medicine: medicinal plants improve your treatment of illness and wounds. Nature and Survival: identify plants and spot food sources in the wild. Identify Plants: you can identify most plants by a quick look and smell."
  },
- "poisoners-kit": {
-  "text": "Apply and brew poisons; favored by thieves and assassins, and useful for treating victims. Components: glass vials, mortar and pestle, chemicals, glass stirring rod. History recalls infamous poisonings; Investigation and Perception inspect poisoned objects; Medicine treats poisoning; Nature and Survival name poisonous plants and animals. Handle Poison: proficiency lets you handle and apply poisons with no risk of self-exposure."
+ "xgte-tool-jewelers-tools": {
+  "title": "Jeweler's Tools",
+  "book": "x",
+  "page": 83,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: a small saw and hammer, files, pliers and tweezers. Arcana: knowledge of the reputed mystical uses of gems, helpful on Arcana checks about gems or gem-studded items. Investigation: pick out clues on jeweled objects. Identify Gems: you can identify gems and determine their value at a glance."
  },
- "potters-tools": {
-  "text": "Shape ceramic vessels. Components: needles, ribs, scrapers, knife, calipers. History identifies ceramics' age and origin; Investigation and Perception spot irregularities and hidden clues. Reconstruction: read shards to recover an object's original form and likely purpose."
+ "xgte-tool-land-and-water-vehicles": {
+  "title": "Land and Water Vehicles",
+  "book": "x",
+  "page": 83,
+  "tags": [
+   "tools",
+   "vehicles"
+  ],
+  "text": "Land vehicle proficiency covers chariots, howdahs, wagons, carts and the like; water vehicle proficiency covers anything that travels waterways, plus a sailor's knowledge of seas, islands, knots and weather. Proficiency includes handling, repairing and maintaining vehicles of that type. Arcana: uncover lore about a magic vehicle or how it works. Investigation, Perception: notice clues or hidden things when inspecting a vehicle. Vehicle Handling: when piloting a vehicle, you can add your proficiency bonus to the vehicle's AC and saving throws."
  },
- "smiths-tools": {
-  "text": "Work metal: reshape, repair, forge ingots into items. Components: hammers, tongs, charcoal, rags, whetstone. Arcana and History examine metal objects such as weapons; Investigation follows clues in armor and metalwork. Repair: with tools and flame hot enough to soften metal, restore 10 hit points per hour to a damaged metal object."
+ "xgte-tool-leatherworkers-tools": {
+  "title": "Leatherworker's Tools",
+  "book": "x",
+  "page": 83,
+  "tags": [
+   "tools"
+  ],
+  "text": "Covers lore about hides and leather goods including leather armor. Components: a knife, a small mallet, an edger, a hole punch, thread and leather scraps. Arcana: insight into leather magic items such as boots and some cloaks. Investigation: pick out details about leather items and related clues. Identify Hides: you can tell a leather's source animal and any special treatment, for example dwarven versus halfling methods."
  },
- "tinkers-tools": {
-  "text": "Repair mundane objects (mend clothes, sharpen swords, patch chain mail) but manufacture little. Components: hand tools, thread, needles, whetstone, cloth and leather scraps, glue. History dates objects from fragments; Investigation reads how and when damage happened. Repair: restore 10 hit points per hour with needed raw materials (open flame for metal)."
+ "xgte-tool-masons-tools": {
+  "title": "Mason's Tools",
+  "book": "x",
+  "page": 84,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: a trowel, a hammer, a chisel, brushes and a square. History: identify a stone building's date, purpose and likely builders. Investigation: insight inside stone structures. Perception: spot irregularities in stone walls or floors, revealing trapdoors and secret passages. Demolition: you spot weak points in brick walls and deal double damage to such structures with your weapon attacks."
  },
- "weavers-tools": {
-  "text": "Make cloth and tailor clothing (looms are too large to travel with). Components: thread, needles, cloth scraps. Arcana and History examine cloth goods like cloaks and robes; Investigation reads tapestries, upholstery, and clothing for clues. Repair one damaged cloth object per short rest. Craft Clothing: an outfit for one creature per long rest with sufficient cloth and thread."
+ "xgte-tool-musical-instruments": {
+  "title": "Musical Instruments",
+  "book": "x",
+  "page": 84,
+  "tags": [
+   "tools"
+  ],
+  "text": "Proficiency means you know how to play that instrument and some songs commonly played on it. History: recall lore related to your instrument. Performance: your show improves when you use an instrument. Compose a Tune: during a long rest you can compose a new tune and lyrics, for instance to impress a noble or spread scandalous rumors."
  },
- "woodcarvers-tools": {
-  "text": "Carve intricate wooden objects such as tokens or arrows. Components: knife, gouge, small saw. Arcana and History examine wooden objects; Nature examines trees. Repair one damaged wooden object per short rest. Craft Arrows: up to five per short rest or twenty per long rest with enough wood on hand."
+ "xgte-tool-navigators-tools": {
+  "title": "Navigator's Tools",
+  "book": "x",
+  "page": 84,
+  "tags": [
+   "tools"
+  ],
+  "text": "Navigation by the stars, with insight into charts and maps. Components: a sextant, a compass, calipers, a ruler, parchment, ink and a quill. Survival: avoid becoming lost and guess where roads and settlements are likely to be. Sighting: careful measurements give your position on a nautical chart and the time of day."
  },
- "spellcasting-xge": {
-  "text": "Expands the PHB and DMG spellcasting rules with clarifications and new options: perceiving casters at work, identifying spells, invalid targets, and grid areas of effect."
+ "xgte-tool-painters-supplies": {
+  "title": "Painter's Supplies",
+  "book": "x",
+  "page": 84,
+  "tags": [
+   "tools"
+  ],
+  "text": "Covers painting, drawing and art history. Components: an easel, canvas, paints, brushes, charcoal sticks and a palette. Arcana, History, Religion: uncover lore tied to a work of art, such as a painting's magic or a mural's origin. Investigation, Perception: extra insight when inspecting visual art. Painting and Drawing: during a short or long rest you can produce a simple work capturing an image or scene, or a rough copy of art you saw."
  },
- "perceiving-a-caster-at-work": {
-  "text": "You normally know a spell was cast only if it produces a noticeable effect. Casting itself is perceptible only if it uses a verbal, somatic, or material component (including a focus or pouch). If components are removed (Subtle Spell, Innate Spellcasting), the casting is imperceptible; if that casting still produces a perceptible effect, the caster usually cannot be identified without other evidence."
+ "xgte-tool-poisoners-kit": {
+  "title": "Poisoner's Kit",
+  "book": "x",
+  "page": 84,
+  "tags": [
+   "tools",
+   "poison"
+  ],
+  "text": "Used to apply, create and treat poisons. Components: glass vials, a mortar and pestle, chemicals and a glass stirring rod. History: recall facts about infamous poisonings. Investigation, Perception: an edge when inspecting poisoned objects or drawing clues from events involving poison. Medicine: insight when treating a poisoned patient. Nature, Survival: know which plants and animals are poisonous. Handle Poison: you can handle and apply a poison without risk of exposing yourself to it."
  },
- "identifying-a-spell": {
-  "text": "Identify a spell being cast with your reaction, or a cast spell by its effect with an action on your turn, provided you perceived the casting, the effect, or both. Make an Intelligence (Arcana) check, DC 15 + the spell's level, with advantage if the spell was cast as a class spell of a class you belong to (e.g. cleric identifying a cleric's spell). Spells with no class association, such as Innate Spellcasting, grant no such advantage. Casting ability does not matter; identification takes a quick mind and theory."
+ "xgte-tool-potters-tools": {
+  "title": "Potter's Tools",
+  "book": "x",
+  "page": 85,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: potter's needles, ribs, scrapers, a knife and calipers. History: identify ceramic objects, including when and by what culture they were made. Investigation, Perception: spot minor irregularities in ceramics that others miss. Reconstruction: from shards you can work out an object's original form and likely purpose."
  },
- "invalid-spell-targets": {
-  "text": "If a spell targets something it cannot affect (e.g. charm person on a believed humanoid that is secretly a vampire), nothing happens to the target but an expended spell slot stays expended. If the spell normally does nothing on a successful save, the invalid target appears to have succeeded (giving no hint of invalidity); otherwise you perceive the spell did nothing."
+ "xgte-tool-smiths-tools": {
+  "title": "Smith's Tools",
+  "book": "x",
+  "page": 85,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: hammers, tongs, charcoal, rags and a whetstone. Arcana and History: insight when examining metal objects such as weapons. Investigation: deductions when armor, weapons or other metalwork are involved. Repair: with your tools and a flame hot enough to make metal pliable, you restore 10 hit points to a damaged metal object per hour of work."
  },
- "areas-of-effect-on-a-grid": {
-  "text": "DMG baseline: originate at a square intersection; a circular area affects a square it covers at least half of. Two easier alternatives (pick one, do not combine): Template method - cut a shape to scale (5 feet = 1 inch; a 20-foot-radius fireball is an 8-inch circle) and lay it on the grid; any square entirely or partly covered is affected (without a grid, any miniature base overlapped). Token method - place a die/token in each 5-foot square: a token's square is in the area. Circles become squares (flame strike's 10-foot radius is a 20-foot-sided square); cones become rows of side- or corner-adjoining tokens from the origin, with other shapes similarly squared off (diagrams 2.3-2.6). Follow all PHB placement rules; caster-originated templates extend from the caster."
+ "xgte-tool-thieves-tools": {
+  "title": "Thieves' Tools",
+  "book": "x",
+  "page": 85,
+  "tags": [
+   "tools",
+   "traps"
+  ],
+  "text": "For picking locks and foiling traps; proficiency also gives general knowledge of traps and locks. Components: a small file, lock picks, a small mirror on a metal handle, narrow-bladed scissors and pliers. History: insight about places famous for their traps. Investigation and Perception: know the common signs of traps. Set a Trap: during a short rest you can build a trap from items at hand; your check total becomes the DC to discover or disable it, and it deals damage suited to its materials (such as poison or a weapon) or damage equal to half your check total, as the DM decides."
+ },
+ "xgte-tool-tinkers-tools": {
+  "title": "Tinker's Tools",
+  "book": "x",
+  "page": 85,
+  "tags": [
+   "tools"
+  ],
+  "text": "For repairing mundane objects rather than making new ones: mending clothes, sharpening swords, patching chain mail. Components: assorted hand tools, thread, needles, a whetstone, scraps of cloth and leather, and a small pot of glue. History: determine an object's age and origin even from a few remaining pieces. Investigation: learn how and how long ago a damaged object was damaged. Repair: you restore 10 hit points to a damaged object per hour of work; you need the raw materials, and for metal an open flame hot enough to make it pliable."
+ },
+ "xgte-tool-weavers-tools": {
+  "title": "Weaver's Tools",
+  "book": "x",
+  "page": 86,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: thread, needles and scraps of cloth; you know how to use a loom, but it is too large to carry. Arcana, History: insight when examining cloth objects such as cloaks and robes. Investigation: clues from tapestries, upholstery, clothing and other woven items. Repair: during a short rest you can repair a single damaged cloth object. Craft Clothing: with enough cloth and thread, you can make an outfit for a creature during a long rest."
+ },
+ "xgte-tool-woodcarvers-tools": {
+  "title": "Woodcarver's Tools",
+  "book": "x",
+  "page": 86,
+  "tags": [
+   "tools"
+  ],
+  "text": "Components: a knife, a gouge and a small saw. Arcana, History: insight when examining wooden objects such as figurines or arrows. Nature: some added insight when examining trees. Repair: during a short rest you can repair a single damaged wooden object. Craft Arrows: you can make up to five arrows during a short rest or up to twenty during a long rest, given enough wood."
+ },
+ "xgte-spellcasting": {
+  "title": "Spellcasting",
+  "book": "x",
+  "page": 86,
+  "tags": [
+   "spellcasting"
+  ],
+  "text": "This section clarifies and expands the spellcasting rules of the Player's Handbook and Dungeon Master's Guide: noticing a caster, identifying spells, invalid targets and areas of effect on a grid."
+ },
+ "xgte-perceiving-a-caster-at-work": {
+  "title": "Perceiving a Caster at Work",
+  "book": "x",
+  "page": 86,
+  "tags": [
+   "spellcasting",
+   "components"
+  ],
+  "text": "Casting a spell is noticeable only if it involves a verbal, somatic or material component; the form of the material component (specific object, component pouch or focus) doesn't matter. If a feature such as the sorcerer's Subtle Spell or a creature's Innate Spellcasting removes the need for components, the casting can't be perceived, and if such a casting has a visible effect, the caster normally can't be identified without other evidence. Many spells (such as charm person) have no perceptible effect at all."
+ },
+ "xgte-identifying-a-spell": {
+  "title": "Identifying a Spell",
+  "book": "x",
+  "page": 86,
+  "tags": [
+   "spellcasting",
+   "arcana"
+  ],
+  "text": "A character who perceived a casting, its effect, or both can try to identify the spell: as a reaction while it is being cast, or as an action on their turn from its effect afterwards. Make an Intelligence (Arcana) check against DC 15 + the spell's level. If the spell is cast as a class spell and the identifier belongs to that class, the check has advantage. The check uses Intelligence even for Wisdom or Charisma casters, because it reflects spell theory rather than casting ability."
+ },
+ "xgte-invalid-spell-targets": {
+  "title": "Invalid Spell Targets",
+  "book": "x",
+  "page": 86,
+  "tags": [
+   "spellcasting",
+   "targeting"
+  ],
+  "text": "If you cast a spell on something that can't be affected by it (such as charm person on a disguised vampire), nothing happens to that target, but a spell slot used is still expended. If the spell normally has no effect on a target that succeeds on its save, the invalid target appears to have succeeded on its saving throw, giving no hint that it was an invalid target."
+ },
+ "xgte-areas-of-effect-on-a-grid": {
+  "title": "Areas of Effect on a Grid",
+  "book": "x",
+  "page": 87,
+  "tags": [
+   "spellcasting",
+   "grid",
+   "areas-of-effect"
+  ],
+  "text": "The DMG grid rule: pick an intersection of squares as the area's point of origin and follow the normal area rules; a square is affected if a circular area covers at least half of it. Two alternatives follow. Template method: cut shapes where 5 feet of area equals 1 inch (a 20-foot-radius fireball, 40 feet across, becomes an 8-inch circle); a square is affected only if the template covers it entirely or partly, not if it is merely adjacent, and normal placement rules still apply. Token method: each 5-foot square of the area becomes a die or token placed inside a square. A circle becomes a square as wide as its diameter (a 10-foot-radius flame strike is a 20-by-20-foot square). A cone has a number of rows equal to its length divided by 5 (a 30-foot cone has six rows); each row's squares adjoin side by side or corner to corner and each shares a side with a square of the previous row, adding one extra token at either end when the cone starts orthogonally adjacent to its origin. A line runs from its source orthogonally or diagonally."
+ },
+ "xgte-encounter-building": {
+  "title": "Encounter Building",
+  "book": "x",
+  "page": 89,
+  "tags": [
+   "encounters",
+   "combat",
+   "challenge-rating"
+  ],
+  "text": "An alternative to the DMG's encounter math, matching characters' levels to monsters' challenge ratings. Also look at each character's hit point maximum, saving throw modifiers and the best single-attack damage. Step 1: assess the characters. Step 2: choose a solo monster or several, and roughly how many. Step 3: for one legendary monster, use the Solo Monster Challenge Rating table for a party of four to six (five 9th-level characters suit a CR 12 legendary creature); 1 or 2 CR higher is more perilous, 3 or more lower is easy. For several monsters, the Multiple Monsters tables give ratios: the first number is characters of that level, the second is monsters of that CR (one 1st-level character equals two CR 1/8 or one CR 1/4 monster; one CR 1/2 monster equals three 1st-level characters). Spend each character's worth on monsters (for four 3rd-level characters: one CR 1, one CR 1/2 and two CR 1/4). For mixed levels, group characters by level or use the average level. CRs missing from the higher tables count as 1:12. Step 4: pick monsters whose damage, hit points and saving throws suit the party, and go back to step 3 if none fit. Step 5: add flavor with the personality and relationship tables, terrain and traps (DMG appendix A) and random events (DMG chapter 5 and appendix A, or this book's random encounter tables).",
+  "tables": [
+   {
+    "name": "Solo Monster Challenge Rating",
+    "columns": [
+     "Character Level",
+     "6 Characters",
+     "5 Characters",
+     "4 Characters"
+    ],
+    "rows": [
+     [
+      "1st",
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "2nd",
+      "4",
+      "3",
+      "2"
+     ],
+     [
+      "3rd",
+      "5",
+      "4",
+      "3"
+     ],
+     [
+      "4th",
+      "6",
+      "5",
+      "4"
+     ],
+     [
+      "5th",
+      "9",
+      "8",
+      "7"
+     ],
+     [
+      "6th",
+      "10",
+      "9",
+      "8"
+     ],
+     [
+      "7th",
+      "11",
+      "10",
+      "9"
+     ],
+     [
+      "8th",
+      "12",
+      "11",
+      "10"
+     ],
+     [
+      "9th",
+      "13",
+      "12",
+      "11"
+     ],
+     [
+      "10th",
+      "14",
+      "13",
+      "12"
+     ],
+     [
+      "11th",
+      "15",
+      "14",
+      "13"
+     ],
+     [
+      "12th",
+      "17",
+      "16",
+      "15"
+     ],
+     [
+      "13th",
+      "18",
+      "17",
+      "16"
+     ],
+     [
+      "14th",
+      "19",
+      "18",
+      "17"
+     ],
+     [
+      "15th",
+      "20",
+      "19",
+      "18"
+     ],
+     [
+      "16th",
+      "21",
+      "20",
+      "19"
+     ],
+     [
+      "17th",
+      "22",
+      "21",
+      "20"
+     ],
+     [
+      "18th",
+      "22",
+      "21",
+      "20"
+     ],
+     [
+      "19th",
+      "23",
+      "22",
+      "21"
+     ],
+     [
+      "20th",
+      "24",
+      "23",
+      "22"
+     ]
+    ]
+   },
+   {
+    "columns": [
+     "Character Level",
+     "CR 1/8",
+     "CR 1/4",
+     "CR 1/2",
+     "CR 1",
+     "CR 2",
+     "CR 3",
+     "CR 4",
+     "CR 5",
+     "CR 6"
+    ],
+    "rows": [
+     [
+      "1st",
+      "1:2",
+      "1:1",
+      "3:1",
+      "5:1",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "2nd",
+      "1:3",
+      "1:2",
+      "1:1",
+      "3:1",
+      "6:1",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "3rd",
+      "1:5",
+      "1:2",
+      "1:1",
+      "2:1",
+      "4:1",
+      "6:1",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "4th",
+      "1:8",
+      "1:4",
+      "1:2",
+      "1:1",
+      "2:1",
+      "4:1",
+      "6:1",
+      "—",
+      "—"
+     ],
+     [
+      "5th",
+      "1:12",
+      "1:8",
+      "1:4",
+      "1:2",
+      "1:1",
+      "2:1",
+      "3:1",
+      "5:1",
+      "6:1"
+     ]
+    ],
+    "name": "Multiple Monsters: 1st-5th Level"
+   },
+   {
+    "columns": [
+     "Character Level",
+     "CR 1/8",
+     "CR 1/4",
+     "CR 1/2",
+     "CR 1",
+     "CR 2",
+     "CR 3",
+     "CR 4",
+     "CR 5",
+     "CR 6",
+     "CR 7",
+     "CR 8",
+     "CR 9",
+     "CR 10"
+    ],
+    "rows": [
+     [
+      "6th",
+      "1:12",
+      "1:9",
+      "1:5",
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:1",
+      "4:1",
+      "5:1",
+      "6:1",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "7th",
+      "1:12",
+      "1:12",
+      "1:6",
+      "1:3",
+      "1:1",
+      "1:1",
+      "2:1",
+      "3:1",
+      "4:1",
+      "5:1",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "8th",
+      "1:12",
+      "1:12",
+      "1:7",
+      "1:4",
+      "1:2",
+      "1:1",
+      "2:1",
+      "3:1",
+      "3:1",
+      "4:1",
+      "6:1",
+      "—",
+      "—"
+     ],
+     [
+      "9th",
+      "1:12",
+      "1:12",
+      "1:8",
+      "1:4",
+      "1:2",
+      "1:1",
+      "1:1",
+      "2:1",
+      "3:1",
+      "4:1",
+      "5:1",
+      "6:1",
+      "—"
+     ],
+     [
+      "10th",
+      "1:12",
+      "1:12",
+      "1:10",
+      "1:5",
+      "1:2",
+      "1:1",
+      "1:1",
+      "2:1",
+      "2:1",
+      "3:1",
+      "4:1",
+      "5:1",
+      "6:1"
+     ]
+    ],
+    "name": "Multiple Monsters: 6th-10th Level"
+   },
+   {
+    "columns": [
+     "Character Level",
+     "CR 1",
+     "CR 2",
+     "CR 3",
+     "CR 4",
+     "CR 5",
+     "CR 6",
+     "CR 7",
+     "CR 8",
+     "CR 9",
+     "CR 10",
+     "CR 11",
+     "CR 12",
+     "CR 13",
+     "CR 14",
+     "CR 15"
+    ],
+    "rows": [
+     [
+      "11th",
+      "1:6",
+      "1:3",
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:1",
+      "2:1",
+      "3:1",
+      "4:1",
+      "5:1",
+      "6:1",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "12th",
+      "1:8",
+      "1:3",
+      "1:2",
+      "1:1",
+      "1:1",
+      "2:1",
+      "2:1",
+      "3:1",
+      "3:1",
+      "4:1",
+      "5:1",
+      "6:1",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "13th",
+      "1:9",
+      "1:4",
+      "1:2",
+      "1:2",
+      "1:1",
+      "1:1",
+      "2:1",
+      "2:1",
+      "3:1",
+      "3:1",
+      "4:1",
+      "5:1",
+      "6:1",
+      "—",
+      "—"
+     ],
+     [
+      "14th",
+      "1:10",
+      "1:4",
+      "1:3",
+      "1:2",
+      "1:1",
+      "1:1",
+      "2:1",
+      "2:1",
+      "3:1",
+      "3:1",
+      "4:1",
+      "4:1",
+      "5:1",
+      "6:1",
+      "—"
+     ],
+     [
+      "15th",
+      "1:12",
+      "1:5",
+      "1:3",
+      "1:2",
+      "1:1",
+      "1:1",
+      "1:1",
+      "2:1",
+      "2:1",
+      "3:1",
+      "3:1",
+      "4:1",
+      "5:1",
+      "5:1",
+      "6:1"
+     ]
+    ],
+    "name": "Multiple Monsters: 11th-15th Level"
+   },
+   {
+    "columns": [
+     "Character Level",
+     "CR 2",
+     "CR 3",
+     "CR 4",
+     "CR 5",
+     "CR 6",
+     "CR 7",
+     "CR 8",
+     "CR 9",
+     "CR 10",
+     "CR 11",
+     "CR 12",
+     "CR 13",
+     "CR 14",
+     "CR 15",
+     "CR 16",
+     "CR 17",
+     "CR 18",
+     "CR 19",
+     "CR 20"
+    ],
+    "rows": [
+     [
+      "16th",
+      "1:5",
+      "1:3",
+      "1:2",
+      "1:1",
+      "1:1",
+      "1:1",
+      "2:1",
+      "2:1",
+      "2:1",
+      "3:1",
+      "4:1",
+      "4:1",
+      "5:1",
+      "5:1",
+      "6:1",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "17th",
+      "1:7",
+      "1:4",
+      "1:3",
+      "1:2",
+      "1:1",
+      "1:1",
+      "1:1",
+      "2:1",
+      "2:1",
+      "2:1",
+      "3:1",
+      "3:1",
+      "4:1",
+      "4:1",
+      "5:1",
+      "6:1",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "18th",
+      "1:7",
+      "1:5",
+      "1:3",
+      "1:2",
+      "1:1",
+      "1:1",
+      "1:1",
+      "2:1",
+      "2:1",
+      "2:1",
+      "3:1",
+      "3:1",
+      "4:1",
+      "4:1",
+      "5:1",
+      "6:1",
+      "6:1",
+      "—",
+      "—"
+     ],
+     [
+      "19th",
+      "1:8",
+      "1:5",
+      "1:3",
+      "1:2",
+      "1:2",
+      "1:1",
+      "1:1",
+      "1:1",
+      "2:1",
+      "2:1",
+      "2:1",
+      "3:1",
+      "3:1",
+      "4:1",
+      "4:1",
+      "5:1",
+      "6:1",
+      "6:1",
+      "—"
+     ],
+     [
+      "20th",
+      "1:9",
+      "1:6",
+      "1:4",
+      "1:2",
+      "1:2",
+      "1:1",
+      "1:1",
+      "1:1",
+      "1:1",
+      "2:1",
+      "2:1",
+      "2:1",
+      "3:1",
+      "3:1",
+      "4:1",
+      "4:1",
+      "5:1",
+      "5:1",
+      "6:1"
+     ]
+    ],
+    "name": "Multiple Monsters: 16th-20th Level"
+   },
+   {
+    "name": "Monster Personality",
+    "columns": [
+     "d8",
+     "Personality"
+    ],
+    "rows": [
+     [
+      "1",
+      "Cowardly; looking to surrender"
+     ],
+     [
+      "2",
+      "Greedy; wants treasure"
+     ],
+     [
+      "3",
+      "Braggart; makes a show of bravery but runs from danger"
+     ],
+     [
+      "4",
+      "Fanatic; ready to die fighting"
+     ],
+     [
+      "5",
+      "Rabble; poorly trained and easily rattled"
+     ],
+     [
+      "6",
+      "Brave; stands its ground"
+     ],
+     [
+      "7",
+      "Joker; taunts its enemies"
+     ],
+     [
+      "8",
+      "Bully; refuses to believe it can lose"
+     ]
+    ]
+   },
+   {
+    "name": "Monster Relationships",
+    "columns": [
+     "d6",
+     "Relationship"
+    ],
+    "rows": [
+     [
+      "1",
+      "Has a rival; wants one random ally to suffer"
+     ],
+     [
+      "2",
+      "Is abused by others; hangs back, betrays at first opportunity"
+     ],
+     [
+      "3",
+      "Is worshiped; allies will die for it"
+     ],
+     [
+      "4",
+      "Is outcast by group; its allies ignore it"
+     ],
+     [
+      "5",
+      "Is outcast by choice; cares only for itself"
+     ],
+     [
+      "6",
+      "Is seen as a bully; its allies want to see it defeated"
+     ]
+    ]
+   }
+  ]
+ },
+ "xgte-quick-matchups": {
+  "title": "Quick Matchups",
+  "book": "x",
+  "page": 92,
+  "tags": [
+   "encounters",
+   "challenge-rating"
+  ],
+  "text": "A faster, less precise alternative: the table gives, for each character level, the CR of one monster, two monsters or four monsters that equal one character of that level. For a 3rd-level character, that is one CR 1/2 monster, two CR 1/4 monsters or four CR 1/8 monsters.",
+  "tables": [
+   {
+    "name": "Quick Matchups",
+    "columns": [
+     "Character Level",
+     "1 Monster",
+     "2 Monsters",
+     "4 Monsters"
+    ],
+    "rows": [
+     [
+      "1st",
+      "1/4",
+      "1/8",
+      "—"
+     ],
+     [
+      "2nd",
+      "1/2",
+      "1/4",
+      "—"
+     ],
+     [
+      "3rd",
+      "1/2",
+      "1/4",
+      "1/8"
+     ],
+     [
+      "4th",
+      "1",
+      "1/2",
+      "1/4"
+     ],
+     [
+      "5th",
+      "2",
+      "1",
+      "1/2"
+     ],
+     [
+      "6th",
+      "2",
+      "1",
+      "1/2"
+     ],
+     [
+      "7th",
+      "3",
+      "1",
+      "1/2"
+     ],
+     [
+      "8th",
+      "3",
+      "2",
+      "1"
+     ],
+     [
+      "9th",
+      "4",
+      "2",
+      "1"
+     ],
+     [
+      "10th",
+      "4",
+      "2",
+      "1"
+     ],
+     [
+      "11th",
+      "4",
+      "3",
+      "2"
+     ],
+     [
+      "12th",
+      "5",
+      "3",
+      "2"
+     ],
+     [
+      "13th",
+      "6",
+      "4",
+      "2"
+     ],
+     [
+      "14th",
+      "6",
+      "4",
+      "2"
+     ],
+     [
+      "15th",
+      "7",
+      "4",
+      "3"
+     ],
+     [
+      "16th",
+      "7",
+      "4",
+      "3"
+     ],
+     [
+      "17th",
+      "8",
+      "5",
+      "3"
+     ],
+     [
+      "18th",
+      "8",
+      "5",
+      "3"
+     ],
+     [
+      "19th",
+      "9",
+      "6",
+      "4"
+     ],
+     [
+      "20th",
+      "10",
+      "6",
+      "4"
+     ]
+    ]
+   }
+  ]
+ },
+ "xgte-traps-revisited": {
+  "title": "Traps Revisited",
+  "book": "x",
+  "page": 114,
+  "tags": [
+   "traps"
+  ],
+  "text": "Expanded trap rules building on the DMG: simple traps (one-shot hazards resolved with a single check) and complex traps (multi-round hazards run like legendary monsters), with examples and design guidelines."
+ },
+ "xgte-simple-traps": {
+  "title": "Simple Traps",
+  "book": "x",
+  "page": 114,
+  "tags": [
+   "traps"
+  ],
+  "text": "A simple trap's description starts with its level (a tier: 1-4, 5-10, 11-16 or 17-20) and threat (moderate, dangerous or deadly), then gives a Trigger (where it is and what sets it off), an Effect (targets, attack bonus or save DC, and what happens on a hit or failed save) and Countermeasures (checks or magic that detect or defeat it, and what a failed disarm does). To run one, note the characters' passive Wisdom (Perception) scores in advance so asking doesn't tip them off, apply the effect when it triggers, and have players say exactly where their characters are and how they try to defeat a discovered trap; the listed countermeasures are a starting point, not a complete list."
+ },
+ "xgte-making-traps-meaningful": {
+  "title": "Making Traps Meaningful",
+  "book": "x",
+  "page": 115,
+  "tags": [
+   "traps",
+   "dm-advice"
+  ],
+  "text": "Resist sowing many traps: repeated victimization makes players search every inch and stalls the game. Traps work best as surprises that make an adventure more memorable, used sparingly and with a reason to be where they are."
+ },
+ "xgte-trap-bear-trap": {
+  "title": "Bear Trap",
+  "book": "x",
+  "page": 115,
+  "tags": [
+   "traps",
+   "simple-trap",
+   "example"
+  ],
+  "text": "Simple trap (level 1-4, dangerous threat): iron jaws staked to the ground. Trigger: a creature steps on it. Effect: attack against the triggering creature, +8 to hit, 5 (1d10) piercing damage; the attack can't have advantage or disadvantage. A creature hit has speed 0 and can't move until it or an adjacent creature succeeds on a DC 15 Strength check to free it. Countermeasures: DC 10 Wisdom (Perception) reveals it; DC 10 Dexterity check with thieves' tools disables it."
+ },
+ "xgte-trap-crossbow-trap": {
+  "title": "Crossbow Trap",
+  "book": "x",
+  "page": 115,
+  "tags": [
+   "traps",
+   "simple-trap",
+   "example"
+  ],
+  "text": "Simple trap (level 1-4, dangerous threat): a trip wire across a hallway linked to two hidden heavy crossbows. Trigger: walking through the trip wire. Effect: two attacks against the triggering creature, each +8 to hit for 5 (1d10) piercing damage, without advantage or disadvantage. Countermeasures: DC 15 Wisdom (Perception) reveals the wire; DC 15 Dexterity check with thieves' tools disables it, and a total of 5 or lower sets it off."
+ },
+ "xgte-trap-falling-portcullis": {
+  "title": "Falling Portcullis",
+  "book": "x",
+  "page": 115,
+  "tags": [
+   "traps",
+   "simple-trap",
+   "example"
+  ],
+  "text": "Simple trap (level 1-4, moderate threat): a pressure plate drops an iron portcullis from the ceiling, blocking an exit or passage, possibly far from the plate so the party learns only later that they are shut in. Countermeasures: DC 20 Wisdom (Perception) reveals the plate; DC 20 Dexterity check with thieves' tools disables it, and a total of 5 or lower triggers it."
+ },
+ "xgte-trap-fiery-blast": {
+  "title": "Fiery Blast",
+  "book": "x",
+  "page": 115,
+  "tags": [
+   "traps",
+   "simple-trap",
+   "example"
+  ],
+  "text": "Simple trap (level 5-10, dangerous threat): a temple floor mosaic of Pyremius. Trigger: anyone stepping on it, except those openly wearing his holy symbol. Effect: a 15-foot cube of fire; each creature in it makes a DC 15 Dexterity save, taking 24 (7d6) fire damage on a failure or half on a success. Countermeasures: DC 15 Wisdom (Perception) spots ash and burn marks; DC 15 Intelligence (Religion) lets a creature deface a key rune on the mosaic's edge to destroy it (failure triggers the trap); dispel magic (DC 15) on the runes destroys it."
+ },
+ "xgte-trap-net-trap": {
+  "title": "Net Trap",
+  "book": "x",
+  "page": 115,
+  "tags": [
+   "traps",
+   "simple-trap",
+   "example"
+  ],
+  "text": "Simple trap (level 1-4, dangerous threat): a trip wire releases a net and rings an alarm bell. Effect: a net covering a 10-by-10-foot area centered on the wire falls; each creature fully inside must succeed on a DC 15 Dexterity save or be restrained. A creature can use its action on a DC 10 Strength check to free itself or another, and dealing 5 slashing damage to the net (AC 10, 20 hp) frees a creature without harming it. Countermeasures: DC 15 Wisdom (Perception) reveals wire and net; DC 15 Dexterity check with thieves' tools disables the wire silently, and failure triggers the trap."
+ },
+ "xgte-trap-pit-trap": {
+  "title": "Pit Trap",
+  "book": "x",
+  "page": 116,
+  "tags": [
+   "traps",
+   "simple-trap",
+   "example"
+  ],
+  "text": "Simple trap (level 1-4, moderate threat): a 10-foot-deep hole hidden under canvas covered with leaves and dirt, usually with narrow ledges. Trigger: stepping on the canvas. Effect: the creature makes a DC 10 Dexterity save; on a success it catches the edge or steps back, on a failure it falls in and takes 3 (1d6) bludgeoning damage. Countermeasures: DC 10 Wisdom (Perception) reveals the canvas and the 1-foot-wide ledge around the pit that is safe to walk on."
+ },
+ "xgte-trap-poison-needle": {
+  "title": "Poison Needle",
+  "book": "x",
+  "page": 116,
+  "tags": [
+   "traps",
+   "simple-trap",
+   "example",
+   "poison"
+  ],
+  "text": "Simple trap (level 1-4, deadly threat): a needle hidden in a lock. Trigger: trying to pick or open the lock. Effect: DC 20 Constitution save; on a failure, 14 (4d6) poison damage and poisoned for 10 minutes, and paralyzed while poisoned this way; on a success, half damage and not poisoned. Countermeasures: DC 20 Wisdom (Perception) reveals the needle, but only if someone inspects the lock; DC 20 Dexterity check with thieves' tools disables it, and a total of 10 or lower triggers it."
+ },
+ "xgte-trap-scything-blade": {
+  "title": "Scything Blade",
+  "book": "x",
+  "page": 116,
+  "tags": [
+   "traps",
+   "simple-trap",
+   "example"
+  ],
+  "text": "Simple trap (level 5-10, dangerous threat): blades sweep a chamber when a lever is pulled. Effect: each Medium or larger creature in a 5-foot-wide, 20-foot-long area makes a DC 15 Dexterity save, taking 14 (4d6) slashing damage on a failure or half on a success. Countermeasures: the lever isn't hidden; DC 15 Wisdom (Perception) on the area reveals scrape marks and bloodstains; DC 15 Dexterity check with thieves' tools disables the lever."
+ },
+ "xgte-trap-sleep-of-ages": {
+  "title": "Sleep of Ages",
+  "book": "x",
+  "page": 116,
+  "tags": [
+   "traps",
+   "simple-trap",
+   "example",
+   "magic"
+  ],
+  "text": "Simple trap (level 11-16, deadly threat): a pressure plate that casts sleep centered on itself using a 9th-level spell slot. Countermeasures: DC 20 Wisdom (Perception) reveals the plate; DC 20 Intelligence (Arcana) made within 5 feet of it disables it, and a total of 10 or lower triggers it; dispel magic (DC 19) on the plate destroys it."
+ },
+ "xgte-designing-simple-traps": {
+  "title": "Designing Simple Traps",
+  "book": "x",
+  "page": 116,
+  "tags": [
+   "traps",
+   "design"
+  ],
+  "text": "Guidelines for making simple traps or rescaling the examples. Purpose: alarm traps (rarely allow a save), delaying traps (such as a 10-foot pit; moving parts call for Dexterity saves), restraining traps (usually a Strength save; a later Strength check against the trap's save DC, or damaging the trap, frees the captive) and slaying traps (usually Dexterity or Constitution saves). Level and lethality: pick a level range and moderate, dangerous or deadly threat; a dangerous trap leaves its victim wanting healing, a deadly one might drop a creature to 0 hit points in one shot. The check DC in the first table is the default for any check to interact with the trap. Damage values assume one target; use d6s instead of d10s for traps that hit several creatures. For deadly traps at 17th level and up, combine a 9th-level and a 5th-level spell effect. Triggers: most traps are found with a DC 20 check, crude or hasty ones DC 15, exceptionally devious ones DC 25; decide what a successful check reveals. Effects: start from the tables, or adapt a spell of the listed level (changing its damage type or save). Disarming: one successful check disarms a simple trap, typically a Dexterity check with thieves' tools (mechanical parts), a Strength (Athletics) check (brute force) or an Intelligence (Arcana) check (magic); decide what failure does, for example triggering the trap if the check total is at or below a set number. Placing: use choke points and approaches to important areas for alarms and restraints, treasure containers and vault doors for slaying traps, and alarm traps in areas the residents also use.",
+  "tables": [
+   {
+    "name": "Trap Save DCs and Attack Bonuses",
+    "columns": [
+     "Trap Danger",
+     "Save/Check DC",
+     "Attack Bonus"
+    ],
+    "rows": [
+     [
+      "Moderate",
+      "10",
+      "+5"
+     ],
+     [
+      "Dangerous",
+      "15",
+      "+8"
+     ],
+     [
+      "Deadly",
+      "20",
+      "+12"
+     ]
+    ]
+   },
+   {
+    "name": "Damage Severity by Level",
+    "columns": [
+     "Character Level",
+     "Moderate",
+     "Dangerous",
+     "Deadly"
+    ],
+    "rows": [
+     [
+      "1-4",
+      "5 (1d10)",
+      "11 (2d10)",
+      "22 (4d10)"
+     ],
+     [
+      "5-10",
+      "11 (2d10)",
+      "22 (4d10)",
+      "55 (10d10)"
+     ],
+     [
+      "11-16",
+      "22 (4d10)",
+      "55 (10d10)",
+      "99 (18d10)"
+     ],
+     [
+      "17-20",
+      "55 (10d10)",
+      "99 (18d10)",
+      "132 (24d10)"
+     ]
+    ]
+   },
+   {
+    "name": "Spell Equivalent by Level",
+    "columns": [
+     "Character Level",
+     "Moderate",
+     "Dangerous",
+     "Deadly"
+    ],
+    "rows": [
+     [
+      "1-4",
+      "Cantrip",
+      "1st",
+      "2nd"
+     ],
+     [
+      "5-10",
+      "1st",
+      "3rd",
+      "6th"
+     ],
+     [
+      "11-16",
+      "3rd",
+      "6th",
+      "9th"
+     ],
+     [
+      "17-20",
+      "6th",
+      "9th",
+      "9th + 5th"
+     ]
+    ]
+   }
+  ]
+ },
+ "xgte-complex-traps": {
+  "title": "Complex Traps",
+  "book": "x",
+  "page": 119,
+  "tags": [
+   "traps",
+   "complex-trap"
+  ],
+  "text": "A complex trap stays dangerous round after round until avoided or disabled, may grow deadlier, and takes a series of checks to shut down, usually from inside its danger area. Besides level, threat and trigger(s), it has: Initiative (slow: count 10; fast: count 20; very fast: counts 20 and 10; it always acts after creatures with the same count); Active Elements (effects on its turn, possibly random or chosen); Dynamic Elements (changes at the end of its turns or in response to the characters); Constant Elements (effects outside its turn, usually on any creature that ends its turn in an area); and Countermeasures, typically three successful checks per element, each success weakening it. Run it like a legendary monster: on each of its initiative counts, after creatures with that count, apply active elements, then check dynamic elements; at the end of each creature's turn, apply constant elements. Characters who disable a complex trap or survive exposure to it earn XP by trap level.",
+  "tables": [
+   {
+    "name": "Complex Trap Experience Awards",
+    "columns": [
+     "Trap Level",
+     "Experience Points"
+    ],
+    "rows": [
+     [
+      "1-4",
+      "650"
+     ],
+     [
+      "5-10",
+      "3,850"
+     ],
+     [
+      "11-16",
+      "11,100"
+     ],
+     [
+      "17-20",
+      "21,500"
+     ]
+    ]
+   }
+  ]
+ },
+ "xgte-trap-path-of-blades": {
+  "title": "Path of Blades",
+  "book": "x",
+  "page": 119,
+  "tags": [
+   "traps",
+   "complex-trap",
+   "example"
+  ],
+  "text": "Complex trap (level 1-4, dangerous threat): a 20-foot-wide, 160-foot-long hallway to a royal tomb; from 80 to 130 feet the floor is difficult terrain. Trigger: active while any non-undead creature is in the hall. Initiative 20 and 10. Whirling Blades (initiative 20): attack each creature in the first 80 feet, +5 to hit, 11 (2d10) slashing. Crushing Pillars (initiative 10): each creature in the next 50 feet makes a DC 15 Dexterity save, taking 11 (2d10) bludgeoning and falling prone on a failure, half and not prone on a success. Rune of Fear (initiative 10): each creature in the final 30 feet makes a DC 15 Wisdom save or is frightened and must use its reaction to move its speed toward the pillars; it can't move closer to the far end until it uses an action to repeat the save and succeeds. Dynamic: each miss raises the blades' attack bonus by 2 and damage by 3 (1d6) until they hit, then they reset; each successful check against the rune raises the blades' and pillars' damage by 5 (1d10) and the rune's DC by 1. Constant: a creature ending its turn among the blades is attacked (+5, 5 (1d10) slashing); one ending its turn within 30 feet of the far end must save against the rune. Countermeasures: the blades are disabled when their attack bonus reaches -8; a DC 15 Intelligence (Investigation) action lets a creature that sees them impose disadvantage on their attacks against it; a readied attack can strike a blade (the blade gets advantage against that creature; each blade AC 15, 15 hp; destroying one lowers the bonus by 2); a DC 15 Dexterity check with thieves' tools in the area lowers it by 2. The pillars can't be countered. The rune needs three successful DC 15 Intelligence (Arcana) checks (an action each, made at the hall's end, one creature at a time; after an attempt no one else can try until the end of that creature's next turn) or three dispel magic castings (DC 13)."
+ },
+ "xgte-trap-sphere-of-crushing-doom": {
+  "title": "Sphere of Crushing Doom",
+  "book": "x",
+  "page": 120,
+  "tags": [
+   "traps",
+   "complex-trap",
+   "example"
+  ],
+  "text": "Complex trap (level 5-10, deadly threat): a 10-foot-wide, 150-foot-long sloping hall outside a jester's tomb. Trigger: opening the tomb door; a portal at the top releases a steel sphere that rolls down and is teleported back up by a second portal at the bottom. Initiative 10. Sphere (initiative 10): each creature in its path makes a DC 20 Strength save, taking 22 (4d10) bludgeoning and falling prone on a failure, half and not prone on a success; objects blocking it take maximum damage. Dynamic: after each turn its damage rises by 11 (2d10); at 55 (10d10) or more it acts on counts 20 and 10. Countermeasures: stop the sphere (wall of force, or an object with enough hit points to survive the impact); or disrupt a portal with three successful DC 20 Intelligence (Arcana) checks on the runes at either end (an action to examine, then an action per attempt), each success cutting the damage by 11 (2d10), or three dispel magic castings (DC 19) on a rune set. If the southern portal is destroyed, the sphere crashes into the south wall and stops, blocking the tomb door."
+ },
+ "xgte-trap-poisoned-tempest": {
+  "title": "Poisoned Tempest",
+  "book": "x",
+  "page": 121,
+  "tags": [
+   "traps",
+   "complex-trap",
+   "example",
+   "poison"
+  ],
+  "text": "Complex trap (level 11-16, deadly threat): a 60-foot-square yuan-ti temple room with 5-foot stone doors in each wall and a 10-foot serpent statue in each corner whose ruby eyes are worth 200 gp each. Trigger: prying a ruby loose; the statues' mouths open on 1-foot-wide gas pipes. Initiative 20 and 10. Locked Doors (initiative 20, first activation only): all doors slam and lock magically. Poison Gas (initiative 20): each creature in the room makes a DC 20 Constitution save, taking 33 (6d10) poison damage on a failure or half on a success. Tempest (initiative 10): roll on the Tempest Effects table. Dynamic: poison damage rises by 11 (2d10) each round after it activates, to a maximum of 55 (10d10). Countermeasures: open a door with, in order, DC 20 Wisdom (Perception) to find the lock mechanism, DC 20 Intelligence (Arcana) to undo the sphere of force around it (dispel magic doesn't work), DC 20 Dexterity with thieves' tools to pick it and DC 20 Strength (Athletics) to push it open, an action each. Breaking a statue (AC 17; 20 hp; resistant to fire, piercing and slashing; immune to poison and psychic) or a DC 20 Strength check to crack it raises poison damage by 5 (1d10); a DC 20 Dexterity check with thieves' tools or a DC 15 Strength check to plug it with a cloak lowers it by 5 (1d10), and someone must stay to keep it plugged. When all four statues are blocked, the trap shuts down.",
+  "tables": [
+   {
+    "name": "Tempest Effects",
+    "columns": [
+     "d6",
+     "Effect"
+    ],
+    "rows": [
+     [
+      "1",
+      "Hallucinatory gas scrambles the mind and senses. All Intelligence and Wisdom checks made in the room have disadvantage until the Tempest element activates again."
+     ],
+     [
+      "2",
+      "Explosive gas fills the area. If anyone holds an open flame, it causes an explosion. All creatures in the area must make a DC 20 Dexterity saving throw, taking 22 (4d10) fire damage on a failed save, or half as much damage on a successful one. The flame is then extinguished."
+     ],
+     [
+      "3",
+      "Weakening gas fills the room. All Strength and Dexterity checks made in the room have disadvantage until the Tempest element activates again."
+     ],
+     [
+      "4",
+      "Buffeting winds force each creature in the room to succeed on a DC 20 Strength saving throw or be knocked prone."
+     ],
+     [
+      "5",
+      "Smoke fills the room. Visibility is reduced to 1 foot until the next time the Tempest element activates."
+     ],
+     [
+      "6",
+      "Poison floods the room, forcing creatures to make saving throws as for the Poison Gas element."
+     ]
+    ]
+   }
+  ]
+ },
+ "xgte-designing-complex-traps": {
+  "title": "Designing Complex Traps",
+  "book": "x",
+  "page": 122,
+  "tags": [
+   "traps",
+   "complex-trap",
+   "design"
+  ],
+  "text": "Use the simple-trap guidelines for DCs, attack bonuses and damage. Know who built the trap and why. Map the area at 5 feet per square, including nearby rooms, doors and terrain. Active elements act every round, so make them able to (crossbows need reloading mechanisms); several dangerous elements are better than one deadly one (Path of Blades uses two dangerous and one moderate), covering different areas with varied effects. Constant elements hit creatures that end their turn in an area; keep the active element's DC or attack bonus but halve the damage, and leave some areas safe. Dynamic elements change the trap over time or in response to the characters, on a schedule or randomly, so it can't simply be predicted. Triggers should be hard to avoid and fire after the party is committed to the area; checks may find clues such as bloodstains or ashes rather than the trigger itself. Initiative: count 10 for elements that build up or work alongside guardians, count 20 (the usual default) to strike before most characters can react, both for extremely fast elements. Defeating: never a single check; characters must be near an element to affect it; by default three successful checks or actions disable an element (for example lower its DC or attack bonus, then halve its damage, then shut it down), or each success cuts a non-attacking element's effectiveness by one-third. After a character succeeds on a check, no one else can make the same check against that element until the end of that character's next turn. Allow improvised solutions and ways to mitigate effects, not only to disable them."
+ },
+ "xgte-complex-traps-and-legendary-monsters": {
+  "title": "Complex Traps and Legendary Monsters",
+  "book": "x",
+  "page": 124,
+  "tags": [
+   "traps",
+   "complex-trap"
+  ],
+  "text": "A complex trap resembles a legendary monster: its active elements are like normal actions and its constant elements like legendary actions tied to areas. Because a trap follows a fixed script, dynamic elements are what keep it from becoming stale and predictable."
+ },
+ "xgte-downtime-revisited": {
+  "title": "Downtime Revisited",
+  "book": "x",
+  "page": 124,
+  "tags": [
+   "downtime"
+  ],
+  "text": "Characters can rise many levels in little game time; downtime between adventures slows that pace and lets the world react. This section adds rivals, a revised way to resolve downtime activities with complications, and thirteen example activities. Activities are measured in workweeks (5 days)."
+ },
+ "xgte-rivals": {
+  "title": "Rivals",
+  "book": "x",
+  "page": 124,
+  "tags": [
+   "downtime",
+   "rivals",
+   "npcs"
+  ],
+  "text": "A rival is an NPC who opposes the characters and acts especially during downtime, with an agenda that keeps advancing while the party is away. A party might have two or three rivals at once, ideally tied personally to a character's backstory or recent adventures. Define each rival's goals, assets (money, allies, influence) and plans. Each time you resolve one or more workweeks of downtime, advance one of the rival's plans in play, as an event or a direct action such as an assassination attempt. The book gives a d20 table of example rivals and two worked examples: Marina Rodemus, a returning merchant who wants to dominate the town's trade and spreads plague-carrying rats; and High Priest Cheldar of Pholtus, who wants his temple to control the town and turns people against adventurers."
+ },
+ "xgte-downtime-activities": {
+  "title": "Downtime Activities",
+  "book": "x",
+  "page": 126,
+  "tags": [
+   "downtime"
+  ],
+  "text": "Activities usually take a workweek (5 days) or longer; some use days, weeks (7 days) or months (30 days). A character must spend at least 8 hours a day on the activity for that day to count. The days need not be consecutive, but if the total span exceeds twice the required time, add complications and possibly double the costs. Each activity says how to resolve it, often by checks whose totals set the outcome, and each has a table of possible complications that can spawn adventures or NPCs; complications marked as possibly involving a rival can tie into that NPC's plans. In the complication tables of the activities below, an asterisk (*) marks a complication that might involve a rival."
+ },
+ "xgte-buying-a-magic-item": {
+  "title": "Buying a Magic Item",
+  "book": "x",
+  "page": 127,
+  "tags": [
+   "downtime",
+   "magic-items",
+   "shopping"
+  ],
+  "text": "Resources: at least one workweek and 100 gp of expenses (including a wealthy lifestyle to impress sellers). Resolution: a Charisma (Persuasion) check, +1 for each workweek beyond the first and +1 for each additional 100 gp spent, to a maximum of +10; optionally -10 in a low-magic campaign (where you might also double prices) or +10 in a high-magic one. The total sets which DMG Magic Item Table to roll on, and how often (any table for a lower total may be used instead). Price items with the Magic Item Price table, halving prices of consumables; you have the final say. A specific item the DM allows is available on a total of 10+ (common), 15+ (uncommon), 20+ (rare), 25+ (very rare) or 30+ (legendary). Complications come from the large sums and power involved."
+ },
+ "xgte-carousing": {
+  "title": "Carousing",
+  "book": "x",
+  "page": 127,
+  "tags": [
+   "downtime",
+   "social",
+   "contacts"
+  ],
+  "text": "Resources: a workweek of food, drink and socializing costing 10 gp (lower class), 50 gp (middle class) or 250 gp (upper class; requires access to the nobility, which the noble background grants, otherwise only if the DM judges the character has enough contacts). Resolution: a Charisma (Persuasion) check on the Carousing table gives hostile or allied contacts in that class. Allied contacts owe a favor; hostile ones bear a grudge. A contact can be a specific NPC, or left unspecified and declared later; a character can hold at most 1 + Charisma modifier (minimum 1) unspecified allied contacts at a time, while named contacts don't count toward the limit. Complications: about a 10 percent chance per workweek; use the table for the class."
+ },
+ "xgte-crafting-an-item": {
+  "title": "Crafting an Item",
+  "book": "x",
+  "page": 129,
+  "tags": [
+   "downtime",
+   "crafting",
+   "magic-items"
+  ],
+  "text": "Nonmagical gear: you need the right tools, proficiency with them and suitable equipment (everyone collaborating needs the proficiency), plus raw materials worth half the item's selling cost. The time in workweeks is the item's gp cost divided by 50; several items can be finished in one workweek if their combined cost is 50 gp or less, and costlier items can be built over longer periods if the work is stored safely. Collaborators divide the time (a tiny item like a ring might allow only one or two workers, a large one four or more). Magic items: you need a formula, an exotic material gained on an adventure (the Magic Item Ingredients table suggests the CR of a creature the characters must face for it, which might guard the material rather than provide it), the gp cost and workweeks from the crafting table (halved for consumables), and the appropriate tool proficiency or proficiency in Arcana. Potions of healing and spell scrolls follow separate rules: a character proficient with an herbalism kit can brew potions of healing per the Potion of Healing Creation table. Complications: a 10 percent chance for every five workweeks spent crafting.",
+  "tables": [
+   {
+    "name": "Magic Item Crafting Time and Cost",
+    "columns": [
+     "Item Rarity",
+     "Workweeks*",
+     "Cost*"
+    ],
+    "rows": [
+     [
+      "Common",
+      "1",
+      "50 gp"
+     ],
+     [
+      "Uncommon",
+      "2",
+      "200 gp"
+     ],
+     [
+      "Rare",
+      "10",
+      "2,000 gp"
+     ],
+     [
+      "Very rare",
+      "25",
+      "20,000 gp"
+     ],
+     [
+      "Legendary",
+      "50",
+      "100,000 gp"
+     ]
+    ],
+    "note": "*Halved for a consumable item like a potion or scroll"
+   }
+  ]
+ },
+ "xgte-crime": {
+  "title": "Crime",
+  "book": "x",
+  "page": 131,
+  "tags": [
+   "downtime",
+   "crime"
+  ],
+  "text": "Resources: one week and at least 25 gp gathering information on targets. Resolution: choose a DC of 10, 15, 20 or 25 (higher DCs earn more, per the Loot Value table), then make three checks against it: Dexterity (Stealth), Dexterity with thieves' tools, and the player's choice of Intelligence (Investigation), Wisdom (Perception) or Charisma (Deception). No successes: caught and jailed, paying a fine equal to the intended profit and spending one week in jail per 25 gp of fine. One success: the heist fails but the character escapes. Two: half the loot. Three: the full value. Complications: roll on the table if only one check succeeds, or if only two succeed when a rival is involved in crime or law enforcement."
+ },
+ "xgte-gambling": {
+  "title": "Gambling",
+  "book": "x",
+  "page": 131,
+  "tags": [
+   "downtime",
+   "gambling"
+  ],
+  "text": "Resources: one workweek plus a stake of at least 10 gp, up to 1,000 gp or more at the DM's discretion. Resolution: three checks, Wisdom (Insight), Charisma (Deception) and Charisma (Intimidation), each against its own DC of 5 + 2d10; proficiency with a suitable gaming set can replace the skill in any of them. The number of successes sets the result on the Gambling Results table. Complications: a 10 percent chance per workweek."
+ },
+ "xgte-pit-fighting": {
+  "title": "Pit Fighting",
+  "book": "x",
+  "page": 132,
+  "tags": [
+   "downtime",
+   "combat"
+  ],
+  "text": "Resources: one workweek. Resolution: three checks, Strength (Athletics), Dexterity (Acrobatics) and a special Constitution check with a bonus equal to a roll of the character's largest Hit Die (the die isn't spent), each against its own DC of 5 + 2d10; one of the two skill checks can be replaced with an attack roll using one of the character's weapons. Successes set the winnings on the Pit Fighting Results table. Complications: a 10 percent chance per workweek."
+ },
+ "xgte-relaxation": {
+  "title": "Relaxation",
+  "book": "x",
+  "page": 132,
+  "tags": [
+   "downtime",
+   "resting"
+  ],
+  "text": "Resources: one week while keeping at least a modest lifestyle. Resolution: while relaxing, the character has advantage on saving throws to recover from long-acting diseases and poisons; at the end of the week, the character can end one effect that prevents regaining hit points or restore one ability score reduced below its normal value, unless that effect came from a spell or other magic with an ongoing duration. Complications are rare; use a rival's action or event if you want one."
+ },
+ "xgte-religious-service": {
+  "title": "Religious Service",
+  "book": "x",
+  "page": 132,
+  "tags": [
+   "downtime",
+   "religion",
+   "favors"
+  ],
+  "text": "Resources: access to (and often attendance at) a temple whose beliefs match the character's; one workweek and no gold. Resolution: an Intelligence (Religion) or Charisma (Persuasion) check, whose total gives favors on the Religious Service table. A favor is a promise of future help from the temple: aid with a specific problem, political or social support, or a 50 percent reduction in the cost of cleric spellcasting; it can also take the form of divine intervention such as an omen, vision or minor miracle, which the DM spends and defines. Favors can be saved, up to 1 + the character's Charisma modifier unused favors (minimum one). Complications: a 10 percent chance per workweek."
+ },
+ "xgte-research": {
+  "title": "Research",
+  "book": "x",
+  "page": 133,
+  "tags": [
+   "downtime",
+   "lore"
+  ],
+  "text": "Resources: access to a library or sage, one workweek and at least 50 gp on materials, bribes and gifts. Resolution: name a focus (a specific person, place or thing) and make an Intelligence check with +1 per 100 gp spent beyond the initial 100 gp, to a maximum of +6; a particularly well-stocked library or knowledgeable sages give advantage. The Research Outcomes table sets how many pieces of lore are learned. Complications: a 10 percent chance per workweek, the chief risk being false information."
+ },
+ "xgte-scribing-a-spell-scroll": {
+  "title": "Scribing a Spell Scroll",
+  "book": "x",
+  "page": 134,
+  "tags": [
+   "downtime",
+   "spellcasting",
+   "magic-items"
+  ],
+  "text": "Resources: time and money by spell level per the Spell Scroll Costs table; proficiency in Arcana; any material components the spell needs; and the spell must be prepared or known. A cantrip scroll works as if cast by a 1st-level caster. Complications: a 10 percent chance per workweek."
+ },
+ "xgte-selling-a-magic-item": {
+  "title": "Selling a Magic Item",
+  "book": "x",
+  "page": 134,
+  "tags": [
+   "downtime",
+   "magic-items",
+   "shopping"
+  ],
+  "text": "Resources: one workweek and 25 gp to spread word of the sale, one item at a time. Resolution: a Charisma (Persuasion) check sets the offer as a percentage of the item's base price (Magic Item Base Prices and Magic Item Offer tables); the character can always refuse and try again later, forfeiting the workweek. Complications: a 10 percent chance per workweek, mostly thieves and people who want the item without paying."
+ },
+ "xgte-training": {
+  "title": "Training",
+  "book": "x",
+  "page": 135,
+  "tags": [
+   "downtime",
+   "training",
+   "languages",
+   "tools"
+  ],
+  "text": "With free time and an instructor, a character can learn a language or gain a tool proficiency. Resources: at least ten workweeks, reduced by a number of workweeks equal to the character's Intelligence modifier (a penalty doesn't add time), at 25 gp per workweek. Complications: a 10 percent chance per ten workweeks of training, usually involving the teacher."
+ },
+ "xgte-work": {
+  "title": "Work",
+  "book": "x",
+  "page": 135,
+  "tags": [
+   "downtime",
+   "money"
+  ],
+  "text": "Resources: one workweek. Resolution: one ability check, Strength (Athletics), Dexterity (Acrobatics), Intelligence using a set of tools, Charisma (Performance) or Charisma using a musical instrument, whose total sets earnings on the Wages table. Complications: a 10 percent chance per workweek."
+ },
+ "xgte-awarding-magic-items": {
+  "title": "Awarding Magic Items",
+  "book": "x",
+  "page": 136,
+  "tags": [
+   "magic-items",
+   "treasure"
+  ],
+  "text": "An alternative to rolling on the DMG treasure tables: choose items by rarity. Minor items are the kind found on DMG Magic Item Tables A-E and major items those on Tables F-I; major items should appear much less often. A party typically gains one hundred magic items by 20th level, with the most in the second tier (levels 5-10), where much play happens. The Awarded by Tier table splits those items by tier; the Awarded by Rarity table shows how many of each rarity the characters should have by the end of each tier. Choosing items level by level: copy the rarity table into your notes, use the row for the characters' level or the CR of the item's owner or guardians, pick any rarity whose entry is not 0, and subtract 1 when the characters obtain the item. Piecemeal: pick items freely and deduct each from the lowest tier with a number above 0 for that rarity. Overstocking: an adventure can include 25 percent more items than the tables (round up), for example fourteen instead of eleven for levels 1-4, expecting some to be missed. Characters and monsters are balanced without magic items, but a party with none will struggle against monsters resistant or immune to nonmagical damage.",
+  "tables": [
+   {
+    "name": "Magic Items Awarded by Rarity",
+    "columns": [
+     "Level/CR",
+     "Minor Common",
+     "Minor Uncommon",
+     "Minor Rare",
+     "Minor Very Rare",
+     "Minor Legendary",
+     "Major Uncommon",
+     "Major Rare",
+     "Major Very Rare",
+     "Major Legendary"
+    ],
+    "rows": [
+     [
+      "1-4",
+      "6",
+      "2",
+      "1",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "5-10",
+      "10",
+      "12",
+      "5",
+      "1",
+      "0",
+      "5",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "11-16",
+      "3",
+      "6",
+      "9",
+      "5",
+      "1",
+      "1",
+      "2",
+      "2",
+      "1"
+     ],
+     [
+      "17+",
+      "0",
+      "0",
+      "4",
+      "9",
+      "6",
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     [
+      "Total",
+      "19",
+      "20",
+      "19",
+      "15",
+      "7",
+      "8",
+      "4",
+      "4",
+      "4"
+     ]
+    ]
+   }
+  ]
+ },
+ "xgte-behind-the-design-magic-item-distribution": {
+  "title": "Behind the Design: Magic Item Distribution",
+  "book": "x",
+  "page": 136,
+  "tags": [
+   "magic-items",
+   "treasure",
+   "design-notes"
+  ],
+  "text": "The DMG assumes forty-five Treasure Hoard rolls over twenty levels: seven on the Challenge 0-4 table, eighteen on Challenge 5-10, twelve on Challenge 11-16 and eight on Challenge 17+. Because many results give more than one item, that adds up to roughly one hundred magic items, the basis for the tables in this section."
+ },
+ "xgte-common-magic-items": {
+  "title": "Common Magic Items",
+  "book": "x",
+  "page": 137,
+  "tags": [
+   "magic-items",
+   "common-items"
+  ],
+  "text": "XGtE adds a selection of common magic items with minor, often whimsical properties to supplement the DMG. The items themselves are recorded in the items data (items-xgte-tasha-scag-eepc), not repeated here."
+ },
+ "xgte-random-encounters-a-world-of-possibilities": {
+  "title": "Random Encounters: A World of Possibilities",
+  "book": "x",
+  "page": 93,
+  "tags": [
+   "random-encounters",
+   "environment",
+   "dm-tools"
+  ],
+  "text": "Builds on the DMG's random encounter guidance with ready-made tables, based on the DMG appendix B monster lists, for each environment (arctic, coastal, desert, forest, grassland, hill, mountain, swamp, Underdark, underwater, urban) and for each tier of play; customize them to reinforce your campaign's themes. A name in bold refers to a Monster Manual stat block. Flight or fight: a roll may produce more monsters than the characters can handle, so they may flee, avoid contact or keep their distance; you may also adjust numbers, and not every monster encounter has to become combat (it can lead to a parley or other interaction). The tables also contain the DMG's 'encounters of a less monstrous nature', which invite you to customize them and tie them to your campaign's story."
+ },
+ "tce-customizing-your-origin": {
+  "title": "Customizing Your Origin",
+  "book": "t",
+  "page": 8,
+  "tags": [
+   "character-creation",
+   "races",
+   "optional-rule"
+  ],
+  "text": "Optional rules that add choice to a character's race, which otherwise mixes a fantasy species with cultural assumptions. Ability Score Increases: you may ignore your race's or subrace's Ability Score Increase trait and move each increase to an ability of your choice; separate increases can't go to the same ability, and no score can be raised above 20 (for example +2 Con and +1 Wis could become +2 Int and +1 Cha). Languages: you may replace each language in your Languages trait with one from this list: Abyssal, Celestial, Common, Deep Speech, Draconic, Dwarvish, Elvish, Giant, Gnomish, Goblin, Halfling, Infernal, Orc, Primordial, Sylvan or Undercommon; the DM may add or remove languages from the list. Proficiencies: each proficiency granted by a race or subrace can be swapped for another of your choice, following the Proficiency Swaps table (a high elf could trade longsword proficiency for a musical instrument, or Perception for Performance; the DM may allow other options). Personality: you may ignore any behavior, alignment or personality suggested by a race's description. The Custom Lineage option from this section is recorded with the races data.",
+  "also": [
+   "custom-lineage"
+  ]
+ },
+ "tce-changing-a-skill": {
+  "title": "Changing a Skill",
+  "book": "t",
+  "page": 9,
+  "tags": [
+   "character-creation",
+   "skills",
+   "optional-rule"
+  ],
+  "text": "If a skill proficiency turns out to be of little use in the campaign or no longer fits the character's story, talk to the DM about replacing it with another skill proficiency your class offers at 1st level. A good moment is when you reach a level that gives the Ability Score Improvement feature: the character has spent a level or two learning the new skill while the old one faded."
+ },
+ "tce-changing-your-subclass": {
+  "title": "Changing Your Subclass",
+  "book": "t",
+  "page": 9,
+  "tags": [
+   "classes",
+   "subclasses",
+   "optional-rule",
+   "downtime"
+  ],
+  "text": "With the DM's approval, you can switch to another subclass of your class at a level where you would normally gain a subclass feature; all your old subclass features are replaced by the new subclass's features for your new level and lower. Training time: the DM may require a transition of a number of days equal to twice your new level in the class, and may charge money for training, reagents or other goods, typically 100 gp × your new level, possibly with a related quest (for instance, a sorcerer adopting Draconic Bloodline might need blood or a blessing from an ancient dragon). Returning to a subclass you held before costs no gold and halves the time. Sudden change: after a profound self-realization or an encounter with an overwhelmingly powerful, beautiful or terrible being or place, the DM may allow an immediate change (examples: a Devotion paladin becoming Vengeance after failing to stop a demonic horde; a wizard dreaming beneath a Feywild-rooted oak and waking as a diviner; a War Domain cleric becoming Life Domain after drinking from a glade of divine mercy)."
+ },
+ "tce-session-zero": {
+  "title": "Session Zero",
+  "book": "t",
+  "page": 140,
+  "tags": [
+   "dm-advice",
+   "safety-tools",
+   "campaign"
+  ],
+  "text": "A session before play in which the DM and players set expectations, agree on a social contract and share house rules, often while building characters together. Character and party creation: the DM may restrict unsuitable options, should encourage different classes so the party has a range of abilities (shared backgrounds are fine, such as an all-soldier party), and should use backgrounds' ideals, bonds and flaws as story hooks. Party formation: help players explain why the characters are together; assume they share some history; ask whether any are related, what keeps them together, what each likes about the others and whether the group has a patron (see Group Patrons). Players stuck for a story can choose or roll on the Party Origin table, then flesh out details (the common foe, the deceased at the funeral, and so on). One player: build the backstory together, let the player decide whether to have a sidekick, help run the sidekick at first, and explain what sidekicks can do (help in and out of combat, such as making camp and carrying gear); ideally the sidekick complements the hero, like a spellcaster for a fighter or rogue. Social contract: the DM runs a fun, fair game tailored to the players, lets everyone contribute and shine, and listens; players respect the DM's role in directing the campaign, arbitrating rules and settling arguments; players respect and support each other and keep the party together; anyone who disrespects others or breaks the contract may be dismissed from the table. The contract can grow as the group learns more. Hard and soft limits: a soft limit is a threshold to think twice about crossing because it is likely to cause real anxiety, fear or discomfort; a hard limit should never be crossed. Let people share limits privately (for example on index cards read out without attribution), compile them in one list shared with the group, treat the conversation with care, avoid any topic that makes someone feel unsafe, handle consented-to sensitive themes carefully and be ready to veer away, and revisit the list regularly. Common in-game limits include sex, exploitation, racial profiling, slavery, violence toward children and animals, gratuitous swearing and intra-party romance; common out-of-game limits include unwanted physical contact, dice-sharing, dice-throwing, shouting, vulgarity, rules lawyering, distracting phone use and disrespect. Game customization: ask which pillar (combat, exploration, roleplaying) each player likes most, how much humor they want, what level of technology, whether they enjoy puzzles and riddles, and whether they want to track XP or level up on the DM's word (see Know Your Players in the DMG). House rules: discuss optional or homemade rules here, present them as experiments, and drop or revise any that spoil the fun."
+ },
+ "tce-sidekicks": {
+  "title": "Sidekicks",
+  "book": "t",
+  "page": 143,
+  "tags": [
+   "sidekicks",
+   "npcs",
+   "companions",
+   "optional-rule"
+  ],
+  "text": "Rules that give a low-CR creature levels in one of three simple classes: Expert, Spellcaster or Warrior. Creating one: any creature with a stat block (Monster Manual or another D&D book) of challenge rating 1/2 or lower; it must be a friend of at least one adventurer. Count each sidekick as a character when estimating encounter difficulty. Its class is chosen once for its whole career; the DM or players make any choices within the class. Its starting level equals the group's average level, and it gains a level whenever the group's average level rises, wherever it was. Hit points: each level adds one Hit Die; roll it (die type from the stat block) and add the Constitution modifier, minimum 1 hit point per level. At 0 hit points, unless killed outright, it falls unconscious and makes death saving throws like a player character. Proficiency bonus comes from its class table; whenever it rises by 1, add 1 to the to-hit of every attack and to every DC in the stat block. When an Ability Score Improvement raises a modifier, update everything in the stat block that uses it. Each sidekick class (Expert, Spellcaster, Warrior) has its own entry; the per-level class tables (proficiency bonus, spell slots, cantrips and spells known) are not reproduced."
+ },
+ "tce-sidekick-expert": {
+  "title": "Expert",
+  "book": "t",
+  "page": 143,
+  "tags": [
+   "sidekicks",
+   "companions"
+  ],
+  "text": "Sidekick class; to take it, the creature must be able to speak at least one language listed in its stat block. Features by level: 1st, proficiency in one saving throw (Dexterity, Intelligence or Charisma) and Helpful (Help action as a bonus action); 2nd, Cunning Action (Dash, Disengage or Hide as a bonus action); 3rd, Expertise (double proficiency bonus for two chosen skill proficiencies); Ability Score Improvement at 4th, 8th, 10th, 12th, 16th and 19th level (+2 to one score or +1 to two, max 20); 6th, Coordinated Strike (when it helps an ally attack, the target can be up to 30 feet away, and the sidekick deals an extra 2d6 damage of the attack's type the next time it hits that target with an attack roll before the end of the current turn); 7th, Evasion; 11th, Inspiring Help (the helped creature adds 1d6 to the d20 roll, or on an attack can instead add it to the damage against one target if it hits; 2d6 at 20th level); 14th, Reliable Talent (a d20 of 9 or lower on an ability check that includes its whole proficiency bonus counts as 10); 18th, Sharp Mind (proficiency in an Intelligence, Wisdom or Charisma save).",
+  "also": [
+   "tce-sidekicks"
+  ]
+ },
+ "tce-sidekick-spellcaster": {
+  "title": "Spellcaster",
+  "book": "t",
+  "page": 145,
+  "tags": [
+   "sidekicks",
+   "companions"
+  ],
+  "text": "Sidekick class; to take it, the creature must be able to speak at least one language listed in its stat block. Features by level: 1st, proficiency in a Wisdom, Intelligence or Charisma save, and Spellcasting (replaces any existing Spellcasting trait). Choose a role: Mage (wizard list, Intelligence), Healer (cleric and druid lists, Wisdom) or Prodigy (bard and warlock lists, Charisma). It starts with two cantrips and one 1st-level spell (suggested: Mage mage hand, ray of frost, thunderwave; Healer cure wounds, guidance, sacred flame; Prodigy eldritch blast, healing word, light), learns more per the Spellcaster table only of levels it has slots for, and can swap one known spell when it gains a level. Spell save DC = 8 + proficiency bonus + spellcasting ability modifier; spell attack modifier = proficiency bonus + spellcasting ability modifier. Ability Score Improvement at 4th, 8th, 12th, 16th and 18th level; 6th, Potent Cantrips (adds its spellcasting modifier to cantrip damage); 14th, Empowered Spells (choose a school; add the spellcasting modifier to damage or healing of that school's spells cast with a slot); 20th, Focused Casting (damage can't break its concentration).",
+  "also": [
+   "tce-sidekicks"
+  ]
+ },
+ "tce-sidekick-warrior": {
+  "title": "Warrior",
+  "book": "t",
+  "page": 147,
+  "tags": [
+   "sidekicks",
+   "companions"
+  ],
+  "text": "Sidekick class. Features by level: 1st, proficiency in a Strength, Dexterity or Constitution save, and Martial Role: Attacker (+2 to all attack rolls) or Defender (reaction to impose disadvantage on an attack roll by a creature within 5 feet that is targeting someone else, if the sidekick can see the attacker); 2nd, Second Wind (bonus action to regain 1d10 + its Warrior level hit points, once per short or long rest; twice between rests from 20th level); 3rd, Improved Critical (critical hit on 19 or 20); Ability Score Improvement at 4th, 8th, 12th, 14th, 16th and 19th level; 6th, Extra Attack (two attacks with the Attack action, three from 15th level; it uses Extra Attack or Multiattack on a turn, not both); 7th, Battle Readiness (advantage on initiative); 10th, Improved Defense (+1 AC); 11th, Indomitable (reroll a failed save and use the new roll, once per long rest; twice from 18th level).",
+  "also": [
+   "tce-sidekicks"
+  ]
+ },
+ "tce-parleying-with-monsters": {
+  "title": "Parleying with Monsters",
+  "book": "t",
+  "page": 149,
+  "tags": [
+   "social-interaction",
+   "monsters",
+   "dm-advice"
+  ],
+  "text": "Not every monster meeting has to be a fight: an offering such as food can calm some hostile monsters, and intelligent creatures often prefer talk. Improvise or use the DMG social interaction rules, and consider giving advantage on checks to communicate with a creature when the characters offer something it wants. Monster research: characters can learn what a creature is likely to desire with an ability check using a skill suggested for its type on the Monster Research table; the DC is 10 + the creature's challenge rating. Monsters' Desires gives a d4 table of desired offerings per creature type."
+ },
+ "tce-environmental-hazards": {
+  "title": "Environmental Hazards",
+  "book": "t",
+  "page": 151,
+  "tags": [
+   "environment",
+   "hazards",
+   "dm-tools"
+  ],
+  "text": "Ways to add fantastical challenges to any locale, in three groups: supernatural regions (areas permeated by a preternatural force), magical phenomena (localized magical oddities, from whimsical to deadly) and natural hazards (additions to those in the Dungeon Master's Guide)."
+ },
+ "tce-supernatural-regions": {
+  "title": "Supernatural Regions",
+  "book": "t",
+  "page": 151,
+  "tags": [
+   "environment",
+   "hazards",
+   "supernatural-regions"
+  ],
+  "text": "Magic, strange interlopers or tragic events can change a land's innate character while its flora, fauna, structures and inhabitants may look untouched. A supernatural region can be as large or small as you like; within it, effects and brief encounters reinforce one theme, either as characters cross it or at one specific location. Each region has a description, a d100 effects table and triggers for a random effect; customize freely. Effects happen whenever you wish, at the times a region's description suggests, or on general triggers such as soon after the party first enters, when a creature loses more than half its hit points, casts a spell of 1st level or higher, activates a magic item, or makes an exceptionally loud noise. The regions are Blessed Radiance, Far Realm, Haunted, Infested, Mirror Zone, Psychic Resonance and Unraveling Magic."
+ },
+ "tce-blessed-radiance": {
+  "title": "Blessed Radiance",
+  "book": "t",
+  "page": 151,
+  "tags": [
+   "environment",
+   "supernatural-regions"
+  ],
+  "text": "A region touched by the grace of the Upper Planes. Roll on its effects table when, for example, a creature succeeds on a save forced by a fiend's or undead's ability, is targeted by a cleric or paladin spell of 3rd level or higher, scores a critical hit against a fiend or undead, or has an epiphany or inspiring triumph in a righteous cause."
+ },
+ "tce-far-realm": {
+  "title": "Far Realm",
+  "book": "t",
+  "page": 153,
+  "tags": [
+   "environment",
+   "supernatural-regions",
+   "far-realm"
+  ],
+  "text": "A region warped by the Far Realm, the alien reality beyond the Outer Planes where entities become abominations or elder evils. Roll on its effects table when, for example, a warlock with the Great Old One patron rolls a 1 or 20 on a d20 for an ability check, attack roll or saving throw, when the characters take a short or long rest in the region, or when a creature spends more than an hour reading an eldritch tome."
+ },
+ "tce-haunted": {
+  "title": "Haunted",
+  "book": "t",
+  "page": 155,
+  "tags": [
+   "environment",
+   "supernatural-regions",
+   "undead"
+  ],
+  "text": "Places burdened by dark deeds, mass killings or deaths in great fear, sorrow or hatred. Like ghosts, they carry echoes of the past and harass visitors. Use the Haunted Effects table for its manifestations."
+ },
+ "tce-infested": {
+  "title": "Infested",
+  "book": "t",
+  "page": 157,
+  "tags": [
+   "environment",
+   "supernatural-regions",
+   "swarms"
+  ],
+  "text": "A region overrun by insects through population booms, magical manipulation, supernatural growth, interbreeding with otherworldly species or stranger causes; swarms become the dominant species, consuming plants and animals. Use the Infested Effects table for its manifestations."
+ },
+ "tce-mirror-zone": {
+  "title": "Mirror Zone",
+  "book": "t",
+  "page": 159,
+  "tags": [
+   "environment",
+   "supernatural-regions",
+   "planes"
+  ],
+  "text": "A place of reflections where planar and magical energies converge, so creatures, objects and energy are reflected, refracted, duplicated or moved elsewhere; it may come from a theorized Plane of Mirrors or from transition, protection or divination magic gone wrong. Roll on its effects table when, for example, a creature shatters a mirror, uses teleportation magic or an illusion appears."
+ },
+ "tce-psychic-resonance": {
+  "title": "Psychic Resonance",
+  "book": "t",
+  "page": 161,
+  "tags": [
+   "environment",
+   "supernatural-regions",
+   "psionics"
+  ],
+  "text": "Strong emotions combined with magic, or the presence of psionic creatures, make magic impose strange effects here. Roll on its effects table when, for example, a creature endures a powerful emotional experience, takes psychic damage greater than its Constitution score, or becomes charmed."
+ },
+ "tce-unraveling-magic": {
+  "title": "Unraveling Magic",
+  "book": "t",
+  "page": 162,
+  "tags": [
+   "environment",
+   "supernatural-regions",
+   "wild-magic"
+  ],
+  "text": "The source of magic is damaged or corrupted here, so spells behave unpredictably. Such regions arise from rituals gone awry (or dangerous ones that succeeded), after cataclysmic magical battles, or where an artifact was destroyed. Roll on its effects table when triggers such as the expenditure of an item's charges occur."
+ },
+ "tce-magical-phenomena": {
+  "title": "Magical Phenomena",
+  "book": "t",
+  "page": 164,
+  "tags": [
+   "environment",
+   "hazards",
+   "magical-phenomena"
+  ],
+  "text": "Magic can make even serene natural places unpredictable, through calamities, otherworldly influences or nexuses of strange forces; the results range from whimsical to deadly. The phenomena are Eldritch Storms, Emotional Echoes, Enchanted Springs, Magic Mushrooms, Mimic Colonies, Primal Fruit and Unearthly Roads."
+ },
+ "tce-eldritch-storms": {
+  "title": "Eldritch Storms",
+  "book": "t",
+  "page": 164,
+  "tags": [
+   "environment",
+   "weather",
+   "magical-phenomena"
+  ],
+  "text": "Storms formed when magical currents are trapped in wind and cloud. Flaywind: a supernatural sandstorm (from planes such as Pandemonium or Minethys) carrying rocks and debris; the area is heavily obscured, an exposed creature takes 1d4 slashing damage at the start of each of its turns, and only substantial cover or shelter protects; it leaves 4d6 feet of sand or debris; a DC 15 Intelligence (Arcana) or (Nature) or Wisdom (Survival) check recognizes it 1 minute before it strikes; it typically lasts 1d4 × 10 hours. Flame Storm: burning rain deals 2d6 fire damage at the start of each turn to a creature caught in it, ignites flammable objects not worn or carried, and imposes disadvantage on Wisdom (Perception) checks and ranged attack rolls; it usually lasts 2d4 minutes, though its clouds may persist for days and spawn more. Necrotic Tempest: any exposed creature that isn't a construct or undead makes a DC 13 Constitution save at the end of each minute or takes 3d6 necrotic damage; a creature that dies in it rises as a skeleton or zombie (DM's choice) 1d10 minutes later; it lasts 1d4 hours and leaves crops withered and wells undrinkable for 1d4 days. Thrym's Howl: a blizzard projecting extreme cold (see DMG); the area is heavily obscured, ranged attack rolls and Wisdom (Perception) checks inside have disadvantage, an exposed creature takes 2d6 cold damage at the start of its turn and can't regain hit points until it spends at least 1 hour somewhere warm, a creature that dies in it freezes solid, and creatures immune to cold damage are unaffected and see normally; it typically lasts 2d10 hours."
+ },
+ "tce-emotional-echoes": {
+  "title": "Emotional Echoes",
+  "book": "t",
+  "page": 165,
+  "tags": [
+   "environment",
+   "magical-phenomena",
+   "charm"
+  ],
+  "text": "A place (a room up to a forest) soaked in one strong emotion of those who lived or suffered there. Once per day, if a creature in the area shows even a hint of that emotion, it is targeted by a suggestion spell (DC 16) urging it to linger and act out the emotion; the effect lasts 24 hours. Common echoes: Boldness (battlefields, echoing canyons: shouting hidden truths, reenacting victories), Doubt (cliffs, deserts: hesitating, mistrusting one's ability to climb or escape), Fear (caves, ruins: dread, voicing deepest fears), Hatred (volcanic regions: screaming and destroying things), Inspiration (memorials, natural wonders: making and obsessing over art), Joy (glens, flowering fields: dancing, relaxing, singing), Love (beaches, orchards: confessing love, listing favorite things) and Sorrow (ruins and swamps, especially near quicksand: sobbing and confessing regrets)."
+ },
+ "tce-enchanted-springs": {
+  "title": "Enchanted Springs",
+  "book": "t",
+  "page": 166,
+  "tags": [
+   "environment",
+   "magical-phenomena"
+  ],
+  "text": "Pools of magical water, blessed by wild gods or fey or tainted by an evil entity's ichor, often guarded by protectors who drive off strangers or demand a price. Depending on the spring, a creature might need to drink the water, touch it or bathe in it for a minute to trigger its effect (roll on the Enchanted Spring Effects table). Bottled water loses its magic unless the bottle is a specially prepared vial blessed by whatever enchanted the spring."
+ },
+ "tce-magic-mushrooms": {
+  "title": "Magic Mushrooms",
+  "book": "t",
+  "page": 167,
+  "tags": [
+   "environment",
+   "magical-phenomena",
+   "consumables"
+  ],
+  "text": "Fungi from mystically charged places such as the Underdark and the Feywild can have magical properties. Creatures proficient in Medicine, Nature or Survival may know about fungi, but only an expert can identify an unknown variety and its properties. Roll on the Magic Mushroom Effects table for the effect of eating one."
+ },
+ "tce-mimic-colonies": {
+  "title": "Mimic Colonies",
+  "book": "t",
+  "page": 168,
+  "tags": [
+   "environment",
+   "magical-phenomena",
+   "monsters"
+  ],
+  "text": "In extremely rare cases mimics band together into colonies that cooperate to form buildings, bridges, crystal formations, cliff faces, statues or even whole villages. Mimic communication: within 10 miles of the colony, any member can communicate telepathically with creatures within 120 feet and speaks Common and Undercommon fluently (or two other languages of the DM's choice); offspring have these abilities innately, even away from the colony (see the juvenile mimic stat block in the book, not reproduced here). Confronting a colony: its main goal is survival, so against a force it can't beat it bargains, offering information about nearby creatures or places, hidden treasure taken from earlier prey, or even one of its young."
+ },
+ "tce-primal-fruit": {
+  "title": "Primal Fruit",
+  "book": "t",
+  "page": 169,
+  "tags": [
+   "environment",
+   "magical-phenomena",
+   "consumables"
+  ],
+  "text": "Fruit charged with primal magic grows in wild places, eccentric wizards' gardens and blessed groves, and shows it (vibrant or shifting colors, sparkle or glow, a soft hum, an odd feel). A plant so suffused might produce 1d6 pieces a week; each stays potent for 1 week, then loses its magic but stays edible. Eating a piece takes an action; juiced or cooked, it keeps its magic. Choose or roll the effect on the Primal Fruit Effects table. Identify or similar magic reveals a fruit's beneficial effect beforehand, but not a curse or side effect."
+ },
+ "tce-unearthly-roads": {
+  "title": "Unearthly Roads",
+  "book": "t",
+  "page": 170,
+  "tags": [
+   "environment",
+   "magical-phenomena",
+   "travel",
+   "planes"
+  ],
+  "text": "The greatest currents of the world's magical networks form persistent paths that act like long planar-portal tunnels between an entrance gate and an exit gate, on one world or across planes. A creature traveling on one covers 21 miles in the time it would normally take to travel 1 mile. From the road, the outside world shows only as blurred or distorted scenery and prominent landmarks; creatures and specific details beyond it aren't visible. Some serve as trade routes or secret links; some shift at notable times (anniversaries, moon phases); some need an item, ritual or action to open their gates (see the Unearthly Road Keys table)."
+ },
+ "tce-natural-hazards": {
+  "title": "Natural Hazards",
+  "book": "t",
+  "page": 170,
+  "tags": [
+   "environment",
+   "hazards"
+  ],
+  "text": "Natural dangers that expand on those in the Dungeon Master's Guide: avalanches, falling into water, falling onto a creature, and spells that can stand in for natural hazards."
+ },
+ "tce-avalanches": {
+  "title": "Avalanches",
+  "book": "t",
+  "page": 170,
+  "tags": [
+   "environment",
+   "hazards",
+   "terrain"
+  ],
+  "text": "A typical avalanche or rockslide is 300 feet wide, 150 feet long and 30 feet thick. Creatures near its edge can avoid or escape it, but outrunning one is almost impossible. When it occurs, nearby creatures roll initiative; twice each round, on initiative counts 10 and 0, it travels 300 feet until it can go no farther. A creature in its space moves with it, falls prone and makes a DC 15 Strength saving throw, taking 1d10 bludgeoning damage on a failure or half on a success. When it stops, the debris buries creatures: a buried creature is blinded and restrained, has total cover and gains 1 level of exhaustion for every 5 minutes buried. As an action it can try to dig free with a DC 15 Strength (Athletics) check, ending the blinded and restrained conditions on a success; after three failures it can't try again. A creature that isn't restrained or incapacitated can spend 1 minute freeing a buried creature."
+ },
+ "tce-falling-into-water": {
+  "title": "Falling into Water",
+  "book": "t",
+  "page": 171,
+  "tags": [
+   "environment",
+   "falling",
+   "hazards"
+  ],
+  "text": "A creature that falls into water or another liquid can use its reaction to make a DC 15 Strength (Athletics) or Dexterity (Acrobatics) check to hit the surface head or feet first; on a success, damage from the fall is halved."
+ },
+ "tce-falling-onto-a-creature": {
+  "title": "Falling onto a Creature",
+  "book": "t",
+  "page": 171,
+  "tags": [
+   "environment",
+   "falling",
+   "hazards"
+  ],
+  "text": "If a creature falls into another creature's space and neither is Tiny, the second creature must succeed on a DC 15 Dexterity saving throw or be hit by the falling creature, and the fall's damage is split evenly between them. The struck creature is also knocked prone unless it is two or more sizes larger than the falling creature."
+ },
+ "tce-spell-equivalents-of-natural-hazards": {
+  "title": "Spell Equivalents of Natural Hazards",
+  "book": "t",
+  "page": 171,
+  "tags": [
+   "environment",
+   "hazards",
+   "spells"
+  ],
+  "text": "Many spells imitate nature's wrath, so a spell's effect can stand in for a natural hazard; the Spells as Natural Hazards table pairs common dangers with spells that approximate them."
+ },
+ "tce-group-patrons": {
+  "title": "How Patrons Work",
+  "book": "t",
+  "page": 84,
+  "tags": [
+   "patrons",
+   "campaign",
+   "factions"
+  ],
+  "text": "A group patron is an organization or figure the whole party serves, giving the group a shared purpose. Each patron description covers the kinds of organization it represents, perks of membership and the quests it encourages; with the DM, customize one to fit a specific faction (a guild patron could be the Harpers or Zhentarim, or Eberron's Clifftop Adventurers' Guild). Group assistance: each party member can grant advantage on another member's ability check, attack roll or saving throw; the two must be able to see or hear each other and neither can be incapacitated; a member who grants this can't do so again until they finish a long rest. Perks range from wages and staff facilities to audiences with the powerful or exemptions from laws; the DM can offer more than those listed. Assignments are missions offered as springboards for adventure; the party can refuse them, and a hands-off patron may simply reward what the party brings back. Example patrons: Academy, Ancient Being, Aristocrat, Criminal Syndicate, Guild, Military Force, Religious Order and Sovereign."
+ },
+ "tce-patron-academy": {
+  "title": "Academy",
+  "book": "t",
+  "page": 85,
+  "tags": [
+   "patrons",
+   "factions"
+  ],
+  "text": "Operatives for an institution of learning who chase the world's mysteries. Perks: Compensation (on average 1 gp per day per member, enough for a modest lifestyle, or instead a bounty of at least 250 gp for each artifact or relevant discovery donated to the academy). Documentation (identification carrying clout in scholarly and artistic circles, plus letters of introduction and traveling papers that may grant special status such as access to forbidden regions or neutral standing in war zones, though some may see you as looters). Research (call in a favor to delegate the research-lore downtime activity to a colleague, librarian or assistant; you pay the expenses and the DM decides the outcome). Resources (libraries, museums, archives and training facilities, favors for non-public relics, magic items, spellbooks or gear, and faculty experts). Training (training downtime costs half the normal cost if the academy teaches the subject; languages, instruments and other tools at the DM's discretion). Tables give academy types, contacts and quests."
+ },
+ "tce-patron-ancient-being": {
+  "title": "Ancient Being",
+  "book": "t",
+  "page": 87,
+  "tags": [
+   "patrons",
+   "factions"
+  ],
+  "text": "An unfathomably powerful entity, such as an elder dragon, lich, bound fiend, guardian celestial, deathless person or primal manifestation, served through shadowy agents. Perks: Equipment (buy common magic items from your contact; the DM sets the stock or calls for a group Intelligence (Investigation) check, DC 10 in a city, 15 in a town, 20 in a village; on a failure 1d8 days must pass before searching for the same item in that community again; price set by the DM or 2d4 × 10 gp, halved for a consumable such as a potion or scroll). Research (if you can contact the patron or its agents, your group has advantage on checks to research lore related to the patron's interests and influence). Sanctuary (secure safe houses across a wide region where the group lives a modest lifestyle at no cost, in return for defending them or keeping them secret). Strange Gifts (at 5th level and again at 13th, the group gains one supernatural gift from the DMG treasure chapter; the DM decides which are available). Tables give being types, contacts, operatives and quests."
+ },
+ "tce-patron-aristocrat": {
+  "title": "Aristocrat",
+  "book": "t",
+  "page": 90,
+  "tags": [
+   "patrons",
+   "factions",
+   "nobility"
+  ],
+  "text": "A noble or wealthy power broker (local lord, merchant mastermind, nomadic princeling, double dealer, ambitious entrepreneur or future ruler). Perks: Expenses (extraordinary work expenses are reimbursed; you must account for and explain them, but routine travel, ordinary equipment and basic services go unquestioned). Immunity (while in the aristocrat's good graces you are nearly immune to prosecution in their sphere of influence and have wide leeway in carrying out orders; serious crimes, especially unneeded ones, lose that favor). Luxury (as a reward, a stay at the patron's home or similar luxury, usually no more than two weeks per year, living an aristocratic lifestyle at no cost; you must defend the place if needed, and bad guests aren't invited back). Tables give aristocrat types, contacts, retainers and quests."
+ },
+ "tce-patron-criminal-syndicate": {
+  "title": "Criminal Syndicate",
+  "book": "t",
+  "page": 92,
+  "tags": [
+   "patrons",
+   "factions",
+   "crime"
+  ],
+  "text": "An organized criminal network (thieves' guild, assassins, magical arms dealers, pirates, body snatchers, thought thieves). Perks: Assignments (no wage; the syndicate passes on 85 percent of a client's fee for a job, or you keep 85 percent of what you steal when the aim is the syndicate's enrichment; other syndicates may take more or less than 15 percent, at the DM's discretion). Contraband (you can always find somewhere to buy poisons, narcotics and similar goods, with no discount). Fences (they sell stolen or expensive goods, including art and magic items, taking over the search for a buyer for a magic item with no risk of a double-cross or mishap, for a 20 percent finder's fee). Safe Houses (hideouts across a wide region where you live a poor lifestyle at no cost; revealing one loses favor and may get you banned). Syndicate-Owned Businesses (money-laundering fronts give you a 5 percent discount; the DM decides what they offer). Tables give syndicate types, contacts, members and quests."
+ },
+ "tce-patron-guild": {
+  "title": "Guild",
+  "book": "t",
+  "page": 94,
+  "tags": [
+   "patrons",
+   "factions",
+   "crafting"
+  ],
+  "text": "A professional association (crafters, merchants, miracle makers, moneychangers, philosophers, identity traders). Perks require annual dues of 15 gp (replacing the 5 gp per month paid by characters with the Guild Artisan background). Accommodations (guildhall rooms like a comfortable inn's at a modest price, 5 sp per day). Equipment (use the guild's specialized tools, labs, libraries and workshops in the guildhall; artisan's tool checks made with that equipment add double your proficiency bonus). Resources (locate exotic crafting materials, spell components, magic items or buyers through the guild's contacts; prices for legal commodities tip in your favor by 10 percent). Training (training downtime takes half as long in a subject the guild specializes in, if the DM rules tutors are available). Tables give guild types, contacts, representatives and quests."
+ },
+ "tce-patron-military-force": {
+  "title": "Military Force",
+  "book": "t",
+  "page": 97,
+  "tags": [
+   "patrons",
+   "factions",
+   "military"
+  ],
+  "text": "An army or similar force (standing army, mercenary company, expeditionary force, horde, planar conscripts, sky warriors). Perks: Armory (nonmagical weapons and armor at a 20 percent discount at an associated facility; magic items at the DM's discretion with no discount). Chain of Command (you answer to your officers rather than local law enforcement if you cause trouble in your own nation). Official Access (with your commander's permission, entry to places off limits to civilians such as training grounds, regional headquarters or intelligence repositories, and possibly authority to act in the commander's name or access to higher-ranking experts). Orders (missions with clear goals from a commanding officer who expects absolute obedience, rarely open-ended). Salary (varies, but at minimum a modest lifestyle: a small salary, as little as 1 sp per day, plus food and housing on base, or 1 gp per day paying for your own room and board; officers maintain a comfortable lifestyle). Tables give force types, commanding officers, envoys and quests."
+ },
+ "tce-patron-religious-order": {
+  "title": "Religious Order",
+  "book": "t",
+  "page": 99,
+  "tags": [
+   "patrons",
+   "factions",
+   "religion"
+  ],
+  "text": "A faith's organized body (undead hunters, devout scholars, relic collectors, charitable missionaries, militant inquisitors, doomsaying evangelists). Perks: Divine Service (in times of need, an NPC cleric or druid of your faith of sufficient level casts any spell of up to 5th level for the group without charge, supplying costly material components, as long as you show need and are in good standing). Equipment (each member has a holy symbol or druidic focus even if not a spellcaster, and a book of the faith's prayers, rites and scriptures). Proficiencies (each member gains proficiency in Religion if they lack it). Tables give order types, contacts, members and quests."
+ },
+ "tce-patron-sovereign": {
+  "title": "Sovereign",
+  "book": "t",
+  "page": 101,
+  "tags": [
+   "patrons",
+   "factions",
+   "nobility"
+  ],
+  "text": "A ruler or ruling power (village elder, young noble, shipwrecked governor, returned ruler, hidden power, true regent). Perks: Elite Access (with the patron's permission, access to halls of power such as capitals, military headquarters, noble estates and state secrets, and to perks of the sovereign's position such as diplomatic receptions or the royal guards). Expenses (extraordinary work expenses reimbursed, as for an aristocrat). Immunity (near immunity to prosecution within the sovereign's sphere while in good graces, lost through serious or needless crimes). Salary (1 gp per day, enough for a modest lifestyle, raised or lowered at the DM's discretion by the sovereign's nature, the work and the length of service). Tables give sovereign types, contacts and quests."
+ },
+ "tce-being-your-own-patron": {
+  "title": "Being Your Own Patron",
+  "book": "t",
+  "page": 104,
+  "tags": [
+   "patrons",
+   "downtime",
+   "business"
+  ],
+  "text": "The party can found and run its own organization (crime syndicate, mercenary company, scholars' collective and so on): more autonomy, but less support and less reliable work, and former perks become costs to cover (a mercenary company stocks its own armory). Use the DMG's Running a Business downtime activity for the organization; several characters can take part at once. When rolling for the business's performance, add the total days spent by all participating characters to the roll (still observing the maximum of 30). If the business makes a profit, multiply it by 4 + the number of characters who took part. An NPC contact (secretary, majordomo or apprentice) can handle the paperwork while the party is away and pass on leads."
+ },
+ "tce-personalizing-spells": {
+  "title": "Personalizing Spells",
+  "book": "t",
+  "page": 117,
+  "tags": [
+   "spellcasting",
+   "roleplaying",
+   "optional-rule"
+  ],
+  "text": "Any spellcaster can customize the cosmetic look of their spells (a favorite color, a celestial mentor's style, a season) to express individuality. Such changes can't alter a spell's effects and can't make one spell look like another (a magic missile can't look like a fireball). A broad, versatile theme works best and can reinforce other character choices, such as a bard's art form or a cleric's deity: a storm-loving wizard's fireball might burst as burning clouds or red lightning without changing its damage type, a moon cleric's cure wounds might glow with moonlight, and a druid's entangle might sprout cherry-blossom branches. The Magic Themes table offers d10 suggestions."
+ },
+ "tce-puzzles": {
+  "title": "Puzzles",
+  "book": "t",
+  "page": 172,
+  "tags": [
+   "puzzles",
+   "dm-tools"
+  ],
+  "text": "Ready-made puzzles for group participation that any character can contribute to; use as written or customize. Reasons to use one: discovery through teamwork, using skills in unusual ways, a whimsical, mysterious or otherworldly mood, explaining why something nearby was never found, or revealing a secret that magic can't. Puzzles can take a long time, so use them sparingly; they needn't be solved at once. Each puzzle has boxed read-aloud text and sections for Difficulty (easy, medium or hard; harder ones more likely need hints), Puzzle Features, Solution, Hint Checks and Customizing the Puzzle. Hints: each hint has a skill and a DC. If a party member is proficient in a hint's skill, share that hint with them when help is requested; when a skill is listed more than once, give the lowest-DC hints first. If no one is proficient in any listed skill, characters can make checks with the listed skills and DCs, learning the hint on a success. Be generous with hints, which let skilled characters shine, and offer extra hints for relevant backgrounds or campaign experience. Running puzzles: add and clarify details as in any encounter without giving away the solution, and don't worry whether a player or a character solves it. Puzzles in this section: Creature Paintings, Reckless Steps, Skeleton Keys (easy); All That Glitters, Eye of the Beholder, Four by Four, Illusive Island, Material Components, Members Only (medium); Exact Change, Four Elements, Haunted Hallway, What's on the Menu (hard). Individual puzzle solutions and hint checks are not reproduced in this data."
+ },
+ "tce-puzzle-creature-paintings": {
+  "title": "Creature Paintings",
+  "book": "t",
+  "page": 173,
+  "tags": [
+   "puzzles"
+  ],
+  "text": "Difficulty: easy. A short counting puzzle for anywhere characters can study several paintings (a museum, a manor or a sketchbook found in a drawer); the count leads to a name. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-reckless-steps": {
+  "title": "Reckless Steps",
+  "book": "t",
+  "page": 174,
+  "tags": [
+   "puzzles"
+  ],
+  "text": "Difficulty: easy. A word search laid out on floor tiles blocks the way; to cross safely, the characters must work out which words to look for and then find them in the tiles. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-skeleton-keys": {
+  "title": "Skeleton Keys",
+  "book": "t",
+  "page": 176,
+  "tags": [
+   "puzzles"
+  ],
+  "text": "Difficulty: easy. A quick encounter around a sinister metal box with an iron lock on each of its four sides, useful for handing out treasure or information. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-all-that-glitters": {
+  "title": "All That Glitters",
+  "book": "t",
+  "page": 177,
+  "tags": [
+   "puzzles"
+  ],
+  "text": "Difficulty: medium. A room strewn with dozens of gems around a marble statue, usable in any dungeon, estate or multi-room building as both a trap and a source of reward. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-eye-of-the-beholder": {
+  "title": "Eye of the Beholder",
+  "book": "t",
+  "page": 178,
+  "tags": [
+   "puzzles"
+  ],
+  "text": "Difficulty: medium. A map puzzle guiding the party through a dungeon where a roaming beholder doesn't want to be disturbed; clues tied to the word \"eye\" show how to pass safely. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-four-by-four": {
+  "title": "Four by Four",
+  "book": "t",
+  "page": 180,
+  "tags": [
+   "puzzles"
+  ],
+  "text": "Difficulty: medium. Set in a dungeon, mausoleum or abandoned shrine: nine dwarf skulls lie by a four-foot-square set of floor tiles near an altar carved with a clue. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-illusive-island": {
+  "title": "Illusive Island",
+  "book": "t",
+  "page": 181,
+  "tags": [
+   "puzzles"
+  ],
+  "text": "Difficulty: medium. Three numbered dials seal a box, door or other object with no lock to pick; the goal is to find the combination (the dials' starting positions don't matter). Solution and hint checks are in the book."
+ },
+ "tce-puzzle-material-components": {
+  "title": "Material Components",
+  "book": "t",
+  "page": 182,
+  "tags": [
+   "puzzles"
+  ],
+  "text": "Difficulty: medium. Found in a wizard's workshop, study or spellbook; the solution is a password that reveals new or rare spells (or serves any other fitting purpose). Solution and hint checks are in the book."
+ },
+ "tce-puzzle-members-only": {
+  "title": "Members Only",
+  "book": "t",
+  "page": 183,
+  "tags": [
+   "puzzles"
+  ],
+  "text": "Difficulty: medium. A secret club, cult or thieves' guild guards a door with a password that its paranoid members change constantly. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-exact-change": {
+  "title": "Exact Change",
+  "book": "t",
+  "page": 184,
+  "tags": [
+   "puzzles"
+  ],
+  "text": "Difficulty: hard. An elaborate coin-operated lock: a handleless door with a slot and an engraving asking for exact change. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-four-elements": {
+  "title": "Four Elements",
+  "book": "t",
+  "page": 185,
+  "tags": [
+   "puzzles"
+  ],
+  "text": "Difficulty: hard. For any place guarded by earth, air, fire and water elementals; a wrong solution makes one or more guardian statues turn into elementals and attack. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-haunted-hallway": {
+  "title": "Haunted Hallway",
+  "book": "t",
+  "page": 187,
+  "tags": [
+   "puzzles",
+   "undead"
+  ],
+  "text": "Difficulty: hard. A hall of six numbered alcoves haunted by a spirit that can't leave something behind; solving the puzzle also lets the lost soul find peace. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-whats-on-the-menu": {
+  "title": "What's on the Menu",
+  "book": "t",
+  "page": 188,
+  "tags": [
+   "puzzles",
+   "intrigue"
+  ],
+  "text": "Difficulty: hard. A popular tavern (for example the Cloak & Dagger) fronts a secret organization the characters want to join or infiltrate; the puzzle is how they get a foot in the door. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-handouts": {
+  "title": "Puzzle Handouts",
+  "book": "t",
+  "page": 190,
+  "tags": [
+   "puzzles",
+   "dm-tools",
+   "handouts"
+  ],
+  "text": "Six player handouts for the puzzles earlier in the chapter, printed on pages the book allows to be photocopied for personal use. Each shows the players what their characters see; the solutions stay with the puzzle entries.",
+  "tables": [
+   {
+    "name": "Puzzle Handouts",
+    "columns": [
+     "Handout",
+     "Puzzle",
+     "What it shows",
+     "Page"
+    ],
+    "rows": [
+     [
+      "1",
+      "Reckless Steps",
+      "A grid of lettered floor tiles, 12 columns by 14 rows, for the word search",
+      "190"
+     ],
+     [
+      "2",
+      "Skeleton Keys",
+      "Four skull-headed keys with differently notched bits",
+      "191"
+     ],
+     [
+      "3",
+      "Four by Four",
+      "A four-by-four block of floor tiles marked with Roman numerals",
+      "191"
+     ],
+     [
+      "4",
+      "Illusive Island",
+      "An island map with a ship, compass rose and landmark symbols",
+      "192"
+     ],
+     [
+      "5",
+      "Material Components",
+      "A sheet linking spell names to material components, with scattered letters between the two lists",
+      "193"
+     ],
+     [
+      "6",
+      "Four Elements",
+      "A row of elemental triangle tiles with gaps to fill, plus four loose tiles",
+      "193"
+     ]
+    ]
+   }
+  ]
+ },
+ "xgte-magic-item-tables": {
+  "title": "Magic Item Tables",
+  "book": "x",
+  "page": 141,
+  "tags": [
+   "magic-items",
+   "treasure",
+   "minor-items",
+   "major-items",
+   "table"
+  ],
+  "text": "XGtE sorts the DMG magic items and its own common items into minor items and major items, each split by rarity; every row gives the item's type and whether it needs attunement (with any class or creature restriction). Artifacts are left out. Use these lists with the Magic Items Awarded by Tier and by Rarity tables (Awarding Magic Items) to pick items by hand instead of rolling. Recharging without a dawn: on a plane with no dawn the DM picks a time every 24 hours when dawn-recharging items regain their uses, and on any world the DM may pick another time such as noon, sunset or midnight."
+ },
+ "xgte-creating-additional-common-items": {
+  "title": "Creating Additional Common Items",
+  "book": "x",
+  "page": 141,
+  "tags": [
+   "magic-items",
+   "common-items",
+   "design"
+  ],
+  "text": "Sidebar: the DMG's chapter 7 Special Features tables can inspire new common items. For example, the minor property table could give an item that lets its user speak and understand Goblin (Language), one that glows near fiends (Sentinel), or one that carries the user's voice over a long distance (War Leader)."
+ },
+ "xgte-character-names": {
+  "title": "Character Names",
+  "book": "x",
+  "page": 176,
+  "tags": [
+   "character-creation",
+   "names",
+   "random-tables"
+  ],
+  "text": "Name tables for when a name is needed on the spot, whether for a player character, an NPC, a monster or a place: pick one or roll d100. Nonhuman tables cover the Player's Handbook races (given names by sex or age, plus clan or family names, and tiefling virtue names); human tables cover real-world ethnic or language groups, mostly from antiquity and the Middle Ages, split into female and male. A character's name need not come from their own race's table: someone raised among another people may carry that people's name, and a DM may decide that a race in the campaign follows a human culture's naming."
  }
 }

@@ -1,0 +1,250 @@
+# Religious Order (tasha-s-cauldron-of-everything pp99-101) tables=[{'kind': 'patron', 'name': 'Religious Order'}]
+[p99 s11.2] MILITARY QUESTS
+[p99 s11.2] The wide-ranging work of a military unit calls for
+[p99 s11.2] both power and subtlety. Your missions could run
+[p99 s11.2] the risk of shattering a fragile peace recently es
+[p99 s11.2] tablished with a rival nation and plunging multiple
+[p99 s9.4] nations back into war. Or perhaps your group's
+[p99 s9.4] missions pit you against rival combatants during an
+[p99 s9.4] active engagement, as you influence the war effort.
+[p99 s9.4] Rival mercenary companies, armed resistance fight
+[p99 s9.4] ers, and monsters drawn to the presence of blood
+[p99 s9.4] shed also present familiar threats.
+[p99 s9.4] The Military Quests table provides possible mis
+[p99 s9.4] sions you're tasked to accomplish.
+[p99 s10.6] M I LITARY Qu ESTS
+[p99 s10.6] d6 Quest
+[p99 s10.6] Strike Force. You undertake a quick, strategic, and
+[p99 s8.1] devastating attack against an enemy force.
+[p99 s8.1] 2
+[p99 s8.1] Defensive Operations. You must preserve the safety
+[p99 s8.1] of an important location such as a civilian popula
+[p99 s8.1] tion center, a supply depot, or strategically critical
+[p99 s8.1] bridge or seaport.
+[p99 s8.1] 3
+[p99 s8.1] Special Forces. You are assigned to a covert opera
+[p99 s8.1] tion behind enemy lines. This is similar to the work
+[p99 s8.1] of a spy or an assassin but with a broader scope.
+[p99 s8.1] You engage in equipment sabotage or execute tar
+[p99 s8.1] geted strikes against high-value targets.
+[p99 s8.1] 4
+[p99 s8.1] Reconnaissance. You gather information on enemy
+[p99 s8.1] troop numbers, placements, movement, or supply
+[p99 s8.1] caches and routes.
+[p99 s7.2] 5
+[p99 s7.2] Seek and Destroy. You are responsible for hunting
+[p99 s8.1] down specific high-value and dangerous targets,
+[p99 s8.1] which include deserters, suspected enemy special
+[p99 s8.1] forces, or magical war machines run amok.
+[p99 s8.1] 6
+[p99 s8.1] Siege. You are assigned to initiate a siege on an en
+[p99 s8.1] emy stronghold or help break a siege in progress on
+[p99 s8.1] an allied fortress.
+[p99 s9.8] RELIGIOUS ORDER
+[p99 s9.6] S1.1re, 6erve thAt reli,io1.16 or&er, A111& 600111 yo1.1'll be
+[p99 s9.6] &oi111' A thot.16A111& loA&6 of yo1.1r hi'h prie6t'6 lA1.1111&ry,
+[p99 s9.6] bw.w6e-co111ve111ie111tly-ih &ivi111e will.
+[p99 s13.9] TASllA •
+[p99 s9.4] Your group acts in the service of a religious institu
+[p99 s9.4] tion. The patronage of a religious order isn't simply
+[p99 s9.4] a matter of each member of your party belonging to
+[p99 s9.4] the same faith, though. The faith's administration
+[p99 s9.4] with its own resources, goals, and leaders-directly
+[p99 s9.4] sponsors and guides your adventures.
+[p99 s8.9] 98
+[p99 s8.9] CHAPTER 2 I GROUP PATRONS
+[p99 s11.2] TYPES OF RELIGIOUS ORDERS
+[p99 s11.2] Not every religious order represents an alliance of
+[p99 s11.2] worshipers devoted to godly ideals. Perhaps your
+[p99 s11.2] group is a team of devotees pursuing a cause for
+[p99 s11.2] your faith, or maybe you're a bunch of cynics taking
+[p99 s11.2] advantage of a wealthy congregation. Your collec
+[p99 s11.2] tive faith could compel you to hunt evil monsters or
+[p99 s11.2] stave off otherworldly invasions, to protect the pow
+[p99 s11.2] erless from oppression, or to spread the teachings of
+[p99 s11.2] your religion in a hostile land. Or perhaps you serve
+[p99 s11.2] a corrupt hierarchy by making its enemies quietly
+[p99 s11.2] disappear-though even cynical mercenaries can
+[p99 s11.2] become true believers when confronted with the
+[p99 s11.2] miraculous.
+[p99 s9.4] Roll or pick from the Religious Order Types table
+[p99 s9.4] to determine the type of religious patron you serve.
+[p99 s10.6] RELIGIOUS ORDER TYPES
+[p99 s10.6] d6 Religious Order
+[p99 s10.6] Undead Hunters. This community of scholars and
+[p99 s8.1] monster hunters laboriously researches the unquiet
+[p99 s8.1] dead, tracking them to their lairs and permanently
+[p99 s8.1] laying them to rest.
+[p99 s8.1] 2
+[p99 s8.1] Devout Scholars. This federation prizes knowl
+[p99 s8.1] edge and texts pertaining to their god. They col
+[p99 s8.1] lect rare holy books and record the life stories of
+[p99 s8.1] miracle-working prophets.
+[p99 s8.1] 3
+[p99 s8.1] Relic Collectors. This order of archaeologist-monks
+[p99 s8.1] seeks to fill their museum-like temple with storied
+[p99 s8.1] holy relics.
+[p99 s8.1] 4
+[p99 s8.1] Charitable Missionaries. Adhering to the belief that
+[p99 s8.1] religion empowers civilization, this order travels far
+[p99 s8.1] to help the downtrodden, seeking to draw new be
+[p99 s8.1] lievers by their virtuous example.
+[p99 s7.2] 5
+[p99 s7.2] Militant Inquisitors. This dogmatically rigid hierar
+[p99 s8.1] chy seeks to stamp out all threats to their beliefs.
+[p99 s8.1] 6
+[p99 s8.1] Doomsaying Evangelists. This order believes the
+[p99 s8.1] world is about to end. They're convinced that if they
+[p99 s8.1] persuade everyone else of this fact they might stave
+[p99 s8.1] off the impending doom.
+[p99 s11.2] RELIGIOUS ORDER PERKS
+[p99 s11.2] With a religious order as your group's patron, you
+[p99 s9.4] gain the following perks.
+[p99 s8.4] . Divine Service. In times of need, your group can
+[p99 s8.4] appeal to the priests of your faith for magical aid.
+[p99 s8.4] An NPC cleric or druid of your faith who is of suf
+[p99 s8.4] ficiently high level casts any spell of up to 5th level
+[p99 s8.4] on your group's behalf, without charge. The caster
+[p99 s8.4] provides any costly material components needed for
+[p99 s8.4] the spell, as long as you demonstrate your need and
+[p99 s8.4] are in good standing with the faith.
+[p100 s8.4] Equipment. Each member of your party has a
+[p100 s8.4] holy symbol or druidic focus, even if it isn't needed
+[p100 s8.4] for spellcasting. Each of you also has a book con
+[p100 s8.4] taining prayers, rites, and scriptures of your faith.
+[p100 s8.4] Proficiencies. Each member of your party gains
+[p100 s8.4] proficiency in the Religion skill, if the character
+[p100 s8.4] doesn't already have it.
+[p100 s11.2] RELIGIOUS ORDER CONTACT
+[p100 s11.2] Your established order enjoys a robust following. It
+[p100 s11.2] might be a cloister of priestly scholars who use your
+[p100 s11.2] group as the adventuring arm of the organization,
+[p100 s11.2] or perhaps a legion of paladins who call on your
+[p100 s11.2] group's finesse where swords and shields fail. You
+[p100 s11.2] might receive orders directly from the immortal
+[p100 s11.2] entity you worship or through an earthly agent, such
+[p100 s11.2] as a high priest or an archdruid.
+[p100 s9.4] Roll or pick from the Religious Order Contact ta
+[p100 s9.4] ble to determine who relays messages to and from
+[p100 s9.4] your order's deity.
+[p100 s10.6] RELIGIOUS ORDER CONTACT
+[p100 s10.6] d6 Contact
+[p100 s10.6] Shadow Tongue. A mysterious speaker for your
+[p100 s10.6] order advises your next steps but fears being discov
+[p100 s10.6] ered by a powerful rival faith.
+[p100 s8.1] 2
+[p100 s8.1] Inspired Creator. A gifted artisan conveys the will of
+[p100 s8.1] the divine through prophetic song or artwork.
+[p100 s8.1] 3
+[p100 s8.1] Mysterious Text. The gradual translation of a secret
+[p100 s8.1] holy text points you toward the next step of a divine
+[p100 s8.1] destiny.
+[p100 s8.1] 4
+[p100 s8.1] Fierce Inquisitor. A severe hierarch directs you to
+[p100 s8.1] cleanse wickedness from a region, from the order,
+[p100 s8.1] or from within yourself.
+[p100 s7.2] 5
+[p100 s7.2] Beloved Healer. A famed healer guides you to where
+[p100 s7.2] you'll be needed most, even if their reasons are un
+[p100 s7.2] clear until you arrive.
+[p100 s8.1] 6
+[p100 s8.1] Divinity's Voice. Otherworldly messages direct you
+[p100 s8.1] to undertake divine quests.
+[p100 s7.2] C H A PTER 2 I GROU P PATRONS
+[p100 s7.2] 99
+[p101 s7.2] 100
+[p101 s11.2] RELIGIOUS ORDER MEMBER
+[p101 s11.2] Your primary duty to a religious order is to further
+[p101 s11.2] your god's reach. That obligation ranges from pros
+[p101 s9.4] elytizing or performing religious services to meting
+[p101 s9.4] out divine punishments or recovering lost relics. Be
+[p101 s9.4] yond that, the needs of your order vary widely. Your
+[p101 s9.4] patron relies on your group due to your particular
+[p101 s9.4] skills or, perhaps, because it's divine whim.
+[p101 s9.4] The Religious Order Member Roles table suggests
+[p101 s9.4] positions you might fill in an order and the back
+[p101 s9.4] grounds frequently associated with each role.
+[p101 s10.6] RELIGIOUS ORDER MEMBER ROLES
+[p101 s10.6] Role
+[p101 s10.6] Councilor
+[p101 s11.2] Defender
+[p101 s11.2] Ascetic
+[p101 s11.2] Inquisitor
+[p101 s11.2] Emissary
+[p101 s11.2] Chosen One
+[p101 s10.6] Backgrounds
+[p101 s10.6] Acolyte, Folk Hero, Hermit, Sage,
+[p101 s11.2] Urchin
+[p101 s11.2] Acolyte, Criminal, Folk Hero,
+[p101 s11.2] Outlander, Soldier
+[p101 s11.2] Acolyte, Entertainer, Hermit, Sage,
+[p101 s11.2] Soldier
+[p101 s11.2] Acolyte, Criminal, Noble, Sailor,
+[p101 s11.2] Soldier
+[p101 s11.2] Acolyte, Charlatan, Entertainer,
+[p101 s11.2] Noble, Sailor
+[p101 s11.2] Any
+[p101 s11.2] RELIGIOUS ORDER QUESTS
+[p101 s11.2] The services you provide your religious order vary
+[p101 s11.2] depending on the deity you serve and your party's
+[p101 s11.2] aptitudes. Regardless, religious orders are opposed
+[p101 s11.2] by antagonistic faiths, foes whose rivalry with your
+[p101 s11.2] order emulates the conflict between your respective
+[p101 s11.2] gods. Some religious orders also hunt and destroy
+[p101 s11.2] fiends, undead, or other beings they consider abom
+[p101 s11.2] inations, seeking to rid the word of their influence.
+[p101 s11.2] Others root out heretics, real or imagined, to
+[p101 s11.2] demonstrate the primacy of their deity.
+[p101 s9.4] The Religious Order Quests table presents a
+[p101 s9.4] few examples of how you can honor and serve
+[p101 s9.4] your deity.
+[p101 s7.2] CHAPTER 2 I GROUP PATRONS
+[p101 s10.6] RELIGIOUS ORDER QUESTS
+[p101 s10.6] d6 Quest
+[p101 s10.6] Safe Escape. A band of the faithful wandered into
+[p101 s10.6] territory hostile to your order. You must find them
+[p101 s10.6] and escort them to safety.
+[p101 s8.1] 2
+[p101 s8.1] Relic Recovery. You seek a lost symbol of the order
+[p101 s8.1] discovered in a dangerous place or in the hands of
+[p101 s8.1] an enemy.
+[p101 s8.1] 3
+[p101 s8.1] Cult Hunt. You hunt a cell of zealots dangerous to
+[p101 s8.1] your order or mortals at large.
+[p101 s8.1] 4
+[p101 s8.1] Desperate Pilgrimage. You protect members of the
+[p101 s8.1] order as they participate in a pilgrimage that takes
+[p101 s8.1] them through dangerous lands.
+[p101 s6.9] S
+[p101 s6.9] Expunge Heresy. You seek out the source of blas
+[p101 s6.9] phemy that's taken root within the order.
+[p101 s8.1] 6
+[p101 s8.1] Prevent Prophecy. A rival order stands on the cusp
+[p101 s8.1] of fulfilling a prophecy with deadly ramifications.
+[p101 s8.1] You strive to undermine their blasphemous agenda.
+[p101 s9.8] SOVEREIGN
+[p101 s8.9] I 1<1ever hAd M1Ach i1<1tere1t i1<1 r1Ali1<1,, pArtly becAIA\e
+[p101 s8.9] the title\ All \01A1<1d \o 1t1Atfy. 81At "witch 11Aee1<111 hAI A
+[p101 s8.9] lov.ely ri1<1' to it, do1<1't yolA thi1<1k?
+[p101 s13.9] TA HA ·
+[p101 s9.4] A leader without allies is not long a leader. You
+[p101 s9.4] serve a sovereign-a national figure or otherwise
+[p101 s9.4] and work to achieve their goals no matter the cost.
+[p101 s9.4] As agents of a sovereign, you serve as diplomats
+[p101 s9.4] or enforcers, spies or fixers, bringers of aid or exec
+[p101 s9.4] utors of justice. You work within the system to up
+[p101 s9.4] hold the status quo or step beyond the law to prevent
+[p101 s9.4] war and worse. Politics, espionage, and mystery are
+[p101 s9.4] facts of your world, as is hope and the fragile prom
+[p101 s9.4] ise of peace.
+[p101 s11.2] TYPES OF SOVEREIGNS
+[p101 s11.2] Broadly defined, a sovereign ranges from the head
+[p101 s11.2] of a government to the leader of a powerful, private
+[p101 s11.2] institution. Queens, chieftains, sultans, and rajahs
+[p101 s11.2] are ready choices for powerful individuals who pa
+[p101 s9.4] tronize a party of adventurers. Those on track to be
+[p101 s9.4] come such individuals-such as cunning senators,
+[p101 s9.4] royal heirs, or influential celebrities-also fill a sov
+[p101 s9.4] ereign's role. When choosing or creating a sovereign
+[p101 s9.4] to serve, consider whether that leader commands a
+[p101 s9.4] government organization or another faction. While

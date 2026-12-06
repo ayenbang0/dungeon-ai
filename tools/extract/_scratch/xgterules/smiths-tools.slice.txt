@@ -1,0 +1,21 @@
+# Smith's Tools slice lines 19-39
+[p85 s9.1] SMITH'S TOOLS
+[p85 s8.2] DC
+[p85 s8.6] 10
+[p85 s8.6] 15
+[p85 s8.6] 20
+[p85 s9.7] Smith's tools allow you to work metal, beating it to
+[p85 s9.7] alter its s hape, repair damage, or work raw ingots into
+[p85 s9.7] useful items.
+[p85 s9.7] Components. Smith's tools include hammers, tongs,
+[p85 s9.7] charcoal, rags, and a whetstone.
+[p85 s6.9] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p85 s9.8] Arcana and History. Your expertise lends you ad-
+[p85 s9.8] ditional insight when examining metal objects, s uch
+[p85 s9.8] as weapons.
+[p85 s9.6] Investigation. You can spot clues and make deduc-
+[p85 s9.6] tions that others might overlook when an investigation
+[p85 s9.6] involves armor, weapons, or other metalwork.
+[p85 s9.7] Repair. With access to your tools and an open flame
+[p85 s9.7] bot enough to make metal pliable, you can restore 10 hit
+[p85 s9.7] points to a damaged metal object for each hour of work.

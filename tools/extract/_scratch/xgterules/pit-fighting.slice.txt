@@ -1,0 +1,60 @@
+# Pit Fighting slice lines 21-80
+[p132 s9.7] PIT FIGHTING
+[p132 s9.7] Pit fighting includes boxing, wrestling, and other nonle-
+[p132 s8.8] thal forms of combat in an organized setting with prede-
+[p132 s8.8] ter mined matches. If you want to introduce competitive
+[p132 s8.8] fighting in a battle-to-the-death situation, the standard
+[p132 s8.8] combat rules apply to that sort of activity.
+[p132 s10.4] Resources. Engaging in this activity requires one
+[p132 s10.4] workweek of effort from a character.
+[p132 s10.6] Resolution. The character must make a series of
+[p132 s10.6] checks, with a DC determined at random based on the
+[p132 s10.6] quality of the opposition that the character runs into.
+[p132 s10.6] A big part of the challenge in pit fighting lies in the un-
+[p132 s10.6] known nature of a character's opponents.
+[p132 s9.0] The character makes three checks: Strength (Athlet-
+[p132 s9.0] ics), Dexterity (Acrobatics), and a special Constitution
+[p132 s9.0] check that has a bonus equal to a roll of the character's
+[p132 s9.0] largest Hit Die (this roll doesn't spend that die). ff de-
+[p132 s9.0] sired, the character can replace one of these skill checks
+[p132 s9.0] with an attack roll using one of the character's weapons.
+[p132 s9.0] The DC for each of the checks is 5 + 2d10; generate a
+[p132 s9.0] separate DC for each one. ConsuJt the Pit Fighting Re-
+[p132 s9.0] sults table to see how the character did.
+[p132 s8.4] PIT FIGHTING RESULT S
+[p132 s8.1] Result
+[p132 s8.1] 0 successes
+[p132 s8.1] 1 success
+[p132 s8.1] 2 successes
+[p132 s8.1] 3 successes
+[p132 s7.9] Value
+[p132 s8.1] Lose your bouts, earning nothing.
+[p132 s8.1] Win 50 gp.
+[p132 s8.1] Win 100 gp.
+[p132 s8.1] Win 200 gp.
+[p132 s10.2] Complications. Characters involved in pit fighting
+[p132 s10.2] must deal with their opponents, the people who bet on
+[p132 s10.2] matches, and the matches' promoters. Every workweek
+[p132 s10.2] spent pit fighting brings a 10 percent chance of a compli·
+[p132 s10.2] cation, examples of which are on the P it Fighting Com-
+[p132 s10.2] plications table.
+[p132 s7.6] P IT FIGHTI N G COM PLIC AT I O N S
+[p132 s8.1] d6
+[p132 s8.1] Complication
+[p132 s7.8] 1
+[p132 s8.5] 2
+[p132 s8.5] 3
+[p132 s7.7] 4
+[p132 s8.1] 5
+[p132 s8.0] 6
+[p132 s8.1] An opponent swears to take revenge on you.'~
+[p132 s8.1] A crime boss approaches you and offers to pay you
+[p132 s8.1] to intentionally lose a few matches.'~
+[p132 s8.1] You defeat a popular local champion, drawing the
+[p132 s8.1] crowd's ire.
+[p132 s8.1] You defeat a noble's servant, drawing the wrath of
+[p132 s8.1] the noble's house.*
+[p132 s8.1] You are accused of cheating. Whether the allega·
+[p132 s8.1] tion is true or not, your reputation is tarnished.*
+[p132 s8.1] You accidentally deliver a near-fatal wound to a foe.
+[p132 s7.3] '°'Might involve a rival

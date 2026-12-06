@@ -1,0 +1,29 @@
+# Cobbler's Tools slice lines 90-118
+[p81 s9.0] COBBLER'S TOOLS
+[p81 s9.0] Although the cobbler's trade might seem too humble for
+[p81 s9.0] an adventurer, a good pair of boots will see a character
+[p81 s9.0] across rugged wilderness and through deadly dungeons.
+[p81 s9.9] Components. Cobbler's tools consist of a hammer,
+[p81 s9.9] an awl, a knife, a shoe stand, a cutter, spare leather,
+[p81 s9.9] and thread.
+[p81 s10.2] Arcana, History. Your knowledge of shoes aids you in
+[p81 s10.2] identifying the magical properties of enchanted boots or
+[p81 s10.2] the history of such items.
+[p81 s10.0] Investigation. Footwear holds a surprising number
+[p81 s10.0] of secrets. You can learn where someone has recently
+[p81 s10.0] visited by examining the wear a nd the dirt that has ac-
+[p81 s10.0] cumulated on their shoes. Your experience in repairing
+[p81 s10.0] shoes makes it easier for you to identify where damage
+[p81 s9.6] might come from.
+[p81 s10.1] Maintain Shoes. As part of a long rest, you can repair
+[p81 s10.1] your companions' shoes. For the next 24 hours, up to six
+[p81 s10.1] creatures of your choice who wear shoes you worked on
+[p81 s10.1] can travel up to 10 hours a day without making saving
+[p81 s10.1] throws to avoid exhaustion.
+[p81 s10.0] Craft Hidden Compartment. With 8 hours of work,
+[p81 s10.0] you can add a hidden compartment to a pair of shoes.
+[p81 s10.0] The compartment can hold an object up to 3 inches long
+[p81 s10.0] a nd 1 inch wide and deep. You make an Intelligence
+[p81 s10.0] check using your tool proficiency to determine the In-
+[p81 s9.6] telligence (Investigation) check DC needed to find the
+[p81 s9.6] compartment.

@@ -200,7 +200,10 @@ def check_spells(name, book):
         return sorted(norm(s).replace(" ", "").replace("j", "/") for s in spells)
     assert {k: cmp(v) for k, v in got.items()} == {k: cmp(v) for k, v in want.items()}, \
         f"{name} spell parse mismatch: {got}"
-    return [{"level": lvl, "spells": want[lvl]} for lvl in sorted(want)]
+    # Warlock tables are printed by spell level (SCAG PDF p.140); store warlock class levels (2n-1) like
+    # every other subclass unit.
+    conv = (lambda lvl: 2 * lvl - 1) if name == "The Undying" else (lambda lvl: lvl)
+    return [{"level": conv(lvl), "spells": want[lvl]} for lvl in sorted(want)]
 
 
 def check_features(name, book, first, feats):

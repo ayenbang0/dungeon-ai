@@ -1,0 +1,13 @@
+# Dedicated Weapon slice lines 15-27
+[p49 s9.8] DEDICATED WEAPON
+[p49 s9.4] 2nd-level monk feature
+[p49 s9.4] You train yourself to use a variety of weapons as
+[p49 s9.4] monk weapons, not just simple melee weapons and
+[p49 s9.4] shortswords. Whenever you finish a short or long
+[p49 s9.4] rest, you can touch one weapon, focus your ki on it,
+[p49 s9.4] and then count that weapon as a monk weapon until
+[p49 s9.4] you use this feature again.
+[p49 s9.4] The chosen weapon must meet these criteria:
+[p49 s2.8] • The weapon must be a simple or martial weapon.
+[p49 s2.8] • You must be proficient with it.
+[p49 s2.8] • It must lack the heavy and special properties.

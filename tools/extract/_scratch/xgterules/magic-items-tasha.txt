@@ -1,0 +1,281 @@
+# Magic Items (tasha-s-cauldron-of-everything pp118-119) tables=[{'kind': 'grid', 'name': 'Magic Items', 'columns': ['Rarity', 'Item', 'Attunement']}, {'kind': 'grid', 'name': 'Magic Tattoo Coverage', 'columns': []}]
+[p118 s9.4] When customizing your spellcaster's magic, con
+[p118 s9.4] sider developing a theme-often, the broader and
+[p118 s9.4] more versatile the better. You may describe your
+[p118 s9.4] caster's magic whenever you wish, particularly
+[p118 s9.4] when it makes an interesting addition to a story.
+[p118 s9.4] You may also use it to reinforce other choices you've
+[p118 s9.4] made for your character, like making a bard's spells
+[p118 s9.4] tied more closely to their favored art form or a cler
+[p118 s9.4] ic's spells themed around their deity.
+[p118 s9.4] For example, the fireball of a wizard with a
+[p118 s9.4] fondness for storms might erupt to look like burn
+[p118 s9.4] ing clouds or a burst of red lightning (without
+[p118 s9.4] affecting the spell's damage type), while the same
+[p118 s9.4] wizard's haste spell might limn the target in faint
+[p118 s9.4] thunderheads.
+[p118 s9.4] Alternatively, a cleric who serves a moon god
+[p118 s9.4] might radiate faint moonlight around their hands
+[p118 s9.4] when they cast cure wounds, or their shield of faith
+[p118 s9.4] might surround the target with glimmering cres
+[p118 s9.4] cent moons.
+[p118 s9.4] Further still, a druid could choose a cherry
+[p118 s9.4] blossom theme for their magic, causing delicate
+[p118 s9.4] branches and pink leaves to grow when they cast en
+[p118 s9.4] tangle or shillelagh, and their faerie fire spell could
+[p118 s9.4] appear more like wind-tossed petals than flames.
+[p118 s9.4] The Magic Themes table offers just a few sugges
+[p118 s9.4] tions that might inspire you while personalizing
+[p118 s9.4] your character's spells.
+[p118 s10.6] MAGIC TH E M ES
+[p118 s10.6] dlO
+[p118 s10.6] Theme
+[p118 s10.6] Book pages, origami, quills, and ink, all accompa
+[p118 s10.6] nied by rustling sounds and library scents
+[p118 s8.1] 2
+[p118 s8.1] Brine-scented shapes of sharks, jellyfish, octopi,
+[p118 s8.1] and other sea creatures
+[p118 s6.4] 3
+[p118 s6.4] Food or utensils that carry the scent of cuisine
+[p118 s6.4] from the spellcaster's homeland
+[p118 s6.4] 4
+[p118 s6.4] Rich, copper scents accompanied by what ap
+[p118 s6.4] pears to be the caster's own imbalanced humors
+[p118 s7.2] 5
+[p118 s7.2] Bursts and strokes of watercolor painted by an
+[p118 s7.2] invisible brush
+[p118 s8.1] 6
+[p118 s8.1] Transparent weapons, armor, miniature war ma
+[p118 s11.2] chines, and phantom soldiers
+[p118 s8.1] 7
+[p118 s8.1] Golden rays that carry faint warmth and the hint
+[p118 s8.1] of windblown sand
+[p118 s8.1] 8
+[p118 s8.1] Rowdy barnyard animals accompanied by the
+[p118 s8.1] warm scents of coops and stables
+[p118 s8.1] 9
+[p118 s8.1] Manifestations of deep emotions, like the faint
+[p118 s8.1] shackles of melancholy, sepia shades of nostalgia,
+[p118 s8.1] or heart-shaped bursts of affection
+[p118 s8.1] 1 0
+[p118 s8.1] Tiny whimsical or fearsome beings from the spell-
+[p118 s8.1] ;:;
+[p118 s8.1] Ą
+[p118 s8.1] caster's inescapable, recurring dreams
+[p118 s8.1] I
+[p118 s8.1] u
+[p118 s8.1] I
+[p118 s8.1] ư
+[p118 s8.1] <(
+[p118 s8.1] I
+[p118 s8.1] 0
+[p118 s8.1] ;;;
+[p118 s12.9] MAGIC ITEMS
+[p118 s2.8] •
+[p118 s2.8] • I
+[p118 s2.8] Who doe1r.'t love MA,ic iteMI? The desire for theM
+[p118 s2.8] ii or.e of the few thir.,1 Morder.kȆir.er. Arid I hAve ir._
+[p118 s2.8] coMMor.. Arid MA,ic tAttoo1-they're e\peciAlly fur..
+[p118 s8.9] I thir.k tAttoo\ Are A reA\OV. robe\ Are \0 eoptAIAr with
+[p118 s8.9] wizMd\. Robe\ cover the Ar.kle Arid lower-bAck tAttoo\
+[p118 s8.9] 10 MAr.y of IA\ ,ot Al Apprer.tice\. l>or.'t ever. A\k.
+[p118 s8.9] TA HA
+[p118 s9.4] This section presents magic items that can be intro
+[p118 s9.4] duced into any campaign. Here you'll find items of
+[p118 s9.4] all rarities, including artifacts. Magic spellcasting
+[p118 s9.4] focuses for every spellcasting class are also avail
+[p118 s9.4] able here. And some of the items in this section rep
+[p118 s9.4] resent a new type of wondrous item: magic tattoos.
+[p118 s9.4] The Magic Items table lists all the magic items in
+[p118 s9.4] this chapter and notes the rarity of each one. The
+[p118 s9.4] table also indicates whether an item requires attune
+[p118 s9.4] ment. All the items use the magic items rules in the
+[p118 s9.4] Dungeon Master's Guide.
+[p118 s10.6] MAGIC ITEMS
+[p118 s10.6] Rarity
+[p118 s10.6] Common
+[p118 s10.6] Common
+[p118 s10.6] Common
+[p118 s10.6] Common+
+[p118 s10.6] Uncommon+
+[p118 s10.6] Uncommon+
+[p118 s10.6] Uncommon+
+[p118 s10.6] Uncommon+
+[p118 s10.6] Uncommon+
+[p118 s10.6] Uncommon
+[p118 s10.6] Uncommon
+[p118 s10.6] Uncommon
+[p118 s10.6] Uncommon
+[p118 s10.6] Uncommon+
+[p118 s10.6] Uncommon
+[p118 s10.6] Uncommon+
+[p118 s10.6] Rare
+[p118 s10.6] Rare
+[p118 s10.6] Rare
+[p118 s10.6] Rare
+[p118 s10.6] Rare
+[p118 s10.6] Rare
+[p118 s10.6] Rare
+[p118 s10.6] Rare
+[p118 s10.6] Rare
+[p118 s10.6] Rare
+[p118 s10.6] Item
+[p118 s10.6] Attunement
+[p118 s10.6] llluminator's Tattoo
+[p118 s10.6] Yes
+[p118 s10.6] Masquerade Tattoo
+[p118 s10.6] Yes
+[p118 s10.6] Prosthetic Limb
+[p118 s10.6] No
+[p118 s10.6] Spellwrought Tattoo
+[p118 s10.6] No
+[p118 s10.6] All-Purpose Tool
+[p118 s10.6] Yes
+[p118 s10.6] Amulet of the Devout
+[p118 s10.6] Yes
+[p118 s10.6] Arcane Grimoire
+[p118 s10.6] Yes
+[p118 s10.6] Barrier Tattoo
+[p118 s10.6] Yes
+[p118 s10.6] Bloodwell Vial
+[p118 s10.6] Yes
+[p118 s10.6] Coiling Grasp Tattoo
+[p118 s10.6] Yes
+[p118 s10.6] Eldritch Claw Tattoo
+[p118 s10.6] Yes
+[p118 s10.6] Feywild Shard
+[p118 s10.6] Yes
+[p118 s10.6] Guardian Emblem
+[p118 s10.6] Yes
+[p118 s10.6] Moon Sickle
+[p118 s10.6] Yes
+[p118 s10.6] Nature's Mantle
+[p118 s10.6] Yes
+[p118 s10.6] Rhythm-Maker's Drum
+[p118 s10.6] Yes
+[p118 s10.6] Alchemical Compendium
+[p118 s10.6] Yes
+[p118 s10.6] Astral Shard
+[p118 s10.6] Yes
+[p118 s10.6] Astromancy Archive
+[p118 s10.6] Yes
+[p118 s10.6] Atlas of Endless Horizons
+[p118 s10.6] Yes
+[p118 s10.6] Bell Branch
+[p118 s10.6] Yes
+[p118 s10.6] Devotee's Censer
+[p118 s10.6] Yes
+[p118 s10.6] Duplicitous Manuscript
+[p118 s10.6] Yes
+[p118 s10.6] Elemental Essence Shard
+[p118 s10.6] Yes
+[p118 s10.6] Far Realm Shard
+[p118 s10.6] Yes
+[p118 s10.6] Fulminating Treatise
+[p118 s10.6] Yes
+[p118 s7.2] C HAPTER 3 I MAGICAL M ISCELLANY
+[p118 s7.2] I I7
+[p119 s10.6] Rarity
+[p119 s10.6] Item
+[p119 s10.6] Attunement
+[p119 s10.6] MAGIC TATTOOS
+[p119 s10.6] •
+[p119 s10.6] Rare
+[p119 s10.6] Heart Weaver's Primer
+[p119 s10.6] Yes
+[p119 s10.6] Blending magic and artistry with ink and needles,
+[p119 s10.6] Rare
+[p119 s10.6] Libram of Souls and Flesh
+[p119 s10.6] Yes
+[p119 s10.6] magic tattoos imbue their bearers with wondrous
+[p119 s10.6] Rare
+[p119 s10.6] Lyre of Building
+[p119 s10.6] Yes
+[p119 s10.6] abilities. Magic tattoos are initially bound to magic
+[p119 s10.6] Rare
+[p119 s10.6] Outer Essence Shard
+[p119 s10.6] Yes
+[p119 s10.6] needles, which transfer their magic to a creature.
+[p119 s11.2] Rare
+[p119 s11.2] Planecaller's Codex
+[p119 s11.2] Yes
+[p119 s11.2] Once inscribed on a creature's body, damage or
+[p119 s11.2] injury doesn't impair the tattoo's function, even if
+[p119 s11.2] Rare
+[p119 s11.2] Protective Verses
+[p119 s11.2] Yes
+[p119 s11.2] the tattoo is defaced. When applying a magic tattoo,
+[p119 s11.2] Rare
+[p119 s11.2] Reveler's Concertina
+[p119 s11.2] Yes
+[p119 s11.2] a creature can customize the tattoo's appearance. A
+[p119 s11.2] Rare
+[p119 s11.2] Shadowfell Brand Tattoo
+[p119 s11.2] Yes
+[p119 s11.2] magic tattoo can look like a brand, scarification, a
+[p119 s11.2] Rare
+[p119 s11.2] Shadowfell Shard
+[p119 s11.2] Yes
+[p119 s11.2] birthmark, patterns of scale, or any other cosmetic
+[p119 s11.2] alteration.
+[p119 s11.2] Very Rare
+[p119 s11.2] Absorbing Tattoo
+[p119 s11.2] Yes
+[p119 s11.2] The rarer a magic tattoo is, the more space it typ-
+[p119 s11.2] Very Rare
+[p119 s11.2] Cauldron of Rebirth
+[p119 s11.2] Yes
+[p119 s11.2] ically occupies on a creature's skin. The Magic Tat-
+[p119 s11.2] Very Rare
+[p119 s11.2] Crystalline Chronicle
+[p119 s11.2] Yes
+[p119 s11.2] too Coverage table offers guidelines for how large a
+[p119 s11.2] Very Rare
+[p119 s11.2] Ghost Step Tattoo
+[p119 s11.2] Yes
+[p119 s11.2] given tattoo is.
+[p119 s11.2] Very Rare
+[p119 s11.2] Lifewell Tattoo
+[p119 s11.2] Yes
+[p119 s11.2] MAGIC TATTOO COVERAG E
+[p119 s11.2] Legendary
+[p119 s11.2] Blood Fury Tattoo
+[p119 s11.2] Yes
+[p119 s11.2] Tattoo Rarity
+[p119 s11.2] Area Covered
+[p119 s11.2] Artifact
+[p119 s11.2] Baba Yaga's Mortar and
+[p119 s11.2] Yes
+[p119 s11.2] Common
+[p119 s11.2] One hand or foot or a quarter of a limb
+[p119 s11.2] Pestle
+[p119 s11.2] Uncommon
+[p119 s11.2] Half a limb or the scalp
+[p119 s11.2] Artifact
+[p119 s11.2] Crook of Rao
+[p119 s11.2] Yes
+[p119 s11.2] Rare
+[p119 s11.2] One limb
+[p119 s11.2] Artifact
+[p119 s11.2] Demonomicon of lggwilv
+[p119 s11.2] Yes
+[p119 s11.2] Two limbs or the chest or upper back
+[p119 s11.2] Artifact
+[p119 s11.2] Luba's Tarokka of Souls
+[p119 s11.2] Very Rare
+[p119 s11.2] Yes
+[p119 s11.2] l:
+[p119 s11.2] Legendary
+[p119 s11.2] Two limbs and the torso
+[p119 s2.8] c
+[p119 s2.8] Artifact
+[p119 s2.8] Mighty Servant of Leuk-o
+[p119 s2.8] Yes
+[p119 s2.8] e
+[p119 s2.8] "'
+[p119 s2.8] <
+[p119 s2.8] Artifact
+[p119 s2.8] Teeth of Dahlver-Nar
+[p119 s2.8] Yes
+[p119 s8.9] n8
+[p119 s8.9] CHAPTER 3 I M AGICAL M ISCELLA NY

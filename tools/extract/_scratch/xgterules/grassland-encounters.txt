@@ -1,0 +1,378 @@
+# Grassland Encounters (xanathar-s-guide-to-everything pp101-102) tables=[{'kind': 'tiers', 'name': 'Grassland Encounters'}]
+[p101 s8.8] dlOO
+[p101 s8.8] Encounter
+[p101 s8.6] 8S-86
+[p101 s8.6] 1 grick alpha with 2d4 gricks
+[p101 s8.6] 87-88
+[p101 s8.6] 1d3 yuan-ti abominations
+[p101 s8.6] 89-90
+[p101 s8.6] l adult green dragon
+[p101 s8.4] 91-93
+[p101 s8.4] 1d8 + l giant apes
+[p101 s8.4] 94-96
+[p101 s8.4] 2d4 oni
+[p101 s8.8] 97-99
+[p101 s8.8] 1d3 treants
+[p101 s8.8] 00
+[p101 s8.8] l ancient green dragon
+[p101 s9.1] FOREST ENCOUNTERS (LEVELS 17-20)
+[p101 s8.8] dlOO
+[p101 s8.8] Encounter
+[p101 s8.4] 01-0S
+[p101 s8.4] l young green dragon
+[p101 s8.4] 06-10
+[p101 s8.4] l treant
+[p101 s8.3] 11-13
+[p101 s8.3] l guardian naga
+[p101 s8.6] 14-16
+[p101 s8.6] l dl 0 revenants
+[p101 s8.6] 17-19
+[p101 s8.6] 1d8 + l unicorns
+[p101 s8.6] 20-22
+[p101 s8.6] 1d3 grick alphas
+[p101 s8.6] 23-2S
+[p101 s8.6] For a few hundred feet, wherever the characters
+[p101 s8.6] step, Aowers bloom and emit soft light.
+[p101 s8.6] 26-28
+[p101 s8.6] l young gold dragon
+[p101 s8.6] 29-31
+[p101 s8.6] 1d6 + 2 shambling mounds
+[p101 s8.6] 32-34
+[p101 s8.6] 2d4 werebears
+[p101 s8.6] 3S-37
+[p101 s8.6] 1d4 oni
+[p101 s8.6] 38-40
+[p101 s8.6] 4d6 + 10 elves living in a small community in the
+[p101 s8.6] treetops
+[p101 s8.2] 41-43
+[p101 s8.2] 1d6 + 2 gorgons
+[p101 s8.2] 44-46
+[p101 s8.2] 2d4 trolls
+[p101 s8.8] 47-49
+[p101 s8.8] 1d4 giant apes
+[p101 s7.9] SO-S2
+[p101 s7.9] 1d3 yuan-ti abominations
+[p101 s8.4] S3-62
+[p101 s8.4] 1d3 young green dragons
+[p101 s8.4] 63-6S
+[p101 s8.4] A SO-foot-tall stone statue of an elf warrior with
+[p101 s8.4] hand raised, palm out, as if to forbid travelers from
+[p101 s8.4] coming this way
+[p101 s8.4] 66-7S
+[p101 s8.4] 1d4 treants
+[p101 s8.4] 76-80
+[p101 s8.4] A cairn set atop a low hill
+[p101 s8.4] 81-90
+[p101 s8.4] l adult gold dragon
+[p101 s8.4] 91-96
+[p101 s8.4] l ancient green dragon
+[p101 s8.4] 97-99
+[p101 s8.4] 2d4 + l treants
+[p101 s8.9] 00
+[p101 s8.9] l ancient gold dragon
+[p101 s12.4] -
+[p101 s12.4] //
+[p101 s9.1] GRASSLAND ENCOUNTERS (LEVELS 1-5)
+[p101 s8.7] dlOO
+[p101 s8.7] Encounter
+[p101 s8.4] 01
+[p101 s8.4] l hobgoblin captain with 1d4 + l hobgoblins
+[p101 s8.4] 02
+[p101 s8.4] l chimera
+[p101 s8.4] 03
+[p101 s8.4] l gorgon
+[p101 s8.4] 04
+[p101 s8.4] 1d2 couatls
+[p101 s8.1] OS
+[p101 s8.1] l ankylosaurus
+[p101 s8.1] 06
+[p101 s8.1] l weretiger
+[p101 s8.1] 07
+[p101 s8.1] 1d3 allosauruses
+[p101 s8.1] 08-09
+[p101 s8.1] 1d3 elephants
+[p101 s7.5] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p101 s8.8] dlOO
+[p101 s8.8] Encounter
+[p101 s8.8] 10-14
+[p101 s8.8] A circle of standing stones within which the air is
+[p101 s8.8] utterly still, no matter how hard the wind blows
+[p101 s8.8] outside
+[p101 s8.8] lS-16
+[p101 s8.8] l phase spider
+[p101 s8.8] 17-18
+[p101 s8.8] l gnoll pack lord with 1d4 giant hyenas
+[p101 s8.8] 19-20
+[p101 s8.8] l orog or l pegasus
+[p101 s8.8] 21-22
+[p101 s8.8] l ankheg
+[p101 s8.8] 23-24
+[p101 s8.8] 1d3 rhinoceroses
+[p101 s8.8] 2S-28
+[p101 s8.8] l d 3 cockatrices
+[p101 s8.8] 29-32
+[p101 s8.8] 1d6 + 2 giant wasps or 1d4 + 3 swarms of insects
+[p101 s8.8] 33-36
+[p101 s8.8] 1d4 jackalweres or 1d4 scouts
+[p101 s8.8] 37-40
+[p101 s8.8] 1d8 giant goats or 1d8 worgs
+[p101 s8.8] 41-44
+[p101 s8.8] 2d4 hobgoblins, 2d4 ores, or 2d4 gnolls
+[p101 s8.8] 4S-46
+[p101 s8.8] 1d2 giant poisonous snakes
+[p101 s8.8] 47-48
+[p101 s8.8] 1d6 + 2 elk or 1d6 + 2 riding horses
+[p101 s8.8] 49-SO
+[p101 s8.8] 2d4 goblins
+[p101 s8.8] Sl-S2
+[p101 s8.8] 1d3 boars
+[p101 s8.8] S3-S4
+[p101 s8.8] l panther (leopard) or l lion
+[p101 s8.8] SS-S8
+[p101 s8.8] 1d6 + 3 goblins riding wolves
+[p101 s8.8] S9-62
+[p101 s8.8] 2d6 giant wolf spiders or l giant eagle
+[p101 s8.8] 63-6S
+[p101 s8.8] 1d8 + 4 pteranodons
+[p101 s8.8] 66-69
+[p101 s8.8] 3d6 wolves
+[p101 s8.8] 70-74
+[p101 s8.8] 2d4 + 2 axe beaks
+[p101 s8.4] 7S-76
+[p101 s8.4] l giant boar or 1d2 tigers
+[p101 s8.4] 77-78
+[p101 s8.4] l ogre or 1d3 bugbears
+[p101 s8.4] 79-80
+[p101 s8.4] l giant elk, or l gnoll pack lord with 1d3 giant
+[p101 s8.4] hyenas
+[p101 s8.3] 81-82
+[p101 s8.3] 1d3 giant vultures or 1d3 hippogriffs
+[p101 s8.3] 83-84
+[p101 s8.3] l goblin boss with 1d6 + 2 goblins and 1d4 + 3
+[p101 s8.3] wolves, or 1d3 thri-kreen
+[p101 s8.6] 8S-89
+[p101 s8.6] 1d3 druids patrolling the wilds
+[p101 s8.6] 90-91
+[p101 s8.6] 1d6 scarecrows or l wereboar
+[p101 s8.6] 92-93
+[p101 s8.6] 1d3 centaurs or 1d3 griffons
+[p101 s8.6] 94
+[p101 s8.6] 1d3 gnoll fangs ofYeenoghu, or l ore Eye of
+[p101 s8.6] Gruumsh with 2d4 + l ores
+[p101 s8.6] 9S-96
+[p101 s8.6] l triceratops
+[p101 s8.6] 97
+[p101 s8.6] l cyclops or l bulette
+[p101 s8.6] 98-99
+[p101 s8.6] 1d4 manticores
+[p101 s8.6] 00
+[p101 s8.6] l tyrannosaurus rex
+[p101 s9.1] GRASSLAND ENCOUNTERS (LEVELS 6-10)
+[p101 s8.8] dlOO
+[p101 s8.2] 01
+[p101 s8.2] 02
+[p101 s8.2] 03-04
+[p101 s8.1] OS-06
+[p101 s8.1] 07-09
+[p101 s8.1] 10-11
+[p101 s8.3] 12-13
+[p101 s8.3] 14-lS
+[p101 s8.3] 16-17
+[p101 s8.3] 18-19
+[p101 s8.8] Encounter
+[p101 s9.0] 1d3 gorgons
+[p101 s9.0] 1d4 cyclopes
+[p101 s9.0] 1d3 gnoll fangs ofYeenoghu
+[p101 s9.0] l chimera
+[p101 s9.0] 1d4 + l veterans on riding horses
+[p101 s9.0] A tornado that touches down 1d6 miles away, tear-
+[p101 s9.0] ing up the land for l mile before it dissipates
+[p101 s9.0] 1d3 manticores
+[p101 s9.0] 2d4 ankhegs
+[p101 s9.0] 1d8 + l centaurs
+[p101 s9.0] 1d6 + 2 griffons
+[p102 s43.2] -
+[p102 s8.7] dlOO
+[p102 s8.8] 20-21
+[p102 s8.8] 22-24
+[p102 s9.0] 25-28
+[p102 s9.0] 29-32
+[p102 s9.0] 33-36
+[p102 s9.0] 37-40
+[p102 s9.0] 41-44
+[p102 s9.0] 45-46
+[p102 s9.0] 47-48
+[p102 s9.0] 49-50
+[p102 s9.0] 51-52
+[p102 s9.0] 53-54
+[p102 s9.0] 55-58
+[p102 s9.0] 59-62
+[p102 s9.0] 63-66
+[p102 s9.0] 67-70
+[p102 s9.0] 71-74
+[p102 s9.0] 75-76
+[p102 s9.0] 77-78
+[p102 s9.0] 79-80
+[p102 s9.0] 81-82
+[p102 s9.0] 83-84
+[p102 s9.0] 85-87
+[p102 s9.0] 88-90
+[p102 s8.2] 91-92
+[p102 s8.2] 93-94
+[p102 s8.8] 95-96
+[p102 s8.8] 97
+[p102 s8.8] 98-99
+[p102 s8.8] 00
+[p102 s8.8] Encounter
+[p102 s8.8] 1d6 elephants
+[p102 s8.8] A stretch of land littered with rotting war ma-
+[p102 s8.8] chines, bones, and banners of forgotten armies
+[p102 s8.8] 1d8 + l bugbears
+[p102 s8.8] l gnoll pack lord with 1d4 + l giant hyenas
+[p102 s8.8] 2d4 scarecrows
+[p102 s8.8] ldl2 lions
+[p102 s8.8] l d l 0 thri-kreen
+[p102 s8.8] l allosaurus
+[p102 s8.8] l tiger
+[p102 s8.8] 1d2 giant eagles or 1d2 giant vultures
+[p102 s8.8] l goblin boss with 2d4 goblins
+[p102 s8.8] 1d2 pegasi
+[p102 s8.8] l ankylosaurus
+[p102 s8.8] 1d2 couatls
+[p102 s8.8] l ore Eye ofGruumsh with 1d8 + l ores
+[p102 s8.8] 2d4 hippogriffs
+[p102 s8.8] 1d4 + l rhinoceroses
+[p102 s8.8] l hobgoblin captain with 2d6 hobgoblins
+[p102 s8.8] 1d3 phase spiders
+[p102 s8.8] 1d6 + 2 giant boars
+[p102 s8.8] 2d4 giant elk
+[p102 s8.8] 1d4 ogres and 1d4 orogs
+[p102 s8.8] A hot wind that carries the stench of rot
+[p102 s8.8] 1d3 weretigers
+[p102 s8.8] 1 bulette
+[p102 s8.8] A tribe of 2d20 + 20 nomads (tribal warriors) on
+[p102 s8.8] riding horses following a herd of antelope (deer).
+[p102 s8.8] The nomads are willing to trade food, leather, and
+[p102 s8.8] information fo r weapons.
+[p102 s8.8] 1d6 + 2 wereboars
+[p102 s8.8] l young gold dragon
+[p102 s8.8] 1d4 triceratops
+[p102 s8.8] 1d3 tyrannosaurus rexes
+[p102 s8.4] GRASSLAND ENCOUNTERS (LEVELS 11-16)
+[p102 s8.8] dlOO
+[p102 s8.8] Encounter
+[p102 s8.2] 01-05
+[p102 s8.2] 3d6 wereboars
+[p102 s8.2] 06-10
+[p102 s8.2] 2dl0 gnoll fangs ofYeenoghu
+[p102 s8.0] 11-15
+[p102 s8.0] 1d4bulettes
+[p102 s8.0] 16-17
+[p102 s8.0] An old road of paved stones, partly reclaimed by
+[p102 s8.0] wilderness, that travels for 1d8 miles in either di-
+[p102 s8.8] rection before ending
+[p102 s8.8] 18-27
+[p102 s8.8] 28-30
+[p102 s8.8] 31-40
+[p102 s8.2] 41-46
+[p102 s8.2] 47-56
+[p102 s8.2] 57-61
+[p102 s8.2] 62-66
+[p102 s8.2] 67-69
+[p102 s8.8] l dl 2 couatls
+[p102 s8.8] A witch (mage) dwelling in a crude hut. She offers
+[p102 s8.8] potions of healing, antitoxins, and other consum-
+[p102 s8.8] able items for sale in exchange for food and news.
+[p102 s8.8] 2dl0 elephants
+[p102 s8.8] 2d4 weretigers
+[p102 s8.8] 1d8 + l cyclopes
+[p102 s8.8] 1d3 chimeras
+[p102 s8.8] 5 triceratops
+[p102 s8.8] A giant hole 50 feet across that descends nearly
+[p102 s8.8] 500 feet before opening into an empty cave
+[p102 s8.7] dlOO
+[p102 s8.8] 70-79
+[p102 s8.8] 80-88
+[p102 s8.8] 89-90
+[p102 s8.0] 91-96
+[p102 s8.0] 97-99
+[p102 s8.8] 00
+[p102 s8.8] Encounter
+[p102 s8.8] 1d4 + 3 gorgons
+[p102 s8.8] 1d3 young gold dragons
+[p102 s8.8] A circular section of grass nearly a quarter-mile
+[p102 s8.8] across that appears to have been pressed down;
+[p102 s8.8] 1d4 more such circles connected by lines can be
+[p102 s8.8] seen from overhead.
+[p102 s8.8] 2d4 tyrannosaurus rexes
+[p102 s8.8] l adult gold dragon
+[p102 s8.8] l ancient gold dragon
+[p102 s8.4] GRASSLAND ENCOUNTERS (LEVELS 17-20)
+[p102 s8.8] dl OO
+[p102 s8.8] Encounter
+[p102 s8.8] 01-10
+[p102 s8.8] 11-20
+[p102 s8.8] 21-25
+[p102 s8.8] 2d6 triceratops
+[p102 s8.8] ldlO gorgons
+[p102 s8.8] 2d6 hyenas feeding on the carcass of a dead
+[p102 s8.8] dinosaur
+[p102 s8.8] 26-35
+[p102 s8.8] 3d6 bulettes
+[p102 s8.8] 36-40
+[p102 s8.8] 41-50
+[p102 s8.8] 51-60
+[p102 s8.0] 61-65
+[p102 s8.8] 66-75
+[p102 s8.8] 76-80
+[p102 s8.9] 81-90
+[p102 s8.9] 91-96
+[p102 s8.9] 97-99
+[p102 s8.9] 00
+[p102 s8.8] A fiery chariot that races across the sky
+[p102 s8.9] 1d3 young gold dragons
+[p102 s8.9] 2d4 cyclopes
+[p102 s8.9] A valley where all the grass has died and the
+[p102 s8.9] ground is littered with stumps and fallen tree
+[p102 s8.9] trunks, all petrified
+[p102 s8.8] 2dl0 bugbears with 4d6 goblins and 2d10 wolves
+[p102 s8.8] A friendly adventuring party of 1d6 + 1 characters
+[p102 s8.8] of varying races, classes, and levels (average level
+[p102 s8.8] 1d6 + 2). They share information about their recent
+[p102 s8.8] travels.
+[p102 s9.3] ldl2 chimeras
+[p102 s9.3] 1d6 + 2 tyrannosaurus rexes
+[p102 s9.3] 1 adult gold dragon
+[p102 s9.3] l ancient gold dragon
+[p102 s8.9] HILL ENCOUNTERS (LEVELS 1-4)
+[p102 s8.8] dlOO
+[p102 s8.8] Encounter
+[p102 s8.2] 01
+[p102 s8.2] l eagle
+[p102 s8.2] 02-03
+[p102 s8.2] 2d4 baboons
+[p102 s8.2] 04-06
+[p102 s8.2] 1d6 bandits
+[p102 s8.2] 07
+[p102 s8.2] 1d4 vultures
+[p102 s8.2] 08
+[p102 s8.2] ldlO commoners
+[p102 s8.8] 09
+[p102 s8.8] l raven
+[p102 s8.8] 10
+[p102 s8.8] l poisonous snake
+[p102 s8.0] 11-13
+[p102 s8.0] 2d6 bandits or 2d6 tribal warriors
+[p102 s8.6] 14
+[p102 s8.6] 2d8 goats
+[p102 s8.6] 15
+[p102 s8.6] 1d6 + 4 blood hawks
+[p102 s8.6] 16
+[p102 s8.6] 1d4 + 3 giant weasels
+[p102 s8.4] 17-18
+[p102 s8.4] 1d3 guards with 1d2 mastiffs and l mule
+[p102 s8.8] 19-20
+[p102 s8.8] 1d6 + 5 hyenas
+[p102 s8.8] 21-22
+[p102 s8.8] 2d4 stirges
+[p102 s7.4] CHAPTER 2 I DUNGEON MASTER'S TOOLS

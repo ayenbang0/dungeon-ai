@@ -1,0 +1,75 @@
+# Primal Fruit slice lines 30-104
+[p169 s11.2] PRIMAL FRUIT
+[p169 s11.2] In wild places brimming with nature's power, gar
+[p169 s11.2] dens meticulously tended by eccentric wizards, and
+[p169 s11.2] blessed groves touched by divine providence, plants
+[p169 s11.2] can sometimes produce fruit bursting with primal
+[p169 s11.2] magic. Not every fruit-bearing plant holds this
+[p169 s11.2] stored magic, but those that do bear obvious signs:
+[p169 s11.2] their colors are more vibrant or shift randomly, their
+[p169 s11.2] skin sparkles in the light or glows in the dark, soft
+[p169 s11.2] hums emanate from them, or they feel peculiar to
+[p169 s11.2] the touch.
+[p169 s9.4] A fruit-bearing plant that is suffused with magic
+[p169 s9.4] might produce 1d6 pieces of primal fruit every
+[p169 s9.4] week. Primal fruit remains potent for 1 week,
+[p169 s9.4] after which it loses its magical properties but re
+[p169 s9.4] mains edible.
+[p169 s9.4] As an action, a creature can eat a piece of primal
+[p169 s9.4] fruit to gain its effects. This fruit can be squeezed
+[p169 s9.4] into juice or cooked into a dish and retains its
+[p169 s9.4] magic. Choose an effect or roll on the Primal Fruit
+[p169 s9.4] Effects table to determine what happens when a
+[p169 s9.4] piece of the fruit is consumed. An identify spell or
+[p169 s9.4] similar magic reveals the beneficial effect of a piece
+[p169 s9.4] of fruit before it is eaten, but it doesn't reveal a curse
+[p169 s9.4] or side effect.
+[p170 s10.6] PRI MAL FRUIT EFFECTS
+[p170 s8.1] d8
+[p170 s8.1] Effect
+[p170 s8.1] The creature regains 3d8 + 4 hit points, and its
+[p170 s8.1] skin sheds bright light in a 5-foot radius and dim
+[p170 s8.1] light for an additional 5 feet for l hour
+[p170 s8.1] 2
+[p170 s8.1] The creature feels a surge of might. For l hour,
+[p170 s8.1] the creature has advantage on attack rolls using
+[p170 s8.1] Strength, Strength checks, and Strength saving
+[p170 s8.1] throws. When the effect ends, the creature gains l
+[p170 s8.1] level of exhaustion.
+[p170 s8.1] 3
+[p170 s8.1] Waves of vitality crash over the creature. The crea
+[p170 s8.1] ture's hit point maximum increases by 2dl0, and it
+[p170 s8.1] gains the same number of hit points. The increase
+[p170 s8.1] lasts until the creature finishes a long rest, at
+[p170 s8.1] which time the creature must succeed on a DC l S
+[p170 s8.1] Charisma saving throw or be cursed with a random
+[p170 s8.1] form of lycanthropy (see "Lycanthropes" in the
+[p170 s8.1] Monster Manual).
+[p170 s8.1] 4
+[p170 s8.1] The creature's skin prickles faintly. For l hour, it
+[p170 s8.1] gains resistance to one damage type (chosen by
+[p170 s8.1] the DM).
+[p170 s8.1] 5
+[p170 s8.1] Euphoric visions of bright light swim through the
+[p170 s8.1] creature's mind. The creature gains the benefits of
+[p170 s8.1] the death ward spell for 8 hours and must succeed
+[p170 s8.1] on a DC 1 3 Constitution saving throw or be poi
+[p170 s8.1] soned for the duration.
+[p170 s8.1] 6
+[p170 s8.1] A faint humming drones in the background of
+[p170 s8.1] everything the creature hears for l hour, during
+[p170 s8.1] which the creature has advantage on saving throws
+[p170 s8.1] against spells.
+[p170 s8.1] 7
+[p170 s8.1] The creature doesn't require food, drink, or sleep
+[p170 s8.1] for 1d4 days. For the duration, the creature can't
+[p170 s8.1] be put to sleep by magic, and its dreams intrude
+[p170 s8.1] upon its waking thoughts, imposing disadvantage
+[p170 s8.1] on its Wisdom (Perception) checks.
+[p170 s8.1] 8
+[p170 s8.1] Whispers intrude on the creature's mind for 24
+[p170 s8.1] hours. For the duration, the creature can tele
+[p170 s8.1] pathically communicate with any creature it can
+[p170 s8.1] see within 1 20 feet of it. If the other creature un
+[p170 s8.1] derstands at least one language, it can respond
+[p170 s8.1] telepathically.

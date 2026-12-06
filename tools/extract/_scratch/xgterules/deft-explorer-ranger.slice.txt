@@ -1,0 +1,28 @@
+# Deft Explorer slice lines 17-44
+[p57 s9.8] DEFT EXPLORER
+[p57 s9.4] 1st-level ranger feature, which replaces the Natural
+[p57 s9.4] Explorer feature
+[p57 s9.4] You are an unsurpassed explorer and survivor, both
+[p57 s9.4] in the wilderness and in dealing with others on your
+[p57 s9.4] travels. You gain the Canny benefit below, and you
+[p57 s9.4] gain an additional benefit below when you reach 6th
+[p57 s9.4] level and 10th level in this class.
+[p57 s9.4] CANNY (lsT LEVEL)
+[p57 s9.4] Choose one of your skill proficiencies. Your profi
+[p57 s9.4] ciency bonus is doubled for any ability check you
+[p57 s9.4] make that uses the chosen skill.
+[p57 s9.4] You can also speak, read, and write two additional
+[p57 s9.4] languages of your choice.
+[p57 s9.4] ROVING (6TH LEVEL)
+[p57 s9.4] Your walking speed increases by 5, and you gain
+[p57 s9.4] a climbing speed and a swimming speed equal to
+[p57 s9.4] your walking speed.
+[p57 s9.4] TIRELESS (10TH LEVEL)
+[p57 s9.4] As an action, you can give yourself a number of
+[p57 s9.4] temporary hit points equal to 1d8 + your Wisdom
+[p57 s9.4] modifier (minimum of 1 temporary hit point). You
+[p57 s9.4] can use this action a number of times equal to your
+[p57 s9.4] proficiency bonus, and you regain all expended uses
+[p57 s9.4] when you finish a long rest.
+[p57 s9.4] In addition, whenever you finish a short rest, your
+[p57 s9.4] exhaustion level, if any, is decreased by 1.

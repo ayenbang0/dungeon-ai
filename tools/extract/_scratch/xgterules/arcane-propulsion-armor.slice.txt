@@ -1,0 +1,21 @@
+# Arcane Propulsion Armor slice lines 44-64
+[p21 s9.4] ARCANE PROPULSION ARMOR
+[p21 s9.4] Prerequisite: 14th-level artificer
+[p21 s9.4] Item: A suit of armor (requires attunement)
+[p21 s9.4] The wearer of this armor gains these benefits:
+[p21 s2.8] • The wearer's walking speed increases by 5 feet.
+[p21 s2.8] • The armor includes gauntlets, each of which is
+[p21 s2.8] a magic melee weapon that can be wielded only
+[p21 s2.8] when the hand is holding nothing. The wearer is
+[p21 s2.8] proficient with the gauntlets, and each one deals
+[p21 s9.4] 1d8 force damage on a hit and has the thrown
+[p21 s9.4] property, with a normal range of 20 feet and a
+[p21 s9.4] long range of 60 feet. When thrown, the gauntlet
+[p21 s9.4] detaches and flies at the attack's target, then im
+[p21 s9.4] mediately returns to the wearer and reattaches.
+[p21 s2.8] • The armor can't be removed against the
+[p21 s2.8] wearer's will.
+[p21 s2.8] • If the wearer is missing any limbs, the armor
+[p21 s2.8] replaces those limbs-hands, arms, feet, legs, or
+[p21 s2.8] similar appendages. The replacements function
+[p21 s2.8] identically to the body parts they replace.

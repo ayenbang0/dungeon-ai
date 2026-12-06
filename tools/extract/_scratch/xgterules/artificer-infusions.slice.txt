@@ -1,0 +1,13 @@
+# Artificer Infusions slice lines 32-44
+[p21 s12.9] ARTIFICER INFUSIONS
+[p21 s9.4] Artificer infusions are extraordinary processes that
+[p21 s9.4] rapidly turn a nonmagical object into a magic item.
+[p21 s9.4] The description of each of the following infusions
+[p21 s9.4] details the type of object that can receive it, along
+[p21 s9.4] with whether the resulting magic item requires
+[p21 s9.4] attunement.
+[p21 s9.4] Some infusions specify a minimum artificer level.
+[p21 s9.4] You can't learn such an infusion until you are at
+[p21 s9.4] least that level.
+[p21 s9.4] Unless an infusion's description says otherwise,
+[p21 s9.4] you can't learn an infusion more than once.

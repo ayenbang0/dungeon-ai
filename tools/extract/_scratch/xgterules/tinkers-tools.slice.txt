@@ -1,0 +1,24 @@
+# Tinker's Tools slice lines 74-97
+[p85 s9.1] TINKER'S TOOLS
+[p85 s8.2] DC
+[p85 s8.4] Varies
+[p85 s8.4] Varies
+[p85 s9.4] A set of tinker's tools is designed to enable you to repair
+[p85 s9.4] many munda ne objects. Though you can't manufacture
+[p85 s9.4] much with tinker's tools, you can mend torn clothes,
+[p85 s9.4] sharpen a worn sword, and patch a tattered suit of
+[p85 s9.4] chain m ail.
+[p85 s9.8] Components. Tinker's tools include a variety of hand
+[p85 s9.8] tools, thread, needles, a whetstone, scraps of cloth a nd
+[p85 s9.8] leather, and a small pot of glue.
+[p85 s9.9] History. You can determine the age and origin of ob-
+[p85 s9.9] jects, even if you have only a few pieces remaining from
+[p85 s9.4] the original.
+[p85 s9.6] Investigation. When you inspect a damaged ob-
+[p85 s9.6] ject, you gain knowledge of how it was damaged and
+[p85 s9.5] how long ago.
+[p86 s10.0] Repair. You can restore 10 hit points to a damaged ob-
+[p86 s10.0] ject for each hour of work. For any object, you need ac-
+[p86 s9.9] cess to the raw materials required to repair it. For metal
+[p86 s9.9] objects, you need access to an open flame hot enough to
+[p86 s9.9] make the metal pliable.

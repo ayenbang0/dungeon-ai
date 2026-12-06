@@ -1,0 +1,21 @@
+# Falling Portcullis slice lines 60-80
+[p115 s9.0] FALLING PORTCULLIS
+[p115 s9.0] Simple trap (Jevel 1-4, moderate threat)
+[p115 s9.0] Some folk who build dungeons, such as mad wizards
+[p115 s9.6] in search of new victims, have no intention of allowing
+[p115 s9.6] their visitors to make an easy escape. A falling portcullis
+[p115 s9.6] trap can be especially devious ii it causes a portcullis
+[p115 s9.6] to drop some distance away from the pressure plate
+[p115 s9.6] that activates the trap. Although the trap is deep in the
+[p115 s9.6] dungeon, the portcullis closes off the dungeon entrance,
+[p115 s9.6] which is hundreds of feet away, meaning that adventur-
+[p115 s9.6] ers don't know they are trapped until they decide to head
+[p115 s9.6] for the exit.
+[p115 s10.1] Trigger. A creature that steps on the pressure plate
+[p115 s10.1] triggers the trap.
+[p115 s10.1] Effect. An iron portcullis drops from the ceiling,
+[p115 s10.1] blocking an exit or a passageway.
+[p115 s10.3] Countermeasures. A successful DC 20 Wisdom (Per-
+[p115 s10.3] ception) check reveals the pressure plate. A successful
+[p115 s10.3] DC 20 Dexterity check using thieves' tools disables it,
+[p115 s10.3] and a check with a total of 5 or lower triggers the trap.

@@ -8,6 +8,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import pages, write_unit, load_summaries
+import phb_class_lists as PL
 
 BOOK = "player-s-handbook"
 UNIT = "spells-phb-e-l"
@@ -429,6 +430,8 @@ def parse_higher(body):
 
 
 # ---------------- classes + expected from the book's own lists ----------------
+# CLASS_MAP is the old hand list; it had errors (see notes) and is no longer used for `classes`, which now come
+# from phb_class_lists.phb_classes (image-verified PHB lists, PDF pp.208-212).
 CLASS_MAP = {
     # E
     "earthquake": ["Druid", "Sorcerer", "Wizard"],
@@ -691,11 +694,11 @@ def build_entries():
         if hb_raw:
             hl = hb_raw.lower()
             pm = re.search(
-                r"([\dlI]+\s*d\s*[\dlIoO]+(?:\s*[+-]\s*\d+)?)\s+for ea?[cs]h slot "
+                r"([\dliI]+\s*d\s*[\dliIoO ]+?(?:\s*[+-]\s*\d+)?)\s+for ea?[cs]h s[l1i]o[tl1i] ?"
                 r"leve[l1li]+ above", hl)
             if pm:
                 mech.setdefault("scaling", {})["perSlotLevelDice"] = \
-                    fix_dice(pm.group(1))
+                    fix_dice(pm.group(1).replace("i", "1"))
             if h["level"] == 0:
                 tiers = [fix_dice(t) for t in
                          re.findall(r"\(([\dlI]+\s*d\s*[\dlIoO\s]+)\)", hl)]
@@ -718,8 +721,7 @@ def build_entries():
                            **({"m": mstr} if mstr else {})},
             "duration": dur,
             "concentration": conc,
-            "classes": CLASS_MAP.get(
-                h["name"], CLASS_MAP.get(tname.lower(), [])),
+            "classes": PL.phb_classes(tname),
             "summary": sm.get("summary", "TODO"),
             "mechanics": mech,
             "source": {"book": BOOK, "page": h["page"]},
@@ -730,6 +732,13 @@ def build_entries():
             mech[k] = v
         if sm.get("higher"):
             entry["higherLevels"] = sm["higher"]
+        # Verified stat-line corrections (summaries "stats"; pages in notes/spells-phb-e-l.md).
+        for k2, v2 in sm.get("stats", {}).items():
+            if k2 == "m":
+                entry["components"]["m"] = v2
+            else:
+                entry[k2] = v2
+        entry["concentration"] = entry["duration"].lower().startswith("concentration")
         entries.append(entry)
     entries = [e for e in entries if e["name"][:1].upper() in LETTERS]
     return entries

@@ -1,0 +1,21 @@
+# Sovereign Proxy Roles slice lines 50-70
+[p103 s10.6] SOVEREIGN PROXY ROLES
+[p103 s10.6] Role
+[p103 s10.6] Advisor
+[p103 s11.2] Ambassador
+[p103 s11.2] Secret Agent
+[p103 s11.2] Champion
+[p103 s11.2] jester
+[p103 s10.6] Backgrounds
+[p103 s10.6] Acolyte, Folk Hero, Noble, Sage,
+[p103 s11.2] Soldier
+[p103 s11.2] Charlatan, Folk Hero, Guild Artisan,
+[p103 s11.2] Noble, Sailor
+[p103 s11.2] Charlatan, Criminal, Entertainer,
+[p103 s11.2] Soldier, Urchin
+[p103 s11.2] Criminal, Noble, Outlander, Soldier,
+[p103 s11.2] Urchin
+[p103 s11.2] Charlatan, Criminal, Entertainer,
+[p103 s11.2] Outlander, Urchin
+[p103 s11.2] Confidant
+[p103 s11.2] Any

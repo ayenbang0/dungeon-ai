@@ -1,0 +1,28 @@
+# Woodcarver's Tools slice lines 37-64
+[p86 s8.9] WOODCARVER'S TOOLS
+[p86 s9.1] DC
+[p86 s8.6] 10
+[p86 s8.6] 10
+[p86 s8.6] 15
+[p86 s9.6] Woodcarver's tools a llow you to craft intricate objects
+[p86 s9.6] from wood, such as wooden tokens or arrows.
+[p86 s10.1] Components. Woodcarver's tools consist of a knife, a
+[p86 s10.1] gouge, a nd a small saw.
+[p86 s10.1] Arcana, History. Your expertise lends you additional
+[p86 s10.1] ins ight when you examine wooden objects, such as figu-
+[p86 s10.1] rines or arrows.
+[p86 s10.1] Nature. Your knowledge of wooden objects gives you
+[p86 s10.1] some added insight when you examine trees.
+[p86 s10.2] Repair. As part of a short rest, you can repair a single
+[p86 s10.2] damaged wooden object.
+[p86 s10.0] Craft Arrows. As part of a short rest, you can craft
+[p86 s10.0] up to five arrows. As part of a long rest, you can craft
+[p86 s10.0] up to twenty. You must have enough wood on hand to
+[p86 s10.0] produce them.
+[p86 s8.9] WooocARVER's TooLs
+[p86 s8.1] Activity
+[p86 s8.1] Craft a small wooden figurine
+[p86 s8.1] Carve an intricate pattern in wood
+[p86 s9.0] DC
+[p86 s8.6] 10
+[p86 s8.6] 15

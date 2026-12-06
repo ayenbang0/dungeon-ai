@@ -1,0 +1,23 @@
+# Guild Quests slice lines 63-85
+[p96 s11.2] GUILD QUESTS
+[p96 s10.6] Backgrounds
+[p96 s8.1] Acolyte, Entertainer, Guild Artisan,
+[p96 s8.1] Sage
+[p96 s8.1] Charlatan, Entertainer, Guild Artisan,
+[p96 s8.1] Noble, Sailor
+[p96 s8.1] Charlatan, Criminal, Guild Artisan,
+[p96 s8.1] Soldier, Urchin
+[p96 s8.1] Criminal, Folk Hero, Outlander,
+[p96 s8.1] Sailor, Soldier
+[p96 s8.1] Acolyte, Folk Hero, Guild Artisan,
+[p96 s8.1] Outlander, Sailor
+[p96 s8.1] Any
+[p96 s9.4] As a member of the guild, you're called on to ply
+[p96 s9.4] your skills in the organization's service. You are
+[p96 s9.4] required to undertake various tasks, either for the
+[p96 s9.4] guild's benefit or on behalf of an influential client.
+[p96 s9.4] Competition is fierce in the business world, and the
+[p96 s9.4] challenges presented by rivals or circumstances can
+[p96 s9.4] pressure you into dealings you find distasteful.
+[p96 s9.4] The Guild Quests table presents a few options for
+[p96 s9.4] the sorts of work the guild requires of you.

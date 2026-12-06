@@ -1,10 +1,15 @@
-"""Spells slice: Tasha's + EEPC + SCAG + strays (GGR Encode Thoughts; Volo/WGtE reprints).
+"""Spells slice: Tasha's + SCAG + GGR Encode Thoughts.
 
 Owns every spell fully described in these books. Reprints get a single entry
 (source = first/primary book) with the other book in `also`.
-Chaos Bolt (GGR p68) is NOT included: it is Xanathar-owned (XGE p152 full
-description); see notes. EEPC spells reprinted in Xanathar are owned here
-(source=eepc) with xge reprint pages in `also` (coordination w/ SpellsXanathar).
+
+EEPC, Volo (Wall of Water) and WGtE (Gust) spells are NOT emitted here any more:
+all 43 EEPC spells (and both sidebars) are reprinted in Xanathar's, and the game
+catalog keys spells by name, so only the XGtE entry is kept (unit spells-xgte,
+with the EEPC/Volo/WGtE pages in its `also`). This parser still reads the EEPC
+descriptions and asserts that each one is in REPRINTED_IN_XGTE, so a new or
+renamed EEPC spell cannot silently disappear. Chaos Bolt (GGR p68) is likewise
+Xanathar-owned. See notes/spells-tasha-eepc-scag-others.md.
 """
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -295,17 +300,17 @@ def eepc_expected():
     return out
 
 
-XGE_ALSO = {
-    "aganazzar's scorcher": 151, "beast bond": 151, "bones of the earth": 151,
-    "catapult": 151, "control flames": 153, "control winds": 153,
-    "create bonfire": 153, "dust devil": 155, "earthbind": 155,
-    "erupting earth": 156, "flame arrows": 157, "frostbite": 157,
-    "gust": 158, "ice knife": 158, "investiture of flame": 160,
-    "investiture of ice": 160, "investiture of stone": 160,
-    "investiture of wind": 161, "maelstrom": 161, "magic stone": 161,
-    "mold earth": 163, "primordial ward": 164, "pyrotechnics": 164,
-    "shape water": 165, "snilloc's snowball swarm": 166, "storm sphere": 167,
-    "thunderclap": 169, "tidal wave": 169, "transmute rock": 170,
+# EEPC spells, all reprinted in XGtE pp151-171 (emitted by spells-xgte.py).
+REPRINTED_IN_XGTE = {
+    "abi-dalzim's horrid wilting", "absorb elements", "aganazzar's scorcher", "beast bond",
+    "bones of the earth", "catapult", "control flames", "control winds", "create bonfire",
+    "dust devil", "earth tremor", "earthbind", "elemental bane", "erupting earth",
+    "flame arrows", "frostbite", "gust", "ice knife", "immolation", "investiture of flame",
+    "investiture of ice", "investiture of stone", "investiture of wind", "maelstrom",
+    "magic stone", "maximilian's earthen grasp", "melf's minute meteors", "mold earth",
+    "primordial ward", "pyrotechnics", "shape water", "skywrite", "snilloc's snowball swarm",
+    "storm sphere", "thunderclap", "tidal wave", "transmute rock", "vitriolic sphere",
+    "wall of sand", "wall of water", "warding wind", "watery sphere", "whirlwind",
 }
 TASHA_ALSO_PAGE = {"booming blade": 107, "green-flame blade": 108,
                      "lightning lure": 108, "sword burst": 116}
@@ -326,20 +331,11 @@ def build():
         assert e["name"].lower() not in bykey, e["name"]
         bykey[e["name"].lower()] = (e, desc, higher)
 
-    # ---- EEPC: full descriptions pp15-24, classes from chapter lists ----
-    eepc_cls = eepc_classes()
-    for sp in parse_sections("elemental-evil-player-s-companion", 15, 24):
-        also = []
-        key = norm_name(sp["head"]).lower()
-        if key in XGE_ALSO:
-            also.append({"book": "xanathar-s-guide-to-everything", "page": XGE_ALSO[key]})
-        if key == "gust":
-            also.append({"book": "wayfinders-guide-to-eberron", "page": 107})
-        if key == "wall of water":
-            also.append({"book": "volo-s-guide-to-monsters", "page": 117})
-        e, d, h = entry_from(sp, "elemental-evil-player-s-companion", sp["page"],
-                             eepc_cls.get(key, []), also)
-        add(e, d, h)
+    # ---- EEPC: read pp15-24 only to check every spell is an XGtE reprint ----
+    eepc_names = {norm_name(sp["head"]).lower()
+                  for sp in parse_sections("elemental-evil-player-s-companion", 15, 24)}
+    assert eepc_names == REPRINTED_IN_XGTE, sorted(eepc_names ^ REPRINTED_IN_XGTE)
+    assert {n.lower() for n in eepc_expected()} == REPRINTED_IN_XGTE
 
     # ---- Tasha table (independent expected source) + descriptions ----
     t_rows, t_rit, t_kls = tasha_table()
@@ -358,7 +354,15 @@ def build():
         add(e, d, h)
     for row, rit, kls in zip(t_rows, t_rit, t_kls):
         if row.lower() in TASHA_ALSO_PAGE:
-            continue  # SCAG reprint: single entry sourced to SCAG
+            # SCAG reprint: single entry sourced to SCAG. Tasha's p106 table is the
+            # later class list for these four cantrips and adds Artificer to SCAG's
+            # Sorcerer/Warlock/Wizard (checked on the p106 page image), so the entry
+            # gets the union, as XGtE's lists win over EEPC's for its reprints.
+            e = bykey[row.lower()][0]
+            extra = [c.strip().capitalize() for c in kls.split(",")]
+            assert all(c in CLASSES for c in extra), extra
+            e["classes"] = sorted(set(e["classes"]) | set(extra))
+            continue
         sp = tasha_by_name[row.lower()]
         classes = [c.strip().capitalize() for c in kls.split(",")]
         assert all(c in CLASSES for c in classes), classes
@@ -377,13 +381,20 @@ def build():
 
     entries = [v[0] for v in bykey.values()]
 
+    # ---- authored mechanics corrections (summaries "mech": key -> value, None drops the key);
+    # each is checked against the page, see notes ----
+    for e in entries:
+        for k, v in (sums.get(e["name"], {}).get("mech") or {}).items():
+            if v is None:
+                e["mechanics"].pop(k, None)
+            else:
+                e["mechanics"][k] = v
+
     # ---- expected: built from each book's OWN lists, not the entry parser ----
     raw_exp = (list(t_rows)                       # Tasha p106 table column
-               + sorted(eepc_expected())         # EEPC chapter lists pp12-14
                + ["Booming Blade", "Green-Flame Blade", "Lightning Lure",
                   "Sword Burst"]                 # SCAG cantrip section headings
-               + ["Encode Thoughts"]             # GGR Dimir guild table p47
-               + ["Wall of Water", "Gust"])      # Volo p117 / WGtE p107 sidebars
+               + ["Encode Thoughts"])            # GGR Dimir guild table p47
     seen, expected = set(), []  # case-insensitive dedupe (EEPC: 'Wall of water')
     for n in raw_exp:
         if n.lower() not in seen:
@@ -391,11 +402,8 @@ def build():
             expected.append(n)
     write_unit("spells", UNIT,
                ["tasha-s-cauldron-of-everything",
-                "elemental-evil-player-s-companion",
                 "sword-coast-adventurer-s-guide",
-                "guildmasters-guide-to-ravnica",
-                "volo-s-guide-to-monsters",
-                "wayfinders-guide-to-eberron"],
+                "guildmasters-guide-to-ravnica"],
                expected, entries)
 
 

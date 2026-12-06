@@ -1,0 +1,26 @@
+# Alchemist's Supplies slice lines 3-28
+[p80 s9.3] ALCHEMIST'S SUPPLIES
+[p80 s9.3] Alchemist's supplies enable a character to produce use-
+[p80 s9.3] ful concoctions, such as acid or alchemist's fire.
+[p80 s10.1] Components. Alchemist's s upplies include two glass
+[p80 s10.1] beakers, a metal frame to hold a beaker in place over
+[p80 s10.1] a n open fla me, a glass stirring rod, a small mortar and
+[p80 s9.8] pestle, and a pouch of common alchemical ingredients,
+[p80 s9.8] including salt, powdered iron, a nd purified water.
+[p80 s10.1] Arcana. Proficiency w ith alchemist's supplies allows
+[p80 s10.1] you to unlock more information on Arcana checks in-
+[p80 s9.4] volving potions a nd similar materials.
+[p80 s10.0] Investigation. When you inspect an a rea for clues,
+[p80 s10.0] proficiency with alchemist's supplies grants additional
+[p80 s10.0] insight into any chemicals or other s ubstances that
+[p80 s10.0] might have been used in the area.
+[p80 s10.3] Alchemical Crafting. You can use this tool proficiency
+[p80 s10.3] to create alchemical items. A character can s pend
+[p80 s10.3] money to collect raw materials, which weigh 1 pound
+[p80 s10.3] for every 50 gp spent. T he DM can allow a character to
+[p80 s10.3] make a check us ing the indicated skill with advantage.
+[p80 s10.3] As part of a long rest, you can use alchemist's supplies
+[p80 s10.3] to make one dose of acid, alchemist's fire, antitoxin,
+[p80 s10.3] oil, perfume, or soap. S ubtract half the value of the cre-
+[p80 s10.3] ated item from the total gp worth of raw materials you
+[p80 s10.3] a re carrying.

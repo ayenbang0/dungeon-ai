@@ -1,0 +1,197 @@
+# Parleying with Monsters (tasha-s-cauldron-of-everything pp149-150) tables=[{'kind': 'parley', 'name': 'Parleying with Monsters'}]
+[p149 s12.9] PARLEYING WITH MONSTERS
+[p149 s9.6] Why ȇ,ht if A lively chAt ii po11ible? If thi ,1 ,et 01At
+[p149 s9.6] of hA d, j1Alt 1how yolAr\elf 01At with A diMe \io door;_
+[p149 s10.6] J
+[p149 s10.6] TASHA
+[p149 s9.4] Meeting a monster doesn't have to spark a fight. An
+[p149 s9.4] offering, like food, can calm some hostile monsters,
+[p149 s9.4] and sapient creatures often prefer to talk than to
+[p149 s9.4] draw weapons. If the adventurers try to parley with
+[p149 s9.4] a monster, you may improvise the encounter or use
+[p149 s9.4] the social interaction rules in the Dungeon Master's
+[p149 s9.4] Guide. Consider granting the characters advantage
+[p149 s9.4] on any ability check they make to communicate
+[p149 s9.4] with a creature if they offer something it wants. The
+[p149 s9.4] "Monsters' Desires" section below suggest things
+[p149 s9.4] that a creature might like, depending on its type.
+[p149 s9.8] MONSTER RESEARCH
+[p149 s9.4] Adventurers can research what a creature is likely
+[p149 s9.4] to desire. The Monster Research table suggests
+[p149 s9.4] which skills can be used to learn about a creature of
+[p149 s9.4] a particular type. The DC for a relevant ability check
+[p149 s9.4] equals 10 + the creature's challenge rating.
+[p149 s10.6] MONSTER RESEARCH
+[p149 s10.6] Type
+[p149 s8.1] Aberration
+[p149 s8.1] Beast
+[p149 s8.1] Celestial
+[p149 s8.1] Construct
+[p149 s8.1] Dragon
+[p149 s8.1] Elemental
+[p149 s8.1] Fey
+[p149 s8.1] Fiend
+[p149 s8.1] Giant
+[p149 s8.1] Humanoid
+[p149 s8.1] Monstrosity
+[p149 s8.1] Ooze
+[p149 s8.1] Plant
+[p149 s8.1] Undead
+[p149 s10.6] Suggested Skills
+[p149 s8.1] Arcana
+[p149 s8.1] Animal Handling, Nature, or Survival
+[p149 s8.1] Arcana or Religion
+[p149 s8.1] Arcana
+[p149 s8.1] Arcana, History, or Nature
+[p149 s8.1] Arcana or Nature
+[p149 s8.1] Arcana or Nature
+[p149 s8.1] Arcana or Religion
+[p149 s8.1] History
+[p149 s8.1] History
+[p149 s8.1] Nature or Survival
+[p149 s8.1] Arcana or Survival
+[p149 s8.1] Nature or Survival
+[p149 s8.1] Arcana or Religion
+[p149 s9.8] MONSTERS' DESIRES
+[p149 s10.6] ABERRATIONS
+[p149 s10.6] d4 Desired Offering
+[p149 s8.1] The brain or other organs of a rare creature
+[p149 s8.1] 2
+[p149 s8.1] Flattery and obsequiousness
+[p149 s8.1] 3
+[p149 s8.1] Secrets or lore it doesn't already know
+[p149 s8.1] 4
+[p149 s8.1] Accepting a strange, organic graft onto your body
+[p149 s6.9] 148
+[p149 s6.9] CHAPTER 4 I DUNGEON MASTER'S TOOLS
+[p149 s10.6] BEASTS
+[p149 s10.6] d4 Desired Offering
+[p149 s8.1] Fresh meat
+[p149 s8.1] 2
+[p149 s8.1] A soothing melody
+[p149 s8.1] 3
+[p149 s8.1] Brightly colored beads, cloth, feathers, or string
+[p149 s8.1] 4
+[p149 s8.1] An old stuffed animal or other soft trinket
+[p149 s10.6] CELESTIALS
+[p149 s10.6] d4 Desired Offering
+[p149 s8.1] The tale of a heroic figure
+[p149 s8.1] 2
+[p149 s8.1] An oath to do three charitable deeds before dawn
+[p149 s8.1] 3
+[p149 s8.1] The crown of a defeated tyrant
+[p149 s8.1] 4
+[p149 s8.1] A holy relic or treasured family heirloom
+[p149 s10.6] CON STRUCTS
+[p149 s10.6] d4 Desired Offering
+[p149 s8.1] 1
+[p149 s8.1] Oil to apply to the construct's joints
+[p149 s8.1] 2
+[p149 s8.1] A magic item with charges, to be used as fuel
+[p149 s8.1] 3
+[p149 s8.1] A vessel infused with elemental power
+[p149 s8.1] 4
+[p149 s8.1] Adamantine or mithral components
+[p149 s10.6] DRAGONS
+[p149 s10.6] d4 Desired Offering
+[p149 s8.1] Gold or gems
+[p149 s8.1] 2
+[p149 s8.1] Anything from a draconic rival's hoard
+[p149 s8.1] 3
+[p149 s8.1] An antique passed down at least three generations
+[p149 s8.1] 4
+[p149 s8.1] A flattering artistic depiction of the dragon
+[p149 s10.6] ELE M E NTALS
+[p149 s10.6] d4 Desired Offering
+[p149 s8.1] A gem worth at least SO gp, which the creature eats
+[p149 s8.1] 2
+[p149 s8.1] An exceedingly pure sample of a favored element
+[p149 s8.1] 3
+[p149 s8.1] A way to return the elemental to its home plane
+[p149 s8.1] 4
+[p149 s8.1] Performing a dance from the elemental's home
+[p149 s8.1] plane
+[p149 s10.6] FEY
+[p149 s10.6] d4 Desired Offering
+[p149 s8.1] 1
+[p149 s8.1] The memory of your first kiss
+[p149 s8.1] 2
+[p149 s8.1] The color of your eyes
+[p149 s8.1] 3
+[p149 s8.1] An object of deep sentimental value to you
+[p149 s8.1] 4
+[p149 s8.1] Reciting a sublime poem
+[p149 s10.6] FI E N DS
+[p149 s10.6] d4 Desired Offering
+[p149 s8.1] Your soul
+[p149 s8.1] 2
+[p149 s8.1] A desecrated holy object
+[p149 s8.1] 3
+[p149 s8.1] Blood from a living or recently slain loved one
+[p149 s8.1] 4
+[p149 s8.1] Breaking a sacred promise in the fiend's presence
+[p150 s10.6] GIANTS
+[p150 s10.6] d4 Desired Offering
+[p150 s8.1] A dwarf admitting giant-craft to be superior to
+[p150 s8.1] dwarf-craft
+[p150 s8.1] 2
+[p150 s8.1] A strong working animal
+[p150 s8.1] 3
+[p150 s8.1] M ultiple barrels of ale
+[p150 s8.1] 4
+[p150 s8.1] Treasure stolen from a rival giant
+[p150 s10.6] HU MANOIDS
+[p150 s10.6] d4 Desired Offering
+[p150 s8.1] Promising to find a lost item of great importance to
+[p150 s8.1] their culture
+[p150 s8.1] 2
+[p150 s8.1] Challenging them to a type of friendly contest, such
+[p150 s8.1] as dancing, singing, or drinking
+[p150 s8.1] 3
+[p150 s8.1] Recovering something they've lost
+[p150 s8.1] 4
+[p150 s8.1] I nformation on a foe's secrets or weaknesses
+[p150 s10.6] MONSTROSITIES
+[p150 s10.6] d4 Desired Offering
+[p150 s8.1] Dislodging the stuck scraps of the creature's last
+[p150 s8.1] meal
+[p150 s8.1] 2
+[p150 s8.1] The creature's favorite food
+[p150 s8.1] 3
+[p150 s8.1] Driving off the creature's rival
+[p150 s8.1] 4
+[p150 s8.1] Making movements that mimic the monster's mat
+[p150 s8.1] ing dance
+[p150 s10.6] OOZES
+[p150 s10.6] d4 Desired Offering
+[p150 s8.1] A vial of putrid liquids
+[p150 s8.1] 2
+[p150 s8.1] A cloth bearing a noxious odor
+[p150 s8.1] 3
+[p150 s8.1] Bones or metal, which the ooze promptly absorbs
+[p150 s8.1] 4
+[p150 s8.1] A gallon of any effervescent fluid
+[p150 s10.6] PLANTS
+[p150 s10.6] d4 Desired Offering
+[p150 s8.1] A pound of mulch
+[p150 s8.1] 2
+[p150 s8.1] Water from a spring infused with Feywild energy
+[p150 s8.1] 3
+[p150 s8.1] Clearing invasive vegetation from the creature's
+[p150 s8.1] territory
+[p150 s8.1] 4
+[p150 s8.1] Destroying all axes and fire-making implements the
+[p150 s8.1] party carries
+[p150 s10.6] U N DEAD
+[p150 s10.6] d4 Desired Offering
+[p150 s8.1] A vial of blood
+[p150 s8.1] 2
+[p150 s8.1] A personal memento from the creature's past
+[p150 s8.1] 3
+[p150 s8.1] Materials, tools, or the skills to sun-proof a crum
+[p150 s8.1] bling mausoleum
+[p150 s8.1] 4
+[p150 s8.1] Completing a task the creature was unable to finish
+[p150 s8.1] in life
+[p150 s7.2] C HAPTER 4 I DUNGEON MASTER'S TOOLS
+[p150 s7.2] 149

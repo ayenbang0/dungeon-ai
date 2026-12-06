@@ -1,0 +1,196 @@
+# Creating Additional Common Items (xanathar-s-guide-to-everything pp141-141) tables=[]
+[p141 s9.1] WAND OF CONDUCTING
+[p141 s9.8] Wand, common
+[p141 s9.6] This wand has 3 charges. While holding it, you can use
+[p141 s9.6] an action to expend 1 of its charges and create orches-
+[p141 s9.6] tral music by waving it around. The music can be heard
+[p141 s9.6] out to a range of 60 feet and ends when you stop wav-
+[p141 s9.6] ing the wand.
+[p141 s10.1] The wand regains all expended charges daily at dawn.
+[p141 s10.1] If you expend the wand's last charge, roll a d20. On a
+[p141 s10.1] 1, a sad tuba sound plays as the wand crumbles to dust
+[p141 s10.1] and is destroyed.
+[p141 s9.1] WAND OF PYROTECHNICS
+[p141 s9.6] Wand, comm on
+[p141 s9.6] This wand has 7 charges. While holding it, you can use
+[p141 s9.6] an action to expend 1 of its charges and create a harm-
+[p141 s9.8] less burst of multicolored light at a point you can see
+[p141 s9.8] up to 60 feet away. The burst of light is accompanied
+[p141 s9.8] by a crackJing noise that can be heard up to 300 feet
+[p141 s9.8] away. The light is as bright as a torch flame but lasts
+[p141 s9.8] only a second.
+[p141 s10.1] The wand regains 1d6 + 1 expended charges daily at
+[p141 s10.1] dawn. If you expend the wand's last charge, roll a d20.
+[p141 s10.1] On a 1, the wand erupts in a harmless pyrotechnic dis-
+[p141 s10.1] play and is destroyed.
+[p141 s9.1] WAND OF SCOWLS
+[p141 s9.8] Wand, common
+[p141 s9.8] This wand has 3 charges. While holding it, you can use
+[p141 s9.8] an action to expend 1 of its charges and target a human-
+[p141 s9.8] oid you can see within 30 feet of you. The target must
+[p141 s9.8] succeed on a DC 10 Charisma saving throw or be forced
+[p141 s9.8] to scowl for 1 minute.
+[p141 s10.1] The wand regains all expended charges daily at dawn.
+[p141 s10.1] If you expend the wand's last charge, roll a d20. On a 1,
+[p141 s9.9] the wand transforms into a wand of smiles.
+[p141 s9.0] WAND OF SMILES
+[p141 s9.8] Wand, common
+[p141 s9.8] This wand has 3 charges. While holding it, you can use
+[p141 s9.6] an action to expend 1 of its charges and target a human-
+[p141 s9.6] oid you can see within 30 feet of you. The target must
+[p141 s9.6] succeed on a DC 10 Charisma saving throw or be forced
+[p141 s9.6] to smile for 1 minute.
+[p141 s10.1] The wand regains all expended charges daily at dawn.
+[p141 s10.1] lf you expend the wand's last charge, roll a d20. On a 1,
+[p141 s9.6] the wand transforms into a wand of scowls.
+[p141 s7.6] CREATING ADDITIONAL COMMON ITEMS
+[p141 s8.1] The "Special Features" section in chapter 7 of the Dungeon
+[p141 s8.5] Master's Guide is useful if you want to design other com-
+[p141 s8.5] mon magic items. For example, the What Minor Property
+[p141 s8.5] Does It Have? table might inspire you to create a magic
+[p141 s8.5] item that allows a character to speak and understand the
+[p141 s8.5] Goblin language (based on the table's Language property),
+[p141 s8.5] a magic item that glows in the presence of fiends (based
+[p141 s8.5] on the Sentinel property), or a magic item that projects
+[p141 s8.5] its user's voice over a great distance (based on the Wa r
+[p141 s8.5] Leader property).
+[p141 s7.1] CHAPTER 2 I DUNCEON MASTER'S TOOLS
+[p141 s11.3] MAGIC ITEM TABLES
+[p141 s10.1] The tables in this section classify the magic items from
+[p141 s9.7] the Dungeon Master's Guide and the new items pre-
+[p141 s9.7] sented here into minor items and major items, then sep-
+[p141 s9.7] arate the items in each group according to rarity. Each
+[p141 s9.7] table entry includes the item's type and an indication of
+[p141 s9.7] whether the item requires attunement. Artifacts aren't
+[p141 s9.7] included here; they are beyond even major items in
+[p141 s9.7] power a nd importance.
+[p141 s8.8] MINOR ITEMS, COMMON
+[p141 s8.6] Item
+[p141 s8.6] Type
+[p141 s8.6] Attune?
+[p141 s8.2] Armor of gleaming
+[p141 s8.2] Armor
+[p141 s8.2] No
+[p141 s8.1] Bead of nourishment
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Bead of refreshment
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Boots of false tracks
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Candle of the deep
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Cast-off armor
+[p141 s8.1] Armor
+[p141 s8.1] No
+[p141 s8.1] Charlatan's die
+[p141 s8.1] Wondrous item
+[p141 s8.1] Yes
+[p141 s8.1] Cloak of billowing
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Cloak of many fashions
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Clockwork amulet
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Clothes of mending
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Dark shard amulet
+[p141 s8.1] Wondrous item
+[p141 s8.1] Yes (warlock)
+[p141 s8.1] Dread helm
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Ear horn of hearing
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Enduring spellbook
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Ersatz eye
+[p141 s8.1] Wondrous item
+[p141 s8.1] Yes
+[p141 s8.1] Hat of vermin
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Hat of wizardry
+[p141 s8.1] Wondrous item
+[p141 s8.1] Yes (wizard)
+[p141 s8.1] Heward's handy spice
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.2] pouch
+[p141 s8.2] Horn of silent alarm
+[p141 s8.2] Wondrous item
+[p141 s8.2] No
+[p141 s8.2] Instrument of illusions
+[p141 s8.2] Wondrous item
+[p141 s8.2] Yes
+[p141 s8.2] Instrument of scribing
+[p141 s8.2] Wondrous item
+[p141 s8.2] Yes
+[p141 s8.1] Lock of trickery
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.2] Moon-touched sword
+[p141 s8.2] Weapon
+[p141 s8.2] No
+[p141 s8.1] Mystery key
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Orb of direction
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.4] Orb of time
+[p141 s8.4] Wondrous item
+[p141 s8.4] No
+[p141 s8.1] Perfume of bewitching
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Pipe of smoke monsters
+[p141 s8.1] Wondrous item No
+[p141 s8.1] Pole of angling
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Pole of collapsing
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Pot of awakening
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Potion of climbing
+[p141 s8.1] Potion
+[p141 s8.1] No
+[p141 s8.1] Potion of healing
+[p141 s8.1] Potion
+[p141 s8.1] No
+[p141 s8.1] Rope of mending
+[p141 s8.1] Wondrous item
+[p141 s8.1] No
+[p141 s8.1] Ruby of the war mage
+[p141 s8.1] Wondrous item
+[p141 s8.1] Yes (spellcaster)
+[p141 s8.1] Shield of expression
+[p141 s8.1] Armor
+[p141 s8.1] No
+[p141 s8.1] Smoldering armor
+[p141 s8.1] Armor
+[p141 s8.1] No
+[p141 s8.1] Spell scroll (cantrip)
+[p141 s8.1] Scroll
+[p141 s8.1] No
+[p141 s8.1] Spell scroll (1st level)
+[p141 s8.1] Scroll
+[p141 s8.1] No
+[p141 s8.2] Staff of adornment
+[p141 s8.2] Staff
+[p141 s8.2] No
+[p141 s8.2] Staff of birdcalls
+[p141 s8.2] Staff
+[p141 s8.2] No

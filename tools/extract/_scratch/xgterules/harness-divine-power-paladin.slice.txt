@@ -1,0 +1,13 @@
+# Harness Divine Power slice lines 7-19
+[p54 s9.8] HARNESS DIVINE POWER
+[p54 s9.4] 3rd-level paladin feature
+[p54 s9.4] You can expend a use of your Channel Divinity
+[p54 s9.4] to fuel your spells. As a bonus action, you touch
+[p54 s9.4] your holy symbol, utter a prayer, and regain one
+[p54 s9.4] expended spell slot, the level of which can be no
+[p54 s9.4] higher than half your proficiency bonus (rounded
+[p54 s9.4] up). The number of times you can use this feature is
+[p54 s9.4] based on the level you've reached in this class: 3rd
+[p54 s9.4] level, once; 7th level, twice; and 15th level, thrice.
+[p54 s9.4] You regain all expended uses when you finish a
+[p54 s9.4] long rest.

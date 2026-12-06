@@ -1,0 +1,93 @@
+# Potter's Tools (xanathar-s-guide-to-everything pp85-85) tables=[{'kind': 'dc', 'name': "Potter's Tools"}]
+[p85 s9.0] POTTER'S TOOLS
+[p85 s9.0] Potter's tools are used to create a variety of ceramic ob-
+[p85 s9.0] jects, most typically pots and similar vessels.
+[p85 s9.8] Comp onents. Potter's tools include potter's needles,
+[p85 s9.8] ribs, scrapers, a knife, and calipers.
+[p85 s9.9] History. Your expertise a ids you in identifying ce-
+[p85 s9.9] ramic objects, including when they were created and
+[p85 s9.9] their likely place or culture of origin.
+[p85 s9.7] Investigation, Perception. You gain additional ins ight
+[p85 s9.7] when inspecting ceramics, uncovering clues others
+[p85 s9.7] would overlook by spotting minor irregularities.
+[p85 s9.9] Reconstruction. By examining pottery shards, you
+[p85 s9.9] can determine an object's original, intact form and its
+[p85 s9.9] likely purpose.
+[p85 s7.6] P OTT ER'S TOO LS
+[p85 s8.7] Activity
+[p85 s8.5] Determine what a vessel once held
+[p85 s8.5] Create a serviceable pot
+[p85 s8.5] Find a weak point in a ceramic o bject
+[p85 s9.1] SMITH'S TOOLS
+[p85 s8.2] DC
+[p85 s8.6] 10
+[p85 s8.6] 15
+[p85 s8.6] 20
+[p85 s9.7] Smith's tools allow you to work metal, beating it to
+[p85 s9.7] alter its s hape, repair damage, or work raw ingots into
+[p85 s9.7] useful items.
+[p85 s9.7] Components. Smith's tools include hammers, tongs,
+[p85 s9.7] charcoal, rags, and a whetstone.
+[p85 s6.9] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p85 s9.8] Arcana and History. Your expertise lends you ad-
+[p85 s9.8] ditional insight when examining metal objects, s uch
+[p85 s9.8] as weapons.
+[p85 s9.6] Investigation. You can spot clues and make deduc-
+[p85 s9.6] tions that others might overlook when an investigation
+[p85 s9.6] involves armor, weapons, or other metalwork.
+[p85 s9.7] Repair. With access to your tools and an open flame
+[p85 s9.7] bot enough to make metal pliable, you can restore 10 hit
+[p85 s9.7] points to a damaged metal object for each hour of work.
+[p85 s7.6] S MITH'S T OOLS
+[p85 s8.7] Activity
+[p85 s8.5] Sharpen a dull blade
+[p85 s8.5] Repair a suit of armor
+[p85 s8.5] Sunder a nonmagical metal object
+[p85 s9.2] THIEVES' TOOLS
+[p85 s8.2] DC
+[p85 s8.6] 10
+[p85 s8.6] 15
+[p85 s8.6] 15
+[p85 s9.4] Perhaps the most common tools used by adventurers,
+[p85 s9.4] thieves' tools are designed for picking locks and foiling
+[p85 s9.4] traps. Proficiency with the tools a lso grants you a gen-
+[p85 s9.4] eral knowledge of traps and locks.
+[p85 s9.5] Comp onents. Thieves' tools include a small file, a set
+[p85 s9.5] of lock picks, a small mirror mounted on a metal handle,
+[p85 s9.5] a set of narrow-bladed scissors, and a pair of pliers.
+[p85 s9.5] History. Your knowledge of traps grants you insight
+[p85 s9.5] when answering questions about locations that are re-
+[p85 s9.5] nowned for their traps.
+[p85 s9.5] Investigation and Perception. You gain additional in-
+[p85 s9.5] sight when looking for traps, because you have learned
+[p85 s9.5] a variety of common s igns that betray their presence.
+[p85 s10.1] Set a Trap. Just as you can disable traps, you can als o
+[p85 s10.1] set them. As part of a short rest, you can create a trap
+[p85 s9.4] using items you have on hand. The total of your check
+[p85 s9.4] becomes the DC for someone else's attempt to discover
+[p85 s9.4] or disable the trap. The trap deals damage appropriate
+[p85 s9.4] to the materials used in crafting it (such as poison or a
+[p85 s9.4] weapon) or damage equal to half the total of your check,
+[p85 s9.4] whichever the DM deems appropriate.
+[p85 s8.5] THI EVES' T OOLS
+[p85 s8.7] Activity
+[p85 s8.4] Pick a lock
+[p85 s8.0] Disable a trap
+[p85 s9.1] TINKER'S TOOLS
+[p85 s8.2] DC
+[p85 s8.4] Varies
+[p85 s8.4] Varies
+[p85 s9.4] A set of tinker's tools is designed to enable you to repair
+[p85 s9.4] many munda ne objects. Though you can't manufacture
+[p85 s9.4] much with tinker's tools, you can mend torn clothes,
+[p85 s9.4] sharpen a worn sword, and patch a tattered suit of
+[p85 s9.4] chain m ail.
+[p85 s9.8] Components. Tinker's tools include a variety of hand
+[p85 s9.8] tools, thread, needles, a whetstone, scraps of cloth a nd
+[p85 s9.8] leather, and a small pot of glue.
+[p85 s9.9] History. You can determine the age and origin of ob-
+[p85 s9.9] jects, even if you have only a few pieces remaining from
+[p85 s9.4] the original.
+[p85 s9.6] Investigation. When you inspect a damaged ob-
+[p85 s9.6] ject, you gain knowledge of how it was damaged and
+[p85 s9.5] how long ago.

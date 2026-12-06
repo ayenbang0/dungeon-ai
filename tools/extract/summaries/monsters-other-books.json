@@ -1,0 +1,320 @@
+{
+ "_note": "Own-words condensed text for tools/extract/monsters-other-books.py: per monster a summary, text per printed trait/action name, 'scaling' for blocks whose AC/HP are formulas, 'extra' riders for generated attack texts, 'nums' numbers allowed beyond the printed item text.",
+ "monsters": {
+  "Larva": {
+   "summary": "A wretched soul reshaped into a maggot-like fiend in the Lower Planes; weak, slow and harmless alone, it is mostly a food source or plaything for greater fiends and hags.",
+   "text": {}
+  },
+  "Giant Fly": {
+   "summary": "Oversized fly that the Figurine of Wondrous Power (ebony fly) turns into; it serves as a flying mount and has no attacks. The book prints no challenge rating for it (stored as CR 0, 0 XP).",
+   "text": {}
+  },
+  "Tiny Servant": {
+   "summary": "Tiny animated object made by the tiny servant spell; it obeys its creator, climbs walls and fights with a slam. The book prints no challenge rating for it (stored as CR 0, 0 XP).",
+   "text": {}
+  },
+  "Clawfoot Raptor": {
+   "summary": "Fast, feathered bipedal dinosaur ridden by Talenta halflings in Eberron; it charges in to knock prey down and then savages it with claws and bite.",
+   "text": {
+    "Pounce": "After moving at least 30 feet straight at a creature and hitting it with a claw attack in the same turn, the target must make a DC 13 Strength save or fall prone; against a prone target the raptor can bite as a bonus action."
+   }
+  },
+  "Aberrant Spirit": {
+   "summary": "Alien spirit called by the summon aberration spell (4th level or higher) in one of three forms: beholderkin, slaad or star spawn. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Regeneration (Slaad Only)": "Slaad form: regains 5 hit points at the start of each of its turns if it has at least 1 hit point.",
+    "Whispering Aura (Star Spawn Only)": "Star spawn form: at the start of each of its turns, unless it is incapacitated, every creature within 5 feet must pass a Wisdom save against the caster's spell save DC or take 2d6 psychic damage.",
+    "Multiattack": "Makes a number of attacks equal to half the spell's level, rounded down.",
+    "Claws (Slaad Only)": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d10 + 3 + the spell's level slashing damage, and a creature hit can't regain hit points until the start of the spirit's next turn.",
+    "Eye Ray (Beholderkin Only)": "Ranged spell attack using the caster's spell attack modifier, range 150 ft., one creature. Hit: 1d8 + 3 + the spell's level psychic damage.",
+    "Psychic Slam (Star Spawn Only)": "Melee spell attack using the caster's spell attack modifier, reach 5 ft., one creature. Hit: 1d8 + 3 + the spell's level psychic damage."
+   },
+   "scaling": "AC is 11 + the spell's level (natural armor); hit points are 40 + 10 for each spell level above 4th; proficiency bonus equals the caster's. Stored values are for a 4th-level casting: AC 15, 40 hit points. The fly and hover speeds belong to the beholderkin form only."
+  },
+  "Bestial Spirit": {
+   "summary": "Nature spirit called by the summon beast spell (2nd level or higher) in air, land or water form. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Flyby (Air Only)": "Air form: flying out of an enemy's reach provokes no opportunity attack.",
+    "Pack Tactics (Land and Water Only)": "Land and water forms: advantage on attack rolls against a creature when an ally of the spirit that isn't incapacitated is within 5 feet of that creature.",
+    "Water Breathing (Water Only)": "Water form: can breathe only underwater.",
+    "Multiattack": "Makes a number of attacks equal to half the spell's level, rounded down.",
+    "Maul": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d8 + 4 + the spell's level piercing damage."
+   },
+   "scaling": "AC is 11 + the spell's level (natural armor); hit points are 20 (air form) or 30 (land and water forms) + 5 for each spell level above 2nd; proficiency bonus equals the caster's. Stored values are for a 2nd-level casting in land or water form: AC 13, 30 hit points. Climb, fly and swim speeds each belong to one form."
+  },
+  "Celestial Spirit": {
+   "summary": "Radiant spirit called by the summon celestial spell (5th level or higher) as an avenger (archer) or a defender (warrior and healer). Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Multiattack": "Makes a number of attacks equal to half the spell's level, rounded down.",
+    "Radiant Bow (Avenger Only)": "Ranged weapon attack using the caster's spell attack modifier, range 150/600 ft. Hit: 2d6 + 2 + the spell's level radiant damage.",
+    "Radiant Mace (Defender Only)": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d10 + 3 + the spell's level radiant damage, and the spirit or another creature it can see within 10 feet of the target gains 1d10 temporary hit points.",
+    "Healing Touch (1/Day)": "Touches another creature, which regains 2d8 + the spell's level hit points."
+   },
+   "scaling": "AC is 11 + the spell's level (natural armor), plus 2 more in defender form; hit points are 40 + 10 for each spell level above 5th; proficiency bonus equals the caster's. Stored values are for a 5th-level casting in avenger form: AC 16, 40 hit points."
+  },
+  "Construct Spirit": {
+   "summary": "Animated spirit called by the summon construct spell (4th level or higher) in clay, metal or stone form. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Heated Body (Metal Only)": "Metal form: a creature that touches it, or hits it with a melee attack from within 5 feet, takes 1d10 fire damage.",
+    "Stony Lethargy (Stone Only)": "Stone form: when a creature it can see starts its turn within 10 feet, the spirit can force a Wisdom save against the caster's spell save DC; on a failure the creature can't take reactions and its speed is halved until the start of its next turn.",
+    "Multiattack": "Makes a number of attacks equal to half the spell's level, rounded down.",
+    "Slam": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d8 + 4 + the spell's level bludgeoning damage.",
+    "Berserk Lashing (Clay Only)": "Clay form: when it takes damage, it slams a random creature within 5 feet; if none is in reach, it moves up to half its speed toward a visible enemy without provoking opportunity attacks."
+   },
+   "scaling": "AC is 13 + the spell's level (natural armor); hit points are 40 + 15 for each spell level above 3rd; proficiency bonus equals the caster's. Stored values are for a 4th-level casting, the spell's lowest: AC 17, 55 hit points."
+  },
+  "Elemental Spirit": {
+   "summary": "Primordial spirit called by the summon elemental spell (4th level or higher) in air, earth, fire or water form. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Amorphous Form (Air, Fire, and Water Only)": "Air, fire and water forms: can squeeze through a gap as narrow as 1 inch without penalty.",
+    "Multiattack": "Makes a number of attacks equal to half the spell's level, rounded down.",
+    "Slam": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d10 + 4 + the spell's level damage, bludgeoning in air, earth and water form or fire in fire form."
+   },
+   "scaling": "AC is 11 + the spell's level (natural armor); hit points are 50 + 10 for each spell level above 4th; proficiency bonus equals the caster's. Stored values are for a 4th-level casting: AC 15, 50 hit points. Burrow, fly/hover and swim speeds, the acid, lightning, thunder, piercing and slashing resistances and the fire immunity each belong to one form, as noted in the lists."
+  },
+  "Fey Spirit": {
+   "summary": "Capricious spirit called by the summon fey spell (3rd level or higher) in a fuming, mirthful or tricksy mood. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Multiattack": "Makes a number of attacks equal to half the spell's level, rounded down.",
+    "Shortsword": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d6 + 3 + the spell's level piercing damage plus 1d6 force damage.",
+    "Fey Step": "Teleports up to 30 feet to an unoccupied space it can see, then gets an effect by mood. Fuming: advantage on its next attack roll this turn. Mirthful: one creature it can see within 10 feet must pass a Wisdom save against the caster's spell save DC or be charmed by the caster and the fey for 1 minute or until it takes damage. Tricksy: fills a 5-foot cube within 5 feet with magical darkness until the end of its next turn."
+   },
+   "scaling": "AC is 12 + the spell's level (natural armor); hit points are 30 + 10 for each spell level above 3rd; proficiency bonus equals the caster's. Stored values are for a 3rd-level casting: AC 15, 30 hit points."
+  },
+  "Fiendish Spirit": {
+   "summary": "Infernal spirit called by the summon fiend spell (6th level or higher) as a demon, devil or yugoloth. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Death Throes (Demon Only)": "Demon form: when it drops to 0 hit points or the spell ends, it explodes; each creature within 10 feet makes a Dexterity save against the caster's spell save DC, taking 2d10 + the spell's level fire damage on a failure or half as much on a success.",
+    "Devil's Sight (Devil Only)": "Devil form: magical darkness doesn't block its darkvision.",
+    "Magic Resistance": "Advantage on saving throws against spells and other magical effects.",
+    "Multiattack": "Makes a number of attacks equal to half the spell's level, rounded down.",
+    "Bite (Demon Only)": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d12 + 3 + the spell's level necrotic damage.",
+    "Claws (Yugoloth Only)": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d8 + 3 + the spell's level slashing damage. Hit or miss, it can then teleport up to 30 feet to an unoccupied space it can see.",
+    "Hurl Flame (Devil Only)": "Ranged spell attack using the caster's spell attack modifier, range 150 ft. Hit: 2d6 + 3 + the spell's level fire damage; an unattended flammable object hit catches fire."
+   },
+   "scaling": "AC is 12 + the spell's level (natural armor); hit points are 50 (demon), 40 (devil) or 60 (yugoloth) + 15 for each spell level above 6th; proficiency bonus equals the caster's. Stored values are for a 6th-level casting in demon form, the first one printed: AC 18, 50 hit points. The climb speed belongs to the demon form and the fly speed to the devil form."
+  },
+  "Shadow Spirit": {
+   "summary": "Spirit of dread from the Shadowfell called by the summon shadowspawn spell (3rd level or higher), shaped by fury, despair or fear. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Terror Frenzy (Fury Only)": "Fury form: advantage on attack rolls against frightened creatures.",
+    "Weight of Sorrow (Despair Only)": "Despair form: any creature other than the caster that starts its turn within 5 feet has its speed reduced by 20 feet until the start of its next turn.",
+    "Multiattack": "Makes a number of attacks equal to half the spell's level, rounded down.",
+    "Chilling Rend": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d12 + 3 + the spell's level cold damage.",
+    "Dreadful Scream (1/Day)": "Each creature within 30 feet must pass a Wisdom save against the caster's spell save DC or be frightened of the spirit for 1 minute, repeating the save at the end of each of its turns.",
+    "Shadow Stealth (Fear Only)": "Fear form: takes the Hide action while in dim light or darkness."
+   },
+   "scaling": "AC is 11 + the spell's level (natural armor); hit points are 35 + 15 for each spell level above 3rd; proficiency bonus equals the caster's. Stored values are for a 3rd-level casting: AC 14, 35 hit points."
+  },
+  "Undead Spirit": {
+   "summary": "Restless dead called by the summon undead spell (3rd level or higher) in ghostly, putrid or skeletal form. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Festering Aura (Putrid Only)": "Putrid form: any creature other than the caster that starts its turn within 5 feet must pass a Constitution save against the caster's spell save DC or be poisoned until the start of its next turn.",
+    "Incorporeal Passage (Ghostly Only)": "Ghostly form: moves through creatures and objects as difficult terrain; ending a turn inside an object shunts it to the nearest free space and deals 1d10 force damage per 5 feet moved.",
+    "Multiattack": "Makes a number of attacks equal to half the spell's level, rounded down.",
+    "Deathly Touch (Ghostly Only)": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft., one creature. Hit: 1d8 + 3 + the spell's level necrotic damage, and the creature must pass a Wisdom save against the caster's spell save DC or be frightened of the spirit until the end of its next turn.",
+    "Grave Bolt (Skeletal Only)": "Ranged spell attack using the caster's spell attack modifier, range 150 ft. Hit: 2d4 + 3 + the spell's level necrotic damage.",
+    "Rotting Claw (Putrid Only)": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d6 + 3 + the spell's level slashing damage; a poisoned target must also pass a Constitution save against the caster's spell save DC or be paralyzed until the end of its next turn."
+   },
+   "scaling": "AC is 11 + the spell's level (natural armor); hit points are 30 (ghostly and putrid) or 20 (skeletal) + 10 for each spell level above 3rd; proficiency bonus equals the caster's. Stored values are for a 3rd-level casting in ghostly or putrid form: AC 14, 30 hit points. The fly/hover speed belongs to the ghostly form."
+  },
+  "Dancing Item": {
+   "summary": "Large or smaller object animated by a College of Creation bard's Animating Performance (6th level). Its attack bonus, save DCs and some damage use the controlling character's spell attack modifier, spell save DC and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Immutable Form": "Immune to any spell or effect that would change its form.",
+    "Irrepressible Dance": "Unless incapacitated, when a creature starts its turn within 10 feet, the item can raise or lower that creature's walking speed by 10 feet until the end of the turn.",
+    "Force-Empowered Slam": "Melee weapon attack using the bard's spell attack modifier, reach 5 ft., one target it can see. Hit: 1d10 + PB force damage."
+   },
+   "scaling": "Hit points are 10 + five times the bard's level; proficiency bonus equals the bard's. Stored value is for a 6th-level bard (proficiency bonus +3): 40 hit points. Its size is whatever the animated item's is, up to Large."
+  },
+  "Wildfire Spirit": {
+   "summary": "Fiery spirit summoned by a Circle of Wildfire druid (2nd level) with Wild Shape. Its attack bonus, save DCs and some damage use the controlling character's spell attack modifier, spell save DC and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Flame Seed": "Ranged weapon attack using the druid's spell attack modifier, range 60 ft., one target it can see. Hit: 1d6 + PB fire damage.",
+    "Fiery Teleportation": "The spirit and any willing creatures of the druid's choice within 5 feet of it teleport up to 15 feet to unoccupied spaces the druid can see; each creature within 5 feet of the space it left must pass a Dexterity save against the druid's spell save DC or take 1d6 + PB fire damage."
+   },
+   "scaling": "Hit points are 5 + five times the druid's level; proficiency bonus equals the druid's. Stored value is for a 2nd-level druid (proficiency bonus +2): 15 hit points."
+  },
+  "Beast of the Land": {
+   "summary": "Land-bound primal beast. Primal companion of a Beast Master ranger (3rd level); it acts on the ranger's turn and uses the ranger's spell attack modifier, spell save DC and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Charge": "After moving at least 20 feet straight at a target and hitting it with its maul in the same turn, it deals an extra 1d6 slashing damage, and a creature must pass a Strength save against the ranger's spell save DC or be knocked prone.",
+    "Primal Bond": "The ranger can add their proficiency bonus to any ability check or saving throw the beast makes.",
+    "Maul": "Melee weapon attack using the ranger's spell attack modifier, reach 5 ft. Hit: 1d8 + 2 + PB slashing damage."
+   },
+   "scaling": "AC is 13 + PB (natural armor); hit points are 5 + five times the ranger's level (d8 Hit Dice equal to the ranger's level). Stored values are for a 3rd-level ranger (proficiency bonus +2): AC 15, 20 hit points."
+  },
+  "Beast of the Sea": {
+   "summary": "Aquatic primal beast. Primal companion of a Beast Master ranger (3rd level); it acts on the ranger's turn and uses the ranger's spell attack modifier, spell save DC and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Amphibious": "Breathes both air and water.",
+    "Primal Bond": "The ranger can add their proficiency bonus to any ability check or saving throw the beast makes.",
+    "Binding Strike": "Melee weapon attack using the ranger's spell attack modifier, reach 5 ft. Hit: 1d6 + 2 + PB piercing or bludgeoning damage (ranger's choice), and the target is grappled with an escape DC equal to the ranger's spell save DC; while it holds that grapple the beast can't use this attack on anyone else."
+   },
+   "scaling": "AC is 13 + PB (natural armor); hit points are 5 + five times the ranger's level (d8 Hit Dice equal to the ranger's level). Stored values are for a 3rd-level ranger (proficiency bonus +2): AC 15, 20 hit points."
+  },
+  "Beast of the Sky": {
+   "summary": "Winged primal beast. Primal companion of a Beast Master ranger (3rd level); it acts on the ranger's turn and uses the ranger's spell attack modifier, spell save DC and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Flyby": "Flying out of an enemy's reach provokes no opportunity attack.",
+    "Primal Bond": "The ranger can add their proficiency bonus to any ability check or saving throw the beast makes.",
+    "Shred": "Melee weapon attack using the ranger's spell attack modifier, reach 5 ft. Hit: 1d4 + 3 + PB slashing damage."
+   },
+   "scaling": "AC is 13 + PB (natural armor); hit points are 4 + four times the ranger's level (d6 Hit Dice equal to the ranger's level). Stored values are for a 3rd-level ranger (proficiency bonus +2): AC 15, 16 hit points."
+  },
+  "Mighty Servant of Leuk-o": {
+   "summary": "Huge walking war machine of legend, an artifact that a crew pilots from inside; it smashes with a force-charged fist, leaps onto foes and regenerates. It prints a proficiency bonus of +7 but no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Immutable Existence": "Immune to any spell or effect that would change its form or send it to another plane.",
+    "Magic Resistant Construction": "Advantage on saving throws against spells and other magical effects, and spell attacks against it have disadvantage.",
+    "Regeneration": "Regains 10 hit points at the start of its turn; at 0 hit points this stops working until an attuned creature spends 24 hours repairing it or it takes lightning damage.",
+    "Standing Leap": "Long jumps up to 50 feet and high jumps up to 25 feet, with or without a running start.",
+    "Unusual Nature": "Needs no air, food, drink or sleep.",
+    "Crushing Leap": "After jumping at least 25 feet during its move, it can land on a space holding other creatures; each is pushed to an unoccupied space within 5 feet and makes a DC 25 Dexterity save, taking 26 (4d12) bludgeoning damage and falling prone on a failure, or half damage without falling on a success."
+   },
+   "extra": {
+    "Destructive Fist": "an object hit takes triple damage"
+   }
+  },
+  "Juvenile Mimic": {
+   "summary": "Tiny offspring of a mimic colony that can pass for an ordinary object, cling to walls and speak telepathically; it bites with acidic saliva.",
+   "text": {
+    "False Appearance (Object Form Only)": "In object form, it is indistinguishable from an ordinary object while it stays motionless.",
+    "Spider Climb": "Climbs difficult surfaces, even upside down on ceilings, without an ability check.",
+    "Shape-Shift": "Turns into an object or back into its amorphous true form; its statistics stay the same, carried equipment doesn't change, and it reverts to its true form when it dies."
+   }
+  },
+  "Decapus": {
+   "summary": "Ten-armed tree-dwelling ambusher that hangs from branches or ceilings, grabbing passers-by with its tentacles and biting whatever it holds.",
+   "text": {
+    "Multiattack": "Makes two attacks: one bite and one with its tentacles.",
+    "Bite": "Melee weapon attack, +4 to hit, reach 5 ft., only against a creature it is grappling. Hit: 2d4+2 piercing damage.",
+    "Tentacles": "Melee weapon attack, +4 to hit, reach 10 ft. Hit: 9d4+2 bludgeoning damage, or only 5d4+2 if it is grappling a different creature or is standing on the ground or floor. Unless it already grapples a creature, the target is also grappled (escape DC 14) and restrained while the grapple lasts."
+   },
+   "nums": {
+    "Bite": [
+     "4",
+     "2"
+    ]
+   }
+  },
+  "Geonid": {
+   "summary": "Small stone-shelled elemental of underground lakes and caves that hides as a boulder; geonids trade with tortles and can read the passage of creatures from stone.",
+   "text": {
+    "Boulder Guise": "Fully withdrawn into its shell, it can't see and looks exactly like a small boulder.",
+    "Stone Tell": "Touches stone and learns what kinds of creatures, and how many of each, have been within 10 feet of it in the past 24 hours, but not who they were."
+   }
+  },
+  "Topi": {
+   "summary": "Undead creature of the Chult jungle, the risen corpse of a tortle or other humanoid that scratches victims with venomous claws and shrugs off killing blows.",
+   "text": {
+    "Turn Resistance": "Advantage on saving throws against effects that turn undead.",
+    "Undead Fortitude": "When damage would drop it to 0 hit points, it makes a Constitution save with DC 5 + the damage taken; on a success it stays at 1 hit point. Radiant damage and critical hits bypass this.",
+    "Venomous Claws": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d4+2 slashing plus 1d4 poison damage, and the target must pass a DC 11 Constitution save or be poisoned until the end of its next turn."
+   }
+  },
+  "Tortle": {
+   "summary": "Turtle-like humanoid wanderer who carries its home on its back; a sturdy fighter with claws, staff or crossbow that can retreat into its shell.",
+   "text": {
+    "Hold Breath": "Can hold its breath for 1 hour.",
+    "Quarterstaff": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+2 bludgeoning damage, or 1d8+2 when wielded two-handed.",
+    "Shell Defense": "Pulls into its shell: +4 bonus to AC and advantage on Strength and Constitution saves, but it is prone, has speed 0, has disadvantage on Dexterity saves, can't take reactions and can only use a bonus action to come out."
+   },
+   "nums": {
+    "Shell Defense": [
+     "4"
+    ]
+   }
+  },
+  "Tortle Druid": {
+   "summary": "Tortle nature priest who casts druid spells such as thunderwave and hold person alongside claws, staff and shell defense.",
+   "text": {
+    "Hold Breath": "Can hold its breath for 1 hour.",
+    "Spellcasting": "4th-level druid spellcaster using Wisdom (spell save DC 12, +4 to hit with spell attacks). Cantrips at will: druidcraft, guidance, produce flame. 1st level (4 slots): animal friendship, cure wounds, speak with animals, thunderwave. 2nd level (3 slots): darkvision, hold person.",
+    "Quarterstaff": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+2 bludgeoning damage, or 1d8+2 when wielded two-handed.",
+    "Shell Defense": "Pulls into its shell: +4 bonus to AC and advantage on Strength and Constitution saves, but it is prone, has speed 0, has disadvantage on Dexterity saves, can't take reactions and can only use a bonus action to come out."
+   },
+   "nums": {
+    "Shell Defense": [
+     "4"
+    ]
+   }
+  },
+  "Boar": {
+   "summary": "Bad-tempered wild pig that charges to bowl foes over and keeps fighting after wounds that should drop it. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: its Relentless trait saves it from any blow under 7 damage that isn't a critical hit.",
+   "text": {
+    "Charge": "After moving at least 20 feet straight at a creature right before hitting it with a tusk, the target takes an extra 3 (1d6) slashing damage and must pass a DC 11 Strength save or be knocked prone.",
+    "Relentless (Recharges after the Boar Finishes a Short or Long Rest)": "When damage drops it to 0 hit points, it is left at 1 hit point instead, unless that damage was 7 or more or came from a critical hit. Usable again after a short or long rest."
+   }
+  },
+  "Constrictor Snake": {
+   "summary": "Large snake that bites and then coils around prey to crush it. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: its constriction grapple prints no escape DC.",
+   "text": {
+    "Constrict": "Melee weapon attack, +4 to hit, reach 5 ft., one creature. Hit: 1d8+2 bludgeoning damage, and the target is grappled and restrained while the grapple lasts; the snake can constrict only one target at a time."
+   }
+  },
+  "Crocodile": {
+   "summary": "Patient river ambusher that clamps its jaws on prey and holds on. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: its bite works on any target and its grapple prints no escape DC.",
+   "text": {
+    "Hold Breath": "Can hold its breath for 15 minutes.",
+    "Bite": "Melee weapon attack, +4 to hit, reach 5 ft., one target. Hit: 1d10+2 piercing damage, and the target is grappled and restrained while the grapple lasts; the crocodile can bite only that target meanwhile."
+   }
+  },
+  "Giant Eagle": {
+   "summary": "Noble, intelligent eagle large enough to carry a rider, often an ally of good-aligned folk. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: it understands Common only, not Auran.",
+   "text": {
+    "Keen Sight": "Advantage on Wisdom (Perception) checks that rely on sight.",
+    "Multiattack": "Makes two attacks: one with its beak and one with its talons."
+   }
+  },
+  "Mule": {
+   "summary": "Sure-footed pack animal that hauls loads like a larger beast. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: Sure-Footed lets it stay standing on a DC 10 Dexterity save.",
+   "text": {
+    "Beast of Burden": "Counts as a Large animal when working out its carrying capacity.",
+    "Sure-Footed": "When it would be knocked prone, it stays standing if it passes a DC 10 Dexterity save."
+   }
+  },
+  "Owl": {
+   "summary": "Nocturnal hunting bird and a common familiar, able to swoop in and out of reach. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: it has Keen Sight rather than Keen Hearing and Sight.",
+   "text": {
+    "Flyby": "Flying out of an enemy's reach provokes no opportunity attack.",
+    "Keen Sight": "Advantage on Wisdom (Perception) checks that rely on sight."
+   }
+  },
+  "Pseudodragon": {
+   "summary": "Tiny, cat-sized dragon that makes a loyal familiar and puts foes to sleep with a venomous sting. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: its sting knocks a target out on a save result of 6 or lower.",
+   "text": {
+    "Keen Senses": "Advantage on Wisdom (Perception) checks that rely on sight, hearing or smell.",
+    "Magic Resistance": "Advantage on saving throws against spells and other magical effects.",
+    "Limited Telepathy": "Can share simple ideas, emotions and images telepathically with a creature within 100 feet that understands a language.",
+    "Sting": "Melee weapon attack, +4 to hit, reach 5 ft., one creature. Hit: 1d4+2 piercing damage, and the target must pass a DC 11 Constitution save or be poisoned for 1 hour; with a save result of 6 or lower it also falls unconscious for that time, or until it takes damage or someone uses an action to wake it."
+   }
+  },
+  "Tiger": {
+   "summary": "Large striped hunter that stalks prey, pounces to knock it down and then bites. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: it has no darkvision.",
+   "text": {
+    "Keen Smell": "Advantage on Wisdom (Perception) checks that rely on smell.",
+    "Pounce": "After moving at least 20 feet straight at a creature right before hitting it with a claw, the target must pass a DC 13 Strength save or be knocked prone; it can then make one bite attack against the prone target as a bonus action."
+   }
+  },
+  "Steel Defender": {
+   "summary": "Construct companion built by a Battle Smith artificer (3rd level). It shares the artificer's initiative and acts right after the artificer, takes the Dodge action unless the artificer spends a bonus action to command it, uses the artificer's spell attack modifier and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Vigilant": "It can't be surprised.",
+    "Force-Empowered Rend": "Melee weapon attack using the artificer's spell attack modifier, reach 5 ft., one target the artificer can see. Hit: 1d8 + PB force damage.",
+    "Repair (3/Day)": "Restores 2d8 + PB hit points to itself or to one construct or object within 5 feet.",
+    "Deflect Attack": "Imposes disadvantage on the attack roll of a creature it can see within 5 feet when that attack targets someone other than the defender."
+   },
+   "scaling": "Hit points are 2 + the artificer's Intelligence modifier + five times the artificer's level (d8 Hit Dice equal to that level); proficiency bonus equals the artificer's. Stored values are for a 3rd-level artificer (proficiency bonus +2) and leave out the Intelligence modifier, which must be added: 17 hit points. Saving throws, skills and passive Perception are stored with that proficiency bonus applied."
+  },
+  "Homunculus Servant": {
+   "summary": "Tiny construct an artificer makes with the Homunculus Servant infusion (available once Infuse Item is gained at 2nd level); its body forms around an infused gem or crystal. It shares the artificer's initiative and acts right after the artificer, takes the Dodge action unless the artificer spends a bonus action to command it, uses the artificer's spell attack modifier and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Evasion": "On a Dexterity save for half damage it takes none on a success and half on a failure; not while incapacitated.",
+    "Force Strike": "Ranged weapon attack using the artificer's spell attack modifier, range 30 ft., one target the artificer can see. Hit: 1d4 + PB force damage.",
+    "Channel Magic": "Delivers a touch-range spell the artificer casts, as long as it is within 120 feet of the artificer."
+   },
+   "scaling": "Hit points are 1 + the artificer's Intelligence modifier + the artificer's level (d4 Hit Dice equal to that level); proficiency bonus equals the artificer's. Stored values are for a 2nd-level artificer (proficiency bonus +2) and leave out the Intelligence modifier, which must be added: 3 hit points. Saving throws, skills and passive Perception are stored with that proficiency bonus applied."
+  }
+ }
+}

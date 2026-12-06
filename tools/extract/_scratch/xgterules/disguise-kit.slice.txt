@@ -1,0 +1,35 @@
+# Disguise Kit slice lines 21-55
+[p82 s9.4] DISGUISE KIT
+[p82 s9.0] DC
+[p82 s8.6] 10
+[p82 s8.6] 10
+[p82 s8.6] 15
+[p82 s8.6] 15
+[p82 s9.7] The perfect tool for anyone who wants to engage in
+[p82 s9.4] trickery, a disguise kit enables its owner to adopt a
+[p82 s9.4] false identity.
+[p82 s10.1] Components. A disguise kit includes cosmetics, hair
+[p82 s10.1] dye, s ma ll props, and a few pieces of clothing.
+[p82 s10.0] Deception. In certain cases, a disguise can improve
+[p82 s10.0] your ability to weave convincing lies.
+[p82 s10.0] Intimidation. The right disguise can make you look
+[p82 s10.0] more fearsome, whether you want to scare someone
+[p82 s10.0] away by pos ing as a plague victim or intimidate a gang
+[p82 s10.0] of thugs by taking the appearance of a bully.
+[p82 s10.1] Performance. A cunning disguise can enhance an au-
+[p82 s10.1] dience's enjoyment of a performance, provided the dis-
+[p82 s10.1] guise is properly designed to evoke the desired reaction.
+[p82 s10.0] Persuasion. Folk tend to trust a person in uniform. If
+[p82 s10.0] you disguise yourself as an authority figure, your efforts
+[p82 s9.4] to persuade others are often more effective.
+[p82 s9.9] Create Disguise. As pa rt of a long rest, you can
+[p82 s9.9] create a disguise. It takes you 1 mfoute to don such a
+[p82 s9.9] disguise once you have created it. You can carry only
+[p82 s9.9] one such disguise on you at a time without drawing
+[p82 s9.9] undue attention, unless you have a bag of holding or
+[p82 s9.9] a similar method to keep them hidden. Each disguise
+[p82 s9.9] weighs 1 pound.
+[p82 s9.4] At other times, it takes 10 minutes to craft a disguise
+[p82 s9.4] that involves moderate changes to your appearance,
+[p82 s9.4] and 30 minutes for one that requires more exten-
+[p82 s9.4] s ive changes.

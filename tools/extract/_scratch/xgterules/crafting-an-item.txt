@@ -1,0 +1,381 @@
+# Crafting an Item tables=[{'kind': 'roll', 'name': 'Crafting an Item Complications'}]
+[p129 s9.8] caroused. The player should provide a reasonable expla-
+[p129 s9.6] nation for this relationship and work it into the game.
+[p129 s9.7] Using a mix of the two approaches is a good idea,
+[p129 s9.7] since it gives you the added depth of specific contacts
+[p129 s9.7] while giving players the freedom to ensure that the con-
+[p129 s9.7] tacts they accumulate are useful.
+[p129 s10.0] The same process can apply to hostile contacts. You
+[p129 s10.0] can give the characters a specific NPC they should
+[p129 s10.0] avoid, or you might introduce one at an inopportune or
+[p129 s10.0] dramatic moment.
+[p129 s9.6] At any time, a character can have a maximum number
+[p129 s9.6] of unspecified allied contacts equal to 1 +the character's
+[p129 s9.6] Charisma modifier (minimum of 1). Specific, na med
+[p129 s9.6] contacts don't count toward this limit-only ones that
+[p129 s9.6] can be used at any time to declare an NPC as a contact.
+[p129 s10.2] Complications. Characters who carouse risk bar
+[p129 s10.2] brawls, accumulating a cloud of nasty rumors, and
+[p129 s10.2] building a bad reputation around town. As a rule of
+[p129 s10.2] thumb, a character has a 10 percent chance of triggering
+[p129 s10.2] a complication for each workweek of carousing.
+[p129 s8.1] LOWER-CLASS CAROUSING COMPLICATIONS
+[p129 s8.7] d8
+[p129 s8.7] Complication
+[p129 s8.4] A pickpocket lifts ldlO x 5 gp from you.*
+[p129 s8.4] 2
+[p129 s8.4] A bar brawl leaves you with a scar.*
+[p129 s8.4] 3
+[p129 s8.4] You have fuzzy memories of doing something very,
+[p129 s8.4] very illegal, but can't remember exactly what.
+[p129 s8.4] 4
+[p129 s8.4] You are banned from a tavern after some obnox-
+[p129 s8.4] ious behavior.*
+[p129 s8.4] 5
+[p129 s8.4] After a few drinks, you swore in the town square to
+[p129 s8.7] pursue a dangerous quest.
+[p129 s8.4] 6
+[p129 s8.4] Surprise! You're married.
+[p129 s8.4] 7
+[p129 s8.4] Streaking naked through the streets seemed like a
+[p129 s8.4] great idea at the time.
+[p129 s8.4] 8
+[p129 s8.4] Everyo ne is cal ling you by some weird, embarrass-
+[p129 s8.4] ing nickname, like Puddle Drinker o r Bench Slayer,
+[p129 s8.4] and no one will say why.1'
+[p129 s8.4] *Might involve a rival
+[p129 s8.4] MIDDLE-CLASS CAROUSING COMPLICATIONS
+[p129 s8.4] d8
+[p129 s8.4] Complication
+[p129 s8.3] 2
+[p129 s8.4] 3
+[p129 s7.9] 4
+[p129 s8.3] 5
+[p129 s8.3] 6
+[p129 s8.6] 7
+[p129 s8.8] 8
+[p129 s8.4] You accidentally insulted a guild master, and only
+[p129 s8.4] a public apology will let you do business with the
+[p129 s8.4] guild again.*
+[p129 s8.4] You swore to complete some quest on behalf of a
+[p129 s8.4] temple or a guild.
+[p129 s8.4] A social gaffe has made you the talk of the town.*
+[p129 s8.4] A particularly obnoxious person has taken an in -
+[p129 s8.4] tense romantic interest in you.*
+[p129 s8.4] You have made a foe out of a local spellcaster.*
+[p129 s8.2] You have been recruited to help run a local festival,
+[p129 s8.4] play, or similar event.
+[p129 s8.4] You made a drunken toast that scandalized the
+[p129 s8.4] locals.
+[p129 s8.4] You spent an additional 100 gp trying to impress
+[p129 s8.4] people.
+[p129 s8.4] *Might involve a rival
+[p129 s7.2] CH APTER 2 I DUNGEON MASTER'S TOO LS
+[p129 s8.1] UPPER-CLASS CAROUSING COMPLICATIONS
+[p129 s8.5] d8
+[p129 s8.5] Complication
+[p129 s8.4] A pushy noble family wants to marry off one of
+[p129 s8.4] their scions to you.*
+[p129 s8.4] 2
+[p129 s8.4] You tripped and fell during a dance, and people
+[p129 s8.4] can't stop talking about it.
+[p129 s8.4] 3
+[p129 s8.4] You have agreed to take on a noble's debts.
+[p129 s8.4] 4
+[p129 s8.4] You have been challenged to a joust by a knight.*
+[p129 s8.4] 5
+[p129 s8.4] You have made a foe out of a local noble.*
+[p129 s8.4] 6
+[p129 s8.4] A boring noble insists you visit each day and listen
+[p129 s8.4] to long, tedious theories of magic.
+[p129 s8.4] 7
+[p129 s8.4] You have become the target of a variety of embar-
+[p129 s8.5] rassing rumors.*
+[p129 s8.4] 8
+[p129 s8.4] You spent an additional 500 gp trying to impress
+[p129 s8.4] people.
+[p129 s3.7] ~'Might involve a rival
+[p129 s8.7] CRAFTING AN ITEM
+[p129 s8.7] A character who has the time, the money, a nd the
+[p129 s8.7] needed tools can use downtime to craft armor, weapons,
+[p129 s8.7] clothing, or other kinds of nonmagical gear.
+[p129 s10.5] Resources and Resolution. In addition to the appro-
+[p129 s10.5] priate tools for the item to be crafted, a character needs
+[p129 s10.5] raw materials worth half of the item's selling cost. To
+[p129 s10.5] determine how many workweeks it takes to create an
+[p129 s10.5] item, divide its gold piece cost by SO. A cha racter can
+[p129 s10.5] complete multiple items in a workweek if the items' com-
+[p129 s9.6] bined cost is SO gp or lower. Items that cost more than
+[p129 s9.6] SO gp can be completed over longer periods of time, as
+[p129 s9.6] long as the work in progress is stored in a safe location.
+[p129 s9.6] Multiple characters can combine their efforts. Divide
+[p129 s9.6] the time needed to create an item by the number of char-
+[p129 s9.6] acters working on it. Use your judgment when determin-
+[p129 s9.6] ing how many characters can collaborate on an item. A
+[p129 s9.6] particularly tiny item, like a ring, might allow only one
+[p129 s9.6] or two workers, whereas a large, complex item might
+[p129 s9.6] allow four or more workers.
+[p129 s9.6] A character needs to be proficient with the tools
+[p129 s9.6] needed to craft an item a nd have access to the appro-
+[p129 s9.6] priate equipment. Everyone who collaborates needs to
+[p129 s9.6] have the appropriate tool proficiency. You need to make
+[p129 s9.6] a ny judgment calls regarding whether a character has
+[p129 s9.6] the correct equipment. The following table provides
+[p129 s9.6] some examples.
+[p129 s8.4] Proficiency
+[p129 s8.5] Herbalism kit
+[p129 s8.4] Leatherworker's tools
+[p129 s8.4] Smith's tools
+[p129 s8.4] Weaver's tools
+[p129 s8.4] Items
+[p129 s8.4] Antitoxin, potion of healing
+[p129 s8.4] Leather armor, boots
+[p129 s8.4] Armor, weapons
+[p129 s8.3] Cloaks, robes
+[p129 s11.0] If all the above requirements are met, the result of the
+[p129 s11.0] process is an item of the desired sort. A character can
+[p129 s11.0] sell a n item crafted in this way at its listed price.
+[p129 s10.2] Crafting Magic Items. Creating a magic item requires
+[p129 s10.2] more than just time, effort, and materials. It is a long-
+[p129 s10.2] term process that involves one or more adventures to
+[p129 s10.2] track down rare materials and the lore needed to cre-
+[p129 s10.2] ate the item.
+[p130 s8.8] Potions of healing and spell scroJ/s a re exceptions to
+[p130 s8.8] the following rules. For more information, see "Brewing
+[p130 s8.8] Potions of Healing" later in this section and the "Scrib-
+[p130 s8.8] ing a Spell S croll" section, below.
+[p130 s9.4] To start with, a character needs a formula for a magic
+[p130 s9.4] item in order to create it. The formula is like a recipe.
+[p130 s9.4] It lis ts the materia ls needed and steps required to
+[p130 s9.4] make the item.
+[p130 s9.4] An item invariably requires an exotic material to com-
+[p130 s9.4] plete it. This materia l can range from the skin of a yeti to
+[p130 s9.4] a vial of water taken from a whirlpool on the Elemental
+[p130 s9.4] P lane of Water. Finding that material should take place
+[p130 s9.4] as part of an adventure.
+[p130 s9.8] The Magic Item Ingredients table suggests the chal-
+[p130 s9.8] lenge rating of a creature that the characters need to
+[p130 s9.8] face to acquire the materials for an item. Note that fac-
+[p130 s9.8] ing a creature does not necessarily mean that the char-
+[p130 s9.8] acters must collect items from its corpse. Rather, the
+[p130 s9.8] creature might gua rd a location or a resource that the
+[p130 s9.8] characters need access to.
+[p130 s8.3] MAGIC ITEM INGREDIENTS
+[p130 s8.3] Item Rarity
+[p130 s8.3] CR Range
+[p130 s8.5] Common
+[p130 s8.5] 1-3
+[p130 s8.3] Uncommon
+[p130 s8.3] 4-8
+[p130 s8.3] Rare
+[p130 s8.3] 9-12
+[p130 s8.3] Very rare
+[p130 s8.3] 13-18
+[p130 s8.1] Legendary
+[p130 s8.1] 19+
+[p130 s10.5] If appropriate, pick a monster or a location that is a
+[p130 s10.5] thematic fit for the item to be crafted. For example, cre-
+[p130 s10.5] ating mariner's armor might require the essence of a
+[p130 s10.5] water weird. Crafting a staff of charming might require
+[p130 s10.5] the cooperation of a specific arcanaloth, who will help
+[p130 s10.5] only if the characters complete a task for it. Making a
+[p130 s10.5] staff of power might hinge on acquiring a piece of a n
+[p130 s10.5] ancient stone that was once touched by the god of mag-
+[p130 s10.5] ic-a stone now guarded by a suspicious androsphinx.
+[p130 s9.4] l n addition to facing a specific creature, creating an
+[p130 s9.4] item comes with a gold piece cost covering other mate-
+[p130 s9.4] rials, tools, and so on, based on the item's rarity. Those
+[p130 s9.4] values, as well as the time a character needs to work in
+[p130 s9.4] order to complete the item, are s hown on the Magic Item
+[p130 s9.4] Crafting Time and Cost table. Halve the .listed price and
+[p130 s9.4] creation time for any consumable items.
+[p130 s8.3] MAGIC ITEM CRAFTING TIME A N D COST
+[p130 s8.3] Item Rarity
+[p130 s8.3] Workweeks •~
+[p130 s8.3] Cost~'
+[p130 s8.5] Common
+[p130 s8.5] l
+[p130 s8.5] so gp
+[p130 s8.6] Uncommon
+[p130 s8.6] 2
+[p130 s8.6] 200 gp
+[p130 s8.3] Rare
+[p130 s8.3] 10
+[p130 s8.3] 2,000 gp
+[p130 s8.3] Very rare
+[p130 s8.3] 2S
+[p130 s8.3] 20,000 gp
+[p130 s8.3] Legendary
+[p130 s8.3] so
+[p130 s8.3] 100,000 gp
+[p130 s8.3] *Halved for a consumable item like a potion or scroll
+[p130 s9.4] To complete a magic item, a character also needs
+[p130 s9.4] whatever tool proficiency is appropriate, as for crafting a
+[p130 s9.4] nonmagical object, or proficiency in the Arcana skill.
+[p130 s10.2] If all the above requirements are met, the result of the
+[p130 s10.2] process is a magic item of the desired sort.
+[p130 s9.9] Complications. Most of the complications involved in
+[p130 s9.9] creating something, especially a magic item, a re linked
+[p130 s9.9] to the difficulty in finding rare ingredients or compo-
+[p130 s9.9] nents needed to complete the work. The complications
+[p130 s9.9] a character might face as byproducts of the creation
+[p130 s9.9] process are most interesting when the characters are
+[p130 s9.9] working on a magic item: there's a 10 percent chance for
+[p130 s9.9] every five workweeks spent on crafting an item that a
+[p130 s9.9] complication occurs. The Crafting Complications table
+[p130 s9.4] provides examples of what might happen.
+[p130 s8.1] CRAFTING COMPLICATIONS
+[p130 s8.5] d6
+[p130 s8.5] Complicat ion
+[p130 s8.3] Rumors swirl that what you're working on is unsta-
+[p130 s8.3] ble and a threat to the community.*
+[p130 s8.3] 2
+[p130 s8.3] Your tools are stolen, forcing you to buy new
+[p130 s8.3] ones.*
+[p130 s8.3] 3
+[p130 s8.3] A local wizard shows keen interest in your work
+[p130 s8.3] and insists on observing you.
+[p130 s7.7] 4
+[p130 s12.2] s
+[p130 s8.3] A powerful noble offers a hefty price for your work
+[p130 s8.3] and is not interested in hearing no for an answer.*
+[p130 s8.3] A dwarf clan accuses you of stealing its secret lore
+[p130 s8.3] to fuel your work.*
+[p130 s8.3] 6
+[p130 s8.3] A competitor spreads rumors that your work is
+[p130 s8.3] shoddy and prone to failure.*
+[p130 s8.3] *Might involve a rival
+[p130 s6.9] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p131 s10.2] Brewing Potions of Healing. Potions of healing fall
+[p131 s10.2] into a s pecia l category for item crafting, sepa rate from
+[p131 s10.2] other magic items. A character who has proficiency with
+[p131 s10.2] the herbalism kit can create these potions. The times
+[p131 s10.2] and costs for doing so are summa rized on the Potion of
+[p131 s10.2] Healing Creation table.
+[p131 s8.6] POT IO N O F HEALI N G CREATION
+[p131 s8.6] Type
+[p131 s8.6] Time
+[p131 s8.6] Cost
+[p131 s8.6] Healing
+[p131 s8.6] 1 day
+[p131 s8.6] 25 gp
+[p131 s8.6] Greater healing
+[p131 s8.6] 1 workweek
+[p131 s8.6] 100 gp
+[p131 s8.6] Superior healing
+[p131 s8.6] 3 workweeks
+[p131 s8.6] 1,000 gp
+[p131 s8.6] Supreme healing
+[p131 s8.6] 4 workweeks
+[p131 s8.6] 10,000 gp
+[p131 s8.4] C RIME
+[p131 s8.4] S ometimes it pays to be bad. This activity gives a char-
+[p131 s8.4] acter the chance to make some extra cash, at the risk
+[p131 s8.4] of arrest.
+[p131 s10.3] Resources. A character must s pend one week and at
+[p131 s10.3] least 25 gp gathering information on potential targets
+[p131 s10.3] before committing the intended crime.
+[p131 s10.7] Resolution. The character must make a series of
+[p131 s10.7] checks, with the DC for all the checks chosen by the
+[p131 s10.7] cha racter according to the amount of profit sought from
+[p131 s10.7] the crime.
+[p131 s9.6] The chosen DC can be 10, 15, 20, or 25. Successful
+[p131 s9.6] completion of the crime yields a number of gold pieces,
+[p131 s9.6] as s hown on the Loot Value table.
+[p131 s9.6] To attempt a crime, the character makes three checks:
+[p131 s9.6] Dexterity (Stealth), Dexterity using thieves' tools, and
+[p131 s9.6] the player's choice of Intelligence (Investigation), Wis-
+[p131 s9.6] dom (Perception), or Cha risma (Deception).
+[p131 s10.8] If none of the checks are successful, the cha racter is
+[p131 s10.8] caught and jailed. The character must pay a fine equal to
+[p131 s10.8] the profit the crime would have earned and must s pend
+[p131 s10.8] one week in jail for each 25 gp of the fine.
+[p131 s10.8] If only one check is successfu l, the heist fails but the
+[p131 s10.8] character escapes.
+[p131 s11.0] If two checks are s uccessful, the heist is a partial s uc-
+[p131 s11.0] cess, netting the character half the payout.
+[p131 s11.0] If all three checks are successful, the character earns
+[p131 s11.0] the full value of the loot.
+[p131 s7.8] L OOT V AL UE
+[p131 s8.6] DC
+[p131 s8.6] Value
+[p131 s8.7] 10
+[p131 s8.7] SO gp, robbery of a struggling merchant
+[p131 s8.6] 1 S
+[p131 s8.6] 100 gp, robbery of a prosperous merchant
+[p131 s8.6] 20
+[p131 s8.6] 200 gp, robbery of a noble
+[p131 s8.6] 25
+[p131 s8.6] 1,000 gp, robbery of one of the richest figures in town
+[p131 s10.0] Complications. A life of crime is filled with complica-
+[p131 s10.0] tions. Roll on the Crime Complications table (or create
+[p131 s10.0] a complication of your own) if the character s ucceeds
+[p131 s10.0] on only one check. If the character's rival is involved in
+[p131 s10.0] crime or Jaw enforcement, a complication ens ues if the
+[p131 s10.0] character s ucceeds on only two checks.
+[p131 s7.5] CHAPTER 2 I DUNGEON MASTER"S TOOLS
+[p131 s8.2] CR IM E COMPLICATIONS
+[p131 s8.6] d8
+[p131 s8.6] Complication
+[p131 s8.6] A bounty equal to your earnings is offered for infor-
+[p131 s8.8] mation about your crime.*
+[p131 s8.8] 2
+[p131 s8.8] An unknown person contacts you, threatening to
+[p131 s8.6] reveal your crime if you do n't render a service.*
+[p131 s8.6] 3
+[p131 s8.6] Your victim is financially ruined by you r crime.
+[p131 s8.6] 4
+[p131 s8.6] Someone who knows of you r crime has been ar-
+[p131 s8.6] rested on an unrelated matter.>'•
+[p131 s8.6] S
+[p131 s8.6] Your loot is a single, easily identified item that you
+[p131 s8.6] can't fence in this region.
+[p131 s8.6] 6
+[p131 s8.6] You robbed someone who was unde r a local crime
+[p131 s8.6] lord 's protection, and who now wants revenge.
+[p131 s8.2] 7
+[p131 s8.2] Your victim calls in a favor from a guard, doubling
+[p131 s8.2] the efforts to solve the case.
+[p131 s8.8] 8
+[p131 s8.8] Your victim asks one of your adventuring compan-
+[p131 s8.8] ions to solve the crime.
+[p131 s8.6] *Might involve a rival
+[p131 s9.1] GAMBLI NG
+[p131 s9.1] Games of cha nce a re a way to ma ke a fortune-and per-
+[p131 s9.1] haps a better way to Jose one.
+[p131 s10.5] Resources. This activity requires one workweek of ef-
+[p131 s10.5] fort plus a stake of at least 10 gp, to a maximum of 1,000
+[p131 s10.5] gp or more, as you see fit.
+[p131 s9.8] R esolution. The cha racter must ma ke a series of
+[p131 s9.8] checks, with a DC determined at ra ndom based on the
+[p131 s9.8] quality of the competition that the character runs into.
+[p131 s9.8] Par t of the risk of gambling is that one never knows who
+[p131 s9.8] might end up sitting across the table.
+[p131 s9.6] The cha racter makes three checks: Wisdom (Insight),
+[p131 s9.6] Cha risma (Deception), and Charisma (Intimidation).
+[p131 s9.6] If the character has proficiency with a n appropriate
+[p131 s9.6] gaming set, that tool proficiency can replace the rele-
+[p131 s9.6] vant ski ll in any of the checks. The DC for each of the
+[p131 s9.6] checks is 5 + 2d10; generate a separate DC for each
+[p131 s9.6] one. Cons ult the Gambling Results table to see how the
+[p131 s9.6] character did.
+[p131 s8.7] GAMBLING RESULTS
+[p131 s8.6] Result
+[p131 s8.6] 0 successes
+[p131 s8.6] 1 success
+[p131 s8.6] 2 successes
+[p131 s8.6] 3 successes
+[p131 s8.6] Value
+[p131 s8.6] Lose all the money you bet, and accrue a
+[p131 s8.6] debt equal to that amount.
+[p131 s8.6] Lose ha lf the money you bet.
+[p131 s8.6] Gain the amount you bet plus half again
+[p131 s8.6] more.
+[p131 s8.6] Gain double the amount you bet.
+[p131 s10.2] Complications. Gambling tends to attract unsavory
+[p131 s10.2] individuals. The potential complications involved come
+[p131 s10.2] from run-ins with the law and associations with various
+[p131 s10.2] criminals tied to the activity. Every workweek spent
+[p131 s10.2] gambling brings a 10 percent chance of a complication,
+[p131 s10.2] examples of which a re on the Gambling Complica-
+[p131 s10.2] tions table.

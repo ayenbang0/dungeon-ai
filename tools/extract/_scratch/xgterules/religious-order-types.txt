@@ -1,0 +1,110 @@
+# Religious Order Types (tasha-s-cauldron-of-everything pp99-99) tables=[{'kind': 'roll', 'name': 'Religious Order Types', 'die': 6}]
+[p99 s11.2] MILITARY QUESTS
+[p99 s11.2] The wide-ranging work of a military unit calls for
+[p99 s11.2] both power and subtlety. Your missions could run
+[p99 s11.2] the risk of shattering a fragile peace recently es
+[p99 s11.2] tablished with a rival nation and plunging multiple
+[p99 s9.4] nations back into war. Or perhaps your group's
+[p99 s9.4] missions pit you against rival combatants during an
+[p99 s9.4] active engagement, as you influence the war effort.
+[p99 s9.4] Rival mercenary companies, armed resistance fight
+[p99 s9.4] ers, and monsters drawn to the presence of blood
+[p99 s9.4] shed also present familiar threats.
+[p99 s9.4] The Military Quests table provides possible mis
+[p99 s9.4] sions you're tasked to accomplish.
+[p99 s10.6] M I LITARY Qu ESTS
+[p99 s10.6] d6 Quest
+[p99 s10.6] Strike Force. You undertake a quick, strategic, and
+[p99 s8.1] devastating attack against an enemy force.
+[p99 s8.1] 2
+[p99 s8.1] Defensive Operations. You must preserve the safety
+[p99 s8.1] of an important location such as a civilian popula
+[p99 s8.1] tion center, a supply depot, or strategically critical
+[p99 s8.1] bridge or seaport.
+[p99 s8.1] 3
+[p99 s8.1] Special Forces. You are assigned to a covert opera
+[p99 s8.1] tion behind enemy lines. This is similar to the work
+[p99 s8.1] of a spy or an assassin but with a broader scope.
+[p99 s8.1] You engage in equipment sabotage or execute tar
+[p99 s8.1] geted strikes against high-value targets.
+[p99 s8.1] 4
+[p99 s8.1] Reconnaissance. You gather information on enemy
+[p99 s8.1] troop numbers, placements, movement, or supply
+[p99 s8.1] caches and routes.
+[p99 s7.2] 5
+[p99 s7.2] Seek and Destroy. You are responsible for hunting
+[p99 s8.1] down specific high-value and dangerous targets,
+[p99 s8.1] which include deserters, suspected enemy special
+[p99 s8.1] forces, or magical war machines run amok.
+[p99 s8.1] 6
+[p99 s8.1] Siege. You are assigned to initiate a siege on an en
+[p99 s8.1] emy stronghold or help break a siege in progress on
+[p99 s8.1] an allied fortress.
+[p99 s9.8] RELIGIOUS ORDER
+[p99 s9.6] S1.1re, 6erve thAt reli,io1.16 or&er, A111& 600111 yo1.1'll be
+[p99 s9.6] &oi111' A thot.16A111& loA&6 of yo1.1r hi'h prie6t'6 lA1.1111&ry,
+[p99 s9.6] bw.w6e-co111ve111ie111tly-ih &ivi111e will.
+[p99 s13.9] TASllA •
+[p99 s9.4] Your group acts in the service of a religious institu
+[p99 s9.4] tion. The patronage of a religious order isn't simply
+[p99 s9.4] a matter of each member of your party belonging to
+[p99 s9.4] the same faith, though. The faith's administration
+[p99 s9.4] with its own resources, goals, and leaders-directly
+[p99 s9.4] sponsors and guides your adventures.
+[p99 s8.9] 98
+[p99 s8.9] CHAPTER 2 I GROUP PATRONS
+[p99 s11.2] TYPES OF RELIGIOUS ORDERS
+[p99 s11.2] Not every religious order represents an alliance of
+[p99 s11.2] worshipers devoted to godly ideals. Perhaps your
+[p99 s11.2] group is a team of devotees pursuing a cause for
+[p99 s11.2] your faith, or maybe you're a bunch of cynics taking
+[p99 s11.2] advantage of a wealthy congregation. Your collec
+[p99 s11.2] tive faith could compel you to hunt evil monsters or
+[p99 s11.2] stave off otherworldly invasions, to protect the pow
+[p99 s11.2] erless from oppression, or to spread the teachings of
+[p99 s11.2] your religion in a hostile land. Or perhaps you serve
+[p99 s11.2] a corrupt hierarchy by making its enemies quietly
+[p99 s11.2] disappear-though even cynical mercenaries can
+[p99 s11.2] become true believers when confronted with the
+[p99 s11.2] miraculous.
+[p99 s9.4] Roll or pick from the Religious Order Types table
+[p99 s9.4] to determine the type of religious patron you serve.
+[p99 s10.6] RELIGIOUS ORDER TYPES
+[p99 s10.6] d6 Religious Order
+[p99 s10.6] Undead Hunters. This community of scholars and
+[p99 s8.1] monster hunters laboriously researches the unquiet
+[p99 s8.1] dead, tracking them to their lairs and permanently
+[p99 s8.1] laying them to rest.
+[p99 s8.1] 2
+[p99 s8.1] Devout Scholars. This federation prizes knowl
+[p99 s8.1] edge and texts pertaining to their god. They col
+[p99 s8.1] lect rare holy books and record the life stories of
+[p99 s8.1] miracle-working prophets.
+[p99 s8.1] 3
+[p99 s8.1] Relic Collectors. This order of archaeologist-monks
+[p99 s8.1] seeks to fill their museum-like temple with storied
+[p99 s8.1] holy relics.
+[p99 s8.1] 4
+[p99 s8.1] Charitable Missionaries. Adhering to the belief that
+[p99 s8.1] religion empowers civilization, this order travels far
+[p99 s8.1] to help the downtrodden, seeking to draw new be
+[p99 s8.1] lievers by their virtuous example.
+[p99 s7.2] 5
+[p99 s7.2] Militant Inquisitors. This dogmatically rigid hierar
+[p99 s8.1] chy seeks to stamp out all threats to their beliefs.
+[p99 s8.1] 6
+[p99 s8.1] Doomsaying Evangelists. This order believes the
+[p99 s8.1] world is about to end. They're convinced that if they
+[p99 s8.1] persuade everyone else of this fact they might stave
+[p99 s8.1] off the impending doom.
+[p99 s11.2] RELIGIOUS ORDER PERKS
+[p99 s11.2] With a religious order as your group's patron, you
+[p99 s9.4] gain the following perks.
+[p99 s8.4] . Divine Service. In times of need, your group can
+[p99 s8.4] appeal to the priests of your faith for magical aid.
+[p99 s8.4] An NPC cleric or druid of your faith who is of suf
+[p99 s8.4] ficiently high level casts any spell of up to 5th level
+[p99 s8.4] on your group's behalf, without charge. The caster
+[p99 s8.4] provides any costly material components needed for
+[p99 s8.4] the spell, as long as you demonstrate your need and
+[p99 s8.4] are in good standing with the faith.

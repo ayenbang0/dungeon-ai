@@ -1,0 +1,47 @@
+# Helm of Awareness (tasha-s-cauldron-of-everything pp22-22) tables=[]
+[p22 s9.4] BOOTS OF THE WINDING PATH
+[p22 s9.4] Prerequisite: 6th-level artificer
+[p22 s9.4] Item: A pair of boots (requires attunement)
+[p22 s9.4] While wearing these boots, a creature can teleport
+[p22 s9.4] up to 15 feet as a bonus action to an unoccupied
+[p22 s9.4] space the creature can see. The creature must
+[p22 s9.4] have occupied that space at some point during the
+[p22 s9.4] current turn.
+[p22 s9.4] ENHANCED ARCANE Focus
+[p22 s9.4] Item: A rod, staff, or wand (requires attunement)
+[p22 s9.4] While holding this item, a creature gains a + 1 bonus
+[p22 s9.4] to spell attack rolls. In addition, the creature ignores
+[p22 s9.4] half cover when making a spell attack.
+[p22 s9.4] The bonus increases to +2 when you reach 10th
+[p22 s9.4] level in this class.
+[p22 s9.4] ENHANCED DEFENSE
+[p22 s9.4] Item: A suit of armor or a shield
+[p22 s9.4] A creature gains a + 1 bonus to Armor Class
+[p22 s9.4] while wearing (armor) or wielding (shield) the in
+[p22 s9.4] fused item.
+[p22 s9.4] The bonus increases to +2 when you reach 10th
+[p22 s9.4] level in this class.
+[p22 s5.5] liOM UNCULUS SERVANTS
+[p22 s9.4] ENHANCED WEAPON
+[p22 s9.4] Item: A simple or martial weapon
+[p22 s9.4] This magic weapon grants a +l bonus to attack and
+[p22 s9.4] damage rolls made with it.
+[p22 s9.4] The bonus increases to +2 when you reach 10th
+[p22 s9.4] level in this class.
+[p22 s9.4] HELM OF AWARENESS
+[p22 s9.4] Prerequisite: 10th-level artificer
+[p22 s9.4] Item: A helmet (requires attunement)
+[p22 s9.4] While wearing this helmet, a creature has advan
+[p22 s9.4] tage on initiative rolls. In addition, the wearer can't
+[p22 s9.4] be surprised, provided it isn't incapacitated.
+[p22 s9.4] HOMUNCULUS SERVANT
+[p22 s9.4] Item: A gem or crystal worth at least 100 gp
+[p22 s9.4] You learn intricate methods for magically creating
+[p22 s9.4] a special homunculus that serves you. The item you
+[p22 s9.4] infuse serves as the creature's heart, around which
+[p22 s9.4] the creature's body instantly forms.
+[p22 s9.4] You determine the homunculus's appearance.
+[p22 s9.4] Some artificers prefer mechanical-looking birds,
+[p22 s9.4] whereas some like winged vials or miniature, ani
+[p22 s9.4] mate cauldrons.
+[p22 s7.2] CHAPTER 1 I CHARACTER OPTIONS

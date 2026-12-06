@@ -1,0 +1,24 @@
+# Fiery Blast slice lines 80-103
+[p115 s9.0] FIERY BLAST
+[p115 s9.0] Simple trap (level 5-10, dangerous threat)
+[p115 s9.0] The temple of Pyremius, a god of fire, is threatened by
+[p115 s9.0] thieves who seek to steal the fire opals displayed there
+[p115 s9.0] by the priests in tribute to their god. A mosaic on the
+[p115 s9.0] floor of the entryway to the inner sanctum delivers a
+[p115 s9.0] fiery rebuke to intruders.
+[p115 s10.1] Trigger. Anyone who steps on the mosaic causes fire
+[p115 s10.1] to erupt from it. Those who openly wear holy symbols of
+[p115 s10.1] Pyremius don't trigger this trap.
+[p115 s10.3] Effect. A 15-foot cube of fire erupts, covering the pres-
+[p115 s10.3] sure plate and the area around it. Each creature in the
+[p115 s10.3] area must make a DC 15 Dexterity saving throw, taking
+[p115 s10.3] 24 (7d6) fire damage on a failed save, or ha lf as much
+[p115 s10.3] damage on a s uccessful one.
+[p115 s10.3] Countermeasures. A successful DC 15 Wisdom
+[p115 s10.3] (Perception) check reveals the presence of ash and faint
+[p115 s10.3] burn marks in the area affected by this trap. A success-
+[p115 s10.3] ful DC 15 Intelligence (Religion) check enables a crea-
+[p115 s10.3] ture to destroy the trap by defacing a key rune on the
+[p115 s10.3] perimeter of the mosaic that is within reach; failing this
+[p115 s10.3] check causes the trap to activate. A successful dispel
+[p115 s10.3] magic (DC 15) cast on the runes destroys the trap.

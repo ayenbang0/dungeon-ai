@@ -1,0 +1,75 @@
+# Martial Versatility (tasha-s-cauldron-of-everything pp54-54) tables=[]
+[p54 s9.4] INTERCEPTION
+[p54 s9.4] When a creature you can see hits a target, other
+[p54 s9.4] than you, within 5 feet of you with an attack, you can
+[p54 s9.4] use your reaction to reduce the damage the target
+[p54 s9.4] takes by ldlO + your proficiency bonus (to a mini
+[p54 s9.4] mum of 0 damage). You must be wielding a shield or
+[p54 s9.4] a simple or martial weapon to use this reaction.
+[p54 s9.8] HARNESS DIVINE POWER
+[p54 s9.4] 3rd-level paladin feature
+[p54 s9.4] You can expend a use of your Channel Divinity
+[p54 s9.4] to fuel your spells. As a bonus action, you touch
+[p54 s9.4] your holy symbol, utter a prayer, and regain one
+[p54 s9.4] expended spell slot, the level of which can be no
+[p54 s9.4] higher than half your proficiency bonus (rounded
+[p54 s9.4] up). The number of times you can use this feature is
+[p54 s9.4] based on the level you've reached in this class: 3rd
+[p54 s9.4] level, once; 7th level, twice; and 15th level, thrice.
+[p54 s9.4] You regain all expended uses when you finish a
+[p54 s9.4] long rest.
+[p54 s9.8] MARTIAL VERSATILITY
+[p54 s9.4] 4th-level paladin feature
+[p54 s9.4] Whenever you reach a level in this class that grants
+[p54 s9.4] the Ability Score Improvement feature, you can re
+[p54 s9.4] place a fighting style you know with another fighting
+[p54 s9.4] style available to paladins. This replacement rep
+[p54 s9.4] resents a shift of focus in your martial practice.
+[p54 s12.9] SACRED OATHS
+[p54 s9.4] At 3rd level, a paladin gains the Sacred Oath fea
+[p54 s9.4] ture, which offers you the choice of a subclass. The
+[p54 s9.4] following options are available to you when making
+[p54 s9.4] that choice: Oath of Glory and Oath of the Watchers.
+[p54 s9.8] OATH OF GLORY
+[p54 s9.6] Yol).. Yol).1Ye it. Yol).1Ye the wiǹu\er of the co\Mic fortl).vie
+[p54 s9.6] lottery. oh, AV\E yol).1Ye oivi to tell Ab1oll).tely everyovie
+[p54 s9.6] All qbol).t it? Jl).1t reAt.
+[p54 s13.9] TA HA
+[p54 s9.4] Paladins who take the Oath of Glory believe they
+[p54 s9.4] and their companions are destined to achieve glory
+[p54 s9.4] through deeds of heroism. They train diligently and
+[p54 s9.4] encourage their companions so they're all ready
+[p54 s9.4] when destiny calls.
+[p54 s9.4] TENETS OF GLORY
+[p54 s9.4] The tenets of the Oath of Glory drive a paladin to at
+[p54 s9.4] tempt heroics that might one day shine in legend.
+[p54 s8.4] Actions over Words. Strive to be known by glori
+[p54 s8.4] ous deeds, not words.
+[p54 s5.5] T1 EFLING
+[p54 s5.5] PALAD I N O F GLORY
+[p54 s8.4] ChaJJenges Are but Tests. Face hardships
+[p54 s8.4] with courage, and encourage your allies to face
+[p54 s8.4] them with you.
+[p54 s8.4] Hone the Body. Like raw stone, your body must
+[p54 s8.4] be worked so its potential can be realized.
+[p54 s8.4] Discipline the Soul. You must marshal the dis
+[p54 s8.4] cipline to overcome failings within yourself that
+[p54 s8.4] threaten to dim the glory of you and your friends.
+[p54 s9.4] OATH SPELLS
+[p54 s9.4] 3rd-level Oath of Glory feature
+[p54 s9.4] You gain oath spells at the paladin levels listed in
+[p54 s9.4] the Oath of Glory Spells table. See the Sacred Oath
+[p54 s9.4] class feature for how oath spells work.
+[p54 s10.6] OATH OF G LORY SPELLS
+[p54 s10.6] Paladin Level Spells
+[p54 s8.1] 3rd
+[p54 s8.1] guiding bolt, heroism
+[p54 s8.1] 5th
+[p54 s8.1] enhance ability, magic weapon
+[p54 s8.1] 9th
+[p54 s8.1] haste, protection from energy
+[p54 s8.1] 1 3th
+[p54 s8.1] compulsion, freedom of movement
+[p54 s8.1] 1 7th
+[p54 s8.1] commune, flame strike
+[p54 s7.2] CHAPTER 1 I CHARACTE R OPTIONS

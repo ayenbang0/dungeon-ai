@@ -147,7 +147,6 @@
     ],
     "scaling": {
      "cantripTiers": [
-      "1d6",
       "2d6",
       "3d6",
       "4d6"
@@ -170,7 +169,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a tiny strip of while clOlh"
+    "m": "a tiny strip of white cloth"
    },
    "duration": "8 hours",
    "concentration": false,
@@ -224,7 +223,7 @@
     "v": true,
     "s": true
    },
-   "duration": "Concentration.",
+   "duration": "Concentration, up to 1 hour",
    "concentration": true,
    "classes": [
     "Sorcerer",
@@ -376,7 +375,7 @@
    "school": "abjuration",
    "castingTime": "1 action",
    "ritual": false,
-   "range": "Self (IO-foot radius)",
+   "range": "Self (10-foot radius)",
    "components": {
     "v": true,
     "s": true
@@ -399,7 +398,7 @@
    "school": "abjuration",
    "castingTime": "1 action",
    "ritual": false,
-   "range": "Self (IO-foot-radius sphere)",
+   "range": "Self (10-foot-radius sphere)",
    "components": {
     "v": true,
     "s": true,
@@ -430,7 +429,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "either a lump of alum soaked in vinegar for the antipathy effeet or a drop of honey for the sympathy effeet"
+    "m": "either a lump of alum soaked in vinegar for the antipathy effect or a drop of honey for the sympathy effect"
    },
    "duration": "10 days",
    "concentration": false,
@@ -584,7 +583,10 @@
       "dice": "2d6",
       "type": "necrotic"
      }
-    ]
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -602,7 +604,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "for each creature you affeet with this spell, you must provide one jacinth worth at least 1,000 gp and one ornately carved bar of silver worth at least 100 gp, ali of which the spell consumes"
+    "m": "for each creature you affect with this spell, you must provide one jacinth worth at least 1,000 gp and one ornately carved bar of silver worth at least 100 gp, all of which the spell consumes"
    },
    "duration": "Special",
    "concentration": false,
@@ -819,7 +821,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "an item distastefuI to the target"
+    "m": "an item distasteful to the target"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -832,7 +834,10 @@
    ],
    "summary": "Exile a creature you see; outsiders vanish for a minute while natives leave entirely. Dropped concentration returns them.",
    "mechanics": {
-    "save": "cha"
+    "save": "cha",
+    "conditions": [
+     "incapacitated"
+    ]
    },
    "source": {
     "book": "player-s-handbook",
@@ -850,7 +855,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a handfuI of oak bark"
+    "m": "a handful of oak bark"
    },
    "duration": "Concentration, up to 1 hour",
    "concentration": true,
@@ -1192,7 +1197,6 @@
    "concentration": false,
    "classes": [
     "Sorcerer",
-    "Warlock",
     "Wizard"
    ],
    "summary": "Flicker to the Ethereal Plane at each of your turns' ends and return nearby; attacks against you often miss outright.",
@@ -1216,7 +1220,6 @@
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
    "classes": [
-    "Bard",
     "Sorcerer",
     "Wizard"
    ],
@@ -1238,17 +1241,28 @@
     "v": true,
     "s": false
    },
-   "duration": "Concentration,",
+   "duration": "Concentration, up to 1 minute",
    "concentration": true,
    "classes": [
     "Paladin"
    ],
    "summary": "Strike with radiant damage that outlines an invisible foe and stops it hiding while you concentrate.",
-   "mechanics": {},
+   "mechanics": {
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    },
+    "damage": [
+     {
+      "dice": "2d6",
+      "type": "radiant"
+     }
+    ]
+   },
    "source": {
     "book": "player-s-handbook",
     "page": 220
-   }
+   },
+   "higherLevels": "The extra radiant damage rises by 1d6 for each slot level above 2nd."
   },
   {
    "name": "Burning Hands",
@@ -1276,7 +1290,10 @@
       "dice": "3d6",
       "type": "fire"
      }
-    ]
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -1295,11 +1312,10 @@
     "v": true,
     "s": true
    },
-   "duration": "Concentration,",
+   "duration": "Concentration, up to 10 minutes",
    "concentration": true,
    "classes": [
-    "Druid",
-    "Ranger"
+    "Druid"
    ],
    "summary": "Call bolts from a storm cloud onto points you see; Dexterity save halves lightning damage. Call a new bolt each round while concentrating.",
    "mechanics": {
@@ -1311,7 +1327,10 @@
       "type": "lightning"
      }
     ],
-    "area": "60-foot radius"
+    "area": "5-foot radius",
+    "scaling": {
+     "perSlotLevelDice": "1d10"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -1330,7 +1349,7 @@
     "v": true,
     "s": true
    },
-   "duration": "Concentration. up to 1 minute",
+   "duration": "Concentration, up to 1 minute",
    "concentration": true,
    "classes": [
     "Bard",
@@ -1356,7 +1375,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a bit of fur; a piece of amber. glass. or a crystal rod; and three silver pins"
+    "m": "a bit of fur; a piece of amber, glass, or a crystal rod; and three silver pins"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -1443,7 +1462,6 @@
     ],
     "scaling": {
      "cantripTiers": [
-      "1d8",
       "2d8",
       "3d8",
       "4d8"
@@ -1476,7 +1494,16 @@
    ],
    "summary": "Hurl an orb of chosen energy with a ranged spell attack for heavy damage. Casting needs a diamond.",
    "mechanics": {
-    "attack": "ranged"
+    "attack": "ranged",
+    "damage": [
+     {
+      "dice": "3d8",
+      "type": "acid/cold/fire/lightning/poison/thunder"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -1513,7 +1540,10 @@
       "type": "necrotic"
      }
     ],
-    "area": "60-foot-radius sphere"
+    "area": "60-foot-radius sphere",
+    "scaling": {
+     "perSlotLevelDice": "2d6"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -1532,7 +1562,7 @@
     "v": true,
     "s": false
    },
-   "duration": "Concentration. up to 10 minutes",
+   "duration": "Concentration, up to 10 minutes",
    "concentration": true,
    "classes": [
     "Paladin"
@@ -1562,7 +1592,6 @@
     "Bard",
     "Cleric",
     "Sorcerer",
-    "Warlock",
     "Wizard"
    ],
    "summary": "Plant an invisible sensor miles away to see or hear through for up to 10 minutes concentrating. Needs a focus worth gold.",
@@ -1685,7 +1714,7 @@
     "s": true,
     "m": "a pinch of powder or sand that is colored red, yellow, and blue"
    },
-   "duration": "I round",
+   "duration": "1 round",
    "concentration": false,
    "classes": [
     "Sorcerer",
@@ -1695,8 +1724,7 @@
    "mechanics": {
     "area": "15-foot cone",
     "conditions": [
-     "blinded",
-     "unconscious"
+     "blinded"
     ]
    },
    "source": {
@@ -1718,7 +1746,6 @@
    "duration": "1 round",
    "concentration": false,
    "classes": [
-    "Bard",
     "Cleric",
     "Paladin"
    ],
@@ -1741,7 +1768,7 @@
    "school": "divination",
    "castingTime": "1 minute",
    "ritual": true,
-   "range": "SeIf",
+   "range": "Self",
    "components": {
     "v": true,
     "s": true,
@@ -1824,7 +1851,6 @@
    "concentration": false,
    "classes": [
     "Bard",
-    "Druid",
     "Sorcerer",
     "Warlock",
     "Wizard"
@@ -1854,10 +1880,7 @@
    ],
    "summary": "Drive chosen creatures that hear you to march in a direction you dictate with bonus actions while concentrating. Wisdom save resists.",
    "mechanics": {
-    "save": "wis",
-    "conditions": [
-     "charmed"
-    ]
+    "save": "wis"
    },
    "source": {
     "book": "player-s-handbook",
@@ -1944,8 +1967,8 @@
     "v": true,
     "s": true
    },
-   "duration": "Concenlration,",
-   "concentration": false,
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
    "classes": [
     "Druid",
     "Ranger"
@@ -1979,7 +2002,13 @@
    "mechanics": {
     "save": "dex",
     "saveEffect": "half damage",
-    "area": "60-foot cone"
+    "area": "60-foot cone",
+    "damage": [
+     {
+      "dice": "3d8",
+      "type": "same type as the weapon or ammunition"
+     }
+    ]
    },
    "source": {
     "book": "player-s-handbook",
@@ -2019,7 +2048,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "burning incense for air, soft day for earth, sulfur and phosphorus for fire, or water and sand for water"
+    "m": "burning incense for air, soft clay for earth, sulfur and phosphorus for fire, or water and sand for water"
    },
    "duration": "Concentration, up to 1 hour",
    "concentration": true,
@@ -2028,9 +2057,7 @@
     "Wizard"
    ],
    "summary": "Call an elemental of challenge 5 or lower from matching matter; it serves while you concentrate, turning wild if control lapses.",
-   "mechanics": {
-    "area": "10-foot cube"
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 226
@@ -2054,7 +2081,7 @@
     "Druid",
     "Warlock"
    ],
-   "summary": "Summon a fey creature that obeys commands not against its nature while concentrating.",
+   "summary": "Summon a fey creature of challenge rating 6 or lower, or a fey spirit shaped as a beast of challenge rating 6 or lower. It is friendly and obeys commands that fit its alignment; if your concentration breaks it turns hostile and stays for up to an hour.",
    "mechanics": {},
    "source": {
     "book": "player-s-handbook",
@@ -2108,7 +2135,13 @@
    "mechanics": {
     "save": "dex",
     "saveEffect": "half damage",
-    "area": "40-foot-radius, 20-foot-tall cylinder"
+    "area": "40-foot-radius, 20-foot-tall cylinder",
+    "damage": [
+     {
+      "dice": "8d8",
+      "type": "same type as the weapon or ammunition"
+     }
+    ]
    },
    "source": {
     "book": "player-s-handbook",
@@ -2196,7 +2229,8 @@
     "conditions": [
      "blinded",
      "stunned"
-    ]
+    ],
+    "attack": "melee"
    },
    "source": {
     "book": "player-s-handbook",
@@ -2262,7 +2296,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a drop ofwater and a pinch of dust"
+    "m": "a drop of water and a pinch of dust"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
@@ -2359,7 +2393,6 @@
    "duration": "Instantaneous",
    "concentration": false,
    "classes": [
-    "Bard",
     "Sorcerer",
     "Warlock",
     "Wizard"
@@ -2434,13 +2467,12 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "one clay pot filled with grave dirt. one clay pot filled with brackish water, and one 150 gp black onyx stone for each corpse"
+    "m": "one clay pot filled with grave dirt, one clay pot filled with brackish water, and one 150 gp black onyx stone for each corpse"
    },
    "duration": "Instantaneous",
    "concentration": false,
    "classes": [
     "Cleric",
-    "Sorcerer",
     "Warlock",
     "Wizard"
    ],
@@ -2471,9 +2503,7 @@
     "Wizard"
    ],
    "summary": "Weave shadow into a seen object up to a 5-foot cube; rarer materials fade faster.",
-   "mechanics": {
-    "area": "5-foot cube"
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 230
@@ -2718,7 +2748,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a tiny ball of bal guano and sulfur"
+    "m": "a tiny ball of bat guano and sulfur"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -2731,6 +2761,9 @@
     "save": "dex",
     "saveEffect": "half damage",
     "area": "20-foot-radius sphere",
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    },
     "damage": [
      {
       "dice": "12d6",
@@ -2791,15 +2824,11 @@
     "damage": [
      {
       "dice": "5d6",
-      "type": "radiant"
-     },
-     {
-      "dice": "5d6",
-      "type": "necrotic"
-     },
-     {
-      "dice": "5d6",
       "type": "thunder"
+     },
+     {
+      "dice": "5d6",
+      "type": "radiant/necrotic"
      }
     ],
     "conditions": [
@@ -2877,8 +2906,8 @@
     "s": true,
     "m": "a yew leaf"
    },
-   "duration": "Concenlration,",
-   "concentration": false,
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
    "classes": [
     "Cleric",
     "Druid",
@@ -2969,7 +2998,6 @@
    "classes": [
     "Bard",
     "Sorcerer",
-    "Warlock",
     "Wizard"
    ],
    "summary": "Reshape your appearance and garb for an hour; touch and inspection pierce the illusion.",
@@ -3006,7 +3034,6 @@
       "type": "force"
      }
     ],
-    "area": "10-foot cube",
     "scaling": {
      "perSlotLevelDice": "3d6"
     }

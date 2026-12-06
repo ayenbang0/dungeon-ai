@@ -1703,7 +1703,7 @@
     {
      "level": 1,
      "name": "Expanded Spell List",
-     "text": "Your patron adds listed spells to the warlock spell list: common genie spells plus extra spells of your kind (dao, djinni, efreeti, or marid)."
+     "text": "Adds spells to your warlock list by spell level. Every genie patron: detect evil and good (1st), phantasmal force (2nd), create food and water (3rd), phantasmal killer (4th), creation (5th), wish (9th). Plus your patron's kind (rolled or chosen on the d4 Genie Kind table): Dao (earth): sanctuary, spike growth, meld into stone, stone shape, wall of stone. Djinni (air): thunderwave, gust of wind, wind wall, greater invisibility, seeming. Efreeti (fire): burning hands, scorching ray, fireball, fire shield, flame strike. Marid (water): fog cloud, blur, sleet storm, control water, cone of cold (1st through 5th level in that order)."
     },
     {
      "level": 1,
@@ -1730,51 +1730,31 @@
     {
      "level": 1,
      "spells": [
-      "detect evil and good",
-      "sanctuary",
-      "thunderwave",
-      "burning hands",
-      "fog cloud"
+      "detect evil and good"
      ]
     },
     {
      "level": 3,
      "spells": [
-      "phantasmal force",
-      "spike growth",
-      "blur",
-      "scorching ray",
-      "gust of wind"
+      "phantasmal force"
      ]
     },
     {
      "level": 5,
      "spells": [
-      "create food and water",
-      "meld into stone",
-      "wind wall",
-      "fireball",
-      "sleet storm"
+      "create food and water"
      ]
     },
     {
      "level": 7,
      "spells": [
-      "phantasmal killer",
-      "stone shape",
-      "greater invisibility",
-      "fire shield",
-      "control water"
+      "phantasmal killer"
      ]
     },
     {
      "level": 9,
      "spells": [
-      "creation",
-      "wall of stone",
-      "seeming",
-      "flame strike",
-      "cone of cold"
+      "creation"
      ]
     },
     {

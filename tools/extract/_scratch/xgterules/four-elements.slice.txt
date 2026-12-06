@@ -1,0 +1,147 @@
+# Four Elements slice lines 12-158
+[p185 s12.9] FOUR ELEMENTS
+[p185 s9.4] Difficulty: Hard
+[p185 s9.4] This puzzle might !'lppear anywhere elementals of
+[p185 s9.4] earth, air, fire, and water serve as guardians. If the
+[p185 s9.4] puzzle isn't solved correctly, one or more of these
+[p185 s9.4] guardian elementals magically transform from stat
+[p185 s9.4] ues and attack the characters.
+[p185 s7.2] 184
+[p185 s7.2] C HAPTER 4 I DUNGEON MASTER'S TOOLS
+[p185 s8.1] The door slams behind you as you enter this hexag
+[p185 s8.1] onal room. Four of the walls are covered in mosaics,
+[p185 s8.1] each depicting the destructive force of one of the four
+[p185 s8.1] elements. Four nine-foot-tall, stone statues of ele
+[p185 s8.1] mentals line the far wal l across from the closed door.
+[p185 s8.1] Above the statues is a row of square tiles with triangu
+[p185 s8.1] lar symbols painted on them. Four of these tiles have
+[p185 s8.1] fallen off and lie strewn upon the floor, which bears
+[p185 s8.1] the following inscription:
+[p185 s9.4] Four elementals trapped in stone,
+[p185 s9.4] Their elements ordered to lock their home.
+[p185 s9.4] Even patterns against all odd,
+[p185 s7.7] A tile misplaced awakens its god.
+[p185 s9.4] In proper order safely seal these four,
+[p185 s9.4] Or best one of each to open the door.
+[p185 s9.4] Once the characters enter this room, the door be
+[p185 s9.4] hind them slams shut. It can be opened only by com
+[p185 s9.4] pleting this puzzle, and there are no other exits.
+[p186 s9.8] PUZZLE FEATURES
+[p186 s9.4] The mosaics, statues, and tiles are described below
+[p186 s9.4] in greater detail.
+[p186 s11.2] MOSAICS
+[p186 s11.2] The four wall mosaics depict the following:
+[p186 s2.8] • A water elemental crashes through a city wall in a
+[p186 s2.8] huge wave. In the center of the image is a triangle
+[p186 s2.8] pointing downward.
+[p186 s2.8] • An earth elemental looms over a group of war
+[p186 s2.8] riors. A triangle pointing downward with a hori
+[p186 s2.8] zontal line through it is carved into its chest.
+[p186 s2.8] • A fire elemental burns through a forest town.
+[p186 s2.8] In the center of the flames is a triangle point
+[p186 s2.8] ing upward.
+[p186 s2.8] • An air elemental gusts through a stormy sky.
+[p186 s2.8] Within the clouds is a triangle pointing upward
+[p186 s2.8] with a line running horizontally through it.
+[p186 s11.2] STATUES
+[p186 s11.2] The statues are actual elementals magically bound
+[p186 s11.2] in stone. The magic that turned these elementals
+[p186 s11.2] into statues is slowly coming undone, as the tile pat
+[p186 s11.2] tern that binds them has fallen apart.
+[p186 s11.2] TILES
+[p186 s11.2] If the characters don't replace the four fallen tiles in
+[p186 s11.2] their proper sequence, all four statues revert to their
+[p186 s11.2] true forms at the same time and attack the charac
+[p186 s11.2] ters. The exact timing of this event is left to you, but
+[p186 s11.2] the characters should be given enough time to take
+[p186 s11.2] a crack at solving the puzzle. The characters can
+[p186 s11.2] also release the elementals individually by putting
+[p186 s11.2] titles in the wrong order or orientation.
+[p186 s9.4] Puzzle handout 6 (see the end of this chapter)
+[p186 s9.4] illustrates the row of tiles set into the wall above
+[p186 s9.4] the statues. Without a check, the characters real
+[p186 s9.4] ize that four of the tiles fell down when the door
+[p186 s9.4] slammed shut behind them. With a successful DC
+[p186 s9.4] 15 Intelligence (Arcana) check, a character can de
+[p186 s9.4] termine that these tiles are what keeps the elemen
+[p186 s9.4] tals bound.
+[p186 s9.4] If a tile is placed in the wrong place in the row,
+[p186 s9.4] the corresponding elemental is freed from its
+[p186 s9.4] stone prison and attacks. Only one of each elemen
+[p186 s9.4] tal appears:
+[p186 s2.8] • If the improperly placed tile has an open triangle
+[p186 s2.8] pointing downward, the water elemental is freed.
+[p186 s2.8] • 1f the improperly placed tile has an open triangle
+[p186 s2.8] pointing upward, the fire elemental is freed.
+[p186 s2.8] • If the improperly placed tile has a triangle point
+[p186 s2.8] ing upward with a horizontal line running through
+[p186 s2.8] it, the air elemental is freed.
+[p186 s2.8] • If the improperly placed tile has a triangle point
+[p186 s2.8] ing downward with a horizontal line running
+[p186 s2.8] through it, the earth elemental is freed.
+[p186 s9.8] SOLUTION
+[p186 s9.4] The correct, complete pattern is shown here:
+[p186 s4.8] , . . . . . . . . . . . . . . . . . . . . . . ,
+[p186 s17.8] L. 9\7\l L.A. \l L.L. 9\7\l L.A.
+[p186 s17.8] 1 • • • · · · · · · · · · · · · · · · · · · · ·
+[p186 s17.8] 2
+[p186 s17.8] 3
+[p186 s17.8] 4
+[p186 s17.8] 5
+[p186 s17.8] G
+[p186 s17.8] 8
+[p186 s17.8] 9
+[p186 s17.8] 10
+[p186 s17.8] 11
+[p186 s17.8] 12
+[p186 s17.8] 13
+[p186 s17.8] 14
+[p186 s9.4] The odd-numbered tiles form a recurring pat
+[p186 s9.4] tern of open triangles that alternate between
+[p186 s9.4] pointing up and down. Tiles 1, 5, 9, and 13 are
+[p186 s9.4] upward-pointing triangles, while tiles 3, 7, and 1 1
+[p186 s9.4] are downward-pointing triangles.
+[p186 s9.4] The even-numbered tiles display a different pat
+[p186 s9.4] tern. Tiles 2 and 4 point downward, but the first of
+[p186 s9.4] them has a line through the triangle. Tiles 6 and 8
+[p186 s9.4] follow the same pattern, but the triangles point up.
+[p186 s9.4] The pattern then repeats, with tiles 10 and 1 2 being
+[p186 s9.4] the same as tiles 2 and 4 and tile 14 being the same
+[p186 s9.4] as tile 6.
+[p186 s9.4] Solving the puzzle or defeating all four elementals
+[p186 s9.4] causes the door to the room to swing open.
+[p186 s9.8] H INT CHECKS
+[p186 s9.4] Any character has the option of making these ability
+[p186 s9.4] checks to receive a hint:
+[p186 s9.1] Intelligence (Investigation) DC 15. The character
+[p186 s9.4] notes the words "even" and "odd" in the verse on
+[p186 s9.4] the room's floor and believes they have some sig
+[p186 s9.4] nificance to the missing tiles.
+[p186 s9.4] Wisdom (Perception) DC 10. The character
+[p186 s9.4] can deduce which tiles correspond to which
+[p186 s9.4] elementals.
+[p186 s9.8] CUSTOMIZING THE PUZZLE
+[p186 s9.4] Interweaving multiple patterns makes it easy to
+[p186 s9.4] disguise them. With this in mind, you might use any
+[p186 s9.4] group of symbols to create as elaborate a series of
+[p186 s9.4] patterns as you please, then challenge players to
+[p186 s9.4] fill in a missing segment. While the symbols in this
+[p186 s9.4] puzzle refer to the four elements, you might use holy
+[p186 s9.4] symbols, colors, dolls on a shelf, or any other repeat
+[p186 s9.4] ing design to convey your puzzle.
+[p186 s9.4] When an elemental is defeated, it might leave be
+[p186 s9.4] hind a valuable gemstone, a map fragment, a clue to
+[p186 s9.4] some other puzzle, or something similar.
+[p186 s11.2] RAISING THE DIFFICULTY
+[p186 s11.2] To increase the difficulty of this puzzle, enforce a
+[p186 s11.2] time factor: perhaps one elemental breaks free at
+[p186 s11.2] the end of every five minutes of real time that pass
+[p186 s11.2] until the puzzle is solved.
+[p186 s9.4] You can also raise the difficulty by having statues
+[p186 s9.4] depict genies instead of elementals. In this case,
+[p186 s9.4] replace the four elementals with a dao, a djinni, an
+[p186 s9.4] efreeti, and a marid. These genies are compelled to
+[p186 s9.4] attack the characters and can't be reasoned with.
+[p186 s7.2] C H APTER 4 I DU NGEON MASTER'S TOOLS
+[p186 s7.2] 185
+

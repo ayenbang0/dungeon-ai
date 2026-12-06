@@ -1,0 +1,8 @@
+RC:1
+STDOUT:
+
+STDERR:
+  File "C:\Users\welov\Desktop\Projects\games\dungeon-gm\tools\extract\races-volo-mtof-tortle.py", line 461
+    ...[truncated 2112 chars]
+        ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

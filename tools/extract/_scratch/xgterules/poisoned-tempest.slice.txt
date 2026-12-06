@@ -1,0 +1,91 @@
+# Poisoned Tempest slice lines 48-138
+[p121 s9.2] POISONED TEMPEST
+[p121 s9.2] Complex trap (level 11-16, deadly threat)
+[p121 s9.2] This fiendis h trap was built to eliminate intruders who
+[p121 s9.2] infiltrate a yuan-ti temple. The trap is a room, 60 feet
+[p121 s9.2] on a side, with 5-foot-wide stone doors in the middle of
+[p121 s9.2] each wall. In each corner of the room stands a 10-foot-
+[p121 s9.2] tall statue of a great serpent, coiled and ready to strike.
+[p121 s9.2] The eyes in each statue are rubies worth 200 gp apiece.
+[p121 s9.8] Trigger. This trap activates when a ruby is pried from
+[p121 s9.8] one of the statues. Each statue's mouth slides open, re-
+[p121 s9.8] vealing a 1-foot-wide pipe that runs down its throat.
+[p121 s7.5] CHAPTER 2 1 DUNGEON MASTER'S TOOLS
+[p121 s9.8] Initiative. The trap acts on initiative count 20 and ini-
+[p121 s9.8] tiative count 10.
+[p121 s10.2] Active Elements. The trap fills the room with poison
+[p121 s10.2] and other deadly effects.
+[p121 s10.0] Locked Doors (Initiative 20). The four doors to this
+[p121 s9.6] room slam shut and are locked in place by magic.
+[p121 s9.6] This effect activates only once, the first time the trap
+[p121 s9.6] is triggered.
+[p121 s9.6] Poison Gas (Initiative 20). Poison gas floods the
+[p121 s9.6] room. Each creature inside must make a DC 20
+[p121 s9.6] Constitution saving throw, taking 33 (6d10) poison
+[p121 s9.6] damage on a failed save, or half as much damage on
+[p121 s9.6] a successful one.
+[p121 s9.6] Tempest (Initiative 10). Air and gas boils from the
+[p121 s9.6] trap. Roll a d6, and cons ult the following table.
+[p121 s8.1] TEMPEST EFFECTS
+[p121 s8.9] d6
+[p121 s8.4] 2
+[p121 s8.5] Effect
+[p121 s8.5] Hallucinatory gas scrambles the mind and senses.
+[p121 s8.1] All Intelligence and Wisdom checks made in the
+[p121 s8.6] room have disadvantage until the Tempest element
+[p121 s8.6] activates again.
+[p121 s8.5] Explosive gas fills the area. If anyone holds an open
+[p121 s8.5] flame, it causes an explosion. All creatures in the
+[p121 s8.5] area must make a DC 20 Dexterity saving throw,
+[p121 s8.5] taking 22 (4d10) fire damage on a failed save, or
+[p121 s8.5] half as much damage on a successful one. The
+[p121 s8.5] flame is then extinguished.
+[p121 s8.5] 3
+[p121 s8.5] Weakening gas fills the room. All Strength and Dex-
+[p121 s8.5] terity checks made in the room have disadvantage
+[p121 s8.5] until the Tempest element activates again.
+[p121 s8.5] 4
+[p121 s8.5] Buffeting winds force each creature in the room to
+[p121 s8.5] succeed on a DC 20 Strength saving throw or be
+[p121 s8.5] knocked prone.
+[p121 s8.5] 5
+[p121 s8.5] Smoke fills the room. Visibility is reduced to 1 foot
+[p121 s8.5] until the next time the Tempest element activates.
+[p121 s8.5] 6
+[p121 s8.5] Poison floods the room, forcing creatures to make
+[p121 s8.5] saving throws as for the Poison Gas element.
+[p121 s10.1] Dynamic Element. The longer the poison gas re-
+[p121 s10.1] mains in the room, the more lethal it becomes.
+[p121 s10.1] Increased Potency. The damage from the Poison Gas
+[p121 s9.6] element increases by 11 (2d10) each round after it
+[p121 s9.6] activates, to a maximum of 55 (10d10).
+[p121 s10.1] Countermeasures. There are a few ways that the trap
+[p121 s10.1] can be overcome.
+[p121 s10.0] Open the Doors. Opening the doors is the quickest
+[p121 s9.6] way to circumvent the trap, but they are warded with
+[p121 s9.6] magic. To open the doors, a character must first
+[p121 s9.6] succeed on a DC 20 Wisdom (Perception) check to
+[p121 s9.6] find the locking mechanism. A successful DC 20 In-
+[p121 s9.6] telligence (Arcana) check is then required to disable
+[p121 s9.6] the sphere of force that surrounds the lock (dispel
+[p121 s9.6] magic is ineffective against it). Success on a DC 20
+[p121 s9.6] Dexterity check using thieves' tools picks the lock.
+[p121 s9.6] Finally, a successful DC 20 Strength (Athletics)
+[p121 s9.6] check is needed to push the door open. Each check
+[p121 s9.6] requires an action.
+[p122 s9.7] Disable the Statues. A statue can be disabled by
+[p122 s9.4] blocking the flow of gas from its mouth. Heavily
+[p122 s9.4] damaging a statue is a bad idea, for doing so leaves
+[p122 s9.4] the gas vents open. Reducing a statue to 0 hit points
+[p122 s9.4] (AC 17; 20 hp; resistance to fire, piercing, and
+[p122 s9.4] s lashing damage; immune to poison and psychic
+[p122 s9.4] damage) or making a successful DC 20 Strength
+[p122 s9.4] check to break it cracks the statue and increases the
+[p122 s9.4] Poison Gas damage by 5 (ldlO). A successful DC 20
+[p122 s9.4] Dexterity check using thieves' tools, or a successful
+[p122 s9.4] DC 15 Strength check made to block up the statue
+[p122 s9.4] with a cloak or similar object, decreases the poison
+[p122 s9.4] damage by 5 (ldlO). Once a character succeeds on
+[p122 s9.4] the check, someone must remain next to the statue
+[p122 s9.4] to keep it blocked up. When all four statues are
+[p122 s9.4] blocked in this manner, the trap deactivates.

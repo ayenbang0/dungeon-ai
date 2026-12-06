@@ -1,0 +1,190 @@
+# Reckless Steps (tasha-s-cauldron-of-everything pp174-175) tables=[]
+[p174 s12.9] RECKLESS STEPS
+[p174 s9.4] Difficulty: Easy
+[p174 s9.4] This puzzle features a word search on floor tiles,
+[p174 s9.4] which might present a barrier to exploration in
+[p174 s9.4] myriad scenarios. To cross safely, characters must
+[p174 s9.4] first uncover what words they're searching for and
+[p174 s9.4] then find them in the tiles.
+[p174 s8.1] You ·enter a cobweb-filled room lit by torches on oppo
+[p174 s8.1] site walls. Dust on the floor has collected in grooves
+[p174 s8.1] that cover rows of five-foot-square tiles. On the oppo
+[p174 s8.1] site wall, a solitary arch leads from the room. One wall
+[p174 s8.1] bears the following inscription:
+[p174 s9.4] Eight appear before your eyes,
+[p174 s9.4] And eight remain in schooled disguise.
+[p174 s9.4] Avoid all magic in this room,
+[p174 s9.4] Lest reckless steps ensure your doom.
+[p174 s9.4] The tiles covering the floor of this room each bear a
+[p174 s9.4] single letter written in the Common alphabet, mak
+[p174 s9.4] ing the room a giant word search. Traps beneath
+[p174 s9.4] many of the tiles threaten those who move through
+[p174 s9.4] the room heedless of the hidden words.
+[p174 s9.8] PUZZLE FEATURES
+[p174 s9.4] The floor of this 60-foot-by-70-foot room is made
+[p174 s9.4] of 5-foot-square stone tiles laid out in a grid. Each
+[p174 s9.4] tile has a letter chiseled into it, as shown in puzzle
+[p174 s9.4] handout 1 at the end of this chapter. Place a copy of
+[p174 s9.4] the handout for this puzzle on the table, and allow
+[p174 s9.4] players to use miniatures to show how their charac
+[p174 s9.4] ters navigate the room.
+[p174 s9.4] To safely walk across the room, a character must
+[p174 s9.4] step on the correct tiles. Stepping on an incorrect
+[p174 s9.4] tile sets off a trap.
+[p174 s11.2] TRAPS
+[p174 s11.2] Certain tiles (as indicated in this trap's "Solution"
+[p174 s11.2] section) are trapped. A trapped tile is triggered
+[p174 s11.2] when more than 20 pounds of weight are placed
+[p174 s11.2] on it, activating the pressure plate underneath and
+[p174 s11.2] causing jets of poisonous gas to spout from the
+[p174 s11.2] cracks between the tiles. Any creature above the
+[p174 s11.2] trapped floor tile or one of its adjacent tiles must
+[p174 s11.2] make a DC 15 Constitution saving throw, taking 1 1
+[p174 s11.2] (2d10) poison damage on a failed save, or half as
+[p174 s11.2] much damage on a successful one.
+[p174 s9.4] As an action, a character can disable a trap with
+[p174 s9.4] a successful DC 15 Dexterity check using thieves'
+[p174 s9.4] tools. If a character fails to disable the trap, the tile's
+[p174 s9.4] trap can no longer be disabled.
+[p174 s9.4] Characters can attempt to jump over trapped tiles,
+[p174 s9.4] using the jump rules in the Player's Handbook.
+[p175 s9.8] SOLUTION
+[p175 s9.4] The only safe tiles for characters to step on are the
+[p175 s9.4] ones with the faded black letters in diagram 4.1.
+[p175 s9.4] Red letters spell out either "magic" or one of the
+[p175 s9.4] schools of magic: abjuration, conjuration, divination,
+[p175 s9.4] enchantment, evocation, illusion, necromancy, and
+[p175 s9.4] transmutation. Stepping on one of these tiles trig
+[p175 s9.4] gers a poison trap, as described earlier.
+[p175 s9.8] HINT CHECKS
+[p175 s9.4] Any character has the option of making these ability
+[p175 s9.4] checks to receive a hint:
+[p175 s9.1] Intelligence (Arcana) DC 10. The character sees
+[p175 s9.4] one instance of a school of magic on the floor.
+[p175 s9.4] Intelligence (Investigation) DC 10. The character
+[p175 s9.4] interprets the clue in the wall verse: there are
+[p175 s9.4] eight schools of magic.
+[p175 s9.4] Wisdom (Perception) DC 10. Each character who
+[p175 s9.4] succeeds on this check sees an instance of the
+[p175 s9.4] word "magic" in the floor.
+[p175 s9.8] CUSTOMIZING THE PUZZLE
+[p175 s9.4] Consider using this puzzle's structure to create any
+[p175 s9.4] number of thematic word searches hiding deadly
+[p175 s9.4] traps. Once you've created a hint suggesting what
+[p175 s9.4] types of words to look for, it's a simple matter to cre
+[p175 s9.4] ate your own grid of hidden words.
+[p175 s11.2] RAISING THE DIFFICULTY
+[p175 s11.2] You can increase this puzzle's difficulty by changing
+[p175 s9.4] the word search's letters to use another alphabet,
+[p175 s9.4] such as those presented in the Player's Handbook.
+[p175 s9.4] Alternatively, you can create an entirely new code to
+[p175 s9.4] replace the letters, requiring the characters to find a
+[p175 s9.4] cipher to reveal the tiles' meanings before they can
+[p175 s9.4] undertake the puzzle and cross the room safely.
+[p175 s9.4] You can also increase the difficulty by introducing
+[p175 s9.4] trap variants, as described below.
+[p175 s11.2] TRAP VARIANTS
+[p175 s11.2] Rather than have the same poison gas trap on every
+[p175 s11.2] trapped tile, each word can have a distinct trap as
+[p175 s11.2] sociated with it, as described below:
+[p175 s9.1] Magic. The trap triggers normally, as described in
+[p175 s9.4] this puzzle's "Traps" section.
+[p175 s9.4] Abjuration. The trap casts dispel magic on each
+[p175 s9.4] creature in the room, using a 9th-level spell slot.
+[p175 s9.4] Conjuration. The trap teleports the creature that
+[p175 s9.4] triggered it back to the entrance of the room. That
+[p175 s9.4] creature must also make a DC 15 Constitution
+[p175 s9.4] saving throw, taking 1 1 (2d10) force damage on
+[p175 s9.4] a failed save, or half as much damage on a suc
+[p175 s9.4] cessful one.
+[p175 s9.4] Divination. The creature that triggered the trap
+[p175 s9.4] must succeed on a DC 15 Intelligence saving
+[p175 s9.4] throw or be unable to perceive any of the letters
+[p175 s7.2] 174
+[p175 s7.2] C HAPTER 4 I D UNGEON M ASTER'S TOOLS
+[p175 s14.1] C D G 1
+[p175 s14.1] R M O N A L I
+[p175 s14.1] --Ʋ-·-
+[p175 s14.1] ·---"---
+[p175 s14.1] --
+[p175 s14.1] :......1
+[p175 s6.9] __ c_J<
+[p175 s6.9] L!.E"-4AAFG£.!:.. o
+[p175 s6.9] * V G E +£ J H _!_ U I
+[p175 s6.9] C M I M A S
+[p175 s6.9] I U A C S M
+[p175 s2.8] ___ ...._. ___
+[p175 s2.8] ____________ __
+[p175 s2.8] I T N G
+[p175 s2.8] M C R N G I
+[p175 s2.8] E
+[p175 s2.8] _____ ....__. __
+[p175 s2.8] ____
+[p175 s2.8] __
+[p175 s2.8] __ ____
+[p175 s2.8] __
+[p175 s2.8] __
+[p175 s2.8] G
+[p175 s2.8] A B J U R A T I O N
+[p175 s2.8] ----Ư..._.L.....I'-"--
+[p175 s2.8] --
+[p175 s2.8] ---
+[p175 s2.8] --1
+[p175 s2.8] A J
+[p175 s2.8] T E G T
+[p175 s2.8] T M M N G
+[p175 s4.8] ----
+[p175 s4.8] M G I A
+[p175 s4.8] A
+[p175 s4.8] I
+[p175 s4.8] E A
+[p175 s4.8] M
+[p175 s4.8] -----'-
+[p175 s4.8] --' '----------"------1
+[p175 s4.8] E V D C A .!__!_Q
+[p175 s4.8] _H£ G A
+[p175 s10.6] I N O B I
+[p175 s10.6] N T I .
+[p175 s10.6] G
+[p175 s10.6] ...-"-'Ƭ--ƭƮ
+[p175 s10.6] ..... i.--.!L--
+[p175 s10.6] -..--
+[p175 s10.6] ----
+[p175 s10.6] N E C R 0 M A N C Y I
+[p175 s10.6] __ ..___.
+[p175 s10.6] '---
+[p175 s10.6] -¿---3⁄4-..... --1
+[p175 s10.6] I G A M N
+[p175 s10.6] C
+[p175 s5.5] D IAGRAM 4.1: R ECKLESS STEPS PU1.1.LE SOLUTION
+[p175 s9.4] on the tiles by sight or touch. Any magic that ends
+[p175 s9.4] a curse ends this effect on the character. A player
+[p175 s9.4] whose character is affected by this trap should not
+[p175 s9.4] be allowed to reference the accompanying player
+[p175 s9.4] handout until the effect on that character ends.
+[p175 s9.4] Enchantment. The trap casts suggestion (save DC
+[p175 s9.4] 15) on the creature that triggered it. On a failed
+[p175 s9.4] save, a gentle voice only the creature can hear tells
+[p175 s9.4] it to move 5 feet in a random direction. This move
+[p175 s9.4] ment might cause it to trigger another trap.
+[p175 s9.4] Evocation. Magical fire erupts from the trapped tile.
+[p175 s9.4] The creature that triggered this trap must suc
+[p175 s9.4] ceed on a DC 15 Dexterity saving throw, taking
+[p175 s9.4] 1 1 (2d10) fire damage on a failed save, or half as
+[p175 s9.4] much damage on a successful one.
+[p175 s9.4] Illusion. A suit of animated armor appears in an
+[p175 s9.4] unoccupied space within 5 feet of the creature
+[p175 s9.4] that set off this trap. The armor attacks only the
+[p175 s9.4] creature that summoned it and can't leave the
+[p175 s9.4] room. It doesn't set off any of the room's traps and
+[p175 s9.4] disappears if it takes any damage. Otherwise, it
+[p175 s9.4] lasts for 1 minute.
+[p175 s9.4] Necromancy. Any creature that triggers this trap
+[p175 s9.4] hears a banshee's wail in its mind. Unless the
+[p175 s9.4] creature is a construct or undead, it must succeed
+[p175 s9.4] on a DC 13 Constitution saving throw. On a fail
+[p175 s9.4] ure, the creature drops to 0 hit points. On a suc
+[p175 s9.4] cess, it takes 10 (3d6) psychic damage.
+[p175 s9.4] Transmutation. The trap casts polymorph (save DC
+[p175 s9.4] 15) on the creature that triggered it. On a failed
+[p175 s9.4] save, the creature turns into a giant frog.

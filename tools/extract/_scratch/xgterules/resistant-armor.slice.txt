@@ -1,0 +1,9 @@
+# Resistant Armor slice lines 121-129
+[p24 s9.4] RESISTANT ARMOR
+[p24 s9.4] Prerequisite: 6th-level artificer
+[p24 s9.4] Item: A suit of armor (requires attunement)
+[p24 s9.4] While wearing this armor, a creature has resistance
+[p24 s9.4] to one of the following damage types, which you
+[p24 s9.4] choose when you infuse the item: acid, cold, fire,
+[p24 s9.4] force, lightning, necrotic, poison, psychic, radiant,
+[p24 s9.4] or thunder.

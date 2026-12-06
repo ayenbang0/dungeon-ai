@@ -114,7 +114,6 @@ META = [
     # ---- EEPC elemental lore ----
     ("Elemental Evil", "other", "forgotten-realms", EEPC, 2),
     ("Olhydra", "npc", "forgotten-realms", EEPC, 2),
-    ("Yan-C-Bin", "npc", "forgotten-realms", EEPC, 2),
     ("Imix", "npc", "forgotten-realms", EEPC, 2),
     ("Ogremoch", "npc", "forgotten-realms", EEPC, 2),
     # ---- DMG cosmology ----
@@ -134,7 +133,13 @@ META = [
     ("The Snout of Omgar", "region", "forgotten-realms", TORTLE, 2),
     ("Tortle Customs and Beliefs", "culture", "forgotten-realms", TORTLE, 3),
     ("Tortle Guides", "npc", "forgotten-realms", TORTLE, 4),
-    ("Dangwaru", "location", "forgotten-realms", TORTLE, 8),
+    ("Dangwaru", "location", "forgotten-realms", TORTLE, 10),
+    ("Ahoyhoy", "settlement", "forgotten-realms", TORTLE, 8),
+    # ---- MToF lore sections added from the book's own headings ----
+    ("Diabolical Cults", "organization", "general", MTOF, 19),
+    ("Princes of the Abyss", "history", "general", MTOF, 25),
+    ("Fiendish Cults", "organization", "general", MTOF, 35),
+    ("The Elven Outlook", "culture", "general", MTOF, 40),
 ]
 
 BOOKS = [GGR, MTOF, VOLO, EEPC, DMG, TORTLE]
@@ -158,12 +163,16 @@ def main():
             "id": slug(name), "name": name, "kind": kind,
             "setting": setting, "summary": s["s"],
             "details": details, "tags": s.get("t", []),
-            "source": {"book": book, "page": page}, "also": [],
+            "source": ({"book": s["src"][0], "page": s["src"][1]} if s.get("src")
+                       else {"book": book, "page": page}),
+            "also": [{"book": b, "page": pg} for b, pg in s.get("a", [])],
         })
     if missing:
         print(f"WARNING: {len(missing)} entries without summaries: {missing}")
     expected = [name for name, _, _, _, _ in META]
-    write_unit("lore", "lore-ravnica-mtof-volo", BOOKS, expected, entries)
+    # Some entries cite a book outside BOOKS as their source (e.g. MM stat-block lore).
+    books = BOOKS + sorted({e["source"]["book"] for e in entries} - set(BOOKS))
+    write_unit("lore", "lore-ravnica-mtof-volo", books, expected, entries)
 
 
 if __name__ == "__main__":

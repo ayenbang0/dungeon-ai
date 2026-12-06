@@ -1,0 +1,113 @@
+# Repeating Shot (tasha-s-cauldron-of-everything pp23-23) tables=[]
+[p23 s11.0] HOMUNCULUS SERVANT
+[p23 s6.2] Tiny construct
+[p23 s10.6] Armor Class 13 (natural armor)
+[p23 s10.6] Hit Points 1 + your Intelligence modifier + your artificer level
+[p23 s8.1] (the homunculus ha·s a number of Hit Dice [d4s] equal to
+[p23 s8.1] your artificer level)
+[p23 s8.1] Speed 20 ft., fly 30 ft.
+[p23 s10.6] STR
+[p23 s10.6] 4 (-3) .
+[p23 s10.6] DEX
+[p23 s10.6] 15 (+2)
+[p23 s10.6] CON
+[p23 s10.6] 12 (+1)
+[p23 s10.6] Saving Throws Dex +2 plus PB
+[p23 s10.6] INT
+[p23 s10.6] 10 (+O)
+[p23 s10.6] WIS
+[p23 s10.6] 10 (+O)
+[p23 s10.6] Skills Perception +0 plus PB x 2, Stealth +2 plus PB
+[p23 s10.6] Damage Immunities poison
+[p23 s10.6] Condition Immunities exhaustion, poisoned
+[p23 s10.6] CHA
+[p23 s10.6] 7 (-2)
+[p23 s10.6] Senses darkvision 60 ft., passive Perception 10 + (PB x 2)
+[p23 s10.6] Languages understands the languages you speak
+[p23 s10.6] Challenge -
+[p23 s10.6] Proficiency Bonus (PB) equals your bonus
+[p23 s7.9] Evasion. If the homunculus is subjected to an effect that allows
+[p23 s7.9] it to make a Dexterity saving throw to take only half damage,
+[p23 s7.9] it instead takes no damage if it succeeds on the saving throw,
+[p23 s7.9] and only half damage if it fails. It can't use this trait if it's in
+[p23 s7.9] capacitated.
+[p23 s10.6] ACTIONS
+[p23 s7.9] Force Strike. Ranged Weapon Attack: your spell attack modi
+[p23 s7.9] fier to hit, range 30 ft., one target you can see. Hit: 1d4 + PB
+[p23 s7.9] force damage.
+[p23 s10.6] REACTIONS
+[p23 s7.9] Channel Magic. The homunculus delivers a spell you cast that
+[p23 s7.9] has a range of touch. The homunculus must be within 120
+[p23 s7.9] feet of you.
+[p23 s9.4] The homunculus is friendly to you and your com
+[p23 s9.4] panions, and it obeys your commands. See this
+[p23 s9.4] creature's game statistics in the Homunculus Ser
+[p23 s9.4] vant stat block, which uses your proficiency bonus
+[p23 s9.4] (PB) in several places.
+[p23 s9.4] In combat, the homunculus shares your initiative
+[p23 s9.4] count, but it takes its turn immediately after yours.
+[p23 s9.4] It can move and use its reaction on its own, but the
+[p23 s9.4] only action it takes on its turn is the Dodge action,
+[p23 s9.4] unless you take a bonus action on your turn to com
+[p23 s9.4] mand it to take another action. That action can be
+[p23 s9.4] one in its stat block or some other action. If you are
+[p23 s9.4] incapacitated, the homunculus can take any action
+[p23 s9.4] of its choice, not just Dodge.
+[p23 s9.4] The homunculus regains 2d6 hit points if the
+[p23 s9.4] mending spell is cast on it. If you or the homunculus
+[p23 s9.4] dies, it vanisheμ. leaving its heart in its space.
+[p23 s7.2] 22
+[p23 s7.2] CHAPTER 1 I C HARACTER OPTIONS
+[p23 s9.4] MIND SHARPENER
+[p23 s9.4] Item: A suit of armor or robes
+[p23 s9.4] The infused item can send a jolt to the wearer to re
+[p23 s9.4] focus their mind. The item has 4 charges. When the
+[p23 s9.4] wearer fails a Constitution saving throw to maintain
+[p23 s9.4] concentration on a spell, the wearer can use its re
+[p23 s9.4] action to expend 1 of the item's charges to succeed
+[p23 s9.4] instead. The item regains 1d4 expended charges
+[p23 s9.4] daily at dawn.
+[p23 s9.4] RADIANT WEAPON
+[p23 s9.4] Prerequisite: 6th-level artificer
+[p23 s9.4] Item: A simple or martial weapon (requires
+[p23 s9.4] attunement)
+[p23 s9.4] This magic weapon grants a + 1 bonus to attack and
+[p23 s9.4] damage rolls made with it. While holding it, the
+[p23 s9.4] wielder can take a bonus action to cause it to shed
+[p23 s9.4] bright light in a 30-foot radius and dim light for an
+[p23 s9.4] additional 30 feet. The wielder can extinguish the
+[p23 s9.4] light as a bonus action.
+[p23 s9.4] The weapon has 4 charges. As a reaction immedi
+[p23 s9.4] ately after being hit by an attack, the wielder can ex
+[p23 s9.4] pend 1 charge and cause the attacker to be blinded
+[p23 s9.4] until the end of the attacker's next turn, unless the
+[p23 s9.4] attacker succeeds on a Constitution saving throw
+[p23 s9.4] against your spell save DC. The weapon regains 1d4
+[p23 s9.4] expended charges daily at dawn.
+[p23 s9.4] REPEATING SHOT
+[p23 s9.4] Item: A simple or martial weapon with the ammuni
+[p23 s9.4] tion property (requires attunement)
+[p23 s9.4] This magic weapon grants a + 1 bonus to attack and
+[p23 s9.4] damage rolls made with it when it's used to make a
+[p23 s9.4] ranged attack, and it ignores the loading property if
+[p23 s9.4] it has it.
+[p23 s9.4] If you load no ammunition in the weapon, it pro
+[p23 s9.4] duces its own, automatically creating one piece of
+[p23 s9.4] magic ammunition when you make a ranged attack
+[p23 s9.4] with it. The ammunition created by the weapon van
+[p23 s9.4] ishes the instant after it hits or misses a target.
+[p23 s9.4] REPLICATE MAGIC ITEM
+[p23 s9.4] Using this infusion, you replicate a particular magic
+[p23 s9.4] item. You can learn this infusion multiple times;
+[p23 s9.4] each time you do so, choose a magic item that you
+[p23 s9.4] can make with it, picking from the Replicable Items
+[p23 s9.4] tables. A table's title tells you the level you must be
+[p23 s9.4] in the class to choose an item from the table. Alter
+[p23 s9.4] natively, you can choose the magic item from among
+[p23 s9.4] the common magic items in the game, not including
+[p23 s9.4] potions or scrolls.
+[p23 s9.4] In the tables, an item's entry tells you whether the
+[p23 s9.4] item requires attunement. See the item's description
+[p23 s9.4] in the Dungeon Master's Guide for more informa
+[p23 s9.4] tion about it, including the type of object required
+[p23 s9.4] for its making.

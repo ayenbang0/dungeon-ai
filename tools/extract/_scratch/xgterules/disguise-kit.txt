@@ -1,0 +1,129 @@
+# Disguise Kit (xanathar-s-guide-to-everything pp82-82) tables=[{'kind': 'dc', 'name': 'Disguise Kit'}]
+[p82 s9.9] History. Your knowledge of cooking techniques al-
+[p82 s9.9] lows you to assess the social patterns involved in a cul-
+[p82 s9.9] ture's eating habits.
+[p82 s9.9] Medicine. When administering treatment, you can
+[p82 s9.9] transform medicine that is bitter or sour into a pleasing
+[p82 s9.9] concoction.
+[p82 s10.0] Survival. When foraging for food, you can make do
+[p82 s10.0] with ingredients you scavenge that others would be un-
+[p82 s10.0] able to transform into nourishing meals.
+[p82 s10.2] Prepare Meals. As part of a short rest, you can pre-
+[p82 s10.2] pare a tasty meal that helps your companions regain
+[p82 s10.2] their strength. You a nd up to five creatures of your
+[p82 s10.2] choice regain 1 extra hit point per Hit Die spent during
+[p82 s10.2] a s hort rest, provided you have access to your cook's
+[p82 s9.5] utens ils and sufficient food.
+[p82 s8.4] COOK'S UTENSILS
+[p82 s9.3] Activity
+[p82 s9.3] Create a typical meal
+[p82 s8.6] Duplicate a meal
+[p82 s8.6] Spot poison or impurities in food
+[p82 s8.6] Create a gourmet meal
+[p82 s9.4] DISGUISE KIT
+[p82 s9.0] DC
+[p82 s8.6] 10
+[p82 s8.6] 10
+[p82 s8.6] 15
+[p82 s8.6] 15
+[p82 s9.7] The perfect tool for anyone who wants to engage in
+[p82 s9.4] trickery, a disguise kit enables its owner to adopt a
+[p82 s9.4] false identity.
+[p82 s10.1] Components. A disguise kit includes cosmetics, hair
+[p82 s10.1] dye, s ma ll props, and a few pieces of clothing.
+[p82 s10.0] Deception. In certain cases, a disguise can improve
+[p82 s10.0] your ability to weave convincing lies.
+[p82 s10.0] Intimidation. The right disguise can make you look
+[p82 s10.0] more fearsome, whether you want to scare someone
+[p82 s10.0] away by pos ing as a plague victim or intimidate a gang
+[p82 s10.0] of thugs by taking the appearance of a bully.
+[p82 s10.1] Performance. A cunning disguise can enhance an au-
+[p82 s10.1] dience's enjoyment of a performance, provided the dis-
+[p82 s10.1] guise is properly designed to evoke the desired reaction.
+[p82 s10.0] Persuasion. Folk tend to trust a person in uniform. If
+[p82 s10.0] you disguise yourself as an authority figure, your efforts
+[p82 s9.4] to persuade others are often more effective.
+[p82 s9.9] Create Disguise. As pa rt of a long rest, you can
+[p82 s9.9] create a disguise. It takes you 1 mfoute to don such a
+[p82 s9.9] disguise once you have created it. You can carry only
+[p82 s9.9] one such disguise on you at a time without drawing
+[p82 s9.9] undue attention, unless you have a bag of holding or
+[p82 s9.9] a similar method to keep them hidden. Each disguise
+[p82 s9.9] weighs 1 pound.
+[p82 s9.4] At other times, it takes 10 minutes to craft a disguise
+[p82 s9.4] that involves moderate changes to your appearance,
+[p82 s9.4] and 30 minutes for one that requires more exten-
+[p82 s9.4] s ive changes.
+[p82 s8.4] DISGUISE KIT
+[p82 s9.3] Activity
+[p82 s9.3] DC
+[p82 s9.3] Cover injuries or distinguishing marks
+[p82 s9.3] 10
+[p82 s9.3] Spot a disguise being used by someone else
+[p82 s9.3] 15
+[p82 s9.3] Copy a humanoid's appearance
+[p82 s9.3] 20
+[p82 s8.8] FORGERY KIT
+[p82 s8.8] A forgery kit is designed to duplicate documents and to
+[p82 s8.8] make it easier to copy a person's seal or s ignature.
+[p82 s10.0] Components. A forgery kit includes several different
+[p82 s10.0] types of ink, a variety of parchments and papers, several
+[p82 s10.0] quills, seals and sealing wax, gold and silver leaf, and
+[p82 s10.0] small tools to sculpt melted wax to mimic a seal.
+[p82 s10.1] Arcana. A forgery kit can be used in conjunction
+[p82 s10.1] with the Arcana s kill to determine if a magic item is
+[p82 s10.1] real or fake.
+[p82 s10.2] Deception. A well-crafted forgery, such as papers pro-
+[p82 s10.2] claiming you to be a noble or a writ that grants you safe
+[p82 s9.4] passage, can lend credence to a lie.
+[p82 s10.1] History. A forgery kit combined with your knowledge
+[p82 s10.1] of history improves your ability to create fake historical
+[p82 s10.1] documents or to tell if a n old document is authentic.
+[p82 s9.9] Investigation. When you examine objects, proficiency
+[p82 s9.9] with a forgery kit is useful for determining how an ob-
+[p82 s9.9] ject was made and whether it is genuine.
+[p82 s10.2] Other Tools. Knowledge of other tools makes your
+[p82 s10.2] forgeries that much more believable. For example, you
+[p82 s10.2] could combine proficiency with a forgery kit and profi-
+[p82 s10.2] ciency with cartographer's tools to make a fake map.
+[p82 s10.2] Quick Fake. As part of a short rest, you can produce
+[p82 s10.2] a forged document no more than one page in length. As
+[p82 s9.8] part of a long rest, you can produce a document that is
+[p82 s9.8] up to four pages long. Your Intelligence check using a
+[p82 s9.8] forgery kit determines the DC for someone else's Intelli-
+[p82 s9.8] gence (Inves tigation) check to spot the fake.
+[p82 s8.0] FORGERY KIT
+[p82 s9.3] Activity
+[p82 s8.6] Mimic handwriting
+[p82 s8.6] Duplicate a wax seal
+[p82 s8.9] GAMING SET
+[p82 s9.0] DC
+[p82 s8.6] 15
+[p82 s8.6] 20
+[p82 s9.4] Proficiency with a gaming set applies to one type of
+[p82 s9.4] game, s uch as Three-Dragon Ante or games of chance
+[p82 s9.5] that use dice.
+[p82 s10.1] Components. A gaming set has all the pieces needed
+[p82 s10.1] to play a specific game or type of game, s uch as a com-
+[p82 s10.1] plete deck of cards or a board and tokens.
+[p82 s9.9] History. Your mastery of a game includes knowledge
+[p82 s9.9] of its history, as well as of important events it was con-
+[p82 s9.9] nected to or prominent historical figures involved with it.
+[p82 s9.9] Insight. P laying games with someone is a good way to
+[p82 s9.9] gain understanding of their personality, granting you a
+[p82 s9.7] better ability to discern their lies from their truths and
+[p82 s9.7] read their mood.
+[p82 s10.3] SleightofHand. S leight of Hand is a useful skill for
+[p82 s10.3] cheating at a game, as it allows you to swap pieces,
+[p82 s10.3] palm cards, or alter a die roll. Alternatively, engrossing
+[p82 s10.3] a target in a game by manipulating the components w ith
+[p82 s10.3] dexterous movements is a great distraction for a pick-
+[p82 s10.3] pocketing attempt.
+[p82 s8.6] GAMING SET
+[p82 s9.3] Activity
+[p82 s9.3] Catch a player cheating
+[p82 s9.3] Gain insight into an opponent's personality
+[p82 s9.0] DC
+[p82 s8.5] 15
+[p82 s8.5] 15
+[p82 s7.2] CHAPTER 2 I DUNGEON MJ\STER"S TOOLS

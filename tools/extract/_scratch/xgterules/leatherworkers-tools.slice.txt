@@ -1,0 +1,29 @@
+# Leatherworker's Tools slice lines 104-132
+[p83 s9.0] LEATHERWORKER'S TOOLS
+[p83 s9.0] DC
+[p83 s8.8] 10
+[p83 s8.8] 15
+[p83 s8.8] 20
+[p83 s9.6] Knowledge of leatherworking extends to lore concern-
+[p83 s9.6] ing animal hides a nd their properties. It also confers
+[p83 s9.6] knowledge of leather armor and similar goods.
+[p83 s10.1] Components. Leatherworker's tools include a knife,
+[p83 s10.1] a small mallet, an edger, a hole punch, thread, and
+[p83 s10.1] leather scraps.
+[p83 s10.0] Arcana. Your expertise in working with leather grants
+[p83 s10.0] you added insight when you inspect magic items crafted
+[p83 s9.5] from leather, such as boots and some cloaks.
+[p83 s9.9] Investigation. You gain added insight when studying
+[p83 s9.9] leather items or clues related to them, as you draw on
+[p83 s9.9] your knowledge of leather to pick out details that others
+[p83 s9.9] would overlook.
+[p83 s10.2] Identify Hides. When looking at a hide or a leather
+[p83 s10.2] item, you can determine the source of the leather and
+[p83 s10.2] any special techniques used to treat it. For example,
+[p83 s10.2] you can spot the difference between leather crafted
+[p83 s10.2] using dwarven methods and leather crafted using half-
+[p83 s10.2] ling methods.
+[p84 s8.1] LEATHERWORKER 1S TOOLS
+[p84 s8.4] Activity
+[p84 s8.4] Modify a leather item's appearance
+[p84 s8.4] Determine a leather item's history

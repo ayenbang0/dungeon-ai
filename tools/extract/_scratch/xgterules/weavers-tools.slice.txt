@@ -1,0 +1,23 @@
+# Weaver's Tools slice lines 10-32
+[p86 s8.9] WEAVER'S TOOLS
+[p86 s9.0] DC
+[p86 s8.6] 10
+[p86 s8.6] 15
+[p86 s8.6] 20
+[p86 s9.5] Weaver's tools allow you to create cloth and tailor it into
+[p86 s9.5] articles of clothing.
+[p86 s10.1] Components. Weaver's tools include thread, needles,
+[p86 s10.1] and scraps of cloth. You know how to work a loom, but
+[p86 s10.1] such equipment is too large to transport.
+[p86 s10.1] Arcana, History. Your expertise lends you additional
+[p86 s10.1] insight when examining cloth objects, including cloaks
+[p86 s10.1] and robes.
+[p86 s10.0] Investigation. Using your knowledge of the process of
+[p86 s10.0] creating cloth objects, you can spot clues and make de-
+[p86 s10.0] ductions that others would overlook when you examine
+[p86 s10.0] tapestries, upholstery, clothing, and other woven items.
+[p86 s10.1] Repair. As part of a short rest, you can repair a s ingle
+[p86 s10.1] damaged cloth object.
+[p86 s10.1] Craft Clothing. Assuming you have access to suf-
+[p86 s10.1] ficient cloth and thread, you can create a n outfit for a
+[p86 s10.1] creature as part of a long rest.

@@ -229,17 +229,26 @@ META = [
     ("King Grauman", "npc", 85),
     # ---- sidebars ----
     ("Note to the DM: Making the Realms Yours", "other", 45),
+    # ---- ch.4 class lore: Faerunian orders and groups ----
+    ("Bardic Colleges", "organization", 124),
+    ("Druid Circles", "organization", 127),
+    ("Monastic Orders", "organization", 130),
+    ("Paladin Orders", "organization", 133),
+    ("Wizardly Groups", "organization", 141),
 ]
 
 ALSO = {
-    "Laeral Silverhand": [56],
+    "Laeral Silverhand": [55, 56, 58, 125],
     "The Harpers": [148],
     "The Emerald Enclave": [148],
     "The Order of the Gauntlet": [32],
     "The Zhentarim": [148],
     "The Lords' Alliance": [148],
-    "The Moonstars": [160],
-    "Szass Tam": [160],
+    "Kossuth": [126],
+    "Bardic Colleges": [125],
+    "Druid Circles": [128],
+    "Monastic Orders": [131],
+    "Wizardly Groups": [142],
 }
 
 

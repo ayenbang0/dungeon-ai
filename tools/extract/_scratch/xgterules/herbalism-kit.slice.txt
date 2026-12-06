@@ -1,0 +1,24 @@
+# Herbalism Kit slice lines 25-48
+[p83 s9.1] HERBALISM KIT
+[p83 s9.1] DC
+[p83 s8.8] 10
+[p83 s8.8] 20
+[p83 s9.5] Proficiency with an herbalism kit allows you to identify
+[p83 s9.5] plants and safely collect their useful elements.
+[p83 s10.1] Components. An herbalism kit includes pouches to
+[p83 s10.1] s tore herbs, clippers and leather gloves for collecting
+[p83 s10.1] plants, a mortar and pestle, and several glass jars.
+[p83 s10.1] Arcana. Your knowledge of the nature and uses of
+[p83 s10.1] herbs can add insight to your magical studies that deal
+[p83 s10.1] with plants and your attempts to identify potions.
+[p83 s9.9] Investigation. When you ins pect an area overgrown
+[p83 s9.9] with plants, your proficiency can help you pick out de-
+[p83 s9.9] tails and clues that others might miss.
+[p83 s10.0] Medicine. Your mastery of herbalism improves your
+[p83 s10.0] ability to treat illnesses and wounds by augmenting your
+[p83 s10.0] methods of care with medicinal plants.
+[p83 s10.1] Nature and Survival. When you travel in the wild,
+[p83 s10.1] your skill in herbalism makes it easier to identify plants
+[p83 s10.1] and spot sources of food that others might overlook.
+[p83 s10.2] Identify Plants. You can identify most plants with a
+[p83 s10.2] quick inspection of their appearance and smell.

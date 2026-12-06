@@ -1,0 +1,91 @@
+# Choosing Items Level by Level slice lines 97-187
+[p136 s9.2] CHOOSING ITEMS LEVEL BY LEVEL
+[p136 s9.2] You decide when to place an item in an adventure that
+[p136 s9.2] you're creating or modifying, usually because you think
+[p136 s9.6] the story calls for a magic item, the characters need one,
+[p136 s9.6] or the players would be especially pleased to get one.
+[p136 s9.7] When you want to select an item as treasure for an en-
+[p136 s9.7] counter, the Magic Items Awarded by Rarity table serves
+[p136 s9.7] as your item budget. Here's how to use it:
+[p136 s9.4] 1. jot down a copy of the table in your notes, so that you
+[p136 s9.4] can make adjustments to the numbers as you select
+[p136 s9.4] items to be placed in an adventure.
+[p136 s9.4] 2. Refer to the line in the Level/CR column that corre-
+[p136 s9.4] sponds to one of the following values (your choice):
+[p136 s9.4] the level of the player characters, the challenge rating
+[p136 s9.4] of the magic item's owner, or the challenge rating of
+[p136 s9.4] the group of creatures guarding the item. The entries
+[p136 s9.4] in that row of the table indicate the total number of
+[p136 s9.4] items that would be appropriate for the characters to
+[p136 s9.4] receive by the end of the tier represented by that row.
+[p136 s12.5] ------Minor Magic Items------
+[p136 s12.5] Major Magic Items
+[p136 s8.7] Level/CR
+[p136 s8.7] Common
+[p136 s8.7] Uncommon
+[p136 s8.7] Rare
+[p136 s8.7] Very Rare
+[p136 s8.7] Legendary
+[p136 s8.7] Uncommon
+[p136 s8.7] Rare
+[p136 s8.7] Very Rare
+[p136 s8.7] Legendary
+[p136 s8.6] 1-4
+[p136 s8.6] 6
+[p136 s8.6] 2
+[p136 s8.6] 0
+[p136 s8.6] 0
+[p136 s8.6] 2
+[p136 s8.6] 0
+[p136 s8.6] 0
+[p136 s8.6] 0
+[p136 s8.6] 5-10
+[p136 s8.6] 10
+[p136 s8.6] 12
+[p136 s8.6] 5
+[p136 s8.6] 0
+[p136 s8.6] 5
+[p136 s8.6] 0
+[p136 s8.6] 0
+[p136 s7.9] 11-16
+[p136 s7.9] 3
+[p136 s7.9] 6
+[p136 s7.9] 9
+[p136 s7.9] 5
+[p136 s7.9] 1
+[p136 s7.9] 1
+[p136 s7.9] 2
+[p136 s7.9] 2
+[p136 s7.9] 1
+[p136 s8.6] 17+
+[p136 s8.6] 0
+[p136 s8.6] 0
+[p136 s8.6] 4
+[p136 s8.6] 9
+[p136 s8.6] 6
+[p136 s8.6] 0
+[p136 s8.6] l
+[p136 s8.6] 2
+[p136 s8.6] 3
+[p136 s8.7] Total
+[p136 s8.7] 19
+[p136 s8.7] 20
+[p136 s8.7] 19
+[p136 s8.7] 15
+[p136 s8.7] 7
+[p136 s8.7] 8
+[p136 s8.7] 4
+[p136 s8.7] 4
+[p136 s8.7] 4
+[p136 s7.0] CHAPTER 2 I DUNC EON M1\STER'S TOOLS
+[p137 s8.6] 3. Choose a magic item of any rarity for which the entry
+[p137 s8.6] in this row is not 0.
+[p137 s8.6] 4. When the characters obtain an item, modify your
+[p137 s8.6] notes to indicate which part of your budget this expen-
+[p137 s8.6] diture came from by subtracting 1 from the appropri-
+[p137 s8.6] ate entry on the table.
+[p137 s9.5] In the future, if you choose an item of a rarity that's
+[p137 s9.5] not available in the current tier but is still available in
+[p137 s8.6] a lower tier, deduct the item from the lower tier. If all
+[p137 s8.6] lower tiers also have no items available of a given rarity,
+[p137 s8.6] deduct the item from a higher tier.

@@ -1,0 +1,27 @@
+# Ability Score Increases slice lines 36-62
+[p8 s9.8] ABILITY SCORE INCREASES
+[p8 s9.4] Whatever D&D race you choose for your character,
+[p8 s9.4] you get a trait called Ability Score Increase. This
+[p8 s9.4] increase reflects an archetypal bit of excellence in
+[p8 s9.4] the adventurers of this kind in D&D's past. For ex
+[p8 s9.4] ample, if you're a dwarf, your Constitution increases
+[p8 s9.4] by 2, because dwarf heroes in D&D are often excep
+[p8 s9.4] tionally tough. This increase doesn't apply to every
+[p8 s9.4] dwarf, just to dwarf adventurers, and it exists to
+[p8 s9.4] reinforce an archetype. That reinforcement is appro
+[p8 s9.4] priate if you want to lean into the archetype, but it's
+[p8 s9.4] unhelpful if your character doesn't conform to the
+[p8 s9.4] archetype.
+[p8 s9.4] If you'd like your character to follow their own
+[p8 s9.4] path, you may ignore your Ability Score Increase
+[p8 s9.4] trait and assign ability score increases tailored to
+[p8 s9.4] your character. Here's how to do it: take any ability
+[p8 s9.4] score increase you gain in your race or subrace
+[p8 s9.4] and apply it to an ability score of your choice. If you
+[p8 s9.4] gain more than one increase, you can't apply those
+[p8 s9.4] increases to the same ability score, and you can't
+[p8 s9.4] increase a score above 20.
+[p8 s9.4] For example, if the Ability Score Increase trait of
+[p8 s9.4] your race or subrace increases your Constitution by
+[p8 s9.4] 2 and your Wisdom by 1, you could instead increase
+[p8 s9.4] your Intelligence by 2 and your Charisma by 1.

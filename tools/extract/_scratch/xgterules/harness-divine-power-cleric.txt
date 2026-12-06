@@ -1,0 +1,100 @@
+# Harness Divine Power (tasha-s-cauldron-of-everything pp31-31) tables=[]
+[p31 s9.4] SILVER TONGUE
+[p31 s9.4] 3rd-level College of Eloquence feature
+[p31 s9.4] You are a master at saying the right thing at the
+[p31 s9.4] right time. When you make a Charisma (Persua
+[p31 s9.4] sion) or Charisma (Deception) check, you can treat a
+[p31 s9.4] d20 roll of 9 or lower as a 10.
+[p31 s9.4] UNSETTLING WORDS
+[p31 s9.4] 3rd-level College of Eloquence feature
+[p31 s9.4] You can spin words laced with magic that unsettle
+[p31 s9.4] a creature and cause it to doubt itself. As a bonus
+[p31 s9.4] action, you can expend one use of your Bardic Inspi
+[p31 s9.4] ration and choose one creature you can see within
+[p31 s9.4] 60 feet of you. Roll the Bardic Inspiration die. The
+[p31 s9.4] creature must subtract the number rolled from the
+[p31 s9.4] next saving throw it makes before the start of your
+[p31 s9.4] next turn.
+[p31 s9.4] UNFAILING INSPIRATION
+[p31 s9.4] 6th-level College of Eloquence feature
+[p31 s9.4] Your inspiring words are so persuasive that others
+[p31 s9.4] feel driven to succeed. When a creature adds one
+[p31 s9.4] of your Bardic Inspiration dice to its ability check,
+[p31 s9.4] attack roll, or saving throw and the roll fails, the
+[p31 s9.4] creature can keep the Bardic Inspiration die.
+[p31 s9.4] UNIVERSAL SPEECH
+[p31 s9.4] 6th-level College of Eloquence feature
+[p31 s9.4] You gain the ability to make your speech intelligible
+[p31 s9.4] to any creature. As an action, choose one or more
+[p31 s9.4] creatures within 60 feet of you, up to a number
+[p31 s9.4] equal to your Charisma modifier (minimum of one
+[p31 s9.4] creature). The chosen creatures can magically un
+[p31 s9.4] derstand you, regardless of the language you speak,
+[p31 s9.4] for 1 hour.
+[p31 s9.4] Once you use this feature, you can't use it again
+[p31 s9.4] until you finish a long rest, unless you expend a
+[p31 s9.4] spell slot of any level to use it again.
+[p31 s9.4] INFECTIOUS INSPIRATION
+[p31 s9.4] 14th-level College of Eloquence feature
+[p31 s9.4] When you successfully inspire someone, the power
+[p31 s9.4] of your eloquence can now spread to someone else.
+[p31 s9.4] When a creature within 60 feet of you adds one of
+[p31 s9.4] your Bardic Inspiration dice to its ability check, at
+[p31 s9.4] tack roll, or saving throw and the roll succeeds, you
+[p31 s9.4] can use your reaction to encourage a different crea
+[p31 s9.4] ture (other than yourself) that can hear you within
+[p31 s9.4] 60 feet of you, giving it a Bardic Inspiration die with
+[p31 s9.4] out expending any of your Bardic Inspiration uses.
+[p31 s9.4] You can use this ·reaction a number of times equal
+[p31 s9.4] to your Charisma modifier (minimum of once), and
+[p31 s9.4] you regain all expended uses when you finish a
+[p31 s9.4] long rest.
+[p31 s7.2] 3 0
+[p31 s7.2] C H APTER 1 I CHARACTER OPTIONS
+[p31 s17.8] CLERIC
+[p31 s9.4] The cleric class receives new features and sub
+[p31 s9.4] classes in this section.
+[p31 s22.8] JI
+[p31 s12.9] OPTIONAL CLASS FEATURES
+[p31 s9.4] You gain class features in the Player's Handbook
+[p31 s9.4] when you reach certain levels in your class. This
+[p31 s9.4] section offers additional features that you can gain
+[p31 s9.4] as a cleric. Unlike the features in the Player's Hand
+[p31 s9.4] book, you don't gain the features here automatically.
+[p31 s9.4] Consulting with your DM, you decide whether to
+[p31 s9.4] gain a feature in this section if you meet the level re
+[p31 s9.4] quirement noted in the feature's description. These
+[p31 s9.4] features can be selected separately from one an
+[p31 s9.4] other; you can use some, all, or none of them.
+[p31 s9.4] If you take a feature that replaces another feature,
+[p31 s9.4] you gain no benefit from the replaced one and don't
+[p31 s9.4] qualify for anything in the game that requires it.
+[p31 s9.8] ADDITIONAL CLERIC SPELLS
+[p31 s9.4] 1st-level cleric feature
+[p31 s9.4] The spells in the following list expand the cleric
+[p31 s9.4] spell list in the Player's Handbook. The list is orga
+[p31 s9.4] nized by spell level, not character level. If a spell can
+[p31 s9.4] be cast as a ritual, the ritual tag appears after the
+[p31 s9.4] spell's name. Each spell is in the Player's Handbook,
+[p31 s9.4] unless it has an asterisk (a spell in chapter 3). Xana
+[p31 s9.4] thar's Guide to Everything also offers more spells.
+[p31 s7.7] 3 R D LEVEL
+[p31 s7.7] Aura of vitality
+[p31 s7.7] Spirit shroud"'
+[p31 s7.7] 4TH LEVEL
+[p31 s7.7] Aura of life
+[p31 s7.7] Aura of purity
+[p31 s7.7] STH LEVEL
+[p31 s7.7] Summon celestial*
+[p31 s7.7] 6TH LEVEL
+[p31 s7.7] Sunbeam
+[p31 s7.7] 8TH LEVEL
+[p31 s7.7] Sunburst
+[p31 s7.7] 9TH LEVEL
+[p31 s7.7] Power word heal
+[p31 s9.8] HARNESS DIVINE POWER
+[p31 s9.4] 2nd-level cleric feature
+[p31 s9.4] You can expend a use of your Channel Divinity
+[p31 s9.4] to fuel your spells. As a bonus action, you touch
+[p31 s9.4] your holy symbol, utter a prayer, and regain one
+[p31 s9.4] expended spell slot, the level of which can be no

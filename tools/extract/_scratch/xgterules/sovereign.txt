@@ -1,0 +1,271 @@
+# Sovereign (tasha-s-cauldron-of-everything pp101-103) tables=[{'kind': 'patron', 'name': 'Sovereign'}]
+[p101 s7.2] 100
+[p101 s11.2] RELIGIOUS ORDER MEMBER
+[p101 s11.2] Your primary duty to a religious order is to further
+[p101 s11.2] your god's reach. That obligation ranges from pros
+[p101 s9.4] elytizing or performing religious services to meting
+[p101 s9.4] out divine punishments or recovering lost relics. Be
+[p101 s9.4] yond that, the needs of your order vary widely. Your
+[p101 s9.4] patron relies on your group due to your particular
+[p101 s9.4] skills or, perhaps, because it's divine whim.
+[p101 s9.4] The Religious Order Member Roles table suggests
+[p101 s9.4] positions you might fill in an order and the back
+[p101 s9.4] grounds frequently associated with each role.
+[p101 s10.6] RELIGIOUS ORDER MEMBER ROLES
+[p101 s10.6] Role
+[p101 s10.6] Councilor
+[p101 s11.2] Defender
+[p101 s11.2] Ascetic
+[p101 s11.2] Inquisitor
+[p101 s11.2] Emissary
+[p101 s11.2] Chosen One
+[p101 s10.6] Backgrounds
+[p101 s10.6] Acolyte, Folk Hero, Hermit, Sage,
+[p101 s11.2] Urchin
+[p101 s11.2] Acolyte, Criminal, Folk Hero,
+[p101 s11.2] Outlander, Soldier
+[p101 s11.2] Acolyte, Entertainer, Hermit, Sage,
+[p101 s11.2] Soldier
+[p101 s11.2] Acolyte, Criminal, Noble, Sailor,
+[p101 s11.2] Soldier
+[p101 s11.2] Acolyte, Charlatan, Entertainer,
+[p101 s11.2] Noble, Sailor
+[p101 s11.2] Any
+[p101 s11.2] RELIGIOUS ORDER QUESTS
+[p101 s11.2] The services you provide your religious order vary
+[p101 s11.2] depending on the deity you serve and your party's
+[p101 s11.2] aptitudes. Regardless, religious orders are opposed
+[p101 s11.2] by antagonistic faiths, foes whose rivalry with your
+[p101 s11.2] order emulates the conflict between your respective
+[p101 s11.2] gods. Some religious orders also hunt and destroy
+[p101 s11.2] fiends, undead, or other beings they consider abom
+[p101 s11.2] inations, seeking to rid the word of their influence.
+[p101 s11.2] Others root out heretics, real or imagined, to
+[p101 s11.2] demonstrate the primacy of their deity.
+[p101 s9.4] The Religious Order Quests table presents a
+[p101 s9.4] few examples of how you can honor and serve
+[p101 s9.4] your deity.
+[p101 s7.2] CHAPTER 2 I GROUP PATRONS
+[p101 s10.6] RELIGIOUS ORDER QUESTS
+[p101 s10.6] d6 Quest
+[p101 s10.6] Safe Escape. A band of the faithful wandered into
+[p101 s10.6] territory hostile to your order. You must find them
+[p101 s10.6] and escort them to safety.
+[p101 s8.1] 2
+[p101 s8.1] Relic Recovery. You seek a lost symbol of the order
+[p101 s8.1] discovered in a dangerous place or in the hands of
+[p101 s8.1] an enemy.
+[p101 s8.1] 3
+[p101 s8.1] Cult Hunt. You hunt a cell of zealots dangerous to
+[p101 s8.1] your order or mortals at large.
+[p101 s8.1] 4
+[p101 s8.1] Desperate Pilgrimage. You protect members of the
+[p101 s8.1] order as they participate in a pilgrimage that takes
+[p101 s8.1] them through dangerous lands.
+[p101 s6.9] S
+[p101 s6.9] Expunge Heresy. You seek out the source of blas
+[p101 s6.9] phemy that's taken root within the order.
+[p101 s8.1] 6
+[p101 s8.1] Prevent Prophecy. A rival order stands on the cusp
+[p101 s8.1] of fulfilling a prophecy with deadly ramifications.
+[p101 s8.1] You strive to undermine their blasphemous agenda.
+[p101 s9.8] SOVEREIGN
+[p101 s8.9] I 1<1ever hAd M1Ach i1<1tere1t i1<1 r1Ali1<1,, pArtly becAIA\e
+[p101 s8.9] the title\ All \01A1<1d \o 1t1Atfy. 81At "witch 11Aee1<111 hAI A
+[p101 s8.9] lov.ely ri1<1' to it, do1<1't yolA thi1<1k?
+[p101 s13.9] TA HA ·
+[p101 s9.4] A leader without allies is not long a leader. You
+[p101 s9.4] serve a sovereign-a national figure or otherwise
+[p101 s9.4] and work to achieve their goals no matter the cost.
+[p101 s9.4] As agents of a sovereign, you serve as diplomats
+[p101 s9.4] or enforcers, spies or fixers, bringers of aid or exec
+[p101 s9.4] utors of justice. You work within the system to up
+[p101 s9.4] hold the status quo or step beyond the law to prevent
+[p101 s9.4] war and worse. Politics, espionage, and mystery are
+[p101 s9.4] facts of your world, as is hope and the fragile prom
+[p101 s9.4] ise of peace.
+[p101 s11.2] TYPES OF SOVEREIGNS
+[p101 s11.2] Broadly defined, a sovereign ranges from the head
+[p101 s11.2] of a government to the leader of a powerful, private
+[p101 s11.2] institution. Queens, chieftains, sultans, and rajahs
+[p101 s11.2] are ready choices for powerful individuals who pa
+[p101 s9.4] tronize a party of adventurers. Those on track to be
+[p101 s9.4] come such individuals-such as cunning senators,
+[p101 s9.4] royal heirs, or influential celebrities-also fill a sov
+[p101 s9.4] ereign's role. When choosing or creating a sovereign
+[p101 s9.4] to serve, consider whether that leader commands a
+[p101 s9.4] government organization or another faction. While
+[p102 s9.4] this section assumes your patron is the head of a
+[p102 s9.4] country or other national body, they could oversee
+[p102 s9.4] a powerful private division, a cult of personality, or
+[p102 s9.4] an elaborate expedition. Also, consider the scale of
+[p102 s9.4] your patron's organization. While serving as spies
+[p102 s9.4] engaging in international intrigues could lead to
+[p102 s9.4] world-changing escapades, being fixers for the
+[p102 s9.4] mayor of a struggling town offers a personal con
+[p102 s9.4] nection to a place and its people.
+[p102 s9.4] Roll or pick from the Sovereign Types table to de
+[p102 s9.4] termine what sort of liege you serve.
+[p102 s10.6] SOVEREIGN TYPES
+[p102 s10.6] d6 Sovereign
+[p102 s10.6] Village Elder. The wizened leader of a community
+[p102 s10.6] offers both civic and moral leadership.
+[p102 s8.2] 2
+[p102 s8.2] Young Noble. An ambitious noble eagerly seeks to
+[p102 s11.3] reform society to align with a personal vision.
+[p102 s8.2] 3
+[p102 s8.2] Shipwrecked Governor. A desperate leader struggles
+[p102 s8.2] to keep people alive in a wilderness they're not pre·
+[p102 s8.2] pared to endure.
+[p102 s8.2] 4
+[p102 s8.2] Ruler Returned. A tribe's revered leader has re·
+[p102 s8.2] turned from the dead and seeks to resurrect their
+[p102 s8.2] past glories.
+[p102 s7.2] 5
+[p102 s7.2] Hidden Power. A mysterious figure manipulates the
+[p102 s7.2] nation's puppet leader and guides the government's
+[p102 s7.2] true agenda.
+[p102 s8.2] 6
+[p102 s8.2] True Regent. The rightful heir to the throne strug·
+[p102 s8.2] gles to reclaim power from a perfect impostor.
+[p102 s11.3] SOVEREIGN PERKS
+[p102 s11.3] With the sovereign as your group's patron, you gain
+[p102 s11.3] the following perks.
+[p102 s8.4] Elite Access. While in service to the sovereign,
+[p102 s8.4] you have access to the highest echelons of society.
+[p102 s9.4] With your patron's permission, you can gain access
+[p102 s9.4] to the halls of power, from national capitols and
+[p102 s9.4] military headquarters to noble estates and troves
+[p102 s9.4] of state secrets. You can also request that the sov
+[p102 s9.4] ereign grant you access to perks of their position,
+[p102 s9.4] like access to diplomatic receptions or use of the
+[p102 s9.4] royal guards.
+[p102 s8.4] Expenses. Your patron reimburses you for ex
+[p102 s8.4] traordinary expenses incurred as part of your work.
+[p102 s8.4] You are required to account for your expenses and
+[p102 s9.4] must explain any extraordinary expenditures, but
+[p102 s9.4] routine travel, ordinary equipment, and basic ser
+[p102 s9.4] vices don't draw a second glance.
+[p102 s8.4] Immunity. As Jong as you remain in the sov
+[p102 s8.4] ereign's good graces, you are nearly immune to
+[p102 s8.4] prosecution under the laws within their sphere of
+[p102 s8.4] influence. When you are carrying out your orders,
+[p102 s8.4] you have a great deal of leeway in how you choose to
+[p102 s8.4] go about that, and the Jaw isn't an obstacle. Commit
+[p102 s8.4] ting serious crimes-especially if they are unrelated
+[p102 s8.4] or unnecessary for the assigned work-is a sure way
+[p102 s8.4] to fall out of your patron's good graces, however.
+[p102 s8.4] Salary. Your employment under a sovereign pa
+[p102 s8.4] tron brings an income of 1 gp per day, or enough to
+[p102 s8.4] maintain a modest lifestyle. At the DM's discretion,
+[p102 s8.4] your salary increases or decreases depending on
+[p102 s8.4] the sovereign's nature, the type of work you per
+[p102 s8.4] form, and the length of your employment.
+[p102 s7.2] CHAPTER 2 I GROUP PATRONS
+[p102 s7.2] IOI
+[p103 s11.2] SOVEREIGN CONTACT
+[p103 s11.2] You might benefit from direct contact with your
+[p103 s9.4] group patron. This includes audiences or secret
+[p103 s9.4] meetings with the sovereign, depending on the na
+[p103 s9.4] ture of your work. Alternatively, the sovereign might
+[p103 s9.4] purposefully wantto keep their distance from you,
+[p103 s9.4] either due to their busy schedules or to maintain
+[p103 s9.4] plausible deniability regarding your work. In such
+[p103 s9.4] cases, an advisor or functionary oversees your as
+[p103 s9.4] signments, serving as the primary contact between
+[p103 s9.4] you and the sovereign.
+[p103 s9.4] Roll or pick from the Sovereign Contact table to
+[p103 s9.4] determine who manages the relationship between
+[p103 s9.4] you and the throne, if not the sovereign directly.
+[p103 s10.6] SOVEREIGN CONTACT
+[p103 s10.6] d6 Contact
+[p103 s10.6] Intimate Confidant. The sovereign's friend or lover
+[p103 s10.6] seeks to aid their companion in any way possible.
+[p103 s8.1] 2
+[p103 s8.1] Spymaster. An intelligence operative attends to the
+[p103 s8.1] nation's dirty work so the sovereign keeps their
+[p103 s8.1] hands clean.
+[p103 s8.1] 3
+[p103 s8.1] Administrator. This severe bureaucrat disagrees
+[p103 s8.1] with many of the sovereign's policies but takes loyal
+[p103 s8.1] service seriously.
+[p103 s6.9] 4
+[p103 s6.9] Executive Assistant. The responsibilities of an exact
+[p103 s6.9] ing butler or other servant at the royal household far
+[p103 s6.9] exceed their title.
+[p103 s7.2] 5
+[p103 s7.2] Envoy. A semi-retired, leisure-loving ambassador
+[p103 s7.2] speaks in suggestion and innuendo.
+[p103 s8.1] 6
+[p103 s8.1] Spectral Assembly. A ghostly council of the nation's
+[p103 s8.1] previous regents manifests to avert disasters.
+[p103 s11.2] SOVEREIGN PROXIES
+[p103 s11.2] You serve a sovereign out of national pride, out of
+[p103 s11.2] tradition, or for your own practical reasons. The
+[p103 s11.2] needs of a leader potentially embroil you directly in
+[p103 s11.2] political intrigues, court maneuverings, or threats
+[p103 s11.2] from national foes. It's up to you and the sovereign
+[p103 s11.2] to determine whether your work is publicly acknowl
+[p103 s11.2] edged or top secret-and if the latter, what happens
+[p103 s11.2] if your work is exposed.
+[p103 s9.4] The Sovereign Proxy Roles table suggests ways
+[p103 s9.4] you might serve a sovereign and the backgrounds
+[p103 s9.4] frequently associated with each role.
+[p103 s8.9] 102
+[p103 s8.9] CHAPTER 2 I GROU P PATRONS
+[p103 s10.6] SOVEREIGN PROXY ROLES
+[p103 s10.6] Role
+[p103 s10.6] Advisor
+[p103 s11.2] Ambassador
+[p103 s11.2] Secret Agent
+[p103 s11.2] Champion
+[p103 s11.2] jester
+[p103 s10.6] Backgrounds
+[p103 s10.6] Acolyte, Folk Hero, Noble, Sage,
+[p103 s11.2] Soldier
+[p103 s11.2] Charlatan, Folk Hero, Guild Artisan,
+[p103 s11.2] Noble, Sailor
+[p103 s11.2] Charlatan, Criminal, Entertainer,
+[p103 s11.2] Soldier, Urchin
+[p103 s11.2] Criminal, Noble, Outlander, Soldier,
+[p103 s11.2] Urchin
+[p103 s11.2] Charlatan, Criminal, Entertainer,
+[p103 s11.2] Outlander, Urchin
+[p103 s11.2] Confidant
+[p103 s11.2] Any
+[p103 s11.2] SOVEREIGN QUESTS
+[p103 s11.2] The services you provide a sovereign largely depend
+[p103 s11.2] on the nature of your group patron and their nation.
+[p103 s11.2] While some of your missions involve official tasks
+[p103 s11.2] missions undertaken in the sovereign's name-oth
+[p103 s11.2] ers might be covert, making your patron's identity a
+[p103 s11.2] highly guarded secret. Political rivals, enemy coun
+[p103 s11.2] tries, and natural disasters all pose dangers to the
+[p103 s11.2] sovereign's nation. Yet a sovereign who sows chaos,
+[p103 s11.2] enacts tyrannical decrees, or jeopardizes a popu
+[p103 s11.2] lation's way of life is likely to inspire rebellions. In
+[p103 s11.2] such cases, a sovereign's agents must decide where
+[p103 s11.2] their loyalties lie.
+[p103 s9.4] The Sovereign Quests table presents a few of the
+[p103 s9.4] sorts of missions you undertake for your liege.
+[p103 s10.6] SOVEREIGN QU ESTS
+[p103 s10.6] d6 Quest
+[p103 s10.6] International Espionage. You attempt to steal intelli
+[p103 s10.6] gence, national symbols, or super weapons from an
+[p103 s10.6] enemy power.
+[p103 s8.1] 2
+[p103 s8.1] Undermine Rival. You seek to weaken or remove
+[p103 s8.1] a rival to the regent's rule-perhaps a general, an
+[p103 s8.1] archdruid, or a noble with a claim to the throne.
+[p103 s8.1] 3
+[p103 s8.1] Expel Corruption. You help the sovereign reform
+[p103 s8.1] their government, rooting out institutional vices.
+[p103 s6.9] 4
+[p103 s6.9] Subvert Blame. The sovereign is caught in an em
+[p103 s6.9] barrassing affair. Make it disappear.
+[p103 s7.2] 5
+[p103 s7.2] Test Heir. You prepare the sovereign's heir for the
+[p103 s7.2] challenge of taking the throne.
+[p103 s8.1] 6
+[p103 s8.1] Desperate Diplomacy. You seek to make peace with
+[p103 s8.1] a force or entity that could wipe out your nation.

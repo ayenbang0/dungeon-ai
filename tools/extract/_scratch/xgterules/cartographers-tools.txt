@@ -1,0 +1,132 @@
+# Cartographer's Tools (xanathar-s-guide-to-everything pp81-81) tables=[{'kind': 'dc', 'name': "Cartographer's Tools"}]
+[p81 s8.5] CALLIGRAPHER'S SUPPLIES
+[p81 s8.0] Activity
+[p81 s8.0] Identify writer of nonmagical script
+[p81 s8.0] Determine writer's state of mind
+[p81 s8.0] Spot forged text
+[p81 s8.6] Forge a signature
+[p81 s9.1] CARPENTER'S TOOLS
+[p81 s8.1] DC
+[p81 s8.6] 10
+[p81 s8.6] 15
+[p81 s8.6] 15
+[p81 s8.6] 20
+[p81 s9.8] Skill at carpentry enables a character to construct
+[p81 s9.8] wooden structures. A carpenter can build a house, a
+[p81 s9.8] shack, a wooden cabinet, or similar items.
+[p81 s10.2] Components. Carpenter's tools include a saw, a ham-
+[p81 s10.2] mer, nails, a hatchet, a square, a ruler, an adze, a plane,
+[p81 s10.2] and a chisel.
+[p81 s9.9] History. This tool proficiency aids you in identifying
+[p81 s9.9] the use and the origin of wooden buildings and other
+[p81 s9.9] large wooden objects.
+[p81 s10.0] Investigation. You gain additional insight when in-
+[p81 s10.0] specting areas within wooden structures, because you
+[p81 s9.7] know tricks of construction that can conceal areas from
+[p81 s9.7] discovery.
+[p81 s10.1] Perception. You can spot irregularities in wooden
+[p81 s10.1] walls or floors, making it easier to find trap doors and
+[p81 s10.1] secret passages.
+[p81 s10.1] Stealth. You can quickly assess the weak spots in a
+[p81 s10.1] wooden floor, making it easier to avoid the places that
+[p81 s10.1] creak and groan when they're stepped on.
+[p81 s9.9] Fortify. With 1 minute of work and raw materials,
+[p81 s9.9] you can make a door or window harder to force open.
+[p81 s9.9] Increase the DC needed to open it by 5.
+[p81 s10.2] Temporary Shelter. As part of a long rest, you can
+[p81 s10.2] construct a lean-to or a similar s helter to keep your
+[p81 s10.2] group dry and in the shade for the duration of the rest.
+[p81 s10.2] Because it was fashioned quickly from whatever wood
+[p81 s10.2] was available, the shelter collapses 1d3 days after being
+[p81 s10.2] assembled.
+[p81 s8.3] CARPENTER'S TOOLS
+[p81 s8.0] Activity
+[p81 s8.6] Build a simple wooden structure
+[p81 s8.6] Design a complex wooden structure
+[p81 s8.6] Find a weak point in a wooden wall
+[p81 s8.6] Pry apart a door
+[p81 s9.1] CARTOGRAPHER'S TOOLS
+[p81 s8.0] DC
+[p81 s8.6] 10
+[p81 s8.6] 15
+[p81 s8.6] 15
+[p81 s8.6] 20
+[p81 s9.7] Using cartographer's tools, you can create accurate
+[p81 s9.7] maps to make travel easier for yourself a nd those who
+[p81 s9.7] come after you. These maps can range from large-scale
+[p81 s9.7] depictions of mountain ranges to diagrams that show
+[p81 s9.7] the layout of a dungeon level.
+[p81 s10.2] Components. Cartographer's tools consist of a
+[p81 s10.2] quill, ink, parchment, a pair of compasses, calipers,
+[p81 s10.2] and a ruler.
+[p81 s10.1] Arcana, History, Religion. You can use your knowl-
+[p81 s10.1] edge of maps and locations to unearth more detailed
+[p81 s10.1] information when you use these skills. For instance, you
+[p81 s10.1] might spot hidden messages in a map, identify when the
+[p81 s10.1] map was made to determine if geographical features
+[p81 s10.1] have changed since then, and so forth.
+[p81 s7.0] CHAPTER 2 I DUNGEON \1'\STER'S TOOLS
+[p81 s10.0] Nature. Your familiarity with physical geography
+[p81 s10.0] makes it easier for you to a nswer questions or solve is-
+[p81 s10.0] sues relating to the terrain around you.
+[p81 s10.0] Survival. Your understanding of geography makes it
+[p81 s10.0] easier to find paths to civilization, to predict areas where
+[p81 s10.0] villages or towns might be found, and to avoid becom-
+[p81 s10.0] ing lost. You have studied so many maps that common
+[p81 s10.0] patterns, such as how trade routes evolve and where
+[p81 s10.0] settlements a rise in relation to geographic locations, are
+[p81 s10.0] familiar to you.
+[p81 s9.9] Craft a Map. While traveling, you can draw a map as
+[p81 s9.9] you go in addition to engaging in other activity.
+[p81 s8.3] CARTOGRAPHER'S TOOLS
+[p81 s8.0] Activity
+[p81 s8.0] DC
+[p81 s8.0] Determine a map's age and origin
+[p81 s8.0] 10
+[p81 s8.0] Estimate direction and distance to a landmark
+[p81 s8.0] 15
+[p81 s8.0] Discern that a map is fake
+[p81 s8.0] 15
+[p81 s8.0] Fill in a missing part of a map
+[p81 s8.0] 20
+[p81 s9.0] COBBLER'S TOOLS
+[p81 s9.0] Although the cobbler's trade might seem too humble for
+[p81 s9.0] an adventurer, a good pair of boots will see a character
+[p81 s9.0] across rugged wilderness and through deadly dungeons.
+[p81 s9.9] Components. Cobbler's tools consist of a hammer,
+[p81 s9.9] an awl, a knife, a shoe stand, a cutter, spare leather,
+[p81 s9.9] and thread.
+[p81 s10.2] Arcana, History. Your knowledge of shoes aids you in
+[p81 s10.2] identifying the magical properties of enchanted boots or
+[p81 s10.2] the history of such items.
+[p81 s10.0] Investigation. Footwear holds a surprising number
+[p81 s10.0] of secrets. You can learn where someone has recently
+[p81 s10.0] visited by examining the wear a nd the dirt that has ac-
+[p81 s10.0] cumulated on their shoes. Your experience in repairing
+[p81 s10.0] shoes makes it easier for you to identify where damage
+[p81 s9.6] might come from.
+[p81 s10.1] Maintain Shoes. As part of a long rest, you can repair
+[p81 s10.1] your companions' shoes. For the next 24 hours, up to six
+[p81 s10.1] creatures of your choice who wear shoes you worked on
+[p81 s10.1] can travel up to 10 hours a day without making saving
+[p81 s10.1] throws to avoid exhaustion.
+[p81 s10.0] Craft Hidden Compartment. With 8 hours of work,
+[p81 s10.0] you can add a hidden compartment to a pair of shoes.
+[p81 s10.0] The compartment can hold an object up to 3 inches long
+[p81 s10.0] a nd 1 inch wide and deep. You make an Intelligence
+[p81 s10.0] check using your tool proficiency to determine the In-
+[p81 s9.6] telligence (Investigation) check DC needed to find the
+[p81 s9.6] compartment.
+[p81 s8.3] COBBLER'S TOOLS
+[p81 s8.0] Activity
+[p81 s8.0] Determine a shoe's age and origin
+[p81 s8.0] Find a hidden compartment in a boot heel
+[p81 s9.3] COOK'S UTENSILS
+[p81 s8.1] DC
+[p81 s8.6] 10
+[p81 s8.6] 15
+[p81 s9.6] Adventuring is a hard life. With a cook along on the jour-
+[p81 s9.6] ney, your meals will be much better than the typical mix
+[p81 s9.6] of hardtack and dried fruit.
+[p81 s10.2] Components. Cook's utensils include a metal pot,
+[p81 s10.2] knives, forks, a stirring spoon, and a ladle.

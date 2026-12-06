@@ -1,0 +1,116 @@
+# Poison Needle (xanathar-s-guide-to-everything pp116-116) tables=[]
+[p116 s9.9] Trigger. A trip wire strung across a hallway is rigged
+[p116 s9.9] to a large net. If the trip wire is broken, the net falls on
+[p116 s9.9] intruders. An iron bell is als o rigged to the trip wire. It
+[p116 s9.9] rings when the trap activates, alerting nearby guards.
+[p116 s9.9] Effect. A net covering a 10-foot-by-10-foot a rea cen-
+[p116 s9.9] tered on the trip wire falls to the floor as a bell rings.
+[p116 s9.9] Any creature fully within this area must s ucceed on a
+[p116 s9.4] DC 15 Dexterity saving throw or be restrained. A crea-
+[p116 s9.4] ture can use its action to make a DC 10 S trength check
+[p116 s9.4] to try to free itself or another creature in the net. Deal-
+[p116 s9.4] ing 5 slashing damage to the net (AC 10, 20 hp) also
+[p116 s9.4] frees a creature without harming the creature.
+[p116 s10.1] Countermeasures. A s uccessful DC 15 Wisdom (Per-
+[p116 s10.1] ception) check reveals the trip wire and the net. A suc-
+[p116 s10.1] cessful DC 15 Dexterity check using thieves' tools dis-
+[p116 s10.1] ables the trip wire without caus ing the net to drop or the
+[p116 s10.1] bell to ring; failing the check causes the trap to activate.
+[p116 s9.9] PITTRAP
+[p116 s9.9] S imple trap (level 1-4, moderate threat)
+[p116 s9.9] The simplest of pit traps consists of a 10-foot-deep bole
+[p116 s9.4] in the floor, concealed by tattered canvas that's covered
+[p116 s9.4] with leaves and dirt to look like solid ground. This type
+[p116 s9.4] of trap is useful for blocking off the entrance to a mon-
+[p116 s9.4] ster lair, and usually has narrow ledges along its sides to
+[p116 s9.4] allow for movement around it.
+[p116 s9.9] Trigger. Anyone who steps on the canvas might fall
+[p116 s9.9] into the pit.
+[p116 s10.2] Effect. The triggering creature must make a DC 10
+[p116 s10.2] Dexterity saving throw. On a successful save, the crea-
+[p116 s10.2] ture catches itself on the pit's edge or instinctively steps
+[p116 s10.2] back. On a failed s ave, the creature falls into the pit and
+[p116 s10.2] takes 3 (1d6) bludgeoning damage from the fall.
+[p116 s10.1] Countermeasures. A successful DC 10 Wis dom (Per-
+[p116 s10.1] ception) check reveals the presence of the canvas and
+[p116 s10.1] the 1-foot-wide ledge around the edges of the pit where it
+[p116 s10.1] is safe to travel.
+[p116 s8.4] P OISON NEEDLE
+[p116 s8.4] Simple trap (level 1-4, deadly threat)
+[p116 s9.4] A tiny, poisoned needle hidden in a lock is a good way
+[p116 s9.4] to discourage thieves from plundering a hoard. S uch
+[p116 s9.4] a trap is us ua lly put in a chest or in the door to a trea-
+[p116 s9.4] sure chamber.
+[p116 s9.9] Trigger. Anyone attempting to pick or open the lock
+[p116 s9.9] triggers the trap.
+[p116 s10.2] Effect. T he triggering creature must make a DC 20
+[p116 s10.2] Constitution saving throw. On a failed save, the creature
+[p116 s10.2] takes 14 (4d6) pois on damage and is poisoned for 10
+[p116 s10.2] minutes. While poisoned in this way, the creature is pa r-
+[p116 s10.2] alyzed. On a s uccessful save, the creature takes ha lf as
+[p116 s10.2] much da mage and isn't poisoned.
+[p116 s10.1] Countermeasures. A successful DC 20 Wis dom (Per-
+[p116 s10.1] ception) check reveals the needle, but only if a character
+[p116 s10.1] ins pects the lock. A successful DC 20 Dexterity check
+[p116 s10.1] us ing thieves' tools disables the needle, and a check
+[p116 s10.1] with a total of 10 or lower triggers the trap.
+[p116 s8.4] S CYT H I NG B LADE
+[p116 s8.4] Simple trap (level 5-10, dangerous threat)
+[p116 s8.4] This trap uses moving blades that sweep down through
+[p116 s9.4] a chamber, threatening anyone nearby. Typically, a
+[p116 s9.4] scything blade trap is activated by manipulating a lever
+[p116 s9.4] or some other s imple device. Kobolds especially like this
+[p116 s9.4] kind of trap, since it can take down bigger creatures.
+[p116 s9.9] Trigger. When the lever is pulled, the trap activates.
+[p116 s9.9] Effect. Each Medium or larger creature in a 5-foot-
+[p116 s9.9] wide, 20-foot-long area must make a DC 15 Dexterity
+[p116 s9.9] saving throw, taking 14 (4d6) slashing damage on a
+[p116 s9.9] failed s ave, or half as much da mage on a s uccessful one.
+[p116 s10.1] Countermeasures. The lever isn't hidden. A success-
+[p116 s10.1] ful DC 15 Wis dom (Perception) check involving the
+[p116 s10.1] s urfaces in the trap's area of effect reveals scrape ma rks
+[p116 s10.1] and bloodstains on the wa lls and floor. A s uccessful
+[p116 s10.1] DC 15 Dexterity check us ing thieves' tools disables
+[p116 s10.1] the lever.
+[p116 s9.0] SLEEP OF A GES
+[p116 s9.0] Simple trap (level 11-16, deadly threat)
+[p116 s9.5] When a s leep of ages trap activates, a pressure plate
+[p116 s9.5] unleashes a s pell that threatens to send intruders into a
+[p116 s9.5] deep slumber. The dungeon's guardians can then more
+[p116 s9.5] easily dispose of the sleepers.
+[p116 s9.9] Trigger. Stepping on the pressure plate triggers
+[p116 s9.9] this trap.
+[p116 s9.9] Effect. When activated, this trap casts a sleep s pell
+[p116 s9.9] centered on the press ure plate, using a 9 th-level
+[p116 s9.9] s pell s lot.
+[p116 s10.1] Countermeasures. A successful DC 20 Wisdom (Per-
+[p116 s10.1] ception) check reveals the pressure plate. A s uccessful
+[p116 s10.1] DC 20 Intelligence (Arcana) check made within 5 feet of
+[p116 s10.1] the pressure plate disables the trap, and a check with a
+[p116 s10.1] total of 10 or lower triggers it. A s uccessful dispel magic
+[p116 s10.1] (DC 19) cast oo the pressure plate destroys the trap.
+[p116 s11.2] DESIGNING SIMPLE TRA PS
+[p116 s3.9] ~~~~~~~~~
+[p116 s3.9] You can create your own s imple traps by using the fol-
+[p116 s3.9] low ing guidelines. You can a lso adapt the example traps
+[p116 s3.9] for different levels and severity of threat by modifying
+[p116 s3.9] their DCs and damage values as s hown below.
+[p116 s8.4] P URPOSE
+[p116 s8.4] Before diving into the details of your trap, think about
+[p116 s8.4] its reason for being. Why would someone build such a
+[p116 s8.4] trap? What is its purpose? Consider the trap's creator (in
+[p116 s8.4] the adventure), the creator's purpose, and the location
+[p116 s8.4] the trap protects. Traps have context in the world-they
+[p116 s8.4] aren't created for no reason-and that context drives the
+[p116 s8.4] trap's nature and effects.
+[p116 s9.4] Described below are a few of the genera l purposes a
+[p116 s9.4] trap might have. Use them to inspire the creation of your
+[p116 s9.4] own traps.
+[p116 s9.2] Alarm. An alarm trap is designed to alert an area's
+[p116 s9.2] occupants of intruders. It might cause a bell or a gong
+[p116 s9.2] to sound. This type of trap rarely involves a saving
+[p116 s9.2] throw, because the alarm can't be avoided when the
+[p116 s9.2] trap goes off.
+[p116 s10.1] Delay. Some traps are designed to slow down ene-
+[p116 s10.1] mies, giving a dungeon's inhabitants time to mount a
+[p116 s7.0] CHAPTER 2 I DUNGEON M AST ER' S TOOLS

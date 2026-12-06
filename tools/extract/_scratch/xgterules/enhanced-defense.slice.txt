@@ -1,0 +1,9 @@
+# Enhanced Defense slice lines 15-23
+[p22 s9.4] ENHANCED DEFENSE
+[p22 s9.4] Item: A suit of armor or a shield
+[p22 s9.4] A creature gains a + 1 bonus to Armor Class
+[p22 s9.4] while wearing (armor) or wielding (shield) the in
+[p22 s9.4] fused item.
+[p22 s9.4] The bonus increases to +2 when you reach 10th
+[p22 s9.4] level in this class.
+[p22 s5.5] liOM UNCULUS SERVANTS

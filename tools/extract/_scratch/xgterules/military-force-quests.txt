@@ -1,0 +1,92 @@
+# Military Force Quests (tasha-s-cauldron-of-everything pp98-98) tables=[{'kind': 'roll', 'name': 'Military Force Quests', 'die': 6}]
+[p98 s9.4] a repository of top-secret intelligence. You can also
+[p98 s9.4] request that your commander grant you authority
+[p98 s9.4] to act in their name or provide access to experts or
+[p98 s9.4] leaders higher in the chain of command.
+[p98 s8.4] Orders. You undertake your missions at the di
+[p98 s8.4] rection of a commanding officer, who expects your
+[p98 s8.4] absolute obedience. These missions have clear and
+[p98 s8.4] precise goals, leading you on the path of adventure.
+[p98 s9.4] In rare cases, you're trusted with open-ended tasks
+[p98 s9.4] that afford you leeway in interpreting orders.
+[p98 s8.4] Salary. Each member of your group earns a regu
+[p98 s8.4] lar salary or share of the military force's spoils. The
+[p98 s8.4] amount varies depending on your organization and
+[p98 s8.4] your position within it, but at minimum you enjoy a
+[p98 s9.4] modest lifestyle. You receive a small salary (as little
+[p98 s9.4] as 1 sp per day) and food and housing on a military
+[p98 s9.4] base. Or you receive 1 gp per day but rely on that
+[p98 s9.4] money for room and board. With higher rank comes
+[p98 s9.4] higher pay. As an officer, you maintain a comfortable
+[p98 s9.4] lifestyle.
+[p98 s11.2] MILITARY FORCE CONTACT
+[p98 s11.2] Your primary contact within your hierarchy is your
+[p98 s11.2] superior officer, the person who gives you orders
+[p98 s11.2] and is responsible for your success or failure.
+[p98 s9.4] Roll or pick from the Military Force Contact table
+[p98 s9.4] to determine who assigns you missions.
+[p98 s10.6] COM MANDING OFFICER
+[p98 s10.6] d6 Officer
+[p98 s10.6] Tested Veteran. Your commander is a battle-scarred
+[p98 s8.1] officer who experienced horrors in combat. They
+[p98 s8.1] rely on something to dull the pain of their memories
+[p98 s8.1] or wounds, from a favorite writer's prose to a dis
+[p98 s8.1] tracting vice.
+[p98 s8.1] 2
+[p98 s8.1] Taskmaster. This angry officer yells every order,
+[p98 s8.1] reprimands you for the smallest mistake, and fully
+[p98 s8.1] expects you to fail at every mission you undertake.
+[p98 s8.1] This might be tough love or simple brutishness.
+[p98 s8.1] 3
+[p98 s8.1] Protective Officer. A kindly officer is hesitant to send
+[p98 s8.1] you into danger and constantly reminds you to be
+[p98 s8.1] careful.
+[p98 s6.9] 4
+[p98 s6.9] Bitter Soldier. Your commander carries deep
+[p98 s8.1] grudges against your force's enemies. They leap at
+[p98 s8.1] any chance to do those foes harm, even if it puts
+[p98 s8.1] your group in terrible risk.
+[p98 s7.2] 5
+[p98 s7.2] Hopeful Commander. This optimistic officer knows
+[p98 s8.1] that a new era of peace is just over the horizon. You
+[p98 s8.1] just need to complete these last few missions, then
+[p98 s8.1] it should all finally be over.
+[p98 s8.1] 6
+[p98 s8.1] Devout Leader. Your commander is a person of
+[p98 s8.1] deep faith. They believe that your success or failure
+[p98 s8.1] lies entirely in divine hands and you are the instru
+[p98 s8.1] ments of that will.
+[p98 s11.2] MILITARY FORCE ENVOYS
+[p98 s11.2] You might join a military force for a wide range of
+[p98 s11.2] reasons, or the military has reasons for seeking
+[p98 s11.2] you out. Those with specialized skills contribute to
+[p98 s11.2] a range of missions, from infiltration and mystical
+[p98 s11.2] operations to diplomacy and strategy. Perhaps your
+[p98 s11.2] past deeds or the will of your family pushes you
+[p98 s11.2] toward military service, regardless of whether you
+[p98 s11.2] believe you're suited to such a life.
+[p98 s9.4] The Military Force Envoy Roles table suggests a
+[p98 s9.4] variety of military roles you could fill and the back
+[p98 s9.4] grounds frequently associated with each role.
+[p98 s10.6] M I LITARY FORCE ENVOY ROLES
+[p98 s10.6] Role
+[p98 s8.1] Combatant
+[p98 s8.1] Tactician
+[p98 s8.1] Medic
+[p98 s8.1] Scout
+[p98 s8.1] Provocateur
+[p98 s8.1] Spy
+[p98 s10.6] Backgrounds
+[p98 s8.1] Criminal, Folk Hero, Outlander,
+[p98 s8.1] Sailor, Soldier
+[p98 s8.1] Acolyte, Folk Hero, Noble, Outlander,
+[p98 s8.1] Sage, Soldier
+[p98 s8.1] Acolyte, Folk Hero, Hermit, Sage,
+[p98 s8.1] Soldier
+[p98 s8.1] Hermit, Outlander, Sailor, Soldier,
+[p98 s8.1] Urchin
+[p98 s8.1] Acolyte, Charlatan, Criminal,
+[p98 s8.1] Entertainer, Noble
+[p98 s8.1] Any
+[p98 s7.2] CHAPTER 2 J GROU P PATRONS
+[p98 s7.2] 97

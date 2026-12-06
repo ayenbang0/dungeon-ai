@@ -1,0 +1,68 @@
+# Mimic Colonies (tasha-s-cauldron-of-everything pp168-168) tables=[{'kind': 'roll100', 'name': 'Mimic Colonies Effects'}]
+[p168 s11.2] MIMIC COLONIES
+[p168 s11.2] Mimics imitate terrain and dungeon dressing to
+[p168 s11.2] hunt for food. Rare specimens develop a deeper un
+[p168 s11.2] derstanding of the world and can communicate with
+[p168 s11.2] other creatures. In extremely rare cases, groups of
+[p168 s11.2] these creatures band together, creating colonies.
+[p168 s11.2] These bonded mimics cooperate to create larger
+[p168 s11.2] objects than any lone mimic could approximate. A
+[p168 s11.2] mimic colony can work together to form buildings,
+[p168 s11.2] bridges, crystal formations, cliff faces, statues, and
+[p168 s11.2] nearly anything it desires. Entire villages appearing
+[p168 s11.2] out of nowhere might be composed of mimics!
+[p168 s8.4] Mimic Communication. Members of the colony
+[p168 s8.4] develop telepathy and the ability to speak. While
+[p168 s8.4] within 10 miles of the colony, any mimic can com
+[p168 s9.4] municate telepathically with other creatures within
+[p168 s9.4] 120 feet of it and can speak Common and Under
+[p168 s9.4] common fluently (or two other languages of the
+[p168 s9.4] DM's choice). The colony's offspring gain these abil
+[p168 s9.4] ities innately and can use them even away from the
+[p168 s9.4] colony, as shown in the juvenile Mimic stat block.
+[p168 s8.4] Confronting a Colony. A mimic colony's primary
+[p168 s8.4] goal is survival: If threatened by a force the mimics
+[p168 s8.4] can't overcome, they are willing to bargain. Mimic
+[p168 s8.4] colonies have learned that adventurers they can't de
+[p168 s8.4] feat can be bought off with information about nearby
+[p168 s8.4] creatures or locations, hidden treasure (which the
+[p168 s8.4] colony obtained from prior "food"), or even one of
+[p168 s8.4] their own young.
+[p168 s11.0] JUVENILE MIMIC
+[p168 s6.2] Tiny monstrosity (shapechanger)
+[p168 s10.6] Armor Class 11
+[p168 s10.6] Hit Points 7 (2d4 + 2)
+[p168 s10.6] Speed 10 ft., climb 10 ft.
+[p168 s10.6] STR
+[p168 s10.6] l (-5)
+[p168 s10.6] DEX
+[p168 s10.6] 12 (+l)
+[p168 s10.6] Skills Stealth +3
+[p168 s10.6] CON
+[p168 s10.6] 13 (+l)
+[p168 s10.6] Damage Immunities acid
+[p168 s10.6] Condition Immunities prone
+[p168 s10.6] INT
+[p168 s10.6] 1 0 (+O)
+[p168 s10.6] WIS
+[p168 s10.6] 13 (+l)
+[p168 s10.6] CHA
+[p168 s10.6] 10 (+0)
+[p168 s10.6] Senses darkvision 60 ft., Passive Perception 1 1
+[p168 s10.6] Languages Common, Undercommon, telepathy 120 ft.
+[p168 s10.6] Challenge 0 (l 0 XP)
+[p168 s10.6] Proficiency Bonus +2
+[p168 s7.9] False Appearance (Object Form Only). While the mimic remains
+[p168 s7.9] motionless, it is indistinguishable from an ordinary object.
+[p168 s7.9] Spider Climb. The mimic can climb difficult surfaces, includ
+[p168 s7.9] ing upside down on ceilings, without needing to make an
+[p168 s7.9] ability check.
+[p168 s8.9] ACTIONS
+[p168 s7.9] Bite. Melee Weapon Attack: +3 to hit, reach 5 ft., one target.
+[p168 s6.2] Hit: l piercing damage plus 2 (1d4) acid damage.
+[p168 s7.9] Shape-Shift. The mimic polymorphs into an object or back
+[p168 s7.9] into its true, amorphous form. Its statistics are the same in
+[p168 s7.9] each form. Any equipment it is wearing or carrying isn't trans
+[p168 s7.9] formed. It reverts to its true form if it dies.
+[p168 s7.2] CHAPTER 4 I DUNGEON M ASTE R'S TOOLS
+[p168 s7.2] 167

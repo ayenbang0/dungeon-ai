@@ -1,0 +1,123 @@
+# Example Complex Traps tables=[]
+[p119 s11.3] COMPLEX TRAPS
+[p119 s9.4] A complex trap poses multiple dangers to adventurers.
+[p119 s9.4] After a complex trap activates, it remains dangerous
+[p119 s9.7] round after round until the characters avoid it or disable
+[p119 s9.7] it. Some complex traps become more dangerous over
+[p119 s9.7] time, as they accumulate power or gain speed.
+[p119 s9.6] Complex traps are also more difficult to disable than
+[p119 s9.6] simple ones. A single check is not enough. Instead, a se-
+[p119 s9.6] ries of checks is required to s lowly disengage the trap's
+[p119 s9.6] components. The trap's effect degrades with each suc-
+[p119 s9.6] cessful check until the characters finally deactivate it.
+[p119 s9.6] Most complex traps are designed so that they can be
+[p119 s9.6] disarmed only by someone who is exposed to the trap's
+[p119 s9.6] effect. For example, the mechanism that controls a hall-
+[p119 s9.6] way filled with scything blades is on the opposite end
+[p119 s9.6] from the entrance, or a statue that bathes an area in ne-
+[p119 s9.6] crotic energy can be disabled only by someone standing
+[p119 s9.6] in the affected area.
+[p119 s9.1] DESCRIBING A COMPLEX TRAP
+[p119 s9.1] A complex trap has all the elements of a simple trap,
+[p119 s9.1] plus special characteristics that make the trap a more
+[p119 s9.1] dynamic threat.
+[p119 s10.4] Level and Threat. A complex trap uses the same level
+[p119 s10.4] and severity designations that a simple trap does.
+[p119 s9.9] Trigger. Just like a simple trap, a complex trap has a
+[p119 s9.9] trigger. Some complex traps have multiple triggers.
+[p119 s9.9] Initiative. A complex trap takes turns as a creature
+[p119 s9.9] does, because it functions over a period of time. Thjs
+[p119 s9.9] part of a trap's description tells whether the trap is slow
+[p119 s9.9] (acts on initiative count 10), fast (acts on initiative count
+[p119 s9.9] 20), or very fast (acts on initiative count 20 and also ini-
+[p119 s9.9] tiative count 10). A trap always acts after creatures that
+[p119 s9.9] have the same initiative count.
+[p119 s10.2] Active Elements. On a trap's turn, it produces specific
+[p119 s10.2] effects that are detailed in this part of its description.
+[p119 s10.2] The trap might have multiple active elements, a table
+[p119 s10.2] you roll on to determine its effect at random, or options
+[p119 s9.4] for you to choose from.
+[p119 s10.2] Dynamic Elements. A dynamic element is a threat
+[p119 s10.2] that arises or evolves while the trap functions. Usually,
+[p119 s10.2] changes involving dramatic elements take effect at the
+[p119 s10.2] end of each of the trap's turns or in response to the char-
+[p119 s10.2] acters' actions.
+[p119 s10.2] Constant Elements. A complex trap poses a threat
+[p119 s10.2] even when it is not taking its turn. The constant ele-
+[p119 s10.2] ments describe how these parts of the trap function.
+[p119 s10.2] Most make an attack or force a saving throw against any
+[p119 s10.2] creature that ends its turn within a certain area.
+[p119 s10.2] Countermeasures. A trap can be defeated in a variety
+[p119 s10.2] of ways. A trap's description details the checks or spells
+[p119 s10.2] that can detect or dfaable it. It also specifies what hap-
+[p119 s10.2] pens, if anything, on a failed attempt to disable it.
+[p119 s9.6] Disabling a complex trap is like disarming a simple
+[p119 s9.6] trap, except that a complex trap requires more checks.
+[p119 s9.6] It typically takes three successful checks to disable
+[p119 s9.6] one of a complex trap's elements. Many of these traps
+[p119 s9.6] have multiple elements, requiring a lot of work to shut
+[p119 s9.6] down every part of the trap. Usually, a successful check
+[p119 s9.6] reduces a trap element's effectiveness even if it doesn't
+[p119 s9.6] disable the trap.
+[p119 s7.1] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p119 s9.2] RUNNING A COMPLEX TRAP
+[p119 s9.2] A complex trap functions in play much like a legendary
+[p119 s9.2] monster. When it is activated, the trap's active elements
+[p119 s9.2] act according to its initiative. On each of its initiative
+[p119 s9.2] counts, after all creatures with that same initiative count
+[p119 s9.2] have acted, the trap's features activate. Apply the effects
+[p119 s9.2] detailed in the trap's description.
+[p119 s9.5] After resolving the effects of the trap's active elements,
+[p119 s9.5] check its dynamic elements to see if anytrung changes
+[p119 s9.5] about the trap. Many complex traps have effects that
+[p119 s9.5] vary during an encounter. A magical aura might do more
+[p119 s9.5] damage the longer it is active, or a swinging blade might
+[p119 s9.5] change which area of a chamber it attacks.
+[p119 s10.0] The trap's constant elements a llow it to have effects
+[p119 s10.0] when it isn't the trap's turn. At the end of each creature's
+[p119 s10.0] turn, look at the trap's constant elements to see if any of
+[p119 s10.0] their effects are triggered.
+[p119 s9.1] EXPERIENCE FOR COMPLEX TRAPS
+[p119 s9.1] Overcoming a complex trap merits an experience point
+[p119 s9.1] award, depending on the danger it poses.judging
+[p119 s9.1] whether a party has overcome a trap requires some
+[p119 s9.1] amount of adjudication. As a rule of thumb, if the char-
+[p119 s9.1] acters disable a complex trap or are exposed to its ef-
+[p119 s9.1] fects and survive, award them experience points for the
+[p119 s9.1] effort according to the table below.
+[p119 s8.4] COMPLEX TRAP EXPERIENCE AWARDS
+[p119 s7.9] Trap Level
+[p119 s9.7] 1-4
+[p119 s9.7] 5-10
+[p119 s9.7] 11-16
+[p119 s9.7] 17-20
+[p119 s7.9] Experience Points
+[p119 s8.6] 650
+[p119 s8.6] 3,850
+[p119 s7.9] 11,100
+[p119 s7.9] 21,500
+[p119 s11.2] EXAMPLE COMPLEX TRAPS
+[p119 s9.9] The following complex traps can be used to challenge
+[p119 s9.9] characters or to inspire your own creations.
+[p119 s8.5] PATH OF BLADES
+[p119 s8.5] Complex trap (level 1-4, dangerous threat)
+[p119 s9.6] Hidden within a buried pyramid that marks the location
+[p119 s9.6] of the Lost City of Cynidicea is the tomb of King Alexan-
+[p119 s9.6] der and Queen Zenobia. The entrance to their tomb is a
+[p119 s9.6] long hallway riddled with traps, accessible only by cun-
+[p119 s9.6] ningly hidden secret doors. The hallway is 20 feet wide
+[p119 s9.6] and 160 feet long. It is mostly clear. After 80 feet, the
+[p119 s9.6] floor is broken and cracked, becoming difficult terrain
+[p119 s9.6] until the 130-foot mark.
+[p119 s9.9] Trigger. This trap activates as soon as a non-undead
+[p119 s9.9] creature enters the hallway, and it remains active while
+[p119 s9.9] any non-undead creature is within the hall.
+[p119 s9.9] Initiative. The trap acts on initiative count 20 and ini-
+[p119 s9.9] tiative count 10.
+[p119 s10.1] Active Elements. The Path of Blades includes a set of
+[p119 s10.1] whirling blades along the first 80 feet of the trap, crush-
+[p119 s10.1] ing pillars that slam down from the ceiling to the floor
+[p119 s10.1] before rising back up to the ceiling in the next 50 feet,
+[p119 s10.1] and a rune of fear in its final 30 feet.
+[p119 s9.8] Whirling Blades (Initiative 20). The blades attack
+[p119 s9.7] each creature in the first 80 feet of the hallway, with

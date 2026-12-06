@@ -1,0 +1,97 @@
+# Religious Order Quests (tasha-s-cauldron-of-everything pp101-101) tables=[{'kind': 'roll', 'name': 'Religious Order Quests', 'die': 6}]
+[p101 s7.2] 100
+[p101 s11.2] RELIGIOUS ORDER MEMBER
+[p101 s11.2] Your primary duty to a religious order is to further
+[p101 s11.2] your god's reach. That obligation ranges from pros
+[p101 s9.4] elytizing or performing religious services to meting
+[p101 s9.4] out divine punishments or recovering lost relics. Be
+[p101 s9.4] yond that, the needs of your order vary widely. Your
+[p101 s9.4] patron relies on your group due to your particular
+[p101 s9.4] skills or, perhaps, because it's divine whim.
+[p101 s9.4] The Religious Order Member Roles table suggests
+[p101 s9.4] positions you might fill in an order and the back
+[p101 s9.4] grounds frequently associated with each role.
+[p101 s10.6] RELIGIOUS ORDER MEMBER ROLES
+[p101 s10.6] Role
+[p101 s10.6] Councilor
+[p101 s11.2] Defender
+[p101 s11.2] Ascetic
+[p101 s11.2] Inquisitor
+[p101 s11.2] Emissary
+[p101 s11.2] Chosen One
+[p101 s10.6] Backgrounds
+[p101 s10.6] Acolyte, Folk Hero, Hermit, Sage,
+[p101 s11.2] Urchin
+[p101 s11.2] Acolyte, Criminal, Folk Hero,
+[p101 s11.2] Outlander, Soldier
+[p101 s11.2] Acolyte, Entertainer, Hermit, Sage,
+[p101 s11.2] Soldier
+[p101 s11.2] Acolyte, Criminal, Noble, Sailor,
+[p101 s11.2] Soldier
+[p101 s11.2] Acolyte, Charlatan, Entertainer,
+[p101 s11.2] Noble, Sailor
+[p101 s11.2] Any
+[p101 s11.2] RELIGIOUS ORDER QUESTS
+[p101 s11.2] The services you provide your religious order vary
+[p101 s11.2] depending on the deity you serve and your party's
+[p101 s11.2] aptitudes. Regardless, religious orders are opposed
+[p101 s11.2] by antagonistic faiths, foes whose rivalry with your
+[p101 s11.2] order emulates the conflict between your respective
+[p101 s11.2] gods. Some religious orders also hunt and destroy
+[p101 s11.2] fiends, undead, or other beings they consider abom
+[p101 s11.2] inations, seeking to rid the word of their influence.
+[p101 s11.2] Others root out heretics, real or imagined, to
+[p101 s11.2] demonstrate the primacy of their deity.
+[p101 s9.4] The Religious Order Quests table presents a
+[p101 s9.4] few examples of how you can honor and serve
+[p101 s9.4] your deity.
+[p101 s7.2] CHAPTER 2 I GROUP PATRONS
+[p101 s10.6] RELIGIOUS ORDER QUESTS
+[p101 s10.6] d6 Quest
+[p101 s10.6] Safe Escape. A band of the faithful wandered into
+[p101 s10.6] territory hostile to your order. You must find them
+[p101 s10.6] and escort them to safety.
+[p101 s8.1] 2
+[p101 s8.1] Relic Recovery. You seek a lost symbol of the order
+[p101 s8.1] discovered in a dangerous place or in the hands of
+[p101 s8.1] an enemy.
+[p101 s8.1] 3
+[p101 s8.1] Cult Hunt. You hunt a cell of zealots dangerous to
+[p101 s8.1] your order or mortals at large.
+[p101 s8.1] 4
+[p101 s8.1] Desperate Pilgrimage. You protect members of the
+[p101 s8.1] order as they participate in a pilgrimage that takes
+[p101 s8.1] them through dangerous lands.
+[p101 s6.9] S
+[p101 s6.9] Expunge Heresy. You seek out the source of blas
+[p101 s6.9] phemy that's taken root within the order.
+[p101 s8.1] 6
+[p101 s8.1] Prevent Prophecy. A rival order stands on the cusp
+[p101 s8.1] of fulfilling a prophecy with deadly ramifications.
+[p101 s8.1] You strive to undermine their blasphemous agenda.
+[p101 s9.8] SOVEREIGN
+[p101 s8.9] I 1<1ever hAd M1Ach i1<1tere1t i1<1 r1Ali1<1,, pArtly becAIA\e
+[p101 s8.9] the title\ All \01A1<1d \o 1t1Atfy. 81At "witch 11Aee1<111 hAI A
+[p101 s8.9] lov.ely ri1<1' to it, do1<1't yolA thi1<1k?
+[p101 s13.9] TA HA ·
+[p101 s9.4] A leader without allies is not long a leader. You
+[p101 s9.4] serve a sovereign-a national figure or otherwise
+[p101 s9.4] and work to achieve their goals no matter the cost.
+[p101 s9.4] As agents of a sovereign, you serve as diplomats
+[p101 s9.4] or enforcers, spies or fixers, bringers of aid or exec
+[p101 s9.4] utors of justice. You work within the system to up
+[p101 s9.4] hold the status quo or step beyond the law to prevent
+[p101 s9.4] war and worse. Politics, espionage, and mystery are
+[p101 s9.4] facts of your world, as is hope and the fragile prom
+[p101 s9.4] ise of peace.
+[p101 s11.2] TYPES OF SOVEREIGNS
+[p101 s11.2] Broadly defined, a sovereign ranges from the head
+[p101 s11.2] of a government to the leader of a powerful, private
+[p101 s11.2] institution. Queens, chieftains, sultans, and rajahs
+[p101 s11.2] are ready choices for powerful individuals who pa
+[p101 s9.4] tronize a party of adventurers. Those on track to be
+[p101 s9.4] come such individuals-such as cunning senators,
+[p101 s9.4] royal heirs, or influential celebrities-also fill a sov
+[p101 s9.4] ereign's role. When choosing or creating a sovereign
+[p101 s9.4] to serve, consider whether that leader commands a
+[p101 s9.4] government organization or another faction. While

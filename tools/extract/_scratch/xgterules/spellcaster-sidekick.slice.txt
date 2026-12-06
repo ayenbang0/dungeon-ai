@@ -1,0 +1,273 @@
+# Spellcaster slice lines 50-322
+[p145 s9.8] SPELLCASTER
+[p145 s9.4] A sidekick who becomes a Spellcaster walks the
+[p145 s9.4] paths of magic. The sidekick might be a hedge wiz
+[p145 s9.4] ard, a priest, a soothsayer, a magical performer, or a
+[p145 s9.4] person with magic in their veins.
+[p145 s9.4] To gain the Spellcaster class, a creature must
+[p145 s9.4] have at least one language in its stat block that it
+[p145 s9.4] can speak.
+[p145 s9.4] A sidekick gains the following class features as
+[p145 s9.4] it gains levels in this class, as summarized on the
+[p145 s9.4] Spellcaster table.
+[p145 s11.2] BONUS PROFICIENCIES
+[p145 s11.2] 1st-level Spellcaster feature
+[p145 s9.4] The sidekick gains proficiency in one saving throw
+[p145 s9.4] of your choice: Wisdom, Intelligence, or Charisma.
+[p145 s9.4] In addition, the sidekick gains proficiency in two
+[p145 s9.4] skills of your choice from the following list: Arcana,
+[p145 s9.4] History, Insight, Investigation, Medicine, Perfor
+[p145 s9.4] mance, Persuasion, and Religion.
+[p145 s9.4] The sidekick gains proficiency with light armor,
+[p145 s9.4] and if it is a humanoid or has a simple or martial
+[p145 s9.4] weapon in its stat block, it also gains proficiency
+[p145 s9.4] with all simple weapons.
+[p145 s11.2] SPELLCASTING
+[p145 s11.2] 1st-level Spellcaster feature
+[p145 s9.4] The sidekick gains the ability to cast spells. (If the
+[p145 s9.4] creature already has the Spellcasting trait, this fea
+[p145 s9.4] ture replaces that trait.) Choose the Spellcaster's
+[p145 s9.4] role: Mage, Healer, or Prodigy. This choice deter
+[p145 s9.4] mines the spell list and spellcasting ability used by
+[p145 s9.4] the sidekick, as shown on the Spellcasting table.
+[p145 s10.6] SPELLCASTI N G
+[p145 s10.6] Role
+[p145 s10.6] Spell List
+[p145 s10.6] Ability
+[p145 s8.1] Mage
+[p145 s8.1] Wizard
+[p145 s8.1] Intelligence
+[p145 s8.1] Healer
+[p145 s8.1] Cleric and Druid
+[p145 s8.1] Wisdom
+[p145 s8.1] Prodigy
+[p145 s8.1] Bard and Warlock
+[p145 s8.1] Charisma
+[p145 s8.4] Spell Slots. The Spellcaster table shows how
+[p145 s8.4] many spell slots the sidekick has to cast its Spell
+[p145 s8.4] caster spells of 1st level and higher. To cast one of
+[p145 s9.4] these spells, the sidekick must expend a slot of the
+[p145 s9.4] spell's level or higher. The sidekick regains all ex
+[p145 s9.4] pended spell slots when it finishes a long rest.
+[p145 s8.4] . Spells Known. The sidekick knows two cantrips
+[p145 s8.4] and one 1st-level spell of your choice from its spell
+[p145 s8.4] list. Here are recommendations for a 1st-level spell
+[p145 s8.4] caster of each role:
+[p145 s9.1] Mage: mage hand, ray of frost, thunderwave
+[p145 s9.1] Healer: cure wounds, guidance, sacred flame
+[p145 s9.1] Prodigy: eldritch blast, healing word, light
+[p145 s9.4] The Cantrips Known and Spells Known columns
+[p145 s9.4] of the Spellcaster table shows when the sidekick
+[p146 s10.6] TH E SPELLCASTER
+[p146 s10.6] Proficiency
+[p146 s10.6] Cantrips
+[p146 s10.6] Level
+[p146 s10.6] Bonus
+[p146 s10.6] Features
+[p146 s10.6] Known
+[p146 s8.1] 1 st
+[p146 s8.1] +2
+[p146 s8.1] Bonus Proficiencies, Spellcasting
+[p146 s8.1] 2
+[p146 s8.1] 2nd
+[p146 s8.1] +2
+[p146 s8.1] 2
+[p146 s8.1] 3rd
+[p146 s8.1] +2
+[p146 s8.1] 2
+[p146 s8.1] 4th
+[p146 s8.1] +2
+[p146 s8.1] Ability Score Improvement
+[p146 s8.1] 3
+[p146 s8.1] 5th
+[p146 s8.1] +3
+[p146 s8.1] 3
+[p146 s8.1] 6th
+[p146 s8.1] +3
+[p146 s8.1] Potent Cantrips
+[p146 s8.1] 3
+[p146 s8.1] 7th
+[p146 s8.1] +3
+[p146 s8.1] 3
+[p146 s8.1] 8th
+[p146 s8.1] +3
+[p146 s8.1] Ability Score I mprovement
+[p146 s8.1] 3
+[p146 s8.1] 9th
+[p146 s8.1] +4
+[p146 s8.1] 3
+[p146 s8.1] 1 0th
+[p146 s8.1] +4
+[p146 s8.1] 4
+[p146 s8.1] 11th
+[p146 s8.1] +4
+[p146 s8.1] 4
+[p146 s8.1] 1 2th
+[p146 s8.1] +4
+[p146 s8.1] Ability Score Improvement
+[p146 s8.1] 4
+[p146 s8.1] 1 3th
+[p146 s8.1] +5
+[p146 s8.1] 4
+[p146 s8.1] 14th
+[p146 s8.1] +5
+[p146 s8.1] Empowered Spells
+[p146 s8.1] 4
+[p146 s8.1] 1 5th
+[p146 s8.1] +5
+[p146 s8.1] 4
+[p146 s8.1] 1 6th
+[p146 s8.1] +5
+[p146 s8.1] Ability Score Improvement
+[p146 s8.1] 4
+[p146 s8.1] 17th
+[p146 s8.1] +6
+[p146 s8.1] 4
+[p146 s8.1] 1 8th
+[p146 s8.1] +6
+[p146 s8.1] Ability Score Improvement
+[p146 s8.1] 4
+[p146 s8.1] 19th
+[p146 s8.1] +6
+[p146 s8.1] 4
+[p146 s8.1] 20th
+[p146 s8.1] +6
+[p146 s8.1] Focused Casting
+[p146 s8.1] 4
+[p146 s10.6] Spells
+[p146 s10.6] Known
+[p146 s8.1] 2
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 4
+[p146 s8.1] 4
+[p146 s8.1] 5
+[p146 s8.1] 5
+[p146 s8.1] 6
+[p146 s8.1] 6
+[p146 s8.1] 7
+[p146 s8.1] 7
+[p146 s8.1] 8
+[p146 s8.1] 8
+[p146 s8.1] 9
+[p146 s8.1] 9
+[p146 s8.1] 1 0
+[p146 s8.1] 1 0
+[p146 s8.1] 1 1
+[p146 s8.1] 1 1
+[p146 s5.5] 5PELLCASTERS, LEFT T O R I GHT : A
+[p146 s5.5] B U LLVWUG, A GOBLIN, AND A TABAXI
+[p146 s10.6] 1st
+[p146 s10.6] 2nd
+[p146 s10.6] 3rd
+[p146 s10.6] 4th
+[p146 s10.6] 5th
+[p146 s8.1] 2
+[p146 s8.1] 2
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 4
+[p146 s8.1] 2
+[p146 s8.1] 4
+[p146 s8.1] 2
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 2
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 2
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 2
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 2
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 2
+[p146 s8.1] 4
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 3
+[p146 s8.1] 2
+[p146 s7.2] CHAPTER 4 I DUNGEON MASTER'S TOOLS
+[p146 s7.2] 145
+[p147 s9.4] learns more spells of your choice. Each of the spells
+[p147 s9.4] in the Spells Known column must be of a level for
+[p147 s9.4] which the sidekick has spell slots, as shown on the
+[p147 s9.4] table. For instance, when the sidekick reaches 5th
+[p147 s9.4] level in this class, it can learn one new spell of 1st or
+[p147 s9.4] 2nd level.
+[p147 s9.4] Additionally, when the sidekick gains a level in
+[p147 s9.4] this class, you can choose one of the spells it knows
+[p147 s9.4] from this class and replace it with another spell
+[p147 s9.4] from its spell list. The new spell must be a cantrip
+[p147 s9.4] or of a level for which the sidekick has spell slots.
+[p147 s8.4] Spellcasting Ability. The sidekick's spellcasting
+[p147 s8.4] ability for these spells depends on the choice you
+[p147 s8.4] made on the Spellcasting table.
+[p147 s9.4] The sidekick uses its spellcasting ability whenever
+[p147 s9.4] a spell refers to that ability. In addition, it uses its
+[p147 s9.4] spellcasting ability modifier when setting the saving
+[p147 s9.4] throw DC for a spell it casts and when making an
+[p147 s9.4] attack roll with one.
+[p147 s10.6] Spell save DC = 8 + sidekick's proficiency bonus +
+[p147 s8.2] spellcasting ability modifier
+[p147 s8.2] Spell attack modifier = sidekick's proficiency bonus +
+[p147 s8.2] spellcasting ability modifier
+[p147 s8.4] Spellcasting Focus. The sidekick can use a focus
+[p147 s8.4] for its spells depending on the choice you made on
+[p147 s8.4] the Spellcasting table. A Mage can use an arcane
+[p147 s8.4] focus, a Priest can use a holy symbol, and a Prodigy
+[p147 s8.4] can use an arcane focus or a musical instrument.
+[p147 s11.3] ABILITY SCORE IMPROVEMENT
+[p147 s9.4] 4th-level Spellcaster feature
+[p147 s9.4] At 4th level and again at 8th, 12th, 16th, and 18th
+[p147 s9.4] level, the sidekick increases one ability score of your
+[p147 s9.4] choice by 2, or the sidekick increases two ability
+[p147 s9.4] scores of your choice by 1. The sidekick can't in
+[p147 s9.4] crease an ability score above 20 using this feature.
+[p147 s11.3] POTENT CANTRIPS
+[p147 s11.3] 6th-level Spellcaster feature
+[p147 s9.4] The sidekick can add its spellcasting ability modifier
+[p147 s9.4] to the damage it deals with any cantrip.
+[p147 s11.3] EMPOWERED SPELLS
+[p147 s11.3] 14th-level Spellcaster feature
+[p147 s9.4] Choose one school of magic. Whenever the sidekick
+[p147 s9.4] casts a spell of that school by expending a spell slot,
+[p147 s9.4] the sidekick can add its spellcasting ability modifier
+[p147 s9.4] to the spell's damage roll or healing roll, if any.
+[p147 s11.3] FOCUSED CASTING
+[p147 s11.3] 20th-level Spellcaster feature
+[p147 s9.4] Taking damage can't break the sidekick's concentra
+[p147 s9.4] tion on a spell.
+[p147 s7.2] 146
+[p147 s7.2] CHAPTER 4 I DUNGEON M ASTER'S TOOLS

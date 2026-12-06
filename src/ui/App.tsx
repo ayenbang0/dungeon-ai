@@ -1,71 +1,124 @@
 /**
- * Root component: title -> hero creation -> run -> death -> title.
- *
- * One job: own which screen is showing and build a fresh `Run` for each new hero. Heavy state (the run) lives in the Play screen's
- * `Run` object; this component only swaps screens.
+ * The application shell: builds the shared services (data, glyphs, memory, game master) and switches between the title,
+ * creation wizard, game, legacy hall, settings and help screens. Below 80x24 it shows a resize notice and suspends the
+ * screen underneath (still mounted, so nothing is lost) until the terminal is large enough again.
  */
-import React, { useState } from "react";
 import { Box, Text, useApp } from "ink";
-import type { GmProvider } from "../ai/index.js";
-import type { MemoryStore } from "../memory/index.js";
+import { type ReactNode, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { type AiConfig, createProvider, type GmProvider, loadConfig, type ProviderId } from "../ai/index.js";
 import type { GameData } from "../engine/data.js";
-import { createRng } from "../engine/rng.js";
-import { buildHero } from "../game/create.js";
-import { type Run, newRun } from "../game/run.js";
-import { Create } from "./Create.js";
-import { Menu } from "./Menu.js";
-import { Play } from "./Play.js";
-import type { Look } from "./theme.js";
+import { hasSave, loadGame, type GameState, SaveError } from "../game/state.js";
+import { Narrator } from "../gm/narrator.js";
+import { MemoryStore, resolveDataDir } from "../memory/index.js";
+import { SuspendContext, useScreenSize } from "./components.js";
+import { Create } from "./screens/Create.js";
+import { Game } from "./screens/Game.js";
+import { HelpScreen } from "./screens/Help.js";
+import { Legacy } from "./screens/Legacy.js";
+import { Settings } from "./screens/Settings.js";
+import { Title, type TitleChoice } from "./screens/Title.js";
+import { type Services, SvcContext } from "./services.js";
+import { glyphsFor, MIN_COLUMNS, MIN_ROWS } from "./theme.js";
+import { loadUiSettings, type UiSettings } from "./uiSettings.js";
 
 export interface AppProps {
-  readonly data: GameData;
-  readonly provider: GmProvider;
-  readonly store: MemoryStore;
-  readonly look: Look;
-  /** Seed source; injected so tests are deterministic. */
-  readonly freshSeed: () => string;
+  data: GameData;
+  /** Data files or entries skipped at load (shown as one line on the title screen). */
+  dataWarnings?: readonly string[];
+  ascii: boolean;
+  seed?: string;
+  provider?: ProviderId;
+  /** Start the creation wizard straight away (the saved run, if any, is replaced once a new hero is made). */
+  newGame?: boolean;
+  saveDir?: string;
+  configDir?: string;
+  /** For tests: skip reading the AI config and use this provider (null: offline). */
+  providerOverride?: GmProvider | null;
 }
 
-type Screen = { k: "title" } | { k: "create" } | { k: "play"; run: Run } | { k: "error"; message: string };
+type Screen = "title" | "create" | "game" | "legacy" | "settings" | "help";
 
-export function App({ data, provider, store, look, freshSeed }: AppProps): React.ReactElement {
+async function buildProvider(configDir: string | undefined, override: ProviderId | undefined): Promise<{ provider: GmProvider | null; warning?: string }> {
+  let cfg: AiConfig;
+  try { cfg = await loadConfig(configDir); } catch (e) { return { provider: null, warning: `AI settings unreadable (${(e as Error).message}); using the offline narrator.` }; }
+  if (override) cfg = { ...cfg, provider: override };
+  try { return { provider: createProvider(cfg) }; } catch (e) { return { provider: null, warning: `${(e as Error).message}; using the offline narrator.` }; }
+}
+
+export function App(props: AppProps): ReactNode {
+  const { data } = props;
   const { exit } = useApp();
-  const [screen, setScreen] = useState<Screen>({ k: "title" });
+  const { width, height } = useScreenSize();
+  const saveDir = props.saveDir;
+  const dir = saveDir ?? resolveDataDir();
+  const glyphs = useMemo(() => glyphsFor(props.ascii), [props.ascii]);
+  const [ui, setUi] = useState<UiSettings>(() => loadUiSettings(dir));
+  const [store] = useState<{ store: MemoryStore | null; warning?: string }>(() => {
+    try { return { store: MemoryStore.open(dir) }; } catch (e) { return { store: null, warning: `Memory unavailable (${(e as Error).message}); legacies will not be kept this session.` }; }
+  });
+  const [provider, setProvider] = useState<{ provider: GmProvider | null; warning?: string } | null>(props.providerOverride !== undefined ? { provider: props.providerOverride } : null);
 
-  if (screen.k === "title") {
-    return (
-      <Box flexDirection="column">
-        <Text bold>DUNGEON GM</Text>
-        <Text dimColor>A 5e dungeon crawl with an AI game master. Permadeath is always on.</Text>
-        <Text dimColor>GM: {provider.label}  |  memories kept: {store.all().length}</Text>
-        <Box marginTop={1}>
-          <Menu look={look} items={[{ label: "New hero", value: "new" }, { label: "Quit", value: "quit" }]}
-            onCancel={exit} onSelect={(v: string) => (v === "new" ? setScreen({ k: "create" }) : exit())} />
+  const reloadProvider = useCallback(async () => {
+    if (props.providerOverride !== undefined) return;
+    setProvider(await buildProvider(props.configDir, props.provider));
+  }, [props.configDir, props.provider, props.providerOverride]);
+  useEffect(() => { if (!provider) void reloadProvider(); }, [provider, reloadProvider]);
+
+  const narrator = useMemo(() => new Narrator({ data, provider: provider?.provider ?? null, ...(store.store ? { store: store.store } : {}) }), [data, provider, store]);
+  const svc: Services = useMemo(() => ({
+    data, glyphs, saveDir, configDir: props.configDir, store: store.store, narrator, ui,
+    setUi, reloadProvider, warnings: [props.dataWarnings?.length ? `Some book data could not be read and was skipped (${props.dataWarnings.length} problem${props.dataWarnings.length === 1 ? "" : "s"}): ${props.dataWarnings[0]}` : undefined, store.warning, provider?.warning].filter((w): w is string => Boolean(w)), seed: props.seed,
+  }), [data, glyphs, saveDir, props.configDir, store, narrator, ui, reloadProvider, provider, props.seed, props.dataWarnings]);
+
+  const [screen, setScreen] = useState<Screen>(props.newGame ? "create" : "title");
+  const [gs, setGs] = useState<GameState | null>(null);
+  const fresh = useRef(false);
+  const [notice, setNotice] = useState<string | null>(null);
+  const [saveExists, setSaveExists] = useState(() => hasSave(dir));
+
+  const toTitle = (): void => { setSaveExists(hasSave(dir)); setGs(null); setScreen("title"); };
+  const choose = (c: TitleChoice): void => {
+    setNotice(null);
+    if (c === "quit") { exit(); return; }
+    if (c === "continue") {
+      try {
+        const loaded = loadGame(dir, data);
+        if (!loaded) { setNotice("No saved run found."); setSaveExists(false); return; }
+        fresh.current = false;
+        setGs(loaded);
+        setScreen("game");
+      } catch (e) {
+        setNotice(e instanceof SaveError ? `The save could not be loaded: ${e.message}` : `The save could not be loaded: ${(e as Error).message}`);
+      }
+      return;
+    }
+    if (c === "new") { setScreen("create"); return; }
+    setScreen(c);
+  };
+
+  const tooSmall = width < MIN_COLUMNS || height + 1 < MIN_ROWS;
+  let body: ReactNode = null;
+  if (!provider) body = <Text color="gray">Starting...</Text>;
+  else if (screen === "title") body = <Title hasSave={saveExists} saveLabel={saveExists ? "resume your saved run" : ""} onChoose={choose} {...(notice ? { notice } : {})} />;
+  else if (screen === "create") body = <Create onDone={(g) => { fresh.current = true; setGs(g); setScreen("game"); }} onCancel={toTitle} />;
+  else if (screen === "game" && gs) body = <Game key={gs.runId} initial={gs} fresh={fresh.current} onExit={toTitle} />;
+  else if (screen === "legacy") body = <Legacy onClose={toTitle} />;
+  else if (screen === "settings") body = <Settings onClose={toTitle} />;
+  else if (screen === "help") body = <HelpScreen onClose={toTitle} />;
+
+  return (
+    <SvcContext.Provider value={svc}>
+      <SuspendContext.Provider value={tooSmall}>
+        {tooSmall ? (
+          <Box flexDirection="column" padding={1}>
+            <Text color="yellow" bold>The terminal is too small.</Text>
+            <Text>{`Please resize it to at least ${MIN_COLUMNS} x ${MIN_ROWS} (now ${width} x ${height + 1}).`}</Text>
+          </Box>
+        ) : null}
+        <Box display={tooSmall ? "none" : "flex"} flexDirection="column">
+          {body}
         </Box>
-      </Box>
-    );
-  }
-  if (screen.k === "create") {
-    return (
-      <Create data={data} look={look} onCancel={() => setScreen({ k: "title" })}
-        onDone={(choices) => {
-          const seed = freshSeed();
-          try {
-            const hero = buildHero(data, createRng(`${seed}:hero`), choices);
-            setScreen({ k: "play", run: newRun(data, seed, [hero]) });
-          } catch (e) {
-            setScreen({ k: "error", message: (e as Error).message });
-          }
-        }} />
-    );
-  }
-  if (screen.k === "error") {
-    return (
-      <Box flexDirection="column">
-        <Text color="red">Could not create that hero: {screen.message}</Text>
-        <Menu look={look} items={[{ label: "Back", value: "back" }]} onSelect={() => setScreen({ k: "create" })} onCancel={() => setScreen({ k: "title" })} />
-      </Box>
-    );
-  }
-  return <Play run={screen.run} provider={provider} store={store} look={look} onEnd={() => setScreen({ k: "title" })} onQuit={exit} />;
+      </SuspendContext.Provider>
+    </SvcContext.Provider>
+  );
 }

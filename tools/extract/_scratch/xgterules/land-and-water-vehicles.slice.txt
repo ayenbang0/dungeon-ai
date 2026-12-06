@@ -1,0 +1,30 @@
+# Land and Water Vehicles slice lines 75-104
+[p83 s9.2] LAND AND WATER VEHICLES
+[p83 s9.0] DC
+[p83 s8.3] 15
+[p83 s8.3] 20
+[p83 s9.4] Proficiency with land vehicles covers a wide range of op-
+[p83 s9.4] tions, from chariots and howdahs to wagons and carts.
+[p83 s9.4] Proficiency with water vehicles covers anything that nav-
+[p83 s9.4] igates waterways. Proficiency with vehicles grants the
+[p83 s9.4] knowledge needed to handle vehicles of that type, along
+[p83 s9.4] with knowledge of how to repair and maintain them.
+[p83 s10.2] In addition, a character proficient with water vehicles
+[p83 s10.2] is knowledgeable about anything a professional sailor
+[p83 s10.2] would be familiar with, such as information about the
+[p83 s10.2] sea and islands, tying knots, and assessing weather and
+[p83 s10.2] sea conditions.
+[p83 s10.1] Arcana. When you study a magic vehicle, this tool pro-
+[p83 s10.1] ficiency aids you in uncovering lore or determining how
+[p83 s10.1] the vehicle operates.
+[p83 s9.9] Investigation, Perception. When you inspect a vehi-
+[p83 s9.9] cle for clues or hidden information, your proficiency aids
+[p83 s9.9] you in noticing things that others might miss.
+[p83 s9.8] Vehicle Handling. When piloting a vehicle, you can
+[p83 s9.8] apply your proficiency bonus to the vehicle's AC a nd sav-
+[p83 s9.8] ing throws.
+[p83 s8.3] VEHICLES
+[p83 s8.3] Activity
+[p83 s8.3] Navigate rough terrain or waters
+[p83 s8.3] Assess a vehicle's condition
+[p83 s8.3] Take a tight corner at high speed

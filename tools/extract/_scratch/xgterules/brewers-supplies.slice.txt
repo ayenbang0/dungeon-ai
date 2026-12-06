@@ -1,0 +1,30 @@
+# Brewer's Supplies slice lines 35-64
+[p80 s8.9] BREWER'S SUPPLIES
+[p80 s9.1] DC
+[p80 s9.3] 10
+[p80 s9.3] 10
+[p80 s9.3] 15
+[p80 s9.3] 15
+[p80 s9.3] 20
+[p80 s9.7] Brewing is the art of producing beer. Not only does beer
+[p80 s9.7] serve as an alcoholic beverage, but the process of brew-
+[p80 s9.7] ing purifies water. Crafting beer takes weeks of fermen-
+[p80 s9.7] tation, but only a few hours of work.
+[p80 s10.2] Components. Brewer's supplies include a large
+[p80 s10.2] glassjug, a quantity of hops, a s iphon, and several feet
+[p80 s10.2] of tubing.
+[p80 s10.2] History. Proficiency with brewer's supplies gives
+[p80 s10.2] you additional insight on Intelligence (History) checks
+[p80 s9.7] concerning events that involve alcohol as a signifi-
+[p80 s9.7] cant element.
+[p80 s10.1] Medicine. This tool proficiency grants additiona l
+[p80 s10.1] ins ight when you treat anyone suffering from alcohol
+[p80 s10.1] poisoning or when you can use alcohol to dull pa in.
+[p80 s10.1] Persuasion. A stiff drink can help soften the hardest
+[p80 s10.1] heart. Your proficiency with brewer's s upplies can help
+[p80 s10.1] you ply someone with drink, giving them just enough
+[p80 s10.1] alcohol to mellow their mood.
+[p80 s10.2] Potable Water. Your knowledge of brewing e nables
+[p80 s10.2] you to purify water that would otherwise be undrink-
+[p80 s10.2] able. As part of a long rest, you can purify up to 6 gal-
+[p80 s10.2] lons of water, or 1 gallon as part of a short rest.

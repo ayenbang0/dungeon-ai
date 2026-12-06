@@ -1,4 +1,6 @@
-"""Unit rules-phb-play: PHB chapters 8-10 and appendices A, C, D rules.
+"""Unit rules-phb-play: PHB chapters 8-10 and appendices A-D rules (App B deity tables transcribed from page images
+PDF pp.295-300), plus the Monster Manual introduction's stat-block rules (MM PDF pp.7-12; summary items with
+"book": "monster-manual", titled "Monster Statistics: ..." / "Legendary Creatures (Monster Manual)").
 
 Authored condensed text lives in summaries/rules-phb-play.json (list of section dicts).
 Expected headings come from bold heading blocks on the raw PDF pages, independent of the summaries.
@@ -52,8 +54,8 @@ def build_sections(summary_items):
             "tags": item.get("tags", []),
             "text": item["text"],
             "tables": tables,
-            "source": {"book": BOOK, "page": item["page"]},
-            "also": [],
+            "source": {"book": item.get("book", BOOK), "page": item["page"]},
+            "also": item.get("also", []),
         })
     return sections
 
@@ -64,7 +66,7 @@ def main():
         raise SystemExit("summaries/rules-phb-play.json must be a list")
     entries = build_sections(summaries)
     expected = sorted(set(TOC_HEADINGS), key=str.lower)
-    write_unit(CATEGORY, UNIT, [BOOK], expected, entries)
+    write_unit(CATEGORY, UNIT, [BOOK, "monster-manual"], expected, entries)
 
 
 if __name__ == "__main__":

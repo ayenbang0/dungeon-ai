@@ -1,1 +1,3062 @@
-{}
+{
+ "monsters": {
+  "Aarakocra": {
+   "summary": "Aarakocra are birdlike humanoids from the Elemental Plane of Air who patrol the storm-wracked borders of their home realm for the Wind Dukes and battle gargoyles and other servants of Elemental Evil. They prefer to fight from the sky, diving on foes with talons and javelins.",
+   "traits": [
+    [
+     "Dive Attack",
+     "If it is flying and dives at least 30 feet straight at a target, then hits with a melee weapon attack, the hit deals an extra 1d6 damage."
+    ]
+   ],
+   "actions": [
+    [
+     "Talon",
+     null
+    ],
+    [
+     "Javelin",
+     null
+    ]
+   ]
+  },
+  "Aboleth": {
+   "summary": "Aboleths are ancient, fishlike aberrations that once ruled the primordial seas as tyrant gods until the true gods broke their empire. They remember everything their ancestors knew, lurk in underground lakes and oceans, and enslave other creatures with their minds while plotting to regain their lost dominion.",
+   "traits": [
+    [
+     "Amphibious",
+     "It can breathe air and water."
+    ],
+    [
+     "Mucous Cloud",
+     "While underwater it is wrapped in transforming mucus: a creature that touches it or hits it with a melee attack from within 5 feet must make a DC 14 Constitution save or be diseased for 1d4 hours, during which it can breathe only underwater."
+    ],
+    [
+     "Probing Telepathy",
+     "If a creature communicates telepathically with the aboleth, the aboleth learns that creature's greatest desires, provided it can see the creature."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three tentacle attacks."
+    ],
+    [
+     "Tentacle",
+     null,
+     {
+      "extra": "a creature hit must succeed on a DC 14 Constitution save or become diseased; after 1 minute its skin turns translucent and slimy, it can't regain hit points except underwater, and only heal or other disease-curing magic of 6th level or higher removes it; out of water it takes 1d12 acid damage every 10 minutes unless its skin is moistened",
+      "saveEffect": "diseased (slimy skin, no healing out of water)"
+     }
+    ],
+    [
+     "Tail",
+     null
+    ],
+    [
+     "Enslave",
+     "It targets one creature it can see within 30 feet, which must succeed on a DC 14 Wisdom save or be magically charmed until the aboleth dies or they are on different planes. The charmed target is under its control, can't take reactions, and can communicate telepathically with it at any distance. The target repeats the save whenever it takes damage, and at most once every 24 hours when it is at least 1 mile away from the aboleth.",
+     {
+      "saveEffect": "charmed and controlled"
+     }
+    ]
+   ],
+   "legendary": [
+    [
+     "Detect",
+     "It makes a Wisdom (Perception) check."
+    ],
+    [
+     "Tail Swipe",
+     "It makes one tail attack."
+    ],
+    [
+     "Psychic Drain",
+     "One creature it has charmed takes 3d6 psychic damage, and the aboleth regains hit points equal to the damage taken."
+    ]
+   ],
+   "legendaryIntro": "It gets 3 legendary actions per round, used one at a time at the end of other creatures' turns, and regains them at the start of its turn."
+  },
+  "Deva": {
+   "summary": "Devas are angels sent as divine messengers and agents to the Material Plane, the Shadowfell and the Feywild. They can take any shape, often appearing to mortals as a harmless humanoid or animal, and they carry healing and hope as readily as holy wrath.",
+   "traits": [
+    [
+     "Angelic Weapons",
+     "Its weapon attacks are magical, and any weapon hit deals an extra 4d8 radiant damage (included in the attack)."
+    ],
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Charisma (spell save DC 17), needing only verbal components. At will: detect evil and good. 1/day each: commune, raise dead."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two melee attacks."
+    ],
+    [
+     "Mace",
+     null
+    ],
+    [
+     "Healing Touch",
+     "It touches another creature, which magically regains 20 (4d8 + 2) hit points and is cured of any curse, disease, poison, blindness or deafness."
+    ],
+    [
+     "Change Shape",
+     "It magically polymorphs into a humanoid or beast of challenge rating no higher than its own, or back into its true form, reverting if it dies; its gear is absorbed or carried by the new form as it chooses. It keeps its game statistics and speech, but takes the new form's AC, movement modes, Strength, Dexterity and special senses, and gains the form's other statistics and capabilities it lacks (except class features, legendary actions and lair actions)."
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 17,
+    "atWill": [
+     "detect evil and good"
+    ],
+    "perDay": {
+     "1/day": [
+      "commune",
+      "raise dead"
+     ]
+    }
+   }
+  },
+  "Planetar": {
+   "summary": "Planetars are the weapons of the gods: towering, green-skinned angels with white wings who bring a deity's might to bear, calling down rain to end a drought or a plague of insects to strip the fields. Their senses catch every lie and see through every deception.",
+   "traits": [
+    [
+     "Angelic Weapons",
+     "Its weapon attacks are magical, and any weapon hit deals an extra 5d8 radiant damage (included in the attack)."
+    ],
+    [
+     "Divine Awareness",
+     "It knows if it hears a lie.",
+     {
+      "absent": true
+     }
+    ],
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Charisma (spell save DC 20), needing no material components. At will: detect evil and good, invisibility (self only). 3/day each: blade barrier, dispel evil and good, flame strike, raise dead. 1/day each: commune, control weather, insect plague."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two melee attacks."
+    ],
+    [
+     "Greatsword",
+     null
+    ],
+    [
+     "Healing Touch",
+     "It touches another creature, which magically regains 30 (6d8 + 3) hit points and is cured of any curse, disease, poison, blindness or deafness."
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 20,
+    "atWill": [
+     "detect evil and good",
+     "invisibility (self only)"
+    ],
+    "perDay": {
+     "3/day": [
+      "blade barrier",
+      "dispel evil and good",
+      "flame strike",
+      "raise dead"
+     ],
+     "1/day": [
+      "commune",
+      "control weather",
+      "insect plague"
+     ]
+    }
+   }
+  },
+  "Solar": {
+   "summary": "Solars are the mightiest of angels, godlike in glory, said to number only twenty-four. Their greatswords fly into battle on their own, a single arrow from their bows can kill outright, and even demon princes shrink from their commands.",
+   "traits": [
+    [
+     "Angelic Weapons",
+     "Its weapon attacks are magical, and any weapon hit deals an extra 6d8 radiant damage (included in the attack)."
+    ],
+    [
+     "Divine Awareness",
+     "It knows if it hears a lie."
+    ],
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Charisma (spell save DC 25), needing no material components. At will: detect evil and good, invisibility (self only). 3/day each: blade barrier, dispel evil and good, resurrection. 1/day each: commune, control weather."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two greatsword attacks."
+    ],
+    [
+     "Greatsword",
+     null
+    ],
+    [
+     "Slaying Longbow",
+     null,
+     {
+      "extra": "a creature with 100 hit points or fewer must succeed on a DC 15 Constitution save or die",
+      "saveEffect": "dies",
+      "nums": [
+       "100"
+      ]
+     }
+    ],
+    [
+     "Flying Sword",
+     "It lets go of its greatsword, which hovers in an unoccupied space within 5 feet. While it can see the sword, it can command it as a bonus action to fly up to 50 feet and either make one attack or return to its hands. Effects that target the hovering sword treat the solar as holding it, and the sword falls if the solar dies."
+    ],
+    [
+     "Healing Touch",
+     "It touches another creature, which magically regains 40 (8d8 + 4) hit points and is cured of any curse, disease, poison, blindness or deafness."
+    ]
+   ],
+   "legendary": [
+    [
+     "Teleport",
+     "It magically teleports, with its gear, up to 120 feet to an unoccupied space it can see."
+    ],
+    [
+     "Searing Burst",
+     "It releases divine energy: each creature of its choice within a 10-foot radius makes a DC 23 Dexterity save, taking 4d6 fire plus 4d6 radiant damage on a failure or half as much on a success.",
+     {
+      "saveEffect": "half damage"
+     }
+    ],
+    [
+     "Blinding Gaze",
+     "One creature it can see within 30 feet that can see it must succeed on a DC 15 Constitution save or be blinded until magic such as lesser restoration removes the blindness.",
+     {
+      "saveEffect": "blinded until cured"
+     }
+    ]
+   ],
+   "legendaryIntro": "It gets 3 legendary actions per round, used one at a time at the end of other creatures' turns, and regains them at the start of its turn.",
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 25,
+    "atWill": [
+     "detect evil and good",
+     "invisibility (self only)"
+    ],
+    "perDay": {
+     "3/day": [
+      "blade barrier",
+      "dispel evil and good",
+      "resurrection"
+     ],
+     "1/day": [
+      "commune",
+      "control weather"
+     ]
+    }
+   }
+  },
+  "Animated Armor": {
+   "summary": "An empty suit of armor animated by magic to guard a place or follow its maker's last command. It stands motionless like ordinary armor until intruders come close, then clanks into action with relentless blows.",
+   "traits": [
+    [
+     "Antimagic Susceptibility",
+     "It is incapacitated inside an antimagic field, and if targeted by dispel magic it must succeed on a Constitution save against the caster's spell save DC or fall unconscious for 1 minute."
+    ],
+    [
+     "False Appearance",
+     "While motionless it looks exactly like an ordinary suit of armor."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two melee attacks."
+    ],
+    [
+     "Slam",
+     null
+    ]
+   ]
+  },
+  "Flying Sword": {
+   "summary": "A sword animated by magic that darts through the air on its own, often left to guard treasure or hung among ordinary weapons until it springs to the attack.",
+   "traits": [
+    [
+     "Antimagic Susceptibility",
+     "It is incapacitated inside an antimagic field, and if targeted by dispel magic it must succeed on a Constitution save against the caster's spell save DC or fall unconscious for 1 minute."
+    ],
+    [
+     "False Appearance",
+     "While motionless and not flying it looks exactly like an ordinary sword."
+    ]
+   ],
+   "actions": [
+    [
+     "Longsword",
+     null
+    ]
+   ]
+  },
+  "Rug of Smothering": {
+   "summary": "An animated rug that lies in wait among normal furnishings, then wraps around a victim to crush and suffocate it.",
+   "traits": [
+    [
+     "Antimagic Susceptibility",
+     "It is incapacitated inside an antimagic field, and if targeted by dispel magic it must succeed on a Constitution save against the caster's spell save DC or fall unconscious for 1 minute."
+    ],
+    [
+     "Damage Transfer",
+     "While grappling a creature it takes only half the damage dealt to it, and the grappled creature takes the other half."
+    ],
+    [
+     "False Appearance",
+     "While motionless it looks exactly like an ordinary rug."
+    ]
+   ],
+   "actions": [
+    [
+     "Smother",
+     "Melee weapon attack, +5 to hit, reach 5 ft., one Medium or smaller creature. On a hit the creature is grappled (escape DC 13); until the grapple ends it is restrained, blinded and at risk of suffocating, the rug can't smother anyone else, and at the start of each of the target's turns it takes 2d6+3 bludgeoning damage.",
+     {
+      "noAttack": true
+     }
+    ]
+   ]
+  },
+  "Ankheg": {
+   "summary": "Ankhegs are huge burrowing insects that tunnel under fields and forests, bursting up from below to seize prey in their acid-dripping mandibles; they are the bane of farmers.",
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "a Large or smaller target is grappled (escape DC 13); while grappling, the ankheg can bite only that creature and has advantage on those attacks"
+     }
+    ],
+    [
+     "Acid Spray",
+     "If it has no creature grappled, it spits acid in a 30-foot line 5 feet wide; each creature there makes a DC 13 Dexterity save, taking 3d6 acid damage on a failure or half as much on a success.",
+     {
+      "saveEffect": "half damage"
+     }
+    ]
+   ]
+  },
+  "Azer": {
+   "summary": "Azers are dwarf-like beings of living fire from the Elemental Plane of Fire, crafted rather than born, who serve as master smiths and miners and are sworn foes of the efreet.",
+   "traits": [
+    [
+     "Heated Body",
+     "A creature that touches it or hits it with a melee attack from within 5 feet takes 1d10 fire damage."
+    ],
+    [
+     "Heated Weapons",
+     "A metal melee weapon it hits with deals an extra 1d6 fire damage (included in the attack)."
+    ],
+    [
+     "Illumination",
+     "It sheds bright light in a 10-foot radius and dim light for another 10 feet."
+    ]
+   ],
+   "actions": [
+    [
+     "Warhammer",
+     null,
+     {
+      "attack": {
+       "damage": [
+        {
+         "dice": "1d8+3",
+         "type": "bludgeoning"
+        },
+        {
+         "dice": "1d6",
+         "type": "fire"
+        }
+       ]
+      },
+      "extra": "1d10+3 bludgeoning instead of 1d8+3 if wielded two-handed"
+     }
+    ]
+   ]
+  },
+  "Banshee": {
+   "summary": "A banshee is the spiteful undead spirit of a female elf who used her beauty to corrupt others. She haunts lonely places, can sense living creatures for miles, and her wail can kill those who hear it.",
+   "traits": [
+    [
+     "Detect Life",
+     "It magically senses living creatures up to 5 miles away, knowing their general direction but not their exact location."
+    ],
+    [
+     "Incorporeal Movement",
+     "It can move through creatures and objects as if they were difficult terrain, taking 1d10 force damage if it ends its turn inside an object."
+    ]
+   ],
+   "actions": [
+    [
+     "Corrupting Touch",
+     null
+    ],
+    [
+     "Horrifying Visage",
+     "Each non-undead creature within 60 feet that can see it must succeed on a DC 13 Wisdom save or be frightened for 1 minute, repeating the save at the end of each turn (with disadvantage while the banshee is in line of sight). A creature that succeeds or whose effect ends is immune to this for 24 hours.",
+     {
+      "saveEffect": "frightened for 1 minute"
+     }
+    ],
+    [
+     "Wail",
+     "If it isn't in sunlight, it wails; constructs and undead are unaffected. Every other creature within 30 feet that can hear it makes a DC 13 Constitution save: on a failure it drops to 0 hit points, on a success it takes 3d6 psychic damage.",
+     {
+      "saveEffect": "drops to 0 hit points; 3d6 psychic on success"
+     }
+    ]
+   ]
+  },
+  "Basilisk": {
+   "summary": "The basilisk is a many-legged reptile whose gaze turns creatures to stone, which it then gnaws for food. It lairs in caves and sheltered places, and petrified statues often warn that one is near.",
+   "traits": [
+    [
+     "Petrifying Gaze",
+     "When a creature starts its turn within 30 feet and the two can see each other, the basilisk (if not incapacitated) can force a DC 12 Constitution save. On a failure the creature begins turning to stone and is restrained, repeating the save at the end of its next turn: success ends it, failure petrifies it until greater restoration or other magic frees it. A creature not surprised can avert its eyes at the start of its turn to avoid the save, but then can't see the basilisk until its next turn. A basilisk that sees its reflection within 30 feet in bright light targets itself."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Behir": {
+   "summary": "The behir is a blue, many-legged serpent that climbs walls and lairs in hard-to-reach caverns. It blasts prey with a line of lightning, crushes stronger foes in its coils and swallows them whole.",
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks: one bite and one constrict."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Constrict",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 16) if the behir isn't already constricting a creature, and is restrained until the grapple ends"
+     }
+    ],
+    [
+     "Lightning Breath",
+     "It breathes a line of lightning 20 feet long and 5 feet wide; each creature in it makes a DC 16 Dexterity save, taking 12d10 lightning damage on a failure or half as much on a success.",
+     {
+      "saveEffect": "half damage"
+     }
+    ],
+    [
+     "Swallow",
+     "It makes one bite attack against a Medium or smaller creature it is grappling; on a hit the target is also swallowed and the grapple ends. A swallowed creature is blinded and restrained, has total cover from outside, and takes 6d6 acid damage at the start of each of the behir's turns; only one creature can be swallowed at a time. If the behir takes 30 or more damage on one turn from inside, it must succeed on a DC 14 Constitution save at the end of that turn or regurgitate the creature, which falls prone within 10 feet. If the behir dies, the creature can climb out using 15 feet of movement, exiting prone.",
+     {
+      "noSave": true
+     }
+    ]
+   ]
+  },
+  "Beholder": {
+   "summary": "Beholders are floating, many-eyed aberrations, xenophobic and paranoid tyrants that see all other creatures as lesser beings. Each eyestalk fires a different magical ray, while the great central eye smothers magic in a cone; a beholder in its lair is a challenge 14 (11,500 XP) encounter.",
+   "traits": [
+    [
+     "Antimagic Cone",
+     "Its central eye projects an antimagic area, as the antimagic field spell, in a 150-foot cone. At the start of each of its turns it chooses the cone's direction and whether it is active. The cone also suppresses its own eye rays."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Eye Rays",
+     "It fires three different random eye rays from the list below (reroll duplicates) at one to three targets it can see within 120 feet.",
+     {
+      "noSave": true
+     }
+    ],
+    [
+     "Charm Ray",
+     "The target must succeed on a DC 16 Wisdom save or be charmed by the beholder for 1 hour, or until the beholder harms it.",
+     {
+      "saveEffect": "charmed for 1 hour"
+     }
+    ],
+    [
+     "Paralyzing Ray",
+     "The target must succeed on a DC 16 Constitution save or be paralyzed for 1 minute, repeating the save at the end of each of its turns.",
+     {
+      "saveEffect": "paralyzed for 1 minute"
+     }
+    ],
+    [
+     "Fear Ray",
+     "The target must succeed on a DC 16 Wisdom save or be frightened for 1 minute, repeating the save at the end of each of its turns.",
+     {
+      "saveEffect": "frightened for 1 minute"
+     }
+    ],
+    [
+     "Slowing Ray",
+     "The target must succeed on a DC 16 Dexterity save or for 1 minute have its speed halved, be unable to take reactions, and take either an action or a bonus action on its turn but not both; it repeats the save at the end of each of its turns.",
+     {
+      "saveEffect": "slowed for 1 minute"
+     }
+    ],
+    [
+     "Enervation Ray",
+     "The target makes a DC 16 Constitution save, taking 8d8 necrotic damage on a failure or half as much on a success.",
+     {
+      "saveEffect": "half damage"
+     }
+    ],
+    [
+     "Telekinetic Ray",
+     "A creature must succeed on a DC 16 Strength save or be moved up to 30 feet in any direction and restrained by the ray until the start of the beholder's next turn or until the beholder is incapacitated. An unattended object of 300 pounds or less is simply moved up to 30 feet, and the ray can also do fine work such as using a simple tool or opening a door or container.",
+     {
+      "saveEffect": "moved 30 feet and restrained"
+     }
+    ],
+    [
+     "Sleep Ray",
+     "The target must succeed on a DC 16 Wisdom save or fall asleep, unconscious for 1 minute or until it takes damage or someone uses an action to wake it. Constructs and undead are unaffected.",
+     {
+      "saveEffect": "asleep for 1 minute"
+     }
+    ],
+    [
+     "Petrification Ray",
+     "The target makes a DC 16 Dexterity save. On a failure it begins turning to stone and is restrained, repeating the save at the end of its next turn: success ends it, failure petrifies it until greater restoration or other magic frees it.",
+     {
+      "saveEffect": "begins to petrify"
+     }
+    ],
+    [
+     "Disintegration Ray",
+     "A creature must succeed on a DC 16 Dexterity save or take 10d8 force damage, becoming fine gray dust if this reduces it to 0 hit points. A Large or smaller nonmagical object or creation of magical force is disintegrated without a save; against a Huge or larger one the ray disintegrates a 10-foot cube.",
+     {
+      "saveEffect": "10d8 force damage"
+     }
+    ],
+    [
+     "Death Ray",
+     "The target must succeed on a DC 16 Dexterity save or take 10d10 necrotic damage, dying if this reduces it to 0 hit points.",
+     {
+      "saveEffect": "10d10 necrotic damage"
+     }
+    ]
+   ],
+   "legendary": [
+    [
+     "Eye Ray",
+     "It uses one random eye ray."
+    ]
+   ],
+   "legendaryIntro": "It gets 3 legendary actions per round, usable only for the Eye Ray option, one at a time at the end of other creatures' turns, and regains them at the start of its turn."
+  },
+  "Death Tyrant": {
+   "summary": "A death tyrant is an undead beholder, a huge naked skull ringed by ten spectral eyes, born when a sleeping beholder dreams of existing beyond death. Its central eye now kills healing and raises slain humanoids as zombie servants, and it can raze whole towns to build an undead army.",
+   "traits": [
+    [
+     "Negative Energy Cone",
+     "Its central eye emits an invisible, magical 150-foot cone of negative energy; at the start of each of its turns it chooses the direction and whether the cone is active. Creatures in the cone can't regain hit points, and a humanoid that dies there rises as a zombie under its command at the start of its next turn, keeping its place in the initiative order, unless its body was completely destroyed."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Eye Rays",
+     "It fires three different random eye rays from the list below (reroll duplicates) at one to three targets it can see within 120 feet.",
+     {
+      "noSave": true
+     }
+    ],
+    [
+     "Charm Ray",
+     "The target must succeed on a DC 17 Wisdom save or be charmed by the tyrant for 1 hour, or until the tyrant harms it.",
+     {
+      "saveEffect": "charmed for 1 hour"
+     }
+    ],
+    [
+     "Paralyzing Ray",
+     "The target must succeed on a DC 17 Constitution save or be paralyzed for 1 minute, repeating the save at the end of each of its turns.",
+     {
+      "saveEffect": "paralyzed for 1 minute"
+     }
+    ],
+    [
+     "Fear Ray",
+     "The target must succeed on a DC 17 Wisdom save or be frightened for 1 minute, repeating the save at the end of each of its turns.",
+     {
+      "saveEffect": "frightened for 1 minute"
+     }
+    ],
+    [
+     "Slowing Ray",
+     "The target must succeed on a DC 17 Dexterity save or for 1 minute have its speed halved, be unable to take reactions, and take either an action or a bonus action on its turn but not both; it repeats the save at the end of each of its turns.",
+     {
+      "saveEffect": "slowed for 1 minute"
+     }
+    ],
+    [
+     "Enervation Ray",
+     "The target makes a DC 17 Constitution save, taking 8d8 necrotic damage on a failure or half as much on a success.",
+     {
+      "saveEffect": "half damage"
+     }
+    ],
+    [
+     "Telekinetic Ray",
+     "A creature must succeed on a DC 17 Strength save or be moved up to 30 feet in any direction and restrained by the ray until the start of the tyrant's next turn or until the tyrant is incapacitated. An unattended object of 300 pounds or less is simply moved up to 30 feet, and the ray can also do fine work such as using a simple tool or opening a door or container.",
+     {
+      "saveEffect": "moved 30 feet and restrained"
+     }
+    ],
+    [
+     "Sleep Ray",
+     "The target must succeed on a DC 17 Wisdom save or fall asleep, unconscious for 1 minute or until it takes damage or someone uses an action to wake it. Constructs and undead are unaffected.",
+     {
+      "saveEffect": "asleep for 1 minute"
+     }
+    ],
+    [
+     "Petrification Ray",
+     "The target makes a DC 17 Dexterity save. On a failure it begins turning to stone and is restrained, repeating the save at the end of its next turn: success ends it, failure petrifies it until greater restoration or other magic frees it.",
+     {
+      "saveEffect": "begins to petrify"
+     }
+    ],
+    [
+     "Disintegration Ray",
+     "A creature must succeed on a DC 17 Dexterity save or take 10d8 force damage, becoming fine gray dust if this reduces it to 0 hit points. A Large or smaller nonmagical object or creation of magical force is disintegrated without a save; against a Huge or larger one the ray disintegrates a 10-foot cube.",
+     {
+      "saveEffect": "10d8 force damage"
+     }
+    ],
+    [
+     "Death Ray",
+     "The target must succeed on a DC 17 Dexterity save or take 10d10 necrotic damage, dying if this reduces it to 0 hit points.",
+     {
+      "saveEffect": "10d10 necrotic damage"
+     }
+    ]
+   ],
+   "legendary": [
+    [
+     "Eye Ray",
+     "It uses one random eye ray.",
+     {
+      "absent": true
+     }
+    ]
+   ],
+   "legendaryIntro": "It gets 3 legendary actions per round, usable only for the Eye Ray option, one at a time at the end of other creatures' turns, and regains them at the start of its turn."
+  },
+  "Spectator": {
+   "summary": "A spectator is a lesser beholder with four eyestalks, summoned from another plane by a ritual to guard a place or treasure of its summoner's choice, a duty it keeps for 101 years.",
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Eye Rays",
+     "It shoots up to two different eye rays from the list below at one or two creatures it can see within 90 feet, using each ray at most once per turn.",
+     {
+      "noSave": true
+     }
+    ],
+    [
+     "Confusion Ray",
+     "The target must succeed on a DC 13 Wisdom save or be unable to take reactions until the end of its next turn; on that turn it can't move and uses its action to attack a random creature within range, doing nothing if it can't attack.",
+     {
+      "saveEffect": "confused until end of its next turn"
+     }
+    ],
+    [
+     "Paralyzing Ray",
+     "The target must succeed on a DC 13 Constitution save or be paralyzed for 1 minute, repeating the save at the end of each of its turns.",
+     {
+      "saveEffect": "paralyzed for 1 minute"
+     }
+    ],
+    [
+     "Fear Ray",
+     "The target must succeed on a DC 13 Wisdom save or be frightened for 1 minute, repeating the save at the end of each of its turns (with disadvantage if it can see the spectator).",
+     {
+      "saveEffect": "frightened for 1 minute"
+     }
+    ],
+    [
+     "Wounding Ray",
+     "The target makes a DC 13 Constitution save, taking 3d10 necrotic damage on a failure or half as much on a success.",
+     {
+      "saveEffect": "half damage"
+     }
+    ],
+    [
+     "Create Food and Water",
+     "It magically creates enough food and water to sustain itself for 24 hours."
+    ]
+   ],
+   "reactions": [
+    [
+     "Spell Reflection",
+     "When it succeeds on a saving throw against a spell or a spell attack misses it, it can redirect the spell to another creature it can see within 30 feet, including the caster. That creature makes its own save, or the attack roll is rerolled against it."
+    ]
+   ]
+  },
+  "Needle Blight": {
+   "summary": "Blights are plant creatures animated by an ancient evil that seeps into the soil, legendarily from the vampire Gulthias's tree. Needle blights look like hunched conifers and fire volleys of needles at intruders before closing to claw them.",
+   "actions": [
+    [
+     "Claws",
+     null
+    ],
+    [
+     "Needles",
+     null
+    ]
+   ]
+  },
+  "Twig Blight": {
+   "summary": "Twig blights are small, dry, shrub-like blights that root themselves among dead brush, then creep out to ambush travellers in great numbers at the bidding of the evil that animates them.",
+   "traits": [
+    [
+     "False Appearance",
+     "While motionless it looks exactly like a dead shrub."
+    ]
+   ],
+   "actions": [
+    [
+     "Claws",
+     null
+    ]
+   ]
+  },
+  "Vine Blight": {
+   "summary": "Vine blights are masses of creeping, sentient vines that lie hidden among undergrowth, then strangle prey and make the plants around them grasp at intruders. Unlike other blights they can speak.",
+   "traits": [
+    [
+     "False Appearance",
+     "While motionless it looks exactly like a tangle of vines."
+    ]
+   ],
+   "actions": [
+    [
+     "Constrict",
+     null,
+     {
+      "extra": "a Large or smaller target is grappled (escape DC 12); until the grapple ends it is restrained and the blight can't constrict another target"
+     }
+    ],
+    [
+     "Entangling Plants",
+     "Grasping roots and vines sprout in a 15-foot radius around it for 1 minute, making the area difficult terrain for non-plant creatures. Each creature of its choice in the area when they appear must succeed on a DC 12 Strength save or be restrained; a creature can use its action to make a DC 12 Strength check to free itself or another entangled creature within reach.",
+     {
+      "saveEffect": "restrained"
+     }
+    ]
+   ]
+  },
+  "Bugbear": {
+   "summary": "Bugbears are hairy goblinoid brutes born for battle and mayhem. They raid and hunt, bully goblins and hobgoblins, and serve powerful masters who promise blood and loot, relying on surprise ambushes and heavy blows.",
+   "traits": [
+    [
+     "Brute",
+     "A melee weapon deals one extra die of its damage when it hits with it (included in the attack)."
+    ],
+    [
+     "Surprise Attack",
+     "If it surprises a creature and hits it with an attack in the first round of combat, the target takes an extra 2d6 damage from that attack."
+    ]
+   ],
+   "actions": [
+    [
+     "Morningstar",
+     null
+    ],
+    [
+     "Javelin",
+     null,
+     {
+      "attack": {
+       "damage": [
+        {
+         "dice": "2d6+2",
+         "type": "piercing"
+        }
+       ]
+      },
+      "extra": "1d6+2 piercing instead when thrown at range"
+     }
+    ]
+   ]
+  },
+  "Bugbear Chief": {
+   "summary": "A bugbear chief rules its tribe through strength and the favour of the god Hruggek, leading ambushes and shrugging off magic and poison that would cripple lesser bugbears.",
+   "traits": [
+    [
+     "Brute",
+     "A melee weapon deals one extra die of its damage when it hits with it (included in the attack)."
+    ],
+    [
+     "Heart of Hruggek",
+     "It has advantage on saving throws against being charmed, frightened, paralyzed, poisoned, stunned or put to sleep."
+    ],
+    [
+     "Surprise Attack",
+     "If it surprises a creature and hits it with an attack in the first round of combat, the target takes an extra 2d6 damage from that attack."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two melee attacks."
+    ],
+    [
+     "Morningstar",
+     null
+    ],
+    [
+     "Javelin",
+     null,
+     {
+      "attack": {
+       "damage": [
+        {
+         "dice": "2d6+3",
+         "type": "piercing"
+        }
+       ]
+      },
+      "extra": "1d6+3 piercing instead when thrown at range"
+     }
+    ]
+   ]
+  },
+  "Bulette": {
+   "summary": "The bulette, or land shark, is a massive armored predator that tunnels beneath the ground and bursts up to devour anything it senses, fearing no creature and heedless of numbers.",
+   "traits": [
+    [
+     "Standing Leap",
+     "Its long jump is up to 30 feet and its high jump up to 15 feet, with or without a running start."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Deadly Leap",
+     "If it jumps at least 15 feet as part of its movement, it can land on its feet in a space holding one or more creatures. Each must succeed on a DC 16 Strength or Dexterity save (its choice) or be knocked prone and take 3d6+4 bludgeoning plus 3d6+4 slashing damage. On a success a creature takes half damage, isn't knocked prone, and is pushed 5 feet into an unoccupied space of its choice, or falls prone in the bulette's space if there is none.",
+     {
+      "saveEffect": "prone and full damage; half damage and pushed on success"
+     }
+    ]
+   ]
+  },
+  "Bullywug": {
+   "summary": "Bullywugs are frog-headed, perpetually damp humanoids of swamps and marshes who see themselves as rightful nobles of the bog. Cowardly and cruel, they swarm weaker prey, take captives to their pompous rulers, and talk to frogs and toads.",
+   "traits": [
+    [
+     "Amphibious",
+     "It can breathe air and water."
+    ],
+    [
+     "Speak with Frogs and Toads",
+     "It can communicate simple concepts to frogs and toads when it speaks in Bullywug."
+    ],
+    [
+     "Swamp Camouflage",
+     "It has advantage on Dexterity (Stealth) checks made to hide in swampy terrain."
+    ],
+    [
+     "Standing Leap",
+     "Its long jump is up to 20 feet and its high jump up to 10 feet, with or without a running start."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two melee attacks: one with its bite and one with its spear."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Spear",
+     null,
+     {
+      "extra": "1d8+1 piercing instead of 1d6+1 if wielded two-handed in melee"
+     }
+    ]
+   ]
+  },
+  "Cambion": {
+   "summary": "A cambion is the offspring of a fiend, usually an incubus or succubus, and a mortal, marked by horns, leathery wings and a tail. Cruel and ambitious from youth, cambions serve fiends as soldiers and envoys while scheming to rise to power themselves.",
+   "traits": [
+    [
+     "Fiendish Blessing",
+     "Its Armor Class includes its Charisma bonus."
+    ],
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Charisma (spell save DC 14), needing no material components. 3/day each: alter self, command, detect magic. 1/day: plane shift (self only).",
+     {
+      "nums": [
+       "3"
+      ]
+     }
+    ]
+   ],
+   "_spellAccept": [
+    "perDay 1/day None vs ['plane shift (self only)']",
+    "perDay 3/day None vs ['alter self', 'command', 'detect magic']"
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two melee attacks or uses Fire Ray twice."
+    ],
+    [
+     "Spear",
+     null,
+     {
+      "attack": {
+       "damage": [
+        {
+         "dice": "1d6+4",
+         "type": "piercing"
+        },
+        {
+         "dice": "1d6",
+         "type": "fire"
+        }
+       ]
+      },
+      "extra": "1d8+4 piercing instead of 1d6+4 if wielded two-handed in melee"
+     }
+    ],
+    [
+     "Fire Ray",
+     null
+    ],
+    [
+     "Fiendish Charm",
+     "One humanoid it can see within 30 feet must succeed on a DC 14 Wisdom save or be magically charmed for 1 day, obeying its spoken commands. If the target is harmed by the cambion or another creature, or given a suicidal command, it repeats the save. A creature that succeeds or whose effect ends is immune to this for 24 hours.",
+     {
+      "saveEffect": "charmed for 1 day"
+     }
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 14,
+    "perDay": {
+     "3/day": [
+      "alter self",
+      "command",
+      "detect magic"
+     ],
+     "1/day": [
+      "plane shift (self only)"
+     ]
+    }
+   }
+  },
+  "Carrion Crawler": {
+   "summary": "Carrion crawlers are large, many-legged scavengers that follow the scent of death through dungeons and sewers. They paralyze anything that threatens their feeding with venomous tentacles, then devour it at leisure.",
+   "traits": [
+    [
+     "Keen Smell",
+     "It has advantage on Wisdom (Perception) checks that rely on smell."
+    ],
+    [
+     "Spider Climb",
+     "It can climb difficult surfaces, including upside down on ceilings, without an ability check."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks: one with its tentacles and one with its bite."
+    ],
+    [
+     "Tentacles",
+     null,
+     {
+      "extra": "the target must succeed on a DC 13 Constitution save or be poisoned for 1 minute and paralyzed while poisoned this way, repeating the save at the end of each of its turns",
+      "saveEffect": "poisoned and paralyzed for 1 minute"
+     }
+    ],
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Centaur": {
+   "summary": "Centaurs are reclusive nomads and omen-readers of the wilderness who roam vast distances, avoid borders and conflict, but fight fiercely with pike, hooves and bow when cornered.",
+   "traits": [
+    [
+     "Charge",
+     "If it moves at least 30 feet straight toward a target and then hits it with a pike attack on the same turn, the target takes an extra 3d6 piercing damage."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks: one with its pike and one with its hooves, or two with its longbow."
+    ],
+    [
+     "Pike",
+     null
+    ],
+    [
+     "Hooves",
+     null
+    ],
+    [
+     "Longbow",
+     null
+    ]
+   ]
+  },
+  "Chimera": {
+   "summary": "Chimeras were born when Demogorgon twisted ordinary creatures into cruel, three-headed monstrosities: goat, lion and dragon joined on one body with leathery wings. They love to torment prey and gorge on flesh.",
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three attacks: one with its bite, one with its horns and one with its claws. When Fire Breath is available it can use it in place of the bite or horns."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Horns",
+     null
+    ],
+    [
+     "Claws",
+     null
+    ],
+    [
+     "Fire Breath",
+     "The dragon head breathes fire in a 15-foot cone; each creature there makes a DC 15 Dexterity save, taking 7d8 fire damage on a failure or half as much on a success.",
+     {
+      "saveEffect": "half damage"
+     }
+    ]
+   ]
+  },
+  "Chuul": {
+   "summary": "Chuuls are huge crustaceans that the aboleths altered and gave intelligence in a primeval age. They still obey their creators' ancient commands, guarding ruins and hoarding magic they can sense from afar.",
+   "traits": [
+    [
+     "Amphibious",
+     "It can breathe air and water."
+    ],
+    [
+     "Sense Magic",
+     "It senses magic within 120 feet at will, as detect magic, though the trait isn't itself magical."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two pincer attacks, and if it is grappling a creature it can also use its tentacles once."
+    ],
+    [
+     "Pincer",
+     null,
+     {
+      "extra": "a Large or smaller target is grappled (escape DC 14) unless the chuul already has two other creatures grappled"
+     }
+    ],
+    [
+     "Tentacles",
+     "One creature it has grappled must succeed on a DC 13 Constitution save or be poisoned for 1 minute and paralyzed while poisoned this way, repeating the save at the end of each of its turns.",
+     {
+      "saveEffect": "poisoned and paralyzed for 1 minute"
+     }
+    ]
+   ]
+  },
+  "Cloaker": {
+   "summary": "Cloakers are stealthy predators that look like dark leather cloaks. They lurk on cavern ceilings, drop onto lone victims to wrap and bite them, and use an eerie moan and illusory duplicates to terrify and confuse groups.",
+   "traits": [
+    [
+     "Damage Transfer",
+     "While attached to a creature it takes only half the damage dealt to it (rounded down), and that creature takes the other half."
+    ],
+    [
+     "False Appearance",
+     "While motionless with its underside hidden it looks exactly like a dark leather cloak."
+    ],
+    [
+     "Light Sensitivity",
+     "In bright light it has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks: one with its bite and one with its tail."
+    ],
+    [
+     "Bite",
+     null,
+     {
+      "extra": "a Large or smaller target has the cloaker attached to it; if the cloaker had advantage it wraps the head, and the target is blinded and can't breathe while it stays attached. While attached it can bite only that target, with advantage; it detaches by spending 5 feet of movement, and any creature can use its action to pull it off with a DC 16 Strength check"
+     }
+    ],
+    [
+     "Tail",
+     null
+    ],
+    [
+     "Moan",
+     "Each creature within 60 feet that can hear the moan and isn't an aberration must succeed on a DC 13 Wisdom save or be frightened until the end of the cloaker's next turn; a creature that succeeds is immune to the moan for 24 hours.",
+     {
+      "saveEffect": "frightened until end of the cloaker's next turn"
+     }
+    ],
+    [
+     "Phantasms",
+     "If not in bright light, it creates three illusory duplicates that move with it and mimic it, vanishing if it enters bright light. Anyone targeting it with an attack or harmful spell while a duplicate remains rolls randomly to pick the cloaker or a duplicate, unless it can't see or relies on senses other than sight. A duplicate has the cloaker's AC and saves and vanishes when hit or when it fails a save against a damaging effect."
+    ]
+   ]
+  },
+  "Cockatrice": {
+   "summary": "The cockatrice is a hideous, bad-tempered hybrid of lizard, bird and bat that flies into the face of any threat. Even a scratch from its beak can slowly turn the victim to stone.",
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target must succeed on a DC 11 Constitution save against magical petrification or begin turning to stone and be restrained, repeating the save at the end of its next turn: success ends it, failure petrifies it for 24 hours",
+      "saveEffect": "restrained, then petrified for 24 hours"
+     }
+    ]
+   ]
+  },
+  "Couatl": {
+   "summary": "Couatls are benevolent, brilliantly feathered serpents created as guardians by a forgotten good god. They watch over ancient powers, prophecies and the heirs of those they once protected, often in disguise.",
+   "traits": [
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Charisma (spell save DC 14), needing only verbal components. At will: detect evil and good, detect magic, detect thoughts. 3/day each: bless, create food and water, cure wounds, lesser restoration, protection from poison, sanctuary, shield. 1/day each: dream, greater restoration, scrying."
+    ],
+    [
+     "Magic Weapons",
+     "Its weapon attacks are magical."
+    ],
+    [
+     "Shielded Mind",
+     "It is immune to scrying and to any effect that would sense its emotions, read its thoughts or detect its location."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target must succeed on a DC 13 Constitution save or be poisoned for 24 hours and unconscious while poisoned this way; another creature can use an action to shake it awake",
+      "saveEffect": "poisoned and unconscious for 24 hours"
+     }
+    ],
+    [
+     "Constrict",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 15); until the grapple ends it is restrained and the couatl can't constrict another target"
+     }
+    ],
+    [
+     "Change Shape",
+     "It magically polymorphs into a humanoid or beast of challenge rating no higher than its own, or back into its true form, reverting if it dies; its gear is absorbed or carried by the new form as it chooses. It keeps its game statistics and speech but takes the new form's AC, movement modes, Strength, Dexterity and other actions, and gains the form's other statistics and capabilities it lacks (except class features, legendary actions and lair actions). If the new form has a bite, it can use its own bite in that form."
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 14,
+    "atWill": [
+     "detect evil and good",
+     "detect magic",
+     "detect thoughts"
+    ],
+    "perDay": {
+     "3/day": [
+      "bless",
+      "create food and water",
+      "cure wounds",
+      "lesser restoration",
+      "protection from poison",
+      "sanctuary",
+      "shield"
+     ],
+     "1/day": [
+      "dream",
+      "greater restoration",
+      "scrying"
+     ]
+    }
+   }
+  },
+  "Crawling Claw": {
+   "summary": "Crawling claws are the severed hands of murderers, animated by necromantic ritual so they can keep killing. Dark spellcasters use them as servants and guards.",
+   "traits": [
+    [
+     "Turn Immunity",
+     "It is immune to effects that turn undead."
+    ]
+   ],
+   "actions": [
+    [
+     "Claw",
+     null,
+     {
+      "attack": {
+       "damage": [
+        {
+         "dice": "1d4+1",
+         "type": "bludgeoning"
+        }
+       ]
+      },
+      "extra": "the claw chooses bludgeoning or slashing damage"
+     }
+    ]
+   ]
+  },
+  "Cyclops": {
+   "summary": "Cyclopes are one-eyed giants who live simple, reclusive lives herding animals in caves and ruins. Not stupid but unsophisticated, they pay homage to powers that threaten or help them, and their single eye gives them poor depth perception.",
+   "traits": [
+    [
+     "Poor Depth Perception",
+     "It has disadvantage on any attack roll against a target more than 30 feet away."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two greatclub attacks."
+    ],
+    [
+     "Greatclub",
+     null
+    ],
+    [
+     "Rock",
+     null
+    ]
+   ]
+  },
+  "Darkmantle": {
+   "summary": "A darkmantle clings motionless to a cavern ceiling looking like a stalactite, then drops onto passing prey, wrapping around its head and filling the area with magical darkness. They are common in the Underdark and the Shadowfell.",
+   "traits": [
+    [
+     "Echolocation",
+     "It can't use its blindsight while deafened."
+    ],
+    [
+     "False Appearance",
+     "While motionless it looks exactly like a cave formation such as a stalactite or stalagmite."
+    ]
+   ],
+   "actions": [
+    [
+     "Crush",
+     null,
+     {
+      "extra": "the darkmantle attaches to the target; if the target is Medium or smaller and the darkmantle had advantage, it engulfs the head and the target is blinded and can't breathe. While attached it can attack only that target, with advantage, its speed is 0 and it moves with the target; a creature can pull it off as an action with a DC 13 Strength check, and it can let go by using 5 feet of movement"
+     }
+    ],
+    [
+     "Darkness Aura",
+     "A 15-foot radius of magical darkness spreads from it, moves with it and spreads around corners, lasting while it concentrates, up to 10 minutes. Darkvision can't penetrate it, no natural light can light it, and it dispels overlapping light from spells of 2nd level or lower."
+    ]
+   ]
+  },
+  "Death Knight": {
+   "summary": "A death knight is a fallen paladin cursed to undeath for terrible crimes, a skeletal warrior in fearsome plate whose eyes burn in its skull. It keeps divine spellcasting (though never to heal), commands lesser undead and serves only itself or a powerful fiend.",
+   "traits": [
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Marshal Undead",
+     "Unless it is incapacitated, it and undead of its choice within 60 feet have advantage on saving throws against features that turn undead."
+    ],
+    [
+     "Spellcasting",
+     "It is a 19th-level spellcaster whose spellcasting ability is Charisma (spell save DC 18, +10 to hit with spell attacks), with these paladin spells prepared. 1st level (4 slots): command, compelled duel, searing smite. 2nd level (3 slots): hold person, magic weapon. 3rd level (3 slots): dispel magic, elemental weapon. 4th level (3 slots): banishment, staggering smite. 5th level (2 slots): destructive wave (necrotic)."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three longsword attacks."
+    ],
+    [
+     "Longsword",
+     null,
+     {
+      "attack": {
+       "damage": [
+        {
+         "dice": "1d8+5",
+         "type": "slashing"
+        },
+        {
+         "dice": "4d8",
+         "type": "necrotic"
+        }
+       ]
+      },
+      "extra": "1d10+5 slashing instead of 1d8+5 if wielded two-handed"
+     }
+    ],
+    [
+     "Hellfire Orb",
+     "It hurls a magical ball of fire that explodes at a point it can see within 120 feet; each creature in the 20-foot-radius sphere, which spreads around corners, makes a DC 18 Dexterity save, taking 10d6 fire plus 10d6 necrotic damage on a failure or half as much on a success.",
+     {
+      "saveEffect": "half damage"
+     }
+    ]
+   ],
+   "reactions": [
+    [
+     "Parry",
+     "It adds 6 to its AC against one melee attack that would hit it, if it can see the attacker and is wielding a melee weapon."
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 18,
+    "attackBonus": 10,
+    "casterLevel": 19,
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "command",
+       "compelled duel",
+       "searing smite"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "hold person",
+       "magic weapon"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "dispel magic",
+       "elemental weapon"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "banishment",
+       "staggering smite"
+      ]
+     },
+     "5": {
+      "slots": 2,
+      "spells": [
+       "destructive wave (necrotic)"
+      ]
+     }
+    }
+   }
+  },
+  "Demilich": {
+   "summary": "A demilich is what remains of a lich whose phylactery went unfed: a dusty skull and bones that lie dormant until disturbed, then rise to howl, drain life and curse intruders. Some, like Acererak, chose this state deliberately to roam the planes as pure consciousness.",
+   "traits": [
+    [
+     "Avoidance",
+     "When an effect lets it save for half damage, it takes no damage on a success and only half on a failure."
+    ],
+    [
+     "Legendary Resistance",
+     "Three times per day, when it fails a saving throw, it can choose to succeed instead."
+    ],
+    [
+     "Turn Immunity",
+     "It is immune to effects that turn undead."
+    ]
+   ],
+   "actions": [
+    [
+     "Howl",
+     "It lets out a bloodcurdling howl: each creature within 30 feet that can hear it must succeed on a DC 15 Constitution save or drop to 0 hit points; on a success the creature is frightened until the end of its next turn.",
+     {
+      "saveEffect": "drops to 0 hit points"
+     }
+    ],
+    [
+     "Life Drain",
+     "Up to three creatures it can see within 10 feet must each succeed on a DC 19 Constitution save or take 6d6 necrotic damage; it regains hit points equal to the total damage dealt.",
+     {
+      "saveEffect": "6d6 necrotic damage"
+     }
+    ]
+   ],
+   "legendary": [
+    [
+     "Flight",
+     "It flies up to half its flying speed."
+    ],
+    [
+     "Cloud of Dust",
+     "It swirls its dusty remains: each creature within 10 feet, even around a corner, must succeed on a DC 15 Constitution save or be blinded until the end of its next turn; a creature that succeeds is immune to this until then.",
+     {
+      "saveEffect": "blinded until end of the demilich's next turn"
+     }
+    ],
+    [
+     "Energy Drain",
+     "Each creature within 30 feet makes a DC 15 Constitution save; on a failure its hit point maximum is magically reduced by 3d6, and a creature whose maximum drops to 0 dies. Greater restoration or similar magic restores the maximum.",
+     {
+      "saveEffect": "hit point maximum reduced by 3d6"
+     }
+    ],
+    [
+     "Vile Curse",
+     "One creature it can see within 30 feet must succeed on a DC 15 Wisdom save or be magically cursed, having disadvantage on attack rolls and saving throws; it repeats the save at the end of each of its turns.",
+     {
+      "saveEffect": "cursed: disadvantage on attacks and saves"
+     }
+    ]
+   ],
+   "legendaryIntro": "It gets 3 legendary actions per round, used one at a time at the end of other creatures' turns, and regains them at the start of its turn."
+  },
+  "Balor": {
+   "summary": "Balors are towering demons of fire and shadow who rule as generals of the Abyss's armies, wielding a lightning-charged longsword and a flaming whip. Hate drives them, and when one dies it explodes in a blast of fire.",
+   "traits": [
+    [
+     "Death Throes",
+     "When it dies it explodes: each creature within 30 feet makes a DC 20 Dexterity save, taking 20d6 fire damage on a failure or half as much on a success. Unattended flammable objects there ignite, and its weapons are destroyed."
+    ],
+    [
+     "Fire Aura",
+     "At the start of each of its turns, each creature within 5 feet takes 3d6 fire damage and unattended flammable objects in the aura ignite. A creature that touches it or hits it with a melee attack from within 5 feet takes 3d6 fire damage."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Magic Weapons",
+     "Its weapon attacks are magical."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks: one with its longsword and one with its whip."
+    ],
+    [
+     "Longsword",
+     null,
+     {
+      "extra": "on a critical hit it rolls the damage dice three times instead of twice"
+     }
+    ],
+    [
+     "Whip",
+     null,
+     {
+      "extra": "the target must succeed on a DC 20 Strength save or be pulled up to 25 feet toward the balor",
+      "saveEffect": "pulled 25 feet toward the balor"
+     }
+    ],
+    [
+     "Teleport",
+     "It magically teleports, with its gear, up to 120 feet to an unoccupied space it can see."
+    ]
+   ]
+  },
+  "Barlgura": {
+   "summary": "Barlguras embody the savage brutality of the Abyss: hulking, tusked, orangutan-like demons that hunt in packs, take grisly trophies and leap great distances onto their prey.",
+   "traits": [
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Wisdom (spell save DC 13), needing no material components. 1/day each: entangle, phantasmal force. 2/day each: disguise self, invisibility (self only)."
+    ],
+    [
+     "Reckless",
+     "At the start of its turn it can gain advantage on all its melee weapon attack rolls that turn, but attacks against it have advantage until the start of its next turn."
+    ],
+    [
+     "Running Leap",
+     "With a running start its long jump is up to 40 feet and its high jump up to 20 feet."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three attacks: one with its bite and two with its fists."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Fist",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 13,
+    "perDay": {
+     "1/day": [
+      "entangle",
+      "phantasmal force"
+     ],
+     "2/day": [
+      "disguise self",
+      "invisibility (self only)"
+     ]
+    }
+   }
+  },
+  "Chasme": {
+   "summary": "Chasmes are fly-like demons that skitter on spindly legs, serving greater demons as interrogators and taskmasters. Their droning puts victims to sleep, and their proboscis drains life away.",
+   "traits": [
+    [
+     "Drone",
+     "Its droning sound doesn't affect demons. Any other creature that starts its turn within 30 feet must succeed on a DC 12 Constitution save or fall unconscious for 10 minutes; creatures that can't hear it succeed automatically. The effect ends if the creature takes damage or someone splashes it with holy water, and a creature that succeeds or whose effect ends is immune for 24 hours."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Spider Climb",
+     "It can climb difficult surfaces, including upside down on ceilings, without an ability check."
+    ]
+   ],
+   "actions": [
+    [
+     "Proboscis",
+     null,
+     {
+      "extra": "the target's hit point maximum drops by the necrotic damage taken, killing it at 0, until it finishes a long rest or receives a spell such as greater restoration"
+     }
+    ]
+   ]
+  },
+  "Dretch": {
+   "summary": "Dretches are the wretched, pot-bellied rabble of the Abyss, weak and cowardly alone but dangerous in mobs, able to release a cloud of nauseating gas.",
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks: one with its bite and one with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claws",
+     null
+    ],
+    [
+     "Fetid Cloud",
+     "A 10-foot radius of disgusting green gas spreads from it around corners, lightly obscuring the area for 1 minute or until a strong wind disperses it. A creature that starts its turn there must succeed on a DC 11 Constitution save or be poisoned until the start of its next turn, during which it can take an action or a bonus action but not both, and no reactions.",
+     {
+      "saveEffect": "poisoned until the start of its next turn"
+     }
+    ]
+   ]
+  },
+  "Glabrezu": {
+   "summary": "Glabrezus are demons of temptation who will serve mortals foolish enough to summon them, luring victims to ruin with promises of power and wealth. In battle they crush foes in their great pincers while casting spells.",
+   "traits": [
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Intelligence (spell save DC 16), needing no material components. At will: darkness, detect magic, dispel magic. 1/day each: confusion, fly, power word stun."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes four attacks: two with its pincers and two with its fists. Alternatively, it makes two pincer attacks and casts one spell."
+    ],
+    [
+     "Pincer",
+     null,
+     {
+      "extra": "a Medium or smaller target is grappled (escape DC 15); each of its two pincers can grapple one target"
+     }
+    ],
+    [
+     "Fist",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 16,
+    "atWill": [
+     "darkness",
+     "detect magic",
+     "dispel magic"
+    ],
+    "perDay": {
+     "1/day": [
+      "confusion",
+      "fly",
+      "power word stun"
+     ]
+    }
+   }
+  },
+  "Goristro": {
+   "summary": "Goristros are minotaur-like demons more than twenty feet tall, used by demon lords as living siege engines and prized hunting beasts. They never forget a path, making them terrifying pursuers in labyrinths.",
+   "traits": [
+    [
+     "Charge",
+     "If it moves at least 15 feet straight toward a target and then hits with a gore attack on the same turn, the target takes an extra 7d10 piercing damage; a creature must also succeed on a DC 21 Strength save or be pushed up to 20 feet and knocked prone."
+    ],
+    [
+     "Labyrinthine Recall",
+     "It perfectly recalls any path it has traveled."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Siege Monster",
+     "It deals double damage to objects and structures."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three attacks: two with its fists and one with its hoof."
+    ],
+    [
+     "Fist",
+     null
+    ],
+    [
+     "Hoof",
+     null,
+     {
+      "extra": "a creature must succeed on a DC 21 Strength save or be knocked prone",
+      "saveEffect": "knocked prone"
+     }
+    ],
+    [
+     "Gore",
+     null
+    ]
+   ]
+  },
+  "Hezrou": {
+   "summary": "Hezrous are hulking, toad-like demons that serve as foot soldiers in the Abyss's armies, surrounded by a stench so foul it sickens those nearby.",
+   "traits": [
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Stench",
+     "Any creature that starts its turn within 10 feet must succeed on a DC 14 Constitution save or be poisoned until the start of its next turn; a creature that succeeds is immune to the stench for 24 hours."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three attacks: one with its bite and two with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ]
+   ]
+  },
+  "Manes": {
+   "summary": "Manes are the lowliest demons, formed from mortal souls damned to the Abyss; they shamble in mindless hordes and serve as fodder for greater demons.",
+   "actions": [
+    [
+     "Claws",
+     null
+    ]
+   ]
+  },
+  "Marilith": {
+   "summary": "A marilith has the lower body of a great serpent and a six-armed upper body, each hand wielding a blade. Keen tacticians, mariliths lead demonic hordes as captains and strike with a flurry of attacks.",
+   "traits": [
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Magic Weapons",
+     "Its weapon attacks are magical."
+    ],
+    [
+     "Reactive",
+     "It can take one reaction on every turn in combat."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes seven attacks: six with its longswords and one with its tail."
+    ],
+    [
+     "Longsword",
+     null
+    ],
+    [
+     "Tail",
+     null,
+     {
+      "extra": "a Medium or smaller target is grappled (escape DC 19); until the grapple ends it is restrained, the marilith hits it automatically with its tail and can't make tail attacks against other targets"
+     }
+    ],
+    [
+     "Teleport",
+     "It magically teleports, with its gear, up to 120 feet to an unoccupied space it can see."
+    ]
+   ],
+   "reactions": [
+    [
+     "Parry",
+     "It adds 5 to its AC against one melee attack that would hit it, if it can see the attacker and is wielding a melee weapon."
+    ]
+   ]
+  },
+  "Nalfeshnee": {
+   "summary": "Nalfeshnees are corpulent ape-and-boar demons with absurdly small wings whose brutish looks hide great cunning. They judge and torment souls in the Abyss and fight by blinding foes with a terrifying nimbus of light.",
+   "traits": [
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It uses Horror Nimbus if it can, then makes three attacks: one with its bite and two with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Horror Nimbus",
+     "It emits scintillating, multicolored light: each creature within 15 feet that can see it must succeed on a DC 15 Wisdom save or be frightened for 1 minute, repeating the save at the end of each turn. A creature that succeeds or whose effect ends is immune to this for 24 hours.",
+     {
+      "saveEffect": "frightened for 1 minute"
+     }
+    ],
+    [
+     "Teleport",
+     "It magically teleports, with its gear, up to 120 feet to an unoccupied space it can see."
+    ]
+   ]
+  },
+  "Quasit": {
+   "summary": "Quasits are tiny, spiteful demons that skulk invisibly as spies and messengers for greater demons, or serve mortal spellcasters while goading them toward chaos and evil.",
+   "traits": [
+    [
+     "Shapechanger",
+     "As an action it can polymorph into a bat (speed 10 ft., fly 40 ft.), a centipede (40 ft., climb 40 ft.) or a toad (40 ft., swim 40 ft.), or back into its true form. Its statistics are the same except for speed; its gear doesn't change, and it reverts if it dies."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Claws (Bite in Beast Form)",
+     null,
+     {
+      "extra": "the target must succeed on a DC 10 Constitution save or take 2d4 poison damage and be poisoned for 1 minute, repeating the save at the end of each of its turns",
+      "saveEffect": "2d4 poison damage and poisoned for 1 minute"
+     }
+    ],
+    [
+     "Scare",
+     "One creature of its choice within 20 feet must succeed on a DC 10 Wisdom save or be frightened for 1 minute, repeating the save at the end of each turn (with disadvantage while the quasit is in line of sight).",
+     {
+      "saveEffect": "frightened for 1 minute"
+     }
+    ],
+    [
+     "Invisibility",
+     "It magically turns invisible, along with its gear, until it attacks or uses Scare or its concentration ends (as if concentrating on a spell)."
+    ]
+   ]
+  },
+  "Shadow Demon": {
+   "summary": "A shadow demon is the essence of a demon whose body was destroyed but kept from reforming in the Abyss, usually by mortal magic. It slips silently through darkness and strikes the mind with its claws.",
+   "traits": [
+    [
+     "Incorporeal Movement",
+     "It can move through creatures and objects as if they were difficult terrain, taking 1d10 force damage if it ends its turn inside an object."
+    ],
+    [
+     "Light Sensitivity",
+     "In bright light it has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+    ],
+    [
+     "Shadow Stealth",
+     "In dim light or darkness it can take the Hide action as a bonus action."
+    ]
+   ],
+   "actions": [
+    [
+     "Claws",
+     null,
+     {
+      "attack": {
+       "damage": [
+        {
+         "dice": "2d6+3",
+         "type": "psychic"
+        }
+       ]
+      },
+      "extra": "4d6+3 psychic instead if it had advantage on the attack roll"
+     }
+    ]
+   ]
+  },
+  "Vrock": {
+   "summary": "Vrocks are dull-witted, vulture-like demons that live for pain and carnage. They swoop on prey, stun it with a horrific screech and shake toxic spores from their wings.",
+   "traits": [
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks: one with its beak and one with its talons."
+    ],
+    [
+     "Beak",
+     null
+    ],
+    [
+     "Talons",
+     null
+    ],
+    [
+     "Spores",
+     "A 15-foot-radius cloud of toxic spores spreads around corners from it. Each creature in the area must succeed on a DC 14 Constitution save or be poisoned, taking 1d10 poison damage at the start of each of its turns; it repeats the save at the end of each turn, and emptying a vial of holy water on it also ends the effect.",
+     {
+      "saveEffect": "poisoned, 1d10 poison damage each turn"
+     }
+    ],
+    [
+     "Stunning Screech",
+     "Each creature within 20 feet that can hear it and isn't a demon must succeed on a DC 14 Constitution save or be stunned until the end of the vrock's next turn.",
+     {
+      "saveEffect": "stunned until end of the vrock's next turn"
+     }
+    ]
+   ]
+  },
+  "Yochlol": {
+   "summary": "Yochlols are the Handmaidens of Lolth, demons formed only in her Demonweb Pits who serve the Spider Queen as spies, taskmasters and temple guardians. They take the form of a drow woman or a giant spider, or dissolve into poisonous mist.",
+   "traits": [
+    [
+     "Shapechanger",
+     "As an action it can polymorph into a form resembling a female drow or a giant spider, or back into its true form, with the same statistics; its gear doesn't change, and it reverts if it dies."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Spider Climb",
+     "It can climb difficult surfaces, including upside down on ceilings, without an ability check."
+    ],
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Charisma (spell save DC 14), needing no material components. At will: detect thoughts, web. 1/day: dominate person."
+    ],
+    [
+     "Web Walker",
+     "It ignores movement restrictions caused by webbing."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two melee attacks."
+    ],
+    [
+     "Slam (Bite in Spider Form)",
+     null,
+     {
+      "attack": {
+       "damage": [
+        {
+         "dice": "1d6+2",
+         "type": "bludgeoning"
+        },
+        {
+         "dice": "6d6",
+         "type": "poison"
+        }
+       ]
+      },
+      "extra": "reach 10 ft. in demon form; the 1d6+2 damage is piercing in spider form"
+     }
+    ],
+    [
+     "Mist Form",
+     "It turns into toxic mist, with its gear, or back into its true form, reverting if it dies. As mist it is incapacitated and can't speak, has a flying speed of 30 feet and can hover, can pass through any space that isn't airtight, has advantage on Strength, Dexterity and Constitution saves, and is immune to nonmagical damage. It can enter and stop in a creature's space; that creature must succeed on a DC 14 Constitution save each time it starts its turn there or be poisoned (and incapacitated) until the start of its next turn.",
+     {
+      "saveEffect": "poisoned and incapacitated"
+     }
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 14,
+    "atWill": [
+     "detect thoughts",
+     "web"
+    ],
+    "perDay": {
+     "1/day": [
+      "dominate person"
+     ]
+    }
+   }
+  },
+  "Barbed Devil": {
+   "summary": "Barbed devils are spiny, cunning fiends that serve as guards, patrols and infernal enforcers, eager to catch trespassers and dangerous to grapple.",
+   "traits": [
+    [
+     "Barbed Hide",
+     "At the start of each of its turns it deals 1d10 piercing damage to any creature grappling it."
+    ],
+    [
+     "Devil's Sight",
+     "Magical darkness doesn't impede its darkvision."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three melee attacks: one with its tail and two with its claws, or it uses Hurl Flame twice."
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Tail",
+     null
+    ],
+    [
+     "Hurl Flame",
+     null,
+     {
+      "extra": "a flammable object that isn't worn or carried catches fire"
+     }
+    ]
+   ]
+  },
+  "Bearded Devil": {
+   "summary": "Bearded devils are the shock troops of the Nine Hells, savage warriors whose snakelike beards poison foes and whose glaives leave festering infernal wounds.",
+   "traits": [
+    [
+     "Devil's Sight",
+     "Magical darkness doesn't impede its darkvision."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Steadfast",
+     "It can't be frightened while it can see an allied creature within 30 feet."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks: one with its beard and one with its glaive."
+    ],
+    [
+     "Beard",
+     null,
+     {
+      "extra": "the target must succeed on a DC 12 Constitution save or be poisoned for 1 minute, unable to regain hit points while poisoned, repeating the save at the end of each of its turns",
+      "saveEffect": "poisoned for 1 minute and can't regain hit points"
+     }
+    ],
+    [
+     "Glaive",
+     null,
+     {
+      "extra": "a creature other than an undead or a construct must succeed on a DC 12 Constitution save or lose 1d10 hit points at the start of each of its turns from an infernal wound; each further hit with this attack adds 1d10 to the wound. A DC 12 Wisdom (Medicine) check as an action, or any magical healing, closes the wound",
+      "saveEffect": "infernal wound: loses 1d10 hit points at the start of each turn"
+     }
+    ]
+   ]
+  },
+  "Bone Devil": {
+   "summary": "Bone devils are skeletal, scorpion-tailed taskmasters of the Nine Hells, driven by malice and envy, who torment lesser devils and enforce infernal law with poisonous stings.",
+   "traits": [
+    [
+     "Devil's Sight",
+     "Magical darkness doesn't impede its darkvision."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three attacks: two with its claws and one with its sting."
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Sting",
+     null,
+     {
+      "extra": "the target must succeed on a DC 14 Constitution save or be poisoned for 1 minute, repeating the save at the end of each of its turns",
+      "saveEffect": "poisoned for 1 minute"
+     }
+    ]
+   ]
+  },
+  "Chain Devil": {
+   "summary": "Chain devils, or kytons, are wardens and torturers of the Nine Hells, wrapped in hooked chains that they can animate, and they enjoy inflicting pain in the hells' dungeons.",
+   "traits": [
+    [
+     "Devil's Sight",
+     "Magical darkness doesn't impede its darkvision."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks with its chains.",
+     {
+      "absent": true
+     }
+    ],
+    [
+     "Chain",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 14) if the devil isn't already grappling a creature; while grappled it is restrained and takes 2d6 piercing damage at the start of each of its turns"
+     }
+    ],
+    [
+     "Animate Chains",
+     "Up to four chains it can see within 60 feet that aren't worn or carried sprout razor barbs and animate under its control. Each is an object with AC 20, 20 hit points, resistance to piercing damage and immunity to psychic and thunder damage. When the devil uses Multiattack, each animated chain can make one extra chain attack; a chain can grapple one creature itself but can't attack while grappling. A chain goes inert at 0 hit points or when the devil is incapacitated or dies."
+    ]
+   ],
+   "reactions": [
+    [
+     "Unnerving Mask",
+     "When a creature it can see starts its turn within 30 feet, the devil can take on the illusory look of one of that creature's departed loved ones or bitter enemies; if the creature can see the devil, it must succeed on a DC 14 Wisdom save or be frightened until the end of its turn.",
+     {
+      "saveEffect": "frightened until the end of its turn"
+     }
+    ]
+   ]
+  },
+  "Erinyes": {
+   "summary": "Erinyes are beautiful, grim winged devils who serve as the Nine Hells' elite warriors and hunters, tracking down those who break infernal contracts with poisoned blades and arrows.",
+   "traits": [
+    [
+     "Hellish Weapons",
+     "Its weapon attacks are magical and deal an extra 3d8 poison damage on a hit (already included below)."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three attacks."
+    ],
+    [
+     "Longsword",
+     null,
+     {
+      "attack": {
+       "damage": [
+        {
+         "dice": "1d8+4",
+         "type": "slashing"
+        },
+        {
+         "dice": "3d8",
+         "type": "poison"
+        }
+       ]
+      },
+      "extra": "1d10+4 slashing instead if used with two hands"
+     }
+    ],
+    [
+     "Longbow",
+     null,
+     {
+      "extra": "the target must succeed on a DC 14 Constitution save or be poisoned until lesser restoration or similar magic removes it",
+      "saveEffect": "poisoned until removed by lesser restoration or similar magic"
+     }
+    ]
+   ],
+   "reactions": [
+    [
+     "Parry",
+     "It adds 4 to its AC against one melee attack that would hit it, if it can see the attacker and is wielding a melee weapon."
+    ]
+   ]
+  },
+  "Horned Devil": {
+   "summary": "Horned devils, or malebranche, are hulking, bat-winged fiends that form the Nine Hells' flying assault troops; they resent taking orders and wield forks and tails that open infernal wounds.",
+   "traits": [
+    [
+     "Devil's Sight",
+     "Magical darkness doesn't impede its darkvision."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three melee attacks: two with its fork and one with its tail. It can use Hurl Flame in place of any melee attack."
+    ],
+    [
+     "Fork",
+     null
+    ],
+    [
+     "Tail",
+     null,
+     {
+      "extra": "a creature other than an undead or a construct must succeed on a DC 17 Constitution save or lose 3d6 hit points at the start of each of its turns from an infernal wound; each further hit with this attack adds 3d6 to the wound. A DC 12 Wisdom (Medicine) check as an action, or any magical healing, closes the wound",
+      "saveEffect": "infernal wound: loses 3d6 hit points at the start of each turn"
+     }
+    ],
+    [
+     "Hurl Flame",
+     null,
+     {
+      "extra": "a flammable object that isn't worn or carried catches fire"
+     }
+    ]
+   ]
+  },
+  "Ice Devil": {
+   "summary": "Ice devils, or gelugons, are insectoid devils of cold cruelty who command the infernal legions on Hell's frozen layers, plotting their own advancement while freezing foes with walls of ice.",
+   "traits": [
+    [
+     "Devil's Sight",
+     "Magical darkness doesn't impede its darkvision."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three attacks: one with its bite, one with its claws and one with its tail."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claws",
+     null
+    ],
+    [
+     "Tail",
+     null
+    ],
+    [
+     "Wall of Ice",
+     "It forms an opaque wall of ice on a solid surface it can see within 60 feet: up to 30 feet long, 10 feet high and 1 foot thick, or a hemispherical dome up to 20 feet across. Creatures in its space are pushed out by the shortest route (choosing the side unless incapacitated) and make a DC 17 Dexterity save, taking 10d6 cold damage on a failure or half as much on a success. The wall lasts 1 minute or until the devil is incapacitated or dies; each 10-foot section has AC 5, 30 hit points, vulnerability to fire and immunity to acid, cold, necrotic, poison and psychic damage. A destroyed section leaves frigid air: a creature that finishes moving through it on a turn makes a DC 17 Constitution save, taking 5d6 cold damage on a failure or half as much on a success. The frigid air vanishes with the rest of the wall.",
+     {
+      "saveEffect": "half damage"
+     }
+    ]
+   ]
+  },
+  "Imp": {
+   "summary": "Imps are tiny, cunning devils that run errands for greater devils and serve mortals as familiars, whispering temptations while spying for their infernal masters.",
+   "traits": [
+    [
+     "Shapechanger",
+     "As an action it can polymorph into a rat (speed 20 ft.), a raven (20 ft., fly 60 ft.) or a spider (20 ft., climb 20 ft.), or back into its true form. Its statistics are the same except for speed; its gear doesn't change, and it reverts if it dies."
+    ],
+    [
+     "Devil's Sight",
+     "Magical darkness doesn't impede its darkvision."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Sting (Bite in Beast Form)",
+     null,
+     {
+      "extra": "the target makes a DC 11 Constitution save, taking 3d6 poison damage on a failure or half as much on a success",
+      "saveEffect": "half damage"
+     }
+    ],
+    [
+     "Invisibility",
+     "It magically turns invisible, along with its gear, until it attacks or its concentration ends (as if concentrating on a spell)."
+    ]
+   ]
+  },
+  "Lemure": {
+   "summary": "Lemures are the lowest devils, shapeless masses of molten flesh formed from damned souls; they shamble mindlessly in hordes and serve as fodder in the Blood War.",
+   "traits": [
+    [
+     "Devil's Sight",
+     "Magical darkness doesn't impede its darkvision."
+    ],
+    [
+     "Hellish Rejuvenation",
+     "If it dies in the Nine Hells it returns to life with all its hit points in 1d10 days, unless it was killed by a good-aligned creature under a bless spell or its remains are sprinkled with holy water."
+    ]
+   ],
+   "actions": [
+    [
+     "Fist",
+     null
+    ]
+   ]
+  },
+  "Pit Fiend": {
+   "summary": "Pit fiends are the generals and great lords of the Nine Hells, towering winged devils of immense power and arrogance who answer only to archdevils and plot endlessly for advancement.",
+   "traits": [
+    [
+     "Fear Aura",
+     "Any hostile creature that starts its turn within 20 feet must make a DC 21 Wisdom save, unless the pit fiend is incapacitated, or be frightened until the start of its next turn. A creature that succeeds is immune to the aura for 24 hours."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Magic Weapons",
+     "Its weapon attacks are magical."
+    ],
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Charisma (spell save DC 21), needing no material components. At will: detect magic, fireball. 3/day each: hold monster, wall of fire."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes four attacks: one each with its bite, claw, mace and tail."
+    ],
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target must succeed on a DC 21 Constitution save or be poisoned; while poisoned it can't regain hit points and takes 6d6 poison damage at the start of each of its turns, repeating the save at the end of each of its turns",
+      "saveEffect": "poisoned, 6d6 poison damage each turn, can't regain hit points"
+     }
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Mace",
+     null
+    ],
+    [
+     "Tail",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 21,
+    "atWill": [
+     "detect magic",
+     "fireball"
+    ],
+    "perDay": {
+     "3/day": [
+      "hold monster",
+      "wall of fire"
+     ]
+    }
+   }
+  },
+  "Spined Devil": {
+   "summary": "Spined devils are small winged devils that serve as messengers and spies for greater fiends, flinging flaming tail spines at their foes.",
+   "traits": [
+    [
+     "Devil's Sight",
+     "Magical darkness doesn't impede its darkvision."
+    ],
+    [
+     "Flyby",
+     "It doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+    ],
+    [
+     "Limited Spines",
+     "It has twelve tail spines; used spines regrow by the end of a long rest."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks: one with its bite and one with its fork, or two with its tail spines."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Fork",
+     null
+    ],
+    [
+     "Tail Spine",
+     null
+    ]
+   ]
+  },
+  "Allosaurus": {
+   "summary": "The allosaurus is a large predatory dinosaur that runs down prey and pounces with its claws, finishing it with a powerful bite.",
+   "traits": [
+    [
+     "Pounce",
+     "If it moves at least 30 feet straight toward a creature and then hits it with a claw attack on the same turn, the target must succeed on a DC 13 Strength save or be knocked prone; it can then make one bite attack against a prone target as a bonus action."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ]
+   ]
+  },
+  "Ankylosaurus": {
+   "summary": "The ankylosaurus is a heavily armoured herbivorous dinosaur that defends itself with a clubbed tail able to knock attackers flat.",
+   "actions": [
+    [
+     "Tail",
+     null,
+     {
+      "extra": "a creature must succeed on a DC 14 Strength save or be knocked prone",
+      "saveEffect": "knocked prone"
+     }
+    ]
+   ]
+  },
+  "Plesiosaurus": {
+   "summary": "The plesiosaurus is a long-necked marine reptile that hunts in lakes and seas, attacking anything that swims or wades near it.",
+   "traits": [
+    [
+     "Hold Breath",
+     "It can hold its breath for 1 hour."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Triceratops": {
+   "summary": "The triceratops is a massive three-horned herbivore that defends its territory with fearsome charges, trampling foes it knocks down.",
+   "traits": [
+    [
+     "Trampling Charge",
+     "If it moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, the target must succeed on a DC 13 Strength save or be knocked prone; it can then make one stomp attack against a prone target as a bonus action."
+    ]
+   ],
+   "actions": [
+    [
+     "Gore",
+     null
+    ],
+    [
+     "Stomp",
+     null
+    ]
+   ]
+  },
+  "Pteranodon": {
+   "summary": "Pteranodons are flying reptiles that soar over coasts and seize fish and small creatures in their long beaks.",
+   "traits": [
+    [
+     "Flyby",
+     "It doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Tyrannosaurus Rex": {
+   "summary": "The tyrannosaurus rex is an enormous predatory dinosaur that attacks almost anything it sees, seizing prey in its massive jaws.",
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks: one with its bite and one with its tail, not both against the same target."
+    ],
+    [
+     "Bite",
+     null,
+     {
+      "extra": "a Medium or smaller target is grappled (escape DC 17); until the grapple ends it is restrained and the tyrannosaurus can't bite another target"
+     }
+    ],
+    [
+     "Tail",
+     null
+    ]
+   ]
+  },
+  "Displacer Beast": {
+   "summary": "Displacer beasts are six-legged panther-like predators with barbed tentacles whose magical illusion makes them appear a short distance from where they really are.",
+   "traits": [
+    [
+     "Avoidance",
+     "When an effect lets it save for half damage, it takes no damage on a success and half damage on a failure."
+    ],
+    [
+     "Displacement",
+     "An illusion makes it appear near its real location, so attack rolls against it have disadvantage. Being hit by an attack disrupts this until the end of its next turn, and it is also disrupted while the beast is incapacitated or has a speed of 0.",
+     {
+      "nums": [
+       "0"
+      ]
+     }
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two attacks with its tentacles."
+    ],
+    [
+     "Tentacle",
+     null
+    ]
+   ]
+  },
+  "Doppelganger": {
+   "summary": "Doppelgangers are shapeshifters that can take on the appearance of any humanoid they have seen and read surface thoughts, using these gifts to infiltrate communities and replace their victims.",
+   "traits": [
+    [
+     "Shapechanger",
+     "As an action it can polymorph into a Small or Medium humanoid it has seen, or back into its true form. Its statistics other than size stay the same, its gear doesn't change, and it reverts if it dies."
+    ],
+    [
+     "Ambusher",
+     "It has advantage on attack rolls against any creature it has surprised."
+    ],
+    [
+     "Surprise Attack",
+     "If it surprises a creature and hits it with an attack during the first round of combat, the target takes an extra 3d6 damage from that attack."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes two melee attacks."
+    ],
+    [
+     "Slam",
+     null
+    ],
+    [
+     "Read Thoughts",
+     "It magically reads the surface thoughts of one creature within 60 feet, through barriers except 3 feet of wood or dirt, 2 feet of stone, 2 inches of metal or a thin sheet of lead. It keeps reading while the target stays in range and its concentration holds (as if concentrating on a spell), and meanwhile it has advantage on Wisdom (Insight) and Charisma (Deception, Intimidation and Persuasion) checks against the target."
+    ]
+   ]
+  },
+  "Adult Blue Dracolich": {
+   "summary": "A dracolich is an undead dragon whose spirit lives on in a phylactery-like gem, created through a dark ritual by evil dragons seeking to cheat death. This example is the book's adult blue dragon raised as a dracolich.",
+   "traits": [
+    [
+     "Legendary Resistance",
+     "Three times per day, when it fails a saving throw, it can choose to succeed instead."
+    ],
+    [
+     "Magic Resistance",
+     "It has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It can use its Frightful Presence, then makes three attacks: one with its bite and two with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Tail",
+     null
+    ],
+    [
+     "Frightful Presence",
+     "Each creature of its choice within 120 feet that is aware of it must succeed on a DC 18 Wisdom save or be frightened for 1 minute, repeating the save at the end of each of its turns. A creature that succeeds, or whose effect ends, is immune to this dracolich's Frightful Presence for 24 hours.",
+     {
+      "saveEffect": "frightened for 1 minute; repeat the save at the end of each turn"
+     }
+    ],
+    [
+     "Lightning Breath",
+     "It exhales lightning in a 90-foot line that is 5 feet wide. Each creature there makes a DC 20 Dexterity save, taking 12d10 lightning damage on a failure or half as much on a success."
+    ]
+   ],
+   "legendary": [
+    [
+     "Detect",
+     "It makes a Wisdom (Perception) check."
+    ],
+    [
+     "Tail Attack",
+     "It makes one tail attack."
+    ],
+    [
+     "Wing Attack",
+     "It beats its tattered wings: each creature within 10 feet must succeed on a DC 21 Dexterity save or take 2d6+7 bludgeoning damage and be knocked prone. It can then fly up to half its flying speed.",
+     {
+      "saveEffect": "2d6+7 bludgeoning damage and knocked prone"
+     }
+    ]
+   ],
+   "legendaryIntro": "The dracolich gets 3 legendary actions per round, used one at a time at the end of other creatures' turns, and regains them at the start of its own turn."
+  },
+  "Young Red Shadow Dragon": {
+   "summary": "Shadow dragons are true dragons born in the Shadowfell or changed by long years there, turned into creatures of darkness that breathe shadowy fire. This example is the book's young red dragon transformed by the Shadowfell.",
+   "traits": [
+    [
+     "Living Shadow",
+     "In dim light or darkness it has resistance to damage other than force, psychic and radiant."
+    ],
+    [
+     "Shadow Stealth",
+     "In dim light or darkness it can take the Hide action as a bonus action."
+    ],
+    [
+     "Sunlight Sensitivity",
+     "In sunlight it has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "It makes three attacks: one with its bite and two with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Shadow Breath",
+     "It exhales shadowy fire in a 30-foot cone. Each creature there makes a DC 18 Dexterity save, taking 16d6 necrotic damage on a failure or half as much on a success. A humanoid reduced to 0 hit points by this dies, and an undead shadow rises from its corpse under the dragon's control, acting right after the dragon in initiative."
+    ]
+   ]
+  },
+  "Ancient Black Dragon": {
+   "summary": "Black dragons are the most vile-tempered of the chromatic dragons, lurking in fetid swamps and crumbling ruins where they gloat over the wreckage of fallen kingdoms and the treasures they took. An ancient black dragon is a colossal, cunning tyrant whose very presence corrupts the land around its lair.",
+   "traits": [
+    [
+     "Amphibious",
+     "It can breathe air and water."
+    ],
+    [
+     "Legendary Resistance",
+     "Three times per day, when the dragon fails a saving throw, it can choose to succeed instead."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The dragon can use its Frightful Presence, then makes three attacks: one with its bite and two with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Tail",
+     null
+    ],
+    [
+     "Frightful Presence",
+     "Each creature of the dragon's choice within 120 feet that is aware of it must succeed on a DC 19 Wisdom save or be frightened for 1 minute, repeating the save at the end of each of its turns to end the effect. A creature that succeeds, or whose effect ends, is immune to this dragon's Frightful Presence for 24 hours.",
+     {
+      "saveEffect": "frightened for 1 minute; repeat the save at the end of each turn"
+     }
+    ],
+    [
+     "Acid Breath",
+     "The dragon exhales acid in a 90-foot line that is 10 feet wide. Each creature there makes a DC 22 Dexterity save, taking 15d8 acid damage on a failure or half as much on a success."
+    ]
+   ],
+   "legendary": [
+    [
+     "Detect",
+     "The dragon makes a Wisdom (Perception) check."
+    ],
+    [
+     "Tail Attack",
+     "The dragon makes one tail attack."
+    ],
+    [
+     "Wing Attack",
+     "The dragon beats its wings: each creature within 15 feet must succeed on a DC 23 Dexterity save or take 2d6+8 bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed.",
+     {
+      "saveEffect": "2d6+8 bludgeoning damage and knocked prone"
+     }
+    ]
+   ],
+   "legendaryIntro": "The dragon gets 3 legendary actions per round, used one at a time at the end of other creatures' turns, and regains them at the start of its own turn."
+  },
+  "Adult Black Dragon": {
+   "summary": "Black dragons are the most vile-tempered of the chromatic dragons, lurking in fetid swamps and crumbling ruins where they gloat over the wreckage of fallen kingdoms and the treasures they took. An adult has claimed a permanent lair, and its magic begins to change the region around it.",
+   "traits": [
+    [
+     "Amphibious",
+     "It can breathe air and water."
+    ],
+    [
+     "Legendary Resistance",
+     "Three times per day, when the dragon fails a saving throw, it can choose to succeed instead."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The dragon can use its Frightful Presence, then makes three attacks: one with its bite and two with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Tail",
+     null
+    ],
+    [
+     "Frightful Presence",
+     "Each creature of the dragon's choice within 120 feet that is aware of it must succeed on a DC 16 Wisdom save or be frightened for 1 minute, repeating the save at the end of each of its turns to end the effect. A creature that succeeds, or whose effect ends, is immune to this dragon's Frightful Presence for 24 hours.",
+     {
+      "saveEffect": "frightened for 1 minute; repeat the save at the end of each turn"
+     }
+    ],
+    [
+     "Acid Breath",
+     "The dragon exhales acid in a 60-foot line that is 5 feet wide. Each creature there makes a DC 18 Dexterity save, taking 12d8 acid damage on a failure or half as much on a success."
+    ]
+   ],
+   "legendary": [
+    [
+     "Detect",
+     "The dragon makes a Wisdom (Perception) check."
+    ],
+    [
+     "Tail Attack",
+     "The dragon makes one tail attack."
+    ],
+    [
+     "Wing Attack",
+     "The dragon beats its wings: each creature within 10 feet must succeed on a DC 19 Dexterity save or take 2d6+6 bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed.",
+     {
+      "saveEffect": "2d6+6 bludgeoning damage and knocked prone"
+     }
+    ]
+   ],
+   "legendaryIntro": "The dragon gets 3 legendary actions per round, used one at a time at the end of other creatures' turns, and regains them at the start of its own turn."
+  },
+  "Young Black Dragon": {
+   "summary": "Black dragons are the most vile-tempered of the chromatic dragons, lurking in fetid swamps and crumbling ruins where they gloat over the wreckage of fallen kingdoms and the treasures they took. A young black dragon is already a vicious hunter that ambushes prey from the water.",
+   "traits": [
+    [
+     "Amphibious",
+     "It can breathe air and water."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The dragon makes three attacks: one with its bite and two with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Acid Breath",
+     "The dragon exhales acid in a 30-foot line that is 5 feet wide. Each creature there makes a DC 14 Dexterity save, taking 11d8 acid damage on a failure or half as much on a success."
+    ]
+   ]
+  },
+  "Black Dragon Wyrmling": {
+   "summary": "Black dragons are the most vile-tempered of the chromatic dragons, lurking in fetid swamps and crumbling ruins where they gloat over the wreckage of fallen kingdoms and the treasures they took. A wyrmling is a newly hatched dragon, small but already spiteful.",
+   "traits": [
+    [
+     "Amphibious",
+     "It can breathe air and water."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Acid Breath",
+     "The dragon exhales acid in a 15-foot line that is 5 feet wide. Each creature there makes a DC 11 Dexterity save, taking 5d8 acid damage on a failure or half as much on a success."
+    ]
+   ]
+  }
+ },
+ "lairs": {
+  "black": {
+   "actions": [
+    [
+     "Grasping tide",
+     "Pools of water the dragon can see within 120 feet surge outward: each creature on the ground within 20 feet of such a pool must succeed on a DC 15 Strength save or be pulled up to 20 feet into the water and knocked prone."
+    ],
+    [
+     "Insect swarm",
+     "A cloud of swarming insects fills a 20-foot-radius sphere centred on a point within 120 feet, spreading around corners and lightly obscuring the area until the dragon dismisses it as an action, uses this lair action again or dies. A creature in the cloud when it appears makes a DC 15 Constitution save, taking 3d6 piercing damage on a failure or half as much on a success; a creature that ends its turn in the cloud takes 3d6 piercing damage."
+    ],
+    [
+     "Magical darkness",
+     "Magical darkness fills a 15-foot-radius sphere around a point within 60 feet, spreading around corners, until the dragon dismisses it as an action, uses this lair action again or dies. Darkvision can't see through it and nonmagical light can't illuminate it; any light from a spell of 2nd level or lower that overlaps it is dispelled."
+    ]
+   ],
+   "regionalEffects": [
+    [
+     "Choked land",
+     "The land within 6 miles of the lair takes twice as long as normal to cross, thick with twisted plants and reeking mud."
+    ],
+    [
+     "Fouled water",
+     "Water sources within 1 mile of the lair are supernaturally fouled; the dragon's enemies who drink from them vomit it up within minutes."
+    ],
+    [
+     "Fog",
+     "Fog lightly obscures the land within 6 miles of the lair."
+    ],
+    [
+     "When the dragon dies",
+     "The vegetation stays as it has grown, but the other effects fade over 1d10 days."
+    ]
+   ]
+  },
+  "Aboleth": {
+   "actions": [
+    [
+     "Lair actions",
+     "On initiative count 20 (losing initiative ties) the aboleth can take one lair action."
+    ],
+    [
+     "Phantasmal force",
+     "It casts phantasmal force, with no components, on any number of creatures it can see within 60 feet. While it concentrates on this it can't take other lair actions. A target that succeeds on the save, or whose effect ends, is immune to this lair action for 24 hours, though it may choose to be affected."
+    ],
+    [
+     "Grasping tide",
+     "Pools of water within 90 feet surge outward: each creature on the ground within 20 feet of such a pool must succeed on a DC 14 Strength save or be pulled up to 20 feet into the water and knocked prone. It can't use this again until it has used a different lair action."
+    ],
+    [
+     "Water of rage",
+     "It targets any number of creatures it can see in the lair's water within 90 feet; each must succeed on a DC 14 Wisdom save or take 2d6 psychic damage. It can't use this again until it has used a different lair action."
+    ]
+   ],
+   "regionalEffects": [
+    [
+     "Slime",
+     "Underground surfaces within 1 mile of the lair are slimy and wet, and count as difficult terrain."
+    ],
+    [
+     "Fouled water",
+     "Water sources within 1 mile of the lair are supernaturally fouled; the aboleth's enemies who drink from them vomit it up within minutes."
+    ],
+    [
+     "Illusory image",
+     "As an action, the aboleth can create an intangible illusory copy of itself within 1 mile of the lair, at a place it has seen or one that a creature it has charmed can currently see. The image lasts while the aboleth concentrates (as on a spell), looks, sounds and moves like it, and the aboleth can sense, speak and use telepathy through it. It vanishes if it takes damage."
+    ],
+    [
+     "When the aboleth dies",
+     "The first two effects fade over 3d10 days."
+    ]
+   ]
+  },
+  "Beholder": {
+   "actions": [
+    [
+     "Lair actions",
+     "Encountered in its lair, a beholder has challenge 14 (11,500 XP). On initiative count 20 (losing initiative ties) it can take one lair action. It can't repeat an effect until it has used them all, nor use the same one two rounds in a row."
+    ],
+    [
+     "Slime",
+     "A 50-foot square of ground within 120 feet becomes slimy difficult terrain until initiative count 20 on the next round."
+    ],
+    [
+     "Grasping walls",
+     "Walls within 120 feet sprout grasping appendages until initiative count 20 on the round after next. Each creature of its choice that starts its turn within 10 feet of such a wall must succeed on a DC 15 Dexterity save or be grappled; escaping takes a DC 15 Strength (Athletics) or Dexterity (Acrobatics) check."
+    ],
+    [
+     "Wall eye",
+     "An eye opens on a solid surface within 60 feet and fires one random eye ray of the beholder at a target it can see, then closes and disappears."
+    ]
+   ],
+   "regionalEffects": [
+    [
+     "Watched",
+     "Creatures within 1 mile of the lair sometimes feel watched when they aren't."
+    ],
+    [
+     "Reality warps",
+     "While the beholder sleeps, minor warps in reality appear within 1 mile of the lair and vanish 24 hours later, such as changed marks on cave walls, an eerie trinket or harmless slime on a statue; they affect only natural surfaces and nonmagical objects nobody is carrying."
+    ],
+    [
+     "When the beholder dies",
+     "These effects fade over 1d10 days."
+    ]
+   ]
+  },
+  "Death Tyrant": {
+   "actions": [
+    [
+     "Lair actions",
+     "Encountered in its lair, a death tyrant has challenge 15 (13,000 XP). On initiative count 20 (losing initiative ties) it can take one lair action. It can't repeat an effect until all three have been used, nor use the same one on consecutive rounds."
+    ],
+    [
+     "Spectral eyes",
+     "A 50-foot cube within 120 feet fills with spectral eyes and tentacles; for creatures other than the tyrant it is lightly obscured difficult terrain until initiative count 20 on the next round."
+    ],
+    [
+     "Grasping walls",
+     "Walls sprout spectral appendages until initiative count 20 on the round after next. Any hostile creature, even one on the Ethereal Plane, that starts its turn within 10 feet of a wall must succeed on a DC 17 Dexterity save or be grappled; escaping takes a DC 17 Strength (Athletics) or Dexterity (Acrobatics) check."
+    ],
+    [
+     "Spectral eye",
+     "A spectral eye opens at a point within 50 feet and fires one random eye ray of the tyrant, counting as an ethereal source, at a target of its choice, then closes and disappears."
+    ]
+   ],
+   "regionalEffects": [
+    [
+     "Watched",
+     "Creatures within 1 mile of the lair sometimes feel watched when they aren't."
+    ],
+    [
+     "Restless sleep",
+     "When a creature hostile to the tyrant and aware of it finishes a long rest within 1 mile of the lair, roll a d20; on a 10 or lower that creature is hit by one random eye ray of the tyrant."
+    ],
+    [
+     "When the tyrant dies",
+     "These effects fade over 1d10 days."
+    ]
+   ]
+  },
+  "Demilich": {
+   "actions": [
+    [
+     "Lair actions",
+     "In its lair a demilich has challenge 20 (24,500 XP). On initiative count 20 (losing initiative ties) it rolls a d20, and on 11 or higher takes one lair action; it can't use the same effect two rounds in a row."
+    ],
+    [
+     "Tremor",
+     "The tomb shakes: each creature on the floor must succeed on a DC 19 Dexterity save or be knocked prone."
+    ],
+    [
+     "Antimagic",
+     "An antimagic field fills the space of one creature it can see within 60 feet and moves with it until initiative count 20 on the next round."
+    ],
+    [
+     "No healing",
+     "Any number of creatures it can see within 30 feet can't regain hit points until initiative count 20 on the next round."
+    ]
+   ],
+   "regionalEffects": [
+    [
+     "Tomb trait: deathly threshold",
+     "The first time a non-evil creature enters the tomb's area, it takes 3d10 necrotic damage."
+    ],
+    [
+     "Tomb trait: steadfast guardians",
+     "Monsters in the tomb have advantage on saves against being charmed or frightened and against features that turn undead."
+    ],
+    [
+     "Tomb trait: warded",
+     "Creatures the demilich hasn't authorized can't teleport or use planar travel to enter or leave the tomb's area, though such magic works within it."
+    ],
+    [
+     "When the demilich is destroyed",
+     "These effects fade over 10 days."
+    ]
+   ]
+  }
+ },
+ "anchors": {
+  "Aarakocra|Javelin": "javelin",
+  "Banshee|Incorporeal Movement": "Incorporeal Movem.ent",
+  "Bugbear|Javelin": "javelin",
+  "Bugbear Chief|Javelin": "javelin",
+  "Bugbear Chief|Heart of Hruggek": "Heart ofHruggek",
+  "Bearded Devil|Multiattack": "Mt.iltiattack",
+  "Spined Devil|Devil's Sight": "Devi/'s Sight",
+  "Ice Devil|Wall of Ice": "Wall of ice"
+ },
+ "variants": {
+  "Acererak": {
+   "of": "Demilich",
+   "aliases": [],
+   "rawSpan": [
+    "Acererak or another demilich like him",
+    "same state as when it was trapped."
+   ],
+   "set": {
+    "cr": "21",
+    "xp": 33000,
+    "summary": "Acererak, the infamous master of the Tomb of Horrors, is a demilich who set soul-trapping gems into his skull before abandoning his body, and roams the planes while his gems feed souls to his phylactery. The book uses the demilich's statistics for him, or any demilich who follows his path, with a higher challenge and the power to trap souls."
+   },
+   "addActions": [
+    [
+     "Trap Soul",
+     "One creature it can see within 30 feet makes a DC 19 Charisma save. On a failure its soul is trapped in one of the demilich's gems and its body and carried gear cease to exist; on a success it takes 7d6 necrotic damage, and its soul is trapped anyway if this drops it to 0 hit points. A soul held in a gem for 24 hours is devoured. When the demilich drops to 0 hit points it crumbles to powder, leaving its gems; crushing a gem frees the soul inside, whose body re-forms in the nearest unoccupied space in the state it was trapped in.",
+     {
+      "save": {
+       "ability": "cha",
+       "dc": 19,
+       "effect": "soul trapped in one of the demilich's gems"
+      }
+     }
+    ]
+   ],
+   "lairIntro": "In its lair Acererak, or a demilich like him, has challenge 23 (50,000 XP). On initiative count 20 (losing initiative ties) it rolls a d20, and on 11 or higher takes one lair action; it can't use the same effect two rounds in a row."
+  }
+ },
+ "fixes": {}
+}

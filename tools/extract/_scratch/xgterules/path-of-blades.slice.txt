@@ -1,0 +1,102 @@
+# Path of Blades slice lines 100-201
+[p119 s8.5] PATH OF BLADES
+[p119 s8.5] Complex trap (level 1-4, dangerous threat)
+[p119 s9.6] Hidden within a buried pyramid that marks the location
+[p119 s9.6] of the Lost City of Cynidicea is the tomb of King Alexan-
+[p119 s9.6] der and Queen Zenobia. The entrance to their tomb is a
+[p119 s9.6] long hallway riddled with traps, accessible only by cun-
+[p119 s9.6] ningly hidden secret doors. The hallway is 20 feet wide
+[p119 s9.6] and 160 feet long. It is mostly clear. After 80 feet, the
+[p119 s9.6] floor is broken and cracked, becoming difficult terrain
+[p119 s9.6] until the 130-foot mark.
+[p119 s9.9] Trigger. This trap activates as soon as a non-undead
+[p119 s9.9] creature enters the hallway, and it remains active while
+[p119 s9.9] any non-undead creature is within the hall.
+[p119 s9.9] Initiative. The trap acts on initiative count 20 and ini-
+[p119 s9.9] tiative count 10.
+[p119 s10.1] Active Elements. The Path of Blades includes a set of
+[p119 s10.1] whirling blades along the first 80 feet of the trap, crush-
+[p119 s10.1] ing pillars that slam down from the ceiling to the floor
+[p119 s10.1] before rising back up to the ceiling in the next 50 feet,
+[p119 s10.1] and a rune of fear in its final 30 feet.
+[p119 s9.8] Whirling Blades (Initiative 20). The blades attack
+[p119 s9.7] each creature in the first 80 feet of the hallway, with
+[p120 s9.4] a +5 bonus to the attack roU and dealing 11 (2dl0)
+[p120 s9.4] slashing damage on a hit.
+[p120 s9.4] Crushing Pillars (Initiative 10). Each creature in the
+[p120 s9.4] SO-foot-long area beyond the first 80 feet of the hall-
+[p120 s9.4] way mus t make a DC 15 Dexterity saving throw. On
+[p120 s9.4] a failed save, a creature takes 11 (2d10) bludgeoning
+[p120 s9.4] damage and is knocked prone. On a successful save,
+[p120 s9.4] the creature takes half as much damage and is n't
+[p120 s9.4] knocked prone.
+[p120 s9.4] Rune of Fear (Initiative 10). Each creature in the
+[p120 s9.4] 30-foot-long a rea beyond the Crushing Pillars mus t
+[p120 s9.4] make a DC 15 Wisdom saving throw. On a fa iled
+[p120 s9.4] saving throw, the creature becomes frightened by
+[p120 s9.4] the rune, and it must immediately use its reaction
+[p120 s9.4] to move its s peed in the direction of the pillars. The
+[p120 s9.4] frightened creature can't move closer to the far end
+[p120 s9.4] of the hallway until it uses its action to make a DC
+[p120 s9.5] 15 Wis dom saving throw, which ends the frightened
+[p120 s9.5] condition on itself on a s uccess.
+[p120 s9.9] Dynamic Elements. The blades and the rune become
+[p120 s9.9] more da ngerous the longer the trap remains active.
+[p120 s9.8] Blades Accelerate. The blades move with increasing
+[p120 s9.4] s peed, slowing only when they hit a target. Each
+[p120 s9.4] time the blades miss with an attack, their next at-
+[p120 s9.4] tack becomes harder to avoid. After each miss, the
+[p120 s9.4] blades' attack bonus increases by 2, and their dam-
+[p120 s9.4] age increases by 3 (1d6). These benefits apply until
+[p120 s9.4] the blades hit a target, after which the values return
+[p120 s9.4] to normal.
+[p120 s9.4] Rune's Defense. Tampering with the Rune of Fear in-
+[p120 s9.4] creases the trap's power. Each successful check on
+[p120 s9.4] an attempt to disable the rune increases the damage
+[p120 s9.4] of the blades a nd the crushing pillars by 5 (ldlO)
+[p120 s9.4] and increases the rune's saving throw DC by 1.
+[p120 s9.8] Constant Elements. The Whirling Blades and the
+[p120 s9.8] Rune of Fear affect each creature that ends its turn in
+[p120 s9.8] an area affected by these elements.
+[p120 s9.6] Whirling Blades. Any creature that ends its turn in
+[p120 s9.5] the blades' area is targeted by an attack: +5 attack
+[p120 s9.5] bonus; 5 (ldlO) slashing damage on a hit.
+[p120 s9.5] Rune of Fear. Any creature that ends its turn within
+[p120 s9.8] 30 feet of the far end of the corridor must ma ke a
+[p120 s9.8] saving throw agains t the Rune of Fear effect.
+[p120 s9.9] Countermeasures. Each of the trap's active elements
+[p120 s9.9] can be thwarted by particular countermeasures.
+[p120 s9.6] Whirling Blades. Characters can smash the blades,
+[p120 s9.4] damage their components, or discern how to
+[p120 s9.4] avoid them. The blades are disabled if their attack
+[p120 s9.4] bonus is reduced to -8. Ways to reduce it are de-
+[p120 s9.4] scribed below.
+[p120 s9.9] Intelligence (In vestigation), DC 15. As an action, a
+[p120 s9.4] creature that can see the blades can attempt an In-
+[p120 s9.4] telligence (Investigation) check. A successful check
+[p120 s9.4] means that the character bas learned how to antici-
+[p120 s9.4] pate the blades' movement, imposing disadvantage
+[p120 s9.4] on the blades' attacks against the creature while it
+[p120 s9.4] is n't incapacitated.
+[p120 s9.4] Attack. A creature in the area can ready an attack to
+[p120 s9.4] s trike at one of the blades as it goes by. The blade
+[p120 s9.4] gains advantage on its attack against the creature.
+[p120 s9.4] The creature then attacks. Each blade has AC 15
+[p120 s9.4] and 15 hit points. Destroying a blade reduces the
+[p120 s9.4] Whirling Blades attack bonus by 2.
+[p120 s9.4] Dexterity check using thieves' tools, DC 15. Creatures
+[p120 s10.0] can use thieves' tools in the area attacked by the
+[p120 s10.0] blades to foil their mecha nis m. A successful check
+[p120 s10.0] reduces the Whirling Blades attack bonus by 2.
+[p120 s9.6] Crushing Pillars. The pillars are not susceptible to
+[p120 s9.7] countermeasures.
+[p120 s9.7] Rune of Fear. T he rune can be disabled with three
+[p120 s9.4] successful DC 15 Intelligence (Arcana) checks.
+[p120 s9.4] Each check requires an action. A creature must be
+[p120 s9.4] at the end of the hallway to attempt the check, and
+[p120 s9.4] only one creature can work on this task at once.
+[p120 s9.4] Once a creature attempts a check for this purpose,
+[p120 s9.4] no other cha racter can do so until the end of that
+[p120 s9.4] creature's next turn. Alternatively, the rune can be
+[p120 s9.4] disabled with three successful castings of dispel
+[p120 s9.4] magic (DC 13) targeting the rune.

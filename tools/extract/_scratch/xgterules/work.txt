@@ -1,0 +1,106 @@
+# Work tables=[{'kind': 'roll', 'name': 'Work Complications'}]
+[p135 s8.7] MAGIC ITEM SALE COMPLICAT IONS
+[p135 s8.8] d6
+[p135 s8.8] Complication
+[p135 s8.3] Your enemy secretly arranges to buy the item to
+[p135 s8.8] use it against you.*
+[p135 s8.6] 2
+[p135 s8.6] A thieves' guild, alerted to the sale, attempts to
+[p135 s8.6] steal your item.1'
+[p135 s8.6] 3
+[p135 s8.6] A foe circulates rumors that your item is a fake.*
+[p135 s8.6] 4
+[p135 s8.6] A sorcerer claims your item as a birthright and de-
+[p135 s8.8] mands you hand it over.
+[p135 s8.6] 5
+[p135 s8.6] Your item's previous owner, or surviving allies of
+[p135 s8.6] the owner, vow to retake the item by force.
+[p135 s8.6] 6
+[p135 s8.6] The buyer is murdered before the sale is finalized.*
+[p135 s8.6] *Might involve a rival
+[p135 s9.3] TRAINING
+[p135 s9.4] Giveo enough free time and the services of an instruc-
+[p135 s9.4] tor, a character can learn a language or pick up profi-
+[p135 s9.4] ciency with a tool.
+[p135 s9.9] Resources. Receiving training in a language or tool
+[p135 s9.9] typically takes at least ten workweeks, but this time is
+[p135 s9.9] reduced by a number of workweeks equal to the cha r-
+[p135 s9.9] acter's Intelligence modifier (an Intelligence penalty
+[p135 s9.9] doesn't increase the time needed). Training costs 25 gp
+[p135 s9.9] per workweek.
+[p135 s10.3] Complications. Complications that arise while train-
+[p135 s10.3] ing typically involve the teacher. Every ten workweeks
+[p135 s10.3] spent in training brings a 10 percent chance of a compli-
+[p135 s10.3] cation, examples of which are on the Training Complica-
+[p135 s10.3] tions table.
+[p135 s7.1] CHAPTER 2 I DUNGEON MASTER·s TOOLS
+[p135 s8.4] TRAI N ING CO M PLICATIONS
+[p135 s8.8] d6
+[p135 s8.8] Complication
+[p135 s8.6] Your instructor disappears, forcing you to spend
+[p135 s8.6] one workweek finding a new one.*
+[p135 s8.6] 2
+[p135 s8.6] Your teacher instructs you in rare, archaic meth-
+[p135 s8.6] ods, which draw comments from others.
+[p135 s8.6] 3
+[p135 s8.6] Your teacher is a spy sent to learn your plans.*
+[p135 s8.6] 4
+[p135 s8.6] Your teacher is a wanted criminal.
+[p135 s8.6] 5
+[p135 s8.6] Your teacher is a cruel taskmaster.
+[p135 s8.6] 6
+[p135 s8.6] Your teacher asks for help dealing with a threat.
+[p135 s3.7] '~M ight involve a rival
+[p135 s9.1] WORK
+[p135 s9.1] When all else fails, an adventurer can turn to an honest
+[p135 s9.1] trade to earn a living. This activity represents a char-
+[p135 s9.1] acter's attempt to find temporary work, the quality and
+[p135 s9.1] wages of which are difficult to predict.
+[p135 s10.5] Resources. Performing a job requires one workweek
+[p135 s10.5] of effort.
+[p135 s10.8] Resolution. To determine how much money a char-
+[p135 s10.8] acter earns, the character makes an ability check:
+[p135 s10.8] Strength (Athletics), Dexterity (Acrobatics), Intelligence
+[p135 s10.8] using a set of tools, Charisma (Performance), or Cha-
+[p135 s10.8] risma using a musical instrument. Consult the Wages
+[p135 s10.8] table to see how much money is generated according to
+[p135 s10.8] the total of the check.
+[p135 s8.3] WAGES
+[p135 s8.6] Check
+[p135 s8.6] Total
+[p135 s8.6] Ea rnings
+[p135 s8.6] 9 or lower
+[p135 s8.6] Poor lifestyle for the week
+[p135 s8.6] 10-14
+[p135 s8.6] Modest lifestyle for the week
+[p135 s8.6] 15-20
+[p135 s8.9] 21+
+[p135 s8.6] Comfortable lifestyle for the week
+[p135 s8.6] Comfortable lifestyle for the week+ 25 gp
+[p135 s9.9] Complications. Ordinary work is rarely filled with
+[p135 s9.9] significant complications. Still, the Work Complications
+[p135 s9.4] table can add some difficulties to a worker's life. Each
+[p135 s9.4] workweek of activity brings a 10 percent chance that a
+[p135 s9.4] character encounters a complication.
+[p135 s8.6] WOR K COMPLICATIONS
+[p135 s8.6] d6
+[p135 s8.6] Complication
+[p135 s8.6] A difficult customer or a fight with a coworker re-
+[p135 s8.6] duces the wages you earn by one category.*
+[p135 s8.6] 2
+[p135 s8.6] Your employer's financial difficulties result in your
+[p135 s8.8] not being paid.'~
+[p135 s8.6] 3
+[p135 s8.6] A coworker with ties to an important family in town
+[p135 s8.6] takes a dislike to you.*
+[p135 s8.6] 4
+[p135 s8.6] Your employer is involved with a dark cult or a
+[p135 s8.6] criminal enterprise.
+[p135 s8.6] 5
+[p135 s8.6] A crime ring targets you r business for extortion.*
+[p135 s8.6] 6
+[p135 s8.6] You gain a reputation for laziness (unjustified or
+[p135 s8.6] not, as you choose), giving you disadvantage on
+[p135 s8.6] checks made for this downtime activity for the next
+[p135 s8.6] six workweeks you devote to it.*
+[p135 s8.6] *Might involve a rival

@@ -1,0 +1,297 @@
+# Mountain Encounters (xanathar-s-guide-to-everything pp104-105) tables=[{'kind': 'tiers', 'name': 'Mountain Encounters'}]
+[p104 s8.7] HILL ENCOUNTERS (LEVELS 11-16)
+[p104 s8.8] dlOO
+[p104 s8.8] 01
+[p104 s8.8] 02-04
+[p104 s8.8] 05-07
+[p104 s8.8] 08-10
+[p104 s8.0] 11-14
+[p104 s8.6] 15-18
+[p104 s8.6] 19-22
+[p104 s8.6] 23-24
+[p104 s8.9] 25-28
+[p104 s8.9] 29-32
+[p104 s8.9] 33-36
+[p104 s8.9] 37-38
+[p104 s9.1] 39-42
+[p104 s9.1] 43-46
+[p104 s8.6] 47-50
+[p104 s8.0] 51-54
+[p104 s8.0] 55-58
+[p104 s8.0] 59-62
+[p104 s8.0] 63-65
+[p104 s9.1] 66-69
+[p104 s9.1] 70-73
+[p104 s8.8] Encounter
+[p104 s8.8] 2d8 manticores or 2d8 phase spiders
+[p104 s8.8] 1d6 green hags with 1d6 wyverns
+[p104 s8.8] l hobgoblin captain with l hill giant and 4dl0
+[p104 s8.8] hobgoblins
+[p104 s8.8] 2d6 + 3 werewolves
+[p104 s8.8] 1d6 + 2 ettins
+[p104 s8.8] l d 3 bu lettes
+[p104 s8.8] 1d4 werebears
+[p104 s8.8] A stream of smoke emerging from a small chimney
+[p104 s8.8] in the hillside
+[p104 s9.3] 1d4 wyverns
+[p104 s9.3] 1d8 + l wereboars
+[p104 s9.3] 1d3 revenants
+[p104 s9.3] A mild earthquake that shakes the region for 1d20
+[p104 s9.3] seconds
+[p104 s9.3] 1d3 chimeras
+[p104 s9.3] 1d4 gorgons
+[p104 s9.3] 1d6 + 2 gnoll fangs ofYeenoghu
+[p104 s9.3] 1d4 hill giants
+[p104 s9.3] l young red dragon
+[p104 s9.3] 1d3 + l galeb duhr
+[p104 s9.3] 2dl0 dwarf miners (commoners), whistling as they
+[p104 s9.3] march toward their mine
+[p104 s9.3] 1d3 young copper dragons
+[p104 s6.5] l
+[p104 s6.5] 1d4 trolls
+[p104 s8.6] 74-77
+[p104 s8.6] 1d3 cyclopes
+[p104 s8.8] dlOO
+[p104 s8.8] 78-80
+[p104 s8.3] 81-85
+[p104 s8.3] 86-90
+[p104 s8.2] 91-96
+[p104 s8.2] 97-99
+[p104 s8.2] 00
+[p104 s8.8] Encounter
+[p104 s8.8] 1d3 nobles with 1d4 scouts prospecting for gold
+[p104 s8.8] l adult copper dragon
+[p104 s8.8] 2d4 stone giants
+[p104 s8.8] 1d4 roes
+[p104 s8.8] l adult red dragon
+[p104 s8.8] l ancient copper dragon
+[p104 s8.7] HILL ENCOUNTERS (LEVELS 17-20)
+[p104 s8.7] dlOO
+[p104 s8.2] 01
+[p104 s8.2] 02-05
+[p104 s8.2] 06-10
+[p104 s7.8] 11-15
+[p104 s7.8] 16-20
+[p104 s8.0] 21-25
+[p104 s9.0] 26-30
+[p104 s9.0] 31-35
+[p104 s9.0] 36-40
+[p104 s8.8] 41-45
+[p104 s8.8] 46-50
+[p104 s7.8] 51-55
+[p104 s7.8] 56-60
+[p104 s8.2] 61-65
+[p104 s8.8] Encounter
+[p104 s8.8] 1d2 roes
+[p104 s8.8] l young red dragon
+[p104 s8.8] 2d6 ettins
+[p104 s8.8] 1d4 bulettes
+[p104 s8.8] l dl 0 revenants
+[p104 s8.8] The white outline of an enormous horse carved
+[p104 s8.8] into the side of a high hill
+[p104 s8.8] 1d6 + l gorgons
+[p104 s8.8] 2d4 + l trolls
+[p104 s8.8] The scorched remains of 2dl0 humanoids littering
+[p104 s8.8] a hillside
+[p104 s8.8] 2d4 hill giants
+[p104 s8.8] 1d6 + 2 werebears
+[p104 s8.8] 2d4 galeb duhr
+[p104 s8.8] 1d4 + 2 wyverns
+[p104 s8.8] A massive boulder partly buried in the earth as if it
+[p104 s8.8] fell or was thrown there
+[p105 s8.8] dlOO
+[p105 s8.8] 66-70
+[p105 s8.8] 71-75
+[p105 s8.8] 76-80
+[p105 s8.9] 81-85
+[p105 s8.9] 86-90
+[p105 s8.9] 91-96
+[p105 s8.9] 97-99
+[p105 s8.9] 00
+[p105 s8.8] Encounter
+[p105 s8.8] 1 adult copper dragon
+[p105 s8.8] 1d6 + 3 cyclopes
+[p105 s8.8] The stub of an old stone tower jutting from the top
+[p105 s8.8] ofa hill
+[p105 s8.8] 2d4 stone giants
+[p105 s8.8] 1 adult red dragon
+[p105 s8.8] 1 ancient copper dragon
+[p105 s8.8] 1 ancient red dragon
+[p105 s8.8] 1d2 adult red dragons with 1d3 young red dragons
+[p105 s8.7] MOUNTAIN ENCOUNTERS (LEVELS 1-4)
+[p105 s9.2] dl 00
+[p105 s9.2] Encounter
+[p105 s9.0] 01-02
+[p105 s9.0] 03-05
+[p105 s9.0] 06-08
+[p105 s9.0] 09-11
+[p105 s9.0] 12-14
+[p105 s9.0] 15-17
+[p105 s8.6] 18-20
+[p105 s8.6] 21-24
+[p105 s8.8] 25-27
+[p105 s8.8] 28-30
+[p105 s8.8] 31-33
+[p105 s8.8] 34-36
+[p105 s8.8] 37-38
+[p105 s9.2] 39-41
+[p105 s9.2] 42-44
+[p105 s9.2] 45-47
+[p105 s9.2] 48-50
+[p105 s8.0] 51-53
+[p105 s8.0] 54-55
+[p105 s8.0] 56
+[p105 s8.0] 57
+[p105 s8.0] 58-59
+[p105 s8.0] 60-61
+[p105 s8.6] 62
+[p105 s8.6] 63-64
+[p105 s8.6] 65-67
+[p105 s8.9] 68-73
+[p105 s8.9] 74-75
+[p105 s8.9] 76-77
+[p105 s8.9] 78-79
+[p105 s8.9] 80
+[p105 s8.3] 81
+[p105 s8.3] 82
+[p105 s8.3] 83
+[p105 s8.8] 1 eagle
+[p105 s8.8] 1d3 swarms of bats
+[p105 s8.8] 1d6 goats
+[p105 s8.8] ldlO + 5 tribal warriors
+[p105 s8.8] 1d6 + 3 pteranodons
+[p105 s8.8] 1d8 + 1 winged kobolds
+[p105 s8.8] 1 lion
+[p105 s8.8] Stairs chiseled into the side of the mountain that
+[p105 s8.8] climb 3d20 + 40 feet before ending abruptly
+[p105 s8.8] 2dl0 stirges
+[p105 s8.8] 2d4 aarakocra
+[p105 s8.8] 2d6 dwarf soldiers (guards) with 1d6 mules laden
+[p105 s8.8] with iron ore
+[p105 s8.8] 1 giant eagle
+[p105 s7.5] A small shrine dedicated to a lawful neutral god,
+[p105 s8.8] perched on a stone outcropping
+[p105 s8.8] 2d8 + 1 blood hawks
+[p105 s8.8] 1 giant goat
+[p105 s8.8] 3d4 kobolds
+[p105 s8.8] 1 half-ogre
+[p105 s8.8] 1 berserker
+[p105 s8.8] 1 orog
+[p105 s8.8] 1 hell hound
+[p105 s8.8] 1 druid
+[p105 s8.1] 1 peryton
+[p105 s8.1] 1d2 hippogriffs
+[p105 s8.1] 1 manticore
+[p105 s8.1] 1d6 + 2 scouts
+[p105 s8.1] Enormous footprints left by a giant, which head
+[p105 s8.1] into the mountain peaks
+[p105 s8.1] 2d4 ores
+[p105 s8.1] 1 giant elk
+[p105 s8.1] 1 veteran
+[p105 s8.1] 1 ore Eye ofGruumsh
+[p105 s8.1] 1d4 harpies
+[p105 s8.1] 1 ogre
+[p105 s8.1] 1 griffon
+[p105 s8.1] 1 basilisk
+[p105 s7.2] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p105 s8.8] dlOO
+[p105 s8.8] 84-85
+[p105 s8.8] 86-90
+[p105 s8.2] 91
+[p105 s8.2] 92
+[p105 s8.2] 93
+[p105 s8.2] 94
+[p105 s8.2] 95
+[p105 s8.2] 96
+[p105 s8.2] 97
+[p105 s8.2] 98
+[p105 s8.2] 99
+[p105 s8.2] 00
+[p105 s8.8] Encounter
+[p105 s8.8] 1 saber-toothed tiger
+[p105 s8.8] A sparkling stream of water spilling from a crevice
+[p105 s8.8] 1d2 ettins
+[p105 s8.8] 1 cyclops
+[p105 s8.8] 1 troll
+[p105 s8.1] 1 galeb duhr
+[p105 s8.1] 1 air elemental
+[p105 s8.1] 1 bulette
+[p105 s8.1] 1 chimera
+[p105 s8.1] 1 wyvern
+[p105 s8.1] 1 stone giant
+[p105 s8.1] 1 frost giant
+[p105 s8.7] MOUNTAIN ENCOUNTERS (LEVELS 5-10)
+[p105 s8.7] dlOO
+[p105 s8.7] Encounter
+[p105 s8.7] 01-02
+[p105 s8.7] 2d8 + 1 aarakocra
+[p105 s8.7] 03-04
+[p105 s8.7] 05-06
+[p105 s8.7] 07-08
+[p105 s8.7] 09-10
+[p105 s7.8] 11-15
+[p105 s7.8] 16-20
+[p105 s7.8] 21-25
+[p105 s9.0] 26-30
+[p105 s9.0] 31-35
+[p105 s9.0] 36-40
+[p105 s8.8] 41-45
+[p105 s8.8] 46-50
+[p105 s7.8] 51-52
+[p105 s7.8] 53-54
+[p105 s7.8] 55-56
+[p105 s7.8] 57-58
+[p105 s7.8] 59-60
+[p105 s8.0] 61-65
+[p105 s8.0] 66-69
+[p105 s8.0] 70-73
+[p105 s8.0] 74-75
+[p105 s9.0] 76-80
+[p105 s8.3] 81-83
+[p105 s8.3] 84-85
+[p105 s8.3] 86-87
+[p105 s8.3] 88-90
+[p105 s8.3] 91-92
+[p105 s8.3] 93-94
+[p105 s8.3] 95-96
+[p105 s8.6] 97
+[p105 s8.6] 98
+[p105 s8.6] 99
+[p105 s8.6] 00
+[p105 s8.8] 1 lion or 1 saber-toothed tiger
+[p105 s8.8] 1d8 + 1 giant goats
+[p105 s8.8] 1d4 + 3 dwarf trailblazers (scouts)
+[p105 s8.8] 1d6 + 2 ores
+[p105 s8.8] ldlO giant eagles
+[p105 s8.8] 1d8 + 1 hippogriffs
+[p105 s8.8] 1d8 fissures venting steam that partially obscures a
+[p105 s8.8] 20-foot cube above each fissure
+[p105 s8.8] 1 basilisk
+[p105 s8.8] 1dl2 half-ogres
+[p105 s8.8] A ravine blocked by a 100-foot-high wall, which has
+[p105 s8.8] an opening in the center where a gate used to be
+[p105 s8.8] 1 manticore
+[p105 s8.8] 2d4 harpies
+[p105 s8.8] 1 galeb duhr
+[p105 s8.1] 1 bulette
+[p105 s8.1] 1dl0 berserkers
+[p105 s8.1] 1d3 hell hounds
+[p105 s8.1] 1d8 + 1 veterans
+[p105 s8.1] A distant mountain whose peak resembles a tooth
+[p105 s9.2] 1d4 ettins
+[p105 s9.2] 1 wyvern
+[p105 s9.2] 1 ore Eye ofGruumsh with 1d6 orogs and 3d6 + 10
+[p105 s9.2] ores
+[p105 s8.6] A row of ldlO + 40 stakes upon which the bodies of
+[p105 s8.6] kobolds, dwarves, or ores are impaled
+[p105 s8.6] 1 fire giant
+[p105 s8.6] 1 young silver dragon
+[p105 s8.6] 1d4 air elementals
+[p105 s8.6] 1d4 trolls
+[p105 s8.6] 1d3 + 1 cyclopes
+[p105 s8.6] 1d4 chimeras
+[p105 s8.6] 1 cloud giant
+[p105 s8.6] 1 roe
+[p105 s8.6] 1d4 stone giants
+[p105 s8.6] 1 young red dragon
+[p105 s8.6] 1d4 frost giants

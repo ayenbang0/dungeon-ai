@@ -116,7 +116,7 @@ META = {
  "Slasher": ("tasha-s-cauldron-of-everything", 82, None, "Increase Strength or Dexterity by 1"),
  "Telekinetic": ("tasha-s-cauldron-of-everything", 82, None, "Increase Intelligence, Wisdom, or Charisma by 1"),
  "Telepathic": ("tasha-s-cauldron-of-everything", 82, None, "Increase Intelligence, Wisdom, or Charisma by 1"),
- "Greater Dragonmark": ("wayfinders-guide-to-eberron", 110, "Dragonmark", "Increase one ability tied to your mark by 1"),
+ "Greater Dragonmark": ("wayfinders-guide-to-eberron", 110, "8th level, a dragonmark", "Increase one ability tied to your mark by 1"),
  "Aberrant Dragonmark": ("wayfinders-guide-to-eberron", 112, "No dragonmark", "Increase Constitution by 1"),
  "Svirfneblin Magic": ("elemental-evil-player-s-companion", 7, "Gnome (deep gnome)", None),
 }

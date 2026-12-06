@@ -1,1 +1,521 @@
-{"Abi-Dalzim's horrid wilting": {"summary": "Draw moisture from creatures in a 30-foot cube for 12d8 necrotic, half on a Constitution save. Constructs and undead are unaffected; plants and water elementals save with disadvantage. Kills nonmagical plants outright."}, "Absorb elements": {"higher": "Extra damage rises by 1d6 for each slot level above 1st.", "summary": "As a reaction to acid, cold, fire, lightning, or thunder damage, gain resistance to that type until your next turn starts. Your first melee hit before then deals an extra 1d6 of the absorbed type."}, "Aganazzar's scorcher": {"higher": "Damage rises by 1d8 for each slot level above 2nd.", "summary": "A 30-foot-long, 5-foot-wide line of flame burns creatures for 3d8 fire, half on a Dexterity save. Flammables in the line ignite."}, "Beast bond": {"summary": "Forge a telepathic link with a touched friendly or charmed beast. While you can see each other it understands messages from you and gains attack advantage against foes within 5 feet of you. Breaks if its Intelligence reaches 4 or higher, and ends if you fall unconscious or part beyond a mile."}, "Bones of the earth": {"higher": "Conjure two extra pillars for each slot level above 6th.", "summary": "Raise up to six stone pillars, each a 5-foot-diameter cylinder up to 30 feet tall with AC 5 and 30 hit points. A creature under a rising pillar saves or is lifted atop it. A ceiling-blocked pillar deals 6d6 bludgeoning and pins the rider restrained."}, "Catapult": {"higher": "Weight limit rises by 5 pounds and damage by 1d8 for each slot level above 1st.", "summary": "Launch a loose object weighing 1 to 5 pounds up to 90 feet in a line. A creature in its path takes 3d8 bludgeoning on a failed Dexterity save; the object also takes the damage and stops."}, "Catnap": {"higher": "Target one extra willing creature for each slot level above 3rd. Each creature can benefit once per long rest.", "summary": "Up to three willing creatures fall unconscious for 10 minutes. Those left undisturbed gain a short rest's benefit when they wake."}, "Cause fear": {"higher": "Target one extra creature for each slot level above 1st.", "summary": "One creature within 60 feet fears you until it repeats a Wisdom save as an action on its turns. Constructs and undead are unaffected."}, "Ceremony": {"summary": "An hour-long rite using 25 gp of silver offers six blessings: atonement restoring alignment on a DC 20 Insight check, holy water, coming of age and dedication granting d4 to checks or saves for a day, a funeral barring undeath for a week, and a wedding giving spouses +2 AC near each other for a week."}, "Chaos bolt": {"higher": "Damage to each target rises by 1d6 of the rolled type for each slot level above 1st.", "mech": {"scaling": {"perSlotLevelDice": "1d6"}}, "summary": "Hurl volatile energy as a ranged spell attack for 2d8 plus 1d6; a d8 roll picks the damage type among acid, cold, fire, force, lightning, poison, psychic, and thunder. Doubles leap the bolt to a new target within 30 feet with a fresh attack and damage roll."}, "Charm monster": {"higher": "Target one extra creature for each slot level above 4th.", "summary": "Charm one creature you can see for an hour. It has advantage on the Wisdom save if you or allies are fighting it, and the effect ends if you or companions harm it."}, "Control flames": {"summary": "Shape a nonmagical flame within 60 feet: expand it 5 feet, snuff it, double or halve its light, change its color, or animate simple images in it. Up to three lasting effects at once."}, "Control winds": {"summary": "Rule the air in a 100-foot cube: gusts that slow movement and hinder ranged attacks, a downdraft forcing flying creatures down or prone, or an updraft that halves falling damage and boosts jumps. Lasts an hour with concentration, altering one effect per later action."}, "Create bonfire": {"summary": "Fill a 5-foot cube with bonfire: creatures cast in, entering, or ending turns there save or take 1d8 fire, and unattended flammables ignite. Damage grows at 5th, 11th, and 17th level."}, "Create homunculus": {"mech": {"damage": null}, "summary": "Bleed into clay, ash, mandrake root, and a jeweled dagger worth 1,000 gp to craft a loyal homunculus servant. After each long rest, spend up to half your Hit Dice to raise its hit point maximum."}, "Crown of stars": {"higher": "Conjure two extra motes for each slot level above 7th.", "summary": "Seven star motes orbit you for an hour. As a bonus action, fling one up to 120 feet as a ranged spell attack for 4d12 radiant. Remaining motes shed light around you."}, "Danse macabre": {"higher": "Animate two extra corpses for each slot level above 5th.", "summary": "Animate up to five Small or Medium corpses as skeletons or zombies with your spell attack bonus and added spellcasting-modifier damage. As a bonus action, command them to attack or follow you."}, "Dawn": {"summary": "A movable 30-foot-radius, 40-foot-high cylinder of sunlight burns creatures for 4d10 radiant, half on a Constitution save. Creatures ending turns inside save again."}, "Dragon's breath": {"higher": "Damage rises by 1d6 for each slot level above 2nd.", "summary": "Grant a touched creature a 15-foot cone breath weapon dealing 3d6 acid, cold, fire, lightning, or poison damage, half on a Dexterity save. Usable once per action until concentration ends."}, "Druid grove": {"summary": "Ward an outdoor or underground area 30 to 90 feet across for a day: heavy fog, grasping weeds, four guardian trees that obey your spoken orders, plus chosen gust, spike growth, or wind wall effects. Name friends and a password to exempt. Casting daily for a year makes it permanent."}, "Dust devil": {"higher": "Damage rises by 1d8 for each slot level above 2nd.", "mech": {"area": null}, "summary": "Conjure a 5-foot dust devil lasting while you concentrate. Creatures ending turns within 5 feet save or take 1d8 bludgeoning and fly 10 feet back, half damage and unmoved on success. As a bonus action move it 30 feet; over loose ground it raises a blinding debris cloud."}, "Earth tremor": {"higher": "Damage rises by 1d6 for each slot level above 1st.", "summary": "Shake the ground within 10 feet: creatures other than you take 1d6 bludgeoning and fall prone on a failed Dexterity save. Loose earth or stone turns into difficult terrain until cleared."}, "Earthbind": {"summary": "Loop a visible creature in binding energy: on a failed Strength save its flying speed drops to 0 for the duration, and airborne targets descend safely at 60 feet per round."}, "Elemental bane": {"higher": "Target one extra creature within 30 feet of another for each slot level above 4th.", "summary": "Curse one creature against acid, cold, fire, lightning, or thunder on a failed Constitution save. The first such damage each turn deals an extra 2d6, and resistance to that type is stripped until the spell ends."}, "Enemies abound": {"summary": "Reach into a mind so it sees all as foes on a failed Intelligence save. Each damaged turn it may repeat the save. Targets are picked randomly among visible creatures, and it must make opportunity attacks it can. Fear-immune creatures auto-succeed."}, "Enervation": {"higher": "Damage rises by 1d8 for each slot level above 5th.", "summary": "A dark tendril drains 4d8 necrotic on a failed Dexterity save, 2d8 and the spell ends on success. Sustain 4d8 each round with your action while in range, and regain half the necrotic dealt as healing."}, "Erupting earth": {"higher": "Damage rises by 1d12 for each slot level above 3rd.", "summary": "A 20-foot cube of ground erupts for 3d12 bludgeoning, half on a Dexterity save. The area becomes difficult terrain until cleared by hand."}, "Far step": {"summary": "Teleport up to 60 feet to visible space as a bonus action, and repeat the teleport each turn as a bonus action while concentration lasts."}, "Find greater steed": {"summary": "Bond a griffon, pegasus, peryton, dire wolf, rhinoceros, or saber-toothed tiger as a celestial, fey, or fiend mount that understands a language you speak. While mounted, self-targeting spells you cast also target it. Dismissal or death suspends it until resummoned; only one steed bond at a time."}, "Flame arrows": {"higher": "Affect two extra pieces of ammunition for each slot level above 3rd.", "summary": "Touch a quiver so twelve arrows or bolts each deal an extra 1d6 fire on a ranged weapon hit. Each piece's magic ends whether it hits or misses."}, "Frostbite": {"summary": "Numbing frost forces a Constitution save: 1d6 cold and disadvantage on the next weapon attack on failure. Damage grows at 5th, 11th, and 17th level."}, "Guardian of nature": {"summary": "A nature spirit transforms you for a minute: Primal Beast grants speed, darkvision, Strength attack advantage, and +1d6 force on weapon hits, while Great Tree grants temporary hit points, Constitution, Dexterity, and Wisdom advantages, and hindering ground."}, "Gust": {"summary": "Stir the air: shove one creature 5 feet on a failed Strength save, hurl a small loose object up to 10 feet at a creature, or create a harmless breeze with sensory effects."}, "Healing spirit": {"higher": "Healing rises by 1d6 for each slot level above 2nd.", "summary": "Call a spirit into a 5-foot cube that restores 1d6 hit points to creatures entering or starting turns there, excluding undead and constructs. Move it 30 feet as a bonus action until concentration ends."}, "Holy weapon": {"summary": "A touched weapon sheds light and deals an extra 2d8 radiant. As a bonus action, dismiss it for a 30-foot burst: 4d8 radiant and blinded on a failed Constitution save, half damage and no blindness on success."}, "Ice knife": {"higher": "Cold burst damage rises by 1d6 for each slot level above 1st.", "summary": "Hurl a shard as a ranged spell attack for 1d10 piercing, then it bursts: 2d6 cold to the target and nearby creatures, half on a Dexterity save."}, "Illusory dragon": {"summary": "Weave a Huge shadow dragon for a minute: viewers save or fear it, and it breathes a 60-foot cone dealing 7d6 of a chosen energy type, half on an Intelligence save. The illusion resists inspection and ignores all damage and conditions."}, "Immolation": {"summary": "Wreathe a foe in flame for 8d6 fire, half on a Dexterity save, then 4d6 each round until it saves as an action. Unquenchable ordinary flames; kills reduce victims to ash."}, "Infernal calling": {"higher": "Maximum devil challenge rating rises by 1 for each slot level above 5th.", "summary": "Summon a devil of challenge rating 6 or lower that obeys commands suiting its desires or a contested Charisma check, with advantage if you speak its true name. Failed checks free it from commands; lost concentration leaves a freed devil acting freely for 3d6 minutes. A devil's talisman guarantees obedience at +1 challenge."}, "Infestation": {"summary": "Parasites force a Constitution save: 1d6 poison and a random 5-foot stumble on failure. Damage grows at 5th, 11th, and 17th level."}, "Investiture of flame": {"summary": "Wreathe yourself in flame for 10 minutes: immunity to fire, resistance to cold, 1d10 fire to nearby foes each round, and hurled 15-foot lines dealing 4d8 fire, half on a Dexterity save."}, "Investiture of ice": {"summary": "Wreathe yourself in ice for 10 minutes: immunity to cold, resistance to fire, icy difficult terrain around you, and a 15-foot cone breath dealing 4d6 cold, half on a Constitution save, slowing failures."}, "Investiture of stone": {"summary": "Wreathe yourself in stone for 10 minutes: resist nonmagical bludgeoning, piercing, and slashing; quake to knock foes prone; glide through earth and stone, ending turns outside it."}, "Investiture of wind": {"summary": "Wreathe yourself in wind for 10 minutes: ranged attacks falter against you, fly 60 feet, and blast a 15-foot cube for 2d10 bludgeoning, half on a Constitution save, hurling failures."}, "Invulnerability": {"summary": "Become immune to all damage for up to 10 minutes, consuming 500 gp of adamantine."}, "Life transference": {"higher": "Damage rises by 1d8 for each slot level above 3rd, raising healing with it.", "summary": "Take 4d8 necrotic damage to heal another creature for twice the amount you suffered."}, "Maddening darkness": {"summary": "Fill a 60-foot sphere with light-proof darkness and maddening shrieks: creatures starting turns inside take 8d8 psychic, half on a Wisdom save."}, "Maelstrom": {"summary": "Conjure a 30-foot-radius, 5-foot-deep vortex of difficult water. Creatures starting turns inside save or take 6d6 bludgeoning and wash 10 feet toward the center."}, "Magic stone": {"summary": "Enchant up to three pebbles to hurl or sling with your spell attack bonus, dealing 1d6 plus your spellcasting modifier on hit as a ranged spell attack."}, "Mass polymorph": {"summary": "Turn up to ten visible creatures into beasts of suitable challenge until concentration ends. Unwilling targets resist with Wisdom; shapechangers auto-succeed. Subjects keep alignment, personality, and hit points plus temporary hit points."}, "Maximilian's earthen grasp": {"summary": "A soil hand crushes its target: 2d6 bludgeoning and restrained on a failed Strength save. Crush again each round as a bonus action, half damage on a save, until the target escapes with a Strength check."}, "Melf's minute meteors": {"higher": "Conjure two extra meteors for each slot level above 3rd.", "summary": "Six orbiting meteors last 10 minutes while you concentrate. Fling one or two per bonus action up to 120 feet; each bursts for 2d6 fire within 5 feet, half on a Dexterity save."}, "Mental prison": {"summary": "Trap a mind in illusory peril for 5d10 psychic whether it saves or not. Failures are restrained, blind and deaf to all but the illusion, and suffer the imagined danger if moved. Repeat Intelligence saves end the restraint."}, "Mighty fortress": {"summary": "Raise a 120-foot-square stone fortress with turrets, walls, doors, and a keep from a 500 gp diamond, standing for a week of siege shelter."}, "Mind spike": {"higher": "Damage rises by 1d6 for each slot level above 2nd.", "mech": {"conditions": []}, "summary": "Probe a mind for 3d8 psychic, half on a Wisdom save. On failure you always know its location on your plane, and invisibility gives it nothing against you."}, "Mold earth": {"summary": "Shape dirt or stone in a 5-foot cube: dig or shift loose earth, paint lasting words and images, or set difficult terrain for an hour."}, "Negative energy flood": {"summary": "Lash a living creature for 5d12 necrotic, half on a Constitution save; kills rise as zombies under your sway. Cast on undead instead to grant temporary hit points."}, "Power word pain": {"summary": "Cripple a creature of 100 hit points or fewer that is not charm-immune: speed capped at 10 feet, disadvantage on attacks, checks, and non-Constitution saves, and casting requires a Constitution save. Repeat Constitution saves end it."}, "Primal savagery": {"summary": "Grow fangs or claws for a melee spell attack dealing 1d10 acid within 5 feet. Damage grows at 5th, 11th, and 17th level."}, "Primordial ward": {"summary": "Resist acid, cold, fire, lightning, and thunder. As a reaction to one such hit, gain immunity to it until your next turn ends the spell."}, "Psychic scream": {"summary": "Blast up to ten minds of Intelligence 3 or more for 14d6 psychic, half on an Intelligence save; failures are stunned until they repeat the save. Victims' heads may explode from the pain."}, "Pyrotechnics": {"summary": "Turn a 5-foot-cube fire into blinding fireworks, Constitution save or blinded, or into a 20-foot-radius smoke cloud that heavily obscures for a minute."}, "Scatter": {"summary": "Teleport up to five willing or Wisdom-resisting creatures to visible ground or floors within 120 feet of you."}, "Shadow blade": {"higher": "Blade deals 3d8 at 3rd-4th level, 4d8 at 5th-6th, and 5d8 at 7th level or higher.", "summary": "Weave a 2d8 psychic sword with finesse, light, and thrown range that you resummon with a bonus action. Strikes have advantage in dim light or darkness."}, "Shadow of moil": {"summary": "Wreathing shadows heavily obscure you, dim nearby light, grant radiant resistance, and lash attackers within 10 feet for 2d8 necrotic."}, "Shape water": {"summary": "Move water 5 feet unharmed, sculpt lasting shapes, recolor it, or freeze it when unattended. Hold two lasting effects at once."}, "Sickening radiance": {"summary": "A 30-foot sphere of dim green light burns entrants and starters for 4d10 radiant plus a level of exhaustion on a failed Constitution save. Victims glow, defeating invisibility."}, "Skill empowerment": {"summary": "Grant a willing creature expertise, doubling proficiency, in one of its proficient skills for the duration."}, "Skywrite": {"summary": "Write up to ten cloud words in the sky lasting up to an hour of concentration. Strong wind ends the spell."}, "Snare": {"summary": "Hide a 5-foot-radius rope trap for 8 hours: the trigger hoists a creature upside down, restrained, until freed by checks or escape."}, "Snilloc's snowball swarm": {"higher": "Damage rises by 1d6 for each slot level above 1st.", "summary": "A 5-foot-radius burst of snowballs deals 3d6 cold, half on a Dexterity save."}, "Soul cage": {"summary": "Snatch a dying humanoid's soul within 60 feet as a reaction, trapping it 8 hours in a 100 gp silver cage. Spend up to six uses to drain 2d8 healing, demand truthful answers, gain advantage from its experience, or spy through its remembered places."}, "Steel wind strike": {"summary": "Strike up to five creatures with melee spell attacks for 6d10 force each, then teleport beside one of them."}, "Storm sphere": {"higher": "Bolt and storm damage each rise by 1d6 for each slot level above 4th.", "summary": "Raise a 20-foot storm sphere of difficult air: 2d6 bludgeoning to entrants and enders on a failed Strength save. Hurl lightning as ranged spell attacks for 4d6 within 60 feet."}, "Summon greater demon": {"higher": "Maximum demon challenge rating rises by 1 for each slot level above 4th.", "summary": "Conjure a demon of challenge rating 5 or lower that obeys your commands while it fails Charisma saves, disadvantaged if you speak its true name. Success frees it to hunt non-demons; lost concentration leaves it rampaging for 1d6 rounds. A blood circle bars it from you."}, "Summon lesser demons": {"higher": "Summon twice as many demons with a 6th or 7th level slot, three times as many with an 8th or 9th.", "summary": "Roll 1d6 for two demons of challenge rating 1 or lower, four of half or lower, or eight of quarter or lower. They are hostile to all, and a blood circle bars them from you."}, "Synaptic static": {"summary": "Psychic blast in a 20-foot sphere deals 8d6 psychic, half on an Intelligence save; minds of 2 or less are immune. Failures subtract a d6 from attacks, checks, and concentration saves for a minute, repeat save ends."}, "Temple of the gods": {"summary": "Raise a 120-foot temple for a day barring chosen celestials, elementals, fey, fiends, or undead unless they save, penalizing their rolls inside. Healing within gains your Wisdom bonus. Daily casting for a year makes it permanent."}, "Tenser's transformation": {"summary": "Trade spellcasting for martial might: 50 temporary hit points, weapon attack advantage, +2d12 force per weapon hit, all armor and weapon proficiencies, Strength and Constitution save proficiency, and doubled attacks. Afterwards save or suffer exhaustion."}, "Thunder step": {"higher": "Damage rises by 1d10 for each slot level above 3rd.", "mech": {"damage": [{"dice": "3d10", "type": "thunder"}], "save": "con", "saveEffect": "half damage", "scaling": {"perSlotLevelDice": "1d10"}}, "summary": "Teleport 90 feet with a willing passenger, leaving a blast dealing 3d10 thunder, half on a Constitution save. You can carry gear and objects within weight limits."}, "Thunderclap": {"mech": {"damage": [{"dice": "1d6", "type": "thunder"}], "save": "con", "scaling": {"cantripTiers": ["2d6", "3d6", "4d6"]}}, "summary": "A burst audible 100 feet out deals 1d6 thunder to all nearby creatures on a failed Constitution save. Damage grows at 5th, 11th, and 17th level."}, "Tidal wave": {"summary": "A 30-by-10-foot wave crashes for 4d8 bludgeoning and knocks victims prone; a Dexterity save halves damage and spares footing."}, "Tiny servant": {"higher": "Animate two extra objects for each slot level above 3rd.", "summary": "Animate a Tiny object into a servant with AC 15, 10 hit points, blindsight, and a 1d4+3 slam. Command it mentally within 120 feet as a bonus action for 8 hours."}, "Toll the dead": {"summary": "A dolorous bell tolls: Wisdom save or 1d8 necrotic, or 1d12 if the target is already hurt. Damage grows at 5th, 11th, and 17th level."}, "Transmute rock": {"summary": "Turn 40-foot-cube stone into sinking mud that restrains on a failed Strength save, or mud into binding rock that restrains on a failed Dexterity save until broken. Ceiling mud falls for 4d8 bludgeoning, half on a Dexterity save."}, "Vitriolic sphere": {"higher": "Initial damage rises by 2d4 for each slot level above 4th.", "summary": "A 20-foot sphere of acid deals 10d4 now plus 5d4 at the end of the victim's next turn. A Dexterity save halves the first blast and negates the rest."}, "Wall of light": {"higher": "Damage and beam damage rise by 1d8 for each slot level above 4th.", "summary": "A 60-by-10-foot radiant wall blocks sight and burns entrants for 4d8, half on a Constitution save, blinding failures. Fire beams as ranged spell attacks for 4d8, shrinking the wall."}, "Wall of sand": {"summary": "A 30-foot sand wall blocks sight but not movement. Inside, creatures are blinded and pay 3 feet of movement per foot."}, "Wall of water": {"summary": "A 30-foot water wall, free-standing or ringed: ranged attacks through it falter, fire damage halves, and cold freezes sections solid."}, "Warding wind": {"summary": "A 10-foot wind shell deafens those inside, snuffs small flames, bars vapors, slows foes, and weakens passing arrows and bolts."}, "Watery sphere": {"summary": "A 5-foot sphere of water traps the unwary, restrained and engulfed on a failed Strength save. Ram it into foes or carry it; spills knock victims prone."}, "Whirlwind": {"summary": "A 10-foot-radius, 30-foot-high whirlwind you steer 30 feet per round deals 10d6 bludgeoning, half on a Dexterity save. Failures are restrained, lifted, and hurled when freed."}, "Word of radiance": {"summary": "Burning words sear chosen nearby creatures for 1d6 radiant on a failed Constitution save. Damage grows at 5th, 11th, and 17th level."}, "Wrath of nature": {"summary": "Animate a 60-foot cube of wilds: whipping branches for 4d6 slashing, grasping roots that restrain, and hurled rocks as ranged spell attacks for 3d8 that knock prone. Each effect repeats on your turns."}, "Zephyr strike": {"summary": "Move too fast to catch: no opportunity attacks, and once strike with advantage for +1d8 force, then sprint 30 feet further that turn."}}
+{
+ "Abi-Dalzim's horrid wilting": {
+  "summary": "Draw moisture from creatures in a 30-foot cube for 12d8 necrotic, half on a Constitution save. Constructs and undead are unaffected; plants and water elementals save with disadvantage. Kills nonmagical plants outright.",
+  "mech": {
+   "area": "30-foot cube"
+  }
+ },
+ "Absorb elements": {
+  "higher": "Extra damage rises by 1d6 for each slot level above 1st.",
+  "summary": "As a reaction to acid, cold, fire, lightning, or thunder damage, gain resistance to that type until your next turn starts. Your first melee hit before then deals an extra 1d6 of the absorbed type."
+ },
+ "Aganazzar's scorcher": {
+  "higher": "Damage rises by 1d8 for each slot level above 2nd.",
+  "summary": "A 30-foot-long, 5-foot-wide line of flame burns creatures for 3d8 fire, half on a Dexterity save. Flammables in the line ignite."
+ },
+ "Beast bond": {
+  "summary": "Forge a telepathic link with a touched friendly or charmed beast. While you can see each other it understands messages from you and gains attack advantage against foes within 5 feet of you. Breaks if its Intelligence reaches 4 or higher, and ends if you fall unconscious or part beyond a mile.",
+  "mech": {
+   "conditions": null
+  }
+ },
+ "Bones of the earth": {
+  "higher": "Conjure two extra pillars for each slot level above 6th.",
+  "summary": "Raise up to six stone pillars, each a 5-foot-diameter cylinder up to 30 feet tall with AC 5 and 30 hit points. A creature under a rising pillar saves or is lifted atop it. A ceiling-blocked pillar deals 6d6 bludgeoning and pins the rider restrained."
+ },
+ "Catapult": {
+  "higher": "Weight limit rises by 5 pounds and damage by 1d8 for each slot level above 1st.",
+  "summary": "Launch a loose object weighing 1 to 5 pounds up to 90 feet in a line. A creature in its path takes 3d8 bludgeoning on a failed Dexterity save; the object also takes the damage and stops."
+ },
+ "Catnap": {
+  "higher": "Target one extra willing creature for each slot level above 3rd. Each creature can benefit once per long rest.",
+  "summary": "Up to three willing creatures fall unconscious for 10 minutes. Those left undisturbed gain a short rest's benefit when they wake."
+ },
+ "Cause fear": {
+  "higher": "Target one extra creature for each slot level above 1st.",
+  "summary": "One creature you can see that is not a construct or undead makes a Wisdom save or is frightened of you while you concentrate. It repeats the save at the end of each of its turns, ending the fear on a success."
+ },
+ "Ceremony": {
+  "summary": "An hour-long rite using 25 gp of silver offers six blessings: atonement restoring alignment on a DC 20 Insight check, holy water, coming of age and dedication granting d4 to checks or saves for a day, a funeral barring undeath for a week, and a wedding giving spouses +2 AC near each other for a week."
+ },
+ "Chaos bolt": {
+  "higher": "Damage to each target rises by 1d6 of the rolled type for each slot level above 1st.",
+  "mech": {
+   "scaling": {
+    "perSlotLevelDice": "1d6"
+   },
+   "damage": [
+    {
+     "dice": "2d8",
+     "type": "rolled: acid/cold/fire/force/lightning/poison/psychic/thunder"
+    },
+    {
+     "dice": "1d6",
+     "type": "rolled: same type as the 2d8"
+    }
+   ]
+  },
+  "summary": "Hurl volatile energy as a ranged spell attack for 2d8 plus 1d6; a d8 roll picks the damage type among acid, cold, fire, force, lightning, poison, psychic, and thunder. Doubles leap the bolt to a new target within 30 feet with a fresh attack and damage roll."
+ },
+ "Charm monster": {
+  "higher": "Target one extra creature for each slot level above 4th.",
+  "summary": "Charm one creature you can see for an hour. It has advantage on the Wisdom save if you or allies are fighting it, and the effect ends if you or companions harm it."
+ },
+ "Control flames": {
+  "summary": "Shape a nonmagical flame within 60 feet: expand it 5 feet, snuff it, double or halve its light, change its color, or animate simple images in it. Up to three lasting effects at once."
+ },
+ "Control winds": {
+  "summary": "Rule the air in a 100-foot cube: gusts that slow movement and hinder ranged attacks, a downdraft forcing flying creatures down or prone, or an updraft that halves falling damage and boosts jumps. Lasts an hour with concentration, altering one effect per later action."
+ },
+ "Create bonfire": {
+  "summary": "Fill a 5-foot cube with bonfire: creatures cast in, entering, or ending turns there save or take 1d8 fire, and unattended flammables ignite. Damage grows at 5th, 11th, and 17th level.",
+  "mech": {
+   "area": "5-foot cube"
+  }
+ },
+ "Create homunculus": {
+  "mech": {
+   "damage": null
+  },
+  "summary": "Bleed into clay, ash, mandrake root, and a jeweled dagger worth 1,000 gp to craft a loyal homunculus servant. After each long rest, spend up to half your Hit Dice to raise its hit point maximum."
+ },
+ "Crown of stars": {
+  "higher": "Conjure two extra motes for each slot level above 7th.",
+  "summary": "Seven star motes orbit you for an hour. As a bonus action, fling one up to 120 feet as a ranged spell attack for 4d12 radiant. Remaining motes shed light around you."
+ },
+ "Danse macabre": {
+  "higher": "Animate two extra corpses for each slot level above 5th.",
+  "summary": "Animate up to five Small or Medium corpses as skeletons or zombies with your spell attack bonus and added spellcasting-modifier damage. As a bonus action, command them to attack or follow you."
+ },
+ "Dawn": {
+  "summary": "A movable 30-foot-radius, 40-foot-high cylinder of sunlight burns creatures for 4d10 radiant, half on a Constitution save. Creatures ending turns inside save again.",
+  "mech": {
+   "area": "30-foot-radius, 40-foot-high cylinder"
+  }
+ },
+ "Dragon's breath": {
+  "higher": "Damage rises by 1d6 for each slot level above 2nd.",
+  "summary": "A willing creature you touch can use its action to exhale a 15-foot cone of acid, cold, fire, lightning or poison (your choice when you cast) until the spell ends: 3d6 damage, half on a Dexterity save.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "3d6",
+     "type": "acid, cold, fire, lightning, or poison (chosen)"
+    }
+   ],
+   "area": "15-foot cone"
+  }
+ },
+ "Druid grove": {
+  "summary": "Ward an outdoor or underground area 30 to 90 feet across for a day: heavy fog, grasping weeds, four guardian trees that obey your spoken orders, plus chosen gust, spike growth, or wind wall effects. Name friends and a password to exempt. Casting daily for a year makes it permanent."
+ },
+ "Dust devil": {
+  "higher": "Damage rises by 1d8 for each slot level above 2nd.",
+  "mech": {
+   "area": null
+  },
+  "summary": "Conjure a 5-foot dust devil lasting while you concentrate. Creatures ending turns within 5 feet save or take 1d8 bludgeoning and fly 10 feet back, half damage and unmoved on success. As a bonus action move it 30 feet; over loose ground it raises a blinding debris cloud."
+ },
+ "Earth tremor": {
+  "higher": "Damage rises by 1d6 for each slot level above 1st.",
+  "summary": "Shake the ground within 10 feet: creatures other than you take 1d6 bludgeoning and fall prone on a failed Dexterity save. Loose earth or stone turns into difficult terrain until cleared."
+ },
+ "Earthbind": {
+  "summary": "Loop a visible creature in binding energy: on a failed Strength save its flying speed drops to 0 for the duration, and airborne targets descend safely at 60 feet per round."
+ },
+ "Elemental bane": {
+  "higher": "Target one extra creature within 30 feet of another for each slot level above 4th.",
+  "summary": "Curse one creature against acid, cold, fire, lightning, or thunder on a failed Constitution save. The first such damage each turn deals an extra 2d6, and resistance to that type is stripped until the spell ends."
+ },
+ "Enemies abound": {
+  "summary": "Reach into a mind so it sees all as foes on a failed Intelligence save. Each damaged turn it may repeat the save. Targets are picked randomly among visible creatures, and it must make opportunity attacks it can. Fear-immune creatures auto-succeed."
+ },
+ "Enervation": {
+  "higher": "Damage rises by 1d8 for each slot level above 5th.",
+  "summary": "A dark tendril drains 4d8 necrotic on a failed Dexterity save, 2d8 and the spell ends on success. Sustain 4d8 each round with your action while in range, and regain half the necrotic dealt as healing.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "4d8",
+     "type": "necrotic"
+    }
+   ],
+   "saveEffect": "on success, half damage (2d8) and the spell ends"
+  }
+ },
+ "Erupting earth": {
+  "higher": "Damage rises by 1d12 for each slot level above 3rd.",
+  "summary": "A 20-foot cube of ground erupts for 3d12 bludgeoning, half on a Dexterity save. The area becomes difficult terrain until cleared by hand.",
+  "mech": {
+   "area": "20-foot cube"
+  }
+ },
+ "Far step": {
+  "summary": "Teleport up to 60 feet to visible space as a bonus action, and repeat the teleport each turn as a bonus action while concentration lasts."
+ },
+ "Find greater steed": {
+  "summary": "Bond a griffon, pegasus, peryton, dire wolf, rhinoceros, or saber-toothed tiger as a celestial, fey, or fiend mount that understands a language you speak. While mounted, self-targeting spells you cast also target it. Dismissal or death suspends it until resummoned; only one steed bond at a time."
+ },
+ "Flame arrows": {
+  "higher": "Affect two extra pieces of ammunition for each slot level above 3rd.",
+  "summary": "Touch a quiver so twelve arrows or bolts each deal an extra 1d6 fire on a ranged weapon hit. Each piece's magic ends whether it hits or misses."
+ },
+ "Frostbite": {
+  "summary": "Numbing frost forces a Constitution save: 1d6 cold and disadvantage on the next weapon attack on failure. Damage grows at 5th, 11th, and 17th level."
+ },
+ "Guardian of nature": {
+  "summary": "A nature spirit transforms you for a minute: Primal Beast grants speed, darkvision, Strength attack advantage, and +1d6 force on weapon hits, while Great Tree grants temporary hit points, Constitution, Dexterity, and Wisdom advantages, and hindering ground.",
+  "mech": {
+   "save": null
+  }
+ },
+ "Gust": {
+  "summary": "Stir the air: shove one creature 5 feet on a failed Strength save, hurl a small loose object up to 10 feet at a creature, or create a harmless breeze with sensory effects."
+ },
+ "Healing spirit": {
+  "higher": "Healing rises by 1d6 for each slot level above 2nd.",
+  "summary": "Call a spirit into a 5-foot cube that restores 1d6 hit points to creatures entering or starting turns there, excluding undead and constructs. Move it 30 feet as a bonus action until concentration ends."
+ },
+ "Holy weapon": {
+  "summary": "A touched weapon sheds light and deals an extra 2d8 radiant. As a bonus action, dismiss it for a 30-foot burst: 4d8 radiant and blinded on a failed Constitution save, half damage and no blindness on success.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "4d8",
+     "type": "radiant"
+    }
+   ],
+   "saveEffect": "half damage and not blinded"
+  }
+ },
+ "Ice knife": {
+  "higher": "Cold burst damage rises by 1d6 for each slot level above 1st.",
+  "summary": "Hurl a shard of ice as a ranged spell attack for 1d10 piercing on a hit. Hit or miss, it then explodes: the target and each creature within 5 feet of it take 2d6 cold unless they succeed on a Dexterity save.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "2d6",
+     "type": "cold"
+    },
+    {
+     "dice": "1d10",
+     "type": "piercing"
+    }
+   ]
+  }
+ },
+ "Illusory dragon": {
+  "summary": "Weave a Huge shadow dragon for a minute: viewers save or fear it, and it breathes a 60-foot cone dealing 7d6 of a chosen energy type, half on an Intelligence save. The illusion resists inspection and ignores all damage and conditions.",
+  "mech": {
+   "saveEffect": "on success, not frightened; the breath is a separate Intelligence save (see summary)"
+  }
+ },
+ "Immolation": {
+  "summary": "Flames wreathe one creature: 8d6 fire, half on a Dexterity save. On a failure it keeps burning and repeats the save at the end of each of its turns, taking 4d6 fire on a failure and ending the spell on a success. Nonmagical means can't put the flames out, and a creature it kills turns to ash.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "8d6",
+     "type": "fire"
+    }
+   ]
+  }
+ },
+ "Infernal calling": {
+  "higher": "Maximum devil challenge rating rises by 1 for each slot level above 5th.",
+  "summary": "Summon a devil of challenge rating 6 or lower that obeys commands suiting its desires or a contested Charisma check, with advantage if you speak its true name. Failed checks free it from commands; lost concentration leaves a freed devil acting freely for 3d6 minutes. A devil's talisman guarantees obedience at +1 challenge."
+ },
+ "Infestation": {
+  "summary": "Parasites force a Constitution save: 1d6 poison and a random 5-foot stumble on failure. Damage grows at 5th, 11th, and 17th level."
+ },
+ "Investiture of flame": {
+  "summary": "Wreathe yourself in flame for 10 minutes: immunity to fire, resistance to cold, 1d10 fire to nearby foes each round, and hurled 15-foot lines dealing 4d8 fire, half on a Dexterity save.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "4d8",
+     "type": "fire"
+    }
+   ],
+   "area": "15-foot line, 5 feet wide"
+  }
+ },
+ "Investiture of ice": {
+  "summary": "Wreathe yourself in ice for 10 minutes: immunity to cold, resistance to fire, icy difficult terrain around you, and a 15-foot cone breath dealing 4d6 cold, half on a Constitution save, slowing failures.",
+  "mech": {
+   "area": "15-foot cone"
+  }
+ },
+ "Investiture of stone": {
+  "summary": "Wreathe yourself in stone for 10 minutes: resist nonmagical bludgeoning, piercing, and slashing; quake to knock foes prone; glide through earth and stone, ending turns outside it.",
+  "mech": {
+   "area": "15-foot radius"
+  }
+ },
+ "Investiture of wind": {
+  "summary": "Wreathe yourself in wind for 10 minutes: ranged attacks falter against you, fly 60 feet, and blast a 15-foot cube for 2d10 bludgeoning, half on a Constitution save, hurling failures.",
+  "mech": {
+   "area": "15-foot cube"
+  }
+ },
+ "Invulnerability": {
+  "summary": "Become immune to all damage for up to 10 minutes, consuming 500 gp of adamantine."
+ },
+ "Life transference": {
+  "higher": "Damage rises by 1d8 for each slot level above 3rd, raising healing with it.",
+  "summary": "Take 4d8 necrotic damage to heal another creature for twice the amount you suffered."
+ },
+ "Maddening darkness": {
+  "summary": "Fill a 60-foot sphere with light-proof darkness and maddening shrieks: creatures starting turns inside take 8d8 psychic, half on a Wisdom save."
+ },
+ "Maelstrom": {
+  "summary": "Conjure a 30-foot-radius, 5-foot-deep vortex of difficult water. Creatures starting turns inside save or take 6d6 bludgeoning and wash 10 feet toward the center.",
+  "mech": {
+   "area": "30-foot radius"
+  }
+ },
+ "Magic stone": {
+  "summary": "Enchant up to three pebbles to hurl or sling with your spell attack bonus, dealing 1d6 plus your spellcasting modifier on hit as a ranged spell attack.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "1d6",
+     "type": "bludgeoning"
+    }
+   ]
+  }
+ },
+ "Mass polymorph": {
+  "summary": "Turn up to ten visible creatures into beasts of suitable challenge until concentration ends. Unwilling targets resist with Wisdom; shapechangers auto-succeed. Subjects keep alignment, personality, and hit points plus temporary hit points."
+ },
+ "Maximilian's earthen grasp": {
+  "summary": "A soil hand grabs a creature within 5 feet of it: 2d6 bludgeoning and restrained on a failed Strength save. As an action you can crush the restrained target (Strength save, 2d6 bludgeoning, half on success) or move the hand. The target escapes with a Strength check as its action.",
+  "mech": {
+   "saveEffect": "on success, no damage and not restrained"
+  }
+ },
+ "Melf's minute meteors": {
+  "higher": "Conjure two extra meteors for each slot level above 3rd.",
+  "summary": "Six orbiting meteors last 10 minutes while you concentrate. Fling one or two per bonus action up to 120 feet; each bursts for 2d6 fire within 5 feet, half on a Dexterity save."
+ },
+ "Mental prison": {
+  "summary": "One creature makes an Intelligence save (automatic success if immune to charm) and takes 5d10 psychic either way; a success ends the spell. On a failure it is restrained in an illusion only it perceives; moving out of it, or attacking or reaching through it, deals 10d10 psychic and ends the spell.",
+  "mech": {
+   "saveEffect": "on success, still takes the 5d10 psychic and the spell ends"
+  }
+ },
+ "Mighty fortress": {
+  "summary": "Raise a 120-foot-square stone fortress with turrets, walls, doors, and a keep from a 500 gp diamond, standing for a week of siege shelter."
+ },
+ "Mind spike": {
+  "higher": "Damage rises by 1d6 for each slot level above 2nd.",
+  "mech": {
+   "conditions": null
+  },
+  "summary": "Probe a mind for 3d8 psychic, half on a Wisdom save. On failure you always know its location on your plane, and invisibility gives it nothing against you."
+ },
+ "Mold earth": {
+  "summary": "Shape dirt or stone in a 5-foot cube: dig or shift loose earth, paint lasting words and images, or set difficult terrain for an hour."
+ },
+ "Negative energy flood": {
+  "summary": "Lash a living creature for 5d12 necrotic, half on a Constitution save. A creature it kills rises as a zombie at the start of your next turn and pursues the nearest creature it can see. Cast on an undead instead, it gains half of a 5d12 roll as temporary hit points."
+ },
+ "Power word pain": {
+  "summary": "Cripple a creature of 100 hit points or fewer that is not charm-immune: speed capped at 10 feet, disadvantage on attacks, checks, and non-Constitution saves, and casting requires a Constitution save. Repeat Constitution saves end it."
+ },
+ "Primal savagery": {
+  "summary": "Grow fangs or claws for a melee spell attack dealing 1d10 acid within 5 feet. Damage grows at 5th, 11th, and 17th level."
+ },
+ "Primordial ward": {
+  "summary": "Resist acid, cold, fire, lightning, and thunder. As a reaction to one such hit, gain immunity to it until your next turn ends the spell."
+ },
+ "Psychic scream": {
+  "summary": "Blast up to ten minds of Intelligence 3 or more for 14d6 psychic, half on an Intelligence save; failures are stunned until they repeat the save. Victims' heads may explode from the pain."
+ },
+ "Pyrotechnics": {
+  "summary": "Turn a 5-foot-cube fire into blinding fireworks, Constitution save or blinded, or into a 20-foot-radius smoke cloud that heavily obscures for a minute."
+ },
+ "Scatter": {
+  "summary": "Teleport up to five willing or Wisdom-resisting creatures to visible ground or floors within 120 feet of you."
+ },
+ "Shadow blade": {
+  "higher": "Blade deals 3d8 at 3rd-4th level, 4d8 at 5th-6th, and 5d8 at 7th level or higher.",
+  "summary": "Weave a 2d8 psychic sword with finesse, light, and thrown range that you resummon with a bonus action. Strikes have advantage in dim light or darkness."
+ },
+ "Shadow of moil": {
+  "summary": "Wreathing shadows heavily obscure you, dim nearby light, grant radiant resistance, and lash attackers within 10 feet for 2d8 necrotic."
+ },
+ "Shape water": {
+  "summary": "Move water 5 feet unharmed, sculpt lasting shapes, recolor it, or freeze it when unattended. Hold two lasting effects at once."
+ },
+ "Sickening radiance": {
+  "summary": "A 30-foot sphere of dim green light burns entrants and starters for 4d10 radiant plus a level of exhaustion on a failed Constitution save. Victims glow, defeating invisibility."
+ },
+ "Skill empowerment": {
+  "summary": "Grant a willing creature expertise, doubling proficiency, in one of its proficient skills for the duration."
+ },
+ "Skywrite": {
+  "summary": "Write up to ten cloud words in the sky lasting up to an hour of concentration. Strong wind ends the spell."
+ },
+ "Snare": {
+  "summary": "Hide a 5-foot-radius rope trap for 8 hours: the trigger hoists a creature upside down, restrained, until freed by checks or escape."
+ },
+ "Snilloc's snowball swarm": {
+  "higher": "Damage rises by 1d6 for each slot level above 1st.",
+  "summary": "A 5-foot-radius burst of snowballs deals 3d6 cold, half on a Dexterity save."
+ },
+ "Soul cage": {
+  "summary": "Snatch a dying humanoid's soul within 60 feet as a reaction, trapping it 8 hours in a 100 gp silver cage. Spend up to six uses to drain 2d8 healing, demand truthful answers, gain advantage from its experience, or spy through its remembered places."
+ },
+ "Steel wind strike": {
+  "summary": "Strike up to five creatures with melee spell attacks for 6d10 force each, then teleport beside one of them."
+ },
+ "Storm sphere": {
+  "higher": "Bolt and storm damage each rise by 1d6 for each slot level above 4th.",
+  "summary": "Raise a 20-foot storm sphere of difficult air: 2d6 bludgeoning to entrants and enders on a failed Strength save. Hurl lightning as ranged spell attacks for 4d6 within 60 feet.",
+  "mech": {
+   "attack": null,
+   "damage": [
+    {
+     "dice": "2d6",
+     "type": "bludgeoning"
+    }
+   ]
+  }
+ },
+ "Summon greater demon": {
+  "higher": "Maximum demon challenge rating rises by 1 for each slot level above 4th.",
+  "summary": "Conjure a demon of challenge rating 5 or lower that obeys your commands while it fails Charisma saves, disadvantaged if you speak its true name. Success frees it to hunt non-demons; lost concentration leaves it rampaging for 1d6 rounds. A blood circle bars it from you."
+ },
+ "Summon lesser demons": {
+  "higher": "Summon twice as many demons with a 6th or 7th level slot, three times as many with an 8th or 9th.",
+  "summary": "Roll 1d6 for two demons of challenge rating 1 or lower, four of half or lower, or eight of quarter or lower. They are hostile to all, and a blood circle bars them from you."
+ },
+ "Synaptic static": {
+  "summary": "Psychic blast in a 20-foot sphere deals 8d6 psychic, half on an Intelligence save; minds of 2 or less are immune. Failures subtract a d6 from attacks, checks, and concentration saves for a minute, repeat save ends."
+ },
+ "Temple of the gods": {
+  "summary": "Raise a 120-foot temple for a day barring chosen celestials, elementals, fey, fiends, or undead unless they save, penalizing their rolls inside. Healing within gains your Wisdom bonus. Daily casting for a year makes it permanent."
+ },
+ "Tenser's transformation": {
+  "summary": "Trade spellcasting for martial might: 50 temporary hit points, weapon attack advantage, +2d12 force per weapon hit, all armor and weapon proficiencies, Strength and Constitution save proficiency, and doubled attacks. Afterwards save or suffer exhaustion."
+ },
+ "Thunder step": {
+  "higher": "Damage rises by 1d10 for each slot level above 3rd.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "3d10",
+     "type": "thunder"
+    }
+   ],
+   "save": "con",
+   "saveEffect": "half damage",
+   "scaling": {
+    "perSlotLevelDice": "1d10"
+   }
+  },
+  "summary": "Teleport 90 feet with a willing passenger, leaving a blast dealing 3d10 thunder, half on a Constitution save. You can carry gear and objects within weight limits."
+ },
+ "Thunderclap": {
+  "mech": {
+   "damage": [
+    {
+     "dice": "1d6",
+     "type": "thunder"
+    }
+   ],
+   "save": "con",
+   "scaling": {
+    "cantripTiers": [
+     "2d6",
+     "3d6",
+     "4d6"
+    ]
+   }
+  },
+  "summary": "A burst audible 100 feet out deals 1d6 thunder to all nearby creatures on a failed Constitution save. Damage grows at 5th, 11th, and 17th level."
+ },
+ "Tidal wave": {
+  "summary": "A 30-by-10-foot wave crashes for 4d8 bludgeoning and knocks victims prone; a Dexterity save halves damage and spares footing."
+ },
+ "Tiny servant": {
+  "higher": "Animate two extra objects for each slot level above 3rd.",
+  "summary": "Animate a Tiny object into a servant with AC 15, 10 hit points, blindsight, and a 1d4+3 slam. Command it mentally within 120 feet as a bonus action for 8 hours."
+ },
+ "Toll the dead": {
+  "summary": "A dolorous bell tolls: Wisdom save or 1d8 necrotic, or 1d12 if the target is already hurt. Damage grows at 5th, 11th, and 17th level.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "1d8",
+     "type": "necrotic"
+    }
+   ]
+  }
+ },
+ "Transmute rock": {
+  "summary": "Turn 40-foot-cube stone into sinking mud that restrains on a failed Strength save, or mud into binding rock that restrains on a failed Dexterity save until broken. Ceiling mud falls for 4d8 bludgeoning, half on a Dexterity save.",
+  "mech": {
+   "damage": null,
+   "saveEffect": null
+  }
+ },
+ "Vitriolic sphere": {
+  "higher": "Initial damage rises by 2d4 for each slot level above 4th.",
+  "summary": "A 20-foot sphere of acid deals 10d4 now plus 5d4 at the end of the victim's next turn. A Dexterity save halves the first blast and negates the rest.",
+  "mech": {
+   "damage": [
+    {
+     "dice": "10d4",
+     "type": "acid"
+    }
+   ],
+   "saveEffect": "half damage (initial 10d4 only)"
+  }
+ },
+ "Wall of light": {
+  "higher": "Damage and beam damage rise by 1d8 for each slot level above 4th.",
+  "summary": "A 60-by-10-foot radiant wall blocks sight and burns entrants for 4d8, half on a Constitution save, blinding failures. Fire beams as ranged spell attacks for 4d8, shrinking the wall.",
+  "mech": {
+   "attack": null
+  }
+ },
+ "Wall of sand": {
+  "summary": "A 30-foot sand wall blocks sight but not movement. Inside, creatures are blinded and pay 3 feet of movement per foot."
+ },
+ "Wall of water": {
+  "summary": "A 30-foot water wall, free-standing or ringed: ranged attacks through it falter, fire damage halves, and cold freezes sections solid.",
+  "mech": {
+   "area": null
+  }
+ },
+ "Warding wind": {
+  "summary": "A 10-foot wind shell deafens those inside, snuffs small flames, bars vapors, slows foes, and weakens passing arrows and bolts."
+ },
+ "Watery sphere": {
+  "summary": "A 5-foot sphere of water traps the unwary, restrained and engulfed on a failed Strength save. Ram it into foes or carry it; spills knock victims prone."
+ },
+ "Whirlwind": {
+  "summary": "A 10-foot-radius, 30-foot-high whirlwind you steer 30 feet per round deals 10d6 bludgeoning, half on a Dexterity save. Failures are restrained, lifted, and hurled when freed."
+ },
+ "Word of radiance": {
+  "summary": "Burning words sear chosen nearby creatures for 1d6 radiant on a failed Constitution save. Damage grows at 5th, 11th, and 17th level."
+ },
+ "Wrath of nature": {
+  "summary": "Animate a 60-foot cube of wilds: whipping branches for 4d6 slashing, grasping roots that restrain, and hurled rocks as ranged spell attacks for 3d8 that knock prone. Each effect repeats on your turns.",
+  "mech": {
+   "attack": null,
+   "damage": [
+    {
+     "dice": "4d6",
+     "type": "slashing"
+    }
+   ],
+   "conditions": null
+  }
+ },
+ "Zephyr strike": {
+  "summary": "Move too fast to catch: no opportunity attacks, and once strike with advantage for +1d8 force, then sprint 30 feet further that turn."
+ }
+}

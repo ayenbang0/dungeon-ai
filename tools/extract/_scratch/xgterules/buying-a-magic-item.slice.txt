@@ -1,0 +1,115 @@
+# Buying a Magic Item slice lines 14-128
+[p127 s9.1] BUYING A MAGIC ITEM
+[p127 s9.1] Purchasing a magic item requires time and money to
+[p127 s9.1] seek out and contact people willing to sell items. Even
+[p127 s9.6] then, there is no guarantee a seller will have the items a
+[p127 s9.6] character desires.
+[p127 s10.8] Resources. Finding magic items to purchase requires
+[p127 s10.8] at least one workweek of effort and 100 gp in expenses.
+[p127 s10.8] Spending more time and money increases your chance
+[p127 s10.8] of finding a high-quality item.
+[p127 s10.2] Resolution. A character seeking to buy a magic item
+[p127 s10.2] makes a Charisma (Persuasion) check to determine
+[p127 s10.2] the quality of the seller found. The character gains a
+[p127 s10.2] +l bonus on the check for every workweek beyond the
+[p127 s9.6] first that is spent seeking a seller and a +1 bonus for
+[p127 s9.6] every additional 100 gp spent on the search, up to a
+[p127 s9.6] maximum bonus of +10. The monetary cost includes
+[p127 s9.6] a wealthy lifestyle, for a buyer must impress potential
+[p127 s9.6] business partners.
+[p127 s9.6] As shown on the Buying Magic Items table, the total of
+[p127 s9.6] the check dictates which table in the Dungeon Master's
+[p127 s9.6] Guide to roll on to determine which items are on the
+[p127 s9.6] market. Or you can roll for items from any table associ-
+[p127 s9.6] ated with a lower total on the Buying Magic Items table.
+[p127 s9.6] As a further option to reflect the availability of items
+[p127 s9.6] in your campaign, you can apply a -10 penalty for low
+[p127 s9.6] magic campaigns or a +10 bonus for high magic cam-
+[p127 s9.6] paigns. Furthermore, you can double magic item costs
+[p127 s9.6] in low magic campaigns.
+[p127 s9.7] Using the Magic Item Price table, you then assign
+[p127 s9.7] prices to the available items, based on their rarity.
+[p127 s9.7] Halve the price of a ny consumable item, such as a po-
+[p127 s9.6] tion or a scroll, when using the table to determine a n
+[p127 s9.6] asking price.
+[p127 s9.2] You have final say in determining which items are for
+[p127 s9.2] sale and their final price, no matter what the tables say.
+[p127 s11.0] If the characters seek a specific magic item, first
+[p127 s11.0] decide if it's an item you want to allow in your game. If
+[p127 s11.0] so, include the desired item among the items for sale
+[p127 s11.0] on a check total of 10 or higher if the item is common,
+[p127 s9.6] 15 or higher if it is uncommon, 20 or higher if it is rare,
+[p127 s9.6] 25 or higher if it is very rare, and 30 or higher if it is
+[p127 s9.6] legendary.
+[p127 s7.5] CHAPTER 2 I DUNC EON MASTER'S TOOLS
+[p127 s8.5] BUYING MAGIC ITEMS
+[p127 s8.6] Check
+[p127 s8.4] Total
+[p127 s8.9] 1-5
+[p127 s8.6] 6-10
+[p127 s8.6] 11-15
+[p127 s8.6] 16-20
+[p127 s8.6] 21-25
+[p127 s8.6] 26-30
+[p127 s8.6] 31-35
+[p127 s8.6] 36-40
+[p127 s8.6] 41+
+[p127 s8.6] Items Acquired
+[p127 s8.5] Roll 1d6 times on Magic Item Table A.
+[p127 s8.5] Roll 1d4 times on Magic Item Table B.
+[p127 s8.4] Roll 1d4 times on Magic Item Table C.
+[p127 s8.4] Roll 1d4 times on Magic Item Table D.
+[p127 s8.4] Roll 1d4 times on Magic Item Table E.
+[p127 s8.4] Roll 1d4 times on Magic Item Table F.
+[p127 s8.3] Roll 1d4 times on Magic Item Table G.
+[p127 s8.4] Roll 1d4 times on Magic Item Table H .
+[p127 s8.4] Roll 1d4 times on Magic Item Table I.
+[p127 s8.6] MAGIC ITEM PRICE
+[p127 s8.6] Rarity
+[p127 s8.8] Common
+[p127 s8.7] Uncommon
+[p127 s8.6] Rare
+[p127 s8.6] Very rare
+[p127 s8.6] Legendary
+[p127 s8.6] Asking Price*
+[p127 s8.6] (1d6 + 1) x 10 gp
+[p127 s8.6] ldG x 100 gp
+[p127 s8.6] 2dl0 x 1,000 gp
+[p127 s8.6] (1d4 + 1) x 10,000 gp
+[p127 s8.6] 2d6 x 25,000 gp
+[p127 s3.8] ·~H alved for a consumable item like a potion or scroll
+[p127 s10.3] Complications. The magic item trade is fraught with
+[p127 s10.3] peril. The large sums of money involved and the power
+[p127 s10.3] offered by magic items attract thieves, con a rtists, and
+[p127 s10.3] other villains. If you want to make things more interest-
+[p127 s10.3] ing for the characters, roll on the Magic Item Purchase
+[p127 s10.3] Complications table or invent your own complication.
+[p127 s8.6] MAGIC ITEM PURCHASE COMPLICATIONS
+[p127 s9.3] dl2
+[p127 s9.3] Complication
+[p127 s8.7] The item is a fake, planted by an enemy.*
+[p127 s8.7] 2
+[p127 s8.7] The item is stolen by the party's enemies.*
+[p127 s8.6] 3
+[p127 s8.6] The item is cursed by a god.
+[p127 s8.6] 4
+[p127 s8.6] The item's original owner will kill to reclaim it; the
+[p127 s8.6] party's enemies spread news of its sale.*
+[p127 s8.6] 5
+[p127 s8.6] The item is at the center of a dark prophecy.
+[p127 s8.6] 6
+[p127 s8.6] The seller is murdered before the sale.*
+[p127 s8.6] 7
+[p127 s8.6] The seller is a devil looking to make a bargain.
+[p127 s8.6] 8
+[p127 s8.6] The item is the key to freeing an evil entity.
+[p127 s8.6] 9
+[p127 s8.6] A third party bids on the item, doubling its price.*
+[p127 s8.6] 10
+[p127 s8.6] The item is an enslaved, intelligent entity.
+[p127 s7.9] 11
+[p127 s7.9] The item is tied to a cult.
+[p127 s7.9] 12
+[p127 s7.9] The party's enemies spread rumors that the item is
+[p127 s7.9] an artifact of evil.*
+[p127 s8.6] *Might involve a rival

@@ -1,0 +1,10 @@
+# Spell-Refueling Ring slice lines 136-145
+[p24 s9.4] SPELL-REFUELING RING
+[p24 s9.4] Prerequisite: 6th-level artificer
+[p24 s9.4] Item: A ring (requires attunement)
+[p24 s9.4] While wearing this ring, the creature can recover
+[p24 s9.4] one expended spell slot as an action. The recovered
+[p24 s9.4] slot can be of 3rd level or lower. Once used, the ring
+[p24 s9.4] can't be used again until the next dawn.
+[p24 s7.2] C HAPTER 1 I C HARACTER OPTIONS
+

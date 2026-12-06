@@ -1,0 +1,109 @@
+# Overstocking an Adventure (xanathar-s-guide-to-everything pp137-137) tables=[]
+[p137 s8.6] 3. Choose a magic item of any rarity for which the entry
+[p137 s8.6] in this row is not 0.
+[p137 s8.6] 4. When the characters obtain an item, modify your
+[p137 s8.6] notes to indicate which part of your budget this expen-
+[p137 s8.6] diture came from by subtracting 1 from the appropri-
+[p137 s8.6] ate entry on the table.
+[p137 s9.5] In the future, if you choose an item of a rarity that's
+[p137 s9.5] not available in the current tier but is still available in
+[p137 s8.6] a lower tier, deduct the item from the lower tier. If all
+[p137 s8.6] lower tiers also have no items available of a given rarity,
+[p137 s8.6] deduct the item from a higher tier.
+[p137 s9.2] CHOOSING ITEMS PIECEMEA L
+[p137 s9.2] If you prefer a more free-form method of choosing magic
+[p137 s9.2] items, simply select each magic item you want to give
+[p137 s9.2] out; then, when the characters acquire one, deduct it
+[p137 s9.2] from the M agic Items Awarded by R arity table in your
+[p137 s9.2] notes. Whenever you do so, start with the lowest tier,
+[p137 s9.2] and deduct the item from the first number you come
+[p137 s9.2] across in the appropriate rarity column for the item ,
+[p137 s9.2] whether its minor or major. If that tier doesn't have a
+[p137 s9.2] number greater than 0 for that rarity, go up a tier until
+[p137 s9.2] you find one that does, and deduct the magic item from
+[p137 s8.8] that number. Following this process, you will zero out
+[p137 s8.8] each row of the table in order, going from the lowest lev-
+[p137 s8.8] els to the highest.
+[p137 s8.4] O VERSTOCKING AN ADVENTURE
+[p137 s8.4] The magic item tables in this section are based on the
+[p137 s8.4] number of items the characters are expected to receive,
+[p137 s8.4] not the number of items that are available in an adven-
+[p137 s8.4] ture. When creating or modifying an adventure, assume
+[p137 s8.4] that the characters won't find all the items you place in
+[p137 s8.4] it, unless most of the loot is in easy-to-find locations.
+[p137 s8.4] H ere's a good ru le of thumb: an adventure can include a
+[p137 s8.4] number of items that's 25 percent higher than the num-
+[p137 s8.4] bers in the tables (round up). For example, an adventure
+[p137 s8.4] designed to take characters from 1st to 4th level might
+[p137 s8.4] include fourteen items rather than eleven, in the expec-
+[p137 s8.4] tation that three of those items won't be found.
+[p137 s7.5] ARE M ACIC ITEMS NECESSARY I N A CAMPAIG N ?
+[p137 s7.5] The D&D game is built on the assumption that magic
+[p137 s8.5] items appear sporadically and that they are always a boon,
+[p137 s8.5] unless an item bears a curse. Characters and monsters are
+[p137 s8.5] built to face each other without the help of magic items,
+[p137 s8.5] which means that having a magic item always makes a
+[p137 s8.5] character more powerful or versatile than a generic char-
+[p137 s8.5] acter of the same level. As DM, you never have to worry
+[p137 s8.5] about awarding magic items just so the characters can
+[p137 s8.5] keep up with the campaign's threats. Magic items are truly
+[p137 s8.5] prizes. Are they useful? Absolutely. Are they necessary? No.
+[p137 s8.5] Magic items can go from nice to necessary in the rare
+[p137 s8.5] group that has no spellcasters, no monk, and no N PCs
+[p137 s8.5] capable of casting magic weapon. Having no magic makes
+[p137 s8.5] it extremely difficult for a party to overcome monsters that
+[p137 s8.5] have resistances or immunity to nonmagical damage. In
+[p137 s8.5] such a game, you'll want to be generous with magic weap-
+[p137 s8.5] ons or else avoid usi ng such monsters.
+[p137 s6.9] CHAPTER 2 I DUKGEON MASTER'S TOOLS
+[p137 s11.3] COMMON MAGIC ITEMS
+[p137 s9.1] The Dungeon Master's Guide includes many magic
+[p137 s9.1] items of every rarity. The one exception are common
+[p137 s9.1] items; that book includes few of them. This section intro-
+[p137 s9.1] duces more of them to the game. These items seldom in-
+[p137 s9.1] crease a character's power, but they are likely to amuse
+[p137 s9.1] players and provide fun roleplaying opportunities.
+[p137 s9.2] The magic items are presented in alphabetical order.
+[p137 s9.1] ARMOR OF GLEAMING
+[p137 s10.1] Armor (any m edium or heavy), common
+[p137 s9.1] This armor never gets dirty.
+[p137 s8.9] BEAD OF NOURISHMENT
+[p137 s8.9] Wondrous item, common
+[p137 s9.2] This spongy, flavorless, gelatinous bead dissolves on
+[p137 s9.2] your tongue and provides as much nourishment as 1 day
+[p137 s9.2] of rations.
+[p137 s8.9] BEAD OF REFRESHMENT
+[p137 s8.9] Wondrous item, common
+[p137 s9.1] This spongy, flavorless, gelatinous bead dissolves in
+[p137 s9.1] liquid, transforming up to a pint of the liquid into fresh,
+[p137 s9.1] cold drinking water. The bead has no effect on magical
+[p137 s9.1] liquids or harmful substances such as poison.
+[p137 s8.4] B OOT S OF FALSE TRACKS
+[p137 s8.4] Wondrous item, common
+[p137 s8.8] Only humanoids can wear these boots. While wearing
+[p137 s8.8] the boots, you can choose to have them leave tracks like
+[p137 s8.8] those of another kind of humanoid of your size.
+[p137 s9.1] CANDLE OF THE DEEP
+[p137 s9.1] Wondrous item, common
+[p137 s9.1] The flame of this candle is not extinguished when
+[p137 s9.1] immersed in water. lt gives off light and heat like a nor-
+[p137 s9.1] mal candle.
+[p137 s9.5] CAST-OFF ARMOR
+[p137 s9.5] Armor (light, medium, or heavy), common
+[p137 s8.6] You can doff this armor as an action.
+[p137 s9.2] CHARLATAN'S DIE
+[p137 s9.2] Wondrous item, common (requires attunement)
+[p137 s9.0] Whenever you roll this six-sided die, you can control
+[p137 s9.0] which number it rolls.
+[p137 s9.2] CLOAK OF BILLOWING
+[p137 s9.2] Wondrous item, common
+[p137 s9.2] While wearing this cloak, you can use a bonus action to
+[p137 s8.6] make it billow dramatically.
+[p137 s9.1] CLOAK OF MANY FASHIONS
+[p137 s9.1] Wondrous item, common
+[p137 s9.1] While wearing this cloak, you can use a bonus action to
+[p137 s9.1] change the style, color, and apparent quality of the gar-
+[p137 s9.1] ment. The cloak's weight doesn't change. Regardless of
+[p137 s9.1] its appearance, the cloak can't be anything but a cloak.
+[p137 s9.1] Although it can duplicate the appearance of other magic
+[p137 s9.1] cloaks, it doesn't gain their magical properties.

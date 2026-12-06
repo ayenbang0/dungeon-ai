@@ -1,0 +1,77 @@
+# Battle Master Builds (tasha-s-cauldron-of-everything pp48-48) tables=[]
+[p48 s9.8] HOPLITE
+[p48 s9.1] Fighting Style: Defense, Thrown Weapon Fighting*
+[p48 s9.1] Maneuvers: Brace,* Lunging Attack, Parry, Preci
+[p48 s9.4] sion Attack
+[p48 s9.4] Feats: Athlete, Grappler, Polearm Master, Sentinel,
+[p48 s9.4] Shield Master
+[p48 s9.4] With spear and shield, you follow in the footsteps of
+[p48 s9.4] the heroes of ages past. You rely on discipline and
+[p48 s9.4] athle.ticism to overcome improbable odds. Whether
+[p48 s9.4] fighting in ranks alongside your comrades or squar
+[p48 s9.4] ing off as a lone warrior, you're equal to the task.
+[p48 s9.8] LANCER
+[p48 s9.1] Fighting Style: Dueling
+[p48 s9.1] Maneuvers: Lunging Attack, Menacing Attack, Pre
+[p48 s9.4] cision Attack, Pushing Attack
+[p48 s9.4] Feats: Heavy Armor Master, Mounted Combatant,
+[p48 s9.4] Savage Attacker
+[p48 s9.4] When the cavalry is called in, that means you. You
+[p48 s9.4] ride out to greet your enemy with the point of your
+[p48 s9.4] weapon. As you charge, the ground trembles, and
+[p48 s9.4] only the heaviest blows can deter you.
+[p48 s9.8] OUTRIDER
+[p48 s9.1] Fighting Style: Archery
+[p48 s9.1] Maneuvers: Ambush,* Distracting Strike, Goading
+[p48 s9.4] Attack, Precision Attack, Quick Toss*
+[p48 s9.4] Feats: Alert, Crossbow Expert, Mounted Combat-
+[p48 s9.4] ant, Observant, Sharpshooter
+[p48 s9.4] You find freedom in the saddle and a companion
+[p48 s9.4] in your mount. A headlong charge into combat is a
+[p48 s9.4] blunt instrument for oafs. You prefer mobility and
+[p48 s9.4] range, opting to find advantageous positions that al
+[p48 s9.4] low you to deal with foes at full gallop while evading
+[p48 s9.4] the most dangerous threats.
+[p48 s9.8] PUGILIST
+[p48 s9.1] Fighting Style: Unarmed Fighting*
+[p48 s9.1] Maneuvers: Disarming Attack, Evasive Footwork,
+[p48 s9.4] Grappling Strike,* Menacing Attack, Pushing At
+[p48 s9.4] tack, Riposte, Trip Attack
+[p48 s9.4] Feats: Athlete, Durable, Grappler, Savage Attacker,
+[p48 s9.4] Tavern Brawler
+[p48 s9.4] Where others rely on steel, you've got your fists.
+[p48 s9.4] Whether through training or experience, you've
+[p48 s9.4] developed a superior technique that can help you
+[p48 s9.4] overcome an enemy in an up-close fight.
+[p48 s9.8] SHOCK TROOPER
+[p48 s9.1] Fighting Style: Great Weapon Fighting
+[p48 s9.1] Maneuvers: Menacing Attack, Pushing Attack,
+[p48 s9.4] Sweeping Attack
+[p48 s9.4] Feats: Charger, Great Weapon Master, Heavy
+[p48 s9.4] Armor Master
+[p48 s5.5] S ... OCK TROOPER
+[p48 s9.4] Subtlety is not your style. You're trained to get
+[p48 s9.4] straight into the fighting, busting through enemy
+[p48 s9.4] lines and applying tremendous pressure quickly.
+[p48 s9.4] Those who ignore you in combat do so at their peril.
+[p48 s9.8] SKIRMISHER
+[p48 s9.1] Fighting Style: Archery, Thrown Weapon Fighting*
+[p48 s9.1] Maneuvers: Ambush,* Bait and Switch,* Distracting
+[p48 s9.4] Strike, Quick Toss*
+[p48 s9.4] Feats: Alert, Dual Wielder, Mobile, Skulker
+[p48 s9.4] You thrive amid the chaos of battle. You use your
+[p48 s9.4] mobility and versatility in combat to soften your ad
+[p48 s9.4] versaries and disrupt their formations. An enemy's
+[p48 s9.4] plan rarely survives contact with you.
+[p48 s9.8] STRATEGIST
+[p48 s9.1] Fighting Style: Defense
+[p48 s9.1] Maneuvers: Commander's Strike, Commanding
+[p48 s9.4] Presence,* Maneuvering Attack, Rally, Tactical
+[p48 s9.4] Assessment*
+[p48 s9.4] Feats: Inspiring Leader, Keen Mind, Linguist
+[p48 s9.4] To you, battles unfold like a game of chess. You un
+[p48 s9.4] derstand that strength and speed are important in
+[p48 s9.4] a fight, but it takes intellect and experience to know
+[p48 s9.4] how best to apply them. That's where you come in.
+[p48 s7.2] C HA PTER 1 I C H ARACT E R OPTIONS
+[p48 s7.2] 47

@@ -1,0 +1,54 @@
+# Enchanted Springs (tasha-s-cauldron-of-everything pp166-166) tables=[{'kind': 'roll100', 'name': 'Enchanted Springs Effects'}]
+[p166 s11.2] ENCHANTED SPRINGS
+[p166 s11.2] Enchanted springs brim with miraculous waters,
+[p166 s11.2] whether they tap into magical sources hidden be
+[p166 s11.2] neath the earth or they're blessed by eldritch beings.
+[p166 s11.2] Those who find these mystical sites might bathe or
+[p166 s11.2] drink from the pools and temporarily gain a mea
+[p166 s11.2] sure of the waters' magic. All manner of protectors
+[p166 s11.2] or covetous guardians might lurk around these
+[p166 s11.2] springs, driving off strangers or demanding a wor
+[p166 s11.2] thy price for access to the mystical waters.
+[p166 s9.4] While many enchanted springs bear the blessings
+[p166 s9.4] of wild gods or fey beings, some are tainted. These
+[p166 s9.4] might be waters that were long ago polluted by the
+[p166 s9.4] ichor of an evil entity. As with pristine enchanted
+[p166 s9.4] springs, folk seek out such defiled places, whether
+[p166 s9.4] to purify them or claim their foul powers.
+[p166 s9.4] Regardless of whether a spring is pure or tainted,
+[p166 s9.4] creatures might need to drink the water to experi
+[p166 s9.4] ence the spring's effects, simply touch the water, or
+[p166 s9.4] bathe in it for a minute to trigger an effect.
+[p166 s9.4] Bottling an enchanted spring's water removes its
+[p166 s9.4] magical properties, unless the bottle is a specially
+[p166 s9.4] prepared vial blessed by whatever being enchanted
+[p166 s9.4] the spring in the first place.
+[p166 s10.6] ENCHANTED SPR I N G EFFECTS
+[p166 s10.6] dl2 Effect
+[p166 s8.1] Any creature that touches or drinks the water of
+[p166 s8.1] this spring feels blessed. The creature gains the
+[p166 s8.1] benefits of a bless spell for 1 hour.
+[p166 s8.1] 2
+[p166 s8.1] Bathing in the spring covers a creature with a glow
+[p166 s8.1] ing coat of golden feathers. While the creature isn't
+[p166 s8.1] wearing armor, the feathers grant a + 1 bonus to
+[p166 s8.1] AC. The feathers vanish after 1d4 days.
+[p166 s8.1] 3
+[p166 s8.1] A creature that touches or drinks the water of this
+[p166 s8.1] spring develops an overwhelming desire to sing.
+[p166 s8.1] Every sentence the creature speaks for the next 24
+[p166 s8.1] hours rings with lyrical splendor, which grants it
+[p166 s8.1] advantage on all Charisma checks.
+[p166 s8.1] 4
+[p166 s8.1] Bathing in the spring grants a creature the benefits
+[p166 s8.1] of the greater restoration spell. As a side effect, the
+[p166 s8.1] creature's skin, hair, and eyes become a shimmer
+[p166 s8.1] ing golden color for 1d4 days.
+[p166 s8.1] 5
+[p166 s8.1] Bathing in the spring grants a creature the benefits
+[p166 s8.1] of the spider climb spell for 24 hours.
+[p166 s8.1] 6
+[p166 s8.1] A creature that touches or drinks the water of this
+[p166 s8.1] spring grows the tail of its favorite animal. The tail
+[p166 s8.1] is not under the creature's control; it moves or re
+[p166 s8.1] acts to emotions. The tail vanishes after 24 hours.

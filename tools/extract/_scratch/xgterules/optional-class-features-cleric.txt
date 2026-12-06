@@ -1,0 +1,427 @@
+# Optional Class Features (Cleric) (tasha-s-cauldron-of-everything pp31-35) tables=[]
+[p31 s9.4] SILVER TONGUE
+[p31 s9.4] 3rd-level College of Eloquence feature
+[p31 s9.4] You are a master at saying the right thing at the
+[p31 s9.4] right time. When you make a Charisma (Persua
+[p31 s9.4] sion) or Charisma (Deception) check, you can treat a
+[p31 s9.4] d20 roll of 9 or lower as a 10.
+[p31 s9.4] UNSETTLING WORDS
+[p31 s9.4] 3rd-level College of Eloquence feature
+[p31 s9.4] You can spin words laced with magic that unsettle
+[p31 s9.4] a creature and cause it to doubt itself. As a bonus
+[p31 s9.4] action, you can expend one use of your Bardic Inspi
+[p31 s9.4] ration and choose one creature you can see within
+[p31 s9.4] 60 feet of you. Roll the Bardic Inspiration die. The
+[p31 s9.4] creature must subtract the number rolled from the
+[p31 s9.4] next saving throw it makes before the start of your
+[p31 s9.4] next turn.
+[p31 s9.4] UNFAILING INSPIRATION
+[p31 s9.4] 6th-level College of Eloquence feature
+[p31 s9.4] Your inspiring words are so persuasive that others
+[p31 s9.4] feel driven to succeed. When a creature adds one
+[p31 s9.4] of your Bardic Inspiration dice to its ability check,
+[p31 s9.4] attack roll, or saving throw and the roll fails, the
+[p31 s9.4] creature can keep the Bardic Inspiration die.
+[p31 s9.4] UNIVERSAL SPEECH
+[p31 s9.4] 6th-level College of Eloquence feature
+[p31 s9.4] You gain the ability to make your speech intelligible
+[p31 s9.4] to any creature. As an action, choose one or more
+[p31 s9.4] creatures within 60 feet of you, up to a number
+[p31 s9.4] equal to your Charisma modifier (minimum of one
+[p31 s9.4] creature). The chosen creatures can magically un
+[p31 s9.4] derstand you, regardless of the language you speak,
+[p31 s9.4] for 1 hour.
+[p31 s9.4] Once you use this feature, you can't use it again
+[p31 s9.4] until you finish a long rest, unless you expend a
+[p31 s9.4] spell slot of any level to use it again.
+[p31 s9.4] INFECTIOUS INSPIRATION
+[p31 s9.4] 14th-level College of Eloquence feature
+[p31 s9.4] When you successfully inspire someone, the power
+[p31 s9.4] of your eloquence can now spread to someone else.
+[p31 s9.4] When a creature within 60 feet of you adds one of
+[p31 s9.4] your Bardic Inspiration dice to its ability check, at
+[p31 s9.4] tack roll, or saving throw and the roll succeeds, you
+[p31 s9.4] can use your reaction to encourage a different crea
+[p31 s9.4] ture (other than yourself) that can hear you within
+[p31 s9.4] 60 feet of you, giving it a Bardic Inspiration die with
+[p31 s9.4] out expending any of your Bardic Inspiration uses.
+[p31 s9.4] You can use this ·reaction a number of times equal
+[p31 s9.4] to your Charisma modifier (minimum of once), and
+[p31 s9.4] you regain all expended uses when you finish a
+[p31 s9.4] long rest.
+[p31 s7.2] 3 0
+[p31 s7.2] C H APTER 1 I CHARACTER OPTIONS
+[p31 s17.8] CLERIC
+[p31 s9.4] The cleric class receives new features and sub
+[p31 s9.4] classes in this section.
+[p31 s22.8] JI
+[p31 s12.9] OPTIONAL CLASS FEATURES
+[p31 s9.4] You gain class features in the Player's Handbook
+[p31 s9.4] when you reach certain levels in your class. This
+[p31 s9.4] section offers additional features that you can gain
+[p31 s9.4] as a cleric. Unlike the features in the Player's Hand
+[p31 s9.4] book, you don't gain the features here automatically.
+[p31 s9.4] Consulting with your DM, you decide whether to
+[p31 s9.4] gain a feature in this section if you meet the level re
+[p31 s9.4] quirement noted in the feature's description. These
+[p31 s9.4] features can be selected separately from one an
+[p31 s9.4] other; you can use some, all, or none of them.
+[p31 s9.4] If you take a feature that replaces another feature,
+[p31 s9.4] you gain no benefit from the replaced one and don't
+[p31 s9.4] qualify for anything in the game that requires it.
+[p31 s9.8] ADDITIONAL CLERIC SPELLS
+[p31 s9.4] 1st-level cleric feature
+[p31 s9.4] The spells in the following list expand the cleric
+[p31 s9.4] spell list in the Player's Handbook. The list is orga
+[p31 s9.4] nized by spell level, not character level. If a spell can
+[p31 s9.4] be cast as a ritual, the ritual tag appears after the
+[p31 s9.4] spell's name. Each spell is in the Player's Handbook,
+[p31 s9.4] unless it has an asterisk (a spell in chapter 3). Xana
+[p31 s9.4] thar's Guide to Everything also offers more spells.
+[p31 s7.7] 3 R D LEVEL
+[p31 s7.7] Aura of vitality
+[p31 s7.7] Spirit shroud"'
+[p31 s7.7] 4TH LEVEL
+[p31 s7.7] Aura of life
+[p31 s7.7] Aura of purity
+[p31 s7.7] STH LEVEL
+[p31 s7.7] Summon celestial*
+[p31 s7.7] 6TH LEVEL
+[p31 s7.7] Sunbeam
+[p31 s7.7] 8TH LEVEL
+[p31 s7.7] Sunburst
+[p31 s7.7] 9TH LEVEL
+[p31 s7.7] Power word heal
+[p31 s9.8] HARNESS DIVINE POWER
+[p31 s9.4] 2nd-level cleric feature
+[p31 s9.4] You can expend a use of your Channel Divinity
+[p31 s9.4] to fuel your spells. As a bonus action, you touch
+[p31 s9.4] your holy symbol, utter a prayer, and regain one
+[p31 s9.4] expended spell slot, the level of which can be no
+[p32 s9.4] higher than half your proficiency bonus (rounded
+[p32 s9.4] up). The number of times you can use this feature is
+[p32 s9.4] based on the level you've reached in this class: 2nd
+[p32 s9.4] level, once; 6th level, twice; and 18th level, thrice.
+[p32 s9.4] You regain all expended uses when you finish a
+[p32 s9.4] long rest.
+[p32 s9.8] CANTRIP VERSATILITY
+[p32 s9.4] 4th-level cleric feature
+[p32 s9.4] Whenever you reach a level in this class that grants
+[p32 s9.4] the Ability Score Improvement feature, you can
+[p32 s9.4] replace one cantrip you learned from this class's
+[p32 s9.4] Spellcasting feature with another cantrip from the
+[p32 s9.4] cleric spell list.
+[p32 s9.8] BLESSED STRIKES
+[p32 s9.4] 8th-level cleric feature, which replaces the Divine
+[p32 s9.4] Strike or Potent Spellcasting feature
+[p32 s9.4] You are blessed with divine might in battle. When a
+[p32 s9.4] creature takes damage from one of your can trips or
+[p32 s9.4] weapon attacks, you can also deal 1d8 radiant dam
+[p32 s9.4] age to that creature. Once you deal this damage, you
+[p32 s9.4] can't use this feature again until the start of your
+[p32 s9.4] next turn.
+[p32 s12.9] DIVINE DOMAINS
+[p32 s9.4] At 1st level, a cleric gains the Divine Domain fea
+[p32 s9.4] ture, which offers you the choice of a subclass. The
+[p32 s9.4] following options are available to you when making
+[p32 s9.4] that choice: Order Domain, Peace Domain, and Twi
+[p32 s9.4] light Domain.
+[p32 s9.8] ORDER DOMAIN
+[p32 s9.6] fi l.\lly, I.\ whole fl.\ith l.\bo1At coiori 1 i 1i&e the liǵe\.
+[p32 s13.9] TASHA
+[p32 s9.4] The Order Domain represents discipline, as well as
+[p32 s9.4] devotion to the laws that govern a society, an insti
+[p32 s9.4] tution, or a philosophy. Clerics of Order meditate on
+[p32 s9.4] logic and justice as they serve their gods, examples
+[p32 s9.4] of which appear in the Order Deities table.
+[p32 s9.4] Clerics of Order believe that well-crafted laws es
+[p32 s9.4] tablish legitimate hierarchies, and those selected by
+[p32 s9.4] law to lead must be obeyed. Those who obey must
+[p32 s9.4] do so to the best of their ability, and if those who
+[p32 s9.4] lead fail to protect the law, they must be replaced. In
+[p32 s9.4] this manner, law weaves a web of obligations that
+[p32 s9.4] create order and security in a chaotic multiverse.
+[p32 s5.5] A CLERIC HARNESSES
+[p32 s5.5] D IV I N E POWER.
+[p32 s10.6] ORDER DEITIES
+[p32 s10.6] Example Deity
+[p32 s8.1] Aureon
+[p32 s8.1] Bane
+[p32 s8.1] Maj ere
+[p32 s8.1] Pholtus
+[p32 s8.1] Tyr
+[p32 s8.1] Wee jas
+[p32 s9.4] DOMAIN SPELLS
+[p32 s10.6] Pantheon
+[p32 s8.1] Eberron
+[p32 s8.1] Forgotten Realms
+[p32 s8.1] Dragon lance
+[p32 s8.1] Greyhawk
+[p32 s8.1] Forgotten Realms
+[p32 s8.1] Greyhawk
+[p32 s9.4] 1st-level Order Domain feature
+[p32 s9.4] You gain domain spells at the cleric levels listed in
+[p32 s9.4] the Order Domain Spells table. See the Divine Do
+[p32 s9.4] main class feature in the Player's Handbook for how
+[p32 s9.4] domain spells work.
+[p32 s10.6] ORDER DOMAIN SPELLS
+[p32 s10.6] Cleric Level
+[p32 s8.1] 1 st
+[p32 s8.1] 3rd
+[p32 s10.6] Spells
+[p32 s7.7] command, heroism
+[p32 s7.7] hold person, zone of truth
+[p32 s8.1] 5th
+[p32 s8.1] mass healing word, slow
+[p32 s8.1] 7th
+[p32 s8.1] compulsion, locate creature
+[p32 s8.1] 9th
+[p32 s8.1] commune, dominate person
+[p32 s7.2] C HAPTER 1 I C H ARACTER OPTIONS
+[p32 s7.2] 3 1
+[p33 s5.5] 0RAGONBORN
+[p33 s5.5] CLERIC O F ORDER
+[p33 s9.4] BONUS PROFICIENCIES
+[p33 s9.4] 1st-level Order Domain feature
+[p33 s9.4] You gain proficiency with heavy armor. You also
+[p33 s9.4] gain proficiency in the Intimidation or Persuasion
+[p33 s9.4] skill (your choice).
+[p33 s9.4] VOICE OF AUTHORITY
+[p33 s9.4] 1st-level Order Domain feature
+[p33 s9.4] You can invoke the power of law to embolden an
+[p33 s9.4] ally to attack. If you cast a spell with a spell slot of
+[p33 s9.4] 1st level or higher and target an ally with the spell,
+[p33 s9.4] that ally can use their reaction immediately after the
+[p33 s9.4] spell to make one weapon attack against a creature
+[p33 s9.4] of your choice that you can see.
+[p33 s9.4] If the spell targets more than one ally, you choose
+[p33 s9.4] the ally who can make the attack.
+[p33 s9.4] CHANNEL DIVINITY: ORDER'S DEMAND
+[p33 s9.4] 2nd-level Order Domain feature
+[p33 s9.4] You can use your Channel Divinity to exert an intim
+[p33 s9.4] idating presence over others.
+[p33 s9.4] As an action, you present your holy symbol, and
+[p33 s9.4] each creature of your choice that can see or hear
+[p33 s9.4] you within 30 feet of you must succeed on a Wisdom
+[p33 s9.4] saving throw or be charmed by you until the end of
+[p33 s9.4] your next turn or until the charmed creature takes
+[p33 s9.4] any damage. You can also cause any of the charmed
+[p33 s9.4] creatures to drop what they are holding when they
+[p33 s9.4] fail the saving throw.
+[p33 s7.2] 32
+[p33 s7.2] C H APTE R 1 I CHARACTER OPTIONS
+[p33 s9.4] EMBODIMENT OF THE LAW
+[p33 s9.4] 6th-level Order Domain feature
+[p33 s9.4] You have become remarkably adept at channeling
+[p33 s9.4] magical energy to compel others.
+[p33 s9.4] If you cast a spell of the enchantment school using
+[p33 s9.4] a spell slot of 1st level or higher, you can change
+[p33 s9.4] the spell's casting time to 1 bonus action for this
+[p33 s9.4] casting, provided the spell's casting time is nor
+[p33 s9.4] mally 1 action.
+[p33 s9.4] You can use this feature a number of times equal
+[p33 s9.4] to your Wisdom modifier (minimum of once), and
+[p33 s9.4] you regain all expended uses of it when you finish a
+[p33 s9.4] long rest.
+[p33 s9.4] DIVINE STRIKE
+[p33 s9.4] 8th-level Order Domain feature
+[p33 s9.4] You gain the ability to infuse your weapon strikes
+[p33 s9.4] with divine energy. Once on each of your turns
+[p33 s9.4] when you hit a creature with a weapon attack, you
+[p33 s9.4] can cause the attack to deal an extra 1d8 psychic
+[p33 s9.4] damage to the target. When you reach 14th level, the
+[p33 s9.4] extra damage increases to 2d8.
+[p33 s9.4] ORDER'S WRATH
+[p33 s9.4] 17th-level Order Domain feature
+[p33 s9.4] Enemies you designate for destruction wilt under
+[p33 s9.4] the combined efforts of you and your allies. If you
+[p33 s9.4] deal your Divine Strike damage to a creature on
+[p33 s9.4] your turn, you can curse that creature until the
+[p33 s9.4] start of your next turn. The next time one of your
+[p33 s9.4] allies hits the cursed creature with an attack, the
+[p33 s9.4] target also takes 2d8 psychic damage, and the curse
+[p33 s9.4] ends. You can curse a creature in this way only
+[p33 s9.4] once per turn.
+[p33 s9.8] PEACE DOMAIN
+[p33 s9.6] H1J1ve the le pe171cef1.d cleric\ eveV1 coV1\iJ.ereJ. th1J1t they' re
+[p33 s9.6] \1AbvertiV1 171 r.101t holy 1y1ter.1, OV\e where b171J. J.eci1ioV1\
+[p33 s9.6] coiV1,ciJ.e with the te1J1chiV1 power of p171iVI?
+[p33 s13.9] TASllA ·
+[p33 s9.4] The balm of peace thrives at the heart of healthy
+[p33 s9.4] communities, between friendly nations, and in the
+[p33 s9.4] souls of the kindhearted. The gods of peace inspire
+[p33 s9.4] people of all sorts to resolve conflict and to stand up
+[p33 s9.4] against those forces that try to prevent peace from
+[p33 s9.4] flourishing. See the Peace Deities table for a list of
+[p33 s9.4] some of the gods associated with this domain.
+[p33 s9.4] Clerics of the Peace Domain preside over the sign
+[p33 s9.4] ing of treaties, and they are often asked to arbitrate
+[p33 s9.4] in disputes. These clerics' blessings draw people
+[p33 s9.4] together and help them shoulder one another's
+[p33 s9.4] burdens, and the clerics' magic aids those who are
+[p33 s9.4] driven to fight for the way of peace.
+[p34 s10.6] PEACE DEITI ES
+[p34 s10.6] Example Deity
+[p34 s10.6] Pantheon
+[p34 s8.1] Angharradh
+[p34 s8.1] Elven
+[p34 s8.1] Berronar Truesilver
+[p34 s8.1] Dwarven
+[p34 s8.1] Boldrei
+[p34 s8.1] Eberron
+[p34 s8.1] Cyrrollalee
+[p34 s8.1] Halfling
+[p34 s8.1] Eldath
+[p34 s8.1] Forgotten Realms
+[p34 s8.1] Gaerdal lronhand
+[p34 s8.1] Gnomish
+[p34 s8.1] Paladine
+[p34 s8.1] Dragon lance
+[p34 s8.1] Rao
+[p34 s8.1] Greyhawk
+[p34 s9.4] DOMAIN SPELLS
+[p34 s9.4] 1st-level Peace Domain feature
+[p34 s9.4] You gain domain spells at the cleric levels listed in
+[p34 s9.4] the Peace Domain Spells table. See the Divine Do
+[p34 s9.4] main class feature for how domain spells work.
+[p34 s10.6] PEACE DOMAIN SPELLS
+[p34 s10.6] Cleric Level
+[p34 s10.6] Spells
+[p34 s8.1] 1 st
+[p34 s8.1] heroism, sanctuary
+[p34 s8.1] 3rd
+[p34 s8.1] aid, warding bond
+[p34 s8.1] 5th
+[p34 s8.1] beacon of hope, sending
+[p34 s8.1] 7th
+[p34 s8.1] 9th
+[p34 s8.1] aura of purity, Otiluke's resilient sphere
+[p34 s8.1] greater restoration, Rary's telepathic bond
+[p34 s9.4] IMPLEMENT OF PEACE
+[p34 s9.4] 1st-leve Peace Domain feature
+[p34 s9.4] You gain proficiency in the Insight, Performance, or
+[p34 s9.4] Persuasion skill (your choice).
+[p34 s9.4] EMBOLDENING BOND
+[p34 s9.4] 1st-level Peace Domain feature
+[p34 s9.4] You can forge an empowering bond among people
+[p34 s9.4] who are at peace with one another. As an action,
+[p34 s9.4] you choose a number of willing creatures within 30
+[p34 s9.4] feet of you (this can include yourself) equal to your
+[p34 s9.4] proficiency bonus. You create a magical bond among
+[p34 s9.4] them for 10 minutes or until you use this feature
+[p34 s9.4] again. While any bonded creature is within 30 feet
+[p34 s9.4] of another, the creature can roll a d4 and add the
+[p34 s9.4] number rolled to an attack roll, an ability check, or
+[p34 s9.4] a saving throw it makes. Each creature can add the
+[p34 s9.4] d4 no more than once per turn.
+[p34 s9.4] You can use this feature a number of times equal
+[p34 s9.4] to your proficiency bonus, and you regain all ex
+[p34 s9.4] pended uses when you finish a long rest.
+[p34 s9.4] CHANNEL DIVINITY: BALM OF PEACE
+[p34 s9.4] 2nd-level Peace Domain feature
+[p34 s9.4] You can use your Channel Divinity to make your
+[p34 s9.4] very presence a soothing balm. As an action, you
+[p34 s9.4] can move up to your speed, without provoking op
+[p34 s9.4] portunity attacks, and when you move within 5 feet
+[p34 s5.5] liUMAN CLERIC
+[p34 s5.5] O F PEACE
+[p34 s9.4] of any other creature during this action, you can
+[p34 s9.4] restore a number of hit points to that creature equal
+[p34 s9.4] to 2d6 + your Wisdom modifier (minimum of 1 hit
+[p34 s9.4] point). A creature can receive this healing only once
+[p34 s9.4] whenever you take this action.
+[p34 s9.4] PROTECTIVE BOND
+[p34 s9.4] 6th-level Peace Domain feature
+[p34 s9.4] The bond you forge between people helps them
+[p34 s9.4] protect each other. When a creature affected by your
+[p34 s9.4] Emboldening Bond feature is about to take damage,
+[p34 s9.4] a second bonded creature within 30 feet of the first
+[p34 s9.4] can use its reaction to teleport to an unoccupied
+[p34 s9.4] space within 5 feet of the first creature. The second
+[p34 s9.4] creature then takes all the damage instead.
+[p34 s9.4] POTENT SPELLCASTING
+[p34 s9.4] 8th-level Peace Domain feature
+[p34 s9.4] You add your Wisdom modifier to the damage you
+[p34 s9.4] deal with any cleric cantrip.
+[p34 s9.4] EXPANSIVE BOND
+[p34 s9.4] 17th-level Peace Domain feature
+[p34 s9.4] The benefits of your Emboldening Bond and Protec
+[p34 s9.4] tive Bond features now work when the creatures are
+[p34 s9.4] within 60 feet of each other. Moreover, when a crea
+[p34 s9.4] ture uses Protective Bond to take someone else's
+[p34 s9.4] damage, the creature has resistance to that damage.
+[p34 s7.2] C H APTER 1 I C HARACTER OPTIONS
+[p34 s7.2] 33
+[p35 s9.8] TWILIGHT DOMAIN
+[p35 s8.9] I <A1'11f believe l'M writil'I thi , bl.At I thil'lk I coLAlcl
+[p35 s8.9] et behil'lcl A fAith fo<LA ecl 01'1 Moocl lihtil'I Al'lcl
+[p35 s8.9] evel'\11'1 weAr.
+[p35 s13.9] TASHA ·
+[p35 s9.4] The twilit transition from light into darkness often
+[p35 s9.4] brings calm and even joy, as the day's labors end
+[p35 s9.4] and the hours of rest begin. The darkness can also
+[p35 s9.4] bring terrors, but the gods of twilight guard against
+[p35 s9.4] the horrors of the night.
+[p35 s9.4] Clerics who serve these deities-examples of
+[p35 s9.4] which appear on the Twilight Deities table-bring
+[p35 s9.4] comfort to those who seek rest and protect them by
+[p35 s9.4] venturing into the encroaching darkness to ensure
+[p35 s9.4] that the dark is a comfort, not a terror.
+[p35 s10.6] TWI LIGHT DEITI ES
+[p35 s10.6] Example Deity
+[p35 s8.1] Boldrei
+[p35 s8.1] Celestian
+[p35 s8.1] Doi Arrah
+[p35 s8.1] H elm
+[p35 s8.1] II mater
+[p35 s8.1] Mishakal
+[p35 s8.1] SelOne
+[p35 s8.1] Yondalla
+[p35 s9.4] DOMAIN SPELLS
+[p35 s10.6] Pantheon
+[p35 s8.1] Eberron
+[p35 s8.1] Greyhawk
+[p35 s8.1] Eberron
+[p35 s8.1] Forgotten Realms
+[p35 s8.1] Forgotten Realms
+[p35 s8.1] Dragon lance
+[p35 s8.1] Forgotten Realms
+[p35 s8.1] Halfling
+[p35 s9.4] 1st-level Twilight Domain feature
+[p35 s9.4] You gain domain spells at the cleric levels listed in
+[p35 s9.4] the Twilight Domain Spells table. See the Divine
+[p35 s9.4] Domain class feature for how domain spells work.
+[p35 s10.6] TWI LIGHT DOMAI N SPELLS
+[p35 s10.6] Cleric Level
+[p35 s10.6] Spells
+[p35 s8.1] 1 st
+[p35 s8.1] faerie fire, sleep
+[p35 s8.1] 3rd
+[p35 s8.1] moonbeam, see invisibility
+[p35 s8.1] 5th
+[p35 s8.1] aura of vitality, Leomund's tiny hut
+[p35 s8.1] 7th
+[p35 s8.1] aura of life, greater invisibility
+[p35 s8.1] 9th
+[p35 s8.1] circle of power, mislead
+[p35 s9.4] BONUS PROFICIENCIES
+[p35 s9.4] 1st-level Twilight Domain feature
+[p35 s9.4] You gain profidency with martial weapons and
+[p35 s9.4] heavy armor.
+[p35 s7.2] 34
+[p35 s7.2] C H A PTER I I C H ARACTER OPTIONS
+[p35 s5.5] li UMAN CLERIC O F TW I LIGHT
+[p35 s9.4] EYES OF NIGHT
+[p35 s9.4] 1st-level Twilight Domain feature
+[p35 s9.4] You can see through the deepest gloom. You have
+[p35 s9.4] darkvision out to a range of 300 feet. In that radius,
+[p35 s9.4] you can see in dim light as if it were bright light and
+[p35 s9.4] in darkness as if it were dim light.
+[p35 s9.4] As an action, you can magically share the darkvi
+[p35 s9.4] sion of this feature with willing creatures you can
+[p35 s9.4] see within 10 feet of you, up to a number of crea
+[p35 s9.4] tures equal to your Wisdom modifier (minimum
+[p35 s9.4] of one creature). The shared darkvision lasts for 1
+[p35 s9.4] hour. Once you share it, you can't do so again until
+[p35 s9.4] you finish a long rest, unless you expend a spell slot
+[p35 s9.4] of any level to share it again.

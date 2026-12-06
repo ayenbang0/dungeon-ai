@@ -1,0 +1,257 @@
+# Leatherworker's Tools (xanathar-s-guide-to-everything pp83-84) tables=[{'kind': 'dc', 'name': "Leatherworker's Tools"}]
+[p83 s8.9] GLASSBLOWER'S TOOLS
+[p83 s8.9] Someone who is proficient with glassblower's tools
+[p83 s8.9] has not only the ability to shape glass, but also spe-
+[p83 s8.9] cia lized knowledge of the methods used to produce
+[p83 s8.9] glass objects.
+[p83 s10.2] Components. The tools include a blowpipe, a small
+[p83 s10.2] marver, blocks, and tweezers. You need a source of heat
+[p83 s10.2] to work glass.
+[p83 s10.1] Arcana, History. Your knowledge of glassmaking
+[p83 s10.1] techniques a ids you when you examine glass objects,
+[p83 s10.1] s uch as potion bottles or glass items found in a treasure
+[p83 s9.4] hoard. For instance, you can study how a glass potion
+[p83 s9.4] bottle has been changed by its contents to help deter-
+[p83 s9.4] mine a potion's effects. (A potion might leave behind a
+[p83 s9.4] residue, deform the glass, or stain it.)
+[p83 s9.9] Investigation. When you study an area, your knowl-
+[p83 s9.9] edge can aid you if the clues include broken glass or
+[p83 s9.9] glass objects.
+[p83 s10.2] Identify Weakness. With 1 minute of study, you can
+[p83 s10.2] identify the weak points in a glass object. Any damage
+[p83 s10.2] dealt to the object by striking a weak spot is doubled.
+[p83 s8.3] GLASSBLOWER'S TOOLS
+[p83 s8.3] Activity
+[p83 s8.3] identify source of glass
+[p83 s8.3] Determine what a glass object once held
+[p83 s9.1] HERBALISM KIT
+[p83 s9.1] DC
+[p83 s8.8] 10
+[p83 s8.8] 20
+[p83 s9.5] Proficiency with an herbalism kit allows you to identify
+[p83 s9.5] plants and safely collect their useful elements.
+[p83 s10.1] Components. An herbalism kit includes pouches to
+[p83 s10.1] s tore herbs, clippers and leather gloves for collecting
+[p83 s10.1] plants, a mortar and pestle, and several glass jars.
+[p83 s10.1] Arcana. Your knowledge of the nature and uses of
+[p83 s10.1] herbs can add insight to your magical studies that deal
+[p83 s10.1] with plants and your attempts to identify potions.
+[p83 s9.9] Investigation. When you ins pect an area overgrown
+[p83 s9.9] with plants, your proficiency can help you pick out de-
+[p83 s9.9] tails and clues that others might miss.
+[p83 s10.0] Medicine. Your mastery of herbalism improves your
+[p83 s10.0] ability to treat illnesses and wounds by augmenting your
+[p83 s10.0] methods of care with medicinal plants.
+[p83 s10.1] Nature and Survival. When you travel in the wild,
+[p83 s10.1] your skill in herbalism makes it easier to identify plants
+[p83 s10.1] and spot sources of food that others might overlook.
+[p83 s10.2] Identify Plants. You can identify most plants with a
+[p83 s10.2] quick inspection of their appearance and smell.
+[p83 s8.5] HERBALISM KIT
+[p83 s8.3] Activity
+[p83 s8.3] Find plants
+[p83 s8.3] identify poison
+[p83 s8.9] JEWELER'S TOOLS
+[p83 s9.0] DC
+[p83 s8.3] 15
+[p83 s8.3] 20
+[p83 s9.7] Training with jeweler's tools includes the basic tech-
+[p83 s9.7] niques needed to beautify gems. It also gives you exper-
+[p83 s9.7] tise in identifying precious stones.
+[p83 s10.1] Components. Jeweler's tools consist of a small saw
+[p83 s10.1] and hammer, files, pliers, and tweezers.
+[p83 s10.0] Arcana. Proficiency with jeweler's tools grants you
+[p83 s10.0] knowledge about the reputed mystical uses of gems.
+[p83 s7.5] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p83 s9.8] This insight proves handy when you make Arcana
+[p83 s9.8] checks related to gems or gem-encrusted items.
+[p83 s9.9] Investigation. When you inspect jeweled objects, your
+[p83 s9.9] proficiency with jeweler's tools aids you in picking out
+[p83 s9.9] clues they might hold.
+[p83 s10.2] Identify Gems. You can identify gems a nd determine
+[p83 s10.2] their value at a glance.
+[p83 s8.1] JEWELER'S TOOLS
+[p83 s8.3] Activity
+[p83 s8.3] Modify a gem's appearance
+[p83 s8.3] Determine a gem's history
+[p83 s9.2] LAND AND WATER VEHICLES
+[p83 s9.0] DC
+[p83 s8.3] 15
+[p83 s8.3] 20
+[p83 s9.4] Proficiency with land vehicles covers a wide range of op-
+[p83 s9.4] tions, from chariots and howdahs to wagons and carts.
+[p83 s9.4] Proficiency with water vehicles covers anything that nav-
+[p83 s9.4] igates waterways. Proficiency with vehicles grants the
+[p83 s9.4] knowledge needed to handle vehicles of that type, along
+[p83 s9.4] with knowledge of how to repair and maintain them.
+[p83 s10.2] In addition, a character proficient with water vehicles
+[p83 s10.2] is knowledgeable about anything a professional sailor
+[p83 s10.2] would be familiar with, such as information about the
+[p83 s10.2] sea and islands, tying knots, and assessing weather and
+[p83 s10.2] sea conditions.
+[p83 s10.1] Arcana. When you study a magic vehicle, this tool pro-
+[p83 s10.1] ficiency aids you in uncovering lore or determining how
+[p83 s10.1] the vehicle operates.
+[p83 s9.9] Investigation, Perception. When you inspect a vehi-
+[p83 s9.9] cle for clues or hidden information, your proficiency aids
+[p83 s9.9] you in noticing things that others might miss.
+[p83 s9.8] Vehicle Handling. When piloting a vehicle, you can
+[p83 s9.8] apply your proficiency bonus to the vehicle's AC a nd sav-
+[p83 s9.8] ing throws.
+[p83 s8.3] VEHICLES
+[p83 s8.3] Activity
+[p83 s8.3] Navigate rough terrain or waters
+[p83 s8.3] Assess a vehicle's condition
+[p83 s8.3] Take a tight corner at high speed
+[p83 s9.0] LEATHERWORKER'S TOOLS
+[p83 s9.0] DC
+[p83 s8.8] 10
+[p83 s8.8] 15
+[p83 s8.8] 20
+[p83 s9.6] Knowledge of leatherworking extends to lore concern-
+[p83 s9.6] ing animal hides a nd their properties. It also confers
+[p83 s9.6] knowledge of leather armor and similar goods.
+[p83 s10.1] Components. Leatherworker's tools include a knife,
+[p83 s10.1] a small mallet, an edger, a hole punch, thread, and
+[p83 s10.1] leather scraps.
+[p83 s10.0] Arcana. Your expertise in working with leather grants
+[p83 s10.0] you added insight when you inspect magic items crafted
+[p83 s9.5] from leather, such as boots and some cloaks.
+[p83 s9.9] Investigation. You gain added insight when studying
+[p83 s9.9] leather items or clues related to them, as you draw on
+[p83 s9.9] your knowledge of leather to pick out details that others
+[p83 s9.9] would overlook.
+[p83 s10.2] Identify Hides. When looking at a hide or a leather
+[p83 s10.2] item, you can determine the source of the leather and
+[p83 s10.2] any special techniques used to treat it. For example,
+[p83 s10.2] you can spot the difference between leather crafted
+[p83 s10.2] using dwarven methods and leather crafted using half-
+[p83 s10.2] ling methods.
+[p84 s8.1] LEATHERWORKER 1S TOOLS
+[p84 s8.4] Activity
+[p84 s8.4] Modify a leather item's appearance
+[p84 s8.4] Determine a leather item's history
+[p84 s9.1] MASON'S TOOLS
+[p84 s9.1] DC
+[p84 s9.4] 10
+[p84 s9.4] 20
+[p84 s9.7] Mason's tools a llow you to craft stone structures, includ-
+[p84 s9.7] ing walls and buildings crafted from brick.
+[p84 s10.1] Components. Mason's tools consist of a trowel, a
+[p84 s10.1] hammer, a chisel, brushes, and a square.
+[p84 s9.9] History. Your expertise aids you in identifying a stone
+[p84 s9.9] building's date of construction and purpose, a long with
+[p84 s9.9] insight into who might have built it.
+[p84 s10.0] Investigation. You gain additional insight when in-
+[p84 s10.0] specting areas within stone structures.
+[p84 s10.0] Perception. You can spot irregularities in s tone walls
+[p84 s10.0] or floors, making it easier to find trap doors and se-
+[p84 s10.0] cret passages.
+[p84 s10.0] Demolition. Your knowledge of masonry allows you
+[p84 s10.0] to spot weak points in brick walls. You deal double dam-
+[p84 s10.0] age to such structures with your weapon attacks.
+[p84 s8.5] MASON'S TOOLS
+[p84 s8.4] Activity
+[p84 s8.4] Chisel a small hole in a stone wall
+[p84 s8.4] Find a weak point in a stone wall
+[p84 s9.1] MUSICAL INSTRUMENTS
+[p84 s9.0] DC
+[p84 s9.1] 10
+[p84 s9.1] 15
+[p84 s9.6] Proficiency with a musical instrument indicates you are
+[p84 s9.6] familiar with the techniques used to play it. You also
+[p84 s9.6] have knowledge of some songs commonly performed
+[p84 s9.6] with that instrument.
+[p84 s9.9] History. Your expertise aids you in recalling lore re-
+[p84 s9.9] lated to your instrument.
+[p84 s10.1] Performance. Your ability to put on a good s how
+[p84 s10.1] is improved when you incorporate an instrument
+[p84 s10.1] into your act.
+[p84 s10.2] Compose a Tune. As part of a long rest, you can
+[p84 s10.2] compose a new tune and lyrics for your instrument. You
+[p84 s10.2] might use this ability to impress a noble or spread scan-
+[p84 s10.2] dalous rumors w ith a catchy tune.
+[p84 s8.4] MUSICAL INSTRUMENT
+[p84 s8.4] Activity
+[p84 s8.4] Identify a tune
+[p84 s8.4] Improvise a tune
+[p84 s8.9] NAVIGATOR'S TOOLS
+[p84 s9.1] DC
+[p84 s9.3] 10
+[p84 s9.3] 20
+[p84 s9.5] Proficiency with navigator's tools helps you determine a
+[p84 s9.5] true course based on observing the stars. It also grants
+[p84 s9.5] you insight into charts and maps while developing your
+[p84 s9.5] sense of direction.
+[p84 s10.1] Components. Navigator's tools include a sextant, a
+[p84 s10.1] compass, calipers, a ruler, parchment, ink, and a quill.
+[p84 s10.0] Survival. Knowledge of navigator's tools helps you
+[p84 s10.0] avoid becoming lost and also grants you insight into the
+[p84 s10.0] most likely location for roads and settlements.
+[p84 s9.9] Sighting. By taking careful measurements, you can
+[p84 s9.9] determine your position on a nautical chart and the
+[p84 s9.9] time of day.
+[p84 s8.3] NAVIGATOR'S TOOLS
+[p84 s8.4] Activity
+[p84 s8.4] Plot a course
+[p84 s8.4] Discover your position on a nautical chart
+[p84 s9.0] PAINTER'S SUPPLIES
+[p84 s9.0] DC
+[p84 s9.0] 10
+[p84 s9.0] 15
+[p84 s9.4] Proficiency with painter's supplies represents your
+[p84 s9.4] ability to paint and draw. You also acquire an under-
+[p84 s9.4] standing of art history, which can aid you in examining
+[p84 s9.4] works of art.
+[p84 s10.1] Components. Painter's supplies include an easel, can-
+[p84 s10.1] vas, paints, brushes, charcoal sticks, and a palette.
+[p84 s10.0] Arcana, History, Religion. Your expertise aids you in
+[p84 s10.0] uncovering lore of any sort that is attached to a work of
+[p84 s10.0] art, s uch as the magical properties of a painting or the
+[p84 s10.0] origins of a strange mural found in a dungeon.
+[p84 s9.9] Investigation, Perception. When you inspect a
+[p84 s9.9] painting or a similar work of visual art, your knowledge
+[p84 s9.9] of the practices behind creating it can grant you addi-
+[p84 s9.9] tional insight.
+[p84 s10.1] Painting and Drawing. As part of a short or long rest,
+[p84 s10.1] you can produce a simple work of art. Although your
+[p84 s10.1] work might lack precision, you can capture a n image or
+[p84 s10.1] a scene, or make a quick copy of a piece of art you saw.
+[p84 s8.2] PAINTER'S SUPPLIES
+[p84 s8.4] Activity
+[p84 s8.4] Paint an accurate portrait
+[p84 s8.4] Create a painting with a hidden message
+[p84 s9.0] POISONER'S KIT
+[p84 s9.0] DC
+[p84 s9.1] 10
+[p84 s9.1] 20
+[p84 s9.4] A poisoner's kit is a favored resource for thieves, assas-
+[p84 s9.4] sins, and others who engage in skulduggery. It allows
+[p84 s9.4] you to apply poisons and create them from various
+[p84 s9.8] materials. Your knowledge of poisons also helps you
+[p84 s9.8] treat them.
+[p84 s10.1] Components. A poisoner's kit includes glass vials, a
+[p84 s10.1] mortar and pestle, chemicals, and a glass stirring rod.
+[p84 s9.9] History. Your training with poisons can help you
+[p84 s9.9] when you try to recall facts about infamous poisonings.
+[p84 s9.9] Investigation, Perception. Your knowledge of poisons
+[p84 s9.9] has taught you to handle those substances carefully,
+[p84 s9.9] giving you an edge when you inspect poisoned objects or
+[p84 s9.5] try to extract clues from events that involve poison.
+[p84 s10.0] Medicine. When you treat the victim of a poison, your
+[p84 s10.0] knowledge grants you added insight into how to provide
+[p84 s10.0] the best care to your patient.
+[p84 s10.0] Nature, Survival. Working with poisons enables
+[p84 s10.0] you to acquire lore about which plants and animals are
+[p84 s9.4] poisonous.
+[p84 s10.1] Handle Poison. Your proficiency allows you to handle
+[p84 s10.1] and apply a poison without risk of exposing yourself to
+[p84 s10.1] its effects.
+[p84 s8.3] POISONER'S TOOLS
+[p84 s8.4] Activity
+[p84 s8.4] Spot a poisoned object
+[p84 s8.6] Determine the effects of a poison
+[p84 s9.1] DC
+[p84 s9.3] 10
+[p84 s9.3] 20
+[p84 s7.4] CHAPTER 2 I DUNGEON MASTER'S TOOLS

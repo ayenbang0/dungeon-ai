@@ -44,6 +44,58 @@ KNOWN_MANGLED = {
 }
 
 
+# Display names: the class lists print names in sentence case ("Melf's minute
+# meteors"); output uses title case ("Melf's Minute Meteors", "Bones of the Earth").
+# Summary keys stay in list (sentence) case.
+SMALL_WORDS = {"of", "the", "a", "an", "and", "or", "to", "in", "on", "for", "with"}
+
+
+def title_name(n):
+    out = []
+    for i, w in enumerate(n.split(" ")):
+        if i > 0 and w.lower() in SMALL_WORDS:
+            out.append(w.lower())
+        else:
+            out.append("-".join(p[:1].upper() + p[1:] for p in w.split("-")))
+    return " ".join(out)
+
+
+# Spells first printed elsewhere and reprinted in XGtE. The XGtE entry is the one
+# kept (see notes/spells-xgte.md); the earlier printing is listed in `also`.
+# EEPC pages: the 1-based PDF page of each spell's description in EEPC pp15-24
+# (description headings, cross-checked with the EEPC parse in
+# spells-tasha-eepc-scag-others.py, which no longer emits these spells).
+EEPC = "elemental-evil-player-s-companion"
+EEPC_PAGE = {
+    "abi-dalzim's horrid wilting": 15, "absorb elements": 15, "aganazzar's scorcher": 15,
+    "beast bond": 15, "bones of the earth": 15, "catapult": 15, "control flames": 16,
+    "control winds": 16, "create bonfire": 16, "dust devil": 17, "earth tremor": 17,
+    "earthbind": 17, "elemental bane": 17, "erupting earth": 17, "flame arrows": 18,
+    "frostbite": 18, "gust": 19, "ice knife": 19, "immolation": 19,
+    "investiture of flame": 19, "investiture of ice": 19, "investiture of stone": 19,
+    "investiture of wind": 20, "maelstrom": 20, "magic stone": 20,
+    "maximilian's earthen grasp": 20, "melf's minute meteors": 20, "mold earth": 21,
+    "primordial ward": 21, "pyrotechnics": 21, "shape water": 21, "skywrite": 22,
+    "snilloc's snowball swarm": 22, "storm sphere": 22, "thunderclap": 22,
+    "tidal wave": 22, "transmute rock": 22, "vitriolic sphere": 23, "wall of sand": 23,
+    "wall of water": 23, "warding wind": 23, "watery sphere": 23, "whirlwind": 24,
+}
+OTHER_ALSO = {
+    "gust": [{"book": "wayfinders-guide-to-eberron", "page": 107}],          # sidebar, p107
+    "wall of water": [{"book": "volo-s-guide-to-monsters", "page": 117}],    # sidebar, p117
+    "chaos bolt": [{"book": "guildmasters-guide-to-ravnica", "page": 68}],   # "Spell: Chaos Bolt", p68
+}
+
+
+def also_of(name):
+    k = name.lower()
+    out = []
+    if k in EEPC_PAGE:
+        out.append({"book": EEPC, "page": EEPC_PAGE[k]})
+    out.extend(OTHER_ALSO.get(k, []))
+    return out
+
+
 def norm(s):
     """Lowercase letters-only key used for alphabetical ordering/matching."""
     return re.sub(r"[^a-z]", "", s.lower())
@@ -112,7 +164,9 @@ def parse_class_lists(all_pages):
                     lv = {"ANTRIPS": "CANTRIPS", "NTRIPS": "CANTRIPS",
                           "STH": "5TH", "]TH": "7TH", "LST": "1ST", "IST": "1ST"}.get(lv, lv)
                     lvl[0] = 0 if lv.startswith("C") else int(lv[0])
-                text = b["text"]
+                # OCR reads one opening parenthesis as "{" ("Warding wind {evocation)" in the
+                # Wizard 2nd-level run, p150); checked against the page image.
+                text = b["text"].replace("{", "(")
                 if pending[0] and re.match(r"^\s*\(", text):
                     text = pending[0] + " " + text
                     pending[0] = None
@@ -432,7 +486,7 @@ def main():
 
         # source page filled in after the loop
         entries.append({
-            "name": names[i],
+            "name": title_name(names[i]),
             "level": lv["level"],
             "school": lv["school"],
             "castingTime": ct,
@@ -445,6 +499,7 @@ def main():
             "summary": ssum.get("summary", ""),
             "mechanics": mech,
             "source": {"book": BOOK, "page": 0},  # filled in below
+            "also": also_of(names[i]),
         })
         if higher_raw and ssum.get("higher"):
             entries[-1]["higherLevels"] = ssum["higher"]
@@ -463,7 +518,12 @@ def main():
         assert len(e["summary"].split()) <= 60, "summary too long for %s" % e["name"]
         if "higherLevels" in e:
             assert len(e["higherLevels"].split()) <= 60, "higher too long for %s" % e["name"]
-    write_unit("spells", UNIT, [BOOK], expected, entries)
+    assert len(EEPC_PAGE) == 43
+    assert all(k in {n.lower() for n in names} for k in list(EEPC_PAGE) + list(OTHER_ALSO))
+    write_unit("spells", UNIT,
+               [BOOK, EEPC, "guildmasters-guide-to-ravnica", "volo-s-guide-to-monsters",
+                "wayfinders-guide-to-eberron"],
+               [title_name(n) for n in expected], entries)
 
 
 if __name__ == "__main__":

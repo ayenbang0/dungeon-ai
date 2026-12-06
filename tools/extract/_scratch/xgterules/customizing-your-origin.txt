@@ -1,0 +1,103 @@
+# Customizing Your Origin (tasha-s-cauldron-of-everything pp8-8) tables=[]
+[p8 s12.9] CHAPTER 1
+[p8 s12.9] CHARACTER OPTIONS
+[p8 s6.9] HEN YOU MAKE YOUR D&D CHARACTER,
+[p8 s6.9] you have an array of options in the
+[p8 s6.9] Player's Handbook to create the sort of
+[p8 s6.9] adventurer you want. This chapter adds
+[p8 s6.9] to those options, making it possible to realize even
+[p8 s6.9] more character concepts. If you combine these op
+[p8 s6.9] tions with those in Xanathar's Guide to Everything,
+[p8 s6.9] the possibilities for your characters become vast.
+[p8 s9.4] Here are the options featured in this chapter:
+[p8 s2.8] • A way to customize your character's origin by
+[p8 s2.8] changing some of your racial traits
+[p8 s2.8] • Guidance on changing your subclass
+[p8 s2.8] • The artificer class, a master of magical invention
+[p8 s2.8] • Class features and subclasses for every class in
+[p8 s2.8] the Player's Handbook
+[p8 s2.8] • Feats for anyone who uses that optional rule
+[p8 s12.9] CUSTOMIZING YOUR ORIGIN
+[p8 s9.4] At 1st level, you choose various aspects of your
+[p8 s9.4] character, including ability scores, race, class, and
+[p8 s9.4] background. Together these elements help paint a
+[p8 s9.4] picture of your character's origin and give you the
+[p8 s9.4] ability to create many different types of characters.
+[p8 s9.4] Despite that versatility, a typical character race in
+[p8 s9.4] D&D includes little or no choice-a lack that can
+[p8 s9.4] make it difficult to realize certain character con
+[p8 s9.4] cepts. The following subsections address that lack
+[p8 s9.4] by adding choice to your character's race, allowing
+[p8 s9.4] you to customize your ability scores, languages,
+[p8 s9.4] and certain proficiencies to fit the origin you have
+[p8 s9.4] in mind for your character. Character race in the
+[p8 s9.4] game represents your character's fantasy species,
+[p8 s9.4] combined with certain cultural assumptions. The
+[p8 s9.4] following options step outside those assumptions to
+[p8 s9.4] pave the way for truly unique characters.
+[p8 s9.8] ABILITY SCORE INCREASES
+[p8 s9.4] Whatever D&D race you choose for your character,
+[p8 s9.4] you get a trait called Ability Score Increase. This
+[p8 s9.4] increase reflects an archetypal bit of excellence in
+[p8 s9.4] the adventurers of this kind in D&D's past. For ex
+[p8 s9.4] ample, if you're a dwarf, your Constitution increases
+[p8 s9.4] by 2, because dwarf heroes in D&D are often excep
+[p8 s9.4] tionally tough. This increase doesn't apply to every
+[p8 s9.4] dwarf, just to dwarf adventurers, and it exists to
+[p8 s9.4] reinforce an archetype. That reinforcement is appro
+[p8 s9.4] priate if you want to lean into the archetype, but it's
+[p8 s9.4] unhelpful if your character doesn't conform to the
+[p8 s9.4] archetype.
+[p8 s9.4] If you'd like your character to follow their own
+[p8 s9.4] path, you may ignore your Ability Score Increase
+[p8 s9.4] trait and assign ability score increases tailored to
+[p8 s9.4] your character. Here's how to do it: take any ability
+[p8 s9.4] score increase you gain in your race or subrace
+[p8 s9.4] and apply it to an ability score of your choice. If you
+[p8 s9.4] gain more than one increase, you can't apply those
+[p8 s9.4] increases to the same ability score, and you can't
+[p8 s9.4] increase a score above 20.
+[p8 s9.4] For example, if the Ability Score Increase trait of
+[p8 s9.4] your race or subrace increases your Constitution by
+[p8 s9.4] 2 and your Wisdom by 1, you could instead increase
+[p8 s9.4] your Intelligence by 2 and your Charisma by 1.
+[p8 s9.8] LANGUAGES
+[p8 s9.4] Your character's race includes languages that your
+[p8 s9.4] character is assumed to know, usually Common
+[p8 s9.4] and the language of your ancestors. For example, a
+[p8 s9.4] halfling adventurer is assumed to know Common
+[p8 s9.4] and Halfling. Here's the thing: D&D adventurers are
+[p8 s9.4] extraordinary, and your character might have grown
+[p8 s9.4] up speaking languages different from the ones in
+[p8 s9.4] your Languages trait.
+[p8 s9.4] To customize the languages you know, you may
+[p8 s9.4] replace each language in your Languages trait with
+[p8 s9.4] a language from the following list: Abyssal, Celes
+[p8 s9.4] tial, Common, Deep Speech, Draconic, Dwarvish,
+[p8 s9.4] Elvish, Giant, Gnomish, Goblin, Halfling, Infernal,
+[p8 s9.4] Ore, Primordial, Sylvan, or Undercommon.
+[p8 s9.4] Your DM may add or remove languages from that
+[p8 s9.4] list, depending on what languages are appropriate
+[p8 s9.4] for your campaign.
+[p8 s9.8] PROFICIENCIES
+[p8 s9.4] Some races and subraces grant proficiencies. These
+[p8 s9.4] proficiencies are usually cultural, and your charac
+[p8 s9.4] ter might not have any connection with the culture
+[p8 s9.4] in question or might have pursued different training.
+[p8 s9.4] You can replace each of those proficiencies with a
+[p8 s9.4] different one of your choice, following the restric
+[p8 s9.4] tions on the Proficiency Swaps table.
+[p8 s10.6] PROFICIENCY SWAPS
+[p8 s10.6] Proficiency
+[p8 s8.1] Skill
+[p8 s8.1] Armor
+[p8 s8.1] Simple weapon
+[p8 s8.1] Martial weapon
+[p8 s8.1] Tool
+[p8 s10.6] Replacement Proficiency
+[p8 s8.1] Skill
+[p8 s8.1] Simple/martial weapon or tool
+[p8 s8.1] Simple weapon or tool
+[p8 s8.1] Simple/martial weapon or tool
+[p8 s8.1] Tool or simple weapon
+[p8 s7.2] CHAPTER 1 I C HARACTER OPTIONS

@@ -1,0 +1,233 @@
+# Optional Class Features (Rogue) (tasha-s-cauldron-of-everything pp63-65) tables=[]
+[p63 s17.8] ROGUE
+[p63 s9.4] The rogue class receives new features and sub
+[p63 s9.4] classes ·in this section.
+[p63 s12.9] OPTIONAL CLASS FEATURE
+[p63 s9.4] You gain class features i n the Player's Handbook
+[p63 s9.4] when you reach certain levels in your class. This
+[p63 s9.4] section offers an additional feature that you can gain
+[p63 s9.4] as a rogue. Unlike the features in the Player's Hand
+[p63 s9.4] book, you don't gain the feature here automatically.
+[p63 s9.4] Consulting with your DM, you decide whether to
+[p63 s9.4] gain the feature in this section if you meet the level
+[p63 s9.4] requirement noted in the feature's description.
+[p63 s9.8] STEADY AIM
+[p63 s9.4] 3rd-level rogue feature
+[p63 s9.4] As a bonus action, you give yourself advantage on
+[p63 s9.4] your next attack roll on the current turn. You can
+[p63 s9.4] use this bonus action only if you haven't moved
+[p63 s9.4] during this turn, and after you use the bonus action,
+[p63 s9.4] your speed is 0 until the end of the current turn.
+[p63 s5.5] A DROW ROGUE
+[p63 s5.5] Tt\l<E S A I M .
+[p63 s7.2] 62
+[p63 s7.2] CH APTER I I CHARACTER OPTIONS
+[p63 s12.9] ROGUISH ARCHETYPES
+[p63 s9.4] At 3rd level, a rogue gains the Roguish Archetype
+[p63 s9.4] feature, which offers you the choice of a subclass.
+[p63 s9.4] The following options are available to you when
+[p63 s9.4] making that choice: the Phantom and the Soulknife.
+[p63 s9.8] PHANTOM
+[p63 s9.6] (ollecfi111 the olAh of yo1Ar cAefeAfe'* foe i111 everylAAy
+[p63 s9.6] objech-whAt A 100& ilAeA. Tho1A1h1 I'& probAbly 111eecA
+[p63 s9.6] Al'I e111cyclopdiA to holcA All MY A111ti-AIAMirer .
+[p63 s13.9] TASHA ·
+[p63 s9.4] Many rogues walk a fine line between life and
+[p63 s9.4] death, risking their own lives and taking the lives of
+[p63 s9.4] others. While adventuring on that line, some rogues
+[p63 s9.4] discover a mystical connection to death itself. These
+[p63 s9.4] rogues take knowledge from the dead and become
+[p63 s9.4] immersed in negative energy, eventually becoming
+[p63 s9.4] like ghosts. Thieves' guilds value them as highly ef
+[p63 s9.4] fective information gatherers and spies.
+[p63 s9.4] Many shadar-kai of the Shadowfell are masters
+[p63 s9.4] of these macabre techniques, and some are willing
+[p63 s9.4] to teach this path. In places like Thay in the Forgot
+[p63 s9.4] ten Realms and Karrnath in Eberron, where many
+[p63 s9.4] necromancers practice their craft, a Phantom can
+[p63 s9.4] become a wizard's confidant and right hand. In tem
+[p63 s9.4] ples of gods of death, the Phantom might work as
+[p63 s9.4] an agent to track down those who try to cheat death
+[p63 s9.4] and to recover knowledge that might otherwise be
+[p63 s9.4] lost to the grave.
+[p63 s9.4] How did you discover this grim power? Did
+[p63 s9.4] you sleep in a graveyard and awaken to your new
+[p63 s9.4] abilities? Or did you cultivate them in a temple or
+[p63 s9.4] thieves' guild dedicated to a deity of death?
+[p63 s9.4] WHISPERS OF THE DEAD
+[p63 s9.4] 3rd-level Phantom feature
+[p63 s9.4] Echoes of those who have died cling to you. When
+[p63 s9.4] ever you finish a short or long rest, you can choose
+[p63 s9.4] one skill or tool proficiency that you lack and gain
+[p63 s9.4] it, as a ghostly presence shares its knowledge with
+[p63 s9.4] you. You lose this proficiency when you use this fea
+[p63 s9.4] ture to choose a different proficiency that you lack.
+[p63 s9.4] WAILS FROM THE GRAVE
+[p63 s9.4] 3rd-level Phantom feature
+[p63 s9.4] As you nudge someone closer to the grave, you can
+[p63 s9.4] channel the power of death to harm someone else
+[p63 s9.4] as well. Immediately after you deal your Sneak
+[p63 s9.4] Attack damage to a creature on your turn, you can
+[p63 s9.4] target a second creature that you can see within
+[p63 s9.4] 30 feet of the first creature. Roll half the number of
+[p63 s9.4] Sneak Attack dice for your level (round up), and the
+[p63 s9.4] second creature takes necrotic damage equal to the
+[p64 s9.4] roll's total, as wails of the dead sound around them
+[p64 s9.4] for a moment.
+[p64 s9.4] You can use this feature a number of times equal
+[p64 s9.4] to your proficiency bonus, and you regain all ex
+[p64 s9.4] pended uses when you finish a long rest.
+[p64 s9.4] TOKENS OF THE DEPARTED
+[p64 s9.4] 9th-level Phantom feature
+[p64 s9.4] When a life ends in your presence, you're able to
+[p64 s9.4] snatc\1 a token from the departing soul, a sliver of
+[p64 s9.4] its life essence that takes physical form: as a reac
+[p64 s9.4] tion when a creature you can see dies within 30
+[p64 s9.4] feet of you, you can open your free hand and cause
+[p64 s9.4] a Tiny trinket to appear there, a soul trinket. The
+[p64 s9.4] DM determines the trinket's form or has you roll
+[p64 s9.4] on the Trinkets table in the Player's Handbook to
+[p64 s9.4] generate it.
+[p64 s9.4] You can have a maximum number of soul trinkets
+[p64 s9.4] equal to your proficiency bonus, and you can't create
+[p64 s9.4] one while at your maximum.
+[p64 s9.4] You can use soul trinkets in the following ways:
+[p64 s2.8] • While a soul trinket is on your person, you have
+[p64 s2.8] advantage on death saving throws and Constitu
+[p64 s2.8] tion saving throws, for your vitality is enhanced by
+[p64 s2.8] the life essence within the object.
+[p64 s2.8] • When you deal Sneak Attack damage on your
+[p64 s2.8] turn, you can destroy one of your soul trinkets
+[p64 s2.8] that's on your person and then immediately use
+[p64 s2.8] Wails from the Grave, without expending a use of
+[p64 s2.8] that feature.
+[p64 s2.8] • As an action, you can destroy one of your soul
+[p64 s2.8] trinkets, no matter where it's located. When you
+[p64 s2.8] do so, you can ask the spirit associated with the
+[p64 s2.8] trinket one question. The spirit appears to you
+[p64 s2.8] and answers in a language it knew in life. It's un
+[p64 s2.8] der no obligation to be truthful, and it answers as
+[p64 s2.8] concisely as possible, eager to be free. The spirit
+[p64 s2.8] knows only what it knew in life, as determined
+[p64 s2.8] by the DM.
+[p64 s9.4] GHOST WALK
+[p64 s9.4] 13th-level Phantom feature
+[p64 s9.4] You can phase partially into the realm of the dead,
+[p64 s9.4] becoming like a ghost. As a bonus action, you as
+[p64 s9.4] sume a spectral form. While in this form, you have
+[p64 s9.4] a flying speed of 10 feet, you can hover, and attack
+[p64 s9.4] rolls have disadvantage against you. You can also
+[p64 s9.4] move through creatures and objects as if they were
+[p64 s9.4] difficult terrain, but you take ldlO force damage if
+[p64 s9.4] you end your turn inside a creature or an object.
+[p64 s9.4] You stay in this form for 10 minutes or until you
+[p64 s9.4] end it as a bonus action. To use this feature again,
+[p64 s9.4] you must finish a long rest or destroy one of your
+[p64 s9.4] soul trinkets as part of the bonus action you use to
+[p64 s9.4] activate Ghost Walk.
+[p64 s9.4] DEATH 'S FRIEND
+[p64 s9.4] 17th-level Phantom feature
+[p64 s9.4] Your association with death has become so close
+[p64 s9.4] that you gain the following benefits:
+[p64 s2.8] • When you use your Wails from the Grave, you can
+[p64 s2.8] deal the necrotic damage to both the first and the
+[p64 s2.8] second creature.
+[p64 s2.8] • At the end of a long rest, a soul trinket appears in
+[p64 s2.8] your hand if you don't have any soul trinkets, as
+[p64 s2.8] the spirits of the dead are drawn to you.
+[p64 s9.8] SOULKNIFE
+[p64 s8.9] I Aho hAve the Ability to MAl'life1t my tho1Aht1 il'I ·wAyl
+[p64 s8.9] thAt c1At people. I <All thil power ... worlA1.
+[p64 s2.8] '
+[p64 s2.8] J
+[p64 s2.8] TASHA
+[p64 s9.4] Most assassins strike with physical weapons,
+[p64 s9.4] and many burglars and spies use thieves' tools to
+[p64 s9.4] infiltrate secure locations. In contrast, a Soulk
+[p64 s9.4] nife strikes and infiltrates with the mind, cutting
+[p64 s9.4] through barriers both physical and psychic. These
+[p64 s9.4] rogues discover psionic power within themselves
+[p64 s9.4] and channel it to do their roguish work. They find
+[p64 s9.4] easy employment as members of thieves' guilds,
+[p64 s7.2] C H APTER 1 I C H ARACTER OPTIONS
+[p64 s7.2] 63
+[p65 s9.4] though they are often mistrusted by rogues who are
+[p65 s9.4] leery of anyone using strange mind powers to con
+[p65 s9.4] duct their business. Most governments would also
+[p65 s9.4] be happy to employ a Soulknife as a spy.
+[p65 s9.4] Amid the trees of ancient forests on the Material
+[p65 s9.4] Plane and in the Feywild, some wood elves walk
+[p65 s9.4] the path of the Soulknife, serving as silent, lethal
+[p65 s9.4] guardians of their woods. In the endless war among
+[p65 s9.4] the gith, a githzerai is encouraged to become a
+[p65 s9.4] Soulknife when stealth is required against the
+[p65 s9.4] githyanki foe.
+[p65 s9.4] As a Soulknife, your psionic abilities might have
+[p65 s9.4] haunted you since you were a child, only revealing
+[p65 s9.4] their full potential as you experienced the stress of
+[p65 s9.4] adventure. Or you might have sought out a reclusive
+[p65 s9.4] order of psychic adepts and spent years learning
+[p65 s9.4] how to manifest your power.
+[p65 s9.4] PSIONIC POWER
+[p65 s9.4] 3rd-level Soulknife feature
+[p65 s9.4] You harbor a wellspring of psionic energy within
+[p65 s9.4] yourself. This· energy is represented by your Psionic
+[p65 s9.4] Energy dice, which are each a d6. You have a num
+[p65 s9.4] ber of these dice equal to twice your proficiency bo
+[p65 s9.4] nus, and they fuel various psionic powers you have,
+[p65 s9.4] which are detailed below.
+[p65 s6.9] 64
+[p65 s6.9] CH APTER 1 I CHARACTER OPTIONS
+[p65 s9.4] Some of your powers expend the Psionic Energy
+[p65 s9.4] die they use, as specified in a power's description,
+[p65 s9.4] and you can't use a power if it requires you to use a
+[p65 s9.4] die when your dice are all expended. You regain all
+[p65 s9.4] your expended Psionic Energy dice when you finish
+[p65 s9.4] a long rest. In addition, as a bonus action, you can
+[p65 s9.4] regain one expended Psionic Energy die, but you
+[p65 s9.4] can't do so again until you finish a short or long rest.
+[p65 s9.4] When you reach certain levels in this class, the
+[p65 s9.4] size of your Psionic Energy dice increases: at 5th
+[p65 s9.4] level (d8), 1 1th level (dlO), and 17th level (d1 2).
+[p65 s9.4] The powers below use your Psionic Energy dice.
+[p65 s9.4] Psi-Bolstered Knack. When your nonpsionic
+[p65 s9.4] training fails you, your psionic power can help: if
+[p65 s9.4] you fail an ability check using a skill or tool with
+[p65 s9.4] which you have proficiency, you can roll one Psionic
+[p65 s9.4] Energy die and add the number rolled to the check,
+[p65 s9.4] potentially turning failure into success. You expend
+[p65 s9.4] the die only if the roll succeeds.
+[p65 s8.4] Psychic Whispers. You can establish telepathic
+[p65 s8.4] communication between yourself and others-per
+[p65 s8.4] fect for quiet infiltration. As an action, choose one
+[p65 s8.4] or more creatures you can see, up to a number of
+[p65 s8.4] creatures equal to your proficiency bonus, and then
+[p65 s8.4] roll one Psionic Energy die. For a number of hours
+[p65 s8.4] equal to the number rolled, the chosen creatures
+[p65 s8.4] can speak telepathically with you, and you can
+[p65 s8.4] speak telepathically with them. To send or receive
+[p65 s8.4] a message (no action required), you and the other
+[p65 s8.4] creature must be within 1 mile of each other. A crea
+[p65 s8.4] ture can't use this telepathy if it can't speak any lan
+[p65 s8.4] guages, and a creature can end the telepathic con
+[p65 s8.4] nection at any time (no action required). You and the
+[p65 s8.4] creature don't need to speak a common language to
+[p65 s8.4] understand each other.
+[p65 s9.4] The first time you use this power after each long
+[p65 s9.4] rest, you don't expend the Psionic Energy die. All
+[p65 s9.4] other times you use the power, you expend the die.
+[p65 s9.4] PSYCHIC BLADES
+[p65 s9.4] 3rd-level Soulknife feature
+[p65 s9.4] You can manifest your psionic power as shimmer
+[p65 s9.4] ing blades of psychic energy. Whenever you take
+[p65 s9.4] the Attack action, you can manifest a psychic blade
+[p65 s9.4] from your free hand and make the attack with that
+[p65 s9.4] blade. This magic blade is a simple melee weapon
+[p65 s9.4] with the finesse and thrown properties. It has a nor
+[p65 s9.4] . ma! range of 60 feet and no long range, and on a hit,
+[p65 s9.4] it deals psychic damage equal to 1d6 plus the ability
+[p65 s9.4] modifier you used for the attack roll. The blade van
+[p65 s9.4] ishes immediately after it hits or misses its target,
+[p65 s9.4] and it leaves no mark on its target if it deals damage.
+[p65 s9.4] After you attack with the blade, you can make
+[p65 s9.4] a melee or ranged weapon attack with a second

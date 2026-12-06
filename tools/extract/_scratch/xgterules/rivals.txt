@@ -1,0 +1,259 @@
+# Rivals (xanathar-s-guide-to-everything pp124-125) tables=[]
+[p124 s9.1] DEFEATING COMPLEX TRAPS
+[p124 s9.1] A complex trap is never defeated with a single check. In-
+[p124 s9.1] stead, each successful check foils some part of it or de-
+[p124 s9.1] grades its performance. Each element of the trap must
+[p124 s9.1] be overcome individually to defeat the trap as a whole.
+[p124 s9.7] As part of determining how your trap can be over-
+[p124 s9.7] come, look at your map and consider where the cha rac-
+[p124 s9.7] ters must be located to attempt an action that can foil
+[p124 s9.7] part of the trap. As a rule, the characters should need to
+[p124 s9.7] be near or adjacent to an element to have a chance of af-
+[p124 s9.7] fecting it. An element can be designed so that it protects
+[p124 s9.7] itself. A fighter might be able to break a whirling blade,
+[p124 s9.7] but moving close enough to attack it requires giving the
+[p124 s9.7] blade a chance to strike.
+[p124 s9.7] What methods are effective against your trap? Obvi-
+[p124 s9.7] ous candidates a re activities covered by the same sorts
+[p124 s9.7] of checks used to defeat s imple traps, but use your
+[p124 s9.7] knowledge of the trap's design to identify other options.
+[p124 s9.7] A valve that leaks poison gas into a room can be stopped
+[p124 s9.7] up. A statue that emits a deadly aura can be pushed over
+[p124 s9.7] and smashed. Attacks, spells, and special abilities can
+[p124 s9.7] all play a role in undermining a trap.
+[p124 s9.6] Leave room for improvisation by the characters. Don't
+[p124 s9.6] create a few predetermined solutions and wait for the
+[p124 s9.6] players to figure out the right approach. If you under-
+[p124 s9.6] stand the mechanism behind how a trap works, that
+[p124 s9.7] makes it much easier for you to respond to the players'
+[p124 s9.7] ideas. If a character wants to try something you haven't
+[p124 s9.7] allowed for, pick an ability, assess the chance of suc-
+[p124 s9.7] cess, and ask for a roll.
+[p124 s10.1] Shutting down one part of a complex trap usually
+[p124 s10.1] requires multiple successes. As a default, it takes three
+[p124 s10.1] successful checks or actions to disable an element. The
+[p124 s10.1] first successful check might reduce the element's saving
+[p124 s10.1] throw DC or attack bonus. The second successful check
+[p124 s10.1] might halve the element's damage, and the final suc-
+[p124 s10.1] cessful check shuts it down.
+[p124 s9.7] For elements that don't attack, allow each successful
+[p124 s9.7] check to reduce that element's effectiveness by one-
+[p124 s9.7] third. A lock's DC is decreased, or a gate opens wide
+[p124 s9.7] enough to allow a Small character to squeeze through
+[p124 s9.7] it. A mechanism pumping poison gas into the room be-
+[p124 s9.7] comes defective, causing the gas's damage to increase
+[p124 s9.7] more s lowly or not at all.
+[p124 s9.4] It takes time to disable a complex trap. Three charac-
+[p124 s9.4] ters can't make checks in rapid s uccession to disarm a
+[p124 s9.4] complex trap in a matter of seconds. Each would get in
+[p124 s6.9] C OMP LEX TRAPS AND L EGEN D ARY M O NST ERS
+[p124 s6.9] A complex trap is like a legendary monster in some ways.
+[p124 s8.5] It has several tricks it can use on its turn, and it remains
+[p124 s8.5] a threat throughout the round, not just on its turn. The
+[p124 s8.5] trap's active elements are like a legendary creature's nor-
+[p124 s8.5] mal actions, and its constant elements are equivalent to
+[p124 s8.5] legendary actions-except they are tied to specific areas in
+[p124 s8.5] the trapped room.
+[p124 s8.6] Although a legendary creature can move, improvise
+[p124 s8.6] actions, and so forth, a trap is set to a specific script-an
+[p124 s8.6] aspect that has the potential to make a complex trap stale
+[p124 s8.6] and predictable. That's where dynamic elements come in.
+[p124 s8.6] They keep the players on their toes and make dealing with
+[p124 s8.6] a complex trap feel like a challenging, evolving situation.
+[p124 s9.4] another character's way and disrupt the effort. Once a
+[p124 s9.4] character succeeds on a check, another character can't
+[p124 s9.4] attempt the same check against the same trap element
+[p124 s9.4] until the end of the successful character's next turn.
+[p124 s9.5] Not all of the characters' options need to be focused
+[p124 s9.5] on stopping a trap from operating. Think of what charac-
+[p124 s9.5] ters can do to mitigate or avoid a trap's effects. Making
+[p124 s9.5] the trap vulnerable to this sort of effort is a way to en-
+[p124 s9.5] gage characters who might be ill-suited to confront the
+[p124 s9.5] trap directly. A successful Intelligence (Religion) check
+[p124 s9.5] might provide insight into the imagery displayed by a
+[p124 s9.5] trap in a temple or sh rine, giving other characters a clue
+[p124 s9.5] about how and where to direct their effor ts. A character
+[p124 s9.5] could stand in front of a dart trap while holding a s hield
+[p124 s9.5] that the darts can target harmlessly, while other charac-
+[p124 s9.5] ters trigger that element as they work to disable it.
+[p124 s14.3] DOWNTIME REVISITED
+[p124 s14.3] It's possible for the cha racters to start a campaign at 1st
+[p124 s14.3] level, dive into an epic story, a nd reach 10th level and
+[p124 s14.3] beyond in a short amount of game time. Although that
+[p124 s14.3] pace works fine for many campaigns, some DMs prefer
+[p124 s14.3] a campa ign story with pauses built into it-times when
+[p124 s14.3] adventurers are not going on adventures. T he downtime
+[p124 s14.3] rules given in this section can be used as alternatives to
+[p124 s14.3] the approach in the Player's Handbook and the Dungeon
+[p124 s14.3] Master's Guide, or you can use the material here to in-
+[p124 s14.3] spire the creation of your own options.
+[p124 s9.4] By engaging the characters in downtime activities that
+[p124 s9.4] take weeks or even months to complete, you can give
+[p124 s9.4] your campaign a longer time line-one in which events
+[p124 s9.4] in the world play out over years. Wars begin and end, ty-
+[p124 s9.4] rants come and go, and royal lines rise and fall over the
+[p124 s9.4] course of the story that you and the characters tell.
+[p124 s9.6] Downtime rules also provide ways for characters to
+[p124 s9.6] spend-or be relieved of-the monetary treasure they
+[p124 s9.6] amass on their adventures.
+[p124 s9.9] The system presented here consists of two elements.
+[p124 s9.9] First, it introduces the concept of rivals. Second, it de-
+[p124 s9.9] tails a number of downtime activities that characters
+[p124 s9.9] can undertake.
+[p124 s11.0] RIVALS
+[p124 s9.4] Rivals are NPCs who oppose the characters and make
+[p124 s9.4] their presence felt whenever the characters are engag-
+[p124 s9.4] ing in downtime. A rival might be a villain you have
+[p124 s9.4] featured in past adventures or plan to use in the future.
+[p124 s9.4] Rivals can also include good or neutral folk who are at
+[p124 s9.4] odds with' the characters, whether because they have
+[p124 s9.4] opposing goals or they simply dislike one another. The
+[p124 s9.4] cultist of Orcus whose plans the characters have foiled,
+[p124 s9.4] the ambitious merchant prince who wants to rule the
+[p124 s9.4] city with an iron fist, and the nosy high priest of Helm
+[p124 s9.4] who is convinced the cha racters are up to no good are
+[p124 s9.4] all examples of rivals.
+[p124 s9.4] A rival's agenda changes over time. Though the char-
+[p124 s9.4] acters engage in downtime only between adventures,
+[p124 s9.4] their rivals rarely rest, continuing to spin plots and work
+[p124 s9.4] against the characters even when the characters are off
+[p124 s9.4] doing something else.
+[p124 s7.0] CHAPTER 2 I DUNGEON .MAST.ER'S TOOLS
+[p125 s9.2] CREATING A RIVAL
+[p125 s9.2] Io essence, a rival is a somewhat specialized NPC. You
+[p125 s9.2] can use chapter 4 of the Dungeon Master's Guide to
+[p125 s9.2] build a new NPC for this purpose, or pick one from your
+[p125 s9.2] current cast of supporting characters and embellish that
+[p125 s9.2] NPC as described below.
+[p125 s9.6] It's possible for the characters to have two or three ri-
+[p125 s9.6] vals at a time, each with a separate agenda. At least one
+[p125 s9.6] should be a villain, but the others might be neutral or
+[p125 s9.6] good; conflicts with those rivals might be social or politi-
+[p125 s9.6] cal, rather than manifesting as direct attacks.
+[p125 s9.6] The best rivals have a connection with their adver-
+[p125 s9.6] saries on a personal level. F ind links in the characters'
+[p125 s9.7] backstories or the events of recent adventures that
+[p125 s9.7] explain what sparked the rival's actions. The best trou-
+[p125 s9.7] ble to put the characters in is trouble they created for
+[p125 s9.7] themselves.
+[p125 s8.3] EXAMPLE RIVALS
+[p125 s8.7] d20
+[p125 s8.7] Rival
+[p125 s8.6] Tax collector who is convinced the characters are
+[p125 s8.6] dodging fees
+[p125 s8.6] 2
+[p125 s8.6] Politician who is concerned that the characters are
+[p125 s8.6] causing more trouble than they solve
+[p125 s8.6] 3
+[p125 s8.6] High priest who worries the characters are dimin-
+[p125 s8.6] ishing the temple's prestige
+[p125 s8.6] 4
+[p125 s8.6] Wizard who blames the characters for some recent
+[p125 s8.6] troubles
+[p125 s8.6] 5
+[p125 s8.6] Rival adventuring party
+[p125 s8.6] 6
+[p125 s8.6] Bard who loves a scandal enough to spark one
+[p125 s8.6] 7
+[p125 s8.6] Childhood rival or member of a rival clan
+[p125 s8.6] 8
+[p125 s8.6] Scorned sibling or parent
+[p125 s8.6] 9
+[p125 s8.6] Merchant who blames the characters for any busi·
+[p125 s8.6] ness woes
+[p125 s8.6] 10
+[p125 s8.6] Newcomer out to make a mark on the world
+[p125 s7.9] 11
+[p125 s7.9] Sibling or ally of defeated enemy
+[p125 s7.9] 12
+[p125 s7.9] Official seeking to restore a tarnished reputation
+[p125 s8.5] 13
+[p125 s8.5] Deadly foe disguised as a social rival
+[p125 s8.6] 14
+[p125 s8.6] Fiend seeking to tempt the characters to evil
+[p125 s8.6] 15
+[p125 s8.6] Spurned romantic interest
+[p125 s8.6] 16
+[p125 s8.6] Political opportunist seeking a scapegoat
+[p125 s8.6] 17
+[p125 s8.6] Traitorous noble looking to foment a revolution
+[p125 s8.6] 18
+[p125 s8.6] Would-be tyrant who brooks no opposition
+[p125 s8.6] 19
+[p125 s8.6] Exiled noble looking for revenge
+[p125 s8.6] 20
+[p125 s8.6] Corrupt official worried that recent misdeeds will
+[p125 s8.6] be revealed
+[p125 s9.6] To add the right amount of detail to a rival you want to
+[p125 s9.6] create, give some thought to what that NPC is trying to
+[p125 s9.6] accomplish and what resources and methods the rival
+[p125 s9.6] can bring to bear against the characters.
+[p125 s9.3] Goals. An effective rival has a clear reason for inter-
+[p125 s9.3] fering with the characters' lives. Think about what the
+[p125 s9.3] rival wants, how and why the characters stand in the
+[p125 s9.3] way, and how the conflict could be resolved. Ideally, a
+[p125 s9.3] rival's goal directly involves the characters or something
+[p125 s9.3] they care about.
+[p125 s7.5] CHAPTER 2
+[p125 s7.5] DUNGEON ~IASTER"S TOOLS
+[p125 s10.7] Assets. Think about the resources the rival can mar-
+[p125 s10.7] shal. Does the character have enough money to pay
+[p125 s10.7] bribes or to hire a small gang of mercenaries? Does
+[p125 s10.7] the rival hold sway over any guilds, temples, or other
+[p125 s10.7] groups? Make a list of the rival's assets, and consider
+[p125 s10.7] how they can be used.
+[p125 s10.4] Plans. The foundation of a rival's presence in the
+[p125 s10.4] campaign is the actions the rival takes or the events that
+[p125 s10.4] occur as a result of that character's goals. Each tjme you
+[p125 s9.6] resolve one or more workweeks of downtime, pick one
+[p125 s9.6] of the ways a rival's plans might be advanced and intro-
+[p125 s9.6] duce it into play.
+[p125 s9.8] Think about how a rival might operate in order to
+[p125 s9.8] bring specific plans to fruition, and jot down three or
+[p125 s9.8] four kinds of actions the rival might undertake. Some
+[p125 s9.8] of these might be versions of the downtime activities
+[p125 s9.8] described later in this section, but these are more often
+[p125 s9.8] efforts that are specific to the rival.
+[p125 s9.6] A rival's action might be a direct attack, such as an as-
+[p125 s9.6] sassination attempt, that you play out during a session.
+[p125 s9.6] Or it might be a background activity that you describe
+[p125 s9.6] as altering the campaign in some way. For example, a
+[p125 s9.6] rival who wants to increase the prestige of the temple
+[p125 s9.6] of a war god might hold a festival with drink, food, and
+[p125 s9.6] gladiatorial games. Even if the characters aren't directly
+[p125 s9.6] involved, the event becomes the talk of the town.
+[p125 s10.0] Some elements of a rival's plans might involve
+[p125 s10.0] events in the world that aren't under the rival's control.
+[p125 s10.0] Whether such an event can be easily anticipated or not,
+[p125 s9.7] the rival's plans might include contingencies for taking
+[p125 s9.7] advantage of such happenings.
+[p125 s9.0] EXAMPLE RIVAL: MARINA RODEMUS
+[p125 s9.0] The Rodemus clan was a small but powerful family of
+[p125 s9.8] traders in the city, but years ago, they pulled up stakes
+[p125 s9.8] and left town overnight. Marina Rodemus, the youngest
+[p125 s9.8] child, has now returned to restore her family's prestige.
+[p125 s9.6] In truth, the family fled because its members became
+[p125 s9.6] afflicted by lycanthropy. They joined a clan ofwererats
+[p125 s9.6] and delved into smuggling in a djstant city, out of fear
+[p125 s9.6] that their secret would be impossible to keep in their
+[p125 s9.6] former home. After fighting her way to the top ranks of
+[p125 s9.6] the wererat clans, Marina-along with a small army of
+[p125 s9.6] followers-has returned to claim her place among the
+[p125 s9.6] elite of her home city. She vows that if she doesn't suc-
+[p125 s9.6] ceed, she'll leave the city in ruins.
+[p125 s9.1] Goals. Marina wants to become the most respected,
+[p125 s9.1] most important merchant in town-someone to whom
+[p125 s9.1] even the prince must yield.
+[p125 s10.4] Assets. Marina has a small fortune in gold; her abili-
+[p125 s10.4] ties as a wererat, alchemist, and necromancer; a group
+[p125 s10.4] of wererats dedicated to her; and a shleld guardian that
+[p125 s10.4] protects her.
+[p125 s9.8] Plans. Marina works to discredit and ruin other mer-
+[p125 s9.8] chants. Her wererats spy on her opponents and sneak
+[p125 s9.6] into warehouses, unleashing hordes of rats to spoil
+[p125 s9.6] goods. Marina even victimizes a few of her own ware-
+[p125 s9.6] houses to avoid suspicion.
+[p125 s11.0] If Marina's plans fail, she has a terrible alternative.
+[p125 s11.0] Her knowledge of alchemy has enabled her to create a
+[p125 s11.0] plague that she will unleash on the city through her rats.
+[p125 s11.0] If she can't rule, then no one will.

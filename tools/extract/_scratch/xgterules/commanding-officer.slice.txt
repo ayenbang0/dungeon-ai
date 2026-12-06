@@ -1,0 +1,44 @@
+# Commanding Officer slice lines 26-69
+[p98 s10.6] COM MANDING OFFICER
+[p98 s10.6] d6 Officer
+[p98 s10.6] Tested Veteran. Your commander is a battle-scarred
+[p98 s8.1] officer who experienced horrors in combat. They
+[p98 s8.1] rely on something to dull the pain of their memories
+[p98 s8.1] or wounds, from a favorite writer's prose to a dis
+[p98 s8.1] tracting vice.
+[p98 s8.1] 2
+[p98 s8.1] Taskmaster. This angry officer yells every order,
+[p98 s8.1] reprimands you for the smallest mistake, and fully
+[p98 s8.1] expects you to fail at every mission you undertake.
+[p98 s8.1] This might be tough love or simple brutishness.
+[p98 s8.1] 3
+[p98 s8.1] Protective Officer. A kindly officer is hesitant to send
+[p98 s8.1] you into danger and constantly reminds you to be
+[p98 s8.1] careful.
+[p98 s6.9] 4
+[p98 s6.9] Bitter Soldier. Your commander carries deep
+[p98 s8.1] grudges against your force's enemies. They leap at
+[p98 s8.1] any chance to do those foes harm, even if it puts
+[p98 s8.1] your group in terrible risk.
+[p98 s7.2] 5
+[p98 s7.2] Hopeful Commander. This optimistic officer knows
+[p98 s8.1] that a new era of peace is just over the horizon. You
+[p98 s8.1] just need to complete these last few missions, then
+[p98 s8.1] it should all finally be over.
+[p98 s8.1] 6
+[p98 s8.1] Devout Leader. Your commander is a person of
+[p98 s8.1] deep faith. They believe that your success or failure
+[p98 s8.1] lies entirely in divine hands and you are the instru
+[p98 s8.1] ments of that will.
+[p98 s11.2] MILITARY FORCE ENVOYS
+[p98 s11.2] You might join a military force for a wide range of
+[p98 s11.2] reasons, or the military has reasons for seeking
+[p98 s11.2] you out. Those with specialized skills contribute to
+[p98 s11.2] a range of missions, from infiltration and mystical
+[p98 s11.2] operations to diplomacy and strategy. Perhaps your
+[p98 s11.2] past deeds or the will of your family pushes you
+[p98 s11.2] toward military service, regardless of whether you
+[p98 s11.2] believe you're suited to such a life.
+[p98 s9.4] The Military Force Envoy Roles table suggests a
+[p98 s9.4] variety of military roles you could fill and the back
+[p98 s9.4] grounds frequently associated with each role.

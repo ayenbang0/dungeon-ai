@@ -1,0 +1,92 @@
+# Exact Change (tasha-s-cauldron-of-everything pp184-184) tables=[]
+[p184 s9.8] SOLUTION
+[p184 s9.4] Each member that approaches the door is given
+[p184 s9.4] a number by the guard. There is no mathematical
+[p184 s9.4] equation here; the only valid response to a number
+[p184 s9.4] given by the guan;:I is the number of letters in the
+[p184 s9.4] guard's number.
+[p184 s9.4] For example, one member was given the number
+[p184 s9.4] "six." There are three letters in the word "six," so
+[p184 s9.4] the password for that member is "three." More po
+[p184 s9.4] tential answers are provided in the Potential Pass
+[p184 s9.4] words table.
+[p184 s10.6] POTENTIAL PASSWORDS
+[p184 s10.6] Number Provided
+[p184 s8.1] One
+[p184 s8.1] Two
+[p184 s8.1] Three
+[p184 s8.1] Four
+[p184 s8.1] Five
+[p184 s8.1] Six
+[p184 s8.1] Eight
+[p184 s8.1] Nine
+[p184 s8.1] Eleven
+[p184 s8.1] Thirteen
+[p184 s9.8] HINT CHECKS
+[p184 s10.6] Response Required
+[p184 s8.1] Three
+[p184 s8.1] Three
+[p184 s8.1] Five
+[p184 s8.1] Four
+[p184 s8.1] Four
+[p184 s8.1] Three
+[p184 s8.1] Five
+[p184 s8.1] Four
+[p184 s8.1] Six
+[p184 s8.1] Eight
+[p184 s9.4] Any character has the option of making these ability
+[p184 s9.4] checks to receive a hint:
+[p184 s9.1] Intelligence (Investigation) DC 15. The character
+[p184 s9.4] deduces there is no mathematical equation that
+[p184 s9.4] connects the numbers exchanged between the
+[p184 s9.4] guard and visitors.
+[p184 s9.4] Wisdom (Insight) DC 15. The character suspects
+[p184 s9.4] that the answer has to do with the word, not
+[p184 s9.4] the number.
+[p184 s9.8] CUSTOMIZING THE PUZZLE
+[p184 s9.4] Part of what makes this puzzle challenging is that it
+[p184 s9.4] misleads players into thinking they're overhearing
+[p184 s9.4] a mathematical equation. To figure out the solution,
+[p184 s9.4] they have to first overcome their own assumptions.
+[p184 s9.4] An easier version of this puzzle might involve
+[p184 s9.4] counting the letters in any type of word the guard
+[p184 s9.4] provides and responding with that number. Alter
+[p184 s9.4] natively, the response to the guard's number might
+[p184 s9.4] be any word with the same number of letters as that
+[p184 s9.4] number-for example, "five" has four letters, making
+[p184 s9.4] "duck" or "smog" suitable responses. The more your
+[p184 s9.4] puzzle plays with numbers as words rather than dig
+[p184 s9.4] its, the more challenging it's likely to be.
+[p184 s12.9] EXACT CHANGE
+[p184 s9.4] Difficulty: Hard
+[p184 s9.4] This puzzle provides an elaborate, coin-based lock
+[p184 s9.4] to any sort of door, vault, or other barrier.
+[p184 s8.1] The door here is locked and has no handle. I nstead,
+[p184 s8.1] there is a slot in the door with an engraving above
+[p184 s8.1] it that reads, "Insert exact change here." Nearby, a
+[p184 s8.1] wooden bowl of coins rests atop a wooden table.
+[p184 s8.1] The tabletop is engraved with nine squares in a
+[p184 s8.1] three-by-three grid. Nailed to the table's leg is a piece
+[p184 s8.1] of parchment with the fol lowing instructions:
+[p184 s9.4] Fifteen per column, fifteen per row;
+[p184 s9.4] Diagonally, the same is so.
+[p184 s7.7] A plea of warning to carefully count;
+[p184 s9.4] No two places may hold the same amount.
+[p184 s9.4] What coins in the center be fed through the door;
+[p184 s9.4] Exact change for passage or trouble galore.
+[p184 s9.8] PUZZLE FEATURES
+[p184 s9.4] The bowl on the table contains forty-five gold coins.
+[p184 s9.4] The puzzle requires that an exact number of coins
+[p184 s9.4] be fed into the slot into the door. If the wrong
+[p184 s9.4] amount is deposited, it triggers either an alarm or a
+[p184 s9.4] trap of your choice.
+[p184 s9.8] SOLUTION
+[p184 s9.4] Diagram 4.5 shows how to divide the forty-five coins
+[p184 s9.4] so that every square has a different amount and
+[p184 s9.4] each row and column adds up to fifteen.
+[p184 s39.5] o o e
+[p184 s39.5] 8 0 0
+[p184 s39.5] 8 0 0
+[p184 s5.5] D I AGRAM 4.5: E)(ACT CHANGE PU1.UE SOLUTION
+[p184 s7.2] CHAPT E R 4 I DUNGEON M ASTER'S TOOLS
+[p184 s7.2] 1 8 3

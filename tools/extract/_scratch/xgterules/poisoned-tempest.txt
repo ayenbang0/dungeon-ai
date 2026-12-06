@@ -1,0 +1,242 @@
+# Poisoned Tempest tables=[{'kind': 'roll', 'name': 'Tempest Effects', 'die': 6}]
+[p121 s9.6] briefly appears and teleports the sphere back to the top
+[p121 s9.6] of the slope to begin the process again.
+[p121 s9.9] Initiative. The trap acts on initiative count 10 (but see
+[p121 s9.9] the dynamic element below).
+[p121 s10.2] Active Element. AJthough the trap is complex in na-
+[p121 s10.2] ture, it has a single active element. That's all it needs.
+[p121 s10.2] Sphere of Crushing Doom (Initiative 10). The trap's
+[p121 s10.0] active element is a sphere of steel that almost fills
+[p121 s10.0] the 10-foot width of the hallway and rolls to the
+[p121 s10.0] bottom of the slope on its turn. Each creature in
+[p121 s10.0] the sphere's path must ma ke a DC 20 Strength
+[p121 s10.0] saving throw. On a failed save, a creature takes 22
+[p121 s10.0] (4dl0) bludgeoning damage and is knocked prone.
+[p121 s10.0] On a s uccessful save, a creature ta kes half as much
+[p121 s10.0] damage and isn't knocked prone. Objects that block
+[p121 s10.0] the sphere, such as a conjured wall, take maximum
+[p121 s10.0] damage from the impact.
+[p121 s10.1] Dynamic Element. The longer it rolls, the more lethal
+[p121 s10.1] the sphere becomes.
+[p121 s10.3] Speed Kills. After its turn, the sphere gains speed,
+[p121 s9.6] represented by its da mage increasing by 11 (2d10).
+[p121 s9.6] While its damage is 55 (lOdlO) or greater, it acts on
+[p121 s9.6] initiative count 20 and 10.
+[p121 s10.1] Countermeasures. The trap can be neutralized either
+[p121 s10.1] by stopping the sphere or preventing it from teleporting.
+[p121 s10.1] Stop the Sphere. Stopping the sphere is the easiest
+[p121 s9.6] way to disrupt the trap. A wall of force can do so
+[p121 s9.6] easily, as can any object placed in its path that has
+[p121 s9.6] enough hit points to absorb damage from the sphere
+[p121 s9.6] without being destroyed.
+[p121 s9.6] Disrupt the Portals. Either portal can be neutra lized
+[p121 s9.6] with three successful DC 20 Intelligence (Arcana)
+[p121 s9.6] checks, but the process of analyzing a portal to
+[p121 s9.6] disrupt it takes time. Faint runes in the ceiling and
+[p121 s9.6] floor at both ends of the hallway are involved in the
+[p121 s9.6] functioning of the portals. A creature must first
+[p121 s9.6] use an action to examine a set of runes, then use a
+[p121 s9.6] s ubsequent action to attempt to vandalize the runes.
+[p121 s9.6] Each successful check reduces the sphere's damage
+[p121 s9.6] by 11 (2d10), as the disrupted sphere loses speed
+[p121 s9.6] moving through the failing portal.
+[p121 s9.6] AJternatively, a set of runes can be disabled with
+[p121 s9.6] three successful castings of dispel m agic (DC 19)
+[p121 s9.6] targeting any of the runes in the set.
+[p121 s9.6] If the southern portal is destroyed, the sphere
+[p121 s9.6] slams into the south wall and comes to a halt. It
+[p121 s9.6] blocks the door to the tomb, but the characters
+[p121 s9.6] can escape.
+[p121 s9.2] POISONED TEMPEST
+[p121 s9.2] Complex trap (level 11-16, deadly threat)
+[p121 s9.2] This fiendis h trap was built to eliminate intruders who
+[p121 s9.2] infiltrate a yuan-ti temple. The trap is a room, 60 feet
+[p121 s9.2] on a side, with 5-foot-wide stone doors in the middle of
+[p121 s9.2] each wall. In each corner of the room stands a 10-foot-
+[p121 s9.2] tall statue of a great serpent, coiled and ready to strike.
+[p121 s9.2] The eyes in each statue are rubies worth 200 gp apiece.
+[p121 s9.8] Trigger. This trap activates when a ruby is pried from
+[p121 s9.8] one of the statues. Each statue's mouth slides open, re-
+[p121 s9.8] vealing a 1-foot-wide pipe that runs down its throat.
+[p121 s7.5] CHAPTER 2 1 DUNGEON MASTER'S TOOLS
+[p121 s9.8] Initiative. The trap acts on initiative count 20 and ini-
+[p121 s9.8] tiative count 10.
+[p121 s10.2] Active Elements. The trap fills the room with poison
+[p121 s10.2] and other deadly effects.
+[p121 s10.0] Locked Doors (Initiative 20). The four doors to this
+[p121 s9.6] room slam shut and are locked in place by magic.
+[p121 s9.6] This effect activates only once, the first time the trap
+[p121 s9.6] is triggered.
+[p121 s9.6] Poison Gas (Initiative 20). Poison gas floods the
+[p121 s9.6] room. Each creature inside must make a DC 20
+[p121 s9.6] Constitution saving throw, taking 33 (6d10) poison
+[p121 s9.6] damage on a failed save, or half as much damage on
+[p121 s9.6] a successful one.
+[p121 s9.6] Tempest (Initiative 10). Air and gas boils from the
+[p121 s9.6] trap. Roll a d6, and cons ult the following table.
+[p121 s8.1] TEMPEST EFFECTS
+[p121 s8.9] d6
+[p121 s8.4] 2
+[p121 s8.5] Effect
+[p121 s8.5] Hallucinatory gas scrambles the mind and senses.
+[p121 s8.1] All Intelligence and Wisdom checks made in the
+[p121 s8.6] room have disadvantage until the Tempest element
+[p121 s8.6] activates again.
+[p121 s8.5] Explosive gas fills the area. If anyone holds an open
+[p121 s8.5] flame, it causes an explosion. All creatures in the
+[p121 s8.5] area must make a DC 20 Dexterity saving throw,
+[p121 s8.5] taking 22 (4d10) fire damage on a failed save, or
+[p121 s8.5] half as much damage on a successful one. The
+[p121 s8.5] flame is then extinguished.
+[p121 s8.5] 3
+[p121 s8.5] Weakening gas fills the room. All Strength and Dex-
+[p121 s8.5] terity checks made in the room have disadvantage
+[p121 s8.5] until the Tempest element activates again.
+[p121 s8.5] 4
+[p121 s8.5] Buffeting winds force each creature in the room to
+[p121 s8.5] succeed on a DC 20 Strength saving throw or be
+[p121 s8.5] knocked prone.
+[p121 s8.5] 5
+[p121 s8.5] Smoke fills the room. Visibility is reduced to 1 foot
+[p121 s8.5] until the next time the Tempest element activates.
+[p121 s8.5] 6
+[p121 s8.5] Poison floods the room, forcing creatures to make
+[p121 s8.5] saving throws as for the Poison Gas element.
+[p121 s10.1] Dynamic Element. The longer the poison gas re-
+[p121 s10.1] mains in the room, the more lethal it becomes.
+[p121 s10.1] Increased Potency. The damage from the Poison Gas
+[p121 s9.6] element increases by 11 (2d10) each round after it
+[p121 s9.6] activates, to a maximum of 55 (10d10).
+[p121 s10.1] Countermeasures. There are a few ways that the trap
+[p121 s10.1] can be overcome.
+[p121 s10.0] Open the Doors. Opening the doors is the quickest
+[p121 s9.6] way to circumvent the trap, but they are warded with
+[p121 s9.6] magic. To open the doors, a character must first
+[p121 s9.6] succeed on a DC 20 Wisdom (Perception) check to
+[p121 s9.6] find the locking mechanism. A successful DC 20 In-
+[p121 s9.6] telligence (Arcana) check is then required to disable
+[p121 s9.6] the sphere of force that surrounds the lock (dispel
+[p121 s9.6] magic is ineffective against it). Success on a DC 20
+[p121 s9.6] Dexterity check using thieves' tools picks the lock.
+[p121 s9.6] Finally, a successful DC 20 Strength (Athletics)
+[p121 s9.6] check is needed to push the door open. Each check
+[p121 s9.6] requires an action.
+[p122 s9.7] Disable the Statues. A statue can be disabled by
+[p122 s9.4] blocking the flow of gas from its mouth. Heavily
+[p122 s9.4] damaging a statue is a bad idea, for doing so leaves
+[p122 s9.4] the gas vents open. Reducing a statue to 0 hit points
+[p122 s9.4] (AC 17; 20 hp; resistance to fire, piercing, and
+[p122 s9.4] s lashing damage; immune to poison and psychic
+[p122 s9.4] damage) or making a successful DC 20 Strength
+[p122 s9.4] check to break it cracks the statue and increases the
+[p122 s9.4] Poison Gas damage by 5 (ldlO). A successful DC 20
+[p122 s9.4] Dexterity check using thieves' tools, or a successful
+[p122 s9.4] DC 15 Strength check made to block up the statue
+[p122 s9.4] with a cloak or similar object, decreases the poison
+[p122 s9.4] damage by 5 (ldlO). Once a character succeeds on
+[p122 s9.4] the check, someone must remain next to the statue
+[p122 s9.4] to keep it blocked up. When all four statues are
+[p122 s9.4] blocked in this manner, the trap deactivates.
+[p122 s11.3] DESIGNING COMPLEX TRAPS
+[p122 s9.6] Creating a complex trap takes more work than building
+[p122 s9.6] a simple one, but with some practice, you can learn the
+[p122 s9.6] process and make it move quickly.
+[p122 s9.6] Familiarize yourself with the advice on designing a
+[p122 s9.6] simple trap before proceeding with the guidelines on
+[p122 s9.6] complex traps.
+[p122 s8.9] PURPOSE
+[p122 s8.9] Complex traps are typically designed to protect an area
+[p122 s8.9] by killing or disabling intruders. It is worth your time to
+[p122 s8.9] consider who made the trap, the trap's purpose, and its
+[p122 s8.9] desired result. Does the trap protect a treasure? Does it
+[p122 s8.9] target only certain kinds of intruders?
+[p122 s8.9] LEVEL AND LETHALITY
+[p122 s8.9] Complex traps use the same level designations and
+[p122 s8.9] lethality descriptors that simple traps do. Refer to that
+[p122 s8.9] section for a discussion of how level and lethality help
+[p122 s8.9] determine saving throw a nd check DCs, attack bonuses,
+[p122 s8.9] and other numerical elements of a complex trap.
+[p122 s9.1] MAP
+[p122 s9.1] A complex trap has multiple parts, typically relies on
+[p122 s9.1] the characters' positions to resolve some of its effects,
+[p122 s9.1] and can bring several effects to bear in each round.
+[p122 s9.1] The traps are called complex for a reason! To begin the
+[p122 s9.5] design process, consider drawing a map of the area to
+[p122 s9.5] be affected by the trap on graph paper, using a scale of 5
+[p122 s9.5] feet per square. This level of detail allows you to develop
+[p122 s9.5] a clear idea of what the trap can do and how each of its
+[p122 s9.5] parts interact. Your map is the starting point and context
+[p122 s9.5] for the rest of the design process.
+[p122 s9.6] Don't limit yourself to one room. Look at the passages
+[p122 s9.6] and rooms around the area of the trap and think about
+[p122 s9.6] the role they can play. The trap might cause doors to
+[p122 s9.6] lock and barriers to fall into place to prevent escape.
+[p122 s9.6] It could cause darts to fire from the walls in one area,
+[p122 s9.4] forcing characters to enter rooms where other devices
+[p122 s9.4] trigger and threaten them.
+[p122 s9.6] Consider how terrain and furniture can add to the
+[p122 s9.6] trap's danger. A chasm or a pit might create a buffer that
+[p122 s9.6] allows a trap to send bolts of magic at the characters,
+[p122 s9.6] while making it difficult or even impossible for them to
+[p122 s9.6] reach the runes they must deface to foil that attack.
+[p122 s9.7] Think of your map like a script. Where do the charac-
+[p122 s9.7] ters want to go? What does the trap protect? How can
+[p122 s9.7] the characters get there? What are their likely escape
+[p122 s9.7] routes? Answering these questions tells you where the
+[p122 s9.7] trap's various elements should be placed.
+[p122 s9.0] ACTIVE ELEMENTS
+[p122 s9.0] A complex trap's active elements work the same way as
+[p122 s9.0] a simple trap's effects, except that a complex trap acti-
+[p122 s9.0] vates in every round. Otherwise, the guidelines for pick-
+[p122 s9.0] ing saving throw DCs, attack bonuses, and damage are
+[p122 s9.0] the same. To make your trap logically consistent, make
+[p122 s9.0] sure the elements you design can activate each round.
+[p122 s9.0] For instance, ordinary crossbows rigged to fire at the
+[p122 s9.0] characters would need a mechanfam for reloading them
+[p122 s9.0] between attacks.
+[p122 s9.5] In terms of lethality, it's better to have multiple dan-
+[p122 s9.5] gerous effects in a trap than a single deadly one. For
+[p122 s9.5] example, the Path of Blades trap uses two dangerous
+[p122 s9.5] elements and one moderate element.
+[p122 s9.4] It's useful to create multiple active elements, with each
+[p122 s9.4] affecting a different area. It's also a good idea to use
+[p122 s9.4] a variety of effects. Some parts of the trap might deal
+[p122 s9.4] damage, and others might immobilize characters or
+[p122 s9.4] isolate them from the rest of the party. A bashing lever
+[p122 s9.4] might knock characters into an area engulfed by jets of
+[p122 s9.4] flame. Think about how the elements can work together.
+[p122 s8.9] CONSTANT ELEMENTS
+[p122 s8.9] In addition to the active steps a complex trap takes, it
+[p122 s8.9] s hould also present a continual hazard. Often, the active
+[p122 s8.9] and constant effects are the same thing. Imagine a hall-
+[p122 s8.9] way filled with whirling saw blades. On the trap's turn,
+[p122 s8.9] the blades attack anyone in the hall. In addition, anyone
+[p122 s8.9] who lingers in the hallway takes damage at the end of
+[p122 s8.9] each of their turns, accounting for the constant threat
+[p122 s8.9] that the blades pose.
+[p122 s9.4] A constant element should apply its effect to any
+[p122 s9.4] creature that ends its turn in that element's area. If an
+[p122 s9.4] active element presents a threat when it isn't the trap's
+[p122 s9.4] turn, define the threat it poses as a constant element.
+[p122 s9.4] As a rule of thumb, keep the saving throw DC or attack
+[p122 s9.4] bonus the same as for the active element but reduce the
+[p122 s9.4] damage by half.
+[p122 s9.4] Avoid filling the entire encounter area with constant
+[p122 s9.4] elements. Part of the challenge of a complex trap lies in
+[p122 s9.4] figuring out which areas are safe. A moment's respite
+[p122 s9.4] can help add an element of pacing to an encounter with
+[p122 s9.4] a complex trap and give the characters the feeling that
+[p122 s9.4] they aren't in constant peril. For example, walls that
+[p122 s9.4] s lam together might need to reset between slams, mak-
+[p122 s9.4] ing them harmless when it isn't their turn to act.
+[p122 s8.9] DYNAMIC ELEMENTS
+[p122 s8.9] Just as a battle is more interesting if the monsters
+[p122 s9.6] change their tactics or unveil new abilities in later
+[p122 s9.6] rounds, so too are complex traps more fun if their na-
+[p122 s9.6] ture changes in some way. The whirling blades that
+[p122 s9.6] protect a treasure chest do more damage each round as
+[p122 s9.6] they speed up. The poison gas in a room grows thicker
+[p122 s9.6] as more of it floods the chamber, dealing greater dam-
+[p122 s9.6] age and affecting line of sight. The necrotic aura around
+[p122 s9.6] an idol of Demogorgon produces random effects each
+[p122 s7.0] CHAPTER 2 I DUNGEON MASTER'S TOOLS

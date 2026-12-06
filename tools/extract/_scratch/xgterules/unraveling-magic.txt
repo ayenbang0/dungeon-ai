@@ -1,0 +1,178 @@
+# Unraveling Magic (tasha-s-cauldron-of-everything pp162-163) tables=[{'kind': 'roll100', 'name': 'Unraveling Magic Effects'}]
+[p162 s10.6] dlOO
+[p162 s10.6] Effect
+[p162 s8.1] 41-46
+[p162 s8.1] Lurking fears become nightmares. Any creature
+[p162 s8.1] that finishes a short or long rest in the region
+[p162 s8.1] must succeed on a DC 10 Wisdom saving
+[p162 s8.1] throw or gain no benefit for finishing the rest.
+[p162 s8.1] 47-52
+[p162 s8.1] For l hour, each creature in the region gains
+[p162 s8.1] the ability to communicate telepathically with
+[p162 s8.1] any creature it can see within 60 feet. If the tar
+[p162 s8.1] get understands any languages, it can respond
+[p162 s8.1] telepathically.
+[p162 s8.1] 53-58
+[p162 s8.1] One random creature in the region can sense
+[p162 s8.1] the presence of nearby minds for l hour. For
+[p162 s8.1] the duration, the creature gains advantage on
+[p162 s8.1] Wisdom (Perception) checks made to locate
+[p162 s8.1] other creatures within 1 20 feet of it, even crea
+[p162 s8.1] tures behind total cover.
+[p162 s8.1] 59-64
+[p162 s8.1] Creatures in the region suffer from disjointed
+[p162 s8.1] thoughts and difficulty concentrating for l
+[p162 s8.1] hour. For the duration, creatures have disad
+[p162 s8.1] vantage on Intelligence checks and Constitu
+[p162 s8.1] tion saving throws to maintain concentration
+[p162 s8.1] on spells.
+[p162 s8.1] 65-70
+[p162 s8.1] One random creature in the region hears
+[p162 s8.1] strange whispers in its mind. The whispers are
+[p162 s8.1] fragments of thoughts from other creatures
+[p162 s8.1] nearby. The creature has advantage on Wisdom
+[p162 s8.1] (Insight) checks for l hour.
+[p162 s8.1] 71-76
+[p162 s8.1] One random creature in the region gains the
+[p162 s8.1] ability to cast the telekinesis spell (save DC 1 5)
+[p162 s8.1] once over the next 24 hours, requiring no com
+[p162 s8.1] ponents. Intelligence is the spellcasting ability
+[p162 s8.1] for this spell.
+[p162 s8.1] 77-82
+[p162 s8.1] Thoughts in the region attract ambient psychic
+[p162 s8.1] energy, forming protective fields around crea
+[p162 s8.1] tures' minds. Creatures in the region gain resis
+[p162 s8.1] tance to psychic damage for the next hour.
+[p162 s8.1] 83-88
+[p162 s8.1] For l minute on initiative count 20 (losing all
+[p162 s8.1] ties), one random creature in the region must
+[p162 s8.1] succeed on a DC l 5 Intelligence saving throw
+[p162 s8.1] or take 2d6 psychic damage.
+[p162 s8.1] 89-94
+[p162 s8.1] Compassion and joy fill the mind of one ran
+[p162 s8.1] dom creature in the region for l minute. For
+[p162 s8.1] the duration, the creature has advantage on
+[p162 s8.1] I ntelligence, Wisdom, and Charisma saving
+[p162 s8.1] throws, and disadvantage on attack rolls.
+[p162 s8.1] 95-00
+[p162 s8.1] The mind of every beast in the region is
+[p162 s8.1] flooded with psychic energy. This energy
+[p162 s8.1] causes each beast's Intelligence score to be
+[p162 s8.1] come l 0, if it wasn't already higher, and the
+[p162 s8.1] beast gains the ability to speak Common and
+[p162 s8.1] Sylvan fluently. These changes are permanent.
+[p162 s7.7] AWA K E N ANYTH I N G
+[p162 s8.1] Legends are filled with natural forces and mundane
+[p162 s8.1] objects that take on humanoid characteristics to guide
+[p162 s8.1] or confound heroes: statues that sing, animals that
+[p162 s8.1] whisper secrets, clouds that speak their mind. While
+[p162 s8.1] monsters like elementals, galeb duhr, and treants rep
+[p162 s8.1] resent natural forces brought to life, not every chatty
+[p162 s8.1] rock or sagacious stream needs a stat block. Perhaps
+[p162 s8.1] your adventures take a party to a land where plants
+[p162 s8.1] speak freely or a cursed realm where petrified souls
+[p162 s8.1] beg for help. Don't feel restricted by the options in the
+[p162 s8.1] Monster Manual or by the limitations of the animate
+[p162 s8.1] object spell should you want to breathe extra life into
+[p162 s8.1] your story. Filling a witch's redoubt with murmuring
+[p162 s8.1] relics, a fey forest with eavesdropping vegetation, or
+[p162 s8.1] a sky god's temple with avian choirs makes a place
+[p162 s8.1] especially memorable. Spells such as animate object,
+[p162 s8.1] awaken, speak with animals, speak with plants, and the
+[p162 s8.1] like provide guidance on how to bring commonplace
+[p162 s8.1] creatures and objects to life.
+[p162 s11.2] UNRAVELING MAGIC
+[p162 s11.2] The source of magic is damaged or corrupted in this
+[p162 s11.2] region. Magic is unpredictable, and strange results
+[p162 s11.2] occur when a creature casts a spell. Such regions
+[p162 s11.2] come into being when potent rituals go awry (or if
+[p162 s11.2] they succeed, in the case of dangerous and destruc
+[p162 s11.2] tive undertakings), in the aftermath of cataclysmic
+[p162 s11.2] magical battles, or where an artifact was destroyed.
+[p162 s9.4] Consider rolling on the Unraveling Magic Effects
+[p162 s9.4] table when the following circumstances occur in
+[p162 s9.4] the region:
+[p162 s2.8] • Any charges are expended in a magic item.
+[p162 s2.8] • A spell slot of 1st level or higher is expended.
+[p162 s2.8] • A dragon, a fey, or an elemental of challenge rating
+[p162 s2.8] 5 or higher dies.
+[p162 s10.6] UN RAVELI NG MAGIC EFFECTS
+[p162 s10.6] dlOO
+[p162 s10.6] Effect
+[p162 s8.1] 01-05
+[p162 s8.1] All magic items in the region temporarily lose
+[p162 s8.1] their magical properties, becoming nonmagical
+[p162 s8.1] for l hour. Artifacts are unaffected. When the
+[p162 s8.1] items regain their magic, a creature's attune
+[p162 s8.1] ment to any of them is restored.
+[p162 s8.1] 06-10
+[p162 s8.1] The region becomes a dead-magic zone for l
+[p162 s8.1] hour. For the duration, the entire region is af
+[p162 s8.1] fected by the anti magic field spell.
+[p162 s8.1] 1 1-1 5
+[p162 s8.1] One random creature in the region m ust
+[p162 s8.1] succeed on a DC l 5 Dexterity saving throw or
+[p162 s8.1] be enclosed in Otiluke's resilient sphere for l
+[p162 s8.1] minute.
+[p162 s8.1] 1 6-20
+[p162 s8.1] One random creature in the region that has ex
+[p162 s8.1] pended spell slots regains one expended spell
+[p162 s8.1] slot of a random level.
+[p162 s7.2] C HAPTER 4 I DUNGEON MASTER'S TOOLS
+[p162 s7.2] 161
+[p163 s10.6] dlOO
+[p163 s10.6] Effect
+[p163 s8.1] 21-25
+[p163 s8.1] Flares of magical energy flash through the re-
+[p163 s8.1] gion for 1 minute. For the duration, each round
+[p163 s8.1] on initiative count 20 (losing all ties) one ran-
+[p163 s8.1] dom creature in the region takes 2d4 damage
+[p163 s8.1] of a type determined by a d6: 1 , acid; 2, cold; 3,
+[p163 s8.1] fire; 4, force; 5, lightning; or 6, thunder.
+[p163 s8.1] 26-30
+[p163 s8.1] One of the characters in the region must sue-
+[p163 s8.1] ceed on a DC 1 5 Wisdom saving throw or be
+[p163 s8.1] transformed into a blink dog, as if by the poly-
+[p163 s8.1] morph spell. The spell lasts for 1 hour or until
+[p163 s8.1] dispelled.
+[p163 s8.1] 31-35
+[p163 s8.1] One random creature in the region that has
+[p163 s8.1] spell slots expends one spell slot of a ran-
+[p163 s8.1] dom level in a harmless shower of sparks and
+[p163 s8.1] sounds.
+[p163 s8.1] 36-40
+[p163 s8.1] All fire in the region freezes into ice that gives
+[p163 s8.1] off a blue light equal to the illumination it nor-
+[p163 s8.1] mally provides. In addition, the region radiates
+[p163 s8.1] extreme cold (see the Dungeon Master's Guide)
+[p163 s8.1] for 1 day.
+[p163 s7.2] 162
+[p163 s7.2] CHAPTER 4 I DUNGEON MASTER'S TOOLS
+[p163 s10.6] dlOO
+[p163 s10.6] Effect
+[p163 s8.1] 41-45
+[p163 s8.1] One random creature in the region with spell
+[p163 s8.1] slots becomes a focal point for ambient magic
+[p163 s8.1] for 1 hour. At the end of each of the creature's
+[p163 s8.1] turns, other creatures within 10 feet of it must
+[p163 s8.1] succeed on a Dexterity saving throw against
+[p163 s8.1] the spellcaster's spell save DC or take 1d6 force
+[p163 s8.1] damage.
+[p163 s8.1] 46-50
+[p163 s8.1] The flaming sphere spell (save DC 1 5) spon-
+[p163 s8.1] taneously activates in an unoccupied space
+[p163 s8.1] within 5 feet of the party. On initiative count 20
+[p163 s8.1] (losing all ties), the sphere moves 30 feet to-
+[p163 s8.1] ward the nearest creature. The sphere vanishes
+[p163 s8.1] after 1 minute.
+[p163 s8.1] 51-55
+[p163 s8.1] Simple or martial weapons in the region that
+[p163 s8.1] are nonmagical crackle with power. For 1 hour,
+[p163 s8.1] they become magic weapons that grant a +l
+[p163 s8.1] bonus to attack and damage rolls made with
+[p163 s8.1] them.
+[p163 s8.1] 56-60
+[p163 s8.1] Swirling energy surrounds one random crea-
+[p163 s8.1] ture in the region for 24 hours. For the du-
+[p163 s8.1] ration, the creature gains resistance to force
+[p163 s8.1] damage and its speed is reduced by 1 0 feet.

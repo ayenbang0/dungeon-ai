@@ -5,7 +5,8 @@
   "guildmasters-guide-to-ravnica",
   "player-s-handbook",
   "sword-coast-adventurer-s-guide",
-  "tomb-of-annihilation"
+  "tomb-of-annihilation",
+  "wayfinders-guide-to-eberron"
  ],
  "expected": [
   "Acolyte",
@@ -31,6 +32,7 @@
   "Guild Artisan",
   "Guild Merchant",
   "Hermit",
+  "House Agent",
   "Inheritor",
   "Investigator",
   "Izzet Engineer",
@@ -188,7 +190,7 @@
    ],
    "feature": {
     "name": "Legion Station",
-    "text": "You hold rank in the garrison: requisition gear, rest safe in any Boros post with medic care, and draw a weekly salary covering a poor lifestyle."
+    "text": "You hold a place in the Legion: you can requisition simple equipment for a while, rest safely with medics at any Boros garrison, and draw 1 gp a week, which with free garrison lodging keeps a poor lifestyle."
    },
    "summary": "A soldier of the Boros Legion, consecrated to angels, justice, and peace on Ravnica's streets, whether true believer or reluctant recruit.",
    "source": {
@@ -403,7 +405,8 @@
     "A shovel",
     "A two-person tent",
     "A trinket recovered from a dig site",
-    "A pouch containing 25 gp"
+    "A pouch containing 25 gp",
+    "A signature item rolled or chosen from the book's d8 Signature Item table"
    ],
    "feature": {
     "name": "Historical Knowledge",
@@ -437,7 +440,7 @@
    ],
    "feature": {
     "name": "By Popular Demand",
-    "text": "You can always find paid performance work with free modest lodging and food, and strangers who have seen you perform take a liking to you."
+    "text": "You can always find somewhere to perform, such as an inn, tavern, circus, theater, or noble court, and get free modest or comfortable lodging and food there as long as you perform each night. Strangers who recognize you from a show usually take a liking to you."
    },
    "summary": "A performer who thrives before audiences, stirring hearts with music, verse, dance, or jokes. Your art is your life and livelihood.",
    "source": {
@@ -542,14 +545,14 @@
     "one type of musical instrument"
    ],
    "equipment": [
-    "A musical instrument (one of your choice)",
+    "A musical instrument (one of your choice), or an inexpensive but unusual weapon such as a trident or net instead",
     "The favor of an admirer (love letter, lock of hair, or trinket)",
     "A costume",
     "A belt pouch containing 15 gp"
    ],
    "feature": {
     "name": "By Popular Demand",
-    "text": "You can always find paid performance work with free modest lodging and food, and strangers who have seen you perform take a liking to you. You may swap your instrument for an arena weapon."
+    "text": "As By Popular Demand, except the places you find to perform are ones that stage combat as entertainment, such as an arena or a secret pit-fighting club; you get free lodging and food there while you perform each night."
    },
    "summary": "An arena combatant whose bloody spectacle entertains crowds like any minstrel's show. Flashy fighting is your routine, with tumbling or acting on the side.",
    "source": {
@@ -655,10 +658,10 @@
     "Persuasion"
    ],
    "tools": [
-    "One type of artisan's tools"
+    "One type of artisan's tools, or navigator's tools or one extra language instead"
    ],
    "equipment": [
-    "A set of artisan's tools (one of your choice)",
+    "A set of artisan's tools (one of your choice), or a mule and a cart instead",
     "A letter of introduction from your guild",
     "A set of traveler's clothes",
     "A belt pouch containing 15 gp"
@@ -667,7 +670,7 @@
     "name": "Guild Membership",
     "text": "Your guild houses and feeds you, pays for your funeral, defends you when accused if your case is defensible, and opens doors to powerful figures."
    },
-   "summary": "A trader, caravan master, or shopkeeper in a merchant consortium rather than a maker. You buy low, sell high, and travel trade routes with mule and cart.",
+   "summary": "A member of a guild of traders, caravan masters, or shopkeepers who buys and sells the work of others instead of crafting it. You may swap artisan's tools for navigator's tools or a language, and start with a mule and cart.",
    "source": {
     "book": "player-s-handbook",
     "page": 134
@@ -705,6 +708,33 @@
    "also": [],
    "languages": "One of your choice",
    "suggestedCharacteristics": "d8 life-of-seclusion reasons plus d8/d6 personality, ideal, bond, flaw tables."
+  },
+  {
+   "name": "House Agent",
+   "skills": [
+    "Investigation",
+    "Persuasion"
+   ],
+   "tools": [
+    "Two tools set by your house: Cannith alchemist's supplies and tinker's tools; Deneith one gaming set and vehicles (land); Ghallanda brewer's supplies and cook's utensils; Jorasco alchemist's supplies and herbalism kit; Kundarak tinker's tools and thieves' tools; Lyrandar vehicles (sea/air) and navigator's tools; Medani thieves' tools and disguise kit; Orien vehicles (land) and one gaming set; Phiarlan disguise kit and one musical instrument; Sivis calligrapher's tools and forgery kit; Tharashk thieves' tools and one gaming set; Thuranni poisoner's kit and one musical instrument; Vadalis vehicles (land) and herbalism kit"
+   ],
+   "equipment": [
+    "A set of fine clothes",
+    "House signet ring",
+    "ID papers",
+    "A purse containing 20 gp"
+   ],
+   "feature": {
+    "name": "House Connections",
+    "text": "Your house's enclaves give you and your friends food and lodging, and missions it assigns usually come with supplies and transport. You also know old friends, mentors and rivals in the house, whose help depends on your standing there."
+   },
+   "summary": "A sworn agent of one of Khorvaire's dragonmarked houses, either a family heir who bears a mark or an outsider seeking fortune through the house, who watches and reports for it and may be sent on risky but well-paid missions.",
+   "source": {
+    "book": "wayfinders-guide-to-eberron",
+    "page": 94
+   },
+   "also": [],
+   "suggestedCharacteristics": "d8 house roles and d8 personality traits plus d6 ideal, bond, flaw tables in the book."
   },
   {
    "name": "Inheritor",
@@ -811,7 +841,7 @@
     "name": "Retainers",
     "text": "Three loyal commoner retainers serve you with mundane tasks but will not fight, enter obviously dangerous places, or endure frequent danger."
    },
-   "summary": "A knight of low but real title on the path to higher status, sworn to service, with loyal retainers rather than mere privilege.",
+   "summary": "A noble of the lowest title, a knight, who takes the Retainers feature instead of Position of Privilege; one of the three retainers is a noble squire in training rather than a commoner.",
    "source": {
     "book": "player-s-handbook",
     "page": 137
@@ -832,8 +862,7 @@
    ],
    "equipment": [
     "One set of traveler's clothes",
-    "A signet",
-    "Banner or seal representing your place or rank in the order",
+    "A signet, banner, or seal representing your place or rank in the order",
     "A pouch containing 10 gp"
    ],
    "feature": {
@@ -1014,7 +1043,7 @@
    ],
    "feature": {
     "name": "Fearsome Reputation",
-    "text": "Folk know your cult and fear your anger: you get away with petty crimes in public, since witnesses are too daunted to report you."
+    "text": "People know you belong to the Rakdos cult and avoid angering you. If no legal authority sees it, you can get away with minor crimes, since most people are too daunted to report you."
    },
    "summary": "A performer of the Cult of Rakdos devoted to the demon lord of riots, fusing acrobatics with fire, spikes, and terror.",
    "source": {

@@ -119,9 +119,9 @@
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
    "classes": [
+    "Cleric",
     "Druid",
-    "Sorcerer",
-    "Wizard"
+    "Sorcerer"
    ],
    "summary": "You shake a 100-foot-radius patch of ground you can see for up to a minute. The area becomes difficult terrain; concentrating creatures risk losing focus, and creatures on the ground must keep Dexterity saves or fall prone while structures can collapse.",
    "mechanics": {
@@ -216,7 +216,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "fur ar a feather from a beast"
+    "m": "fur or a feather from a beast"
    },
    "duration": "Concentration, up to 1 hour",
    "concentration": true,
@@ -227,11 +227,7 @@
     "Sorcerer"
    ],
    "summary": "You touch a creature and grant one animal-inspired vigor for up to an hour: advantage on checks of one ability, plus a rider such as 2d6 temporary hit points, doubled carrying, safe short falls, or doubled breath and no need to eat.",
-   "mechanics": {
-    "conditions": [
-     "incapacitated"
-    ]
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 238
@@ -318,8 +314,7 @@
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
    "classes": [
-    "Druid",
-    "Ranger"
+    "Druid"
    ],
    "summary": "Weeds erupt in a 20-foot square, making difficult terrain for up to a minute. Creatures inside save with Strength or are restrained until they break free against your save DC, after which the plants wilt.",
    "mechanics": {
@@ -353,11 +348,7 @@
    ],
    "summary": "You spin distracting words at creatures of your choice in range that can hear you. Those failing a Wisdom save have disadvantage noticing anyone but you while they hear you; the spell ends if you are silenced or incapacitated.",
    "mechanics": {
-    "save": "wis",
-    "conditions": [
-     "charmed",
-     "incapacitated"
-    ]
+    "save": "wis"
    },
    "source": {
     "book": "player-s-handbook",
@@ -380,7 +371,6 @@
    "classes": [
     "Bard",
     "Cleric",
-    "Druid",
     "Sorcerer",
     "Warlock",
     "Wizard"
@@ -407,7 +397,6 @@
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
    "classes": [
-    "Warlock",
     "Wizard"
    ],
    "summary": "Squirming tentacles fill a 20-foot square for up to a minute, making difficult terrain. Creatures entering or starting there save with Dexterity or take 3d6 bludgeoning and are restrained; the restrained can break out with Strength or Dexterity against your save DC.",
@@ -529,10 +518,7 @@
    "summary": "Light outlines every object in a 20-foot cube, and creatures there that fail a Dexterity save glow too. Attacks against lit targets have advantage while visible, and they gain no benefit from invisibility.",
    "mechanics": {
     "save": "dex",
-    "area": "20-foot cube",
-    "conditions": [
-     "invisible"
-    ]
+    "area": "20-foot cube"
    },
    "source": {
     "book": "player-s-handbook",
@@ -603,13 +589,13 @@
    "name": "Feather Fall",
    "level": 1,
    "school": "transmutation",
-   "castingTime": "1 reaction, which you take when you or a creature within 60 feet of You falls",
+   "castingTime": "1 reaction, which you take when you or a creature within 60 feet of you falls",
    "ritual": false,
    "range": "60 feet",
    "components": {
     "v": true,
     "s": false,
-    "m": "a sma 11feat her or piece of down"
+    "m": "a small feather or piece of down"
    },
    "duration": "1 minute",
    "concentration": false,
@@ -635,7 +621,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a handful of clay,crystal, glass, or mineral spheres"
+    "m": "a handful of clay, crystal, glass, or mineral spheres"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -702,7 +688,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "10 gp worth af charcaal, incense, and herbs that must be consumed by fire in a brass brazier"
+    "m": "10 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -749,7 +735,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a set of divinatory tools-such as bones, ivory sticks, cards, teeth, or carved runes- worth 100 gp and an object from the location you wish to find"
+    "m": "a set of divinatory tools—such as bones, ivory sticks, cards, teeth, or carved runes—worth 100 gp and an object from the location you wish to find"
    },
    "duration": "Concentration, up to 1 day",
    "concentration": true,
@@ -843,7 +829,20 @@
    ],
    "summary": "You hurl a mote of flame with a ranged spell attack; on a hit it deals 1d10 fire and can set unattended flammables alight.",
    "mechanics": {
-    "attack": "ranged"
+    "attack": "ranged",
+    "damage": [
+     {
+      "dice": "1d10",
+      "type": "fire"
+     }
+    ],
+    "scaling": {
+     "cantripTiers": [
+      "2d10",
+      "3d10",
+      "4d10"
+     ]
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -861,7 +860,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a bit of phosphorus or a /irefly"
+    "m": "a bit of phosphorus or a firefly"
    },
    "duration": "10 minutes",
    "concentration": false,
@@ -873,14 +872,9 @@
     "damage": [
      {
       "dice": "2d8",
-      "type": "fire"
-     },
-     {
-      "dice": "2d8",
-      "type": "cold"
+      "type": "fire/cold"
      }
-    ],
-    "area": "10-foot radius and dim light for an additional 10 feet"
+    ]
    },
    "source": {
     "book": "player-s-handbook",
@@ -950,7 +944,10 @@
       "type": "fire"
      }
     ],
-    "area": "20-foot-radius sphere"
+    "area": "20-foot-radius sphere",
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -968,7 +965,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "leaf of sumae"
+    "m": "leaf of sumac"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
@@ -1001,13 +998,12 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "pineh of sulfur"
+    "m": "pinch of sulfur"
    },
    "duration": "Instantaneous",
    "concentration": false,
    "classes": [
-    "Cleric",
-    "Druid"
+    "Cleric"
    ],
    "summary": "A divine column engulfs a 10-foot-radius, 40-foot-high cylinder: Dexterity save or take 4d6 fire plus 4d6 radiant, halved on success.",
    "mechanics": {
@@ -1023,6 +1019,9 @@
       "type": "radiant"
      }
     ],
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    },
     "area": "10-foot-radius 40-foot-high cylinder"
    },
    "source": {
@@ -1041,7 +1040,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a bit of tallow, a pineh of brimstone, and a dusting of powdered iran"
+    "m": "a bit of tallow, a pinch of brimstone, and a dusting of powdered iron"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -1059,7 +1058,10 @@
       "type": "fire"
      }
     ],
-    "area": "5-foot-diameter sphere"
+    "area": "5-foot-diameter sphere",
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -1109,7 +1111,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a wing feather from any blrd"
+    "m": "a wing feather from any bird"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
@@ -1177,11 +1179,7 @@
     "damage": [
      {
       "dice": "5d10",
-      "type": "radiant"
-     },
-     {
-      "dice": "5d10",
-      "type": "necrotic"
+      "type": "radiant/necrotic"
      }
     ]
    },
@@ -1200,20 +1198,18 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "ruby dllst worth 1,500 gp"
+    "m": "ruby dust worth 1,500 gp"
    },
    "duration": "1 hour",
    "concentration": false,
    "classes": [
+    "Bard",
     "Warlock",
     "Wizard"
    ],
    "summary": "An invisible prison of force traps everything fully inside for an hour: a barred cage up to 20 feet across, or a sealed 10-foot box that bars matter and spells both ways. Only teleportation, planar travel, or a disintegrating effect reliably escapes it, and the ruby dust is consumed.",
    "mechanics": {
-    "save": "cha",
-    "conditions": [
-     "invisible"
-    ]
+    "save": "cha"
    },
    "source": {
     "book": "player-s-handbook",
@@ -1268,13 +1264,7 @@
     "Ranger"
    ],
    "summary": "For an hour a willing creature ignores difficult terrain, cannot have its speed cut or be paralyzed or restrained by magic, slips free of mundane bonds with a few feet of effort, and moves and fights freely underwater.",
-   "mechanics": {
-    "conditions": [
-     "grappled",
-     "paralyzed",
-     "restrained"
-    ]
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 245
@@ -1301,11 +1291,7 @@
     "Wizard"
    ],
    "summary": "For up to a minute you press advantage on Charisma checks against one non-hostile creature of your choice; when the charm fades it knows you used magic and turns hostile.",
-   "mechanics": {
-    "conditions": [
-     "prone"
-    ]
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 245
@@ -1331,13 +1317,7 @@
     "Wizard"
    ],
    "summary": "A willing creature melts into mist for up to an hour: flying slowly, slipping through cracks, resisting mundane harm, and holding advantage on Strength, Dexterity, and Constitution saves, but unable to attack or cast.",
-   "mechanics": {
-    "save": "con",
-    "conditions": [
-     "incapacitated",
-     "stunned"
-    ]
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 245
@@ -1353,7 +1333,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a diamond worth at least 5.000 gp"
+    "m": "a diamond worth at least 5,000 gp"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -1519,7 +1499,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "incense and powdered diamond worth at least 200 gp. which the spell consumes"
+    "m": "incense and powdered diamond worth at least 200 gp, which the spell consumes"
    },
    "duration": "Until dispelled or triggered",
    "concentration": false,
@@ -1535,28 +1515,13 @@
     "damage": [
      {
       "dice": "5d8",
-      "type": "acid"
-     },
-     {
-      "dice": "5d8",
-      "type": "cold"
-     },
-     {
-      "dice": "5d8",
-      "type": "fire"
-     },
-     {
-      "dice": "5d8",
-      "type": "lightning"
-     },
-     {
-      "dice": "5d8",
-      "type": "thunder"
+      "type": "acid/cold/fire/lightning/thunder"
      }
     ],
-    "conditions": [
-     "invisible"
-    ]
+    "area": "20-foot-radius sphere",
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -1574,7 +1539,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a sprig of mistleloe"
+    "m": "a sprig of mistletoe"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -1625,7 +1590,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a bil of pork rind or butter"
+    "m": "a bit of pork rind or butter"
    },
    "duration": "1 minute",
    "concentration": false,
@@ -1637,7 +1602,8 @@
     "save": "dex",
     "conditions": [
      "prone"
-    ]
+    ],
+    "area": "10-foot square"
    },
    "source": {
     "book": "player-s-handbook",
@@ -1683,7 +1649,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "diamond dusl worlh aI leasl 100 gp, which the spell consumes"
+    "m": "diamond dust worth at least 100 gp, which the spell consumes"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -1693,11 +1659,7 @@
     "Druid"
    ],
    "summary": "A touch ends a major affliction: one charm or petrification, curse, ability-score or hit-point reduction, or drop of a carrier to 0 hit points cures exhaustion.",
-   "mechanics": {
-    "conditions": [
-     "charmed"
-    ]
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 247
@@ -1745,7 +1707,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "burning incense, a small measure of brimstone and oil, a knotled string, a small amount of umber hulk blood, and a small silver rod worth at least 10 gp"
+    "m": "burning incense, a small measure of brimstone and oil, a knotted string, a small amount of umber hulk blood, and a small silver rod worth at least 10 gp"
    },
    "duration": "24 hours",
    "concentration": false,
@@ -1808,7 +1770,10 @@
       "dice": "4d6",
       "type": "radiant"
      }
-    ]
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -1864,7 +1829,16 @@
    "summary": "Your next ranged weapon hit bursts into thorns: the target and everyone within 5 feet save with Dexterity or take 1d10 piercing, halved on success.",
    "mechanics": {
     "save": "dex",
-    "saveEffect": "half damage"
+    "saveEffect": "half damage",
+    "scaling": {
+     "perSlotLevelDice": "1d10"
+    },
+    "damage": [
+     {
+      "dice": "1d10",
+      "type": "piercing"
+     }
+    ]
    },
    "source": {
     "book": "player-s-handbook",
@@ -1944,8 +1918,7 @@
    "duration": "Instantaneous",
    "concentration": false,
    "classes": [
-    "Cleric",
-    "Druid"
+    "Cleric"
    ],
    "summary": "Disease grips a creature you see: 14d6 necrotic on a failed Constitution save, halved on success, never dropping it below 1 hit point. Failure also shrinks its hit-point maximum by the damage taken for an hour.",
    "mechanics": {
@@ -1982,9 +1955,7 @@
     "Wizard"
    ],
    "summary": "A willing creature doubles its speed, gains +2 AC and advantage on Dexterity saves, and takes an extra limited action each turn for up to a minute. When the rush ends it stands drained and helpless until its next turn.",
-   "mechanics": {
-    "save": "dex"
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 251
@@ -2036,7 +2007,12 @@
     "Druid"
    ],
    "summary": "A bonus-action prayer restores 1d4 plus your magic's strength to a creature you see, though never to the undead or constructs.",
-   "mechanics": {},
+   "mechanics": {
+    "scaling": {
+     "perSlotLevelDice": "1d4"
+    },
+    "healing": "1d4"
+   },
    "source": {
     "book": "player-s-handbook",
     "page": 251
@@ -2069,7 +2045,10 @@
       "dice": "2d8",
       "type": "fire"
      }
-    ]
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -2131,12 +2110,7 @@
     "Druid"
    ],
    "summary": "Ten minutes and a precious bowl conjure an hour-long feast for twelve. Diners are cured of poison and disease, immune to poison and fear, hold advantage on Wisdom saves, and gain 2d10 to their maximum and current vigor for a day.",
-   "mechanics": {
-    "save": "wis",
-    "conditions": [
-     "frightened"
-    ]
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 251
@@ -2160,11 +2134,7 @@
     "Paladin"
    ],
    "summary": "A willing touch fills a creature with courage for up to a minute: it cannot be frightened and gains your magic's strength in temporary vigor at the start of each of its turns.",
-   "mechanics": {
-    "conditions": [
-     "frightened"
-    ]
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 251
@@ -2183,7 +2153,7 @@
     "s": true,
     "m": "the petrified eye of a newt"
    },
-   "duration": "Concentration. up to 1 hour",
+   "duration": "Concentration, up to 1 hour",
    "concentration": true,
    "classes": [
     "Warlock"
@@ -2206,9 +2176,9 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a small. straight piece of iron"
+    "m": "a small, straight piece of iron"
    },
-   "duration": "Concentration. up to 1 minute",
+   "duration": "Concentration, up to 1 minute",
    "concentration": true,
    "classes": [
     "Bard",
@@ -2242,7 +2212,7 @@
     "s": true,
     "m": "a small, straight piece of iron"
    },
-   "duration": "Concentration. up to 1 minute",
+   "duration": "Concentration, up to 1 minute",
    "concentration": true,
    "classes": [
     "Bard",
@@ -2278,7 +2248,7 @@
     "s": true,
     "m": "a tiny reliquary worth at least 1,000 gp containing a sacred relic, such as a scrap of cloth from a saint's robe or a piece of parchment from a religious text"
    },
-   "duration": "Concentration. up to 1 minute",
+   "duration": "Concentration, up to 1 minute",
    "concentration": true,
    "classes": [
     "Cleric"
@@ -2370,7 +2340,7 @@
    "components": {
     "v": false,
     "s": true,
-    "m": "a glowing stick of incense or a crystal viaI filled with phosphorescent material"
+    "m": "a glowing stick of incense or a crystal vial filled with phosphorescent material"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -2474,7 +2444,7 @@
    "components": {
     "v": false,
     "s": true,
-    "m": "a lead-based ink worlh alleast 10 gp, which the spell consumes"
+    "m": "a lead-based ink worth at least 10 gp, which the spell consumes"
    },
    "duration": "10 days",
    "concentration": false,
@@ -2500,7 +2470,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a vellum depiclion or a carved staluette in lhe likeness of the larget, and a special componenllhal varies according lo lhe version of lhe spell you choose, worth at least 500 gp per Hit Die of lhe target"
+    "m": "a vellum depiction or a carved statuette in the likeness of the target, and a special component that varies according to the version of the spell you choose, worth at least 500 gp per Hit Die of the target"
    },
    "duration": "Until dispelled",
    "concentration": false,
@@ -2542,7 +2512,13 @@
    "mechanics": {
     "save": "dex",
     "saveEffect": "half damage",
-    "area": "20-foot-radius sphere"
+    "area": "20-foot-radius sphere",
+    "damage": [
+     {
+      "dice": "10d8",
+      "type": "fire"
+     }
+    ]
    },
    "source": {
     "book": "player-s-handbook",
@@ -2613,7 +2589,10 @@
       "type": "piercing"
      }
     ],
-    "area": "20-foot-radius sphere"
+    "area": "20-foot-radius sphere",
+    "scaling": {
+     "perSlotLevelDice": "1d10"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -2741,7 +2720,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "an exquisite chest, 3 feet by 2 feet by 2 feet, constructed from rare materiaIs worth at least 5,000 gp, and a Tiny replica made from the same materiais worth at least 50 gp"
+    "m": "an exquisite chest, 3 feet by 2 feet by 2 feet, constructed from rare materials worth at least 5,000 gp, and a Tiny replica made from the same materials worth at least 50 gp"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -2803,14 +2782,7 @@
     "Ranger"
    ],
    "summary": "A touch ends one disease or one blinding, deafening, paralyzing, or poisoning affliction.",
-   "mechanics": {
-    "conditions": [
-     "blinded",
-     "deafened",
-     "paralyzed",
-     "poisoned"
-    ]
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 256
@@ -2826,7 +2798,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "either a small leather loop or a pieee of golden wire bent into a eup shape with a long shank on one end"
+    "m": "either a small leather loop or a piece of golden wire bent into a cup shape with a long shank on one end"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
@@ -2854,7 +2826,7 @@
    "components": {
     "v": true,
     "s": false,
-    "m": "a firelly or phosphorescent moss"
+    "m": "a firefly or phosphorescent moss"
    },
    "duration": "1 hour",
    "concentration": false,
@@ -2867,7 +2839,6 @@
    "summary": "An object you touch glows for an hour, bright for 20 feet and dim for 20 more, in any color you like; cover it to hide the shine. A hostile bearer may save with Dexterity to refuse the mark.",
    "mechanics": {
     "save": "dex",
-    "area": "20-foot radius and dim light for an additional 20 feet",
     "saveEffect": "negates"
    },
    "source": {
@@ -2904,7 +2875,10 @@
       "dice": "2d8",
       "type": "lightning"
      }
-    ]
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -2922,7 +2896,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a bit of fur and a rod of amber, erystal, or glass"
+    "m": "a bit of fur and a rod of amber, crystal, or glass"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -2939,7 +2913,10 @@
       "dice": "8d6",
       "type": "lightning"
      }
-    ]
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
    },
    "source": {
     "book": "player-s-handbook",
@@ -2957,7 +2934,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a bit af fur from a bloodhound"
+    "m": "a bit of fur from a bloodhound"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -2983,7 +2960,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a bit of fur fram a bloodhound"
+    "m": "a bit of fur from a bloodhound"
    },
    "duration": "Concentration, up to 1 hour",
    "concentration": true,
@@ -3012,10 +2989,10 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a farked twig"
+    "m": "a forked twig"
    },
-   "duration": "Cancentration, up to 10 minutes",
-   "concentration": false,
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
    "classes": [
     "Bard",
     "Cleric",

@@ -1,0 +1,347 @@
+# Optional Class Features (Wizard) (tasha-s-cauldron-of-everything pp76-79) tables=[]
+[p76 s9.4] If the vessel is destroyed or you lose it, you can
+[p76 s9.4] perform a 1-hour ceremony to receive a replacement
+[p76 s9.4] from your patron. This ceremony can be performed
+[p76 s9.4] during a short or long rest, and the previous vessel
+[p76 s9.4] is destroyed if it still exists. The vessel vanishes in a
+[p76 s9.4] flare of elemental power when you die.
+[p76 s11.2] ELEMENTAL GIFT
+[p76 s11.2] 6th-level Genie feature
+[p76 s9.4] You begin to take on characteristics of your patron's
+[p76 s9.4] kind. You now have resistance to a damage type de
+[p76 s9.4] termined by your patron's kind: bludgeoning (dao),
+[p76 s9.4] thunder (djinni), fire (efreeti), or cold (marid).
+[p76 s9.4] In addition, as a bonus action, you can give
+[p76 s9.4] yourself a flying speed of 30 feet that lasts for 10
+[p76 s9.4] minutes, during which you can hover. You can use
+[p76 s9.4] this bonus action a number of times equal to your
+[p76 s9.4] proficiency bonus, and you regain all expended uses
+[p76 s9.4] when you finish a long rest.
+[p76 s11.2] SANCTUARY VESSEL
+[p76 s11.2] 10th-level Genie feature
+[p76 s9.4] When you enter your Genie's Vessel via the Bot
+[p76 s9.4] tled Respite feature, you can now choose up to five
+[p76 s9.4] willing creatures that you can see within 30 feet of
+[p76 s9.4] you, and the chosen creatures are drawn into the
+[p76 s9.4] vessel with you.
+[p76 s9.4] As a bonus action, you can eject any number of
+[p76 s9.4] creatures from the vessel, and everyone is ejected if
+[p76 s9.4] you leave or die or if the vessel is destroyed.
+[p76 s9.4] In addition, anyone (including you) who remains
+[p76 s9.4] within the vessel for at least 10 minutes gains the
+[p76 s9.4] benefit of finishing a short rest, and anyone can add
+[p76 s9.4] your proficiency bonus to the number of hit points
+[p76 s9.4] they regain if they spend any Hit Dice as part of a
+[p76 s9.4] short rest there.
+[p76 s11.2] LIMITED WISH
+[p76 s11.2] 14th-level Genie feature
+[p76 s9.4] You entreat your patron to grant you a small wish.
+[p76 s9.4] As an action, you can speak your desire to your Ge
+[p76 s9.4] nie's Vessel, requesting the effect of one spell that is
+[p76 s9.4] 6th level or lower and has a casting time of 1 action.
+[p76 s9.4] The spell can be from any class's spell list, and you
+[p76 s9.4] don't need to meet the requirements in that spell,
+[p76 s9.4] including costly components; the spell simply takes
+[p76 s9.4] effect as part of this action.
+[p76 s9.4] Once you use this feature, you can't use it again
+[p76 s9.4] until you finish 1d4 long rests.
+[p76 s2.8] '
+[p76 s2.8] I
+[p76 s2.8] '
+[p76 s17.8] WIZARD
+[p76 s22.8] JI
+[p76 s22.8] J
+[p76 s9.4] The wizard class receives new features and sub
+[p76 s9.4] classes in this section.
+[p76 s12.9] OPTIONAL CLASS FEATURES
+[p76 s9.4] You gain class features in the Player's Handbook
+[p76 s9.4] when you reach certain levels in your class. This
+[p76 s9.4] section offers additional features that you can gain
+[p76 s9.4] as a wizard. Unlike the features in the Player's
+[p76 s9.4] Handbook, you don't gain the features here automat
+[p76 s9.4] ically. Consulting with your DM, you decide whether
+[p76 s9.4] to gain a feature in this section if you meet the level
+[p76 s9.4] requirement noted in the feature's description.
+[p76 s9.4] These features can be selected separately from one
+[p76 s9.4] another; you can use some, all, or none of them.
+[p76 s9.8] ADDITIONAL WIZARD SPELLS
+[p76 s9.4] 1st-level wizard feature
+[p76 s9.4] The spells in the following list expand the wizard
+[p76 s9.4] spell list in the Player's Handbook. The list is or
+[p76 s9.4] ganized by spell level, not character level. A spell's
+[p76 s9.4] school of magic is noted, and if a spell can be cast as
+[p76 s9.4] a ritual, the ritual tag appears after the spell's name.
+[p76 s9.4] Each spell is in the Player's Handbook, unless it has
+[p76 s9.4] an asterisk (a spell in chapter 3). Xanathar's Guide
+[p76 s9.4] to Everything also offers more spells.
+[p76 s7.7] CA N TR I P (o LEVEL)
+[p76 s7.7] Summon shadow·
+[p76 s7.7] Booming blade"' (evoc.)
+[p76 s7.7] spawn* (conj.)
+[p76 s7.7] Green-flame blade* (evoc.)
+[p76 s7.7] Summon undead1, (conj.)
+[p76 s7.7] Lightning lure'; (evoc.)
+[p76 s7.7] Mind sliver* (ench.)
+[p76 s7.7] 4TH LEVEL
+[p76 s9.4] Sword burst"' (conj.)
+[p76 s9.4] Divination (divin., ritual)
+[p76 s9.4] Summon aberration'; (conj.)
+[p76 s9.4] l ST LEVEL
+[p76 s9.4] Summon construct"' (conj.)
+[p76 s9.4] Tasha's caustic brew* (evoc.)
+[p76 s9.4] Summon elemental"' (conj.)
+[p76 s7.7] 2 N D LEVEL
+[p76 s7.7] 6TH LEVEL
+[p76 s7.7] Augury (divin., ritual)
+[p76 s7.7] Summon.fiend"' (conj.)
+[p76 s7.7] Enhance ability (trans.)
+[p76 s7.7] Tasha's otherworldly
+[p76 s7.7] Tasha's mind whip* (ench.)
+[p76 s7.7] guise1' (trans.)
+[p76 s7.7] 3 R D LEVEL
+[p76 s7.7] Intellect fortress"' (abjur.)
+[p76 s7.7] Speak with dead (necro.)
+[p76 s7.7] Spirit shroud* (necro.)
+[p76 s7.7] Summonfey* (conj.)
+[p76 s7.7] 7TH LEVEL
+[p76 s7.7] Dream of the blue
+[p76 s9.4] veil"' (conj.)
+[p76 s7.7] 9TH LEVEL
+[p76 s7.7] Blade of disaster* (conj.)
+[p76 s7.2] C HAPTER 1 I C HARACTER O PTIONS
+[p76 s7.2] 75
+[p77 s9.8] CANTRIP FORMULAS
+[p77 s9.4] 3rd-level wizard feature
+[p77 s9.4] You have scribed a set of arcane formulas in your
+[p77 s9.4] spellbook that you can use to formulate a cantrip
+[p77 s9.4] in your mind. Whenever you finish a long rest and
+[p77 s9.4] consult those formulas in your spellbook, you can
+[p77 s9.4] replace one wizard cantrip you know with another
+[p77 s9.4] cantrip from the wizard spell list.
+[p77 s12.9] ARCANE TRADITIONS
+[p77 s9.4] At 2nd level, a wizard gains the Arcane Tradition
+[p77 s9.4] feature, which offers you the choice of a subclass.
+[p77 s9.4] The following options are available to you when
+[p77 s9.4] making that choice: Bladesinging and the Order
+[p77 s9.4] of Scribes.
+[p77 s9.8] BLADE SINGING
+[p77 s9.6] Whe fAceil with the e cHe11 o \IAIAht of MAicAI
+[p77 s9.6] po11ibilitie1, MA + wizAriA1 \IAǺer i&e tit+ cri\e\. SoMe
+[p77 s9.6] over,coMe1 \oMe breAk, " & \oMe becoMe 1woriA-bAriA1.
+[p77 s13.9] TASHA ·
+[p77 s9.4] Bladesingers master a tradition of wizardry that
+[p77 s9.4] incorporates swordplay and dance. Originally cre
+[p77 s9.4] ated by elves, this tradition has been adopted by
+[p77 s9.4] non-elf practitioners, who honor and expand on the
+[p77 s9.4] elven ways.
+[p77 s9.4] In combat, a bladesinger uses a series of intricate,
+[p77 s9.4] elegant maneuvers that fend off harm and allow
+[p77 s9.4] the bladesinger to channel magic into devastating
+[p77 s9.4] attacks and a cunning defense. Many who have
+[p77 s9.4] observed a bladesinger at work remember the
+[p77 s9.4] display as one of the more beautiful experiences
+[p77 s9.4] in their life, a glorious dance accompanied by a
+[p77 s9.4] singing blade.
+[p77 s11.2] TRAINING IN WAR AND SONG
+[p77 s11.2] 2nd-level Bladesinging feature
+[p77 s9.4] You gain proficiency with light armor, and you gain
+[p77 s9.4] proficiency with one type of one-handed melee
+[p77 s9.4] weapon of your choice.
+[p77 s9.4] You also gain proficiency in the Performance skill
+[p77 s9.4] if you don't already have it.
+[p77 s11.2] BLADE SONG
+[p77 s11.2] 2nd-level Bladesinging feature
+[p77 s9.4] You can invoke an elven magic called the
+[p77 s9.4] Bladesong, provided that you aren't wearing me
+[p77 s9.4] dium or heavy armor or using a shield. It graces you
+[p77 s9.4] with supernatural speed, agility, and focus.
+[p77 s9.4] You can use a bonus action to start the Bladesong,
+[p77 s9.4] which lasts for 1 minute. It ends early if you are in
+[p77 s9.4] capacitated, if you don medium or heavy armor or
+[p77 s9.4] a shield, or if you use two hands to make an attack
+[p77 s9.4] with a weapon. You can also dismiss the Bladesong
+[p77 s9.4] at any time (no action required).
+[p77 s9.4] While your Bladesong is active, you gain the fol
+[p77 s9.4] lowing benefits:
+[p77 s5.5] A DROW /\NO /\ li lGH
+[p77 s5.5] ELF BL/\DESINGER
+[p78 s2.8] • You gain a bonus to your AC equal to your Intelli
+[p78 s2.8] gence modifier (minimum of +1).
+[p78 s2.8] • Your walking speed increases by 10 feet.
+[p78 s2.8] • You have advantage on Dexterity (Acrobat
+[p78 s2.8] ics) checks.
+[p78 s2.8] • You gain a bonus to any Constitution saving throw
+[p78 s2.8] you make to maintain your concentration on a
+[p78 s2.8] spell. The bonus equals your Intelligence modifier
+[p78 s2.8] (minimum of + 1).
+[p78 s9.4] You can use this feature a number of times equal
+[p78 s9.4] to your proficiency bonus, and you regain all ex
+[p78 s9.4] pended uses of it when you finish a long rest.
+[p78 s11.2] EXTRA ATTACK
+[p78 s11.2] 6th-level Bladesinging feature
+[p78 s9.4] You can attack twice, instead of once, whenever
+[p78 s9.4] you take the Attack action on your turn. Moreover,
+[p78 s9.4] you can cast one of your cantrips in place of one of
+[p78 s9.4] those attacks.
+[p78 s11.2] SONG OF DEFENSE
+[p78 s11.2] 10th-level Bladesinging feature
+[p78 s9.4] You can direct your magic to absorb damage while
+[p78 s9.4] your Bladesong is active. When you take damage,
+[p78 s9.4] you can use your reaction to expend one spell slot
+[p78 s9.4] and reduce that damage to you by an amount equal
+[p78 s9.4] to five times the spell slot's level.
+[p78 s11.2] SONG OF VICTORY
+[p78 s11.2] 14th-level Bladesinging feature
+[p78 s9.4] You can add your Intelligence modifier (minimum
+[p78 s9.4] of + 1) to the damage of your melee weapon attacks
+[p78 s9.4] while your Bladesong is active.
+[p78 s9.8] ORDER OF SCRIBES
+[p78 s9.6] MAic is reAt Al-\IA All, b1.1t hAve +01.1 smelleiA A book?
+[p78 s13.9] TASl/A
+[p78 s9.4] Magic of the book-that's what many folk call wiz
+[p78 s9.4] ardry. The name is apt, given how much time wiz
+[p78 s9.4] ards spend poring over tomes and penning theories
+[p78 s9.4] about the nature of magic. It's rare to see wizards
+[p78 s9.4] traveling without books and scrolls sprouting from
+[p78 s9.4] their bags, and a wizard would go to great lengths to
+[p78 s9.4] plumb an archive of ancient knowledge.
+[p78 s9.4] Among wizards, the Order of Scribes is the most
+[p78 s9.4] bookish. It takes many forms in different worlds,
+[p78 s9.4] but its primary mission is the same everywhere:
+[p78 s9.4] recording magical discoveries so that wizardry can
+[p78 s9.4] flourish. And while all wizards value spellbooks, a
+[p78 s9.4] wizard in the Order of Scribes magically awakens
+[p78 s9.4] their book, turning it into a trusted companion. All
+[p78 s9.4] wizards study books, but a wizardly scribe talks
+[p78 s9.4] to theirs!
+[p78 s5.5] liUM/\N Wll./\RO,
+[p78 s5.5] ORDER O F SCRIBES
+[p78 s11.2] WIZARDLY QUILL
+[p78 s9.4] 2nd-level Order of Scribes feature
+[p78 s9.4] As a bonus action, you can magically create a Tiny
+[p78 s9.4] quill in your free hand. The magic quill has the fol
+[p78 s9.4] lowing properties:
+[p78 s2.8] • The quill doesn't require ink. When you write with
+[p78 s2.8] it, it produces ink in a color of your choice on the
+[p78 s2.8] writing surface.
+[p78 s2.8] • The time you must spend to copy a spell into your
+[p78 s2.8] spellbook equals 2 minutes per spell level if you
+[p78 s2.8] use the quill for the transcription.
+[p78 s2.8] • You can erase anything you write with the quill if
+[p78 s2.8] you wave the feather over the text as a bonus ac
+[p78 s2.8] tion, provided the text is within 5 feet of you.
+[p78 s9.4] This quill disappears if you create another one or
+[p78 s9.4] if you die.
+[p78 s11.2] AWAKENED SPELLBOOK
+[p78 s11.2] 2nd-level Order of Scribes feature
+[p78 s9.4] Using specially prepared inks and ancient incan
+[p78 s9.4] tations passed down by your wizardly order, you
+[p78 s9.4] have awakened an arcane sentience within your
+[p78 s9.4] spell book.
+[p78 s9.4] While you are holding the book, it grants you the
+[p78 s9.4] following benefits:
+[p78 s7.2] CHAPTER l I CHARACTER OPTIONS
+[p78 s7.2] 77
+[p79 s2.8] • You can use the book as a spellcasting focus for
+[p79 s2.8] your wizard spells.
+[p79 s2.8] • When you cast a wizard spell with a spell slot,
+[p79 s2.8] you can temporarily replace its damage type with
+[p79 s9.4] a type that appears in another spell in your spell
+[p79 s9.4] book, which magically alters the spell's formula
+[p79 s9.4] for this casting only. The latter spell must be of the
+[p79 s9.4] same level as the spell slot you expend.
+[p79 s2.8] • When you cast a wizard spell as a ritual, you can
+[p79 s2.8] use the spell's normal casting time, rather than
+[p79 s2.8] adding 10 minutes to it. Once you use this benefit,
+[p79 s2.8] you can't do so again until you finish a long rest.
+[p79 s9.4] If necessary, you can replace the book over the
+[p79 s9.4] course of a short rest by using your Wizardly Quill
+[p79 s9.4] to write arcane sigils in a blank book or a magic
+[p79 s9.4] spell book to which you're attuned. At the end of the
+[p79 s9.4] rest, your spellbook's consciousness is summoned
+[p79 s9.4] into the new book, which the consciousness trans
+[p79 s9.4] forms into your spellbook, along with all its spells.
+[p79 s9.4] If the previous book still existed somewhere, all the
+[p79 s9.4] spells vanish from its pages.
+[p79 s11.2] MANIFEST MIND
+[p79 s11.2] 6th-level Order of Scribes feature
+[p79 s9.4] You can conjure forth the mind of your Awakened
+[p79 s9.4] Spellbook. As a bonus action while the book is on
+[p79 s9.4] your person, you can cause the mind to manifest as
+[p79 s9.4] a Tiny spectral object, hovering in an unoccupied
+[p79 s9.4] space of your choice within 60 feet of you. The spec
+[p79 s9.4] tral mind is intangible and doesn't occupy its space,
+[p79 s9.4] and it sheds dim light in a 10-foot radius. It looks
+[p79 s9.4] like a ghostly tome, a cascade of text, or a scholar
+[p79 s9.4] from the past (your choice).
+[p79 s9.4] While manifested, the spectral mind can hear and
+[p79 s9.4] see, and it has darkvision with a range of 60 feet.
+[p79 s9.4] The mind can telepathically share with you what it
+[p79 s9.4] sees and hears (no action required).
+[p79 s9.4] Whenever you cast a wizard spell on your turn,
+[p79 s9.4] you can cast it as if you were in the spectral mind's
+[p79 s9.4] space, instead of your own, using its senses. You
+[p79 s9.4] can do so a number of times per day equal to your
+[p79 s9.4] proficiency bonus, and you regain all expended uses
+[p79 s9.4] when you finish a long rest.
+[p79 s9.4] As a bonus action, you can cause the spectral
+[p79 s9.4] mind to hover up to 30 feet to an unoccupied space
+[p79 s9.4] that you or it can see. It can pass through creatures
+[p79 s9.4] but not objects.
+[p79 s9.4] The spectral mind stops manifesting if it is ever
+[p79 s9.4] more than 300 feet away from you, if someone casts
+[p79 s9.4] dispel magic on it, if the Awakened Spellbook is
+[p79 s9.4] destroyed, if you die, or if you dismiss the spectral
+[p79 s9.4] mind as a bonus action.
+[p79 s9.4] Once you conjure the mind, you can't do so again
+[p79 s9.4] until you finish a long rest, unless you expend a
+[p79 s9.4] spell slot of any level to conjure it again.
+[p79 s7.2] C HAPTER 1 I CHARACTER OPTIONS
+[p79 s11.2] MASTER SCRIVENER
+[p79 s11.2] 10th-level Order of Scribes feature
+[p79 s9.4] Whenever you finish a long rest, you can create one
+[p79 s9.4] magic scroll by touching your Wizardly Quill to a
+[p79 s9.4] blank piece of paper or parchment and causing one
+[p79 s9.4] spell from your Awakened Spellbook to be copied
+[p79 s9.4] onto the scroll. The spellbook must be within 5 feet
+[p79 s9.4] of you when you make the scroll.
+[p79 s9.4] The chosen spell must be of 1st or 2nd level and
+[p79 s9.4] must have a casting time of 1 action. Once in the
+[p79 s9.4] scroll, the spell's power is enhanced, counting as
+[p79 s9.4] one level higher than normal. You can cast the spell
+[p79 s9.4] from the scroll by reading it as an action. The scroll
+[p79 s9.4] is unintelligible to anyone else, and the spell van
+[p79 s9.4] ishes from the scroll when you cast it or when you
+[p79 s9.4] finish your next long rest.
+[p79 s9.4] You are also adept at crafting spell scrolls, which
+[p79 s9.4] are described in the treasure chapter of the Dun
+[p79 s9.4] geon Master's Guide. The gold and time you must
+[p79 s9.4] spend to make such a scroll are halved if you use
+[p79 s9.4] your Wizardly Quill.
+[p79 s11.2] ONE WITH THE WORD
+[p79 s11.2] 14th-level Order of Scribes feature
+[p79 s9.4] Your connection to your Awakened Spellbook has
+[p79 s9.4] become so profound that your soul has become
+[p79 s9.4] entwined with it. While the book is on your person,
+[p79 s9.4] you have advantage on all Intelligence (Arcana)
+[p79 s9.4] checks, as the spellbook helps you remember
+[p79 s9.4] magical lore.
+[p79 s9.4] Moreover, if you take damage while your spell
+[p79 s9.4] book's mind is manifested, you can prevent all of
+[p79 s9.4] that damage to you by using your reaction to dis
+[p79 s9.4] miss the spectral mind, using its magic to save your
+[p79 s9.4] self. Then roll 3d6. The spellbook temporarily loses
+[p79 s9.4] spells of your choice that have a combined spell
+[p79 s9.4] level equal to that roll or higher. For example, if the
+[p79 s9.4] rail's total is 9, spells vanish from the book that have
+[p79 s9.4] a combined level of at least 9, which could mean one
+[p79 s9.4] 9th-level spell, three 3rd-level spells, or some other
+[p79 s9.4] combination. If there aren't enough spells in the
+[p79 s9.4] book to cover this cost, you drop to 0 hit points.
+[p79 s9.4] Until you finish 1d6 long rests, you are incapable
+[p79 s9.4] of casting the lost spells, even if you find them on a
+[p79 s9.4] scroll or in another spellbook. After you finish the
+[p79 s9.4] required number of rests, the spells reappear in the
+[p79 s9.4] spellbook.
+[p79 s9.4] Once you use this reaction, you can't do so again
+[p79 s9.4] until you finish a long rest.

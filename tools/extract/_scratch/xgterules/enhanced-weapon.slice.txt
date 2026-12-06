@@ -1,0 +1,7 @@
+# Enhanced Weapon slice lines 23-29
+[p22 s9.4] ENHANCED WEAPON
+[p22 s9.4] Item: A simple or martial weapon
+[p22 s9.4] This magic weapon grants a +l bonus to attack and
+[p22 s9.4] damage rolls made with it.
+[p22 s9.4] The bonus increases to +2 when you reach 10th
+[p22 s9.4] level in this class.

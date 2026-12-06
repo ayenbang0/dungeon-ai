@@ -1519,7 +1519,7 @@
    "lore",
    "appendix"
   ],
-  "text": "Religion is part of life across the multiverse. Your DM decides which gods are worshiped in the campaign. You may pick one deity to serve or a few to pray to, and a deric or Acolyte should choose a deity whose domains suit the character."
+  "text": "Religion is part of life across the multiverse. Your DM decides which gods are worshiped in the campaign. You may pick one deity to serve or a few to pray to, and a cleric or Acolyte should choose a deity whose domains suit the character."
  },
  {
   "title": "D&D Pantheons",
@@ -1537,7 +1537,248 @@
    "lore",
    "appendix"
   ],
-  "text": "Dozens of deities are revered in the Forgotten Realms; at least thirty are widely known, and many more are local. The Realms pantheon includes gods of good, neutrality and evil, with Mystra, Oghma and Torm among the best known."
+  "text": "Dozens of deities are revered in the Forgotten Realms; at least thirty are widely known, and many more are local. The Realms pantheon includes gods of good, neutrality and evil, with Mystra, Oghma and Torm among the best known.",
+  "tables": [
+   {
+    "name": "Deities of the Forgotten Realms",
+    "columns": [
+     "Deity",
+     "Alignment",
+     "Suggested Domains",
+     "Symbol"
+    ],
+    "rows": [
+     [
+      "Auril, goddess of winter",
+      "NE",
+      "Nature, Tempest",
+      "Six-pointed snowflake"
+     ],
+     [
+      "Azuth, god of wizards",
+      "LN",
+      "Knowledge",
+      "Left hand pointing upward, outlined in fire"
+     ],
+     [
+      "Bane, god of tyranny",
+      "LE",
+      "War",
+      "Upright black right hand, thumb and fingers together"
+     ],
+     [
+      "Beshaba, goddess of misfortune",
+      "CE",
+      "Trickery",
+      "Black antlers"
+     ],
+     [
+      "Bhaal, god of murder",
+      "NE",
+      "Death",
+      "Skull surrounded by a ring of blood droplets"
+     ],
+     [
+      "Chauntea, goddess of agriculture",
+      "NG",
+      "Life",
+      "Sheaf of grain or a blooming rose over grain"
+     ],
+     [
+      "Cyric, god of lies",
+      "CE",
+      "Trickery",
+      "White jawless skull on black or purple sunburst"
+     ],
+     [
+      "Deneir, god of writing",
+      "NG",
+      "Knowledge",
+      "Lit candle above an open eye"
+     ],
+     [
+      "Eldath, goddess of peace",
+      "NG",
+      "Life, Nature",
+      "Waterfall plunging into still pool"
+     ],
+     [
+      "Gond, god of craft",
+      "N",
+      "Knowledge",
+      "Toothed cog with four spokes"
+     ],
+     [
+      "Helm, god of protection",
+      "LN",
+      "Life, Light",
+      "Staring eye on upright left gauntlet"
+     ],
+     [
+      "Ilmater, god of endurance",
+      "LG",
+      "Life",
+      "Hands bound at the wrist with red cord"
+     ],
+     [
+      "Kelemvor, god of the dead",
+      "LN",
+      "Death",
+      "Upright skeletal arm holding balanced scales"
+     ],
+     [
+      "Lathander, god of birth and renewal",
+      "NG",
+      "Life, Light",
+      "Road traveling into a sunrise"
+     ],
+     [
+      "Leira, goddess of illusion",
+      "CN",
+      "Trickery",
+      "Point-down triangle containing a swirl of mist"
+     ],
+     [
+      "Lliira, goddess of joy",
+      "CG",
+      "Life",
+      "Triangle of three six-pointed stars"
+     ],
+     [
+      "Loviatar, goddess of pain",
+      "LE",
+      "Death",
+      "Nine-tailed barbed scourge"
+     ],
+     [
+      "Malar, god of the hunt",
+      "CE",
+      "Nature",
+      "Clawed paw"
+     ],
+     [
+      "Mask, god of thieves",
+      "CN",
+      "Trickery",
+      "Black mask"
+     ],
+     [
+      "Mielikki, goddess of forests",
+      "NG",
+      "Nature",
+      "Unicorn's head"
+     ],
+     [
+      "Milil, god of poetry and song",
+      "NG",
+      "Light",
+      "Five-stringed harp made of leaves"
+     ],
+     [
+      "Myrkul, god of death",
+      "NE",
+      "Death",
+      "White human skull"
+     ],
+     [
+      "Mystra, goddess of magic",
+      "NG",
+      "Knowledge",
+      "Circle of seven stars, or nine stars encircling a flowing red mist, or a single star"
+     ],
+     [
+      "Oghma, god of knowledge",
+      "N",
+      "Knowledge",
+      "Blank scroll"
+     ],
+     [
+      "Savras, god of divination and fate",
+      "LN",
+      "Knowledge",
+      "Crystal ball containing many kinds of eyes"
+     ],
+     [
+      "Selûne, goddess of the moon",
+      "CG",
+      "Knowledge, Life",
+      "Pair of eyes surrounded by seven stars"
+     ],
+     [
+      "Shar, goddess of darkness and loss",
+      "NE",
+      "Death, Trickery",
+      "Black disk encircled with a border"
+     ],
+     [
+      "Silvanus, god of wild nature",
+      "N",
+      "Nature",
+      "Oak leaf"
+     ],
+     [
+      "Sune, goddess of love and beauty",
+      "CG",
+      "Life, Light",
+      "Face of a beautiful red-haired woman"
+     ],
+     [
+      "Talona, goddess of disease and poison",
+      "CE",
+      "Death",
+      "Three teardrops on a triangle"
+     ],
+     [
+      "Talos, god of storms",
+      "CE",
+      "Tempest",
+      "Three lightning bolts radiating from a central point"
+     ],
+     [
+      "Tempus, god of war",
+      "N",
+      "War",
+      "Upright flaming sword"
+     ],
+     [
+      "Torm, god of courage and self-sacrifice",
+      "LG",
+      "War",
+      "White right gauntlet"
+     ],
+     [
+      "Tymora, goddess of good fortune",
+      "CG",
+      "Trickery",
+      "Face-up coin"
+     ],
+     [
+      "Tyr, god of justice",
+      "LG",
+      "War",
+      "Balanced scales resting on a warhammer"
+     ],
+     [
+      "Umberlee, goddess of the sea",
+      "CE",
+      "Tempest",
+      "Wave curling left and right"
+     ],
+     [
+      "Waukeen, goddess of trade",
+      "N",
+      "Knowledge, Trickery",
+      "Upright coin with Waukeen's profile facing left"
+     ]
+    ]
+   }
+  ],
+  "also": [
+   {
+    "book": "player-s-handbook",
+    "page": 295
+   }
+  ]
  },
  {
   "title": "Greyhawk",
@@ -1546,7 +1787,176 @@
    "lore",
    "appendix"
   ],
-  "text": "Greyhawk's gods come from at least four pantheons reflecting the peoples of Oerik, so their portfolios overlap. For example, Pelor is the Flan sun god and Pholtus the Oeridian sun god."
+  "text": "Greyhawk's gods come from at least four pantheons reflecting the peoples of Oerik, so their portfolios overlap. For example, Pelor is the Flan sun god and Pholtus the Oeridian sun god.",
+  "tables": [
+   {
+    "name": "Deities of Greyhawk",
+    "columns": [
+     "Deity",
+     "Alignment",
+     "Suggested Domains",
+     "Symbol"
+    ],
+    "rows": [
+     [
+      "Beory, goddess of nature",
+      "N",
+      "Nature",
+      "Green disk"
+     ],
+     [
+      "Boccob, god of magic",
+      "N",
+      "Knowledge",
+      "Eye within a pentagram"
+     ],
+     [
+      "Celestian, god of stars and wanderers",
+      "N",
+      "Knowledge",
+      "Arc of seven stars inside a circle"
+     ],
+     [
+      "Ehlonna, goddess of woodlands",
+      "NG",
+      "Life, Nature",
+      "Unicorn horn"
+     ],
+     [
+      "Erythnul, god of envy and slaughter",
+      "CE",
+      "War",
+      "Blood drop"
+     ],
+     [
+      "Fharlanghn, god of horizons and travel",
+      "NG",
+      "Knowledge, Trickery",
+      "Circle crossed by a curved horizon line"
+     ],
+     [
+      "Heironeous, god of chivalry and valor",
+      "LG",
+      "War",
+      "Lightning bolt"
+     ],
+     [
+      "Hextor, god of war and discord",
+      "LE",
+      "War",
+      "Six arrows facing downward in a fan"
+     ],
+     [
+      "Kord, god of athletics and sport",
+      "CG",
+      "Tempest, War",
+      "Four spears and four maces radiating out from a central point"
+     ],
+     [
+      "Incabulos, god of plague and famine",
+      "NE",
+      "Death",
+      "Reptilian eye with a horizontal diamond"
+     ],
+     [
+      "Istus, goddess of fate and destiny",
+      "N",
+      "Knowledge",
+      "Weaver's spindle with three strands"
+     ],
+     [
+      "Iuz, god of pain and oppression",
+      "CE",
+      "Death",
+      "Grinning human skull"
+     ],
+     [
+      "Nerull, god of death",
+      "NE",
+      "Death",
+      "Skull with either a sickle or a scythe"
+     ],
+     [
+      "Obad-Hai, god of nature",
+      "N",
+      "Nature",
+      "Oak leaf and acorn"
+     ],
+     [
+      "Olidammara, god of revelry",
+      "CN",
+      "Trickery",
+      "Laughing mask"
+     ],
+     [
+      "Pelor, god of the sun and healing",
+      "NG",
+      "Life, Light",
+      "Sun"
+     ],
+     [
+      "Pholtus, god of light and law",
+      "LG",
+      "Light",
+      "Silver sun or full moon partially eclipsed by a smaller crescent moon"
+     ],
+     [
+      "Ralishaz, god of ill luck and insanity",
+      "CN",
+      "Trickery",
+      "Three bone fate-casting sticks"
+     ],
+     [
+      "Rao, god of peace and reason",
+      "LG",
+      "Knowledge",
+      "White heart"
+     ],
+     [
+      "St. Cuthbert, god of common sense and zeal",
+      "LN",
+      "Knowledge",
+      "Circle at the center of a starburst of lines"
+     ],
+     [
+      "Tharizdun, god of eternal darkness",
+      "CE",
+      "Trickery",
+      "Dark spiral or inverted ziggurat"
+     ],
+     [
+      "Trithereon, god of liberty and retribution",
+      "CG",
+      "War",
+      "Triskelion"
+     ],
+     [
+      "Ulaa, goddess of hills and mountains",
+      "LG",
+      "Life, War",
+      "Mountain with a circle at its heart"
+     ],
+     [
+      "Vecna, god of evil secrets",
+      "NE",
+      "Knowledge",
+      "Hand with eye in the palm"
+     ],
+     [
+      "Wee Jas, goddess of magic and death",
+      "LN",
+      "Death, Knowledge",
+      "Red skull in front of fireball"
+     ]
+    ]
+   }
+  ],
+  "also": [
+   {
+    "book": "player-s-handbook",
+    "page": 296
+   }
+  ]
  },
  {
   "title": "Dragonlance",
@@ -1555,7 +1965,174 @@
    "lore",
    "appendix"
   ],
-  "text": "Krynn's gods are three families: seven of good under Paladine and Mishakal, seven of neutrality under Gilean, and seven of evil under Takhisis and Sargonnas. They are the only gods of that world and are fixed as constellations."
+  "text": "Krynn's gods are three families: seven of good under Paladine and Mishakal, seven of neutrality under Gilean, and seven of evil under Takhisis and Sargonnas. They are the only gods of that world and are fixed as constellations.",
+  "tables": [
+   {
+    "name": "Deities of Dragonlance",
+    "columns": [
+     "Group",
+     "Deity",
+     "Alignment",
+     "Suggested Domains",
+     "Symbol"
+    ],
+    "rows": [
+     [
+      "Good",
+      "Paladine, god of rulers and guardians",
+      "LG",
+      "War",
+      "Silver triangle"
+     ],
+     [
+      "Good",
+      "Branchala, god of music",
+      "NG",
+      "Light",
+      "Bard's harp"
+     ],
+     [
+      "Good",
+      "Habbakuk, god of animal life and the sea",
+      "NG",
+      "Nature, Tempest",
+      "Blue bird"
+     ],
+     [
+      "Good",
+      "Kiri-Jolith, god of honor and war",
+      "LG",
+      "War",
+      "Bison's horns"
+     ],
+     [
+      "Good",
+      "Majere, god of meditation and order",
+      "LG",
+      "Knowledge",
+      "Copper spider"
+     ],
+     [
+      "Good",
+      "Mishakal, goddess of healing",
+      "LG",
+      "Knowledge, Life",
+      "Blue infinity sign"
+     ],
+     [
+      "Good",
+      "Solinari, god of good magic",
+      "LG",
+      "no clerics",
+      "White circle or sphere"
+     ],
+     [
+      "Neutrality",
+      "Gilean, god of knowledge",
+      "N",
+      "Knowledge",
+      "Open book"
+     ],
+     [
+      "Neutrality",
+      "Chislev, goddess of nature",
+      "N",
+      "Nature",
+      "Feather"
+     ],
+     [
+      "Neutrality",
+      "Reorx, god of craft",
+      "N",
+      "Knowledge",
+      "Forging hammer"
+     ],
+     [
+      "Neutrality",
+      "Shinare, goddess of wealth and trade",
+      "N",
+      "Knowledge, Trickery",
+      "Griffon's wing"
+     ],
+     [
+      "Neutrality",
+      "Sirrion, god of fire and change",
+      "N",
+      "Nature",
+      "Multi-colored fire"
+     ],
+     [
+      "Neutrality",
+      "Zivilyn, god of wisdom",
+      "N",
+      "Knowledge",
+      "Great green or gold tree"
+     ],
+     [
+      "Neutrality",
+      "Lunitari, goddess of neutral magic",
+      "N",
+      "no clerics",
+      "Red circle or sphere"
+     ],
+     [
+      "Evil",
+      "Takhisis, goddess of night and hatred",
+      "LE",
+      "Death",
+      "Black crescent"
+     ],
+     [
+      "Evil",
+      "Chemosh, god of the undead",
+      "LE",
+      "Death",
+      "Yellow skull"
+     ],
+     [
+      "Evil",
+      "Hiddukel, god of lies and greed",
+      "CE",
+      "Trickery",
+      "Broken merchant's scales"
+     ],
+     [
+      "Evil",
+      "Morgion, god of disease and secrecy",
+      "NE",
+      "Death",
+      "Hood with two red eyes"
+     ],
+     [
+      "Evil",
+      "Sargonnas, god of vengeance and fire",
+      "LE",
+      "War",
+      "Stylized red condor"
+     ],
+     [
+      "Evil",
+      "Zeboim, goddess of the sea and storms",
+      "CE",
+      "Tempest",
+      "Turtle shell"
+     ],
+     [
+      "Evil",
+      "Nuitari, god of evil magic",
+      "LE",
+      "no clerics",
+      "Black circle or sphere"
+     ]
+    ]
+   }
+  ],
+  "also": [
+   {
+    "book": "player-s-handbook",
+    "page": 296
+   }
+  ]
  },
  {
   "title": "Eberron",
@@ -1564,7 +2141,174 @@
    "lore",
    "appendix"
   ],
-  "text": "The main Eberron religion is the Sovereign Host, a pantheon with the Dark Six as its malign shadow. Other faiths include the monotheistic Church of the Silver Flame, the Blood of Vol, and the Dragon Below's cults of madness."
+  "text": "The main Eberron religion is the Sovereign Host, a pantheon with the Dark Six as its malign shadow. Other faiths include the monotheistic Church of the Silver Flame, the Blood of Vol, and the Dragon Below's cults of madness.",
+  "tables": [
+   {
+    "name": "Deities of Eberron",
+    "columns": [
+     "Group",
+     "Deity",
+     "Alignment",
+     "Suggested Domains",
+     "Symbol"
+    ],
+    "rows": [
+     [
+      "The Sovereign Host",
+      "Arawai, goddess of fertility",
+      "NG",
+      "Life, Nature",
+      "Sheaf of wheat tied with green ribbon"
+     ],
+     [
+      "The Sovereign Host",
+      "Aureon, god of law and knowledge",
+      "LN",
+      "Knowledge",
+      "Open tome"
+     ],
+     [
+      "The Sovereign Host",
+      "Balinor, god of beasts and the hunt",
+      "N",
+      "Life, Nature",
+      "Pair of antlers"
+     ],
+     [
+      "The Sovereign Host",
+      "Boldrei, goddess of community and home",
+      "LG",
+      "Life",
+      "Fire in a stone hearth"
+     ],
+     [
+      "The Sovereign Host",
+      "Dol Arrah, goddess of sunlight and honor",
+      "LG",
+      "Light, War",
+      "Rising sun"
+     ],
+     [
+      "The Sovereign Host",
+      "Dol Dorn, god of strength at arms",
+      "CG",
+      "War",
+      "Longsword crossed over a shield"
+     ],
+     [
+      "The Sovereign Host",
+      "Kol Korran, god of trade and wealth",
+      "N",
+      "Trickery",
+      "Nine-sided gold coin"
+     ],
+     [
+      "The Sovereign Host",
+      "Olladra, goddess of good fortune",
+      "NG",
+      "Life, Trickery",
+      "Domino"
+     ],
+     [
+      "The Sovereign Host",
+      "Onatar, god of craft",
+      "NG",
+      "Knowledge",
+      "Crossed hammer and tongs"
+     ],
+     [
+      "The Dark Six",
+      "The Devourer, god of nature's wrath",
+      "NE",
+      "Tempest",
+      "Bundle of five sharpened bones"
+     ],
+     [
+      "The Dark Six",
+      "The Fury, goddess of wrath and madness",
+      "NE",
+      "War",
+      "Winged wyrm with woman's head and upper body"
+     ],
+     [
+      "The Dark Six",
+      "The Keeper, god of greed and death",
+      "NE",
+      "Death",
+      "Dragonshard stone in the shape of a fang"
+     ],
+     [
+      "The Dark Six",
+      "The Mockery, god of violence and treachery",
+      "NE",
+      "War",
+      "Five blood-spattered tools"
+     ],
+     [
+      "The Dark Six",
+      "The Shadow, god of dark magic",
+      "CE",
+      "Knowledge",
+      "Obsidian tower"
+     ],
+     [
+      "The Dark Six",
+      "The Traveler, deity of chaos and change",
+      "CN",
+      "Knowledge, Trickery",
+      "Four crossed, rune-inscribed bones"
+     ],
+     [
+      "Other Faiths of Eberron",
+      "The Silver Flame, deity of protection and good",
+      "LG",
+      "Life, Light, War",
+      "Flame drawn on silver or molded from silver"
+     ],
+     [
+      "Other Faiths of Eberron",
+      "The Blood of Vol, philosophy of immortality and undeath",
+      "LN",
+      "Death, Life",
+      "Stylized dragon skull on red teardrop gem"
+     ],
+     [
+      "Other Faiths of Eberron",
+      "Cults of the Dragon Below, deities of madness",
+      "NE",
+      "Trickery",
+      "Varies"
+     ],
+     [
+      "Other Faiths of Eberron",
+      "The Path of Light, philosophy of light and self-improvement",
+      "LN",
+      "Life, Light",
+      "Brilliant crystal"
+     ],
+     [
+      "Other Faiths of Eberron",
+      "The Undying Court, elven ancestors",
+      "NG",
+      "Knowledge, Life",
+      "Varies"
+     ],
+     [
+      "Other Faiths of Eberron",
+      "The Spirits of the Past, elven ancestors",
+      "CG",
+      "War",
+      "Varies"
+     ]
+    ]
+   }
+  ],
+  "also": [
+   {
+    "book": "player-s-handbook",
+    "page": 297
+   }
+  ]
  },
  {
   "title": "Nonhuman Deities",
@@ -1573,7 +2317,170 @@
    "lore",
    "appendix"
   ],
-  "text": "Some gods are linked to nonhuman races and revered on many worlds, though not always the same way. Dwarf gods include Moradin, his wife Berronar Truesilver, and their children and grandchildren such as Abbathor and Vergadain."
+  "text": "Some gods are linked to nonhuman races and revered on many worlds, though not always the same way. Dwarf gods include Moradin, his wife Berronar Truesilver, and their children and grandchildren such as Abbathor and Vergadain.",
+  "tables": [
+   {
+    "name": "Nonhuman Deities",
+    "columns": [
+     "Deity",
+     "Alignment",
+     "Suggested Domains",
+     "Symbol"
+    ],
+    "rows": [
+     [
+      "Bahamut, dragon god of good",
+      "LG",
+      "Life, War",
+      "Dragon's head in profile"
+     ],
+     [
+      "Blibdoolpoolp, kuo-toa goddess",
+      "NE",
+      "Death",
+      "Lobster head or black pearl"
+     ],
+     [
+      "Corellon Larethian, elf deity of art and magic",
+      "CG",
+      "Light",
+      "Quarter moon or starburst"
+     ],
+     [
+      "Deep Sashelas, elf god of the sea",
+      "CG",
+      "Nature, Tempest",
+      "Dolphin"
+     ],
+     [
+      "Eadro, merfolk deity of the sea",
+      "N",
+      "Nature, Tempest",
+      "Spiral design"
+     ],
+     [
+      "Garl Glittergold, gnome god of trickery and wiles",
+      "LG",
+      "Trickery",
+      "Gold nugget"
+     ],
+     [
+      "Grolantor, hill giant god of war",
+      "CE",
+      "War",
+      "Wooden club"
+     ],
+     [
+      "Gruumsh, orc god of storms and war",
+      "CE",
+      "Tempest, War",
+      "Unblinking eye"
+     ],
+     [
+      "Hruggek, bugbear god of violence",
+      "CE",
+      "War",
+      "Morningstar"
+     ],
+     [
+      "Kurtulmak, kobold god of war and mining",
+      "LE",
+      "War",
+      "Gnome skull"
+     ],
+     [
+      "Laogzed, troglodyte god of hunger",
+      "CE",
+      "Death",
+      "Image of the lizard/toad god"
+     ],
+     [
+      "Lolth, drow goddess of spiders",
+      "CE",
+      "Trickery",
+      "Spider"
+     ],
+     [
+      "Maglubiyet, goblinoid god of war",
+      "LE",
+      "War",
+      "Bloody axe"
+     ],
+     [
+      "Moradin, dwarf god of creation",
+      "LG",
+      "Knowledge",
+      "Hammer and anvil"
+     ],
+     [
+      "Rillifane Rallathil, wood elf god of nature",
+      "CG",
+      "Nature",
+      "Oak"
+     ],
+     [
+      "Sehanine Moonbow, elf goddess of the moon",
+      "CG",
+      "Knowledge",
+      "Crescent moon"
+     ],
+     [
+      "Sekolah, sahuagin god of the hunt",
+      "LE",
+      "Nature, Tempest",
+      "Shark"
+     ],
+     [
+      "Semuanya, lizardfolk deity of survival",
+      "N",
+      "Life",
+      "Egg"
+     ],
+     [
+      "Skerrit, centaur and satyr god of nature",
+      "N",
+      "Nature",
+      "Oak growing from acorn"
+     ],
+     [
+      "Skoraeus Stonebones, god of stone giants and art",
+      "N",
+      "Knowledge",
+      "Stalactite"
+     ],
+     [
+      "Surtur, god of fire giants and craft",
+      "LE",
+      "Knowledge, War",
+      "Flaming sword"
+     ],
+     [
+      "Thrym, god of frost giants and strength",
+      "CE",
+      "War",
+      "White double-bladed axe"
+     ],
+     [
+      "Tiamat, dragon goddess of evil",
+      "LE",
+      "Trickery",
+      "Dragon head with five claw marks"
+     ],
+     [
+      "Yondalla, halfling goddess of fertility and protection",
+      "LG",
+      "Life",
+      "Shield"
+     ]
+    ]
+   }
+  ],
+  "also": [
+   {
+    "book": "player-s-handbook",
+    "page": 297
+   }
+  ]
  },
  {
   "title": "The Life and Death Domains",
@@ -1600,7 +2507,110 @@
    "lore",
    "appendix"
   ],
-  "text": "Celtic gods sprang from brook, stream, oak and moor, and are as often served by druids as by clerics because they align with nature."
+  "text": "Celtic gods sprang from brook, stream, oak and moor, and are as often served by druids as by clerics because they align with nature.",
+  "tables": [
+   {
+    "name": "Celtic Deities",
+    "columns": [
+     "Deity",
+     "Alignment",
+     "Suggested Domains",
+     "Symbol"
+    ],
+    "rows": [
+     [
+      "The Daghdha, god of weather and crops",
+      "CG",
+      "Nature, Trickery",
+      "Bubbling cauldron or shield"
+     ],
+     [
+      "Arawn, god of life and death",
+      "NE",
+      "Life, Death",
+      "Black star on gray background"
+     ],
+     [
+      "Belenus, god of sun, light, and warmth",
+      "NG",
+      "Light",
+      "Solar disk and standing stones"
+     ],
+     [
+      "Brigantia, goddess of rivers and livestock",
+      "NG",
+      "Life",
+      "Footbridge"
+     ],
+     [
+      "Diancecht, god of medicine and healing",
+      "LG",
+      "Life",
+      "Crossed oak and mistletoe branches"
+     ],
+     [
+      "Dunatis, god of mountains and peaks",
+      "N",
+      "Nature",
+      "Red sun-capped mountain peak"
+     ],
+     [
+      "Goibhniu, god of smiths and healing",
+      "NG",
+      "Knowledge, Life",
+      "Giant mallet over sword"
+     ],
+     [
+      "Lugh, god of arts, travel, and commerce",
+      "CN",
+      "Knowledge, Life",
+      "Pair of long hands"
+     ],
+     [
+      "Manannan mac Lir, god of oceans and sea creatures",
+      "LN",
+      "Nature, Tempest",
+      "Wave of white water on green"
+     ],
+     [
+      "Math Mathonwy, god of magic",
+      "NE",
+      "Knowledge",
+      "Staff"
+     ],
+     [
+      "Morrigan, goddess of battle",
+      "CE",
+      "War",
+      "Two crossed spears"
+     ],
+     [
+      "Nuada, god of war and warriors",
+      "N",
+      "War",
+      "Silver hand on black background"
+     ],
+     [
+      "Oghma, god of speech and writing",
+      "NG",
+      "Knowledge",
+      "Unfurled scroll"
+     ],
+     [
+      "Silvanus, god of nature and forests",
+      "N",
+      "Nature",
+      "Summer oak tree"
+     ]
+    ]
+   }
+  ],
+  "also": [
+   {
+    "book": "player-s-handbook",
+    "page": 299
+   }
+  ]
  },
  {
   "title": "The Greek Pantheon",
@@ -1609,7 +2619,140 @@
    "lore",
    "appendix"
   ],
-  "text": "The gods of Olympus show themselves through the sea, the thunder on the peaks and the olive hillsides. They live in the human heart as well as on the mountain."
+  "text": "The gods of Olympus show themselves through the sea, the thunder on the peaks and the olive hillsides. They live in the human heart as well as on the mountain.",
+  "tables": [
+   {
+    "name": "Greek Deities",
+    "columns": [
+     "Deity",
+     "Alignment",
+     "Suggested Domains",
+     "Symbol"
+    ],
+    "rows": [
+     [
+      "Zeus, god of the sky, ruler of the gods",
+      "N",
+      "Tempest",
+      "Fist full of lightning bolts"
+     ],
+     [
+      "Aphrodite, goddess of love and beauty",
+      "CG",
+      "Light",
+      "Sea shell"
+     ],
+     [
+      "Apollo, god of light, music, and healing",
+      "CG",
+      "Knowledge, Life, Light",
+      "Lyre"
+     ],
+     [
+      "Ares, god of war and strife",
+      "CE",
+      "War",
+      "Spear"
+     ],
+     [
+      "Artemis, goddess of hunting and childbirth",
+      "NG",
+      "Life, Nature",
+      "Bow and arrow on lunar disk"
+     ],
+     [
+      "Athena, goddess of wisdom and civilization",
+      "LG",
+      "Knowledge, War",
+      "Owl"
+     ],
+     [
+      "Demeter, goddess of agriculture",
+      "NG",
+      "Life",
+      "Mare's head"
+     ],
+     [
+      "Dionysus, god of mirth and wine",
+      "CN",
+      "Life",
+      "Thyrsus (staff tipped with pine cone)"
+     ],
+     [
+      "Hades, god of the underworld",
+      "LE",
+      "Death",
+      "Black ram"
+     ],
+     [
+      "Hecate, goddess of magic and the moon",
+      "CE",
+      "Knowledge, Trickery",
+      "Setting moon"
+     ],
+     [
+      "Hephaestus, god of smithing and craft",
+      "NG",
+      "Knowledge",
+      "Hammer and anvil"
+     ],
+     [
+      "Hera, goddess of marriage and intrigue",
+      "CN",
+      "Trickery",
+      "Fan of peacock feathers"
+     ],
+     [
+      "Hercules, god of strength and adventure",
+      "CG",
+      "Tempest, War",
+      "Lion's head"
+     ],
+     [
+      "Hermes, god of travel and commerce",
+      "CG",
+      "Trickery",
+      "Caduceus (winged staff and serpents)"
+     ],
+     [
+      "Hestia, goddess of home and family",
+      "NG",
+      "Life",
+      "Hearth"
+     ],
+     [
+      "Nike, goddess of victory",
+      "LN",
+      "War",
+      "Winged woman"
+     ],
+     [
+      "Pan, god of nature",
+      "CN",
+      "Nature",
+      "Syrinx (pan pipes)"
+     ],
+     [
+      "Poseidon, god of the sea and earthquakes",
+      "CN",
+      "Tempest",
+      "Trident"
+     ],
+     [
+      "Tyche, goddess of good fortune",
+      "N",
+      "Trickery",
+      "Red pentagram"
+     ]
+    ]
+   }
+  ],
+  "also": [
+   {
+    "book": "player-s-handbook",
+    "page": 299
+   }
+  ]
  },
  {
   "title": "The Egyptian Pantheon",
@@ -1618,7 +2761,110 @@
    "lore",
    "appendix"
   ],
-  "text": "The Egyptian gods are a young dynasty of an ancient divine family, maintaining Ma'at, the order of truth and justice. Three gods hold the Death domain with different alignments: Anubis (lawful neutral), Set (chaotic evil) and Nephthys (chaotic good)."
+  "text": "The Egyptian gods are a young dynasty of an ancient divine family, maintaining Ma'at, the order of truth and justice. Three gods hold the Death domain with different alignments: Anubis (lawful neutral), Set (chaotic evil) and Nephthys (chaotic good).",
+  "tables": [
+   {
+    "name": "Egyptian Deities",
+    "columns": [
+     "Deity",
+     "Alignment",
+     "Suggested Domains",
+     "Symbol"
+    ],
+    "rows": [
+     [
+      "Re-Horakhty, god of the sun, ruler of the gods",
+      "LG",
+      "Life, Light",
+      "Solar disk encircled by serpent"
+     ],
+     [
+      "Anubis, god of judgment and death",
+      "LN",
+      "Death",
+      "Black jackal"
+     ],
+     [
+      "Apep, god of evil, fire, and serpents",
+      "NE",
+      "Trickery",
+      "Flaming snake"
+     ],
+     [
+      "Bast, goddess of cats and vengeance",
+      "CG",
+      "War",
+      "Cat"
+     ],
+     [
+      "Bes, god of luck and music",
+      "CN",
+      "Trickery",
+      "Image of the misshapen deity"
+     ],
+     [
+      "Hathor, goddess of love, music, and motherhood",
+      "NG",
+      "Life, Light",
+      "Horned cow's head with lunar disk"
+     ],
+     [
+      "Imhotep, god of crafts and medicine",
+      "NG",
+      "Knowledge",
+      "Step pyramid"
+     ],
+     [
+      "Isis, goddess of fertility and magic",
+      "NG",
+      "Knowledge, Life",
+      "Ankh and star"
+     ],
+     [
+      "Nephthys, goddess of death and grief",
+      "CG",
+      "Death",
+      "Horns around a lunar disk"
+     ],
+     [
+      "Osiris, god of nature and the underworld",
+      "LG",
+      "Life, Nature",
+      "Crook and flail"
+     ],
+     [
+      "Ptah, god of crafts, knowledge, and secrets",
+      "LN",
+      "Knowledge",
+      "Bull"
+     ],
+     [
+      "Set, god of darkness and desert storms",
+      "CE",
+      "Death, Tempest, Trickery",
+      "Coiled cobra"
+     ],
+     [
+      "Sobek, god of water and crocodiles",
+      "LE",
+      "Nature, Tempest",
+      "Crocodile head with horns and plumes"
+     ],
+     [
+      "Thoth, god of knowledge and wisdom",
+      "N",
+      "Knowledge",
+      "Ibis"
+     ]
+    ]
+   }
+  ],
+  "also": [
+   {
+    "book": "player-s-handbook",
+    "page": 300
+   }
+  ]
  },
  {
   "title": "The Norse Pantheon",
@@ -1627,7 +2873,146 @@
    "lore",
    "appendix"
   ],
-  "text": "The Norse pantheon serves a harsh land of longboats and glaciers. It has two families, the Aesir (war and destiny) and the Vanir (fertility and prosperity), now allied against the giants such as Surtur and Thrym."
+  "text": "The Norse pantheon serves a harsh land of longboats and glaciers. It has two families, the Aesir (war and destiny) and the Vanir (fertility and prosperity), now allied against the giants such as Surtur and Thrym.",
+  "tables": [
+   {
+    "name": "Norse Deities",
+    "columns": [
+     "Deity",
+     "Alignment",
+     "Suggested Domains",
+     "Symbol"
+    ],
+    "rows": [
+     [
+      "Odin, god of knowledge and war",
+      "NG",
+      "Knowledge, War",
+      "Watching blue eye"
+     ],
+     [
+      "Aegir, god of the sea and storms",
+      "NE",
+      "Tempest",
+      "Rough ocean waves"
+     ],
+     [
+      "Balder, god of beauty and poetry",
+      "NG",
+      "Life, Light",
+      "Gem-encrusted silver chalice"
+     ],
+     [
+      "Forseti, god of justice and law",
+      "N",
+      "Light",
+      "Head of a bearded man"
+     ],
+     [
+      "Frey, god of fertility and the sun",
+      "NG",
+      "Life, Light",
+      "Ice-blue greatsword"
+     ],
+     [
+      "Freya, goddess of fertility and love",
+      "NG",
+      "Life",
+      "Falcon"
+     ],
+     [
+      "Frigga, goddess of birth and fertility",
+      "N",
+      "Life, Light",
+      "Cat"
+     ],
+     [
+      "Heimdall, god of watchfulness and loyalty",
+      "LG",
+      "Light, War",
+      "Curling musical horn"
+     ],
+     [
+      "Hel, goddess of the underworld",
+      "NE",
+      "Death",
+      "Woman's face, rotting on one side"
+     ],
+     [
+      "Hermod, god of luck",
+      "CN",
+      "Trickery",
+      "Winged scroll"
+     ],
+     [
+      "Loki, god of thieves and trickery",
+      "CE",
+      "Trickery",
+      "Flame"
+     ],
+     [
+      "Njord, god of sea and wind",
+      "NG",
+      "Nature, Tempest",
+      "Gold coin"
+     ],
+     [
+      "Odur, god of light and the sun",
+      "CG",
+      "Light",
+      "Solar disk"
+     ],
+     [
+      "Sif, goddess of war",
+      "CG",
+      "War",
+      "Upraised sword"
+     ],
+     [
+      "Skadi, god of earth and mountains",
+      "N",
+      "Nature",
+      "Mountain peak"
+     ],
+     [
+      "Surtur, god of fire giants and war",
+      "LE",
+      "War",
+      "Flaming sword"
+     ],
+     [
+      "Thor, god of storms and thunder",
+      "CG",
+      "Tempest, War",
+      "Hammer"
+     ],
+     [
+      "Thrym, god of fire giants and cold",
+      "CE",
+      "War",
+      "White double-bladed axe"
+     ],
+     [
+      "Tyr, god of courage and strategy",
+      "LN",
+      "Knowledge, War",
+      "Sword"
+     ],
+     [
+      "Uller, god of hunting and winter",
+      "CN",
+      "Nature",
+      "Longbow"
+     ]
+    ]
+   }
+  ],
+  "also": [
+   {
+    "book": "player-s-handbook",
+    "page": 300
+   }
+  ]
  },
  {
   "title": "Appendix C: The Planes of Existence",
@@ -1829,5 +3214,622 @@
    "appendix"
   ],
   "text": "Statistics for creatures that spells, class features and familiars create are grouped here, such as bats, black bears, brown bears and boars, for convenience. Read stat blocks as explained in the Monster Manual."
+ },
+ {
+  "title": "Monster Statistics: Size",
+  "page": 7,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "size"
+  ],
+  "text": "A monster is Tiny, Small, Medium, Large, Huge or Gargantuan; size sets the space it controls in combat (see the Player's Handbook for size and space). Monsters can be placed in any environment, and modifying one (borrowing traits, applying a variant or template) may change its challenge rating.",
+  "tables": [
+   {
+    "name": "Size Categories",
+    "columns": [
+     "Size",
+     "Space",
+     "Examples"
+    ],
+    "rows": [
+     [
+      "Tiny",
+      "2 1/2 by 2 1/2 ft.",
+      "Imp, sprite"
+     ],
+     [
+      "Small",
+      "5 by 5 ft.",
+      "Giant rat, goblin"
+     ],
+     [
+      "Medium",
+      "5 by 5 ft.",
+      "Orc, werewolf"
+     ],
+     [
+      "Large",
+      "10 by 10 ft.",
+      "Hippogriff, ogre"
+     ],
+     [
+      "Huge",
+      "15 by 15 ft.",
+      "Fire giant, treant"
+     ],
+     [
+      "Gargantuan",
+      "20 by 20 ft. or larger",
+      "Kraken, purple worm"
+     ]
+    ]
+   }
+  ],
+  "also": []
+ },
+ {
+  "title": "Monster Statistics: Type",
+  "page": 7,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "type",
+   "tags"
+  ],
+  "text": "A monster's type is its fundamental nature; types have no rules of their own, but spells, items and features may single them out (an arrow of dragon slaying works on any dragon-type creature, such as a dragon turtle or wyvern). The types: aberrations (alien beings with mind-born magic: aboleths, beholders, mind flayers, slaadi); beasts (natural nonhumanoid creatures, including dinosaurs and giant animals); celestials (natives of the Upper Planes, good by nature: angels, couatls, pegasi); constructs (made, not born: golems, modrons); dragons (true dragons and lesser kin such as wyverns and pseudodragons); elementals (natives of the elemental planes: elementals, genies, azers, invisible stalkers, water weirds); fey (magical creatures tied to nature and the Feywild: dryads, pixies, satyrs); fiends (natives of the Lower Planes: demons, devils, hell hounds, rakshasas, yugoloths); giants (hill, stone, frost, fire, cloud and storm giants, plus ogres, trolls, ettins, fomorians); humanoids (the main peoples, with language and culture and a bipedal form; PHB races other than drow appear as NPC stat blocks in appendix B); monstrosities (unnatural, rarely benign creatures, often from experiments or curses: owlbears, minotaurs, yuan-ti); oozes (shapeless, mostly underground: black puddings, gelatinous cubes); plants (vegetable creatures, often mobile, including fungi: shambling mounds, treants, gas spores, myconids); undead (once-living creatures raised by necromancy or curse: vampires, zombies, ghosts, specters). Tags in parentheses after the type, such as humanoid (orc), add categories with no rules of their own, but something else in the game may refer to them.",
+  "tables": [],
+  "also": [
+   {
+    "book": "monster-manual",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "title": "Monster Statistics: Alignment",
+  "page": 8,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "alignment"
+  ],
+  "text": "The alignment in a stat block is a default and can be changed to suit the campaign. \"Any alignment\" means you choose; an entry can show a tendency or aversion (a berserker is any chaotic alignment). Creatures with no grasp of law, chaos, good or evil act on instinct and are unaligned.",
+  "tables": [],
+  "also": []
+ },
+ {
+  "title": "Monster Statistics: Armor Class and Hit Points",
+  "page": 8,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "armor-class",
+   "hit-points",
+   "hit-dice"
+  ],
+  "text": "A monster in armor or with a shield has an AC that accounts for its armor, shield and Dexterity; otherwise AC comes from its Dexterity modifier and any natural armor. Natural armor, worn armor or a shield is noted in parentheses after the AC. A monster usually dies or is destroyed at 0 hit points. Hit points are given as a die expression and an average (2d8 averages 9). Size sets the Hit Die; the Constitution modifier times the number of Hit Dice is added (Con 12, 2d8 Hit Dice gives 2d8 + 2, average 11).",
+  "tables": [
+   {
+    "name": "Hit Dice by Size",
+    "columns": [
+     "Monster Size",
+     "Hit Die",
+     "Average HP per Die"
+    ],
+    "rows": [
+     [
+      "Tiny",
+      "d4",
+      "2 1/2"
+     ],
+     [
+      "Small",
+      "d6",
+      "3 1/2"
+     ],
+     [
+      "Medium",
+      "d8",
+      "4 1/2"
+     ],
+     [
+      "Large",
+      "d10",
+      "5 1/2"
+     ],
+     [
+      "Huge",
+      "d12",
+      "6 1/2"
+     ],
+     [
+      "Gargantuan",
+      "d20",
+      "10 1/2"
+     ]
+    ]
+   }
+  ],
+  "also": []
+ },
+ {
+  "title": "Monster Statistics: Speed",
+  "page": 9,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "speed",
+   "movement"
+  ],
+  "text": "Every creature has a walking speed (0 feet if it has no ground locomotion). Burrow: moves through sand, earth, mud or ice, but not solid rock unless a trait allows. Climb: can use all or part of its movement on vertical surfaces without spending extra movement. Fly: can use all or part of its movement to fly; a creature that can hover is hard to knock out of the air and stops hovering when it dies. Swim: needs no extra movement to swim.",
+  "tables": [],
+  "also": []
+ },
+ {
+  "title": "Monster Statistics: Saving Throws and Skills",
+  "page": 9,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "saving-throws",
+   "skills",
+   "proficiency",
+   "challenge-rating"
+  ],
+  "text": "A Saving Throws entry appears only for monsters adept at resisting certain effects; the bonus is the ability modifier plus the proficiency bonus set by challenge rating. A Skills entry lists skill proficiencies the same way (ability modifier plus proficiency bonus); some monsters have a larger bonus, usually double proficiency, for expertise. Every monster has the six ability scores and modifiers.",
+  "tables": [
+   {
+    "name": "Proficiency Bonus by Challenge Rating",
+    "columns": [
+     "Challenge",
+     "Proficiency Bonus"
+    ],
+    "rows": [
+     [
+      "0",
+      "+2"
+     ],
+     [
+      "1/8",
+      "+2"
+     ],
+     [
+      "1/4",
+      "+2"
+     ],
+     [
+      "1/2",
+      "+2"
+     ],
+     [
+      "1",
+      "+2"
+     ],
+     [
+      "2",
+      "+2"
+     ],
+     [
+      "3",
+      "+2"
+     ],
+     [
+      "4",
+      "+2"
+     ],
+     [
+      "5",
+      "+3"
+     ],
+     [
+      "6",
+      "+3"
+     ],
+     [
+      "7",
+      "+3"
+     ],
+     [
+      "8",
+      "+3"
+     ],
+     [
+      "9",
+      "+4"
+     ],
+     [
+      "10",
+      "+4"
+     ],
+     [
+      "11",
+      "+4"
+     ],
+     [
+      "12",
+      "+4"
+     ],
+     [
+      "13",
+      "+5"
+     ],
+     [
+      "14",
+      "+5"
+     ],
+     [
+      "15",
+      "+5"
+     ],
+     [
+      "16",
+      "+5"
+     ],
+     [
+      "17",
+      "+6"
+     ],
+     [
+      "18",
+      "+6"
+     ],
+     [
+      "19",
+      "+6"
+     ],
+     [
+      "20",
+      "+6"
+     ],
+     [
+      "21",
+      "+7"
+     ],
+     [
+      "22",
+      "+7"
+     ],
+     [
+      "23",
+      "+7"
+     ],
+     [
+      "24",
+      "+7"
+     ],
+     [
+      "25",
+      "+8"
+     ],
+     [
+      "26",
+      "+8"
+     ],
+     [
+      "27",
+      "+8"
+     ],
+     [
+      "28",
+      "+8"
+     ],
+     [
+      "29",
+      "+9"
+     ],
+     [
+      "30",
+      "+9"
+     ]
+    ]
+   }
+  ],
+  "also": []
+ },
+ {
+  "title": "Monster Statistics: Vulnerabilities, Resistances, and Immunities",
+  "page": 9,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "damage",
+   "resistance",
+   "immunity",
+   "conditions"
+  ],
+  "text": "Some creatures have vulnerability, resistance or immunity to damage types, and some are immune to conditions. Immunity to an effect that is neither damage nor a condition is given as a special trait.",
+  "tables": [],
+  "also": []
+ },
+ {
+  "title": "Monster Statistics: Senses",
+  "page": 9,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "senses",
+   "blindsight",
+   "darkvision",
+   "tremorsense",
+   "truesight"
+  ],
+  "text": "The Senses entry gives passive Wisdom (Perception) and any special senses. Blindsight: perceives surroundings without sight within a radius (eyeless creatures such as grimlocks and gray oozes, echolocating creatures such as bats, and true dragons); a naturally blind monster notes this, and its blindsight radius is the limit of its perception. Darkvision: within the radius, sees dim light as bright and darkness as dim, but only in shades of gray in darkness. Tremorsense: detects and pinpoints vibrations within a radius when it and the source touch the same ground or substance; it can't detect flying or incorporeal creatures (ankhegs, umber hulks). Truesight: within range, sees in normal and magical darkness, sees invisible creatures and objects, automatically detects visual illusions and succeeds on saves against them, perceives the true form of shapechangers and magically transformed creatures, and sees into the Ethereal Plane.",
+  "tables": [],
+  "also": [
+   {
+    "book": "monster-manual",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "title": "Monster Statistics: Languages and Telepathy",
+  "page": 10,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "languages",
+   "telepathy"
+  ],
+  "text": "Languages a monster speaks are listed alphabetically; some it understands but can't speak, and \"-\" means it neither speaks nor understands any. Telepathy lets a monster communicate mentally with a creature within the listed range; the other creature needs no shared language but must understand at least one language. A creature without telepathy can receive and answer telepathic messages but can't start or end the conversation. The telepathic monster needs no sight of the target, can end contact at any time, and starts or ends it without an action; contact breaks when they move out of range or it contacts another creature. While incapacitated it can't start contact and existing contact ends. In an antimagic field or anywhere magic doesn't work, telepathic messages can't be sent or received.",
+  "tables": [],
+  "also": []
+ },
+ {
+  "title": "Monster Statistics: Challenge and Experience Points",
+  "page": 10,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "challenge-rating",
+   "experience",
+   "xp"
+  ],
+  "text": "Challenge rating measures threat: a well-rested, properly equipped party of four adventurers should beat a monster whose CR equals their level without any deaths. Monsters much weaker than 1st-level characters have CR below 1; CR 0 monsters with no effective attacks are worth 0 XP, those with attacks 10 XP. CR 21 and higher monsters are built to test even 20th-level parties. XP is set by CR and is usually awarded for defeating the monster, though the DM may award it for neutralizing the threat another way. A monster summoned by a spell or other magic is worth the XP in its stat block unless something says otherwise.",
+  "tables": [
+   {
+    "name": "Experience Points by Challenge Rating",
+    "columns": [
+     "Challenge",
+     "XP"
+    ],
+    "rows": [
+     [
+      "0",
+      "0 or 10"
+     ],
+     [
+      "1/8",
+      "25"
+     ],
+     [
+      "1/4",
+      "50"
+     ],
+     [
+      "1/2",
+      "100"
+     ],
+     [
+      "1",
+      "200"
+     ],
+     [
+      "2",
+      "450"
+     ],
+     [
+      "3",
+      "700"
+     ],
+     [
+      "4",
+      "1,100"
+     ],
+     [
+      "5",
+      "1,800"
+     ],
+     [
+      "6",
+      "2,300"
+     ],
+     [
+      "7",
+      "2,900"
+     ],
+     [
+      "8",
+      "3,900"
+     ],
+     [
+      "9",
+      "5,000"
+     ],
+     [
+      "10",
+      "5,900"
+     ],
+     [
+      "11",
+      "7,200"
+     ],
+     [
+      "12",
+      "8,400"
+     ],
+     [
+      "13",
+      "10,000"
+     ],
+     [
+      "14",
+      "11,500"
+     ],
+     [
+      "15",
+      "13,000"
+     ],
+     [
+      "16",
+      "15,000"
+     ],
+     [
+      "17",
+      "18,000"
+     ],
+     [
+      "18",
+      "20,000"
+     ],
+     [
+      "19",
+      "22,000"
+     ],
+     [
+      "20",
+      "25,000"
+     ],
+     [
+      "21",
+      "33,000"
+     ],
+     [
+      "22",
+      "41,000"
+     ],
+     [
+      "23",
+      "50,000"
+     ],
+     [
+      "24",
+      "62,000"
+     ],
+     [
+      "25",
+      "75,000"
+     ],
+     [
+      "26",
+      "90,000"
+     ],
+     [
+      "27",
+      "105,000"
+     ],
+     [
+      "28",
+      "120,000"
+     ],
+     [
+      "29",
+      "135,000"
+     ],
+     [
+      "30",
+      "155,000"
+     ]
+    ]
+   }
+  ],
+  "also": []
+ },
+ {
+  "title": "Monster Statistics: Special Traits and Spellcasting",
+  "page": 11,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "traits",
+   "innate-spellcasting",
+   "spellcasting",
+   "psionics"
+  ],
+  "text": "Special traits (listed after the challenge rating, before actions) are characteristics relevant in combat. Innate Spellcasting: unless noted, an innate spell of 1st level or higher is always cast at its lowest level and can't be upcast; a cantrip whose power depends on level uses the monster's challenge rating when no level is given; innate spells can carry restrictions (a drow mage's levitate is self only), can't be swapped out, and get no attack bonus if they need no attack roll. Spellcasting: the monster has a spellcaster level and spell slots for 1st-level and higher spells (the level also powers its cantrips) and a list of spells known or prepared from one class, possibly including subclass spells; it can cast a spell at a higher level with a higher slot. You may replace a listed spell with another of the same level from the same class list, which may change the threat. Psionics: a tag on either spellcasting trait for monsters that cast by mind alone; no rules of its own, and such monsters usually need no components.",
+  "tables": [],
+  "also": []
+ },
+ {
+  "title": "Monster Statistics: Actions",
+  "page": 11,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "actions",
+   "attacks",
+   "multiattack",
+   "ammunition",
+   "grapple"
+  ],
+  "text": "On its action a monster uses an option from its Actions section or a common action such as Dash or Hide. Most actions are melee or ranged spell or weapon attacks (a natural weapon such as a claw counts). \"Creature\" targets only creatures; \"target\" can be a creature or an object. Damage or effects after \"Hit\" happen on a hit; you can use the listed average damage or roll the dice. Effects after \"Miss:\" happen on a miss. Multiattack lets a creature make several attacks on its turn but can't be used for an opportunity attack, which is a single melee attack. A monster carries enough ammunition: assume 2d4 pieces for a thrown weapon attack and 2d10 for a projectile weapon such as a bow or crossbow. Monsters are assumed proficient with their armor, weapons and tools; if you swap gear you decide proficiency. Grapple rules for monsters: when a monster hits with an attack that grapples, no extra ability check is needed unless the attack says so. A grappled creature can use its action to escape with a Strength (Athletics) or Dexterity (Acrobatics) check against the escape DC in the stat block; if none is given, the DC is 10 + the monster's Strength (Athletics) modifier.",
+  "tables": [],
+  "also": [
+   {
+    "book": "monster-manual",
+    "page": 10
+   },
+   {
+    "book": "monster-manual",
+    "page": 12
+   }
+  ]
+ },
+ {
+  "title": "Monster Statistics: Reactions and Limited Usage",
+  "page": 12,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "reactions",
+   "recharge",
+   "limited-usage"
+  ],
+  "text": "A Reactions section appears only if the monster has a special reaction. X/Day: the ability can be used X times, and the monster regains uses after a long rest (1/Day means once per long rest). Recharge X-Y: the ability can be used once; at the start of each of the monster's turns roll a d6, and on one of the listed numbers it regains the use (Recharge 5-6 recharges on a 5 or 6). It also recharges on a short or long rest. Recharge after a Short or Long Rest: usable once, then needs a short or long rest.",
+  "tables": [],
+  "also": []
+ },
+ {
+  "title": "Monster Statistics: Equipment",
+  "page": 12,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "equipment"
+  ],
+  "text": "Stat blocks rarely list gear other than armor and weapons; clothed creatures are assumed suitably dressed. You may add gear and decide how much is recoverable and usable after the creature dies (armor made for a monster rarely fits anyone else). A spellcasting monster is assumed to have the material components its listed spells need.",
+  "tables": [],
+  "also": []
+ },
+ {
+  "title": "Legendary Creatures (Monster Manual)",
+  "page": 12,
+  "book": "monster-manual",
+  "tags": [
+   "monster-manual",
+   "stat-block",
+   "legendary",
+   "legendary-actions",
+   "lair-actions",
+   "regional-effects"
+  ],
+  "text": "Legendary actions: a legendary creature can take a set number of special actions outside its turn, one option at a time and only at the end of another creature's turn; it regains spent legendary actions at the start of its turn, need not use them, and can't use them while incapacitated. Lair: some legendary creatures have a lair section, which applies when they are met where they spend most of their time. Lair actions: on initiative count 20 (losing all ties) the creature can use one lair action option or none that round. Regional effects: the creature's presence warps the surrounding area; the effects end abruptly or fade over time when it dies.",
+  "tables": [],
+  "also": []
  }
 ]

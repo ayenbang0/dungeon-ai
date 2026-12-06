@@ -1,0 +1,45 @@
+# Religious Order Contact (tasha-s-cauldron-of-everything pp100-100) tables=[{'kind': 'roll', 'name': 'Religious Order Contact', 'die': 6}]
+[p100 s8.4] Equipment. Each member of your party has a
+[p100 s8.4] holy symbol or druidic focus, even if it isn't needed
+[p100 s8.4] for spellcasting. Each of you also has a book con
+[p100 s8.4] taining prayers, rites, and scriptures of your faith.
+[p100 s8.4] Proficiencies. Each member of your party gains
+[p100 s8.4] proficiency in the Religion skill, if the character
+[p100 s8.4] doesn't already have it.
+[p100 s11.2] RELIGIOUS ORDER CONTACT
+[p100 s11.2] Your established order enjoys a robust following. It
+[p100 s11.2] might be a cloister of priestly scholars who use your
+[p100 s11.2] group as the adventuring arm of the organization,
+[p100 s11.2] or perhaps a legion of paladins who call on your
+[p100 s11.2] group's finesse where swords and shields fail. You
+[p100 s11.2] might receive orders directly from the immortal
+[p100 s11.2] entity you worship or through an earthly agent, such
+[p100 s11.2] as a high priest or an archdruid.
+[p100 s9.4] Roll or pick from the Religious Order Contact ta
+[p100 s9.4] ble to determine who relays messages to and from
+[p100 s9.4] your order's deity.
+[p100 s10.6] RELIGIOUS ORDER CONTACT
+[p100 s10.6] d6 Contact
+[p100 s10.6] Shadow Tongue. A mysterious speaker for your
+[p100 s10.6] order advises your next steps but fears being discov
+[p100 s10.6] ered by a powerful rival faith.
+[p100 s8.1] 2
+[p100 s8.1] Inspired Creator. A gifted artisan conveys the will of
+[p100 s8.1] the divine through prophetic song or artwork.
+[p100 s8.1] 3
+[p100 s8.1] Mysterious Text. The gradual translation of a secret
+[p100 s8.1] holy text points you toward the next step of a divine
+[p100 s8.1] destiny.
+[p100 s8.1] 4
+[p100 s8.1] Fierce Inquisitor. A severe hierarch directs you to
+[p100 s8.1] cleanse wickedness from a region, from the order,
+[p100 s8.1] or from within yourself.
+[p100 s7.2] 5
+[p100 s7.2] Beloved Healer. A famed healer guides you to where
+[p100 s7.2] you'll be needed most, even if their reasons are un
+[p100 s7.2] clear until you arrive.
+[p100 s8.1] 6
+[p100 s8.1] Divinity's Voice. Otherworldly messages direct you
+[p100 s8.1] to undertake divine quests.
+[p100 s7.2] C H A PTER 2 I GROU P PATRONS
+[p100 s7.2] 99

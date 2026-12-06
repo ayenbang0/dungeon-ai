@@ -1,0 +1,83 @@
+# Skeleton Keys slice lines 7-89
+[p176 s12.9] SKELETON KEYS
+[p176 s9.4] Difficulty: Easy
+[p176 s9.4] This puzzle presents a quick encounter useful for
+[p176 s9.4] providing treasure or information. It features a box
+[p176 s9.4] with four locks. ·
+[p176 s8.1] You come upon a sinister metal box with an iron lock
+[p176 s8.1] built into each of its four sides. Each lock sports a
+[p176 s8.1] keyhole with a sculpted image above it. Four iron keys
+[p176 s8.1] hang from hooks on a nearby wall, and each key has a
+[p176 s8.1] different number of teeth. Above the keys, the follow
+[p176 s8.1] ing verse has been etched into the wall:
+[p176 s9.4] The spells on these locks are all the same.
+[p176 s9.4] Though each possesses a unique name.
+[p176 s9.4] Count on your answer to unlock the way,
+[p176 s9.4] But use the wrong key to your dismay.
+[p176 s9.4] All four locks must be opened before the box's con
+[p176 s9.4] tents (whatever they might be) can be accessed.
+[p176 s9.8] PUZZLE FEATURES
+[p176 s9.4] Show the players puzzle handout 2 (see the end of
+[p176 s9.4] this chapter) when their characters examine the
+[p176 s9.4] keys. Each key has a different number of teeth: six,
+[p176 s9.4] five, four, and three, respectively.
+[p176 s9.4] Each lock has a creature molded in iron above it: a
+[p176 s9.4] bat, snake, spider, or wolf, respectively. These locks
+[p176 s9.4] can't be picked. If anything other than the correct
+[p176 s9.4] key is placed inside a lock, creatures corresponding
+[p176 s9.4] to the image above the lock (1d4 giant bats, 1d4
+[p176 s9.4] giant poisonous snakes, 1d4 giant wolf spiders,
+[p176 s9.4] or 1d4 wolves) are summoned into the room. Each
+[p176 s9.4] summoned creature is hostile and disappears after
+[p176 s9.4] 10 minutes or when reduced to 0 hit points. These
+[p176 s9.4] beasts can't be charmed or frightened.
+[p176 s9.8] SOLUTION
+[p176 s9.4] Once the characters identify the creature depicted
+[p176 s9.4] above each lock, they should count the letters in
+[p176 s9.4] each creature's name. The number of letters in a
+[p176 s9.4] creature's name corresponds to the number of teeth
+[p176 s9.4] on the correct key, as shown in the Skeleton Keys
+[p176 s9.4] Solution table.
+[p176 s10.6] SKELETON KEYS SOLUTION
+[p176 s10.6] Lock
+[p176 s10.6] Key
+[p176 s8.1] Bat
+[p176 s8.1] Three teeth
+[p176 s8.1] Snake
+[p176 s8.1] Five teeth
+[p176 s8.1] Spider
+[p176 s8.1] Six teeth
+[p176 s8.1] Wolf
+[p176 s8.1] Four teeth
+[p176 s9.8] H INT CHECKS
+[p176 s9.4] Any character has the option of making these ability
+[p176 s9.4] checks to receive a hint:
+[p176 s9.1] Intelligence (Nature) DC 10. The character knows
+[p176 s9.4] that "natural" knowledge about bats, snakes, spi
+[p176 s9.4] ders, and wolves in general won't help here.
+[p176 s9.4] Wisdom (Perception) DC 10. The character real
+[p176 s9.4] izes that the keys' skull-shaped heads are all the
+[p176 s9.4] same and probably have no bearing on the puz
+[p176 s9.4] zle's solution.
+[p176 s9.8] CUSTOMIZING THE PUZZLE
+[p176 s9.4] The focal parts of this puzzle are the locks and keys,
+[p176 s9.4] not the chest. You could easily convert this puzzle
+[p176 s9.4] to feature any types of locks, be they on doors, cells,
+[p176 s9.4] books, or some more esoteric barrier.
+[p176 s9.4] Beyond the form the locks and keys take, you
+[p176 s9.4] might also consider adjusting the creatures depicted
+[p176 s9.4] with each lock to suit your adventures. Just keep
+[p176 s9.4] in mind that the number of teeth on each key must
+[p176 s9.4] match the number of letters in your substitutions,
+[p176 s9.4] and those substitutions should be things the charac
+[p176 s9.4] ters can identify.
+[p176 s11.2] RAISING THE DIFFICULTY
+[p176 s11.2] Rather than associating each lock with a particular
+[p176 s11.2] image of a creature, consider presenting a riddle
+[p176 s11.2] alongside each lock. The answer to each riddle
+[p176 s11.2] should be the related creature's name, allowing
+[p176 s11.2] characters to match the riddles' answers to the
+[p176 s11.2] proper keys.
+[p176 s7.2] C HAPTER 4 J DUNGEON MASTER'S TOOLS
+[p176 s7.2] 175
+

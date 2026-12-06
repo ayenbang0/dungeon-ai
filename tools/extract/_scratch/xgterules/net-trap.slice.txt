@@ -1,0 +1,23 @@
+# Net Trap slice lines 103-125
+[p115 s9.3] NET TRAP
+[p115 s9.3] Simple trap (level l-4, dangerous threat)
+[p115 s9.6] Goblins, with their propensity to enslave their enemies,
+[p115 s9.6] prefer traps that leave intruders intact so the victims can
+[p115 s9.6] be put to work in the mines or elsewhere.
+[p116 s9.9] Trigger. A trip wire strung across a hallway is rigged
+[p116 s9.9] to a large net. If the trip wire is broken, the net falls on
+[p116 s9.9] intruders. An iron bell is als o rigged to the trip wire. It
+[p116 s9.9] rings when the trap activates, alerting nearby guards.
+[p116 s9.9] Effect. A net covering a 10-foot-by-10-foot a rea cen-
+[p116 s9.9] tered on the trip wire falls to the floor as a bell rings.
+[p116 s9.9] Any creature fully within this area must s ucceed on a
+[p116 s9.4] DC 15 Dexterity saving throw or be restrained. A crea-
+[p116 s9.4] ture can use its action to make a DC 10 S trength check
+[p116 s9.4] to try to free itself or another creature in the net. Deal-
+[p116 s9.4] ing 5 slashing damage to the net (AC 10, 20 hp) also
+[p116 s9.4] frees a creature without harming the creature.
+[p116 s10.1] Countermeasures. A s uccessful DC 15 Wisdom (Per-
+[p116 s10.1] ception) check reveals the trip wire and the net. A suc-
+[p116 s10.1] cessful DC 15 Dexterity check using thieves' tools dis-
+[p116 s10.1] ables the trip wire without caus ing the net to drop or the
+[p116 s10.1] bell to ring; failing the check causes the trap to activate.

@@ -1,0 +1,120 @@
+# Criminal Syndicate Member Roles (tasha-s-cauldron-of-everything pp93-93) tables=[{'kind': 'roll', 'name': 'Criminal Syndicate Member Roles', 'die': 6}]
+[p93 s11.2] CRIMINAL SYNDICATE PERKS
+[p93 s11.2] With the criminal syndicate as your group's patron,
+[p93 s11.2] you gain the following perks.
+[p93 s8.4] Assignments. The syndicate doesn't pay you
+[p93 s8.4] directly, but it assigns you to particular tasks on
+[p93 s8.4] behalf of its clients or the organization. Someone
+[p93 s8.4] hires the syndicate to perform a task (such as an
+[p93 s8.4] assassination), and the syndicate passes 85 percent
+[p93 s8.4] of the fee on to your group. If the aim is to enrich
+[p93 s8.4] the syndicate (such as by pulling off a heist), you
+[p93 s8.4] have the privilege of keeping 85 percent of what you
+[p93 s8.4] steal. Other syndicates take more or less than a 15
+[p93 s8.4] percent share, at the DM's discretion.
+[p93 s8.4] Contraband. You have access to your syndicate's
+[p93 s8.4] business in contraband, such as poisons or narcot
+[p93 s8.4] ics. You don't receive a discount on these goods, but
+[p93 s8.4] you can always find someplace to purchase them.
+[p93 s8.4] Fences. Members or associates of your syndi
+[p93 s8.4] cate are skilled at disposing of stolen goods, and
+[p93 s8.4] you have access to this service as well. Fences
+[p93 s8.4] are useful for selling not just illicit goods but also
+[p93 s8.4] expensive items such as works of art and magic
+[p93 s8.4] items. In the case of magic items, this allows you to
+[p93 s8.4] delegate the work of finding a buyer (a downtime ac
+[p93 s8.4] tivity described in the Dungeon Master's Guide and
+[p93 s8.4] Xanathar's Guide to Everything) to the fence. When
+[p93 s9.4] using the syndicate's fences, you run no risk of a
+[p93 s9.4] double-cross or other mishap in finding a buyer, but
+[p93 s9.4] the syndicate takes 20 percent of the sale price as a
+[p93 s9.4] finder's fee.
+[p93 s8.4] Safe Houses. The syndicate maintains safe
+[p93 s8.4] houses or other secret hiding spots across a wide
+[p93 s8.4] region. Your group knows how to locate these non
+[p93 s8.4] descript redoubts and can maintain a poor lifestyle
+[p93 s8.4] in one for no cost. Revealing a safe house, whether
+[p93 s8.4] purposefully or by accident, causes you to lose favor
+[p93 s8.4] with the syndicate and may see you banned from
+[p93 s8.4] using them.
+[p93 s8.4] Syndicate-Owned Businesses. The syndicate
+[p93 s8.4] owns several businesses, primarily as fronts for
+[p93 s8.4] laundering money. When you buy from one of these
+[p93 s8.4] businesses, you get a 5 percent discount. The DM
+[p93 s8.4] decides what goods and services are available.
+[p93 s11.2] CRIMINAL SYNDICATE CONTACT
+[p93 s11.2] Each member of the syndicate has a place in the
+[p93 s11.2] organization. You report to a contact who handles
+[p93 s11.2] your contribution by giving you assignments, collect
+[p93 s11.2] ing the syndicate's cut of your swag, or seeing that
+[p93 s11.2] you receive your fee for contract work from outside
+[p93 s9.4] clients. The contact is your first point of communica
+[p93 s9.4] tion if you need to reach out to highly ranked mem
+[p93 s9.4] bers of the syndicate's hierarchy.
+[p93 s9.4] Roll or pick from the Syndicate Contact table
+[p93 s9.4] to determine your contact within a criminal or
+[p93 s9.4] ganization.
+[p93 s8.9] 92
+[p93 s8.9] C HAPTER 2 I GROUP PATRONS
+[p93 s10.6] SYN D ICATE CONTACT
+[p93 s10.6] d6 Contact
+[p93 s10.6] Personal Mentor. This longtime member of the
+[p93 s8.1] syndicate took you under their wing when you were
+[p93 s8.1] young and became a parental figure.
+[p93 s8.1] 2
+[p93 s8.1] Clever Urchin. An innocuous person, perhaps a beg·
+[p93 s8.1] gar or menial laborer, knows all the right people and
+[p93 s8.1] shares their connections with you.
+[p93 s8.1] 3
+[p93 s8.1] Former Law Enforcement. Your contact used to be
+[p93 s8.1] (or maybe still is) a member of local law enforce·
+[p93 s8.1] ment. They have sharp insight into the law's work·
+[p93 s8.1] in gs in your area and a healthy dose of paranoia for
+[p93 s8.1] that reason.
+[p93 s8.1] 4
+[p93 s8.1] Bon Vivant. The boss of a local den of vice
+[p93 s8.1] whether gambling, narcotics, or other pleasures
+[p93 s8.1] aids you when they're not distracted by their own
+[p93 s8.1] debauchery.
+[p93 s6.9] S
+[p93 s6.9] Traitor. You know your contact in the syndicate has
+[p93 s8.1] betrayed it, but they have enough clout and leverage
+[p93 s8.1] that you don't dare cross them-yet.
+[p93 s8.1] 6
+[p93 s8.1] Criminal Royalty. Unknown to most, your contact
+[p93 s8.1] is a member of local nobility or royalty. Why they
+[p93 s8.1] maintain relations with the syndicate is a troubling
+[p93 s8.1] mystery.
+[p93 s11.2] CRIMINAL SYNDICATE MEMBERS
+[p93 s11.2] Whether you're a lifelong scoundrel or an ambi·
+[p93 s11.2] tious upstart, you seek to gain wealth, fame, and
+[p93 s11.2] influence within a criminal syndicate. A syndicate
+[p93 s11.2] is motivated by profit, employing agents with all
+[p93 s11.2] manner of talents. Nimbleness and novelty prove
+[p93 s11.2] vital not just to exploiting untapped prospects but to
+[p93 s11.2] avoiding the law. You embody rare experience and
+[p93 s11.2] skill, positioned at the forefront of daring new crim
+[p93 s11.2] inal ventures.
+[p93 s9.4] The Criminal Syndicate Member Roles suggests
+[p93 s9.4] positions you might fill in the organization and the
+[p93 s9.4] backgrounds frequently associated with each role.
+[p93 s10.6] CRI M I NAL SYN DICATE M EMBER ROLES
+[p93 s10.6] Role
+[p93 s8.1] Burglar
+[p93 s8.1] Muscle
+[p93 s8.1] Con Artist
+[p93 s8.1] Cleaner
+[p93 s8.1] Mastermind
+[p93 s8.1] Mole
+[p93 s10.6] Backgrounds
+[p93 s8.1] Criminal, Folk Hero, Noble,
+[p93 s8.1] Outlander, U rchin
+[p93 s8.1] Criminal, Entertainer, Outlander,
+[p93 s8.1] Sailor, Soldier
+[p93 s8.1] Acolyte, Charlatan, Criminal,
+[p93 s8.1] Entertainer, Noble, Urchin
+[p93 s8.1] Acolyte, Charlatan, Guild Artisan,
+[p93 s8.1] Noble, Soldier
+[p93 s8.1] Acolyte, Criminal, Folk Hero, Noble,
+[p93 s8.1] Sage
+[p93 s8.1] Any

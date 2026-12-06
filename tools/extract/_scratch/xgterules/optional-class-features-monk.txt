@@ -1,0 +1,275 @@
+# Optional Class Features (Monk) (tasha-s-cauldron-of-everything pp49-52) tables=[]
+[p49 s17.8] MONK
+[p49 s9.4] The monk class receives new features and sub
+[p49 s9.4] classes. in this section.
+[p49 s22.8] j
+[p49 s12.9] OPTIONAL CLASS FEATURES
+[p49 s9.4] You gain class features in the Player's Handbook
+[p49 s9.4] when you reach certain levels in your class. This
+[p49 s9.4] section offers additional features that you can gain
+[p49 s9.4] as a monk. Unlike the features in the Player's Hand
+[p49 s9.4] book, you don't gain the features here automatically.
+[p49 s9.4] Consulting with your DM, you decide whether to
+[p49 s9.4] gain a feature in this section if you meet the level re
+[p49 s9.4] quirement noted in the feature's description. These
+[p49 s9.4] features can be selected separately from one an
+[p49 s9.4] other; you can use some, all, or none of them.
+[p49 s9.8] DEDICATED WEAPON
+[p49 s9.4] 2nd-level monk feature
+[p49 s9.4] You train yourself to use a variety of weapons as
+[p49 s9.4] monk weapons, not just simple melee weapons and
+[p49 s9.4] shortswords. Whenever you finish a short or long
+[p49 s9.4] rest, you can touch one weapon, focus your ki on it,
+[p49 s9.4] and then count that weapon as a monk weapon until
+[p49 s9.4] you use this feature again.
+[p49 s9.4] The chosen weapon must meet these criteria:
+[p49 s2.8] • The weapon must be a simple or martial weapon.
+[p49 s2.8] • You must be proficient with it.
+[p49 s2.8] • It must lack the heavy and special properties.
+[p49 s9.8] KI-FUELED ATTACK
+[p49 s9.4] 3rd-level monk feature
+[p49 s9.4] If you spend 1 ki point or more as part of your action
+[p49 s9.4] on your turn, you can make one attack with an un
+[p49 s9.4] armed strike or a monk weapon as a bonus action
+[p49 s9.4] before the end of the turn.
+[p50 s9.8] UICKENED HEALING
+[p50 s9.4] 4th-level monk feature
+[p50 s9.4] As an action, you can spend 2 ki points and roll
+[p50 s9.4] a Martial Arts die. You regain a number of hit
+[p50 s9.4] points equal to the number rolled plus your profi
+[p50 s9.4] ciency bonus.
+[p50 s9.8] FOCUSED AIM
+[p50 s9.4] 5th-level monk feature
+[p50 s9.4] When you miss with an attack roll, you can spend
+[p50 s9.4] 1 to 3 ki points to increase your attack roll by 2 for
+[p50 s9.4] each of these ki points you spend, potentially turn
+[p50 s9.4] ing the miss into a hit.
+[p50 s12.9] MONASTIC TRADITIONS
+[p50 s9.4] At 3rd level, a monk gains the Monastic Tradition
+[p50 s9.4] feature, which offers you the choice of a subclass.
+[p50 s9.4] The following options are available to you when
+[p50 s9.4] making that choice: Way of Mercy or Way of the
+[p50 s9.4] Astral Self.
+[p50 s9.8] WAY OF MERCY
+[p50 s9.6] PIAIAe tAocfor-\oMe look\ ever o 01At of 1t+le."
+[p50 s13.9] TASHA
+[p50 s9.4] Monks of the Way of Mercy learn to manipulate
+[p50 s9.4] the life force of others to bring aid to those in need.
+[p50 s9.4] They are wandering physicians to the poor and hurt.
+[p50 s9.4] However, to those beyond their help, they bring a
+[p50 s9.4] swift end as an act of mercy.
+[p50 s9.4] Those who follow the Way of Mercy might be
+[p50 s9.4] members of a religious order, administering to the
+[p50 s9.4] needy and making grim choices rooted in reality
+[p50 s9.4] rather than idealism. Some might be gentle-voiced
+[p50 s9.4] healers, beloved by their communities, while others
+[p50 s9.4] might be masked bringers of macabre mercies.
+[p50 s9.4] The walkers of this way usually don robes with
+[p50 s9.4] deep cowls, and they often conceal their faces with
+[p50 s9.4] masks, presenting themselves as the faceless bring
+[p50 s9.4] ers of life and death.
+[p50 s9.4] IMPLEMENTS OF MERCY
+[p50 s9.4] 3rd-level Way of Mercy feature
+[p50 s9.4] You gain proficiency in the Insight and Medi
+[p50 s9.4] cine skills, and you gain proficiency with the
+[p50 s9.4] herbalism kit.
+[p50 s9.4] You also gain _a special mask, which you often
+[p50 s9.4] wear when using the features of this subclass. You
+[p50 s9.4] determine its appearance, or generate it randomly
+[p50 s9.4] by rolling on the Merciful Mask table.
+[p50 s10.6] M ERCI FUL MAS K
+[p50 s10.6] d6
+[p50 s10.6] Mask Appearance
+[p50 s8.1] Raven
+[p50 s8.1] 2
+[p50 s8.1] Blank and white
+[p50 s8.1] 3
+[p50 s8.1] Crying visage
+[p50 s6.9] 4
+[p50 s6.9] Laughing visage
+[p50 s8.1] 5
+[p50 s8.1] Skull
+[p50 s8.1] 6
+[p50 s8.1] Butterfly
+[p50 s9.4] HAND OF HEALING
+[p50 s9.4] 3rd-level Way of Mercy feature
+[p50 s5.5] Waco ELF
+[p50 s5.5] MONK O F M E RCY
+[p50 s9.4] Your mystical touch can mend wounds. As an ac
+[p50 s9.4] tion, you can spend 1 ki point to touch a creature
+[p50 s9.4] and restore a number of hit points equal to a roll of
+[p50 s9.4] your Martial Arts die + your Wisdom modifier.
+[p50 s9.4] When you use your Flurry of Blows, you can re
+[p50 s9.4] place one of the unarmed strikes with a use of this
+[p50 s9.4] feature without spending a ki point for the healing.
+[p50 s6.9] •
+[p50 s7.2] C H A PTER 1 I CHARACTER OPTIONS
+[p50 s7.2] 49
+[p51 s9.4] HAND OF HARM
+[p51 s9.4] 3rd-level Way of Mercy feature
+[p51 s9.4] You use your ki to inflict wounds. When you hit a
+[p51 s9.4] creature with an unarmed strike, you can spend 1 ki
+[p51 s9.4] point to deal extra necrotic damage equal to one roll
+[p51 s9.4] of your Martial Arts die + your Wisdom modifier.
+[p51 s9.4] You can use this feature only once per turn.
+[p51 s9.4] PHYSICIAN'S TOUCH
+[p51 s9.4] 6th-leve.l Way of Mercy feature
+[p51 s9.4] You can administer even greater cures with a touch,
+[p51 s9.4] and if you feel it's necessary, you can use your
+[p51 s9.4] knowledge to cause harm.
+[p51 s9.4] When you use Hand of Healing on a creature, you
+[p51 s9.4] can also end one disease or one of the following
+[p51 s9.4] conditions affecting the creature: blinded, deafened,
+[p51 s9.4] paralyzed, poisoned, or stunned.
+[p51 s9.4] When you use Hand of Harm on a creature, you
+[p51 s9.4] can subject that creature to the poisoned condition
+[p51 s9.4] until the end of your next turn.
+[p51 s9.4] FLURRY OF H EALING AND HARM
+[p51 s9.4] 11th-level Way of Mercy feature
+[p51 s9.4] You can now mete out a flurry of comfort and hurt.
+[p51 s9.4] When you use Flurry of Blows, you can now replace
+[p51 s9.4] each of the unarmed strikes with a use of your
+[p51 s9.4] Hand of Healing, without spending ki points for
+[p51 s9.4] the healing.
+[p51 s9.4] In addition, when you make an unarmed strike
+[p51 s9.4] with Flurry of Blows, you can use Hand of Harm
+[p51 s9.4] with that strike without spending the ki point for
+[p51 s9.4] Hand of Harm. You can still use Hand of Harm only
+[p51 s9.4] once per turn.
+[p51 s9.4] HAND OF ULTIMATE MERCY
+[p51 s9.4] 17th-level Way of Mercy feature
+[p51 s9.4] Your mastery of life energy opens the door to the
+[p51 s9.4] ultimate mercy. As an action, you can touch the
+[p51 s9.4] corpse of a creature that died within the past 24
+[p51 s9.4] hours and expend 5 ki points. The creature then re
+[p51 s9.4] turns to life, regaining a number of hit points equal
+[p51 s9.4] to 4d10 + your Wisdom modifier. If the creature died
+[p51 s9.4] while subject to any of the following conditions, it
+[p51 s9.4] revives with them removed: blinded, deafened, para
+[p51 s9.4] lyzed, poisoned, and stunned.
+[p51 s9.4] Once you use this feature, you can't use it again
+[p51 s9.4] until you finish a long rest.
+[p51 s7.2] 50
+[p51 s7.2] CHAPTER I I C H ARACTER OPTIONS
+[p51 s9.8] WAY OF THE ASTRAL SELF
+[p51 s9.6] Note to \elf: cre1Ate IA lpell th1At let1 ǸolA thro1At-p1AǷch
+[p51 s9.6] people with ąOIAY ,ho1t.
+[p51 s9.4] A monk who follows the Way of the Astral Self be
+[p51 s9.4] lieves their body is an illusion. They see their ki as a
+[p51 s9.4] representation of their true form, an astral self. This
+[p51 s9.4] astral self has the capacity to be a force of order or
+[p51 s9.4] disorder, with some monasteries training students
+[p51 s9.4] to use their power to protect the weak and other
+[p51 s9.4] instructing aspirants in how to manifest their true
+[p51 s9.4] selves in service to the mighty.
+[p51 s9.4] ARMS OF THE ASTRAL SELF
+[p51 s9.4] 3rd-level Way of the Astral Self feature
+[p51 s9.4] Your mastery of your ki allows you to summon a
+[p51 s9.4] portion of your astral self. As a bonus action, you
+[p51 s9.4] can spend 1 ki point to summon the arms of your
+[p51 s9.4] astral self. When you do so, each creature of your
+[p51 s9.4] choice that you can see within 10 feet of you must
+[p51 s9.4] succeed on a Dexterity saving throw or take force
+[p51 s9.4] damage equal to two rolls of your Martial Arts die.
+[p51 s9.4] For 10 minutes, these spectral arms hover near
+[p51 s9.4] your shoulders or surround your arms (your choice).
+[p51 s9.4] You determine the arms' appearance, and they van
+[p51 s9.4] ish early if you are incapacitated or die.
+[p51 s9.4] While the spectral arms are present, you gain the
+[p51 s9.4] following benefits:
+[p51 s2.8] • You can use your Wisdom modifier in place of
+[p51 s2.8] your Strength modifier when making Strength
+[p51 s2.8] checks and Strength saving throws.
+[p51 s2.8] • You can use the spectral arms to make un
+[p51 s2.8] armed strikes.
+[p51 s2.8] • When you make an unarmed strike with the arms
+[p51 s2.8] on your turn, your reach for it is 5 feet greater
+[p51 s2.8] than normal.
+[p51 s2.8] • The unarmed strikes you make with the arms
+[p51 s2.8] can use your Wisdom modifier in place of your
+[p51 s2.8] Strength or Dexterity modifier for the attack and
+[p51 s2.8] damage rolls, and their damage type is force.
+[p51 s9.4] VISAGE OF THE ASTRAL SELF
+[p51 s9.4] 6th-level Way of the Astral Self feature
+[p51 s9.4] You can summon the visage of your astral self. As a
+[p51 s9.4] bonus action, or as part of the bonus action you take
+[p51 s9.4] to activate Arms of the Astral Self, you can spend
+[p51 s9.4] 1 ki point to summon this visage for 10 minutes. It
+[p51 s9.4] vanishes early if you are incapacitated or die.
+[p51 s9.4] The spectral visage covers your face like a helmet
+[p51 s9.4] or mask. You determine its appearance.
+[p52 s9.4] While the spectral visage is present, you gain the
+[p52 s9.4] following benefits.
+[p52 s8.4] Astral Sight. You can see normally in dark
+[p52 s8.4] ness, both magical and nonmagical, to a distance
+[p52 s8.4] of 120 feet.
+[p52 s8.4] Wisdom of the· Spirit. You have advantage
+[p52 s8.4] on Wisdom (Insight) and Charisma (Intimida
+[p52 s8.4] tion) checks.
+[p52 s8.4] Word of the Spirit. When you speak, you can di
+[p52 s8.4] rect y9ur words to a creature of your choice that you
+[p52 s8.4] can see within 60 feet of you, making it so only that
+[p52 s8.4] creature can hear you. Alternatively, you can am
+[p52 s8.4] plify your voice so that all creatures within 600 feet
+[p52 s8.4] can hear you.
+[p52 s9.4] BODY OF THE ASTRAL SELF
+[p52 s9.4] 11th-level Way of the Astral Self feature
+[p52 s9.4] When you have both your astral arms and visage
+[p52 s9.4] summoned, you can cause the body of your astral
+[p52 s9.4] self to appear (no action required). This spectral
+[p52 s9.4] body covers your physical form like a suit of armor,
+[p52 s9.4] connecting with the arms and visage. You deter
+[p52 s9.4] mine its appearance.
+[p52 s9.4] While the spectral body is present, you gain the
+[p52 s9.4] following benefits.
+[p52 s8.4] Deflect Energy. When you take acid, cold, fire,
+[p52 s8.4] force, lightning, or thunder damage, you can use
+[p52 s8.4] your reaction to deflect it. When you do so, the
+[p52 s8.4] damage you take is reduced by ldlO + your Wisdom
+[p52 s8.4] modifier (minimum reduction of 1).
+[p52 s8.4] Empowered Arms. Once on each of your turns
+[p52 s8.4] when you hit a target with the Arms of the As
+[p52 s8.4] tral Self, you can deal extra damage to the
+[p52 s8.4] target equal to your Martial Arts die.
+[p52 s9.4] AWAKENED ASTRAL SELF
+[p52 s9.4] 17th-level Way of the Astral Self
+[p52 s9.4] feature
+[p52 s9.4] Your connection to your astral self
+[p52 s9.4] is complete, allowing you to un
+[p52 s9.4] leash its full potential. As a bonus
+[p52 s9.4] action, you can spend 5 ki points to
+[p52 s9.4] summon the arms, visage, and body
+[p52 s9.4] of your astral self and awaken it for
+[p52 s9.4] 10 minutes. This awakening ends
+[p52 s9.4] early if you are incapacitated or die.
+[p52 s9.4] While your astral self is awakened,
+[p52 s9.4] you gain the following benefits.
+[p52 s5.5] DRAGONBORN MONK O F
+[p52 s5.5] T H E A S T R A L S E L F
+[p52 s10.6] FORMS OF YOUR ASTRAL SELF
+[p52 s8.1] The astral self is a translucent embodiment of the
+[p52 s8.1] monk's soul. As a result, an astral self can reflect
+[p52 s8.1] aspects of a monk's background, ideals, flaws, and
+[p52 s8.1] bonds, and an astral self doesn't necessarily look any
+[p52 s8.1] thing like the monk. For example, the astral self of a
+[p52 s8.1] lanky human might be reminiscent of a minotaur-the
+[p52 s8.1] strength of which the monk feels within. Similarly, an
+[p52 s8.1] ore monk might manifest gossamer arms and a deli
+[p52 s8.1] cate visage, representing the gentle beauty of the ore's
+[p52 s8.1] soul. Each astral self is unique, and some of the monks
+[p52 s8.1] of this monastic tradition are known more for the
+[p52 s8.1] appearance of their astral self than for their physical
+[p52 s8.1] appearance.
+[p52 s8.1] When choosing this path, consider the quirks that
+[p52 s8.1] define your monk. Are you obsessed with something?
+[p52 s8.1] Are you driven by justice or a selfish desire? Any of
+[p52 s8.1] these motivations could manifest in the form of your
+[p52 s8.1] astral self.
+[p52 s8.4] Armor ofthe Spirit. You gain a +2 bonus to
+[p52 s8.4] Armor Class.
+[p52 s8.4] Astral Barrage. Whenever you use the Extra At
+[p52 s8.4] tack feature to attack twice, you can instead attack
+[p52 s8.4] three times if all the attacks are made with your
+[p52 s8.4] astral arms.
+[p52 s7.2] C H APTER 1 I CHARACTE R OPTIONS
+[p52 s7.2] 51

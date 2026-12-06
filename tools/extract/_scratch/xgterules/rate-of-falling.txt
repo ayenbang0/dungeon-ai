@@ -1,0 +1,103 @@
+# Rate of Falling (xanathar-s-guide-to-everything pp78-78) tables=[]
+[p78 s20.2] CHAPTER 2
+[p78 s20.3] DUNGEON MASTER'S TOOLS
+[p78 s6.9] S THE DUNGEON M ASTER, YOU OVERSEE
+[p78 s6.9] the game and weave together the story ex-
+[p78 s6.9] perienced by your players. You're the one
+[p78 s6.9] who keeps it all going, and this chapter is
+[p78 s6.9] for you. It gives you new rules options, as
+[p78 s6.9] well as some refined tools for creating and
+[p78 s6.9] running adventures and campaigns. It is a
+[p78 s6.9] supplement to the tools and advice offered
+[p78 s6.9] in the Dungeon Master's Guide.
+[p78 s9.9] The chapter opens with optional rules meant to help
+[p78 s9.9] you run certain parts of the game more smoothly. The
+[p78 s9.9] chapter then goes into greater depth on several topics-
+[p78 s9.9] encounter building, random encounters, traps, magic
+[p78 s9.9] items, and downtime-which largely relate to how you
+[p78 s9.9] create and s tage your adventures.
+[p78 s9.9] The material in this chapter is meant to make your
+[p78 s9.9] life easier. Ignore anything you find here that doesn't
+[p78 s9.9] help you, and don't hesitate to cus tomize the things that
+[p78 s9.9] you do use. The game's rules exist to serve you and the
+[p78 s9.7] games you run. As always, make them your own.
+[p78 s14.3] SIMULTANEOUS EFFECTS
+[p78 s14.3] Most effects in the game happen in s uccession, follow-
+[p78 s14.3] ing an order set by the rules or the DM. In rare cases,
+[p78 s14.3] effects can happen at the same time, especiaUy at the
+[p78 s14.3] start or end of a creature's turn. If two or more things
+[p78 s9.6] happen at the same time on a character or monster's
+[p78 s9.6] turn, the person at the game table-whether player or
+[p78 s9.6] DM-who controls that creature decides the order in
+[p78 s9.6] which those things happen. For example, if two effects
+[p78 s9.6] occur at the end of a player character's turn, the player
+[p78 s9.6] decides which of the two effects happens first.
+[p78 s14.2] FALLING
+[p78 s14.2] Falling from a great height is a significant risk for ad-
+[p78 s14.2] venturers and their foes. The rule given in the Player's
+[p78 s14.2] Handbook is simple: at the end of a fall , you take 1d6
+[p78 s14.2] bludgeoning damage for every 10 feet you fell, to a maxi-
+[p78 s14.2] mum of 20d6. You also land prone, unless you somehow
+[p78 s14.2] avoid taking damage from the fall. Here are two optional
+[p78 s9.7] rules that expand on that s imple rule.
+[p78 s11.2] RATE OF FALLING
+[p78 s9.8] The rule for falling assumes that a creature immediately
+[p78 s9.8] drops the entire distance when it falls. But what if a
+[p78 s9.8] creature is at a high altitude when it falls, perhaps on
+[p78 s9.8] the back of a griffon or on board an airs hip? Realisti-
+[p78 s9.8] cally, a fall from such a height can take more than a few
+[p78 s9.8] seconds, extending past the end of the turn when the fall
+[p78 s9.8] occurred. If you'd like high-altitude falls to be properly
+[p78 s9.8] time-consuming, use the following optional rule.
+[p78 s9.7] When you fall from a great height, you instantly de-
+[p78 s9.7] scend up to 500 feet. If you're still falling on your next
+[p78 s9.5] turn, you descend up to 500 feet at the end of that turn.
+[p78 s9.5] This process continues untiJ the fall ends, either be-
+[p78 s9.5] cause you hit the ground or the fall is otherwise halted.
+[p78 s11.1] FLYING CREATURES AND FALLING
+[p78 s9.4] A flying creature in flight falls if it is knocked prone, if
+[p78 s9.4] its speed is reduced to 0 feet, or if it otherwise loses the
+[p78 s9.4] ability to move, unless it can hover or it is being held
+[p78 s9.4] aloft by magic, s uch as the fly spell.
+[p78 s10.8] If you'd like a flying creature to have a better chance of
+[p78 s10.8] s urviving a fall than a non-flying creature does, use this
+[p78 s9.5] rule: s ubtract the creature's current flying speed from
+[p78 s9.5] the distance it fell before calculating falling damage.
+[p78 s9.5] T his rule is helpful to a flier that is knocked prone but
+[p78 s9.4] is still conscious and has a current flying speed that is
+[p78 s9.4] greater than 0 feet. T he rule is designed to sim ulate the
+[p78 s9.4] creature flapping its wings furiously or taking s imilar
+[p78 s9.4] measures to slow the velocity of its fall.
+[p78 s10.5] If you use the rule for rate of falling in the previous
+[p78 s10.5] section, a flying creature descends 500 feet on the turn
+[p78 s10.5] when it falls, just as other creatures do. But if that crea-
+[p78 s10.5] ture starts any of its later turns s till falling and is prone,
+[p78 s10.5] it can ha lt the fall on its turn by spending half its flying
+[p78 s10.5] speed to counter the prone condition (as if it were stand-
+[p78 s10.5] ing up in midair).
+[p78 s14.1] SLEEP
+[p78 s9.5] Just as in the real world, D&D characters spend many
+[p78 s9.4] hours s leeping, most often as part of a long rest. Most
+[p78 s9.4] monsters also need to sleep. While a creature s leeps,
+[p78 s9.4] it is s ubjected to the unconscious condition. Here are a
+[p78 s9.4] few rules that expand on that basic fact.
+[p78 s11.3] WAKING SOMEONE
+[p78 s9.4] A creature that is naturally s leeping, as opposed to be-
+[p78 s9.4] ing in a magically or chemically induced sleep, wakes
+[p78 s9.4] up if it takes any damage or if someone else uses an ac-
+[p78 s9.4] tion to shake or slap the creature awake. A sudden loud
+[p78 s9.4] noise-such as yelling, thunder, or a ringing bell-also
+[p78 s9.4] awakens someone that is sleeping naturaUy.
+[p78 s9.5] Whispers don't disturb sleep, unless a sleeper's pas-
+[p78 s9.5] sive Wis dom (Perception) score is 20 or higher and the
+[p78 s9.5] whispers are within 10 feet of the sleeper. Speech at a
+[p78 s9.5] norma l volume awakens a sleeper if the environment
+[p78 s9.5] is otherwise silent (no wind, birdsong, crickets, street
+[p78 s9.5] sounds, or the like) and the sleeper has a passive Wis-
+[p78 s9.5] dom (Perception) score of 15 or higher.
+[p78 s11.2] SLEEPING IN ARMOR
+[p78 s9.7] Sleeping in light armor has no adverse effect on the
+[p78 s9.7] wearer, but sleeping in medium or heavy armor ma kes it
+[p78 s9.7] difficult to recover fully during a long rest.
+[p78 s7.5] CHAPTER 2
+[p78 s7.5] DUNCl!01' MASTER'S TOOLS

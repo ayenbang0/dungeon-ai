@@ -586,15 +586,16 @@ TABLES.update({
                    ["86-90", "1d10 (5) 2,500 gp art objects", "Roll 1d4 times on Magic Item Table I"],
                    ["91-95", "1d4 (2) 7,500 gp art objects", "Roll 1d4 times on Magic Item Table I"],
                    ["96-00", "1d8 (4) 5,000 gp gems", "Roll 1d4 times on Magic Item Table I"]])],
+    # Re-checked row by row on the p140 page image (old rows were shifted).
     "potion-miscibility": [T("Potion Miscibility", ["d100", "Result"],
                   [["01", "The mixture creates a magical explosion, dealing 6d10 force damage to the mixer and 1d10 force damage to each creature within 5 feet of the mixer"],
-                   ["02-08", "Both potions lose their effects"],
-                   ["09-15", "One potion loses its effect"],
-                   ["16-25", "Both potions work, but with their numerical effects and durations halved"],
-                   ["26-35", "See notes (raw text truncated)"],
+                   ["02-08", "The mixture becomes an ingested poison of the DM's choice"],
+                   ["09-15", "Both potions lose their effects"],
+                   ["16-25", "One potion loses its effect"],
+                   ["26-35", "Both potions work, but with their numerical effects and durations halved; a potion that can't be halved this way has no effect"],
                    ["36-90", "Both potions work normally"],
-                   ["91-99", "The numerical effects and duration of one potion are doubled"],
-                   ["00", "The mixture becomes an ingested poison of the DM's choice"]])],
+                   ["91-99", "The numerical effects and duration of one potion are doubled; if neither has anything to double, they work normally"],
+                   ["00", "Only one potion works, but its effect is permanent (the DM picks the simplest or most fun effect to make permanent); an appropriate spell such as dispel magic or remove curse might end it"]])],
     "hoard-0-4": [T("Treasure Hoard: Challenge 0-4", ["d100", "Gems or Art Objects", "Magic Items"],
                   [["01-06", "-", "-"],
                    ["07-16", "2d6 (7) 10 gp gems", "-"],
@@ -715,24 +716,7 @@ TABLES.update({
                    ["7", "Circle, 40 ft. diameter; one passage in each cardinal direction; well in middle of room (might lead down to lower level)"],
                    ["8", "Square, 20 x 20 ft.; door on two walls, passage on third wall, secret door on fourth wall"],
                    ["9", "Passage, 10 ft. wide; T intersection"],
-                   ["10", "Passage, 10 ft. wide; four-way intersection"]]),
-                 T("Passage", ["d20", "Detail"],
-                   [["1-2", "Continue straight 30 ft., no doors or side passages"],
-                    ["3", "Continue straight 20 ft., door to the right, then an additional 10 ft. ahead"],
-                    ["4", "Continue straight 20 ft., door to the left, then an additional 10 ft. ahead"],
-                    ["5", "Continue straight 20 ft.; passage ends in a door"],
-                    ["6-7", "Continue straight 20 ft., side passage to the right, then an additional 10 ft. ahead"],
-                    ["8-9", "Continue straight 20 ft., side passage to the left, then an additional 10 ft. ahead"],
-                    ["10", "Continue straight 20 ft., comes to a dead end; 10 percent chance of a secret door"],
-                    ["11-12", "Continue straight 20 ft., then the passage turns left and continues 10 ft."],
-                    ["13-14", "Continue straight 20 ft., then the passage turns right and continues 10 ft."],
-                    ["15-19", "Chamber (roll on the Chamber table)"],
-                    ["20", "Stairs (roll on the Stairs table)"]]),
-                 T("Passage Width", ["d12/d20", "Width"],
-                   [["1-2", "5 ft."], ["3-12", "10 ft."], ["13-14", "20 ft."],
-                    ["15-16", "30 ft."], ["17", "40 ft., with row of pillars down the middle"],
-                    ["18", "40 ft., with double row of pillars"], ["19", "40 ft. wide, 20 ft. high"],
-                    ["20", "40 ft. wide, 20 ft. high, gallery 10 ft. above floor allows access to level above"]])],
+                   ["10", "Passage, 10 ft. wide; four-way intersection"]])],
     "dungeon-doors": [T("Door Type", ["d20", "Door Type"],
                   [["1-10", "Wooden"], ["11-12", "Wooden, barred or locked"],
                    ["13", "Stone"], ["14", "Stone, barred or locked"],
@@ -745,81 +729,26 @@ TABLES.update({
                     ["9-18", "Chamber (roll on the Chamber table)"],
                     ["19", "Stairs (roll on the Stairs table)"],
                     ["20", "False door with trap"]])],
-    "dungeon-chambers": [T("Chamber", ["d20", "Chamber"],
-                  [["1-2", "Square, 20 x 20 ft."], ["3-4", "Square, 30 x 30 ft."],
-                   ["5-6", "Square, 40 x 40 ft."], ["7-9", "Rectangle, 20 x 30 ft."],
-                   ["10-12", "Rectangle, 30 x 40 ft."], ["13-14", "Rectangle, 40 x 50 ft."],
-                   ["15", "Rectangle, 50 x 80 ft."], ["16", "Circle, 30 ft. diameter"],
-                   ["17", "Circle, 50 ft. diameter"], ["18", "Octagon, 40 x 40 ft."],
-                   ["19", "Octagon, 60 x 60 ft."], ["20", "Trapezoid, roughly 40 x 60 ft."]]),
+    "dungeon-chambers": [T("Chamber", ["d20", "Chamber", "Exits Column"],
+                  [["1-2", "Square, 20 x 20 ft.", "Normal"], ["3-4", "Square, 30 x 30 ft.", "Normal"],
+                   ["5-6", "Square, 40 x 40 ft.", "Normal"], ["7-9", "Rectangle, 20 x 30 ft.", "Normal"],
+                   ["10-12", "Rectangle, 30 x 40 ft.", "Normal"], ["13-14", "Rectangle, 40 x 50 ft.", "Large"],
+                   ["15", "Rectangle, 50 x 80 ft.", "Large"], ["16", "Circle, 30 ft. diameter", "Normal"],
+                   ["17", "Circle, 50 ft. diameter", "Large"], ["18", "Octagon, 40 x 40 ft.", "Large"],
+                   ["19", "Octagon, 60 x 60 ft.", "Large"], ["20", "Trapezoid, roughly 40 x 60 ft.", "Large"]]),
+                 # Chamber Exits re-checked on the p291 page image (the old copy had wrong rows).
                  T("Chamber Exits", ["d20", "Normal Chamber", "Large Chamber"],
-                   [["1-3", "0", "-"], ["4-5", "0", "-"], ["6-8", "0", "-"],
-                   ["9-11", "1", "2"], ["12-13", "1", "2"], ["14-15", "2", "2"],
+                   [["1-3", "0", "0"], ["4-5", "0", "1"], ["6-8", "1", "1"],
+                    ["9-11", "1", "2"], ["12-13", "2", "2"], ["14-15", "2", "3"],
                     ["16-17", "3", "3"], ["18", "3", "4"], ["19", "4", "5"], ["20", "4", "6"]]),
                  T("Exit Location", ["d20", "Location"],
                    [["1-7", "Wall opposite entrance"], ["8-12", "Wall left of entrance"],
                     ["13-17", "Wall right of entrance"], ["18-20", "Same wall as entrance"]]),
                  T("Exit Type", ["d20", "Type"],
                    [["1-10", "Door (roll on the Door Type table)"],
-                    ["11-20", "Corridor, 10 ft. long"]]),
-                 T("Stairs", ["d20", "Stairs"],
-                   [["1-4", "Down one level to a chamber"],
-                    ["5-8", "Down one level to a passage 20 ft. long"],
-                    ["9", "Down two levels to a chamber"],
-                    ["10", "Down two levels to a passage 20 ft. long"],
-                    ["11", "Down three levels to a chamber"],
-                    ["12", "Down three levels to a passage 20 ft. long"],
-                    ["13", "Up one level to a chamber"],
-                    ["14", "Up one level to a passage 20 ft. long"],
-                    ["15", "Up to a dead end"], ["16", "Down to a dead end"],
-                    ["17", "Chimney up one level to a passage 20 ft. long"],
-                    ["18", "Chimney up two levels to a passage 20 ft. long"],
-                    ["19", "Shaft (with or without elevator) down one level to a chamber"],
-                    ["20", "Shaft (with or without elevator) up one level to a chamber and down one level to a chamber"]])],
-    "dungeon-purpose": [T("Dungeon: Death Trap", ["d20", "Purpose"],
-                  [["1", "Antechamber or waiting room for spectators"],
-                   ["2-8", "Guardroom fortified against intruders"],
-                   ["9-11", "Vault for holding important treasures, accessible only by locked or secret door (75 percent chance of being trapped)"],
-                   ["12-14", "Room containing a puzzle that must be solved to bypass a trap or monster"],
-                   ["15-19", "Trap designed to kill or capture creatures"],
-                   ["20", "Observation room, allowing guards or spectators to observe creatures moving through the dungeon"]]),
-                 T("Dungeon: Lair", ["d20", "Purpose"],
-                   [["1", "Armory stocked with weapons and armor"],
-                    ["2", "Audience chamber, used to receive guests"],
-                    ["3", "Banquet room for important celebrations"],
-                    ["4", "Barracks where the lair's defenders are quartered"],
-                    ["5", "Bedroom, for use by leaders"],
-                    ["6", "Chapel where the lair's inhabitants worship"],
-                    ["7", "Cistern or well for drinking water"],
-                    ["8-9", "Guardroom for the defense of the lair"],
-                    ["10", "Kennel for pets or guard beasts"],
-                    ["11", "Kitchen for food storage and preparation"],
-                    ["12", "Pen or prison where captives are held"],
-                    ["13-14", "Storage, mostly nonperishable goods"],
-                    ["15", "Throne room where the lair's leaders hold court"],
-                    ["16", "Torture chamber"], ["17", "Training and exercise room"],
-                    ["18", "Trophy room or museum"], ["19", "Latrine or bath"],
-                    ["20", "Workshop for the construction of weapons, armor, tools, and other goods"]]),
-                 T("Dungeon: Maze", ["d20", "Purpose"],
-                   [["1", "Conjuring room, used to summon creatures that guard the maze"],
-                    ["2-5", "Guard room for sentinels that patrol the maze"],
-                    ["6-10", "Lair for guard beasts that patrol the maze"],
-                    ["11", "Pen or prison accessible only by secret door, used to hold captives condemned to the maze"],
-                    ["12", "Shrine dedicated to a god or other entity"],
-                    ["13-14", "Storage for food, as well as tools used by the maze's guardians"],
-                    ["15-18", "Trap to confound or kill those sent into the maze"],
-                    ["19", "Well that provides drinking water"],
-                    ["20", "Workshop where doors, torch sconces, and other furnishings are repaired and maintained"]]),
-                 T("Dungeon: Mine", ["d20", "Purpose"],
-                   [["1-2", "Barracks for miners"], ["3", "Bedroom for a supervisor or manager"],
-                    ["4", "Chapel dedicated to a patron deity of miners, earth, or protection"],
-                    ["5", "Cistern providing drinking water for miners"], ["6-7", "Guardroom"],
-                    ["8", "Kitchen used to feed workers"],
-                    ["9", "Laboratory used to conduct tests on strange minerals extracted from the mine"],
-                    ["10-15", "Lode where metal ore is mined (75 percent chance of being depleted)"],
-                    ["16", "Office used by the mine supervisor"], ["17", "Smithy for repairing damaged tools"],
-                    ["18-19", "Storage for tools and other equipment"],
-                    ["20", "Strong room or vault used to store ore for transport to the surface"]])],
+                    ["11-20", "Corridor, 10 ft. long"]])],
+    # Stairs, Passage, Passage Width and all Chamber Purpose tables now come from
+    # summaries/rules-dmg-world.json (dict entries with "tables"); see notes.
 })
 
 SECTIONS = [
@@ -956,42 +885,76 @@ SECTIONS = [
     ("chambers", "Chambers", 291, [], ["dungeon"], ["dungeon-chambers"]),
     ("connecting-areas", "Connecting Areas", 292, [], ["dungeon"], []),
     ("stocking-a-dungeon", "Stocking a Dungeon", 292, [], ["dungeon"], []),
-    ("chamber-purpose", "Chamber Purpose", 292, [293, 294, 295, 296, 297, 298, 299, 300, 301], ["dungeon"], ["dungeon-purpose"]),
+    ("chamber-purpose", "Chamber Purpose", 292, [293, 294, 295, 296, 297, 298, 299, 300, 301], ["dungeon"], []),
 ]
+
+
+SHORT_LIMIT = 75    # plain-string summaries (overview prose)
+LONG_LIMIT = 350    # dict summaries that carry mechanics and authored tables
+
+
+def summary_parts(summary):
+    if isinstance(summary, dict):
+        return summary.get("text", ""), summary
+    if isinstance(summary, str):
+        return summary, {}
+    return "", {}
 
 
 def main():
     summaries = load_summaries(UNIT)
     raw_text = text(BOOK, 9, 301)
     entries = []
+    expected = []
+    section_keys = set()
     for key, title, page, also_pages, tags, table_keys in SECTIONS:
-        summary = summaries.get(key)
-        if isinstance(summary, dict):
-            txt = summary.get("text", "")
-        elif isinstance(summary, str):
-            txt = summary
-        else:
-            txt = ""
+        section_keys.add(key)
+        txt, extra = summary_parts(summaries.get(key))
         if not txt:
             raise SystemExit("missing summary text for section: %s" % key)
-        if len(txt.split()) > 75:
+        limit = LONG_LIMIT if extra else SHORT_LIMIT
+        if len(txt.split()) > limit:
             raise SystemExit("summary too long for section: %s" % key)
         tables = []
         for tk in table_keys:
             tables.extend(TABLES[tk])
+        tables.extend(extra.get("tables", []))
+        also_pages = extra.get("also", also_pages)
+        expected.append(title)
         entries.append({
             "id": slug(title),
             "title": title,
-            "tags": tags,
+            "tags": extra.get("tags", tags),
             "text": txt,
             "tables": tables,
-            "source": {"book": BOOK, "page": page},
+            "source": {"book": BOOK, "page": extra.get("page", page)},
             "also": [{"book": BOOK, "page": p} for p in also_pages],
         })
+    # Entries that exist only in the summaries file (dict form with a title):
+    # mechanics and tables added from the coverage audit (see notes).
+    for key in sorted(k for k in summaries if k not in section_keys):
+        txt, extra = summary_parts(summaries[key])
+        if not extra.get("title"):
+            continue
+        if not txt or len(txt.split()) > LONG_LIMIT:
+            raise SystemExit("bad summary text for entry: %s" % key)
+        expected.append(extra["title"])
+        entries.append({
+            "id": key,
+            "title": extra["title"],
+            "tags": extra.get("tags", ["world"]),
+            "text": txt,
+            "tables": extra.get("tables", []),
+            "source": {"book": BOOK, "page": extra["page"]},
+            "also": [{"book": BOOK, "page": p} for p in extra.get("also", [])],
+        })
+    ids = [e["id"] for e in entries]
+    if len(ids) != len(set(ids)):
+        raise SystemExit("duplicate entry ids")
     n_xp = len(re.findall(r"XP Thresholds by Character Level", raw_text))
     n_mult = len(re.findall(r"Encounter Multipliers", raw_text))
-    print("self-check markers: xp-table=%d multipliers=%d sections=%d" % (n_xp, n_mult, len(SECTIONS)))
-    write_unit("rules", UNIT, [BOOK], [t for _, t, _, _, _, _ in SECTIONS], entries)
+    print("self-check markers: xp-table=%d multipliers=%d sections=%d entries=%d" % (n_xp, n_mult, len(SECTIONS), len(entries)))
+    write_unit("rules", UNIT, [BOOK], expected, entries)
 
 
 if __name__ == "__main__":

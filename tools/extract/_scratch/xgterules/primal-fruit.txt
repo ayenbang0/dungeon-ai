@@ -1,0 +1,176 @@
+# Primal Fruit (tasha-s-cauldron-of-everything pp169-170) tables=[{'kind': 'roll100', 'name': 'Primal Fruit Effects'}]
+[p169 s9.4] If the colony's survival is threatened and it thinks
+[p169 s9.4] it has a chance of surviving a fight, it can leverage its
+[p169 s9.4] combined might using special lair actions. On initia
+[p169 s9.4] tive count 20 (losing all ties), the mimic colony takes
+[p169 s9.4] a lair action, causing one of the following effects; it
+[p169 s9.4] can't use the same effect two rounds in a row:
+[p169 s2.8] • The mimic colony chooses up to three creatures
+[p169 s2.8] within 300 feet of it. Each target must succeed on
+[p169 s2.8] a DC 15 Strength saving throw or have its speed
+[p169 s2.8] reduced to 0 until initiative count 20 on the follow
+[p169 s2.8] ing round, as pieces of the environment grasp the
+[p169 s2.8] target. If a target fails the save by 5 or more, it is
+[p169 s2.8] restrained instead for that duration.
+[p169 s2.8] • The mimic colony uses the Help action, aiding a
+[p169 s2.8] creature of its choice within 300 feet of it.
+[p169 s2.8] • The mimic colony chooses up to three creatures
+[p169 s2.8] within 300 feet of it. Each target must succeed on
+[p169 s2.8] a DC 15 Dexterity saving throw or take 13 (3d8)
+[p169 s2.8] acid damage, as orifices appear on surfaces in the
+[p169 s2.8] environment and launch caustic spittle.
+[p169 s2.8] • The mimic colony chooses a cube of nonmagical,
+[p169 s2.8] inanimate material in physical contact with it. The
+[p169 s2.8] cube can be up to 15 feet on a side. The colony re
+[p169 s2.8] shapes that material however it likes. This trans
+[p169 s2.8] formation lasts for 1 hour.
+[p169 s9.4] When determining the difficulty of an encounter
+[p169 s9.4] with a hostile mimic colony, consider the colony to
+[p169 s9.4] be one additional creature of challenge rating 2.
+[p169 s7.2] 168
+[p169 s7.2] C HAPTER 4 I D UNGEON MASTER'S TOOLS
+[p169 s11.2] PRIMAL FRUIT
+[p169 s11.2] In wild places brimming with nature's power, gar
+[p169 s11.2] dens meticulously tended by eccentric wizards, and
+[p169 s11.2] blessed groves touched by divine providence, plants
+[p169 s11.2] can sometimes produce fruit bursting with primal
+[p169 s11.2] magic. Not every fruit-bearing plant holds this
+[p169 s11.2] stored magic, but those that do bear obvious signs:
+[p169 s11.2] their colors are more vibrant or shift randomly, their
+[p169 s11.2] skin sparkles in the light or glows in the dark, soft
+[p169 s11.2] hums emanate from them, or they feel peculiar to
+[p169 s11.2] the touch.
+[p169 s9.4] A fruit-bearing plant that is suffused with magic
+[p169 s9.4] might produce 1d6 pieces of primal fruit every
+[p169 s9.4] week. Primal fruit remains potent for 1 week,
+[p169 s9.4] after which it loses its magical properties but re
+[p169 s9.4] mains edible.
+[p169 s9.4] As an action, a creature can eat a piece of primal
+[p169 s9.4] fruit to gain its effects. This fruit can be squeezed
+[p169 s9.4] into juice or cooked into a dish and retains its
+[p169 s9.4] magic. Choose an effect or roll on the Primal Fruit
+[p169 s9.4] Effects table to determine what happens when a
+[p169 s9.4] piece of the fruit is consumed. An identify spell or
+[p169 s9.4] similar magic reveals the beneficial effect of a piece
+[p169 s9.4] of fruit before it is eaten, but it doesn't reveal a curse
+[p169 s9.4] or side effect.
+[p170 s10.6] PRI MAL FRUIT EFFECTS
+[p170 s8.1] d8
+[p170 s8.1] Effect
+[p170 s8.1] The creature regains 3d8 + 4 hit points, and its
+[p170 s8.1] skin sheds bright light in a 5-foot radius and dim
+[p170 s8.1] light for an additional 5 feet for l hour
+[p170 s8.1] 2
+[p170 s8.1] The creature feels a surge of might. For l hour,
+[p170 s8.1] the creature has advantage on attack rolls using
+[p170 s8.1] Strength, Strength checks, and Strength saving
+[p170 s8.1] throws. When the effect ends, the creature gains l
+[p170 s8.1] level of exhaustion.
+[p170 s8.1] 3
+[p170 s8.1] Waves of vitality crash over the creature. The crea
+[p170 s8.1] ture's hit point maximum increases by 2dl0, and it
+[p170 s8.1] gains the same number of hit points. The increase
+[p170 s8.1] lasts until the creature finishes a long rest, at
+[p170 s8.1] which time the creature must succeed on a DC l S
+[p170 s8.1] Charisma saving throw or be cursed with a random
+[p170 s8.1] form of lycanthropy (see "Lycanthropes" in the
+[p170 s8.1] Monster Manual).
+[p170 s8.1] 4
+[p170 s8.1] The creature's skin prickles faintly. For l hour, it
+[p170 s8.1] gains resistance to one damage type (chosen by
+[p170 s8.1] the DM).
+[p170 s8.1] 5
+[p170 s8.1] Euphoric visions of bright light swim through the
+[p170 s8.1] creature's mind. The creature gains the benefits of
+[p170 s8.1] the death ward spell for 8 hours and must succeed
+[p170 s8.1] on a DC 1 3 Constitution saving throw or be poi
+[p170 s8.1] soned for the duration.
+[p170 s8.1] 6
+[p170 s8.1] A faint humming drones in the background of
+[p170 s8.1] everything the creature hears for l hour, during
+[p170 s8.1] which the creature has advantage on saving throws
+[p170 s8.1] against spells.
+[p170 s8.1] 7
+[p170 s8.1] The creature doesn't require food, drink, or sleep
+[p170 s8.1] for 1d4 days. For the duration, the creature can't
+[p170 s8.1] be put to sleep by magic, and its dreams intrude
+[p170 s8.1] upon its waking thoughts, imposing disadvantage
+[p170 s8.1] on its Wisdom (Perception) checks.
+[p170 s8.1] 8
+[p170 s8.1] Whispers intrude on the creature's mind for 24
+[p170 s8.1] hours. For the duration, the creature can tele
+[p170 s8.1] pathically communicate with any creature it can
+[p170 s8.1] see within 1 20 feet of it. If the other creature un
+[p170 s8.1] derstands at least one language, it can respond
+[p170 s8.1] telepathically.
+[p170 s11.2] UNEARTHLY ROADS
+[p170 s11.2] Currents of magic run through the world-invisible,
+[p170 s11.2] artery-like networks that exert subtle influence and
+[p170 s11.2] connect disparate lands. The greatest of these mag
+[p170 s11.2] ical streams are persistent paths, often known by
+[p170 s11.2] colloquial names or simply as unearthly roads. An
+[p170 s11.2] unearthly road acts like a sort of planar portal that
+[p170 s11.2] stretches from one place to another, be they sites on
+[p170 s11.2] the same world or on different planes of existence.
+[p170 s11.2] Unearthly roads allow creatures to cross great dis-
+[p170 s9.4] tances rapidly, moving from an entrance gate to an
+[p170 s9.4] exit gate or visa versa. These paths operate like long
+[p170 s9.4] tunnels, and a creature that travels on an unearthly
+[p170 s9.4] road progresses 2 1 miles of distance in the time it
+[p170 s9.4] would normally take it to travel 1 mile. While on the
+[p170 s9.4] road, glimpses of the world beyond might be visible
+[p170 s9.4] in blurred or distorted visions of scenery or espe
+[p170 s9.4] cially prominent landmarks. Creatures or specific
+[p170 s9.4] details are not visible beyond an unearthly road.
+[p170 s9.4] Some unearthly roads serve as trade routes or se
+[p170 s9.4] cret connections between distant lands. Others shift
+[p170 s9.4] locations at noteworthy times or in response to ex
+[p170 s9.4] ternal phenomena, like on specific anniversaries or
+[p170 s9.4] in response to the phases of the moon. Some might
+[p170 s9.4] also require a particular item, ritual, or action to
+[p170 s9.4] open their gates. The Unearthly Road Keys table of
+[p170 s9.4] fers suggestions on how to enter an unearthly road.
+[p170 s10.6] U N EARTHLY ROAD KEYS
+[p170 s10.6] d6
+[p170 s10.6] Key
+[p170 s10.6] l
+[p170 s10.6] Throwing a silver orb through an ancient arch
+[p170 s8.1] 2
+[p170 s8.1] Spilling a pint of humanoid blood
+[p170 s8.1] 3
+[p170 s8.1] Calling the name of a specific archfey three times
+[p170 s8.1] 4
+[p170 s8.1] Wearing the regalia of a lost royal dynasty
+[p170 s8.1] 5
+[p170 s8.1] Permanently sacrificing a memory of joy
+[p170 s8.1] 6
+[p170 s8.1] Being the descendant of a legendary hero
+[p170 s9.8] NATURAL HAZARDS
+[p170 s9.4] Even without the threats of supernatural environ
+[p170 s9.4] ments, the world is a dangerous place. The follow
+[p170 s9.4] ing natural hazards expand on those presented in
+[p170 s9.4] the Dungeon Masters Guide.
+[p170 s11.2] AVALANCHES
+[p170 s11.2] A typical avalanche (or rockslide) is 300 feet wide,
+[p170 s9.4] 150 feet long, and 30 feet thick. Creatures in the
+[p170 s9.4] path of an avalanche can avoid it or escape it if
+[p170 s9.4] they're close to its edge, but outrunning one is al
+[p170 s9.4] most impossible.
+[p170 s9.4] When an avalanche occurs, all nearby creatures
+[p170 s9.4] must roll initiative. Twice each round, on initiative
+[p170 s9.4] counts 10 and 0, the avalanche travels 300 feet until
+[p170 s9.4] it can travel no more. When an avalanche moves,
+[p170 s9.4] any creature in its space moves along with it and
+[p170 s9.4] falls prone, and the creature must make a DC 15
+[p170 s9.4] Strength saving throw, taking ldlO bludgeoning
+[p170 s9.4] damage on a failed save, or half as much damage on
+[p170 s9.4] a successful one.
+[p170 s9.4] When an avalanche stops, the snow and other
+[p170 s9.4] debris settle and bury creatures. A creature buried
+[p170 s9.4] in this way is blinded and restrained, and it has total
+[p170 s9.4] cover. The creature gains 1 level of exhaustion for
+[p170 s9.4] every 5 minutes it spends buried. It can try to dig it
+[p170 s9.4] self free as an action, breaking the surface and end
+[p170 s9.4] ing the blinded and restrained conditions on itself
+[p170 s7.2] CHAPT E R 4 I DUNGEON MASTER'S TOOLS
+[p170 s7.2] 169

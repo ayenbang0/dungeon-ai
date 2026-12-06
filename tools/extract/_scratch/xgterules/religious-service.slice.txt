@@ -1,0 +1,17 @@
+# Religious Service slice lines 104-120
+[p132 s9.0] RELIGIOUS SERVICE
+[p132 s9.0] Characters with a religious bent might want to spend
+[p132 s9.0] downtime in ser vice to a temple, either by attending
+[p132 s9.0] rites or by prosely tizing in the community. Someone
+[p132 s9.0] w ho undertakes this activity has a chance of winning
+[p132 s9.0] the favor of the temple's leaders.
+[p132 s10.2] Resources. Performing religious service requires ac-
+[p132 s10.2] cess to, and often attendance at, a temple whose beliefs
+[p132 s10.2] and etho~ align with the character's. If such a place is
+[p132 s10.2] available, the activity takes one workweek of time but
+[p132 s10.2] involves no gold piece expenditure.
+[p132 s10.2] Resolution. At the end of the required time, the char-
+[p132 s10.2] acter chooses to make either an Intelligence (Religion)
+[p132 s10.2] check or a Charisma (Persuasion) check. The total of
+[p132 s10.2] the check determines the benefits of service, as shown
+[p132 s10.2] on the Religious Service table.

@@ -11,11 +11,16 @@ import type { Ability, Spell } from "../data/schema.js";
 import {
   type ActiveCondition, type AttackOption, type Combatant, type CombatState, type ConditionName, type Ctx, CONDITIONS, type DamagePart,
   addCondition, alive, applyDamage, attackModifiers, byId, canSee, coverFor, distance, endConcentration, healCombatant, isIncapacitated,
-  log, parseRangeFeet, rollAndApplyDamage, rollSave, assertTurn, type RollEvent,
+  log, parseRangeFeet, rollAndApplyDamage, rollSave, saveDamage, assertTurn, isRaging, type RollEvent, creatureType,
 } from "./combat.js";
 import { type AreaShape, FEET_PER_CELL, type Pos, addLight, areaCells, hasLineOfSight, lightOf, paintArea, posKey, samePos, type TerrainKind, inBounds, setTerrain, terrainAt, COVER_AC } from "./environment.js";
 import { parseDice, roll, rollD20 } from "./dice.js";
+import { riderSpec, riderTag } from "./riders.js";
 import { abilityMod } from "./tables.js";
+import { chaliceHeal, formSpellBlock } from "./wildshape.js";
+import { castRangeFeet, carefulCount, empowerBudget, empowerRolls, extendedRounds, grantFor, knownMetamagic, sorceryPoints, validateMetamagic } from "./metamagic.js";
+import { INVOCATION_SPELLS, TRANSMUTE_TYPES } from "./classOptions.js";
+import { consumeAttackTags, eldritchBlastDice, eldritchBlastHit } from "./classCombat.js";
 
 export interface CastRequest {
   spell: string;
@@ -25,6 +30,10 @@ export interface CastRequest {
   targetIds?: readonly string[];
   /** Chosen point (area origin, or aim direction for cones and lines). */
   point?: Pos;
+  /** Sorcerer Metamagic options to apply ("Quickened Spell"); see metamagic.ts. */
+  metamagic?: readonly string[];
+  /** New damage type for Transmuted Spell. */
+  transmute?: string;
 }
 
 export interface CastResult {
@@ -65,6 +74,13 @@ export function parseArea(spell: Spell): ParsedArea | null {
   const wm = /(\d+)[- ](?:foot|feet|ft)[- ]wide/.exec(text);
   const fromSelf = shape === "cone" || shape === "line" || spell.range.toLowerCase().startsWith("self");
   return { shape, size, width: wm ? Number(wm[1]) : FEET_PER_CELL, fromSelf };
+}
+
+/** Centre of a cube that originates from the caster: its near face touches the caster's cell, in the 8-way direction of `toward`. */
+export function selfCubeCenter(from: Pos, toward: Pos, sizeFeet: number): Pos {
+  const half = Math.max(0, Math.floor(sizeFeet / FEET_PER_CELL / 2));
+  const dx = Math.sign(toward.x - from.x), dy = Math.sign(toward.y - from.y);
+  return { x: from.x + dx * (half + 1), y: from.y + dy * (half + 1) };
 }
 
 /** Cantrip tier or upcast: the damage parts a cast of `spell` deals. Cantrip tiers are totals; slot dice are added to the first part. */
@@ -109,7 +125,23 @@ function spellSaveEnds(spell: Spell): boolean {
 // ---------------------------------------------------------------- resource checks
 
 /** Where a cast's resource comes from. */
-type Resource = { kind: "free" } | { kind: "slot"; level: number } | { kind: "day"; key: string };
+type Resource = { kind: "free"; level?: number } | { kind: "slot"; level: number; pool?: string } | { kind: "day"; key: string } | { kind: "pool"; pool: string };
+
+/**
+ * Resource for a cast, invocation grants first (PHB p.110-111): at will with no slot (cast at the level the invocation names), once
+ * per long rest with a warlock slot, or once per long rest with no slot. Otherwise the normal slot / per-day rules.
+ */
+function resourceFor(caster: Combatant, spell: Spell, requestedSlot: number | undefined): Resource {
+  const g = spell.level > 0 ? grantFor(caster, spell) : undefined;
+  if (!g) return chooseResource(caster, spell, requestedSlot);
+  if (g.mode === "atwill") return { kind: "free", level: g.level };
+  const pool = g.pool as string;
+  need((caster.uses[`feat:${pool}`] ?? 0) > 0, `${pool} is spent until a long rest`);
+  if (g.mode === "free-once") return { kind: "pool", pool };
+  const level = requestedSlot ?? caster.slots.findIndex((n, i) => n > 0 && i + 1 >= spell.level) + 1;
+  need(level >= spell.level && (caster.slots[level - 1] ?? 0) > 0, `${caster.name} has no warlock slot left for ${spell.name}`);
+  return { kind: "slot", level, pool };
+}
 
 function chooseResource(caster: Combatant, spell: Spell, requestedSlot: number | undefined): Resource {
   if (spell.level === 0) return { kind: "free" };
@@ -133,6 +165,7 @@ export function canPayCast(caster: Combatant, spell: Spell, requestedSlot?: numb
 }
 
 function spend(caster: Combatant, r: Resource): number | null {
+  if ((r.kind === "slot" || r.kind === "pool") && r.pool) caster.uses[`feat:${r.pool}`] = (caster.uses[`feat:${r.pool}`] ?? 1) - 1;
   if (r.kind === "slot") { caster.slots[r.level - 1] = (caster.slots[r.level - 1] as number) - 1; return r.level; }
   if (r.kind === "day") caster.uses[r.key] = (caster.uses[r.key] as number) - 1;
   return null;
@@ -146,8 +179,9 @@ export interface Targeting { origin: Pos; cells: Pos[]; targets: Combatant[]; ar
  * Resolves who a cast would affect without spending anything. Validates range, line of sight, total cover and visibility.
  * Throws a descriptive Error when the request is illegal. Also used by the UI to preview areas.
  */
-export function resolveTargeting(s: CombatState, caster: Combatant, spell: Spell, req: Pick<CastRequest, "targetIds" | "point">): Targeting {
-  const rangeFeet = parseRangeFeet(spell.range);
+export function resolveTargeting(s: CombatState, caster: Combatant, spell: Spell, req: Pick<CastRequest, "targetIds" | "point">, opts: { metamagic?: readonly string[] } = {}): Targeting {
+  // Distant Spell and Eldritch Spear change the range (metamagic.ts).
+  const rangeFeet = castRangeFeet(caster, spell, opts.metamagic ?? []);
   const area = parseArea(spell);
   const ids = req.targetIds ?? [];
   if (area) {
@@ -161,7 +195,9 @@ export function resolveTargeting(s: CombatState, caster: Combatant, spell: Spell
       need(distance(caster.pos, p) <= rangeFeet, `target point is out of range (${distance(caster.pos, p)} ft; range ${rangeFeet} ft)`);
       need(hasLineOfSight(s.env, caster.pos, p) || samePos(caster.pos, p), "no line of sight to the target point");
     } else need(!samePos(caster.pos, p) || area.shape === "sphere", "pick a direction for the area");
-    const cells = areaCells(s.env, area.shape, origin, p, area.size, area.width);
+    // A cube from Self (Thunderwave) sits against the caster, facing the chosen point, not centred on it.
+    const center = area.fromSelf && area.shape === "cube" ? selfCubeCenter(caster.pos, p, area.size) : p;
+    const cells = areaCells(s.env, area.shape, origin, center, area.size, area.width);
     const keys = new Set(cells.map(posKey));
     const targets = s.combatants.filter((c) => alive(c) && keys.has(posKey(c.pos)) && !(area.fromSelf && c.id === caster.id) && hasLineOfSight(s.env, origin, c.pos));
     return { origin, cells, targets, area };
@@ -225,55 +261,129 @@ const MULTI_PROJECTILE: Record<string, { base: number; perSlot: number; dice: st
   "scorching ray": { base: 3, perSlot: 1, dice: "2d6", type: "fire", autoHit: false },
 };
 
-function castMultiProjectile(ctx: Ctx, s: CombatState, caster: Combatant, spell: Spell, targets: Combatant[], slotLevel: number): boolean {
+function castMultiProjectile(ctx: Ctx, s: CombatState, caster: Combatant, spell: Spell, targets: Combatant[], slotLevel: number, mc: MetaCast = NO_META): boolean {
   const spec = MULTI_PROJECTILE[spell.name.toLowerCase()];
   if (!spec) return false;
   const count = spec.base + spec.perSlot * Math.max(0, slotLevel - spell.level);
+  const type = mc.transmute && spec.type !== "force" ? mc.transmute : spec.type;
   for (let i = 0; i < count; i++) {
     const t = targets[i % targets.length] as Combatant;
     if (!alive(t)) continue;
     if (spec.autoHit) {
       log(s, `${caster.name}'s dart strikes ${t.name}.`, "spell");
-      rollAndApplyDamage(ctx, s, caster, t, [{ dice: spec.dice, type: spec.type }], false, true, spell.name);
-    } else castAttackRoll(ctx, s, caster, t, spell, [{ dice: spec.dice, type: spec.type }]);
+      rollAndApplyDamage(ctx, s, caster, t, [{ dice: spec.dice, type }], false, true, spell.name, empowerOpt(ctx, mc));
+    } else castAttackRoll(ctx, s, caster, t, spell, [{ dice: spec.dice, type }], mc);
   }
   return true;
 }
 
-/** Eldritch blast: beams scale with level, each a ranged spell attack of 1d10 force. */
-function castEldritchBlast(ctx: Ctx, s: CombatState, caster: Combatant, spell: Spell, targets: Combatant[]): boolean {
+/**
+ * Eldritch blast: beams scale with level (two at 5th, three at 11th, four at 17th), each a ranged spell attack of 1d10 force.
+ * Agonizing Blast adds Cha mod to each beam; Repelling Blast, Grasp of Hadar and Lance of Lethargy ride on hits (classCombat.ts).
+ */
+function castEldritchBlast(ctx: Ctx, s: CombatState, caster: Combatant, spell: Spell, targets: Combatant[], mc: MetaCast = NO_META): boolean {
   if (spell.name.toLowerCase() !== "eldritch blast") return false;
   const beams = caster.level >= 17 ? 4 : caster.level >= 11 ? 3 : caster.level >= 5 ? 2 : 1;
   for (let i = 0; i < beams; i++) {
     const t = targets[i % targets.length] as Combatant;
-    if (alive(t)) castAttackRoll(ctx, s, caster, t, spell, [{ dice: "1d10", type: "force" }]);
+    if (alive(t) && castAttackRoll(ctx, s, caster, t, spell, [{ dice: eldritchBlastDice(caster), type: "force" }], mc)) eldritchBlastHit(s, caster, t);
   }
   return true;
 }
 
+// ---------------------------------------------------------------- metamagic on a casting
+
+/** What the chosen Metamagic does to this casting while it resolves. */
+interface MetaCast {
+  chosen: readonly string[];
+  /** Empowered Spell: dice left to reroll for the whole casting. */
+  empower?: { left: number };
+  /** Seeking Spell armed and not yet used. */
+  seeking: boolean;
+  transmute?: string;
+  /** Careful Spell: creatures that automatically succeed. */
+  careful: Set<string>;
+  /** Heightened Spell: the creature with disadvantage on its first save. */
+  heightened?: string;
+  /** Range of the casting after Distant Spell / Eldritch Spear. */
+  rangeFeet?: number;
+}
+const NO_META: MetaCast = { chosen: [], seeking: false, careful: new Set() };
+
+const empowerOpt = (ctx: Ctx, mc: MetaCast): { rerollDice?: (rolls: number[], sides: number) => number[] } =>
+  mc.empower ? { rerollDice: (rolls, sides) => empowerRolls(ctx.rng, rolls, sides, mc.empower as { left: number }) } : {};
+
+/** Name of the invocation that grants `spell` to `caster` ("Chains of Carceri"), or "" when none. */
+function grantSource(caster: Combatant, spell: Spell): string {
+  const slugs = new Set(caster.effects.filter((e) => e.startsWith("inv:")).map((e) => e.slice(4)));
+  const name = Object.entries(INVOCATION_SPELLS).find(([inv, g]) => g.spell.toLowerCase() === spell.name.toLowerCase() && slugs.has(inv.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")))?.[0];
+  return name ?? "";
+}
+
+const TRANSMUTABLE = new Set<string>(TRANSMUTE_TYPES);
+
+/**
+ * Builds the per-casting Metamagic state. Careful Spell protects up to Cha mod (min 1) creatures on the caster's side among the
+ * targets; Heightened Spell picks the hostile target with the most hit points (the one worth landing the spell on).
+ */
+function metaCastFor(s: CombatState, caster: Combatant, spell: Spell, chosen: readonly string[], transmute: string | undefined, t: Targeting): MetaCast {
+  const mc: MetaCast = { chosen, seeking: chosen.includes("Seeking Spell"), careful: new Set(), rangeFeet: castRangeFeet(caster, spell, chosen) };
+  if (chosen.includes("Empowered Spell")) mc.empower = { left: empowerBudget(caster) };
+  if (chosen.includes("Transmuted Spell") && transmute) mc.transmute = transmute;
+  if (chosen.includes("Careful Spell")) {
+    const friends = t.targets.filter((x) => x.side === caster.side).sort((a, b) => (a.id === caster.id ? -1 : 0) - (b.id === caster.id ? -1 : 0) || a.hp - b.hp);
+    for (const f of friends.slice(0, carefulCount(caster))) mc.careful.add(f.id);
+  }
+  if (chosen.includes("Heightened Spell")) {
+    const foe = [...t.targets].filter((x) => x.side !== caster.side).sort((a, b) => b.hp - a.hp)[0] ?? t.targets[0];
+    if (foe) mc.heightened = foe.id;
+  }
+  void s;
+  return mc;
+}
+
+/** Empowered Spell on a pre-rolled damage expression (save spells roll once for every target). */
+function empowerRoll(ctx: Ctx, mc: MetaCast, r: ReturnType<typeof roll>, dice: string): ReturnType<typeof roll> {
+  const sides = parseDice(dice).sides;
+  if (!mc.empower || sides <= 0) return r;
+  const rolls = empowerRolls(ctx.rng, r.rolls, sides, mc.empower);
+  return { ...r, rolls, total: rolls.reduce((a, b) => a + b, 0) + r.modifier };
+}
+
 // ---------------------------------------------------------------- generic resolution
 
-/** One spell attack roll against `target`; damages on hit. Returns whether it hit. */
-function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Combatant, spell: Spell, parts: readonly DamagePart[]): boolean {
+/** One spell attack roll against `target`; damages on hit. Returns whether it hit. Seeking Spell rerolls a miss (2 sorcery points). */
+function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Combatant, spell: Spell, parts: readonly DamagePart[], mc: MetaCast = NO_META): boolean {
   const melee = spell.mechanics.attack === "melee";
+  const range = mc.rangeFeet ?? castRangeFeet(caster, spell, []);
   const opt: AttackOption = {
-    name: spell.name, kind: "attack", melee, ranged: !melee, reach: melee ? 5 : 0, rangeNormal: melee ? 0 : parseRangeFeet(spell.range), rangeLong: melee ? 0 : parseRangeFeet(spell.range),
+    name: spell.name, kind: "attack", melee, ranged: !melee, reach: melee ? Math.max(5, mc.rangeFeet ?? 5) : 0, rangeNormal: melee ? 0 : range, rangeLong: melee ? 0 : range,
     toHit: caster.spellAttack ?? caster.proficiency + abilityMod(caster.abilities[caster.spellAbility ?? "int"]), damage: [...parts], magical: true,
   };
   const m = attackModifiers(s, caster, target, opt);
+  consumeAttackTags(caster, target);
   const mode = m.advantage && !m.disadvantage ? "advantage" : m.disadvantage && !m.advantage ? "disadvantage" : "normal";
-  const d = rollD20(ctx.rng, mode);
-  const total = d.kept + opt.toHit;
+  let d = rollD20(ctx.rng, mode);
+  let total = d.kept + opt.toHit;
   const ac = target.ac + COVER_AC[m.cover];
-  const hit = d.kept === 20 || (d.kept !== 1 && total >= ac);
-  const crit = d.kept === 20 || (hit && m.autoCrit);
-  const ev: RollEvent = {
+  let hit = d.kept === 20 || (d.kept !== 1 && total >= ac);
+  const evOf = (): RollEvent => ({
     kind: "attack", label: `${caster.name} → ${target.name} (${spell.name})`, sides: 20, dice: [...d.dice], kept: [d.kept], modifier: opt.toHit, total,
     against: { label: "AC", value: ac }, outcome: d.kept === 20 ? "crit" : d.kept === 1 ? "fumble" : hit ? "hit" : "miss", ...(mode !== "normal" ? { mode } : {}),
-  };
+  });
+  if (!hit && mc.seeking && sorceryPoints(caster) >= 2) {
+    // Seeking Spell (Tasha's p.66): after a miss, spend 2 sorcery points to reroll the d20 and use the new roll; once per casting.
+    log(s, `${caster.name} casts ${spell.name} at ${target.name}: ${total} vs AC ${ac} — miss. Seeking Spell rerolls (2 sorcery points).`, "miss", [evOf()]);
+    caster.uses["feat:Sorcery Points"] = sorceryPoints(caster) - 2;
+    mc.seeking = false;
+    d = rollD20(ctx.rng);
+    total = d.kept + opt.toHit;
+    hit = d.kept === 20 || (d.kept !== 1 && total >= ac);
+  }
+  const crit = d.kept === 20 || (hit && m.autoCrit);
   delete caster.hiddenStealth;
-  log(s, `${caster.name} casts ${spell.name} at ${target.name}: ${total} vs AC ${ac} — ${hit ? (crit ? "CRITICAL HIT" : "hit") : "miss"}.`, hit ? "hit" : "miss", [ev]);
-  if (hit && parts.length > 0) rollAndApplyDamage(ctx, s, caster, target, parts, crit, true, spell.name);
+  log(s, `${caster.name} casts ${spell.name} at ${target.name}: ${total} vs AC ${ac} — ${hit ? (crit ? "CRITICAL HIT" : "hit") : "miss"}.`, hit ? "hit" : "miss", [evOf()]);
+  if (hit && parts.length > 0) rollAndApplyDamage(ctx, s, caster, target, parts, crit, true, spell.name, empowerOpt(ctx, mc));
   return hit;
 }
 
@@ -295,46 +405,88 @@ function buffEffect(caster: Combatant, target: Combatant, spell: Spell): boolean
  */
 export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: CastRequest): CastResult {
   const spell = ctx.data.spells.require(req.spell);
-  const kind = castKind(spell);
+  const chosen = req.metamagic ?? [];
+  // Quickened Spell (PHB p.102): a spell with a casting time of 1 action is cast as a bonus action.
+  const kind: CastKind = chosen.includes("Quickened Spell") ? "bonus" : castKind(spell);
   if (kind !== "reaction") assertTurn(s, caster);
   need(!s.over, "combat is over");
   need(alive(caster), `${caster.name} is dead`);
   need(!isIncapacitated(caster), `${caster.name} cannot cast spells`);
+  need(!isRaging(caster), `${caster.name} cannot cast spells while raging`);
+  const formBlock = formSpellBlock(caster, spell);
+  need(formBlock === undefined, `${caster.name} ${formBlock}`);
   need(caster.spells.some((n) => ctx.data.spells.find(n)?.name === spell.name), `${caster.name} does not know ${spell.name}`);
   if (kind === "action") need(caster.turn.action, "no action left");
   else if (kind === "bonus") need(caster.turn.bonus, "no bonus action left");
   else need(caster.turn.reaction, "no reaction left");
   if (caster.flags.includes("bonus-spell")) need(kind === "action" && spell.level === 0, "after a bonus-action spell only an action cantrip can be cast this turn");
   if (kind === "bonus") need(!caster.flags.includes("levelled-spell"), "cannot cast a bonus-action spell after casting a levelled spell this turn");
-  const resource = chooseResource(caster, spell, req.slotLevel);
-  const slotLevel = resource.kind === "slot" ? resource.level : spell.level;
-  const targeting = resolveTargeting(s, caster, spell, req);
+  const resource = resourceFor(caster, spell, req.slotLevel);
+  const grant = spell.level > 0 ? grantFor(caster, spell) : undefined;
+  const slotLevel = resource.kind === "slot" ? resource.level : resource.kind === "free" && resource.level ? resource.level : spell.level;
+  const points = validateMetamagic(caster, spell, slotLevel, chosen, req.transmute);
+  // Self-only invocation grants (Armor of Shadows, Fiendish Vigor...: "on yourself", PHB p.110-111) ignore any chosen target.
+  const targeting: Targeting = grant?.self ? { origin: caster.pos, cells: [caster.pos], targets: [caster], area: null } : resolveTargeting(s, caster, spell, req, { metamagic: chosen });
+  if (chosen.includes("Twinned Spell")) {
+    // Twinned Spell (PHB p.102): the spell targets a second creature in range.
+    need(new Set(targeting.targets.map((t) => t.id)).size === 2 && targeting.targets.length === 2, "Twinned Spell needs exactly two different targets");
+  }
+  if (grant && /chains of carceri/i.test(grantSource(caster, spell))) {
+    // Chains of Carceri (PHB p.110): only a celestial, fiend or elemental, and never one already freed from it.
+    for (const t of targeting.targets) {
+      need(/celestial|fiend|elemental/.test(creatureType(ctx, t)), `Chains of Carceri only holds celestials, fiends or elementals`);
+      need(!caster.effects.includes(`carceri:${t.id}`), `${t.name} has already been freed from Chains of Carceri`);
+    }
+  }
 
   // ---- commit
   if (kind === "action") caster.turn.action = false; else if (kind === "bonus") { caster.turn.bonus = false; caster.flags.push("bonus-spell"); } else caster.turn.reaction = false;
   if (kind === "action" && spell.level > 0) caster.flags.push("levelled-spell");
   const slotUsed = spend(caster, resource);
+  if (points > 0) caster.uses["feat:Sorcery Points"] = sorceryPoints(caster) - points;
   delete caster.hiddenStealth;
   if (spell.concentration && caster.concentration) endConcentration(s, caster);
   const upcast = slotUsed !== null && slotUsed > spell.level ? ` at level ${slotUsed}` : "";
-  log(s, `${caster.name} casts ${spell.name}${upcast}.`, "spell");
+  const metaNote = chosen.length > 0 ? ` (${chosen.map((n) => n === "Transmuted Spell" && req.transmute ? `${n}: ${req.transmute}` : n).join(", ")}${points > 0 ? `; ${points} sorcery point${points > 1 ? "s" : ""}` : ""})` : "";
+  const grantNote = grant ? ` via ${grantSource(caster, spell)}` : "";
+  log(s, `${caster.name} casts ${spell.name}${upcast}${grantNote}${metaNote}.`, "spell");
+  if (grant && /chains of carceri/i.test(grantSource(caster, spell))) for (const t of targeting.targets) caster.effects.push(`carceri:${t.id}`);
+  const mc = metaCastFor(s, caster, spell, chosen, req.transmute, targeting);
   if (spell.concentration) caster.concentration = { spell: spell.name, targets: [] };
+  if (riderSpec(spell.name)) {
+    // A "next weapon hit" spell: nothing happens to anyone yet; the caster's next qualifying weapon attack carries it.
+    const dc = caster.spellDc ?? 8 + caster.proficiency + abilityMod(caster.abilities[caster.spellAbility ?? "cha"]);
+    caster.effects = caster.effects.filter((e) => !e.startsWith("rider:"));
+    caster.effects.push(riderTag(spell.name, slotLevel, dc));
+    if (spell.name.toLowerCase() === "zephyr strike") caster.turn.disengaged = true;
+    log(s, `${caster.name}'s next ${riderSpec(spell.name)?.weapon === "ranged" ? "ranged " : riderSpec(spell.name)?.weapon === "melee" ? "melee " : ""}weapon hit will carry ${spell.name}.`, "spell");
+    return { spell: spell.name, slotUsed, affected: [], narrativeOnly: false };
+  }
   const hostileTargets = targeting.targets;
   const affected: string[] = [];
   const m = spell.mechanics;
-  const parts = scaledDamage(spell, slotLevel, caster.level);
-  const rounds = durationRounds(spell.duration);
+  const parts = scaledDamage(spell, slotLevel, caster.level).map((p) => (mc.transmute && TRANSMUTABLE.has(p.type) ? { ...p, type: mc.transmute } : p));
+  const rounds = extendedRounds(durationRounds(spell.duration), chosen);
   let narrativeOnly = false;
 
   const handledLight = castLightSpell(ctx, s, caster, spell, targeting, req);
   const terrain = SPELL_TERRAIN[spell.name.toLowerCase()];
   if (handledLight) { affected.push(...hostileTargets.map((t) => t.id)); }
-  else if (castMultiProjectile(ctx, s, caster, spell, hostileTargets, slotLevel) || castEldritchBlast(ctx, s, caster, spell, hostileTargets)) { affected.push(...hostileTargets.map((t) => t.id)); }
+  else if (castMultiProjectile(ctx, s, caster, spell, hostileTargets, slotLevel, mc) || castEldritchBlast(ctx, s, caster, spell, hostileTargets, mc)) { affected.push(...hostileTargets.map((t) => t.id)); }
+  else if (spell.name.toLowerCase() === "false life") {
+    // False Life (PHB p.240 per data): 1d4 + 4 temporary hit points, 5 more per slot level above 1st. Temporary HP do not stack.
+    const r = roll("1d4", ctx.rng);
+    const amount = r.total + 4 + 5 * Math.max(0, slotLevel - 1);
+    const t = hostileTargets[0] ?? caster;
+    log(s, `${t.name} gains ${amount} temporary hit points.`, "heal", [{ kind: "damage", label: "False Life", sides: 4, dice: [...r.rolls], kept: [...r.rolls], modifier: 4 + 5 * Math.max(0, slotLevel - 1), total: amount, outcome: "info" }]);
+    if (amount > t.temp) t.temp = amount;
+    affected.push(t.id);
+  }
   else if (terrain && targeting.area) {
     for (const c of targeting.cells) if (terrain !== "wall" || !s.combatants.some((x) => alive(x) && samePos(x.pos, c))) { if (terrainAt(s.env, c) !== "wall") setTerrain(s.env, c, terrain); }
     log(s, `The ground changes: ${spell.name} covers ${targeting.cells.length} cells.`, "spell");
   } else if (m.attack) {
-    for (const t of hostileTargets) { castAttackRoll(ctx, s, caster, t, spell, parts); affected.push(t.id); }
+    for (const t of hostileTargets) { castAttackRoll(ctx, s, caster, t, spell, parts, mc); affected.push(t.id); }
     if (parts.length === 0) narrativeOnly = true;
   } else if (m.save) {
     const dc = caster.spellDc ?? 8 + caster.proficiency + abilityMod(caster.abilities[caster.spellAbility ?? "int"]);
@@ -342,12 +494,17 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
     const cond = imposedCondition(spell);
     if (parts.length === 0 && !cond) narrativeOnly = true;
     // Damage is rolled once per cast and shared by every target (5e: one roll for an area).
-    const rolled = parts.map((p) => ({ type: p.type, total: roll(p.dice, ctx.rng) }));
+    const rolled = parts.map((p) => ({ type: p.type, total: empowerRoll(ctx, mc, roll(p.dice, ctx.rng), p.dice) }));
     for (const t of hostileTargets) {
-      const r = rollSave(ctx, s, t, m.save as Ability, dc, { magic: true, coverFrom: targeting.area ? targeting.origin : undefined, label: `${t.name} ${(m.save as string).toUpperCase()} save vs ${spell.name}` });
+      let r: { success: boolean };
+      if (mc.careful.has(t.id)) {
+        // Careful Spell (PHB p.102): the chosen creature automatically succeeds on its saving throw.
+        log(s, `${t.name} is shielded by Careful Spell and automatically succeeds on the save.`, "spell");
+        r = { success: true };
+      } else r = rollSave(ctx, s, t, m.save as Ability, dc, { magic: true, coverFrom: targeting.area ? targeting.origin : undefined, label: `${t.name} ${(m.save as string).toUpperCase()} save vs ${spell.name}`, against: [...(cond ? [cond] : []), ...rolled.map((d) => d.type)], ...(mc.heightened === t.id ? { disadvantage: true } : {}) });
       affected.push(t.id);
       for (const d of rolled) {
-        const amount = r.success ? (half ? Math.floor(d.total.total / 2) : 0) : d.total.total;
+        const amount = saveDamage(t, m.save as Ability, r.success, d.total.total, half);
         if (amount > 0) {
           const sides = parseDice(parts[rolled.indexOf(d)]?.dice ?? "1d1").sides;
           log(s, `${spell.name} deals ${amount} ${d.type} to ${t.name}.`, "damage", sides > 0 ? [{ kind: "damage", label: `${spell.name} ${d.type}`, sides, dice: [...d.total.rolls], kept: [...d.total.rolls], modifier: d.total.modifier, total: d.total.total, outcome: "info" }] : undefined);
@@ -372,6 +529,7 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
       healCombatant(s, t, amount);
       affected.push(t.id);
     }
+    if (slotUsed !== null && hostileTargets.length > 0) chaliceHeal(ctx, s, caster);
   } else {
     const buffed = hostileTargets.filter((t) => buffEffect(caster, t, spell));
     if (buffed.length > 0) {
@@ -396,20 +554,26 @@ function scaleHealing(spell: Spell, slotLevel: number, base: string): string {
 }
 
 /** Spells `caster` can cast right now (resources and action economy permitting), for menus. */
-export function castableSpells(ctx: Ctx, caster: Combatant): { name: string; level: number; usable: boolean; reason?: string }[] {
-  const out: { name: string; level: number; usable: boolean; reason?: string }[] = [];
+export function castableSpells(ctx: Ctx, caster: Combatant): { name: string; level: number; usable: boolean; reason?: string; quicken?: boolean }[] {
+  const out: { name: string; level: number; usable: boolean; reason?: string; quicken?: boolean }[] = [];
+  // Quickened Spell (PHB p.102, 2 sorcery points) turns a 1-action spell into a bonus action once the action is gone.
+  const canQuicken = knownMetamagic(caster).includes("Quickened Spell") && sorceryPoints(caster) >= 2 && caster.turn.bonus && !caster.flags.includes("bonus-spell") && !caster.flags.includes("levelled-spell");
   for (const n of caster.spells) {
     const sp = ctx.data.spells.find(n);
     if (!sp) continue;
     let reason: string | undefined;
+    let quicken = false;
     try {
       const kind = castKind(sp);
-      if (kind === "action" && !caster.turn.action) reason = "no action";
+      if (isRaging(caster)) reason = "raging";
+      else if (formSpellBlock(caster, sp)) reason = "beast form";
+      else if (kind === "action" && !caster.turn.action && !(canQuicken && sp.castingTime.trim().toLowerCase() === "1 action")) reason = "no action";
       else if (kind === "bonus" && !caster.turn.bonus) reason = "no bonus action";
       else if (kind === "reaction" && !caster.turn.reaction) reason = "no reaction";
-      else chooseResource(caster, sp, undefined);
+      else resourceFor(caster, sp, undefined);
+      if (reason === undefined && kind === "action" && !caster.turn.action) quicken = true;
     } catch (e) { reason = (e as Error).message; }
-    out.push({ name: sp.name, level: sp.level, usable: reason === undefined, ...(reason ? { reason } : {}) });
+    out.push({ name: sp.name, level: sp.level, usable: reason === undefined, ...(reason ? { reason } : {}), ...(quicken ? { quicken: true } : {}) });
   }
   return out.sort((a, b) => a.level - b.level || a.name.localeCompare(b.name));
 }

@@ -1148,7 +1148,7 @@
    [
     1,
     "Divine Magic",
-    "Learn sorcerer spells and cantrips from the cleric list, plus one affinity spell by moral outlook that does not count against spells known."
+    "Learn sorcerer spells and cantrips from the cleric list as well. Also choose an affinity and learn its spell, which does not count against spells known: good, cure wounds; evil, inflict wounds; law, bless; chaos, bane; neutrality, protection from evil and good."
    ],
    [
     1,
@@ -1171,18 +1171,7 @@
     "As a bonus action below half hit points, regain hit points equal to half your maximum. Recharges on a long rest."
    ]
   ],
-  "spells": [
-   [
-    1,
-    [
-     "cure wounds",
-     "inflict wounds",
-     "bless",
-     "bane",
-     "protection from evil and good"
-    ]
-   ]
-  ]
+  "spells": []
  },
  "Shadow Magic": {
   "class": "Sorcerer",

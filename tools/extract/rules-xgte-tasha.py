@@ -1,1104 +1,626 @@
-"""Extractor unit rules-xgte-tasha: every non-entry rules section in
-Xanathar's Guide (Ch2: simultaneous effects, falling, sleep, rest, adamantine,
-knots, tool uses, spellcasting, encounter building, random encounters incl. all
-11 environment x 4 tier tables, traps revisited incl. simple/complex examples,
-downtime incl. rivals + 13 activities, awarding magic items; Ch1: character
-options, subclasses table, learning beast shapes + 20 tables) and in Tasha's
-Cauldron (customizing your origin, group patrons + 8 patrons, sidekicks +
-expert/spellcaster/warrior, parleying + offerings, supernatural regions x5,
-magical phenomena x8, natural hazards, personalizing spells, magic items,
-session zero, optional class features x12 classes, artificer infusions x16,
-puzzles x13).
+"""Extractor for unit rules-xgte-tasha (category rules).
 
-Reads raw/ via common, merges authored prose from
-summaries/rules-xgte-tasha.json, calls write_unit.
-Re-running reproduces data/rules/rules-xgte-tasha.json.
-
-Table strategy: line-level reconstruction from block bboxes (equal y split of
-multi-line blocks), then per-shape walkers:
- - roll tables (d100/d20/d12/d10/d8/d6/d4, incl. side-by-side sub-tables):
-   a line that is only a number/range starts a new row; other lines append.
- - tool DC tables: bare-number lines (driver side) zipped with activity lines.
- - grid tables (solo CR, awarded-by-tier/rarity, subclass list, sidekick
-   classes, replicable items, beast shapes): inline '/'-separated cells.
-Independent cross-checks: counts of tier-table headers (44), trap headers
-(12), infusion 'Item:' lines (16), tool DC tables (26), beast tables (20),
-offering tables (14), OCF headers (12), patron type sections (8), puzzle
-headers (13); plus d100 coverage validation 1-100 per tier table.
+Sources (read-only): the XGtE and Tasha PDFs under sources/Manuals, read with pymupdf
+(get_text('dict') lines with positions; span texts joined without spaces). Both books
+are OCR'd scans, so:
+  * entry boundaries come from the books' contents pages and the heading lines on each
+    page; every entry's title is checked to occur on its page or the next (main(),
+    OCR-tolerant key of letters and digits; HEADING_OCR lists garbled headings).
+    `expected` = every entry title + NOT_DONE (in-scope contents names with no entry);
+  * roll tables (d4..d100) are read automatically by walk_roll(): a row starts at a line
+    with a range cell, an indented line without one continues it, and the walk ends
+    when the die's whole range (1..N, 00 = 100) is covered exactly once. A table whose
+    ranges do not cover 1..N exactly fails the run;
+  * other tables (DC lists, price grids, multi-column tables) are read by walk_grid()
+    or transcribed by hand from page images into the summaries file; every number in
+    a hand table must also appear in the OCR text of its page (check_numbers);
+  * OCR slips are repaired by the explicit WORDFIX list plus a vocabulary-based join of
+    split words (vocabulary = words of the other units' data and the PHB/DMG/MM text);
+    CELL_FIX / TABLE_TEXT_FIX hold cell corrections checked against page images.
+  * tool DC tables are the 26 'Activity || DC' grids on XGtE p80-86, matched to the tool
+    entries in order; the 42 random-encounter tables are found by their headings.
+Own-words text, tags and hand tables live in summaries/rules-xgte-tasha.json, keyed by
+entry id. Run: python3 tools/extract/rules-xgte-tasha.py
 """
-import os
-import re
-import sys
-import unicodedata
-
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", ".."))
-from tools.extract.common import pages, write_unit, load_summaries  # noqa: E402
+import collections, glob, json, os, re, sys
+import pymupdf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import write_unit, load_summaries, ROOT
 
 UNIT = "rules-xgte-tasha"
-CATEGORY = "rules"
-X = "xanathar-s-guide-to-everything"
-T = "tasha-s-cauldron-of-everything"
-BOOKS = [X, T]
+BOOK = {"x": "xanathar-s-guide-to-everything", "t": "tasha-s-cauldron-of-everything"}
+PDF = {"x": "sources/Manuals/D&D 5E - Xanathar's Guide to Everything.pdf",
+       "t": "sources/Manuals/D&D 5E - Tasha’s Cauldron of Everything.pdf"}
 
-PUA = re.compile(r"[\ue000-\uf8ff]")
-WS = re.compile(r"\s+")
+# ---------------------------------------------------------------- page lines
+_docs, _cache = {}, {}
+def doc(b):
+    if b not in _docs: _docs[b] = pymupdf.open(os.path.join(ROOT, PDF[b]))
+    return _docs[b]
 
-PAGES = {X: pages(X), T: pages(T)}
+def page_lines(b, pno):
+    """Lines of one PDF page in column order; spans on the same baseline are cells."""
+    k = (b, pno)
+    if k in _cache: return _cache[k]
+    pg = doc(b)[pno - 1]; mid = pg.rect.width / 2; L = []
+    for bl in pg.get_text("dict")["blocks"]:
+        for l in bl.get("lines", []):
+            sp = [s for s in l["spans"] if s["text"].strip()]
+            if not sp: continue
+            t = "".join(s["text"] for s in sp).strip(); x0, y0, x1, y1 = l["bbox"]
+            L.append([int((x0 + x1) / 2 >= mid), y0, x0, max(s["size"] for s in sp), t])
+    L.sort(key=lambda r: (r[0], r[1], r[2])); rows = []
+    for c, y, x, sz, t in L:
+        if rows and rows[-1]["c"] == c and abs(rows[-1]["y"] - y) <= 3:
+            rows[-1]["cells"].append((x, t)); rows[-1]["sz"] = max(rows[-1]["sz"], sz)
+        else: rows.append(dict(p=pno, c=c, y=y, sz=sz, cells=[(x, t)]))
+    for r in rows:
+        r["cells"].sort(); r["x"] = r["cells"][0][0]; r["t"] = " || ".join(t for _, t in r["cells"])
+    _cache[k] = rows; return rows
 
+def page_text(b, pno): return " ".join(r["t"] for r in page_lines(b, pno))
+def key(s): return re.sub(r"[^a-z0-9]", "", s.lower().replace("l]", "17").replace("{", "("))
 
-def clean(s):
-    s = PUA.sub("", s or "")
-    s = unicodedata.normalize("NFKC", s)
-    s = s.replace("\xad", "").replace("\u00a0", " ")
-    s = WS.sub(" ", s).strip()
-    return s
+# ---------------------------------------------------------------- OCR repair
+RANGE = re.compile(r"^(\d{1,3})(?:-(\d{1,3}))?(\+)?$")
+def fix_range(s):
+    s = s.strip().replace("l]", "17")
+    if len(s) > 9 or not re.fullmatch(r"[\dOoSslI\]\s\-–—+]+", s) or s in ("I", "l", "-", "s", "S", "o", "O"): return None
+    s = re.sub(r"\s+", "", s.replace("O", "0").replace("o", "0").replace("S", "5").replace("s", "5").replace("]", "1"))
+    s = re.sub(r"[lI]", "1", s).replace("–", "-").replace("—", "-")
+    return s if RANGE.match(s) else None
 
+SINGLE = {"l": "1", "I": "1", "]": "1", "|": "1", "i": "1", "S": "5", "s": "5", "B": "8", "G": "6", "Z": "2", "z": "2", "O": "0", "o": "0"}
+def is_footer(t): return bool(re.match(r"^(CHAPTER \d|C ?H ?APTER|-+$|\W*$|\d{2,3}$)", t)) and not re.fullmatch(r"\d{1,2}", t.strip())
+def junk(t):
+    t = re.sub(r"[>'\u2022~/*]+$", "", t)
+    return "#" in t or len(re.findall(r"[~\\•{}<>]|\.\.\.|\"\"", t)) >= 2
 
-def page_w(book, page):
-    for p in PAGES[book]:
-        if p["page"] == page:
-            return p["width"]
-    return 612.0
+_vocab = _hyset = None
+def vocab():
+    global _vocab, _hyset
+    if _vocab is None:
+        c = collections.Counter(); _hyset = set()
+        for f in glob.glob(os.path.join(ROOT, "data", "*", "*.json")):
+            if UNIT in f: continue
+            s = open(f, encoding="utf-8").read()
+            c.update(w.lower() for w in re.findall(r"[A-Za-z]+", s))
+            _hyset.update(w.lower() for w in re.findall(r"[A-Za-z]+-[A-Za-z]+", s))
+        for bk in ("player-s-handbook", "dungeon-master-s-guide", "monster-manual"):
+            c.update(w.lower() for w in re.findall(r"[A-Za-z]+", open(os.path.join(ROOT, "raw", bk, "text.txt"), encoding="utf-8").read()))
+        _vocab = {w for w, n in c.items() if n >= 2}
+    return _vocab
 
-
-
-def norm_title(t):
-    t = unicodedata.normalize("NFKD", t or "")
-    t = "".join(c for c in t if not unicodedata.combining(c))
-    return re.sub(r"[^A-Z0-9]+", " ", t.upper()).strip()
-
-
-def numfix(t):
-    t = t.replace("‑", "-").replace("–", "-").replace("—", "-").replace("−", "-")
-    t = t.replace("‘", "'").replace("’", "'").replace("“", '"').replace("”", '"')
-    t = re.sub(r"-\s+", "-", t)
-    t = re.sub(r"\bl(?=\s*d\d)", "1", t)
-    t = re.sub(r"\b(\d+)\s*d\s*(\d+)\b", r"\1d\2", t)
-    return t
-
-
-def lines_in(book, p0, p1, smin=0.0, smax=99.0):
-    """All text lines in page range with size filter: (page, y, x, size, text)."""
+def _dice(m):
+    a = m.group(1).replace("l", "1").replace("I", "1"); b = m.group(2).replace("l", "1").replace("I", "1").replace("O", "0")
+    return a + "d" + b
+WORDFIX = [
+    (r"(^|\s)\)d(\d)", r"\g<1>1d\2"), (r"\bof(\d)", r"of \1"), (r"\b(\d?)d1 ([O02])\b", lambda m: m.group(1) + "d1" + m.group(2).replace("O", "0")),
+    (r"half\.ore\b", "half-orc"), (r"\bS(d[l\dO])", r"5\1"), (r"\b(\d)\s?d (\d)\b", r"\1d\2"),
+    (r"\b([lI1\d])\s?(?:d|cl|cf)([lI1O0-9]{1,3})\b", _dice), (r"\bd([lI][lIO0-9]{0,2})\b", lambda m: "d" + m.group(1).replace("l", "1").replace("I", "1").replace("O", "0")), (r"(\dd\d+)(?=[a-z])", r"\1 "),
+    (r"\+(\d)", r"+ \1"), (r"\{", "("), (r"\b[fl]izardfo[fl]k", "lizardfolk"), (r"\bAowers\b", "flowers"),
+    (r"\bSO-(foot|feet)", r"50-\1"), (r"\bl 00\b", "100"), (r"\bofa\b", "of a"), (r"\bfo r\b", "for"), (r"\byo_ung\b", "young"),
+    (r"\broes\b", "rocs"), (r"\broe\b", "roc"), (r"\boffeet\b", "of feet"), (r"\bdl\s?OO\b|\bdl ?00\b", "d100"),
+    (r"\bores\b", "orcs"), (r"\b(\d) ore\b", r"\1 orc"), (r"\bore (Eyes?)\b", r"orc \1"), (r"half-ore\b", "half-orc"),
+    (r"\bOre\b", "Orc"), (r"\bof([A-Z])", r"of \1"), (r"\bowl bears\b", "owlbears"), (r"half\.ogre", "half-ogre"),
+    (r"\bl\s?d(\d)", r"1d\1"), (r"\bl(?= [a-z])", "1"), (r"/'$", ".*"), (r"\(\+ ?O\)", "(+0)"), (r"\(([+-]) (\d)", r"(\1\2"), (r"(\d)- (\d)", r"\1-\2"), (r"\bha lf\b", "half"), (r"\ban ore\b", "an orc"), (r"\bHalf-ore\b", "Half-orc"), (r"\bo ne\b", "one"), (r"\bm e\b", "me"), (r"\bst~mbled\b", "stumbled"), (r"\s*CH\S{0,3}PTER [I1] [I|] [A-Z' ]+\S*$", ""), (r"\bl(?=-\d)", "1"), (r"\bl(?= ?,(?:\s|$))", "1"), (r"\bl (\d)\b", r"1\1"), (r"\bi n\b", "in"), (r"\bi\.t\b", "it"), (r"\b(\d) ?d ?[lI1] ?[0O]\b", r"\1d10"), (r"(\([^()]*?)\}", r"\1)"), (r"(\d)- (foot|feet|mile|pound|gallon|day|hour|minute|round|inch)", r"\1-\2"), (r"\bDC ([1-3]) ?([0-9])\b", r"DC \1\2"), (r"\bDC [lI] ?[S5]\b", "DC 15"), (r"\bDC [lI] ?([0-9])\b", r"DC 1\1"), (r"\b[lI1][O0]d[lI1][O0]\b", "10d10"), (r"(?<=[a-z])_(?=[a-z])", ""), (r"\s*C ?H ?A ?P ?T ?E ?R \d+ [I|] [A-Z' ]+$", ""), (r"\+ l\b", "+ 1"), (r"\bl(\d)", r"1\1"), (r"(\d)l\b", r"\g<1>1"),
+    (r"\bdl(\d)", r"d1\1"), (r"\bl0\b", "10"), (r"\bfi re\b", "fire"), (r"\bSleightof", "Sleight of"),
+    (r"\.\s?(?:'~|/'|'\*|\*'|~|1'|\"'|'|>'\u2022|>'|\u2022)$", ".*"), (r"\bo r\b", "or"), (r"\bdo n't\b", "don't"), (r"(\w) '(s)\b", r"\1'\2"), (r"\b([A-Za-z]{2,}) ([b-hj-z])\b", lambda m: m.group(1) + m.group(2) if (m.group(1) + m.group(2)).lower() in vocab() and m.group(1).lower() + m.group(2) not in ("ass",) else m.group(0)), (r"\ba nd\b", "and"), (r"\bcal ling\b", "calling"), (r"\b([a-z]+) - ([a-z]+)\b", lambda m: m.group(1) + m.group(2) if (m.group(1) + m.group(2)).lower() in vocab() else m.group(0)), (r"'\s+s\b", "'s"), (r"\s+([,.;:])", r"\1"), (r"\s{2,}", " "),
+]
+WORDFIX += [
+    (r"(\d|\))\s?x\s?(\(?\d)", "\\1 \u00d7 \\2"), (r"\bLdG\b", "1d6"), (r"\bEa rnings\b", "Earnings"), (r"week\+ (\d)", r"week + \1"),
+    (r"\bSO gp\b", "50 gp"), (r"\bSo gp\b", "50 gp"), (r"^1 S$", "15"), (r"^2S$", "25"), (r"^so$", "50"), (r"^Lst$", "1st"), (r"^l$", "1"),
+    (r"\bsue-?ceed", "succeed"), (r"Price\"'$", "Price*"), (r"(\d|\))\s?x\s?(\(?\d)", "\\1 \u00d7 \\2"), (r"[\u2022~']+$(?<=Workweeks \u2022~)", "*"),
+]
+def clean(s, extra=()):
+    s = s.replace("\xad ", "").replace("\xad", "")
+    vocab(); s = re.sub(r"(\w)· (\w)", r"\1- \2", s)
+    def dh(m):
+        a, b = m.group(1), m.group(2)
+        if (a + "-" + b).lower() in _hyset: return a + "-" + b
+        if (a + b).lower() in vocab() or re.fullmatch(r"(ing|ed|er|ers|es|ly|tion|tions|ment|ness|able|ous|ive|al)", b): return a + b
+        if (len(a) > 2 and len(b) > 2 and a.lower() in vocab() and b.lower() in vocab()): return a + "-" + b
+        if False or (len(a) > 2 and len(b) > 2 and a.lower() in vocab() and b.lower() in vocab()): return a + "-" + b
+        return a + b
+    s = re.sub(r"([A-Za-z]+)- ([A-Za-z]+)", dh, s)
+    for a, b in WORDFIX + list(extra): s = re.sub(a, b, s)
     out = []
-    for p in PAGES[book]:
-        if not (p0 <= p["page"] <= p1):
+    for t in s.split(" "):
+        if out:
+            a, bb = re.sub(r"\W", "", out[-1]), re.sub(r"\W", "", t)
+            if a.isalpha() and bb.isalpha() and (a + bb).lower() in vocab() and (bb.lower() not in vocab() or a.lower() not in vocab()) \
+               and re.match(r"^[\w']*$", out[-1].lstrip("(\"")):
+                out[-1] += t; continue
+        out.append(t)
+    s = " ".join(out).strip()
+    return s[:1].upper() + s[1:] if s[:1].islower() and not re.match(r"^\d*d\d", s) else s
+
+# ---------------------------------------------------------------- table walkers
+def _start(b, page, title, nth=0):
+    """Index of the nth line on `page` whose key equals or starts with key(title)."""
+    for i, r in enumerate(page_lines(b, page)):
+        if key(r["t"]) == key(title) or (len(key(title)) > 8 and key(r["t"]).startswith(key(title))):
+            if nth == 0: return i
+            nth -= 1
+    raise SystemExit(f"table title not found: {title!r} on {b} p{page}")
+
+def _stream(b, page, i0, maxpages=3):
+    first = True
+    for p in range(page, page + maxpages):
+        lines = page_lines(b, p)
+        for r in (lines[i0 + 1:] if first else lines):
+            # printed page numbers ("152", "1 5 1", "|| 1 5 5") sit near the page's own number
+            num = re.sub(r"[\s|]", "", r["t"])
+            if num.isdigit() and abs(int(num) - p) <= 2 and int(num) > (9 if b == "t" else 100): continue
+            pn = lambda c: (lambda n: n.isdigit() and abs(int(n) - p) <= 2 and int(n) > (9 if b == "t" else 100))(re.sub(r"\s", "", c))
+            if any(pn(c) for _, c in r["cells"]):
+                r = dict(r, cells=[(x, c) for x, c in r["cells"] if not pn(c)])
+                r["t"] = " || ".join(c for _, c in r["cells"])
+                if not r["cells"]: continue
+            yield r
+        first = False
+
+def walk_check(b, page, title, maxpages=2, nth=0, hdr_first=False, header=None, skip=()):
+    """Check-total tables ('Check' over 'Total || Result'): rows keyed by ranges such as 1-5, 21+;
+    the walk ends at the first line that is neither a row nor an indented continuation."""
+    i0 = _start(b, page, title, nth); hdr = None; rows = []; last = None
+    skip = {key(k) for k in skip}
+    for r in _stream(b, page, i0, maxpages):
+        cells = [(x, c) for x, c in r["cells"] if not junk(c)]
+        if not cells or key(r["t"]) in skip: continue
+        if hdr is None:
+            if header and key(r["t"]) != key(title): hdr = list(header)
+            elif hdr_first and key(r["t"]) != key(title): hdr = [c for _, c in cells]
+            elif key(cells[0][1]) == "total": hdr = ["Check Total"] + [c for _, c in cells[1:]]
+            if not header: continue
+        if is_footer(r["t"]): continue
+        if len(cells) >= 2 and re.fullmatch(r"[\dlO]+ or (lower|higher|more|less)", cells[0][1]):
+            cells[0] = (cells[0][0], re.sub(r"^[\dlO]+", lambda q: q.group(0).replace("l", "1").replace("O", "0"), cells[0][1]))
+            last = dict(cells=[cells[0][1]] + [c for _, c in cells[1:]], x=r["x"]); rows.append(last); continue
+        if len(cells) >= 2 and fix_range(cells[0][1].replace(" ", "")):
+            last = dict(cells=[fix_range(cells[0][1].replace(" ", ""))] + [c for _, c in cells[1:]], x=r["x"]); rows.append(last); continue
+        if last and len(cells) == 1 and r["x"] > last["x"] + 15: last["cells"][-1] += " " + cells[0][1]; continue
+        if rows: break
+    if not rows: raise SystemExit(f"check table {title!r} p{page}: no rows")
+    return [h if header else clean(h) for h in hdr], [[r["cells"][0]] + [clean(c) for c in r["cells"][1:]] for r in rows]
+
+def walk_roll(b, page, title, die=None, maxpages=3, nth=0):
+    """Rows [range, text...] of the roll table titled `title`; stops when 1..die is covered."""
+    i0 = _start(b, page, title, nth); hdr = None; rows = []; last = None
+    for r in _stream(b, page, i0, maxpages):
+        cells = [(x, c) for x, c in r["cells"] if not junk(c) and (len(c) > 1 or fix_range(c) or c in SINGLE)]
+        if not cells: continue
+        if hdr is not None and len(cells[0][1]) == 1 and not fix_range(cells[0][1]):
+            # a lone OCR'd glyph standing for the next expected roll (l/I/] = 1, S/s = 5, ...)
+            nxt = str(max(_nums(rows, die), default=0) + 1) if rows else str(_lohi(die)[0])
+            if SINGLE.get(cells[0][1]) == nxt and (len(cells) >= 2 or r["sz"] < 13): cells[0] = (cells[0][0], nxt)
+        cells = [(x, c) for x, c in cells if len(c) > 1 or fix_range(c)]
+        if not cells: continue
+        t = " || ".join(c for _, c in cells)
+        if hdr is None and key(t) == key(title): continue
+        if hdr is None:
+            hdr = [c for _, c in cells]; hx = cells[0][0]
+            if die is None:
+                h0 = hdr[0].replace("dlOO", "d100").replace("dl 00", "d100").replace("dl OO", "d100").replace("l", "1")
+                h0 = re.sub(r"(d\d)\s+([\dO]{1,2})\b", r"\1\2", h0)
+                m = re.search(r"(\d?)\s?d\s?([\dO]{1,3})", h0)
+                if not m: raise SystemExit(f"roll table {title!r} p{page}: no die in header {hdr}")
+                n, sides = int(m.group(1) or 1), int(m.group(2).replace("O", "0"))
+                die = sides if n == 1 else (n, n * sides)
             continue
-        for b in p["blocks"]:
-            if not (smin <= b["size"] <= smax):
-                continue
-            for i, ln in enumerate(b["text"].split("\n")):
-                t = clean(ln)
-                if not t:
-                    continue
-                out.append({"page": p["page"], "y": b["bbox"][1] + i * 2,
-                            "x": b["bbox"][0], "size": b["size"], "t": numfix(t)})
+        if key(t) == key(" || ".join(hdr)) or (is_footer(t) and not any(fix_range(c) for _, c in cells)): continue
+        rng = [(x, c) for x, c in cells if fix_range(c)]
+        if not rows and not rng and len(cells) == 1 and cells[0][0] > hx + 15 and r["sz"] < 13:
+            # the "1" of a table's first row is often lost by the OCR: an indented text line
+            # straight after the header is row 1 (coverage still has to come out exact)
+            rng = [(hx, str(_lohi(die)[0]))]; cells = rng + cells; r = dict(r, x=hx)
+        done = _covered(rows, die)
+        if rng and not done and r["sz"] < 13:
+            x, c = rng[0]; rest = [cc for xx, cc in cells if (xx, cc) != (x, c) and not (len(cc) == 1 and fix_range(cc))]
+            last = dict(cells=[fix_range(c)] + (rest or [""]), x=r["x"], c=r["c"], p=r["p"], segs=[])
+            rows.append(last); continue
+        if last and last["c"] == r["c"] and last["p"] == r["p"] and cells[0][0] > last["x"] + 15 and len(cells) == 1 and not is_footer(t):
+            if last["cells"][-1]: last["cells"][-1] += " " + t; last["segs"].append(t)
+            else: last["cells"][-1] = t
+            continue
+        if done: break
+        last = None
+    for i, r in enumerate(rows):   # a range printed on its own line takes the previous row's last continuation
+        if not r["cells"][-1] and i and rows[i - 1]["segs"]:
+            seg = rows[i - 1]["segs"].pop(); rows[i - 1]["cells"][-1] = rows[i - 1]["cells"][-1][: -len(seg) - 1]; r["cells"][-1] = seg
+    if not _covered(rows, die) or _overlap(rows, die):
+        raise SystemExit(f"roll table {title!r} p{page}: ranges do not cover 1..{die} exactly: {[r['cells'][0] for r in rows]}")
+    hdr = [clean(h) for h in hdr]
+    if len(hdr) == 1 and re.match(r"\d*d\d+ ", hdr[0]): hdr = hdr[0].split(" ", 1)
+    return hdr, [[r["cells"][0]] + [clean(c) for c in r["cells"][1:]] for r in rows]
+
+def _lohi(die): return die if isinstance(die, tuple) else (1, die)
+def _nums(rows, die):
+    lo, hi = _lohi(die); out = []
+    for r in rows:
+        a, _, b = r["cells"][0].rstrip("+").partition("-")
+        a = int(a) or hi; b = (int(b) if b else a) or hi
+        if r["cells"][0].endswith("+"): b = hi
+        out += list(range(a, b + 1))
     return out
+def _covered(rows, die): lo, hi = _lohi(die); return sorted(set(_nums(rows, die))) == list(range(lo, hi + 1))
+def _overlap(rows, die): n = _nums(rows, die); return len(n) != len(set(n))
 
-
-def roll_pair(t):
-    t = re.sub(r"^l(?= [a-z])", "1", t)
-    m = re.match(r"^(\d+)(?:\s*-\s*(\d+|00))?\b\s*(.*)$", t)
-    if not m:
-        return None
-    lo = int(m.group(1))
-    hi = m.group(2)
-    hi = 100 if hi == "00" else (int(hi) if hi else lo)
-    return (lo, hi, m.group(3).strip())
-
-
-def is_range(t):
-    return roll_pair(t) is not None
-
-
-def check_coverage(rows, lo, hi, tag):
-    """Assert row ranges exactly tile lo..hi with no gaps/overlaps."""
-    assert rows, f"{tag}: no rows"
-    assert rows[0][0][0] == lo, f"{tag}: starts {rows[0][0][0]} != {lo}"
-    prev = None
-    for (a, b), _ in rows:
-        if prev is not None:
-            assert a == prev + 1, f"{tag}: gap/overlap at {prev}->{a}"
-        prev = b
-    assert prev == hi, f"{tag}: ends {prev} != {hi}"
-
-
-def subj(t):
-    t = re.sub(r"(\w)-\s+(\w)", r"\1\2", t)
-    return re.sub(r"\s+", " ", t).strip()
-
-
-def walk_roll(seg):
-    """Walk sorted lines; range-led rows with continuation lines (single column)."""
-    rows = []
-    cur = None
-    for ln in sorted(seg, key=lambda l: (l["page"], l["y"], l["x"])):
-        rp = roll_pair(ln["t"])
-        if rp:
-            if cur:
-                rows.append(cur)
-            cur = [(rp[0], rp[1]), clean(rp[2])]
-        else:
-            if cur is None:
-                continue
-            cur[1] = join_cell([cur[1], ln["t"]])
-    if cur:
-        rows.append(cur)
-    return rows
-
-
-def walk_roll_sides(book, seg):
-    """walk_roll per (page, left/right) column group to avoid cross-column zip."""
-    groups = {}
-    for ln in seg:
-        side = 0 if ln["x"] < page_w(book, ln["page"]) / 2 else 1
-        groups.setdefault((ln["page"], side), []).append(ln)
-    rows = []
-    for key in sorted(groups):
-        rows.extend(walk_roll(groups[key]))
-    return rows
-
-
-def join_cell(parts):
-    s = " / ".join(p for p in parts if p)
-    s = re.sub(r"(\w)- / (\w)", r"\1\2", s)
-    return re.sub(r"\s*/\s*", " ", s).strip()
-
-
-def dc_zip(seg, tag):
-    """Sample-DC tables: title-anchored region; numeric lines are DCs,
-    other lines are activities (lowercase-start lines continue previous)."""
-    tnorm = norm_title(tag)
-    lines = sorted(seg, key=lambda l: (l["page"], l["y"], l["x"]))
-    start = 0
-    for i, ln in enumerate(lines):
-        if norm_title(ln["t"]) == tnorm:
-            start = i + 1
-            break
-    region = []
-    for ln in lines[start:]:
-        if ln["size"] > 9.35 and len(ln["t"]) > 4:
-            break
-        if norm_title(ln["t"]) in ("ACTIVITY", "DC", tnorm):
+def walk_grid(b, page, title, ncols=None, maxrows=40, numeric_first=False, nth=0, i0=None):
+    """Rows of a plain grid table: header line, then lines with the same number of cells.
+    Indented single-cell lines continue the previous row's last cell; anything else ends it."""
+    i0 = _start(b, page, title, nth) if i0 is None else i0; hdr = None; rows = []; last = None
+    for r in _stream(b, page, i0, 2):
+        cells = [c for _, c in r["cells"] if not junk(c)]
+        if hdr is None: hdr = cells; ncols = ncols or len(cells); continue
+        if " || ".join(cells) == " || ".join(hdr) or is_footer(r["t"]): continue
+        if len(cells) == ncols:
+            last = dict(cells=cells, x=r["x"], c=r["c"], p=r["p"]); rows.append(last)
+            if len(rows) >= maxrows: break
             continue
-        if re.search(r"C\s*HAPTER", ln["t"]):
-            continue
-        region.append(ln)
-    dcs = [l for l in region if re.fullmatch(r"\d+", l["t"])]
-    acts = [l for l in region if not re.fullmatch(r"\d+", l["t"])]
-    if dcs and acts and len({round(l["x"]) for l in dcs} | {round(l["x"]) for l in acts}) \
-            and max(l["x"] for l in dcs) - min(l["x"] for l in acts) > 60:
-        # split-column layout: join wrapped activity lines, zip with DCs
-        joined = []
-        for l in sorted(acts, key=lambda l: (l["page"], l["y"])):
-            if joined and l["t"][:1].islower():
-                joined[-1] += " " + l["t"]
-            else:
-                joined.append(l["t"])
-        dcs = sorted(dcs, key=lambda l: (l["page"], l["y"]))
-        assert len(joined) == len(dcs), f"{tag}: {len(joined)} acts vs {len(dcs)} dcs"
-        return [(a, d["t"]) for a, d in zip(joined, dcs)]
-    # interleaved layout: walk, each activity takes the next number
-    rows, cur = [], None
-    for ln in sorted(region, key=lambda l: (l["page"], l["y"], l["x"])):
-        if re.fullmatch(r"\d+", ln["t"]):
-            assert cur, f"{tag}: DC with no activity"
-            rows.append((cur, ln["t"]))
-            cur = None
-        elif ln["t"][:1].islower() and cur:
-            cur += " " + ln["t"]
-        else:
-            assert cur is None, f"{tag}: activity without DC: {cur!r}"
-            cur = ln["t"]
-    assert cur is None, f"{tag}: trailing activity {cur!r}"
-    return rows
+        if last and len(cells) == 1 and r["x"] > last["x"] + 15 and (r["c"], r["p"]) == (last["c"], last["p"]): last["cells"][-1] += " " + cells[0]; continue
+        break
+    return [clean(h) for h in hdr], [[clean(c) for c in r["cells"]] for r in rows]
 
+# ---------------------------------------------------------------- checks
+def check_numbers(b, pages, table):
+    """Every number token of a hand table must occur in the OCR text of its pages."""
+    txt = " ".join(clean(page_text(b, p)) for p in pages)
+    have = set(re.findall(r"\d+", txt.replace(",", "")))
+    miss = []
+    for row in [table["columns"]] + table["rows"]:
+        for c in row:
+            for n in re.findall(r"\d+", str(c).replace(",", "")):
+                if n not in have: miss.append(n)
+    return miss
 
-
-
-
-
-
-# ---------------------------------------------------------------- registry
-# (id, title, tags, book, p0, p1, tables-spec, source-page)
-REG = []
-
-
-def R(id, title, tags, book, p0, p1, tables=None, src=None):
-    REG.append({"id": id, "title": title, "tags": tags, "book": book,
-                "p0": p0, "p1": p1, "tables": tables or [], "src": src or p0})
-
-
-XG = X
-# -- XGE ch2 core
-R("dungeon-masters-tools", "Dungeon Master's Tools", ["dm-tools"], XG, 78, 78)
-R("simultaneous-effects", "Simultaneous Effects", ["combat", "shared"], XG, 78, 78)
-R("falling", "Falling", ["shared"], XG, 78, 78)
-R("rate-of-falling", "Rate of Falling", ["falling", "optional"], XG, 78, 78)
-R("flying-creatures-and-falling", "Flying Creatures and Falling", ["falling", "optional"], XG, 78, 78)
-R("waking-someone", "Waking Someone", ["sleep", "shared"], XG, 78, 78)
-R("sleeping-in-armor", "Sleeping in Armor", ["sleep", "shared"], XG, 78, 78)
-R("going-without-a-long-rest", "Going Without a Long Rest", ["rest", "exhaustion"], XG, 79, 79)
-R("adamantine-weapons", "Adamantine Weapons", ["item-rule"], XG, 79, 79)
-R("tying-knots", "Tying Knots", ["ability-check", "optional"], XG, 79, 79)
-R("tool-proficiencies", "Tool Proficiencies", ["tools"], XG, 79, 79)
-R("tools-and-skills-together", "Tools and Skills Together", ["tools"], XG, 79, 79)
-R("tool-descriptions", "Tool Descriptions", ["tools"], XG, 79, 80)
-TOOLS = [
-    ("alchemists-supplies", "Alchemist's Supplies", 80, 80),
-    ("brewers-supplies", "Brewer's Supplies", 80, 80),
-    ("calligraphers-supplies", "Calligrapher's Supplies", 80, 81),
-    ("carpenters-tools", "Carpenter's Tools", 81, 81),
-    ("cartographers-tools", "Cartographer's Tools", 81, 81),
-    ("cobblers-tools", "Cobbler's Tools", 81, 81),
-    ("cooks-utensils", "Cook's Utensils", 81, 82),
-    ("disguise-kit", "Disguise Kit", 82, 82),
-    ("forgery-kit", "Forgery Kit", 82, 82),
-    ("gaming-set", "Gaming Set", 82, 82),
-    ("glassblowers-tools", "Glassblower's Tools", 83, 83),
-    ("herbalism-kit", "Herbalism Kit", 83, 83),
-    ("jewelers-tools", "Jeweler's Tools", 83, 83),
-    ("land-and-water-vehicles", "Land and Water Vehicles", 83, 84),
-    ("leatherworkers-tools", "Leatherworker's Tools", 83, 84),
-    ("masons-tools", "Mason's Tools", 84, 84),
-    ("musical-instruments", "Musical Instruments", 84, 84),
-    ("navigators-tools", "Navigator's Tools", 84, 85),
-    ("painters-supplies", "Painter's Supplies", 84, 85),
-    ("poisoners-kit", "Poisoner's Kit", 84, 85),
-    ("potters-tools", "Potter's Tools", 85, 85),
-    ("smiths-tools", "Smith's Tools", 85, 85),
-    ("thieves-tools", "Thieves' Tools", 85, 86),
-    ("tinkers-tools", "Tinker's Tools", 85, 86),
-    ("weavers-tools", "Weaver's Tools", 86, 86),
-    ("woodcarvers-tools", "Woodcarver's Tools", 86, 86),
+# ---------------------------------------------------------------- table specs
+# (entry id, kind, pdf page, title as printed, options). kind: roll | check | grid.
+# options: name (table name), header (column override), nth, die, maxpages, rowfix {row index: [cells]}.
+R, C, G = "roll", "check", "grid"
+ORIGIN_TABLES = [
+    ("x", R, 63, "PARENTS", dict(name="Parents")),
+    ("x", R, 63, "HALF- ELF PARENTS", dict(name="Half-Elf Parents")),
+    ("x", R, 63, "HALF- 0RC PARENTS", dict(name="Half-Orc Parents")),
+    ("x", R, 63, "TIEFLING PARENTS", dict(name="Tiefling Parents")),
+    ("x", R, 63, "BIRTHPLACE", dict(name="Birthplace", nth=1, header=["d100", "Location"])),
+    ("x", C, 64, "NUMBER OF SIBLINGS", dict(name="Number of Siblings", header=["d10", "Siblings"])),
+    ("x", R, 64, "BIRTH ORDER", dict(name="Birth Order")),
+    ("x", R, 64, "FAMILY", dict(name="Family", header=["d100", "Family"])),
+    ("x", R, 64, "ABSENT PARENT", dict(name="Absent Parent")),
+    ("x", R, 64, "FAMILY LIFESTYLE", dict(name="Family Lifestyle", header=["3d6", "Lifestyle (modifier to Childhood Home roll)"])),
+    ("x", C, 65, "CHILDHOOD HOME", dict(name="Childhood Home", header=["d100 + Family Lifestyle modifier", "Home"])),
+    ("x", C, 65, "CHILDHOOD MEMORIES", dict(name="Childhood Memories", header=["3d6 + Cha modifier", "Memory"], skip=["3d6 +", "Cha mod Memory"])),
 ]
-for id, title, p0, p1 in TOOLS:
-    R(id, title, ["tools", "sample-dc"], XG, p0, p1,
-      tables=[{"kind": "dc", "name": title}])
-R("spellcasting-xge", "Spellcasting", ["spellcasting"], XG, 86, 86)
-R("perceiving-a-caster-at-work", "Perceiving a Caster at Work", ["spellcasting"], XG, 86, 86)
-R("identifying-a-spell", "Identifying a Spell", ["spellcasting"], XG, 86, 86)
-R("invalid-spell-targets", "Invalid Spell Targets", ["spellcasting"], XG, 86, 87)
-R("areas-of-effect-on-a-grid", "Areas of Effect on a Grid", ["spellcasting", "grid"], XG, 87, 88)
-R("encounter-building", "Encounter Building", ["encounter-building"], XG, 89, 91,
-  tables=[
-      {"kind": "grid", "name": "Solo Monster Challenge Rating",
-       "columns": ["Character Level", "4 Characters", "5 Characters", "6 Characters"]},
-      {"kind": "grid", "name": "Multiple Monsters (Levels 1-5)",
-       "columns": ["Character Level", "CR 1/8", "CR 1/4", "CR 1/2", "CR 1", "CR 2", "CR 3"]},
-      {"kind": "grid", "name": "Multiple Monsters (Levels 6-10)",
-       "columns": ["Character Level", "CR 1/2", "CR 1", "CR 2", "CR 3", "CR 4", "CR 5"]},
-      {"kind": "grid", "name": "Multiple Monsters (Levels 11-15)",
-       "columns": ["Character Level", "CR 1", "CR 2", "CR 3", "CR 4", "CR 5", "CR 6", "CR 7"]},
-      {"kind": "grid", "name": "Multiple Monsters (Levels 16-20)",
-       "columns": ["Character Level", "CR 2", "CR 3", "CR 4", "CR 5", "CR 6", "CR 7", "CR 8"]},
-  ])
-R("weak-monsters-and-high-level-characters", "Weak Monsters and High-Level Characters",
-  ["encounter-building"], XG, 90, 91)
-R("quick-matchups", "Quick Matchups", ["encounter-building"], XG, 92, 92)
-R("random-encounters-a-world-of-possibilities", "Random Encounters: A World of Possibilities",
-  ["random-encounters"], XG, 93, 93)
-ENVS = [
-    ("arctic-encounters", "Arctic Encounters", 93, 94),
-    ("coastal-encounters", "Coastal Encounters", 94, 96),
-    ("desert-encounters", "Desert Encounters", 96, 98),
-    ("forest-encounters", "Forest Encounters", 98, 101),
-    ("grassland-encounters", "Grassland Encounters", 101, 102),
-    ("hill-encounters", "Hill Encounters", 102, 104),
-    ("mountain-encounters", "Mountain Encounters", 104, 105),
-    ("swamp-encounters", "Swamp Encounters", 105, 106),
-    ("underdark-encounters", "Underdark Encounters", 106, 107),
-    ("underwater-encounters", "Underwater Encounters", 109, 110),
-    ("urban-encounters", "Urban Encounters", 110, 111),
-]
-for id, title, p0, p1 in ENVS:
-    R(id, title, ["random-encounters"], XG, p0, p1,
-      tables=[{"kind": "tiers", "name": title}])
-# -- traps
-R("traps-revisited", "Traps Revisited", ["traps"], XG, 114, 114)
-R("elements-of-a-simple-trap", "Elements of a Simple Trap", ["traps"], XG, 114, 114)
-R("running-a-simple-trap", "Running a Simple Trap", ["traps"], XG, 114, 115)
-R("making-traps-meaningful", "Making Traps Meaningful", ["traps", "sidebar"], XG, 115, 115)
-R("example-simple-traps", "Example Simple Traps", ["traps"], XG, 115, 115)
-SIMPLE_TRAPS = [
-    ("bear-trap", "Bear Trap", 115, 115),
-    ("crossbow-trap", "Crossbow Trap", 115, 115),
-    ("falling-portcullis", "Falling Portcullis", 115, 115),
-    ("fiery-blast", "Fiery Blast", 115, 116),
-    ("net-trap", "Net Trap", 115, 116),
-    ("pit-trap", "Pit Trap", 116, 116),
-    ("poison-needle", "Poison Needle", 116, 116),
-    ("scything-blade", "Scything Blade", 116, 116),
-    ("sleep-of-ages", "Sleep of Ages", 116, 116),
-]
-for id, title, p0, p1 in SIMPLE_TRAPS:
-    R(id, title, ["traps", "simple-trap"], XG, p0, p1)
-R("designing-simple-traps", "Designing Simple Traps", ["traps"], XG, 116, 118,
-  tables=[
-      {"kind": "grid", "name": "Damage Severity by Level",
-       "columns": ["Level", "Setback", "Dangerous", "Deadly"]},
-      {"kind": "grid", "name": "Spell Equivalent by Level",
-       "columns": ["Level", "Cantrip", "1st", "2nd", "3rd", "4th", "5th"]},
-  ])
-R("complex-traps", "Complex Traps", ["traps"], XG, 119, 119,
-  tables=[{"kind": "grid", "name": "Complex Trap Experience Awards",
-           "columns": ["Level", "Setback", "Dangerous", "Deadly"]}])
-R("example-complex-traps", "Example Complex Traps", ["traps"], XG, 119, 119)
-R("path-of-blades", "Path of Blades", ["traps", "complex-trap"], XG, 119, 120)
-R("sphere-of-crushing-doom", "Sphere of Crushing Doom", ["traps", "complex-trap"], XG, 120, 121)
-R("poisoned-tempest", "Poisoned Tempest", ["traps", "complex-trap"], XG, 121, 122,
- tables=[{"kind": "roll", "name": "Tempest Effects", "die": 6}])
-R("designing-complex-traps", "Designing Complex Traps", ["traps"], XG, 122, 124)
-R("complex-traps-and-legendary-monsters", "Complex Traps and Legendary Monsters",
- ["traps", "sidebar"], XG, 123, 124)
-# -- downtime
-R("downtime-revisited", "Downtime Revisited", ["downtime"], XG, 124, 124)
-R("rivals", "Rivals", ["downtime"], XG, 124, 125)
-ACTS = [
- ("buying-a-magic-item", "Buying a Magic Item", 127, 127),
- ("carousing", "Carousing", 127, 128),
- ("crafting-an-item", "Crafting an Item", 129, 131),
- ("crime", "Crime", 131, 131),
- ("gambling", "Gambling", 131, 132),
- ("pit-fighting", "Pit Fighting", 132, 132),
- ("relaxation", "Relaxation", 132, 132),
- ("religious-service", "Religious Service", 132, 133),
- ("research", "Research", 133, 134),
- ("scribing-a-spell-scroll", "Scribing a Spell Scroll", 134, 134),
- ("selling-a-magic-item", "Selling a Magic Item", 134, 135),
- ("training", "Training", 135, 135),
- ("work", "Work", 135, 135),
-]
-for id, title, p0, p1 in ACTS:
-    R(id, title, ["downtime", "downtime-activity"], XG, p0, p1,
-      tables=[{"kind": "roll", "name": title + " Complications"}])
-# -- awarding magic items
-R("awarding-magic-items", "Awarding Magic Items", ["magic-items"], XG, 136, 136,
-  tables=[
-      {"kind": "grid", "name": "Magic Items Awarded by Tier",
-       "columns": ["Character Level", "Minor Items", "Major Items", "All Items"]},
-      {"kind": "grid", "name": "Magic Items Awarded by Rarity", "columns": []},
-  ])
-R("distribution-by-rarity", "Distribution by Rarity", ["magic-items"], XG, 136, 136)
-R("minor-and-major-items", "Minor and Major Items", ["magic-items"], XG, 136, 136)
-R("choosing-items-level-by-level", "Choosing Items Level by Level", ["magic-items"], XG, 136, 137)
-R("choosing-items-piecemeal", "Choosing Items Piecemeal", ["magic-items"], XG, 137, 137)
-R("overstocking-an-adventure", "Overstocking an Adventure", ["magic-items"], XG, 137, 137)
-R("are-magic-items-necessary-in-a-campaign", "Are Magic Items Necessary in a Campaign",
-  ["magic-items", "sidebar"], XG, 137, 137)
-R("common-magic-items-xge", "Common Magic Items", ["magic-items"], XG, 137, 137)
-# -- ch1 shared
-R("character-options", "Character Options", ["character-options"], XG, 8, 8)
-R("subclasses-table", "Subclasses", ["character-options"], XG, 8, 8,
-  tables=[{"kind": "grid", "name": "Subclasses",
-           "columns": ["Class", "Subclass", "Level Available", "Description"]}])
-R("learning-beast-shapes", "Learning Beast Shapes", ["druid", "wild-shape"], XG, 24, 25,
-  tables=[{"kind": "beasts", "name": "Learning Beast Shapes"}])
+BACKGROUNDS = [(65, "ACOLYTE", "Acolyte"), (65, "CHARLATAN", "Charlatan"), (66, "CRIMINAL", "Criminal"), (66, "ENTERTAIN ER", "Entertainer"),
+               (66, "FOLK HERO", "Folk Hero"), (66, "GUILD ARTISAN", "Guild Artisan"), (66, "HERMIT", "Hermit"), (66, "NOBLE", "Noble"),
+               (66, "OUTLANDER", "Outlander"), (67, "S AGE", "Sage"), (67, "SAILOR", "Sailor"), (67, "SO LDIER", "Soldier"), (67, "URCHIN", "Urchin")]
+CLASSES = [(67, "BARBARIAN", "Barbarian"), (67, "BARD", "Bard"), (68, "CLERIC", "Cleric"), (68, "DRUID", "Druid"), (68, "FIGHTER", "Fighter"),
+           (68, "MONK", "Monk"), (69, "PALADIN", "Paladin"), (69, "RANGER", "Ranger"), (69, "ROGUE", "Rogue"), (69, "SORCERER", "Sorcerer"),
+           (69, "WARLOCK", "Warlock"), (70, "WIZARD", "Wizard")]
+LIFE_TABLES = [(70, "LIFE EVENTS BY AGE", "Life Events by Age", dict(header=["d100", "Current Age", "Life Events"])),
+               (70, "LIFE EVENTS", "Life Events", dict(nth=2, header=["d100", "Event"])),
+               (71, "ADVENTURES", "Adventures", dict(header=["d100", "Outcome"])), (71, "ARCANE MATTERS", "Arcane Matters", {}),
+               (71, "BOONS", "Boons", {}), (71, "CRIME", "Crime", {}), (71, "PUNISHMENT", "Punishment", {}),
+               (72, "SUPERNATURAL EVENTS", "Supernatural Events", {}), (72, "TRAGEDIES", "Tragedies", dict(header=["d12", "Tragedy"])),
+               (72, "WAR", "War", {}), (73, "W EIR D STUFF", "Weird Stuff", {})]
+SUPP_TABLES = [(73, "A LI GNME NT", "Alignment", {}), (73, "CAUSE O F DEATH", "Cause of Death", dict(header=["d12", "Cause of Death"])),
+               (73, "CLASS", "Class", {}), (73, "OCCUPATION", "Occupation", dict(header=["d100", "Occupation"])), (74, "RACE", "Race", {}),
+               (74, "RELATIONSHIP", "Relationship", {}), (74, "STATUS", "Status", {})]
 
-# -- Tasha origin
-R("customizing-your-origin", "Customizing Your Origin", ["origin"], T, 8, 8)
-R("ability-score-increases", "Ability Score Increases", ["origin"], T, 8, 8)
-R("languages-tasha", "Languages", ["origin"], T, 8, 8)
-R("proficiencies-tasha", "Proficiencies", ["origin"], T, 8, 8,
-  tables=[{"kind": "grid", "name": "Proficiency Swaps",
-           "columns": ["Proficiency", "Replacement Proficiency"]}])
-R("personality-tasha", "Personality", ["origin"], T, 9, 9)
-R("changing-a-skill", "Changing a Skill", ["origin"], T, 9, 9)
-R("changing-your-subclass", "Changing Your Subclass", ["origin"], T, 9, 9)
-# -- infusions
-R("artificer-infusions", "Artificer Infusions", ["artificer", "infusion"], T, 21, 24,
-  tables=[
-      {"kind": "pairs", "name": "Replicable Items (2nd-Level Artificer)"},
-      {"kind": "pairs", "name": "Replicable Items (6th-Level Artificer)"},
-      {"kind": "pairs", "name": "Replicable Items (10th-Level Artificer)"},
-      {"kind": "pairs", "name": "Replicable Items (14th-Level Artificer)"},
-  ])
-INFUSIONS = [
-    ("arcane-propulsion-armor", "Arcane Propulsion Armor", 21, 21),
-    ("armor-of-magical-strength", "Armor of Magical Strength", 21, 21),
-    ("boots-of-the-winding-path", "Boots of the Winding Path", 22, 22),
-    ("enhanced-arcane-focus", "Enhanced Arcane Focus", 22, 22),
-    ("enhanced-defense", "Enhanced Defense", 22, 22),
-    ("enhanced-weapon", "Enhanced Weapon", 22, 22),
-    ("helm-of-awareness", "Helm of Awareness", 22, 22),
-    ("homunculus-servant", "Homunculus Servant", 22, 23),
-    ("mind-sharpener", "Mind Sharpener", 23, 23),
-    ("radiant-weapon", "Radiant Weapon", 23, 23),
-    ("repeating-shot", "Repeating Shot", 23, 23),
-    ("replicate-magic-item", "Replicate Magic Item", 23, 24),
-    ("repulsion-shield", "Repulsion Shield", 24, 24),
-    ("resistant-armor", "Resistant Armor", 24, 24),
-    ("returning-weapon", "Returning Weapon", 24, 24),
-    ("spell-refueling-ring", "Spell-Refueling Ring", 24, 24),
-]
-for id, title, p0, p1 in INFUSIONS:
-    R(id, title, ["artificer", "infusion"], T, p0, p1)
-# -- optional class features
-OCF = [
-    ("optional-class-features-barbarian", "Barbarian", 25, 27),
-    ("optional-class-features-bard", "Bard", 28, 30),
-    ("optional-class-features-cleric", "Cleric", 31, 35),
-    ("optional-class-features-druid", "Druid", 36, 41),
-    ("optional-class-features-fighter", "Fighter", 42, 48),
-    ("optional-class-features-monk", "Monk", 49, 52),
-    ("optional-class-features-paladin", "Paladin", 53, 56),
-    ("optional-class-features-ranger", "Ranger", 57, 62),
-    ("optional-class-features-rogue", "Rogue", 63, 65),
-    ("optional-class-features-sorcerer", "Sorcerer", 66, 70),
-    ("optional-class-features-warlock", "Warlock", 71, 75),
-    ("optional-class-features-wizard", "Wizard", 76, 79),
-]
-for id, cls, p0, p1 in OCF:
-    R(id, "Optional Class Features (%s)" % cls, ["optional-class-feature", cls.lower()], T, p0, p1)
-# -- patrons
-R("group-patrons", "Group Patrons", ["group-patrons"], T, 84, 84)
-R("how-patrons-work", "How Patrons Work", ["group-patrons"], T, 84, 85)
-PATRONS = [
-    ("academy", "Academy", 85, 87),
-    ("ancient-being", "Ancient Being", 87, 89),
-    ("aristocrat", "Aristocrat", 90, 91),
-    ("criminal-syndicate", "Criminal Syndicate", 92, 94),
-    ("guild-patron", "Guild", 94, 96),
-    ("military-force", "Military Force", 97, 99),
-    ("religious-order", "Religious Order", 99, 101),
-    ("sovereign", "Sovereign", 101, 103),
-]
-for id, title, p0, p1 in PATRONS:
-    R(id, title, ["group-patrons", "patron"], T, p0, p1,
-      tables=[{"kind": "patron", "name": title}])
-R("being-your-own-patron", "Being Your Own Patron", ["group-patrons"], T, 104, 104)
-# -- ch3 rules
-R("personalizing-spells", "Personalizing Spells", ["spells"], T, 117, 118,
-  tables=[{"kind": "roll", "name": "Magic Themes", "die": 10}])
-R("magic-items-tasha", "Magic Items", ["magic-items"], T, 118, 119,
-  tables=[
-      {"kind": "grid", "name": "Magic Items", "columns": ["Rarity", "Item", "Attunement"]},
-      {"kind": "grid", "name": "Magic Tattoo Coverage", "columns": []},
-  ])
-# -- ch4
-R("session-zero", "Session Zero", ["session-zero"], T, 140, 140)
-R("party-formation", "Party Formation", ["session-zero"], T, 140, 141,
-  tables=[{"kind": "roll", "name": "Party Origin", "die": 6}])
-R("running-a-game-for-one-player", "Running a Game for One Player", ["session-zero"], T, 141, 142)
-R("hard-and-soft-limits", "Hard and Soft Limits", ["session-zero"], T, 142, 142)
-R("house-rules", "House Rules", ["session-zero"], T, 142, 142)
-R("sidekicks", "Sidekicks", ["sidekicks"], T, 143, 143)
-R("expert-sidekick", "Expert", ["sidekicks", "sidekick-class"], T, 144, 145,
-  tables=[{"kind": "grid", "name": "The Expert",
-           "columns": ["Level", "Proficiency Bonus", "Features"]}])
-R("spellcaster-sidekick", "Spellcaster", ["sidekicks", "sidekick-class"], T, 145, 147,
-  tables=[
-      {"kind": "grid", "name": "Spellcasting",
-       "columns": ["Role", "Spell List", "Ability"]},
-      {"kind": "grid", "name": "The Spellcaster", "columns": []},
-  ])
-R("warrior-sidekick", "Warrior", ["sidekicks", "sidekick-class"], T, 147, 148,
-  tables=[{"kind": "grid", "name": "The Warrior",
-           "columns": ["Level", "Proficiency Bonus", "Features"]}])
-R("parleying-with-monsters", "Parleying with Monsters", ["parleying"], T, 149, 150,
-  tables=[{"kind": "parley", "name": "Parleying with Monsters"}])
-# -- regions / phenomena / hazards
-R("supernatural-regions", "Supernatural Regions", ["supernatural-region"], T, 151, 151)
-REGIONS = [
-    ("blessed-radiance", "Blessed Radiance", 151, 153),
-    ("far-realm-tasha", "Far Realm", 153, 155),
-    ("haunted-tasha", "Haunted", 155, 157),
-    ("infested", "Infested", 157, 159),
-    ("mirror-zone", "Mirror Zone", 159, 160),
-]
-for id, title, p0, p1 in REGIONS:
-    R(id, title, ["supernatural-region"], T, p0, p1,
-      tables=[{"kind": "roll100", "name": title + " Effects"}])
-R("magical-phenomena", "Magical Phenomena", ["magical-phenomena"], T, 161, 161)
-PHENOM = [
-    ("psychic-resonance", "Psychic Resonance", 161, 161),
-    ("unraveling-magic", "Unraveling Magic", 162, 163),
-    ("eldritch-storms", "Eldritch Storms", 164, 165),
-    ("enchanted-springs", "Enchanted Springs", 166, 166),
-    ("magic-mushrooms", "Magic Mushrooms", 167, 167),
-    ("mimic-colonies", "Mimic Colonies", 168, 168),
-    ("primal-fruit", "Primal Fruit", 169, 170),
-    ("unearthly-roads", "Unearthly Roads", 170, 170),
-]
-for id, title, p0, p1 in PHENOM:
-    R(id, title, ["magical-phenomena"], T, p0, p1,
-      tables=[{"kind": "roll100", "name": title + " Effects"}])
-R("avalanches", "Avalanches", ["natural-hazards"], T, 170, 171)
-R("falling-into-water", "Falling into Water", ["natural-hazards"], T, 171, 171)
-R("falling-onto-a-creature", "Falling onto a Creature", ["natural-hazards"], T, 171, 171)
-R("spell-equivalents-of-natural-hazards", "Spell Equivalents of Natural Hazards",
-  ["natural-hazards"], T, 171, 171,
-  tables=[{"kind": "grid", "name": "Spells as Natural Hazards",
-           "columns": ["Natural Hazard", "Approximate Spell"]}])
-# -- puzzles
-R("puzzles", "Puzzles", ["puzzles"], T, 172, 173)
-PUZZLES = [
-    ("creature-paintings", "Creature Paintings", 173, 174),
-    ("reckless-steps", "Reckless Steps", 174, 175),
-    ("skeleton-keys", "Skeleton Keys", 176, 176),
-    ("all-that-glitters", "All That Glitters", 177, 177),
-    ("eye-of-the-beholder", "Eye of the Beholder", 178, 179),
-    ("four-by-four", "Four by Four", 180, 180),
-    ("illusive-island", "Illusive Island", 181, 181),
-    ("material-components", "Material Components", 182, 182),
-    ("members-only", "Members Only", 183, 183),
-    ("exact-change", "Exact Change", 184, 184),
-    ("four-elements", "Four Elements", 185, 186),
-    ("haunted-hallway", "Haunted Hallway", 187, 187),
-    ("whats-on-the-menu", "What's on the Menu", 188, 189),
-]
-for id, title, p0, p1 in PUZZLES:
-    R(id, title, ["puzzles", "puzzle"], T, p0, p1)
-R("puzzle-handouts", "Puzzle Handouts", ["puzzles"], T, 190, 190)
-
-print(f"registry: {len(REG)} entries")
-
-# ---------------------------------------------------------------- table extraction
-
-def entry_lines(entry, smin=0.0, smax=99.0):
-    return lines_in(entry["book"], entry["p0"], entry["p1"], smin, smax)
-
-
-def extract_dc(entry):
-    spec = entry["tables"][0]
-    ls = entry_lines(entry, 7.0, 9.3)
-    pairs = dc_zip(ls, spec["name"])
-    return [{"name": spec["name"], "columns": ["Activity", "DC"],
-             "rows": [[a, d] for a, d in pairs]}]
-
-
-def fmt_range(a, b):
-    if a == b:
-        return str(a)
-    return f"{a:02d}-{b:02d}" if b < 100 else f"{a:02d}-00"
-
-
-def extract_tiers(entry):
-    first = entry["title"].replace(" Encounters", "").upper().split()[0]
-    ls = entry_lines(entry, 7.0, 9.0)
-    tiers = []
-    for ln in ls:
-        t = numfix(ln["t"]).upper()
-        m = re.search(r"ENCOUNTERS?\s*\(?\s*LEVELS?\s*(\d+)\s*[-–—]\s*(\d+)", t)
-        if m and first in t:
-            tiers.append({"lo": int(m.group(1)), "hi": int(m.group(2)),
-                          "page": ln["page"], "y": ln["y"]})
-    ded = []
-    for t in tiers:
-        if not any(t["page"] == d["page"] and t["lo"] == d["lo"]
-                   and abs(t["y"] - d["y"]) < 25 for d in ded):
-            ded.append(t)
-    tiers = sorted(ded, key=lambda t: (t["page"], t["y"]))
-    assert len(tiers) == 4, f"{entry['title']}: {len(tiers)} tier headers"
-    hdr = re.compile(r"ENCOUNTERS?\s*\(")
-    body = [l for l in ls if not hdr.search(numfix(l["t"]).upper())]
-    out = []
-    for i, tr in enumerate(tiers):
-        seg = [l for l in body if (l["page"], l["y"]) > (tr["page"], tr["y"])]
-        if i + 1 < len(tiers):
-            nx = tiers[i + 1]
-            seg = [l for l in seg if (l["page"], l["y"]) < (nx["page"], nx["y"])]
-        rows = walk_roll_sides(entry["book"], seg)
-        assert rows, f"{entry['title']} {tr['lo']}: no rows"
-        check_coverage(rows, lo=1, hi=100, tag=f"{entry['title']} {tr['lo']}")
-        out.append({"name": f"{entry['title']} (Levels {tr['lo']}-{tr['hi']})",
-                    "columns": ["d100", "Encounter"],
-                    "rows": [[fmt_range(a, b), t] for (a, b), t in rows]})
-    return out
-
-
-
-def grid_cells(entry, skip=0):
-    """Inline '/'-separated grid cells in (page, y) order, sizes 7-9.2."""
-    ls = entry_lines(entry, 7.0, 9.2)
-    toks = []
-    for ln in sorted(ls, key=lambda l: (l["page"], l["y"], l["x"])):
-        parts = [clean(p) for p in ln["t"].split("/")]
-        parts = [p for p in parts if p]
-        if parts:
-            toks.append((ln["page"], ln["y"], ln["x"], parts))
-    return toks
-
-
-def extract_grid(entry, spec):
-    toks = grid_cells(entry)
-    flat = []
-    for _, _, _, parts in toks:
-        flat.extend(parts)
-    ncols = len(spec["columns"]) or None
-    # find header: first index where header sequence matches (if columns given)
-    start = 0
-    if spec["columns"]:
-        for i in range(len(flat)):
-            if [clean(x).upper() for x in flat[i:i + len(spec["columns"])]] == \
-               [c.upper() for c in spec["columns"]]:
-                start = i + len(spec["columns"])
-                break
-    cells = flat[start:]
-    if ncols is None:  # infer: header row = first band with max cells
-        raise AssertionError(f"{entry['id']}: columns must be configured")
-    assert len(cells) % ncols == 0, \
-        f"{entry['id']} {spec['name']}: {len(cells)} cells not mult of {ncols}: {cells[:12]}"
-    rows = [cells[i:i + ncols] for i in range(0, len(cells), ncols)]
-    return [{"name": spec["name"], "columns": spec["columns"], "rows": rows}]
-
-
-def extract_pairs(entry, spec):
-    """Replicable items: item-name tokens terminated by Yes/No attunement."""
-    toks = grid_cells(entry)
-    flat = []
-    for _, _, _, parts in toks:
-        flat.extend(parts)
-    # drop header tokens up to first 'Attunement'
-    if "Attunement" in flat:
-        flat = flat[flat.index("Attunement") + 1:]
-    rows, cur = [], []
-    for tok in flat:
-        if tok in ("Yes", "No"):
-            assert cur, f"{entry['id']}: Yes/No with empty item"
-            rows.append([join_cell(cur), tok])
-            cur = []
-        else:
-            cur.append(tok)
-    assert not cur, f"{entry['id']}: trailing {cur}"
-    return [{"name": spec["name"], "columns": ["Magic Item", "Attunement"], "rows": rows}]
-
-
-def extract_roll(entry, spec):
-    die = spec.get("die")
-    ls = entry_lines(entry, 7.0, 9.2)
-    rows = walk_roll_sides(entry["book"], ls)
-    assert rows, f"{entry['id']}: no rows"
-    if die:
-        check_coverage(rows, lo=1, hi=die, tag=entry["id"])
-    lab = "d%d" % die if die else "d100"
-    return [{"name": spec["name"], "columns": [lab, "Result"],
-             "rows": [[numfix(a if a != b else str(a)), t] for (a, b), t in rows]}]
-
-
-def extract_roll100(entry, spec):
-    ls = entry_lines(entry, 7.0, 9.2)
-    rows = walk_roll_sides(entry["book"], ls)
-    assert rows, f"{entry['id']}: no rows"
-    check_coverage(rows, lo=1, hi=100, tag=entry["id"])
-    return [{"name": spec["name"], "columns": ["d100", "Effect"],
-             "rows": [[(str(a) if a == b else f"{a}-{b:02d}"), t] for (a, b), t in rows]}]
-
-
-CRM = {"l": "1", "I": "1", "s": "5", "S": "5", "O": "0", "o": "0", "Z": "2", "B": "8"}
-
-
-CR_RE = re.compile(r"^(0|1/8|1/4|1/2|1|2|3|4|5|6)$")
-COLW = {"CR", "BEAST", "FLY SWIM"}
-BENV = {"ARCTIC", "COASTAL", "DESERT", "FOREST", "GRASSLAND", "HILL",
-        "MOUNTAIN", "SWAMP", "UNDERDARK", "UNDERWATER"}
-
-
-def _chunk_beast_rows(stream):
-    rows = []
-    cur = None
-    for t in stream:
-        c = CRM.get(t.strip(), t.strip())
-        if CR_RE.match(c):
-            if cur:
-                rows.append(cur)
-            cur = [c, ""]
-        elif cur is None:
-            continue
-        else:
-            cur[1] = join_cell([cur[1], t]) if cur[1] else clean(t)
-    if cur:
-        rows.append(cur)
-    fixed = []
-    for cr, name in rows:
-        mv = ""
-        m = re.search(r"\s(Fly|Swim)$", name)
-        if m:
-            mv, name = m.group(1), name[: -len(m.group(0))]
-        fixed.append([cr, name, mv])
-    return fixed
-
-
-def extract_beasts(entry):
-    # The spread is pairs of side-by-side env tables; the token stream
-    # alternates left-row, right-row. Solo headers = full-width single table.
-    ls = [l for l in entry_lines(entry, 7.0, 9.5)
-          if not re.search(r"C\s*HAPTER", l["t"])]
-    toks = [l["t"] for l in sorted(ls, key=lambda l: (l["page"], l["y"], l["x"]))]
-    toks = [t for t in toks if norm_title(t) not in COLW]
-    merged = []
-    i = 0
-    while i < len(toks):
-        a = toks[i]
-        b = toks[i + 1] if i + 1 < len(toks) else ""
-        if b and ((len(a) == 1 and re.match(r"^[a-z]", b))
-                 or (re.fullmatch(r"[A-Z' ]+", a or "") and re.fullmatch(r"[A-Z]", b or ""))):
-            merged.append(a + b)
-            i += 2
-        else:
-            merged.append(a)
-            i += 1
-    segs = []  # [envL, envR|None, [toks]]
-    cur = None
-    last_was_head = False
-    for t in merged:
-        tu = norm_title(t)
-        if tu in BENV:
-            env = tu.capitalize()
-            if cur is not None and (cur[2] or not last_was_head):
-                segs.append(cur)
-                cur = None
-            if cur is None:
-                cur = [env, None, []]
-            else:
-                cur[1] = env
-            last_was_head = True
-            continue
-        last_was_head = False
-        if cur is None:
-            continue
-        cur[2].append(t)
-    if cur is not None:
-        segs.append(cur)
-    tables = {}
-    order = []
-    for envL, envR, stream in segs:
-        rows = _chunk_beast_rows(stream)
-        if envR is None:
-            assert envL and rows, f"beasts {envL}: no rows"
-            tables.setdefault(envL, []).extend(rows)
-            if envL not in order:
-                order.append(envL)
-        else:
-            assert len(rows) % 2 == 0, f"odd rows for pair {(envL, envR)}: {len(rows)}"
-            for k, r in enumerate(rows):
-                tables.setdefault([envL, envR][k % 2], []).append(r)
-            for e in (envL, envR):
-                if e not in order:
-                    order.append(e)
-    out = [{"name": e, "columns": ["CR", "Beast", "Fly/Swim"], "rows": tables[e]}
-           for e in order]
-    print("beast tables:", [(t["name"], len(t["rows"])) for t in out])
-    return out
-
-
-
-
-def extract_patron(entry):
-    ls = entry_lines(entry, 7.0, 11.4)
-    # segment by 11.2 subsection headers (TYPES/PERKS/CONTACT/MEMBERS/QUESTS/role tables)
-    heads = []
-    for ln in ls:
-        if ln["size"] >= 10.5 and ln["t"] == ln["t"].upper() and len(ln["t"]) > 8:
-            heads.append(ln)
-    tables = []
-    # contact / quests / types / factotum role tables: walk each segment
-    for h in heads:
-        seg = [l for l in entry_lines(entry, 7.0, 9.2)
-               if (l["page"], l["y"]) > (h["page"], h["y"])]
-        # cut at next head
-        nxt = [x for x in heads if (x["page"], x["y"]) > (h["page"], h["y"])]
-        if nxt:
-            n = min(nxt, key=lambda x: (x["page"], x["y"]))
-            seg = [l for l in seg if (l["page"], l["y"]) < (n["page"], n["y"])]
-        rows = walk_roll_sides(entry["book"], seg)
-        if rows:
-            ht = clean(h["t"]).title()
-            tables.append({"name": ht, "columns": ["Result", "Detail"],
-                           "rows": [[(str(a) if a == b else f"{a}-{b}"), t] for (a, b), t in rows]})
-    return tables
-
-
-def extract_parley(entry):
-    # research grid: Type | Suggested Skills; offering tables per monster type
-    toks = grid_cells(entry)
-    flat = []
-    for _, _, _, parts in toks:
-        flat.extend(parts)
-    tables = []
-    i = 0
-    while i < len(flat) and [clean(x).upper() for x in flat[i:i + 2]] != ["TYPE", "SUGGESTED SKILLS"]:
-        i += 1
-    if i + 2 < len(flat):
-        cells = flat[i + 2:]
-        rows = []
-        j = 0
-        while j + 1 < len(cells):
-            typ, sk = cells[j], cells[j + 1]
-            if "Desired Offering" in typ or "Desired Offering" in sk:
-                break
-            if re.fullmatch(r"[A-Z ']+", typ) and len(typ) > 3 and "d4" not in typ.lower():
-                rows.append([clean(typ).title(), clean(sk)])
-                j += 2
-            else:
-                break
-        if rows:
-            tables.append({"name": "Monster Research",
-                           "columns": ["Type", "Suggested Skills"], "rows": rows})
-    ls = entry_lines(entry, 7.0, 10.8)
-    heads = [l for l in ls if re.fullmatch(r"[A-Z ']+", l["t"]) and len(l["t"]) > 3
-             and "Desired Offering" not in l["t"] and l["size"] >= 10.5
-             and "RESEARCH" not in l["t"] and l["t"].upper() != "TYPE"]
-    for k, h in enumerate(heads):
-        seg = [l for l in entry_lines(entry, 7.0, 9.2)
-               if (l["page"], l["y"]) > (h["page"], h["y"])]
-        if k + 1 < len(heads):
-            n = heads[k + 1]
-            seg = [l for l in seg if (l["page"], l["y"]) < (n["page"], n["y"])]
-        rows = walk_roll(seg)
-        if rows:
-            tables.append({"name": clean(h["t"]).title() + " Offerings",
-                           "columns": ["d4", "Desired Offering"],
-                           "rows": [[str(a), t] for (a, b), t in rows]})
-    return tables
-
-
-# ---------------------------------------------------------------- OCF sub-features (own RuleSections, tag optional-class-feature)
-OCF = [
-    ("primal-knowledge-barbarian", "Primal Knowledge", "barbarian", 25, 25),
-    ("magical-inspiration-bard", "Magical Inspiration", "bard", 28, 28),
-    ("bardic-versatility-bard", "Bardic Versatility", "bard", 29, 29),
-    ("harness-divine-power-cleric", "Harness Divine Power", "cleric", 31, 31),
-    ("cantrip-versatility-cleric", "Cantrip Versatility", "cleric", 32, 32),
-    ("blessed-strikes-cleric", "Blessed Strikes", "cleric", 32, 32),
-    ("wild-companion-druid", "Wild Companion", "druid", 36, 36),
-    ("cantrip-versatility-druid", "Cantrip Versatility", "druid", 37, 37),
-    ("fighting-style-options-fighter", "Fighting Style Options", "fighter", 42, 42),
-    ("martial-versatility-fighter", "Martial Versatility", "fighter", 43, 43),
-    ("maneuver-options", "Maneuver Options", "fighter", 43, 47),
-    ("battle-master-builds", "Battle Master Builds", "fighter", 48, 48),
-    ("dedicated-weapon-monk", "Dedicated Weapon", "monk", 49, 49),
-    ("ki-fueled-attack-monk", "Ki-Fueled Attack", "monk", 49, 50),
-    ("quickened-healing-monk", "Quickened Healing", "monk", 50, 50),
-    ("focused-aim-monk", "Focused Aim", "monk", 50, 50),
-    ("fighting-style-options-paladin", "Fighting Style Options", "paladin", 53, 53),
-    ("harness-divine-power-paladin", "Harness Divine Power", "paladin", 54, 54),
-    ("martial-versatility-paladin", "Martial Versatility", "paladin", 54, 54),
-    ("deft-explorer-ranger", "Deft Explorer", "ranger", 57, 57),
-    ("favored-foe-ranger", "Favored Foe", "ranger", 57, 57),
-    ("primal-awareness-ranger", "Primal Awareness", "ranger", 58, 58),
-    ("fighting-style-options-ranger", "Fighting Style Options", "ranger", 58, 58),
-    ("martial-versatility-ranger", "Martial Versatility", "ranger", 58, 58),
-    ("natures-veil-ranger", "Nature's Veil", "ranger", 58, 58),
-    ("beast-master-companions", "Beast Master Companions", "ranger", 61, 62),
-    ("steady-aim-rogue", "Steady Aim", "rogue", 63, 63),
-    ("sorcerous-versatility-sorcerer", "Sorcerous Versatility", "sorcerer", 67, 67),
-    ("magical-guidance-sorcerer", "Magical Guidance", "sorcerer", 67, 67),
-    ("metamagic-options", "Metamagic Options", "sorcerer", 67, 67),
-    ("pact-of-the-talisman-warlock", "Pact of the Talisman", "warlock", 71, 71),
-    ("eldritch-versatility-warlock", "Eldritch Versatility", "warlock", 71, 71),
-    ("eldritch-invocation-options", "Eldritch Invocation Options", "warlock", 71, 72),
-    ("bond-of-the-talisman", "Bond of the Talisman", "warlock", 72, 72),
-    ("eldritch-mind-invocation", "Eldritch Mind", "warlock", 72, 72),
-    ("far-scribe-invocation", "Far Scribe", "warlock", 72, 72),
-    ("gift-of-the-protectors-invocation", "Gift of the Protectors", "warlock", 72, 72),
-    ("investment-of-the-chain-master", "Investment of the Chain Master", "warlock", 72, 72),
-    ("protection-of-the-talisman", "Protection of the Talisman", "warlock", 72, 72),
-    ("rebuke-of-the-talisman", "Rebuke of the Talisman", "warlock", 72, 72),
-    ("undying-servitude-invocation", "Undying Servitude", "warlock", 72, 72),
-    ("cantrip-formulas-wizard", "Cantrip Formulas", "wizard", 77, 77),
-]
-for id, title, cls, p0, p1 in OCF:
-    R(id, title, ["optional-class-feature", cls], T, p0, p1)
-
-# ---------------------------------------------------------------- expected (from book TOCs + chapter heading lists)
-EXPECTED_X = ["Simultaneous Effects", "Falling", "Rate of Falling",
-  "Flying Creatures and Falling", "Sleep", "Sleeping in Armor", "Waking Someone",
-  "Going without a Long Rest", "Adamantine Weapons", "Tying Knots", "Tool Checks",
-  "Alchemist's Supplies", "Brewer's Supplies", "Calligrapher's Supplies",
-  "Carpenter's Tools", "Cartographer's Tools", "Cobbler's Tools", "Cook's Utensils",
-  "Glassblower's Tools", "Jeweler's Tools", "Leatherworker's Tools", "Mason's Tools",
-  "Painter's Supplies", "Potter's Tools", "Smith's Tools", "Tinker's Tools",
-  "Weaver's Tools", "Woodcarver's Tools", "Disguise Kit", "Forgery Kit", "Gaming Set",
-  "Dice", "Dragon Chess", "Playing Cards", "Three-Dragon Ante", "Herbalism Kit",
-  "Navigator's Tools", "Poisoner's Kit", "Thieves' Tools", "Spellcasting",
-  "Perceiving a Caster at Work", "Identifying a Spell", "Invalid Spell Targets",
-  "Areas of Effect on a Grid", "Encounter Building", "Step 1: Assess the Characters",
-  "Step 2: Choose Encounter Size", "Step 3: Determine Numbers and Challenge Ratings",
-  "Step 4: Select Monsters", "Step 5: Add Flavor", "Quick Matchups",
-  "Random Encounters: A World of Possibilities", "Flight, or Fight, or ...?",
-  "Arctic Encounters", "Coastal Encounters", "Desert Encounters", "Forest Encounters",
-  "Grassland Encounters", "Hill Encounters", "Mountain Encounters", "Swamp Encounters",
-  "Underdark Encounters", "Underwater Encounters", "Urban Encounters", "Traps Revisited",
-  "Elements of a Simple Trap", "Purpose", "Level and Lethality",
-  "Damage Severity by Level", "Spell Equivalent by Level", "Triggers", "Effects",
-  "Disarming a Simple Trap", "Placing a Simple Trap", "Designing Simple Traps",
-  "Running a Simple Trap", "Making Traps Meaningful", "Example Simple Traps",
-  "Bear Trap", "Crossbow Trap", "Falling Portcullis", "Fiery Blast", "Net Trap",
-  "Pit Trap", "Poison Needle", "Scything Blade", "Sleep of Ages", "Complex Traps",
-  "Describing a Complex Trap", "Running a Complex Trap", "Experience for Complex Traps",
-  "Designing Complex Traps", "Complex Trap Experience Awards", "Active Elements",
-  "Constant Elements", "Dynamic Elements", "Initiative", "Defeating Complex Traps",
-  "Example Complex Traps", "Path of Blades", "Sphere of Crushing Doom",
-  "Poisoned Tempest", "Tempest", "Complex Traps and Legendary Monsters",
-  "Downtime Revisited", "Rivals", "Creating a Rival", "Example Rivals",
-  "Downtime Activities", "Complications", "Buying a Magic Item", "Carousing",
-  "Crafting an Item", "Crime", "Gambling", "Pit Fighting", "Relaxation",
-  "Religious Service", "Research", "Scribing a Spell Scroll", "Selling a Magic Item",
-  "Training", "Work", "Awarding Magic Items", "Distribution by Rarity",
-  "Choosing Items Piecemeal", "Overstocking an Adventure",
-  "Are Magic Items Necessary in a Campaign?", "Common Magic Items", "Magic Item Tables",
-  "Creating Additional Common Items", "Recharging without a Dawn",
-  "Character Options", "Subclasses", "Learning Beast Shapes"]
-print("expected X:", len(EXPECTED_X))
-
-print("registry:", len(REG))
-
-# ---------------------------------------------------------------- patron subsection splits
-PSplits = [
-    # id, title, tags, p0, p1, tables
-    ("academy-types", "Types of Academies", ["group-patron", "academy"], 85, 85,
-     [{"kind": "roll", "name": "Academy Types", "die": 6}]),
-    ("academy-perks", "Academy Perks", ["group-patron", "academy"], 85, 86, []),
-    ("academy-contact", "Academy Contact", ["group-patron", "academy"], 86, 86,
-     [{"kind": "roll", "name": "Academy Contact", "die": 6}]),
-    ("academy-factotums", "Academy Factotums", ["group-patron", "academy"], 86, 87, []),
-    ("academy-factotum-roles", "Academy Factotum Roles", ["group-patron", "academy"], 87, 87,
-     [{"kind": "roll", "name": "Academy Factotum Roles", "die": 6}]),
-    ("academy-quests", "Academy Quests", ["group-patron", "academy"], 87, 87,
-     [{"kind": "roll", "name": "Academy Quests", "die": 6}]),
-    ("ancient-being-perks", "Ancient Being Perks", ["group-patron", "ancient-being"], 88, 88, []),
-    ("ancient-being-contact", "Ancient Being Contact", ["group-patron", "ancient-being"], 88, 88,
-     [{"kind": "roll", "name": "Ancient Being Contact", "die": 6}]),
-    ("ancient-being-operatives", "Ancient Being Operatives", ["group-patron", "ancient-being"], 89, 89, []),
-    ("ancient-being-operative-roles", "Ancient Being Operative Roles", ["group-patron", "ancient-being"], 89, 89,
-     [{"kind": "roll", "name": "Ancient Being Operative Roles", "die": 6}]),
-    ("ancient-being-quests", "Ancient Being Quests", ["group-patron", "ancient-being"], 89, 89,
-     [{"kind": "roll", "name": "Ancient Being Quests", "die": 6}]),
-    ("aristocrat-types", "Aristocrat Types", ["group-patron", "aristocrat"], 90, 90,
-     [{"kind": "roll", "name": "Aristocrat Types", "die": 6}]),
-    ("aristocrat-perks", "Aristocrat Perks", ["group-patron", "aristocrat"], 90, 91, []),
-    ("aristocrat-contact", "Aristocrat Contact", ["group-patron", "aristocrat"], 91, 91,
-     [{"kind": "roll", "name": "Aristocrat Contact", "die": 6}]),
-    ("aristocrat-retainer-roles", "Aristocrat Retainer Roles", ["group-patron", "aristocrat"], 91, 91,
-     [{"kind": "roll", "name": "Aristocrat Retainer Roles", "die": 6}]),
-    ("aristocrat-quests", "Aristocrat Quests", ["group-patron", "aristocrat"], 91, 91,
-     [{"kind": "roll", "name": "Aristocrat Quests", "die": 6}]),
-    ("criminal-syndicate-types", "Criminal Syndicate Types", ["group-patron", "syndicate"], 92, 92,
-     [{"kind": "roll", "name": "Criminal Syndicate Types", "die": 6}]),
-    ("criminal-syndicate-perks", "Criminal Syndicate Perks", ["group-patron", "syndicate"], 92, 93, []),
-    ("criminal-syndicate-contact", "Criminal Syndicate Contact", ["group-patron", "syndicate"], 93, 93,
-     [{"kind": "roll", "name": "Criminal Syndicate Contact", "die": 6}]),
-    ("criminal-syndicate-member-roles", "Criminal Syndicate Member Roles", ["group-patron", "syndicate"], 93, 93,
-     [{"kind": "roll", "name": "Criminal Syndicate Member Roles", "die": 6}]),
-    ("criminal-syndicate-quests", "Criminal Syndicate Quests", ["group-patron", "syndicate"], 93, 94,
-     [{"kind": "roll", "name": "Criminal Syndicate Quests", "die": 6}]),
-    ("guild-types", "Guild Types", ["group-patron", "guild"], 94, 94,
-     [{"kind": "roll", "name": "Guild Types", "die": 6}]),
-    ("guild-perks", "Guild Perks", ["group-patron", "guild"], 94, 96, []),
-    ("guild-contact", "Guild Contact", ["group-patron", "guild"], 96, 96,
-     [{"kind": "roll", "name": "Guild Contact", "die": 6}]),
-    ("guild-representative-roles", "Guild Representative Roles", ["group-patron", "guild"], 96, 96,
-     [{"kind": "roll", "name": "Guild Representative Roles", "die": 6}]),
-    ("guild-quests", "Guild Quests", ["group-patron", "guild"], 96, 96,
-     [{"kind": "roll", "name": "Guild Quests", "die": 6}]),
-    ("military-force-types", "Military Force Types", ["group-patron", "military"], 97, 97,
-     [{"kind": "roll", "name": "Military Force Types", "die": 6}]),
-    ("military-force-perks", "Military Force Perks", ["group-patron", "military"], 97, 98, []),
-    ("commanding-officer", "Commanding Officer", ["group-patron", "military"], 98, 98,
-     [{"kind": "roll", "name": "Commanding Officer", "die": 6}]),
-    ("military-force-envoy-roles", "Military Force Envoy Roles", ["group-patron", "military"], 98, 98,
-     [{"kind": "roll", "name": "Military Force Envoy Roles", "die": 6}]),
-    ("military-force-quests", "Military Force Quests", ["group-patron", "military"], 98, 98,
-     [{"kind": "roll", "name": "Military Force Quests", "die": 6}]),
-    ("religious-order-types", "Religious Order Types", ["group-patron", "religious"], 99, 99,
-     [{"kind": "roll", "name": "Religious Order Types", "die": 6}]),
-    ("religious-order-perks", "Religious Order Perks", ["group-patron", "religious"], 99, 100, []),
-    ("religious-order-contact", "Religious Order Contact", ["group-patron", "religious"], 100, 100,
-     [{"kind": "roll", "name": "Religious Order Contact", "die": 6}]),
-    ("religious-order-member-roles", "Religious Order Member Roles", ["group-patron", "religious"], 101, 101,
-     [{"kind": "roll", "name": "Religious Order Member Roles", "die": 6}]),
-    ("religious-order-quests", "Religious Order Quests", ["group-patron", "religious"], 101, 101,
-     [{"kind": "roll", "name": "Religious Order Quests", "die": 6}]),
-    ("sovereign-types", "Sovereign Types", ["group-patron", "sovereign"], 102, 102,
-     [{"kind": "roll", "name": "Sovereign Types", "die": 6}]),
-    ("sovereign-perks", "Sovereign Perks", ["group-patron", "sovereign"], 102, 102, []),
-    ("sovereign-contact", "Sovereign Contact", ["group-patron", "sovereign"], 103, 103,
-     [{"kind": "roll", "name": "Sovereign Contact", "die": 6}]),
-    ("sovereign-proxies", "Sovereign Proxies", ["group-patron", "sovereign"], 103, 103, []),
-    ("sovereign-proxy-roles", "Sovereign Proxy Roles", ["group-patron", "sovereign"], 103, 103,
-     [{"kind": "roll", "name": "Sovereign Proxy Roles", "die": 6}]),
-    ("sovereign-quests", "Sovereign Quests", ["group-patron", "sovereign"], 103, 103,
-     [{"kind": "roll", "name": "Sovereign Quests", "die": 6}]),
-]
-for id, title, tags, p0, p1, tables in PSplits:
-    R(id, title, tags, T, p0, p1, tables=tables)
-
-# misc additions
-R("example-patrons", "Example Patrons", ["group-patron"], T, 84, 84)
-R("creating-a-sidekick", "Creating a Sidekick", ["sidekick"], T, 143, 143)
-R("gaining-a-sidekick-class", "Gaining a Sidekick Class", ["sidekick"], T, 143, 143)
-R("starting-level-sidekick", "Starting Level", ["sidekick"], T, 143, 143)
-R("house-rules-tasha", "House Rules", ["session-zero"], T, 142, 142)
-R("game-customization", "Game Customization", ["session-zero"], T, 142, 142)
-R("complications", "Complications", ["downtime"], XG, 126, 126)
-R("behind-the-design-magic-item-distribution", "Behind the Design: Magic Item Distribution",
-  ["magic-items", "sidebar"], XG, 136, 136)
-R("creating-additional-common-items", "Creating Additional Common Items",
-  ["magic-items", "sidebar"], XG, 141, 141)
-R("recharging-without-a-dawn", "Recharging without a Dawn",
-  ["magic-items", "sidebar"], XG, 145, 145)
-
-print("registry total:", len(REG))
-
-
-# ---------------------------------------------------------------- driver
-EXPECTED_T = []  # filled from Tasha TOC headings below
-DISPATCH = {
-    "dc": lambda e, s: extract_dc(e),
-    "grid": None,
-    "tiers": lambda e, s: extract_tiers(e),
-    "roll": lambda e, s: extract_roll(e, s),
-    "roll100": lambda e, s: extract_roll100(e, s),
-    "beasts": lambda e, s: extract_beasts(e),
-    "patron": lambda e, s: extract_patron(e),
-    "parley": lambda e, s: extract_parley(e),
-    "pairs": lambda e, s: extract_pairs(e, s),
+SPECS = {"xgte-origins": ORIGIN_TABLES,
+         "xgte-personal-decisions": [("x", R, p, t, dict(name=n, header=["d6", f"I became a{'n' if n[0] in 'AEIOU' else ''} {n.lower()} because..."])) for p, t, n in BACKGROUNDS + CLASSES],
+         "xgte-life-events": [("x", R, p, t, dict(o, name=n)) for p, t, n, o in LIFE_TABLES],
+         "xgte-supplemental-tables": [("x", R, p, t, dict(o, name=n)) for p, t, n, o in SUPP_TABLES],
+         "xgte-rivals": [("x", R, 125, "EXAMPLE RIVALS", dict(name="Example Rivals")),
+                         ("x", G, 126, "MARINA'S PLANS", dict(name="Marina's Plans")), ("x", G, 126, "CHELDAR'S PLANS", dict(name="Cheldar's Plans"))],
+         "xgte-buying-a-magic-item": [("x", C, 127, "BUYING MAGIC ITEMS", dict(name="Buying Magic Items")),
+                                      ("x", G, 127, "MAGIC ITEM PRICE", dict(name="Magic Item Price")),
+                                      ("x", R, 127, "MAGIC ITEM PURCHASE COMPLICATIONS", dict(name="Magic Item Purchase Complications"))],
+         "xgte-carousing": [("x", C, 128, "CAROU SI N G", dict(name="Carousing")),
+                            ("x", R, 129, "LOWER-CLASS CAROUSING COMPLICATIONS", dict(name="Lower-Class Carousing Complications")),
+                            ("x", R, 129, "MIDDLE-CLASS CAROUSING COMPLICATIONS", dict(name="Middle-Class Carousing Complications")),
+                            ("x", R, 129, "UPPER-CLASS CAROUSING COMPLICATIONS", dict(name="Upper-Class Carousing Complications"))],
+         "xgte-crafting-an-item": [("x", G, 129, "Proficiency || Items", dict(name="Crafting Examples")),
+                                   ("x", G, 130, "MAGIC ITEM INGREDIENTS", dict(name="Magic Item Ingredients")),
+                                   ("x", R, 130, "CRAFTING COMPLICATIONS", dict(name="Crafting Complications")),
+                                   ("x", G, 131, "POT IO N O F HEALI N G CREATION", dict(name="Potion of Healing Creation"))],
+         "xgte-crime": [("x", G, 131, "L OOT V AL UE", dict(name="Loot Value")), ("x", R, 131, "CR IM E COMPLICATIONS", dict(name="Crime Complications"))],
+         "xgte-gambling": [("x", G, 131, "GAMBLING RESULTS", dict(name="Gambling Results")), ("x", R, 132, "GA M BLING CO MPLICAT ION S", dict(name="Gambling Complications"))],
+         "xgte-pit-fighting": [("x", G, 132, "PIT FIGHTING RESULT S", dict(name="Pit Fighting Results")), ("x", R, 132, "P IT FIGHTI N G COM PLIC AT I O N S", dict(name="Pit Fighting Complications"))],
+         "xgte-religious-service": [("x", C, 133, "R ELIGIOUS S ERV IC E", dict(name="Religious Service")), ("x", R, 133, "R ELIG IOUS S ERV ICE CO M PLICAT IONS", dict(name="Religious Service Complications"))],
+         "xgte-research": [("x", C, 133, "RESEARCH OUTCOMES", dict(name="Research Outcomes")), ("x", R, 134, "RESEARCH COMPLICATIONS", dict(name="Research Complications"))],
+         "xgte-scribing-a-spell-scroll": [("x", G, 134, "SPELL SCROLL COSTS", dict(name="Spell Scroll Costs")), ("x", R, 134, "SCRIBE A SCROLL COMPLICATIONS", dict(name="Scribe a Scroll Complications"))],
+         "xgte-selling-a-magic-item": [("x", G, 134, "MAGIC ITEM BASE PRICES", dict(name="Magic Item Base Prices")), ("x", C, 134, "MAGIC ITEM OFFER", dict(name="Magic Item Offer")),
+                                       ("x", R, 135, "MAGIC ITEM SALE COMPLICAT IONS", dict(name="Magic Item Sale Complications"))],
+         "xgte-training": [("x", R, 135, "TRAI N ING CO M PLICATIONS", dict(name="Training Complications"))],
+         "xgte-work": [("x", C, 135, "WAGES", dict(name="Wages")), ("x", R, 135, "WOR K COMPLICATIONS", dict(name="Work Complications"))],
+         "xgte-awarding-magic-items": [("x", G, 136, "Level || Minor Items || Major Items || All Items", dict(name="Magic Items Awarded by Tier", header=["Character Level", "Minor Items", "Major Items", "All Items"]))],
+         # Tasha
+         "tce-customizing-your-origin": [("t", G, 8, "PROFICIENCY SWAPS", dict(name="Proficiency Swaps"))],
+         "tce-session-zero": [("t", R, 140, "PARTY ORIGIN", dict(name="Party Origin"))],
+         "tce-sidekick-spellcaster": [("t", G, 145, "SPELLCASTI N G", dict(name="Spellcaster Roles", nth=1))],
+         "tce-parleying-with-monsters": [("t", G, 149, "MONSTER RESEARCH", dict(name="Monster Research", nth=1))] +
+             [("t", R, p, t, dict(name=f"Monsters' Desires: {n}")) for p, t, n in [
+                 (149, "ABERRATIONS", "Aberrations"), (149, "BEASTS", "Beasts"), (149, "CELESTIALS", "Celestials"), (149, "CONSTRUCTS", "Constructs"),
+                 (149, "DRAGONS", "Dragons"), (149, "ELEM E NTALS", "Elementals"), (149, "FEY", "Fey"), (149, "FI E N DS", "Fiends"), (150, "GIANTS", "Giants"),
+                 (150, "HUMANOIDS", "Humanoids"), (150, "MONSTROSITIES", "Monstrosities"), (150, "OOZES", "Oozes"), (150, "PLANTS", "Plants"), (150, "U N DEAD", "Undead")]],
+         "tce-blessed-radiance": [("t", R, 151, "BLESSED RADIANCE EFFECTS", dict(name="Blessed Radiance Effects", maxpages=4))],
+         "tce-far-realm": [("t", R, 153, "FAR REALM EFFECTS", dict(name="Far Realm Effects", maxpages=4))],
+         "tce-haunted": [("t", R, 155, "HAU NTED EFFECTS", dict(name="Haunted Effects", maxpages=4))],
+         "tce-infested": [("t", R, 157, "I N FESTED EFFECTS", dict(name="Infested Effects", maxpages=4, header=["d100", "Effect"]))],
+         "tce-mirror-zone": [("t", R, 159, "M I RROR ZON E EFFECTS", dict(name="Mirror Zone Effects", maxpages=4))],
+         "tce-psychic-resonance": [("t", R, 161, "PSYCHIC RESONANCE EFFECTS", dict(name="Psychic Resonance Effects", maxpages=4))],
+         "tce-unraveling-magic": [("t", R, 162, "UN RAVELI NG MAGIC EFFECTS", dict(name="Unraveling Magic Effects", maxpages=4))],
+         "tce-enchanted-springs": [("t", R, 166, "ENCHANTED SPR I N G EFFECTS", dict(name="Enchanted Spring Effects"))],
+         "tce-magic-mushrooms": [("t", R, 167, "MAGIC MUSH ROOM EFFECTS", dict(name="Magic Mushroom Effects", header=["d10", "Effect"]))],
+         "tce-primal-fruit": [("t", R, 170, "PRI MAL FRUIT EFFECTS", dict(name="Primal Fruit Effects"))],
+         "tce-unearthly-roads": [("t", R, 170, "U N EARTHLY ROAD KEYS", dict(name="Unearthly Road Keys"))],
+         "tce-spell-equivalents-of-natural-hazards": [("t", G, 171, "SPELLS AS NATURAL HAZARDS", dict(name="Spells as Natural Hazards"))],
+         "tce-personalizing-spells": [("t", R, 118, "MAGIC TH E M ES", dict(name="Magic Themes"))],
+         "tce-patron-academy": [("t", R, 85, "ACADEMY TYPE", dict(name="Academy Types", header=["d6", "Academy Type"])), ("t", R, 86, "ACADEMY CONTACT", dict(name="Academy Contact", nth=1)), ("t", R, 87, "ACADEMY QUESTS", dict(name="Academy Quests", nth=1))],
+         "tce-patron-ancient-being": [("t", R, 87, "ANCIENT BEING", dict(name="Ancient Being Types", nth=1)), ("t", R, 88, "ANCIENT BEING CONTACT", dict(name="Ancient Being Contact", nth=1)), ("t", R, 89, "ANCIENT BEING QU ESTS", dict(name="Ancient Being Quests", nth=1))],
+         "tce-patron-aristocrat": [("t", R, 90, "ARISTOCRAT TYPES", dict(name="Aristocrat Types")), ("t", R, 91, "ARISTOCRAT CONTACT", dict(name="Aristocrat Contact", nth=1)), ("t", R, 91, "ARISTOCRAT QU ESTS", dict(name="Aristocrat Quests", nth=1))],
+         "tce-patron-criminal-syndicate": [("t", R, 92, "SYN D ICATE TYPES", dict(name="Syndicate Types")), ("t", R, 93, "SYN D ICATE CONTACT", dict(name="Syndicate Contact")), ("t", R, 94, "CRI M I NAL SYN DICATE QU ESTS", dict(name="Criminal Syndicate Quests", nth=1))],
+         "tce-patron-guild": [("t", R, 94, "G U I LD TYPES", dict(name="Guild Types")), ("t", R, 96, "G U I LD CONTACT", dict(name="Guild Contact")), ("t", R, 96, "GUILD QU ESTS", dict(name="Guild Quests", nth=1))],
+         "tce-patron-military-force": [("t", R, 97, "MI LITARY FORCE TYPES", dict(name="Military Force Types", header=["d6", "Military Organization"])), ("t", R, 98, "COM MANDING OFFICER", dict(name="Commanding Officer"))],
+         "tce-patron-religious-order": [("t", R, 99, "RELIGIOUS ORDER TYPES", dict(name="Religious Order Types")), ("t", R, 100, "RELIGIOUS ORDER CONTACT", dict(name="Religious Order Contact", nth=1)), ("t", R, 101, "RELIGIOUS ORDER QUESTS", dict(name="Religious Order Quests", nth=1))],
+         "tce-patron-sovereign": [("t", R, 102, "SOVEREIGN TYPES", dict(name="Sovereign Types")), ("t", R, 103, "SOVEREIGN CONTACT", dict(name="Sovereign Contact", nth=1)), ("t", R, 103, "SOVEREIGN QU ESTS", dict(name="Sovereign Quests", nth=1))],
+}
+# Cells read wrong by the OCR and checked against the page image (entry id, table name, row, col) -> value.
+CELL_FIX = {
+    ("xgte-life-events", "Life Events by Age", 0, 2): "1",     # "1" in the Life Events column of row 01-20 is lost; image p70
 }
 
+ENV_ORDER = ["Arctic", "Coastal", "Desert", "Forest", "Grassland", "Hill", "Mountain", "Swamp", "Underdark", "Underwater", "Urban"]
 
-def build_tables(e):
-    out = []
-    for spec in e["tables"]:
-        kind = spec["kind"]
-        if kind == "grid":
-            out += extract_grid(e, spec)
-        elif kind == "dc":
-            out += extract_dc(e)
-        elif kind == "tiers":
-            out += extract_tiers(e)
-        elif kind == "roll":
-            out += extract_roll(e, spec)
-        elif kind == "roll100":
-            out += extract_roll100(e, spec)
-        elif kind == "beasts":
-            out += extract_beasts(e)
-        elif kind == "patron":
-            out += extract_patron(e)
-        elif kind == "parley":
-            out += extract_parley(e)
-        elif kind == "pairs":
-            out += extract_pairs(e, spec)
-        else:
-            raise AssertionError(f"unknown table kind {kind}")
+def encounter_tables():
+    """All 'X ENCOUNTERS (LEVELS a-b)' d100 tables on XGtE p93-113, grouped by environment."""
+    out = collections.defaultdict(list)
+    for p in range(93, 114):
+        for r in page_lines("x", p):
+            t = r["t"]
+            if not re.search(r"ENCOUNTERS\s*[({]\s*LEVELS", t.replace(" ", " ")): continue
+            k = key(t)
+            env = next((e for e in ENV_ORDER if k.startswith(key(e)) or k.startswith(key(e).replace("d", "o"))), None)
+            if env is None and k.startswith("unoerdark"): env = "Underdark"
+            if env is None: raise SystemExit(f"encounter table with unknown environment: {t!r} p{p}")
+            lv = re.search(r"LEVELS?\s*([\dlI\]]+)\s*[-–]\s*([\dlI\]]+)", t.replace("l]", "17"))
+            a, b = (x.replace("l", "1").replace("I", "1").replace("]", "1") for x in lv.groups())
+            hdr, rows = walk_roll("x", p, t, maxpages=3)
+            out[env].append(dict(name=f"{env} Encounters (Levels {a}-{b})", columns=["d100", "Encounter"], rows=rows, page=p))
     return out
 
+def tool_dc_tables():
+    """The 26 'Activity || DC' tables of the tool descriptions, in page order."""
+    out = []
+    for p in range(80, 87):
+        L = page_lines("x", p)
+        for i, r in enumerate(L):
+            if len(r["cells"]) == 2 and key(r["cells"][0][1]) == "activity" and key(r["cells"][1][1]) == "dc":
+                hdr, rows = walk_grid("x", p, None, i0=i - 1)
+                rows = [[c[0][:1].upper() + c[0][1:], c[1]] for c in rows]
+                out.append(dict(columns=["Activity", "DC"], rows=rows, page=p))
+    return out
+
+def build(spec):
+    b, kind, page, title, o = spec
+    o = dict(o); name = o.pop("name"); header = o.pop("header", None)
+    if kind == R:
+        hdr, rows = walk_roll(b, page, title, **{k: v for k, v in o.items() if k in ("die", "maxpages", "nth")})
+    elif kind == C:
+        hdr, rows = walk_check(b, page, title, header=header, **{k: v for k, v in o.items() if k in ("maxpages", "nth", "skip")})
+    else:
+        if "||" in title:  # a header line given directly: start on the line before it
+            i = next(i for i, r in enumerate(page_lines(b, page)) if key(r["t"]) == key(title))
+            hdr, rows = walk_grid(b, page, None, i0=i - 1)
+        else:
+            hdr, rows = walk_grid(b, page, title, nth=o.get("nth", 0))
+    cols = header or hdr
+    if len(cols) == 1 and re.match(r"\d*[dD]\s?\d+ ", cols[0]): cols = cols[0].split(" ", 1)
+    width = max(len(r) for r in rows)
+    if len(cols) != width: raise SystemExit(f"{name}: {len(cols)} columns {cols} but rows have {width}")
+    return dict(name=name, columns=cols, rows=rows)
+
+# ---------------------------------------------------------------- magic item tables (XGtE p141-146)
+MIT_TYPES = r"(Armor|Wondrous item|Weapon|Potion|Scroll|Staff|Wand|Rod|Ring)"
+MIT_NAMEFIX = [(r"\s+,", ","), (r"\+\s?[lI]\b", "+1"), (r"\+ (\d)", r"+\1"), (r"Peria pt", "Periapt"), (r"\bloun\b", "Ioun"),
+               (r"\bof(?=[a-z])", "of "), (r"Pot ion", "Potion"), (r"Wou nd", "Wound"), (r"wou nd", "wound"), (r"Mant le", "Mantle"),
+               (r"flyi ng", "flying"), (r"ai r\b", "air"), (r"Demon arm or", "Demon armor"), (r"\bOath bow\b", "Oathbow"),
+               (r"ofValhalla", "of Valhalla"), (r"Cast-of f\b", "Cast-off")]
+# Major Items, Very Rare (end) and Major Items, Legendary on XGtE PDF p146: the OCR text layer is unreadable there,
+# so these rows are transcribed from the page image (raw/_img/xgte-146.png).
+MIT_P146_VERY_RARE = [("Shield, +3", "Armor", "No"), ("Spellguard shield", "Armor", "Yes"), ("Staff of fire", "Staff", "Yes (druid, sorcerer, warlock, or wizard)"),
+    ("Staff of frost", "Staff", "Yes (druid, sorcerer, warlock, or wizard)"), ("Staff of power", "Staff", "Yes (sorcerer, warlock, or wizard)"),
+    ("Staff of striking", "Staff", "Yes"), ("Staff of thunder and lightning", "Staff", "Yes"), ("Sword of sharpness", "Weapon", "Yes"),
+    ("Tome of clear thought", "Wondrous item", "No"), ("Tome of leadership and influence", "Wondrous item", "No"),
+    ("Tome of understanding", "Wondrous item", "No"), ("Wand of polymorph", "Wand", "Yes (spellcaster)"),
+    ("Wand of the war mage, +3", "Wand", "Yes (spellcaster)"), ("Weapon, +3", "Weapon", "No")]
+MIT_P146_LEGENDARY = [("Apparatus of Kwalish", "Wondrous item", "No"), ("Armor of invulnerability", "Armor", "Yes"), ("Armor, +3", "Armor", "No"),
+    ("Belt of cloud giant strength", "Wondrous item", "Yes"), ("Belt of storm giant strength", "Wondrous item", "Yes"),
+    ("Cloak of invisibility", "Wondrous item", "Yes"), ("Crystal ball (legendary)", "Wondrous item", "Yes"), ("Cubic gate", "Wondrous item", "No"),
+    ("Deck of many things", "Wondrous item", "No"), ("Defender", "Weapon", "Yes"), ("Efreeti chain", "Armor", "Yes"),
+    ("Hammer of thunderbolts", "Weapon", "Yes (Giant's Bane)"), ("Holy avenger", "Weapon", "Yes (paladin)"), ("Horn of Valhalla (iron)", "Wondrous item", "No"),
+    ("Instrument of the bards (Ollamh harp)", "Wondrous item", "Yes (bard)"), ("Ioun stone (greater absorption)", "Wondrous item", "Yes"),
+    ("Ioun stone (mastery)", "Wondrous item", "Yes"), ("Ioun stone (regeneration)", "Wondrous item", "Yes"), ("Iron flask", "Wondrous item", "No"),
+    ("Luck blade", "Weapon", "Yes"), ("Plate armor of etherealness", "Armor", "Yes"), ("Ring of air elemental command", "Ring", "Yes"),
+    ("Ring of djinni summoning", "Ring", "Yes"), ("Ring of earth elemental command", "Ring", "Yes"), ("Ring of fire elemental command", "Ring", "Yes"),
+    ("Ring of invisibility", "Ring", "Yes"), ("Ring of spell turning", "Ring", "Yes"), ("Ring of three wishes", "Ring", "No"),
+    ("Ring of water elemental command", "Ring", "Yes"), ("Robe of the archmagi", "Wondrous item", "Yes (sorcerer, warlock, or wizard)"),
+    ("Rod of lordly might", "Rod", "Yes"), ("Rod of resurrection", "Rod", "Yes (cleric, druid, or paladin)"), ("Scarab of protection", "Wondrous item", "Yes"),
+    ("Sphere of annihilation", "Wondrous item", "No"), ("Staff of the magi", "Staff", "Yes (sorcerer, warlock, or wizard)"),
+    ("Sword of answering", "Weapon", "Yes (creature of same alignment as sword)"), ("Talisman of pure good", "Wondrous item", "Yes (creature of good alignment)"),
+    ("Talisman of the sphere", "Wondrous item", "Yes"), ("Talisman of ultimate evil", "Wondrous item", "Yes (creature of evil alignment)"),
+    ("Tome of the stilled tongue", "Wondrous item", "Yes (wizard)"), ("Vorpal sword", "Weapon", "Yes"), ("Well of many worlds", "Wondrous item", "No")]
+MIT_GROUPS = [("Minor Items, Common", 141), ("Minor Items, Uncommon", 142), ("Minor Items, Rare", 142), ("Minor Items, Very Rare", 142),
+              ("Minor Items, Legendary", 143), ("Major Items, Uncommon", 143), ("Major Items, Rare", 143), ("Major Items, Very Rare", 145),
+              ("Major Items, Legendary", 146)]
+
+# ---------------------------------------------------------------- character names (XGtE App B, p176-193)
+NAME_TABLES = ["Dragonborn, Female", "Dragonborn, Male", "Dragonborn, Clan", "Dwarf, Female", "Dwarf, Male", "Dwarf, Clan",
+    "Elf, Child", "Elf, Female Adult", "Elf, Male Adult", "Elf, Family", "Gnome, Female", "Gnome, Male", "Gnome, Clan",
+    "Halfling, Female", "Halfling, Male", "Halfling, Family", "Half-Orc, Female", "Half-Orc, Male",
+    "Tiefling, Female", "Tiefling, Male", "Tiefling, Virtue",
+    "Arabic, Female", "Arabic, Male", "Celtic, Female", "Celtic, Male", "Chinese, Female", "Chinese, Male",
+    "Egyptian, Female", "Egyptian, Male", "English, Female", "English, Male", "French, Female", "French, Male",
+    "German, Female", "German, Male", "Greek, Female", "Greek, Male", "Indian, Female", "Indian, Male",
+    "Japanese, Female", "Japanese, Male", "Mesoamerican, Female", "Mesoamerican, Male",
+    "Niger-Congo, Female", "Niger-Congo, Male", "Norse, Female", "Norse, Male", "Polynesian, Female", "Polynesian, Male",
+    "Roman, Female", "Roman, Male", "Slavic, Female", "Slavic, Male", "Spanish, Female", "Spanish, Male"]
+# Names the text layer misreads, each checked on a zoomed page image (table, roll -> printed name).
+NAME_FIX = {("Dragonborn, Male", "07-08"): "Balasar", ("Elf, Female Adult", "97-98"): "Valna",
+    ("Elf, Male Adult", "23-24"): "Carric", ("Elf, Family", "63-64"): "Naïlo", ("Gnome, Male", "13-14"): "Brocc",
+    ("Gnome, Male", "33-34"): "Fablen", ("Gnome, Male", "51-52"): "Jabble", ("Halfling, Female", "77-78"): "Saral",
+    ("Halfling, Male", "59-60"): "Merric", ("Halfling, Family", "79-80"): "Tenpenny", ("Half-Orc, Male", "13-14"): "Dren",
+    ("Tiefling, Male", "19-20"): "Caim", ("Arabic, Female", "25-26"): "Gamila", ("French, Female", "11-12"): "Amée",
+    ("German, Male", "49-50"): "Karll", ("Greek, Female", "73-74"): "Klytië", ("Japanese, Female", "13-14"): "Bunko",
+    ("Mesoamerican, Female", "85-86"): "Tlaco", ("Mesoamerican, Female", "91-92"): "Tlalli",
+    ("Mesoamerican, Male", "17-18"): "Cuauhtémoc", ("Mesoamerican, Male", "49-50"): "Mazatl",
+    ("Mesoamerican, Male", "99-00"): "Yaotl", ("Norse, Male", "45-46"): "Frode", ("Polynesian, Male", "43-44"): "Hû'eu",
+    ("Spanish, Male", "35-36"): "Ettor", ("Spanish, Male", "79-80"): "Porico"}
+
+def _name_clean(s):
+    """Repair the text layer's habits in name cells: split words, l/) for I/J, I for l inside a word, 1 for l."""
+    s = re.sub(r"\s*[)/]$", "", s.strip()).replace(" ", "").replace(".", "").replace("1", "l")
+    if s[:1] == "l": s = "I" + s[1:]
+    if s[:1] in ")j": s = "J" + s[1:]
+    s = re.sub(r"Iii$", "lli", s)
+    return re.sub(r"(?<=[a-z])I", "l", s)
+
+def character_name_tables():
+    """XGtE App B: 55 d100 name tables in four narrow columns per page (p176-193). Rows are read from the word layer
+    (range token at the column's left edge, name to its right); a table starts at '01-02' and must cover 01..00 in
+    50 two-number rows. Tables come in reading order and are named by NAME_TABLES (headings checked by hand)."""
+    rng = re.compile(r"^([0-9lIO](?:\s?[0-9lIO])?)\s?-\s?([0-9lIO]{1,2})\s*(.*)$")
+    num = lambda s: int(s.replace(" ", "").replace("l", "1").replace("I", "1").replace("O", "0"))
+    items = []
+    for pno in range(176, 194):
+        ws = [w for w in doc("x")[pno - 1].get_text("words") if 60 < w[1] < 745]
+        xs = sorted(w[0] for w in ws if re.match(r"^[0-9l]{1,2}-", w[4]) or w[4] in ("dlOO", "dl"))
+        cols = []
+        for x in xs:
+            if cols and x - cols[-1][-1] <= 40: cols[-1].append(x)
+            else: cols.append([x])
+        starts = [min(c) for c in cols if len(c) >= 3]
+        def colof(x): return max([i for i, s in enumerate(starts) if x >= s - 8] or [0])
+        bycol = collections.defaultdict(list)
+        for w in ws: bycol[colof(w[0])].append(w)
+        for c, cw in sorted(bycol.items()):
+            cw.sort(key=lambda w: (w[1], w[0])); lines = []
+            for w in cw:
+                if lines and abs(w[1] - lines[-1][0]) < 5: lines[-1][1].append(w)
+                else: lines.append([w[1], [w]])
+            for y, lw in lines:
+                m = rng.match(" ".join(w[4] for w in sorted(lw, key=lambda w: w[0])))
+                if m: items.append((pno, c, y, num(m.group(1)), num(m.group(2)), m.group(3)))
+    items.sort(key=lambda i: (i[0], i[1], i[2])); tabs = []
+    for pno, c, y, lo, hi, name in items:
+        if lo == 1: tabs.append([])
+        tabs[-1].append([f"{lo:02d}-{hi % 100:02d}", _name_clean(name)])
+    if len(tabs) != len(NAME_TABLES): raise SystemExit(f"character names: {len(tabs)} tables, expected {len(NAME_TABLES)}")
+    out, used = [], set()
+    for tn, rows in zip(NAME_TABLES, tabs):
+        if [r[0] for r in rows] != [f"{i:02d}-{(i + 1) % 100:02d}" for i in range(1, 100, 2)]:
+            raise SystemExit(f"character names: {tn} rolls do not run 01-02..99-00")
+        for r in rows:
+            if (tn, r[0]) in NAME_FIX: r[1] = NAME_FIX[(tn, r[0])]; used.add((tn, r[0]))
+            if not re.fullmatch(r"[A-Z][a-zïëéû]*([-'][A-Za-z][a-z]*)*|Kana'I", r[1]):
+                raise SystemExit(f"character names: odd name {r[1]!r} in {tn} {r[0]}")
+        out.append(dict(name=tn, columns=["d100", "Name"], rows=rows))
+    if used != set(NAME_FIX): raise SystemExit(f"character names: unused fixes {set(NAME_FIX) - used}")
+    return out
+
+def magic_item_tables():
+    """XGtE p141-146 'Minor/Major Items, <rarity>' lists (Item, Type, Attune?). p141-145 are read from the text layer
+    (a row is 'name || type || attune'; a line without a type continues the name, or the Attune? cell when it sits in
+    that column); p146 is hand-transcribed above."""
+    heads = {key(n): n for n, _ in MIT_GROUPS}
+    out = collections.OrderedDict((n, []) for n, _ in MIT_GROUPS)
+    cur = None
+    for p in range(141, 146):
+        for r in page_lines("x", p):
+            k = key(r["t"])
+            if k in heads: cur = heads[k]; col_x = None; continue
+            if cur is None or is_footer(r["t"]) or k == key("Item || Type || Attune?"): continue
+            if k.startswith("recharging") or r["sz"] < 7.5: continue
+            if p == 145 and r["c"] == 0: continue  # sidebar column
+            if p == 141 and r["c"] == 0: continue  # item descriptions
+            flat = re.sub(r"\s*\|\|\s*", " ", r["t"]).strip()
+            m = re.match(r"^(.*?)\s+" + MIT_TYPES + r"\s+(Yes.*|No)$", flat.replace("Wond rous", "Wondrous").replace("Wo ndrous", "Wondrous"))
+            if m:
+                out[cur].append([m.group(1), m.group(2), m.group(3)]); col_x = r["x"]; continue
+            if not out[cur]: raise SystemExit(f"magic item tables: stray line {r['t']!r} p{p}")
+            if r["x"] - (col_x or r["x"]) > 120: out[cur][-1][2] += " " + flat
+            else: out[cur][-1][0] += " " + flat
+    out["Major Items, Very Rare"] += [list(t) for t in MIT_P146_VERY_RARE]
+    out["Major Items, Legendary"] += [list(t) for t in MIT_P146_LEGENDARY]
+    tabs = []
+    for n, rows in out.items():
+        for row in rows:
+            for a, b in MIT_NAMEFIX: row[0] = re.sub(a, b, row[0])
+            row[0] = re.sub(r"(\w)- (\w)", r"\1\2", row[0]).strip()
+            row[2] = re.sub(r"(\w)- (\w)", r"\1\2", row[2]).strip()
+        tabs.append(dict(name=n, columns=["Item", "Type", "Attune?"], rows=rows))
+    return tabs
+
+TABLE_TEXT_FIX = [  # exact OCR slips inside auto tables, each confirmed on the page image
+    ("Loot Value", r"^S0$|^So$|^so$", "50"), ("Loot Value", r"^1 ?S$|^lS$", "15"),
+]
+
+def main():
+    S = load_summaries(UNIT)
+    entries, problems = [], []
+    tools = tool_dc_tables()
+    tool_ids = [k for k in S if k.startswith("xgte-tool-") and k not in ("xgte-tool-proficiencies", "xgte-tool-descriptions")]
+    if len(tools) != len(tool_ids): raise SystemExit(f"{len(tools)} tool DC tables for {len(tool_ids)} tool entries")
+    enc = encounter_tables()
+    for eid, e in S.items():
+        tables = [dict(t) for t in e.get("tables", [])]
+        for t in tables:
+            miss = check_numbers(e["book"], [e["page"], e["page"] + 1, e["page"] + 2], t)
+            if miss and (eid, t["name"]) not in IMAGE_VERIFIED: problems.append(f"{eid}: hand table {t['name']!r} numbers not in OCR text: {sorted(set(miss))}")
+        for spec in SPECS.get(eid, []): tables.append(build(spec))
+        if eid == "xgte-magic-item-tables": tables += magic_item_tables()
+        if eid == "xgte-character-names": tables += character_name_tables()
+        if eid in tool_ids:
+            t = tools[tool_ids.index(eid)]
+            if abs(t["page"] - e["page"]) > 1: problems.append(f"{eid}: DC table on p{t['page']} far from entry p{e['page']}")
+            tables.append(dict(name=e["title"], columns=t["columns"], rows=t["rows"]))
+        for t in tables:
+            for tn, pat, rep in TABLE_TEXT_FIX:
+                if t["name"] == tn: t["rows"] = [[re.sub(pat, rep, c) for c in r] for r in t["rows"]]
+            for (fid, tn, ri, ci), v in CELL_FIX.items():
+                if fid == eid and tn == t["name"] and ri is not None:
+                    while len(t["rows"][ri]) <= ci: t["rows"][ri].append("")
+                    if t["rows"][ri][ci] == "": t["rows"][ri][ci] = v
+        # heading check: the title must occur on the entry's page or the one after
+        near = key(" ".join(page_text(e["book"], p) for p in (e["page"], e["page"] + 1)))
+        if key(e["title"]) not in near and key(HEADING_OCR.get(eid, "-")) not in near:
+            problems.append(f"{eid}: title {e['title']!r} not found on p{e['page']}-{e['page'] + 1}")
+        entries.append(dict(id=eid, title=e["title"], tags=e["tags"], text=e["text"], tables=tables,
+                            source=dict(book=BOOK[e["book"]], page=e["page"]), also=[]))
+    for env in ENV_ORDER:
+        first = min(t["page"] for t in enc[env])
+        tabs = [{k: v for k, v in t.items() if k != "page"} for t in enc[env]]
+        tiers = ", ".join(t["name"].split("(")[1].rstrip(")") for t in tabs)
+        entries.append(dict(id=f"xgte-{env.lower()}-encounters", title=f"{env} Encounters", tags=["random-encounters", "environment", env.lower()],
+                            text=f"Random encounter tables for {env.lower()} environments, one d100 table per level band ({tiers}). Bold names in the book refer to Monster Manual stat blocks. See Random Encounters: A World of Possibilities for how to use them.",
+                            tables=tabs, source=dict(book=BOOK["x"], page=first), also=[]))
+    expected = [e["title"] for e in entries] + NOT_DONE
+    for p in problems: print("PROBLEM:", p)
+    write_unit("rules", UNIT, [BOOK["x"], BOOK["t"]], expected, entries)
+    return entries, problems
+
+# Hand tables whose numbers the OCR text lacks but which were read off the page image.
+IMAGE_VERIFIED = {("xgte-designing-simple-traps", "Damage Severity by Level"), ("tce-puzzle-handouts", "Puzzle Handouts")}
+# Headings the OCR garbles; the check looks for the garbled form instead.
+HEADING_OCR = {"xgte-this-is-your-life": "THrs Is YouR LIFE"}
+
+# Names from the two tables of contents (and section headings) that belong to this unit but have no entry; see the notes.
+# Tasha chapter 1's option sections (Optional Class Features, Artificer Infusions, Maneuver Options,
+# Battle Master Builds, Beast Master Companions, Eldritch Invocation Options) are covered option by option
+# in data/rules/rules-class-options.json, so they are not expected here.
+NOT_DONE: list[str] = []
 
 if __name__ == "__main__":
-    summ = load_summaries("rules-xgte-tasha")
-    entries, missing_text = [], []
-    for e in REG:
-        if e["id"] not in summ:
-            missing_text.append(e["id"])
-            continue
-        s = summ[e["id"]]
-        entries.append({
-            "id": e["id"], "title": e["title"], "tags": e["tags"],
-            "text": s["text"], "tables": build_tables(e),
-            "source": {"book": e["book"], "page": e["src"]},
-            "also": [],
-        })
-    print("entries:", len(entries), "missing summaries:", len(missing_text))
-    if missing_text:
-        print("MISSING:", ", ".join(missing_text))
-    else:
-        write_unit("rules", "rules-xgte-tasha", [X, T], EXPECTED_X + EXPECTED_T, entries)
+    main()

@@ -1,0 +1,24 @@
+# Favored Foe slice lines 44-67
+[p57 s9.8] FAVORED FOE
+[p57 s9.4] 1st-level ranger feature, which replaces the Favored
+[p57 s9.4] Enemy feature and works with the Foe Slayer
+[p57 s9.4] feature
+[p57 s9.4] When you hit a creature with an attack roll, you can
+[p57 s9.4] call on your mystical bond with nature to mark the
+[p57 s9.4] target as your favored enemy for 1 minute or until
+[p57 s9.4] you lose your concentration (as if you were concen
+[p57 s9.4] trating on a spell).
+[p57 s9.4] The first time on each of your turns that you hit
+[p57 s9.4] the favored enemy and deal damage to it, includ
+[p57 s9.4] ing when you mark it, you can increase that dam
+[p57 s9.4] age by 1d4.
+[p57 s9.4] You can use this feature to mark a favored enemy
+[p57 s9.4] a number of times equal to your proficiency bonus,
+[p57 s9.4] and you regain all expended uses when you finish a
+[p57 s9.4] long rest.
+[p57 s9.4] This feature's extra damage increases when you
+[p57 s9.4] reach certain levels in this class: to 1d6 at 6th level
+[p57 s9.4] and to 1d8 at 14th level.
+[p57 s5.5] A HALFLING RANGER
+[p57 s5.5] E XPLORES T H E WILDS.
+

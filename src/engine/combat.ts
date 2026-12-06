@@ -7,8 +7,12 @@
  */
 import type { Ability, Monster } from "../data/schema.js";
 import { type Character, armorClass, maxSlots, proficiency, saveBonus, skillBonus } from "./character.js";
+import { breathWeapon, combatEffects, featurePools, featureSpeedBonus, racialResistances } from "./featureRules.js";
+import { classOptionTags, devilsSightFeet, grantedSpells, pactWeapon, thirstingBlade } from "./classOptions.js";
+import { optionAfterMiss, optionAttackMods, optionDefend, optionOnHit, optionPrecision, optionSpeedPenalty, optionTurnEnd, optionTurnStart } from "./classCombat.js";
 import type { GameData } from "./data.js";
 import { critDice, parseDice, roll, rollD20 } from "./dice.js";
+import { type RiderSpec, parseRiderTag, riderSpec, scaleRiderDice } from "./riders.js";
 import {
   COVER_AC, type CoverLevel, type Environment, type LightField, type LightKind, type LightSource, LIGHT_RADII, type PathOptions, type Pos, type Senses,
   type SightResult, type TerrainKind, computeLightField, coverBetween, distanceFeet, enterFeet, findPath, generateArena, parseSenses, perceives, posKey,
@@ -16,6 +20,7 @@ import {
 } from "./environment.js";
 import type { Rng } from "./rng.js";
 import { SKILLS, XP_BY_CR, abilityMod, crValue } from "./tables.js";
+import { endStarryForm, endSymbiotic, formsOnCondition, formsTurnStart, revertWildShape, symbioticType } from "./wildshape.js";
 
 export type { Pos } from "./environment.js";
 export const distance = distanceFeet;
@@ -56,6 +61,18 @@ export interface AttackOption {
   recharge?: string;
   plan?: { option: string; count: number }[];
   finesse?: boolean;
+  /** A character's weapon attack (Divine Smite, Stunning Strike, Sneak Attack and crit features need a weapon). */
+  weapon?: boolean;
+  /** Ability the attack uses (Rage damage and Reckless Attack need Strength). */
+  ability?: Ability;
+  /** Off-hand attack of two-weapon fighting: only as a bonus action after the Attack action. */
+  offHand?: boolean;
+  /** Great Weapon Fighting: reroll damage dice that come up 1 or 2. */
+  rerollLow?: boolean;
+  /** Monk weapon or unarmed strike (Martial Arts, Flurry of Blows). */
+  monk?: boolean;
+  /** Pact of the Blade weapon (Eldritch Smite, Lifedrinker, Thirsting Blade). */
+  pact?: boolean;
 }
 
 export interface Combatant {
@@ -114,6 +131,23 @@ export interface Combatant {
   spellAttack?: number;
   /** Per-turn flags ("sneak-used", "surprised"). */
   flags: string[];
+  /** A druid in a Wild Shape form, with the normal form's statistics to restore (wildshape.ts). */
+  wildShape?: WildShapeState;
+}
+
+/** Wild Shape in effect: the form taken and the druid's own statistics, restored on reverting (PHB p.67). */
+export interface WildShapeState {
+  form: string;
+  elemental: boolean;
+  /** Last round of the form's duration (hours equal to half the druid level). */
+  untilRound: number;
+  /** Recharge / limited-use keys of the form's own abilities, removed on reverting. */
+  addedUses: string[];
+  normal: {
+    size: string; ac: number; hp: number; maxHp: number; abilities: Record<Ability, number>; saves: Record<Ability, number>; skills: Record<string, number>;
+    senses: Senses; speed: number; flySpeed: number; swimSpeed: number; flying: boolean; attacks: AttackOption[]; resist: string[]; vuln: string[];
+    immune: string[]; conditionImmune: string[]; light?: { kind: LightKind; lit: boolean };
+  };
 }
 
 /** One animated roll: all dice physically rolled plus what they were compared against. */
@@ -158,7 +192,8 @@ export function byId(s: CombatState, id: string): Combatant {
   if (!c) throw new Error(`no combatant ${id}`);
   return c;
 }
-export const alive = (c: Combatant): boolean => !c.dead;
+/** On the battlefield: not dead and not banished (Banishing Smite) to another plane. */
+export const alive = (c: Combatant): boolean => !c.dead && !c.flags.includes("banished");
 export const conscious = (c: Combatant): boolean => !c.dead && c.hp > 0;
 export const hasCondition = (c: Combatant, n: ConditionName): boolean => c.conditions.some((x) => x.name === n);
 const DISABLING: readonly ConditionName[] = ["incapacitated", "paralyzed", "stunned", "unconscious", "petrified"];
@@ -306,42 +341,80 @@ function weaponProficient(data: GameData, ch: Character, itemName: string): bool
   return profs.some((p) => p.includes(item.name.toLowerCase()) || item.name.toLowerCase().includes(p.replace(/s$/, "")));
 }
 
-/** Weapon attack options for a character from equipped weapons; always includes an unarmed strike. */
+/** Combat `uses` key of a feature pool. Breath Weapon is a "save" attack option and uses the limited-use key of its option. */
+export const poolKey = (name: string): string => (name === "Breath Weapon" ? "limited:Breath Weapon" : `feat:${name}`);
+
+const isMonkWeapon = (name: string, w: { category: string; melee: boolean }, props: readonly string[]): boolean =>
+  /^shortsword$/i.test(name) || (w.category === "simple" && w.melee && !props.some((p) => p.includes("two-handed") || p.includes("heavy")));
+
+/**
+ * Weapon attack options for a character from equipped weapons; always includes an unarmed strike. Applies the character's Fighting
+ * Style (Archery +2 to hit with ranged weapons, Dueling +2 damage one-handed, Great Weapon Fighting rerolls, Two-Weapon Fighting
+ * off-hand damage), Martial Arts (Dexterity and the martial arts die for monk weapons and unarmed strikes) and adds an off-hand option
+ * when both hands hold light melee weapons.
+ */
 export function characterAttackOptions(data: GameData, ch: Character): AttackOption[] {
   const out: AttackOption[] = [];
   const strMod = abilityMod(ch.abilities.str);
   const dexMod = abilityMod(ch.abilities.dex);
+  const tags = combatEffects(data, ch);
+  const style = (t: string): boolean => tags.includes(`style:${t}`);
+  const maDie = tags.find((t) => t.startsWith("martial-arts:"))?.split(":")[1];
+  const armorWorn = Boolean(ch.equipment.armor && data.items.find(ch.equipment.armor)?.armor);
+  const martial = maDie !== undefined && !armorWorn && !tags.includes("shield");
+  const mainItem = ch.equipment.mainHand ? data.items.find(ch.equipment.mainHand) : undefined;
+  const offItem = ch.equipment.offHand ? data.items.find(ch.equipment.offHand) : undefined;
+  const isLight = (props: readonly string[]): boolean => props.some((p) => /^light\b/.test(p));
+  const lowerProps = (w?: { properties: readonly string[] }): string[] => (w?.properties ?? []).map((p) => p.toLowerCase());
   for (const slot of ["mainHand", "offHand"] as const) {
     const name = ch.equipment[slot];
     if (!name) continue;
     const item = data.items.find(name);
     if (!item?.weapon) continue;
     const w = item.weapon;
-    const props = w.properties.map((p) => p.toLowerCase());
+    const props = lowerProps(w);
     const finesse = props.some((p) => p.includes("finesse"));
     const thrown = props.some((p) => p.includes("thrown"));
     const [rn, rl] = rangePair(w.range);
     const ranged = !w.melee || thrown;
-    const mod = !w.melee ? dexMod : finesse ? Math.max(strMod, dexMod) : strMod;
-    const bonus = item.magic?.bonus ?? 0;
-    const prof = weaponProficient(data, ch, item.name) ? proficiency(ch) : 0;
+    const monk = martial && isMonkWeapon(item.name, w, props);
+    const useDex = !w.melee || ((finesse || monk) && dexMod > strMod);
+    const mod = useDex ? dexMod : strMod;
+    // Pact of the Blade / Improved Pact Weapon / Lifedrinker (classOptions.ts).
+    const pact = pactWeapon(data, ch, slot, item.name);
+    const bonus = (item.magic?.bonus ?? 0) + (pact?.plus ?? 0);
+    const prof = weaponProficient(data, ch, item.name) || pact ? proficiency(ch) : 0;
     const dmg = w.damage ?? { dice: "1", type: "bludgeoning" };
     const twoHanded = props.some((p) => p.includes("two-handed")) || (w.versatile !== undefined && !ch.equipment.offHand && slot === "mainHand");
-    const dice = twoHanded && w.versatile ? w.versatile : dmg.dice;
-    const flat = mod + bonus;
+    let dice = twoHanded && w.versatile ? w.versatile : dmg.dice;
+    if (monk && maDie && parseDice(`1${maDie}`).sides > (parseDice(dice).sides || 0) && parseDice(dice).count <= 1) dice = `1${maDie}`;
+    const otherIsWeapon = Boolean((slot === "mainHand" ? offItem : mainItem)?.weapon);
+    const dueling = style("dueling") && w.melee && !twoHanded && !otherIsWeapon ? 2 : 0;
+    const archery = style("archery") && !w.melee ? 2 : 0;
+    const flat = mod + bonus + dueling;
     const expr = flat === 0 ? dice : `${dice}${flat > 0 ? "+" : ""}${flat}`;
-    out.push({
+    const base: AttackOption = {
       name: item.name, kind: "attack", melee: w.melee, ranged, reach: w.melee ? (props.some((p) => p.includes("reach")) ? 10 : 5) : 0, rangeNormal: ranged ? (rn || 20) : 0, rangeLong: ranged ? (rl || 60) : 0,
-      toHit: mod + prof + bonus, damage: [{ dice: expr, type: String(dmg.type).toLowerCase() }], magical: bonus > 0 || item.kind === "magic-weapon", finesse,
-    });
+      toHit: mod + prof + bonus + archery, damage: [{ dice: expr, type: String(dmg.type).toLowerCase() }, ...(pact?.lifedrinker ? [{ dice: String(pact.lifedrinker), type: "necrotic" }] : [])],
+      magical: bonus > 0 || item.kind === "magic-weapon" || pact !== null, finesse, ...(pact ? { pact: true } : {}),
+      weapon: true, ability: useDex ? "dex" : "str", ...(style("gwf") && w.melee && twoHanded ? { rerollLow: true } : {}), ...(monk ? { monk: true } : {}),
+    };
+    if (slot === "mainHand" || !out.some((o) => o.name === item.name)) out.push(base);
+    // Two-weapon fighting: the off-hand light melee weapon attacks as a bonus action, adding no positive ability modifier unless the style says so.
+    if (slot === "offHand" && w.melee && mainItem?.weapon?.melee && isLight(props) && isLight(lowerProps(mainItem.weapon))) {
+      const offFlat = (style("twf") ? mod : Math.min(0, mod)) + bonus;
+      out.push({ ...base, name: `${item.name} (off hand)`, offHand: true, damage: [{ dice: offFlat === 0 ? dice : `${dice}${offFlat > 0 ? "+" : ""}${offFlat}`, type: String(dmg.type).toLowerCase() }] });
+    }
   }
-  out.push({ name: "Unarmed Strike", kind: "attack", melee: true, ranged: false, reach: 5, rangeNormal: 0, rangeLong: 0, toHit: strMod + proficiency(ch), damage: [{ dice: String(Math.max(1, 1 + strMod)), type: "bludgeoning" }], magical: false });
+  const uMod = martial ? Math.max(strMod, dexMod) : strMod;
+  const uDice = martial && maDie ? `1${maDie}${uMod === 0 ? "" : uMod > 0 ? `+${uMod}` : `${uMod}`}` : String(Math.max(1, 1 + strMod));
+  out.push({ name: "Unarmed Strike", kind: "attack", melee: true, ranged: false, reach: 5, rangeNormal: 0, rangeLong: 0, toHit: uMod + proficiency(ch), damage: [{ dice: uDice, type: "bludgeoning" }], magical: tags.includes("ki-strikes"), weapon: true, ability: martial && dexMod > strMod ? "dex" : "str", ...(martial ? { monk: true } : {}) });
   return out;
 }
 
 /** Extra Attack count for a character (Fighter scales to 4). */
 export function attacksPerAction(ch: Character): number {
-  if (!ch.features.some((f) => /^extra attack/i.test(f))) return 1;
+  if (!ch.features.some((f) => /^extra attack/i.test(f))) return thirstingBlade(ch) ? 2 : 1;
   if (ch.className === "Fighter") return ch.level >= 20 ? 4 : ch.level >= 11 ? 3 : 2;
   return 2;
 }
@@ -355,6 +428,8 @@ export function characterSenses(data: GameData, ch: Character): Senses {
     const n = Number(/(\d+)\s*(?:feet|ft)/i.exec(t.text)?.[1] ?? 60);
     senses.darkvision = Math.max(senses.darkvision, /superior/i.test(t.name) ? Math.max(n, 120) : n);
   }
+  const ds = devilsSightFeet(ch);
+  if (ds > 0) senses.devilsSight = ds;
   return senses;
 }
 
@@ -375,19 +450,29 @@ export function characterCombatant(data: GameData, ch: Character, id: string, po
   const sc = cls.spellcasting && cls.spellcasting.kind !== "none" ? cls.spellcasting : undefined;
   const attacks = characterAttackOptions(data, ch);
   const n = attacksPerAction(ch);
-  if (n > 1) attacks.unshift({ name: "Multiattack", kind: "multiattack", melee: true, ranged: true, reach: 0, rangeNormal: 0, rangeLong: 0, toHit: 0, damage: [], magical: false, plan: [{ option: (attacks.find((a) => a.name !== "Unarmed Strike") ?? (attacks[0] as AttackOption)).name, count: n }] });
+  if (n > 1) attacks.unshift({ name: "Multiattack", kind: "multiattack", melee: true, ranged: true, reach: 0, rangeNormal: 0, rangeLong: 0, toHit: 0, damage: [], magical: false, plan: [{ option: (attacks.find((a) => a.name !== "Unarmed Strike" && !a.offHand) ?? (attacks[0] as AttackOption)).name, count: n }] });
   const cantrips = ch.knownSpells.filter((sp) => data.spells.find(sp)?.level === 0);
   const dc = sc ? 8 + proficiency(ch) + abilityMod(ch.abilities[sc.ability]) : undefined;
   const lightKind = carriedLightKind(ch);
   const race = data.races.find(ch.raceName);
+  // Limited-use class/race features travel into the fight as uses ("feat:Rage") and come back out in syncBack.
+  const uses: Record<string, number> = {};
+  for (const [name, pool] of Object.entries(featurePools(data, ch))) uses[poolKey(name)] = Math.max(0, pool.max - (ch.featureUses?.[name] ?? 0));
+  const breath = breathWeapon(data, ch);
+  if (breath) attacks.push({
+    name: "Breath Weapon", kind: "save", melee: false, ranged: true, reach: 0, rangeNormal: breath.ancestry.shape === "line" ? 30 : 15, rangeLong: breath.ancestry.shape === "line" ? 30 : 15, toHit: 0,
+    damage: [{ dice: breath.dice, type: breath.ancestry.damage }], magical: false, recharge: "1/rest",
+    save: { ability: breath.ancestry.save, dc: breath.dc, halfOnSave: true, areaFeet: breath.ancestry.shape === "line" ? 30 : 15, shape: breath.ancestry.shape },
+  });
+  if (ch.featureUses?.["Relentless Rage"]) uses["relentless-rage"] = ch.featureUses["Relentless Rage"];
   return {
     id, name: ch.name, side: "party", kind: ch.companion ? "companion" : "pc", ref: ch.id, size: (race?.size ?? "medium").toLowerCase(), pos, ac: armorClass(data, ch), hp: ch.hp.current, maxHp: ch.hp.max, temp: ch.hp.temp,
-    abilities: { ...ch.abilities }, saves, skills, senses: characterSenses(data, ch), speed: race?.speed ?? 30, flySpeed: 0, swimSpeed: race?.speedOther["swim"] ?? 0, flying: false,
+    abilities: { ...ch.abilities }, saves, skills, senses: characterSenses(data, ch), speed: (race?.speed ?? 30) + featureSpeedBonus(data, ch), flySpeed: 0, swimSpeed: race?.speedOther["swim"] ?? 0, flying: false,
     ...(lightKind ? { light: { kind: lightKind, lit: false } } : {}),
-    resist: [], vuln: [], immune: [], conditionImmune: [], conditions: [], exhaustion: 0,
+    resist: racialResistances(data, ch), vuln: [], immune: [], conditionImmune: [], conditions: [], exhaustion: 0,
     deathSaves: { success: 0, failure: 0 }, dead: false, stable: false, initiative: 0,
-    turn: { action: true, bonus: true, reaction: true, movement: 0, dodging: false, disengaged: false }, attacks, uses: {}, slots: maxSlots(data, ch).map((m, i) => Math.max(0, m - (ch.slotsUsed[i] ?? 0))),
-    spells: [...new Set([...cantrips, ...ch.preparedSpells])], effects: [], level: ch.level, proficiency: proficiency(ch), spellAbility: sc?.ability, spellDc: dc, spellAttack: dc === undefined ? undefined : dc - 8, flags: [],
+    turn: { action: true, bonus: true, reaction: true, movement: 0, dodging: false, disengaged: false }, attacks, uses, slots: maxSlots(data, ch).map((m, i) => Math.max(0, m - (ch.slotsUsed[i] ?? 0))),
+    spells: [...new Set([...cantrips, ...ch.preparedSpells, ...grantedSpells(ch)])], effects: [...combatEffects(data, ch), ...classOptionTags(ch)], level: ch.level, proficiency: proficiency(ch), spellAbility: sc?.ability, spellDc: dc, spellAttack: dc === undefined ? undefined : dc - 8, flags: [],
   };
 }
 
@@ -445,24 +530,27 @@ export interface StartOptions {
   weather?: Environment["weather"];
   /** This side is surprised: no action or movement on its first turn. */
   surprised?: "party" | "foes";
+  /** Exact deployment cells (index-aligned with `party` / `foes`), e.g. when fighting on an explored floor instead of an arena. */
+  placement?: { party: readonly Pos[]; foes: readonly Pos[] };
 }
 
 /** Starts a battle: party deploys on the left edge, foes on the right, initiative rolled (DEX mod; ties by DEX score then id). */
 export function startCombat(ctx: Ctx, party: readonly Character[], foes: readonly Monster[], opts: StartOptions = {}): CombatState {
   if (party.length === 0 || foes.length === 0) throw new Error("combat needs at least one combatant per side");
   const env = opts.env ?? generateArena(ctx.rng, { theme: opts.theme, night: opts.night, weather: opts.weather, height: Math.max(14, Math.max(party.length, foes.length) * 2 + 2) });
-  const pSpawn = spawnCells(env, "party", party.length);
-  const fSpawn = spawnCells(env, "foes", foes.length);
+  if (opts.placement && (opts.placement.party.length !== party.length || opts.placement.foes.length !== foes.length)) throw new Error("placement must give one cell per combatant");
+  const pSpawn = opts.placement ? opts.placement.party : spawnCells(env, "party", party.length);
+  const fSpawn = opts.placement ? opts.placement.foes : spawnCells(env, "foes", foes.length);
   const combatants: Combatant[] = [];
-  party.forEach((ch, i) => combatants.push(characterCombatant(ctx.data, ch, `p${i + 1}`, pSpawn[i] as Pos)));
-  foes.forEach((m, i) => combatants.push(monsterCombatant(m, `m${i + 1}`, fSpawn[i] as Pos)));
+  party.forEach((ch, i) => combatants.push(characterCombatant(ctx.data, ch, `p${i + 1}`, { ...(pSpawn[i] as Pos) })));
+  foes.forEach((m, i) => combatants.push(monsterCombatant(m, `m${i + 1}`, { ...(fSpawn[i] as Pos) })));
   const counts = new Map<string, number>();
   for (const c of combatants) if (c.kind === "monster") counts.set(c.name, (counts.get(c.name) ?? 0) + 1);
   for (const [name, n] of counts) if (n > 1) { let k = 0; for (const c of combatants) if (c.kind === "monster" && c.name === name) c.name = `${name} ${String.fromCharCode(65 + k++)}`; }
   const s: CombatState = { env, combatants, order: [], turnIndex: 0, round: 1, log: [], over: null };
   const rolls: RollEvent[] = [];
   for (const c of combatants) {
-    const r = rollD20(ctx.rng);
+    const r = rollD20(ctx.rng, c.effects.includes("feral-instinct") ? "advantage" : "normal");
     const mod = abilityMod(c.abilities.dex);
     c.initiative = r.kept + mod;
     rolls.push(d20Event("initiative", `${c.name} initiative`, r, mod));
@@ -492,12 +580,13 @@ function damageMatches(entry: string, type: string, magical: boolean): boolean {
  * their HP maximum; damage while already at 0 is a death-save failure (two on a crit, instant death on massive damage).
  * Returns HP actually removed.
  */
-export function applyDamage(ctx: Ctx, s: CombatState, target: Combatant, amount: number, type: string, opts: { crit?: boolean; magical?: boolean; source?: string } = {}): number {
+export function applyDamage(ctx: Ctx, s: CombatState, target: Combatant, amount: number, type: string, opts: { crit?: boolean; magical?: boolean; source?: string; carried?: boolean } = {}): number {
   if (target.dead) return 0;
   const t = type.toLowerCase();
   const magical = opts.magical ?? false;
   let dmg = Math.max(0, amount);
-  if (target.immune.some((e) => damageMatches(e, t, magical))) dmg = 0;
+  // `carried`: damage left over when a Wild Shape form dropped to 0 HP, already reduced by resistances (PHB p.67).
+  if (opts.carried) { /* applied as is */ } else if (target.immune.some((e) => damageMatches(e, t, magical))) dmg = 0;
   else {
     const physical = ["bludgeoning", "piercing", "slashing"].includes(t);
     const res = target.resist.some((e) => damageMatches(e, t, magical)) || (physical && target.effects.some((e) => e === "rage" || e.startsWith("rage:")));
@@ -508,16 +597,36 @@ export function applyDamage(ctx: Ctx, s: CombatState, target: Combatant, amount:
   if (dmg === 0) { log(s, `${target.name} takes no ${t} damage.`, "damage"); return 0; }
   const absorbed = Math.min(target.temp, dmg);
   target.temp -= absorbed;
+  // Symbiotic Entity ends once its temporary hit points are gone (TCE p.37).
+  if (absorbed > 0 && target.temp === 0 && symbioticType(target)) endSymbiotic(s, target, "its temporary hit points are gone");
   const real = dmg - absorbed;
   const hpBefore = target.hp;
   const src = opts.source ? ` from ${opts.source}` : "";
   if (hpBefore > 0) target.hp = Math.max(0, hpBefore - real);
+  if (isRaging(target)) addFlag(target, "rage-kept");
+  // A turned undead stops fleeing once it takes damage.
+  const turned = target.effects.find((e) => e.startsWith("turned@"));
+  if (turned && real > 0) {
+    const by = turned.slice("turned@".length);
+    target.effects = target.effects.filter((e) => e !== turned);
+    target.conditions = target.conditions.filter((x) => !(x.name === "frightened" && x.sourceId === by));
+  }
   log(s, `${target.name} takes ${dmg} ${t} damage${absorbed ? ` (${absorbed} absorbed)` : ""}${src}${target.hp > 0 ? ` (${target.hp}/${target.maxHp} HP)` : ""}.`, "damage");
-  if (target.hp > 0) { if (target.concentration) concentrationCheck(ctx, s, target, dmg); return real; }
+  if (target.hp <= 0 && hpBefore > 0 && target.wildShape) {
+    // Wild Shape (PHB p.67): the form drops to 0, the druid reverts, and the excess damage carries over to the normal form, which is
+    // knocked out only if that damage reduces it to 0. One concentration check covers the whole hit.
+    const overflow = real - hpBefore;
+    revertWildShape(s, target, `the ${target.wildShape.form.toLowerCase()} form drops to 0 HP`);
+    const carried = overflow > 0 ? applyDamage(ctx, s, target, overflow, t, { ...opts, carried: true }) : 0;
+    if (target.hp > 0 && target.concentration) concentrationCheck(ctx, s, target, dmg);
+    return hpBefore + carried;
+  }
+  if (target.hp > 0) { if (target.concentration && !opts.carried) concentrationCheck(ctx, s, target, dmg); return real; }
   if (target.kind === "monster") { killCombatant(s, target, "is slain"); return real; }
   if (hpBefore > 0) {
     const overflow = real - hpBefore;
     if (overflow >= target.maxHp) { killCombatant(s, target, "is killed outright by massive damage"); return real; }
+    if (shrugOffDeath(ctx, s, target)) return real;
     dropToZero(s, target);
     return real;
   }
@@ -530,7 +639,36 @@ export function applyDamage(ctx: Ctx, s: CombatState, target: Combatant, amount:
   return real;
 }
 
+/** Relentless Rage (DC 10 Con save, +5 per use since the last rest) and Relentless Endurance: drop to 1 HP instead of 0. */
+function shrugOffDeath(ctx: Ctx, s: CombatState, c: Combatant): boolean {
+  if (c.effects.includes("relentless-rage") && isRaging(c)) {
+    const used = c.uses["relentless-rage"] ?? 0;
+    c.uses["relentless-rage"] = used + 1;
+    if (rollSave(ctx, s, c, "con", 10 + 5 * used, { label: `${c.name} Relentless Rage (CON)` }).success) { c.hp = 1; log(s, `${c.name} refuses to fall (Relentless Rage)!`, "heal"); return true; }
+  }
+  if ((c.uses["feat:Relentless Endurance"] ?? 0) > 0) {
+    c.uses["feat:Relentless Endurance"] = (c.uses["feat:Relentless Endurance"] as number) - 1;
+    c.hp = 1;
+    log(s, `${c.name} drops to 1 HP instead (Relentless Endurance)!`, "heal");
+    return true;
+  }
+  return false;
+}
+
+export const isRaging = (c: Combatant): boolean => c.effects.some((e) => e === "rage" || e.startsWith("rage:"));
+export const addFlag = (c: Combatant, f: string): void => { if (!c.flags.includes(f)) c.flags.push(f); };
+
+/** Ends a barbarian's rage. */
+export function endRage(s: CombatState, c: Combatant, why: string): void {
+  if (!isRaging(c)) return;
+  c.effects = c.effects.filter((e) => !(e === "rage" || e.startsWith("rage:") || e.startsWith("rage-until:")));
+  c.flags = c.flags.filter((f) => f !== "rage-kept");
+  log(s, `${c.name}'s rage ends${why ? ` (${why})` : ""}.`, "condition");
+}
+
 function dropToZero(s: CombatState, target: Combatant): void {
+  endRage(s, target, "knocked out");
+  endStarryForm(s, target, "knocked out");
   target.hp = 0;
   target.stable = false;
   target.deathSaves = { success: 0, failure: 0 };
@@ -550,14 +688,16 @@ export function killCombatant(s: CombatState, c: Combatant, verb: string): void 
 /** AC bonus carried by an effect tag of the form "ac+2:shield-of-faith@caster" (0 for other tags). */
 export function acEffectBonus(effect: string): number { return Number(/^ac([+-]\d+):/.exec(effect)?.[1] ?? 0); }
 
-export function endConcentration(s: CombatState, c: Combatant): void {
+export function endConcentration(s: CombatState, c: Combatant, ended?: string): void {
   if (!c.concentration) return;
-  log(s, `${c.name} loses concentration on ${c.concentration.spell}.`, "spell");
+  log(s, ended ?? `${c.name} loses concentration on ${c.concentration.spell}.`, "spell");
+  c.effects = c.effects.filter((e) => !e.startsWith("rider:"));
   for (const id of c.concentration.lights ?? []) removeLight(s.env, id);
   for (const id of c.concentration.targets) {
     const t = s.combatants.find((x) => x.id === id);
     if (t) {
       t.conditions = t.conditions.filter((x) => x.sourceId !== c.id);
+      if (t.flags.includes("banished")) { t.flags = t.flags.filter((f) => f !== "banished"); if (!t.dead) log(s, `${t.name} reappears.`, "spell"); }
       for (const e of t.effects) if (e.endsWith(`@${c.id}`)) t.ac -= acEffectBonus(e);
       t.effects = t.effects.filter((e) => !e.endsWith(`@${c.id}`));
     }
@@ -567,7 +707,11 @@ export function endConcentration(s: CombatState, c: Combatant): void {
 
 function concentrationCheck(ctx: Ctx, s: CombatState, c: Combatant, dmg: number): void {
   const dc = Math.max(10, Math.floor(dmg / 2));
-  const r = rollSave(ctx, s, c, "con", dc);
+  // Starry Form, Dragon (TCE p.39): a d20 of 9 or lower on this save counts as 10.
+  const dragon = c.effects.includes("starry:dragon") && !isIncapacitated(c);
+  // Eldritch Mind (Tasha's p.71): advantage on Constitution saves to keep concentrating.
+  const mind = c.effects.includes("inv:eldritch-mind") ? { advantage: true } : {};
+  const r = rollSave(ctx, s, c, "con", dc, dragon ? { minD20: 10, label: `${c.name} CON save (concentration, Dragon)`, ...mind } : mind);
   if (!r.success) endConcentration(s, c);
 }
 
@@ -577,6 +721,7 @@ export function addCondition(c: Combatant, cond: ActiveCondition): boolean {
   if (c.conditionImmune.some((e) => e.includes(cond.name))) return false;
   if (c.conditions.some((x) => x.name === cond.name && x.sourceId === cond.sourceId)) return true;
   c.conditions.push(cond);
+  formsOnCondition(c, cond.name);
   return true;
 }
 export function removeCondition(c: Combatant, name: ConditionName): void { c.conditions = c.conditions.filter((x) => x.name !== name); }
@@ -593,9 +738,45 @@ export interface SaveOptions {
   /** Origin of an area effect; DEX saves gain the target's cover bonus against it. */
   coverFrom?: Pos;
   label?: string;
+  /** Conditions or damage the save is against ("frightened", "charmed", "poison"): Brave, Fey Ancestry and Dwarven Resilience grant advantage. */
+  against?: readonly string[];
+  /** A d20 below this counts as this (Starry Form's Dragon: 10 on concentration saves). */
+  minD20?: number;
 }
 
-/** Saving throw. Auto-fails STR/DEX when paralyzed/stunned/unconscious/petrified; honours Magic Resistance, Bless, cover and Legendary Resistance. */
+/** Bardic Inspiration die the creature holds ("inspired:d8@p2"), if any. */
+const inspirationDie = (c: Combatant): string | undefined => c.effects.find((e) => e.startsWith("inspired:"));
+
+/** Spends a held Bardic Inspiration die when adding it turns a failure into a success. Returns the amount added (0 if not used). */
+function useInspiration(ctx: Ctx, s: CombatState, c: Combatant, shortBy: number): number {
+  const tag = inspirationDie(c);
+  if (!tag || shortBy <= 0) return 0;
+  const die = (/^inspired:(d\d+)/.exec(tag)?.[1] ?? "d6");
+  if (shortBy > parseDice(`1${die}`).sides) return 0;
+  c.effects = c.effects.filter((e) => e !== tag);
+  const r = roll(`1${die}`, ctx.rng);
+  log(s, `${c.name} uses Bardic Inspiration (+${r.total}).`, "info", [{ kind: "check", label: "Bardic Inspiration", sides: parseDice(`1${die}`).sides, dice: [...r.rolls], kept: [...r.rolls], modifier: 0, total: r.total, outcome: "info" }]);
+  return r.total;
+}
+
+/** Aura of Protection: the best Charisma bonus from a conscious paladin on the creature's side within aura range (self included). */
+function auraBonus(s: CombatState, c: Combatant): number {
+  let best = 0;
+  for (const p of s.combatants) {
+    if (p.side !== c.side || !conscious(p) || isIncapacitated(p)) continue;
+    const tag = p.effects.find((e) => e.startsWith("aura-protection:"));
+    if (!tag) continue;
+    const [, bonus, range] = tag.split(":");
+    if (distance(p.pos, c.pos) <= Number(range)) best = Math.max(best, Number(bonus));
+  }
+  return best;
+}
+
+/**
+ * Saving throw. Auto-fails STR/DEX when paralyzed/stunned/unconscious/petrified; honours Magic Resistance, Bless, cover, Legendary
+ * Resistance, Rage (Strength), Danger Sense (Dexterity), Aura of Protection, Brave / Fey Ancestry / Dwarven Resilience, Lucky,
+ * Bardic Inspiration and Indomitable.
+ */
 export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Ability, dc: number, opts: SaveOptions = {}): SaveResult {
   const label = opts.label ?? `${c.name} ${ability.toUpperCase()} save`;
   if ((ability === "str" || ability === "dex") && ["paralyzed", "stunned", "unconscious", "petrified"].some((n) => hasCondition(c, n as ConditionName))) {
@@ -604,15 +785,41 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
   }
   let adv = Boolean(opts.advantage);
   if (opts.magic && c.kind === "monster" && ctx.data.monsters.find(c.ref)?.traits.some((t) => /magic resistance/i.test(t.name))) adv = true;
+  if (ability === "str" && isRaging(c)) adv = true;
+  if (ability === "dex" && c.effects.includes("danger-sense") && !["blinded", "deafened"].some((n) => hasCondition(c, n as ConditionName)) && !isIncapacitated(c)) adv = true;
+  const vs = (opts.against ?? []).map((x) => x.toLowerCase());
+  if (vs.includes("frightened") && c.effects.includes("brave")) adv = true;
+  if (vs.includes("charmed") && c.effects.includes("fey-ancestry")) adv = true;
+  if (vs.includes("poison") || vs.includes("poisoned")) { if (c.effects.includes("poison-resilience")) adv = true; }
   const mode = adv && !opts.disadvantage ? "advantage" : opts.disadvantage && !adv ? "disadvantage" : "normal";
-  const d = rollD20(ctx.rng, mode);
+  const once = (): { d: ReturnType<typeof rollD20>; lucky: boolean } => {
+    let d = rollD20(ctx.rng, mode);
+    let lucky = false;
+    if (d.kept === 1 && c.effects.includes("lucky")) { const re = rollD20(ctx.rng); d = { kept: re.kept, dice: [...d.dice, ...re.dice] }; lucky = true; }
+    if (opts.minD20 !== undefined && d.kept < opts.minD20) d = { ...d, kept: opts.minD20 };
+    return { d, lucky };
+  };
   const bless = c.effects.some((e) => e.startsWith("bless")) ? roll("1d4", ctx.rng).total : 0;
   const cover = ability === "dex" && opts.coverFrom ? COVER_AC[coverFor(s, opts.coverFrom, c)] : 0;
-  const mod = c.saves[ability] + bless + cover;
-  const total = d.kept + mod;
+  const aura = auraBonus(s, c);
+  const mod = c.saves[ability] + bless + cover + aura;
+  let { d, lucky } = once();
+  let total = d.kept + mod;
   let success = d.kept !== 1 && total >= dc;
+  const notes: string[] = [];
+  if (lucky) notes.push("Lucky reroll");
+  if (aura) notes.push(`aura +${aura}`);
+  if (cover) notes.push(`cover +${cover}`);
+  if (!success && d.kept !== 1) { const add = useInspiration(ctx, s, c, dc - total); if (add) { total += add; success = total >= dc; notes.push(`inspired +${add}`); } }
+  if (!success && (c.uses["feat:Indomitable"] ?? 0) > 0) {
+    c.uses["feat:Indomitable"] = (c.uses["feat:Indomitable"] as number) - 1;
+    log(s, `${label}: ${total} vs DC ${dc} — failure. ${c.name} is Indomitable and rerolls.`, "info", [d20Event("save", label, d, mod, { against: { label: "DC", value: dc }, outcome: "failure" })]);
+    ({ d } = once());
+    total = d.kept + mod;
+    success = d.kept !== 1 && total >= dc;
+  }
   const ev = d20Event("save", label, d, mod, { against: { label: "DC", value: dc }, outcome: success ? "success" : "failure" });
-  let text = `${label}: ${total} vs DC ${dc} — ${success ? "success" : "failure"}${cover ? ` (cover +${cover})` : ""}.`;
+  let text = `${label}: ${total} vs DC ${dc} — ${success ? "success" : "failure"}${notes.length ? ` (${notes.join(", ")})` : ""}.`;
   if (!success && (c.uses["legendaryResistance"] ?? 0) > 0) {
     c.uses["legendaryResistance"] = (c.uses["legendaryResistance"] as number) - 1;
     success = true;
@@ -620,6 +827,15 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
   }
   log(s, text, "info", [ev]);
   return { success, total, natural: d.kept };
+}
+
+/**
+ * Damage a creature takes from an effect that deals `full` damage, with `halfOnSave` for a successful save. Evasion (Dexterity
+ * saves only): nothing on a success, half on a failure.
+ */
+export function saveDamage(c: Combatant, ability: Ability, success: boolean, full: number, halfOnSave: boolean): number {
+  if (ability === "dex" && halfOnSave && c.effects.includes("evasion") && !isIncapacitated(c)) return success ? 0 : Math.floor(full / 2);
+  return success ? (halfOnSave ? Math.floor(full / 2) : 0) : full;
 }
 
 // ---------------------------------------------------------------- attacks
@@ -642,9 +858,16 @@ export function attackModifiers(s: CombatState, attacker: Combatant, target: Com
   for (const n of ["blinded", "restrained", "stunned", "paralyzed", "unconscious", "petrified"] as const) if (hasCondition(target, n)) A(`target ${n}`);
   if (hasCondition(target, "prone")) { if (dist <= 5) A("target prone"); else D("target prone at range"); }
   if (target.turn.dodging && canSee(s, target, attacker) && !isIncapacitated(target)) D("target dodging");
-  if (attacker.effects.includes("reckless") || target.effects.includes("reckless")) A("reckless");
+  if (attacker.effects.includes("reckless") && opt.melee && opt.ability === "str") A("reckless");
+  if (target.effects.includes("reckless")) A("target reckless");
+  if (attacker.effects.includes("staggered")) D("staggered");
+  if (opt.weapon && attacker.effects.some((e) => e.toLowerCase().startsWith("rider:zephyr strike:"))) A("zephyr strike");
   if (target.effects.some((e) => e.startsWith("faerie-fire"))) A("target outlined by faerie fire");
   if (attacker.turn.helpedBy) A("helped");
+  // Distracting Strike, Goading Attack, Feinting Attack (classCombat.ts).
+  const om = optionAttackMods(s, attacker, target);
+  for (const r of om.adv) A(r);
+  for (const r of om.dis) D(r);
   if (["paralyzed", "unconscious"].some((n) => hasCondition(target, n as ConditionName)) && dist <= 5) autoCrit = true;
   // Vision: an attacker who cannot see the target guesses (disadvantage); a target who cannot see the attacker is vulnerable (advantage).
   const aSees = canSee(s, attacker, target);
@@ -675,19 +898,50 @@ export function attackBlockedReason(s: CombatState, attacker: Combatant, target:
 
 const rageBonus = (c: Combatant): number => Number(/^rage:(\d+)/.exec(c.effects.find((e) => e.startsWith("rage:")) ?? "")?.[1] ?? 2);
 
+export interface DamageOptions {
+  /** Add the attacker's Rage damage bonus to the first part (Strength melee weapon attack while raging). */
+  rage?: boolean;
+  /** Great Weapon Fighting: reroll each 1 or 2 once. */
+  rerollLow?: boolean;
+  /** Extra weapon dice on a critical hit (Brutal Critical, Savage Attacks), added to the first part. */
+  extraDice?: number;
+  /** Halve the damage (Uncanny Dodge). */
+  halve?: boolean;
+  /** Flat reduction of the total (Deflect Missiles). */
+  reduce?: number;
+  /** Rerolls some of the dice just rolled for part `i` (Empowered Spell); returns the dice to keep. */
+  rerollDice?: (rolls: number[], sides: number, i: number) => number[];
+}
+
+/** Rolls `expr` die by die, rerolling 1s and 2s once when asked, adding `extraDice` more dice of the same size. */
+function rollDamageExpr(rng: Rng, expr: string, rerollLow: boolean, extraDice: number): { rolls: number[]; modifier: number; total: number; sides: number } {
+  const p = parseDice(expr);
+  const rolls: number[] = [];
+  const n = p.sides === 0 ? 0 : p.count + extraDice;
+  for (let i = 0; i < n; i++) {
+    let v = rng.int(1, p.sides);
+    if (rerollLow && v <= 2) v = rng.int(1, p.sides);
+    rolls.push(v);
+  }
+  return { rolls, modifier: p.modifier, total: rolls.reduce((a, b) => a + b, 0) + p.modifier, sides: p.sides };
+}
+
 /** Rolls the damage of `parts` (doubling dice on crit) and applies each part. Returns total HP removed. */
-export function rollAndApplyDamage(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, parts: readonly DamagePart[], crit: boolean, magical: boolean, source: string): number {
+export function rollAndApplyDamage(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, parts: readonly DamagePart[], crit: boolean, magical: boolean, source: string, o: DamageOptions = {}): number {
   let sum = 0;
+  let reduceLeft = o.reduce ?? 0;
   parts.forEach((p, i) => {
     const expr = crit ? critDice(p.dice) : p.dice;
-    const r = roll(expr, ctx.rng);
-    let amount = r.total;
-    const raging = i === 0 && attacker.effects.some((e) => e === "rage" || e.startsWith("rage:")) && attacker.attacks.some((a) => a.melee);
-    if (raging) amount += rageBonus(attacker);
-    const sides = parseDice(expr).sides;
-    const ev: RollEvent = { kind: "damage", label: `${source} ${p.type} damage`, sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier + (raging ? rageBonus(attacker) : 0), total: amount, outcome: crit ? "crit" : "info" };
-    log(s, `${attacker.name}'s ${source} deals ${amount} ${p.type}${crit ? " (crit)" : ""}.`, "damage", sides > 0 ? [ev] : undefined);
-    sum += applyDamage(ctx, s, target, amount, p.type, { crit, magical, source });
+    const r = rollDamageExpr(ctx.rng, expr, Boolean(o.rerollLow), i === 0 && crit ? (o.extraDice ?? 0) : 0);
+    if (o.rerollDice && r.sides > 0) { r.rolls = o.rerollDice(r.rolls, r.sides, i); r.total = r.rolls.reduce((a, b) => a + b, 0) + r.modifier; }
+    const rage = i === 0 && o.rage ? rageBonus(attacker) : 0;
+    let amount = Math.max(0, r.total + rage);
+    const notes: string[] = [];
+    if (o.halve) { amount = Math.floor(amount / 2); notes.push("halved"); }
+    if (reduceLeft > 0) { const cut = Math.min(amount, reduceLeft); amount -= cut; reduceLeft -= cut; notes.push(`-${cut} deflected`); }
+    const ev: RollEvent = { kind: "damage", label: `${source} ${p.type} damage`, sides: r.sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier + rage, total: r.total + rage, outcome: crit ? "crit" : "info" };
+    log(s, `${attacker.name}'s ${source} deals ${amount} ${p.type}${crit ? " (crit)" : ""}${rage ? " (rage)" : ""}${notes.length ? ` (${notes.join(", ")})` : ""}.`, "damage", r.sides > 0 ? [ev] : undefined);
+    if (amount > 0) sum += applyDamage(ctx, s, target, amount, p.type, { crit, magical, source });
   });
   return sum;
 }
@@ -701,41 +955,316 @@ export function resolveAttack(ctx: Ctx, s: CombatState, attacker: Combatant, tar
   const blocked = attackBlockedReason(s, attacker, target, opt);
   if (blocked) throw new Error(blocked);
   const m = attackModifiers(s, attacker, target, opt);
+  // Protection fighting style: an ally with a shield next to the target spends its reaction to impose disadvantage.
+  const protector = s.combatants.find((p) => p.side === target.side && p.id !== target.id && p.effects.includes("style:protection") && p.effects.includes("shield")
+    && p.turn.reaction && conscious(p) && !isIncapacitated(p) && distance(p.pos, target.pos) <= 5 && canSee(s, p, attacker));
+  if (protector && !m.disadvantage) {
+    protector.turn.reaction = false;
+    m.disadvantage = true;
+    m.reasons.push(`-${protector.name} protects`);
+    if (m.advantage) { m.advantage = false; m.disadvantage = false; }
+  }
   const mode = m.advantage && !m.disadvantage ? "advantage" : m.disadvantage && !m.advantage ? "disadvantage" : "normal";
-  const d = rollD20(ctx.rng, mode);
+  let d = rollD20(ctx.rng, mode);
+  if (d.kept === 1 && attacker.effects.includes("lucky")) { const re = rollD20(ctx.rng); d = { kept: re.kept, dice: [...d.dice, ...re.dice] }; m.reasons.push("+Lucky reroll"); }
   const bless = attacker.effects.some((e) => e.startsWith("bless")) ? roll("1d4", ctx.rng).total : 0;
-  const mod = opt.toHit + bless;
-  const total = d.kept + mod;
+  let mod = opt.toHit + bless;
+  let total = d.kept + mod;
   const ac = target.ac + COVER_AC[m.cover];
-  const hit = d.kept === 20 || (d.kept !== 1 && total >= ac);
-  const crit = d.kept === 20 || (hit && m.autoCrit);
+  const critMin = opt.weapon ? Number(/^crit:(\d+)/.exec(attacker.effects.find((e) => e.startsWith("crit:")) ?? "")?.[1] ?? 20) : 20;
+  let hit = d.kept >= critMin || (d.kept !== 1 && total >= ac);
+  if (!hit && d.kept !== 1) { const add = useInspiration(ctx, s, attacker, ac - total); if (add) { mod += add; total += add; hit = total >= ac; } }
+  if (!hit && d.kept !== 1) { const add = optionPrecision(ctx, s, attacker, target, opt, ac - total); if (add) { mod += add; total += add; hit = total >= ac; m.reasons.push(`+Precision Attack ${add}`); } }
+  const crit = d.kept >= critMin || (hit && m.autoCrit);
   delete attacker.turn.helpedBy;
   const wasHidden = attacker.hiddenStealth !== undefined;
   delete attacker.hiddenStealth;
-  const outcome: RollEvent["outcome"] = d.kept === 20 ? "crit" : d.kept === 1 ? "fumble" : hit ? "hit" : "miss";
+  if (isRaging(attacker) && target.side !== attacker.side) addFlag(attacker, "rage-kept");
+  const outcome: RollEvent["outcome"] = crit ? "crit" : d.kept === 1 ? "fumble" : hit ? "hit" : "miss";
   const ev = d20Event("attack", `${attacker.name} → ${target.name} (${opt.name})`, d, mod, { against: { label: "AC", value: ac }, outcome });
   const notes = [m.cover !== "none" ? `${m.cover} cover +${COVER_AC[m.cover]} AC` : "", wasHidden ? "from hiding" : "", ...m.reasons].filter(Boolean).join(", ");
   const head = `${attacker.name} attacks ${target.name} with ${opt.name}${mode === "advantage" ? " (adv)" : mode === "disadvantage" ? " (dis)" : ""}: ${total} vs AC ${ac}`;
-  if (!hit) { log(s, `${head} — miss.${notes ? ` [${notes}]` : ""}`, "miss", [ev]); return { hit, crit: false, roll: d.kept, total, damage: 0 }; }
+  const reachNow = Boolean(opt.melee && distance(attacker.pos, target.pos) <= opt.reach);
+  const rider = armedRider(attacker, opt, reachNow);
+  if (rider && (rider.spec.effect === "lightning" || rider.spec.effect === "zephyr")) {
+    // These fire on the attack itself, hit or miss.
+    attacker.effects = attacker.effects.filter((e) => e !== rider.tag);
+    if (rider.spec.effect === "zephyr") { attacker.turn.movement += 30; log(s, `${attacker.name} moves like the wind (+30 ft this turn).`, "spell"); }
+  }
+  if (!hit) {
+    log(s, `${head} — miss.${notes ? ` [${notes}]` : ""}`, "miss", [ev]);
+    const dmg = rider?.spec.effect === "lightning" ? lightningArrow(ctx, s, attacker, target, rider, false, false) : 0;
+    optionAfterMiss(ctx, s, attacker, target, opt);
+    return { hit, crit: false, roll: d.kept, total, damage: dmg };
+  }
   log(s, `${head} — ${crit ? "CRITICAL HIT" : "hit"}.${notes ? ` [${notes}]` : ""}`, "hit", [ev]);
-  let damage = rollAndApplyDamage(ctx, s, attacker, target, opt.damage, crit, opt.magical, opt.name);
-  damage += sneakAttack(ctx, s, attacker, target, opt, mode === "advantage", crit);
+  // Defensive reactions of the target: Uncanny Dodge halves an attack's damage; Deflect Missiles cuts a ranged weapon attack's damage.
+  const canReact = target.turn.reaction && conscious(target) && !isIncapacitated(target) && !target.effects.includes("staggered");
+  let halve = false;
+  let reduce = 0;
+  const missile = opt.ranged && !opt.melee && opt.damage.some((p) => ["piercing", "bludgeoning", "slashing"].includes(p.type));
+  if (canReact && missile && target.effects.includes("deflect-missiles")) {
+    target.turn.reaction = false;
+    const r = roll("1d10", ctx.rng);
+    reduce = r.total + abilityMod(target.abilities.dex) + target.level;
+    log(s, `${target.name} deflects the missile (−${reduce}).`, "info", [{ kind: "check", label: "Deflect Missiles", sides: 10, dice: [...r.rolls], kept: [...r.rolls], modifier: reduce - r.total, total: reduce, outcome: "info" }]);
+  } else if (canReact && target.effects.includes("uncanny-dodge") && canSee(s, target, attacker)) {
+    target.turn.reaction = false;
+    halve = true;
+    log(s, `${target.name} uses Uncanny Dodge.`, "info");
+  } else if (canReact) reduce += optionDefend(ctx, s, target, attacker, opt);
+  const meleeWeapon = Boolean(opt.weapon && reachNow);
+  if (rider?.spec.effect === "lightning") return { hit, crit, roll: d.kept, total, damage: lightningArrow(ctx, s, attacker, target, rider, true, crit) };
+  const weaponDie = parseDice(opt.damage[0]?.dice ?? "1").sides;
+  const brutal = meleeWeapon && weaponDie > 0 ? Number(/^brutal:(\d+)/.exec(attacker.effects.find((e) => e.startsWith("brutal:")) ?? "")?.[1] ?? 0) + (attacker.effects.includes("savage-attacks") ? 1 : 0) : 0;
+  let damage = rollAndApplyDamage(ctx, s, attacker, target, opt.damage, crit, opt.magical, opt.name, {
+    rage: isRaging(attacker) && meleeWeapon && opt.ability === "str", rerollLow: opt.rerollLow, extraDice: brutal, halve, reduce,
+  });
+  damage += sneakAttack(ctx, s, attacker, target, opt, mode, crit, halve);
+  if (meleeWeapon && !target.dead) damage += smite(ctx, s, attacker, target, crit, halve);
+  // Symbiotic Entity (TCE p.37; poison in GGR p.27): melee weapon attacks deal an extra 1d6 on a hit.
+  const spores = symbioticType(attacker);
+  if (spores && meleeWeapon && !target.dead) damage += rollAndApplyDamage(ctx, s, attacker, target, [{ dice: "1d6", type: spores }], crit, true, "Symbiotic Entity", { halve });
+  if (meleeWeapon && !target.dead && target.hp > 0) stunningStrike(ctx, s, attacker, target);
+  if (rider && alive(target)) damage += fireRider(ctx, s, attacker, target, rider, crit);
+  if (!target.dead) damage += optionOnHit(ctx, s, attacker, target, opt, crit, total);
   if (opt.extra && !target.dead) applyExtra(ctx, s, attacker, target, opt);
   return { hit, crit, roll: d.kept, total, damage };
 }
 
+// ---------------------------------------------------------------- weapon riders (smite spells and kin)
+
+interface ArmedRider { tag: string; spell: string; slot: number; dc: number; level: number; spec: RiderSpec }
+
+/** The rider spell `attacker` has armed that this weapon attack sets off, if any. */
+function armedRider(attacker: Combatant, opt: AttackOption, reachNow: boolean): ArmedRider | null {
+  if (!opt.weapon) return null;
+  for (const tag of attacker.effects) {
+    const r = parseRiderTag(tag);
+    const spec = r && riderSpec(r.spell);
+    if (!r || !spec) continue;
+    const fits = spec.weapon === "any" || (spec.weapon === "melee" ? reachNow : opt.ranged && !reachNow);
+    if (!fits) continue;
+    const level = { "searing smite": 1, "thunderous smite": 1, "wrathful smite": 1, "branding smite": 2, "blinding smite": 3, "staggering smite": 4, "banishing smite": 5, "ensnaring strike": 1, "hail of thorns": 1, "lightning arrow": 3, "zephyr strike": 1 }[r.spell.toLowerCase()] ?? 1;
+    return { tag, spell: r.spell, slot: r.slot, dc: r.dc, level, spec };
+  }
+  return null;
+}
+
+/** The rider spell is spent: either it keeps its lingering effect (and concentration) or it ends now. */
+function finishRider(s: CombatState, attacker: Combatant, r: ArmedRider, linger: boolean): void {
+  attacker.effects = attacker.effects.filter((e) => e !== r.tag);
+  if (!linger && attacker.concentration?.spell === r.spell) endConcentration(s, attacker, `${attacker.name}'s ${r.spell} is spent.`);
+}
+
+function riderDamage(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, r: ArmedRider, dice: string, crit: boolean): number {
+  return rollAndApplyDamage(ctx, s, attacker, target, [{ dice, type: r.spec.type ?? "force" }], crit, true, r.spell);
+}
+
+/** Moves `t` up to `feet` straight away from `from`, stopping at walls, other creatures and the map's edge. */
+export function pushAway(s: CombatState, from: Pos, t: Combatant, feet: number): number {
+  const dx = Math.sign(t.pos.x - from.x), dy = Math.sign(t.pos.y - from.y);
+  if (dx === 0 && dy === 0) return 0;
+  let moved = 0;
+  for (let i = 0; i < Math.floor(feet / 5); i++) {
+    const next = { x: t.pos.x + dx, y: t.pos.y + dy };
+    if (next.x < 0 || next.y < 0 || next.x >= s.env.width || next.y >= s.env.height || !propsAt(s.env, next).passable || s.combatants.some((o) => o.id !== t.id && alive(o) && samePos(o.pos, next))) break;
+    t.pos = next;
+    moved += 5;
+  }
+  return moved;
+}
+
+/** Applies an armed rider after a weapon hit. Returns the extra damage dealt. */
+function fireRider(ctx: Ctx, s: CombatState, a: Combatant, t: Combatant, r: ArmedRider, crit: boolean): number {
+  const spec = r.spec;
+  const big = ["large", "huge", "gargantuan"].includes(t.size);
+  let dmg = 0;
+  const dice = scaleRiderDice(spec.dice ?? "0d6", spec.perSlot, r.level, r.slot, spec.maxDice);
+  const saveVs = (ability: Ability, against: string[], advantage = false): boolean =>
+    rollSave(ctx, s, t, ability, r.dc, { magic: true, label: `${t.name} ${ability.toUpperCase()} save vs ${r.spell}`, against, advantage }).success;
+  if (!["vines", "burst"].includes(spec.effect)) dmg += riderDamage(ctx, s, a, t, r, dice, crit);
+  if (!alive(t)) { finishRider(s, a, r, false); return dmg; }
+  const track = (): void => { if (a.concentration && !a.concentration.targets.includes(t.id)) a.concentration.targets.push(t.id); };
+  switch (spec.effect) {
+    case "burning":
+      t.effects.push(`burning:${r.dc}@${a.id}`); track();
+      log(s, `${t.name} bursts into flame.`, "spell");
+      finishRider(s, a, r, true); break;
+    case "push-prone": {
+      if (!saveVs("str", ["prone"])) {
+        const ft = pushAway(s, a.pos, t, 10);
+        addCondition(t, { name: "prone" });
+        log(s, `Thunder hurls ${t.name}${ft ? ` ${ft} ft` : ""} and knocks it prone.`, "condition");
+      }
+      finishRider(s, a, r, false); break;
+    }
+    case "frightened":
+    case "blinded": {
+      const cond = spec.effect;
+      if (!saveVs(spec.save as Ability, [cond])) {
+        // Wrathful Smite's "action to steel its resolve" is played as a Wisdom save at the end of each of its turns.
+        if (addCondition(t, { name: cond, sourceId: a.id, saveEnd: { ability: spec.save as Ability, dc: r.dc } })) { log(s, `${t.name} is ${cond}.`, "condition"); track(); }
+        finishRider(s, a, r, true);
+      } else finishRider(s, a, r, false);
+      break;
+    }
+    case "staggered":
+      if (!saveVs("wis", [])) { if (!t.effects.includes("staggered")) t.effects.push("staggered"); t.turn.reaction = false; log(s, `${t.name} reels: disadvantage on attacks and no reactions until the end of its next turn.`, "condition"); }
+      finishRider(s, a, r, false); break;
+    case "visible":
+      if (hasCondition(t, "invisible")) { removeCondition(t, "invisible"); log(s, `${t.name} is outlined in astral light.`, "spell"); }
+      t.effects.push(`branded@${a.id}`); track();
+      finishRider(s, a, r, true); break;
+    case "banish":
+      if (t.hp <= 50) { t.flags.push("banished"); track(); log(s, `${t.name} is banished while ${a.name} holds the spell!`, "spell"); finishRider(s, a, r, true); }
+      else finishRider(s, a, r, false);
+      break;
+    case "vines":
+      if (!saveVs("str", ["restrained"], big)) {
+        addCondition(t, { name: "restrained", sourceId: a.id, saveEnd: { ability: "str", dc: r.dc } });
+        t.effects.push(`vines:${dice}@${a.id}`); track();
+        log(s, `Thorny vines restrain ${t.name}.`, "condition");
+        finishRider(s, a, r, true);
+      } else { log(s, `The vines shrivel away from ${t.name}.`, "spell"); finishRider(s, a, r, false); }
+      break;
+    case "burst": {
+      const victims = s.combatants.filter((c) => alive(c) && (c.id === t.id || distance(c.pos, t.pos) <= (spec.radius ?? 5)));
+      log(s, `Thorns rain around ${t.name}.`, "spell");
+      finishRider(s, a, r, false);
+      dmg += riderBurst(ctx, s, a, victims, r, dice);
+      break;
+    }
+    case "zephyr":
+      finishRider(s, a, r, true); break;
+    default: finishRider(s, a, r, false);
+  }
+  return dmg;
+}
+
+/** Each victim makes the rider's save; full damage on a failure, half on a success. One roll is shared. */
+function riderBurst(ctx: Ctx, s: CombatState, a: Combatant, victims: Combatant[], r: ArmedRider, dice: string): number {
+  const rolled = roll(dice, ctx.rng);
+  let sum = 0;
+  for (const v of victims) {
+    const ok = rollSave(ctx, s, v, "dex", r.dc, { magic: true, label: `${v.name} DEX save vs ${r.spell}`, against: [r.spec.type ?? ""] }).success;
+    const amount = saveDamage(v, "dex", ok, rolled.total, true);
+    if (amount > 0) { log(s, `${r.spell} deals ${amount} ${r.spec.type} to ${v.name}.`, "damage"); sum += applyDamage(ctx, s, v, amount, r.spec.type ?? "force", { magical: true, source: r.spell }); }
+  }
+  return sum;
+}
+
+/** Lightning Arrow: the shot deals lightning instead of its weapon damage (half on a miss), then a burst within 10 ft of the target. */
+function lightningArrow(ctx: Ctx, s: CombatState, a: Combatant, t: Combatant, r: ArmedRider, hit: boolean, crit: boolean): number {
+  const dice = scaleRiderDice("4d8", "1d8", 3, r.slot);
+  let dmg = 0;
+  finishRider(s, a, r, false);
+  if (hit) dmg += riderDamage(ctx, s, a, t, r, dice, crit);
+  else {
+    const half = Math.floor(roll(dice, ctx.rng).total / 2);
+    if (half > 0) { log(s, `The bolt still grazes ${t.name} for ${half} lightning.`, "damage"); dmg += applyDamage(ctx, s, t, half, "lightning", { magical: true, source: r.spell }); }
+  }
+  const area = scaleRiderDice("2d8", "1d8", 3, r.slot);
+  const victims = s.combatants.filter((c) => alive(c) && c.id !== t.id && distance(c.pos, t.pos) <= 10);
+  if (victims.length) dmg += riderBurst(ctx, s, a, victims, r, area);
+  return dmg;
+}
+
+/** Start-of-turn harm from lingering riders: Searing Smite's flames and Ensnaring Strike's vines. */
+function riderTurnStart(ctx: Ctx, s: CombatState, c: Combatant): void {
+  for (const e of c.effects.filter((x) => x.startsWith("burning:") || x.startsWith("vines:"))) {
+    const casterId = e.slice(e.indexOf("@") + 1);
+    const caster = s.combatants.find((x) => x.id === casterId);
+    if (e.startsWith("burning:")) {
+      const dc = Number(/^burning:(\d+)/.exec(e)?.[1] ?? 10);
+      if (rollSave(ctx, s, c, "con", dc, { magic: true, label: `${c.name} CON save vs Searing Smite`, against: ["fire"] }).success) {
+        c.effects = c.effects.filter((x) => x !== e);
+        log(s, `${c.name} beats out the flames.`, "spell");
+        if (caster?.concentration?.spell === "Searing Smite") endConcentration(s, caster, `${caster.name}'s Searing Smite ends.`);
+      } else {
+        const r = roll("1d6", ctx.rng);
+        log(s, `${c.name} burns for ${r.total} fire.`, "damage", [{ kind: "damage", label: "Searing Smite fire", sides: 6, dice: [...r.rolls], kept: [...r.rolls], modifier: 0, total: r.total, outcome: "info" }]);
+        applyDamage(ctx, s, c, r.total, "fire", { magical: true, source: "Searing Smite" });
+      }
+    } else if (!c.conditions.some((x) => x.name === "restrained" && x.sourceId === casterId)) {
+      c.effects = c.effects.filter((x) => x !== e);
+    } else {
+      const dice = /^vines:([^@]+)/.exec(e)?.[1] ?? "1d6";
+      const r = roll(dice, ctx.rng);
+      log(s, `Thorny vines tear ${c.name} for ${r.total} piercing.`, "damage");
+      applyDamage(ctx, s, c, r.total, "piercing", { magical: true, source: "Ensnaring Strike" });
+    }
+    if (c.dead) return;
+  }
+}
+
+/** Creature type of a combatant ("undead", "fiend"...) from its stat block; "humanoid" for characters. */
+export function creatureType(ctx: Ctx, c: Combatant): string {
+  if (c.wildShape) return (ctx.data.monsters.find(c.wildShape.form)?.type ?? "beast").toLowerCase();
+  return c.kind === "monster" ? (ctx.data.monsters.find(c.ref)?.type ?? "").toLowerCase() : "humanoid";
+}
+
+/**
+ * Divine Smite on a melee weapon hit: spend a spell slot for 2d8 radiant + 1d8 per slot level above 1st (max 5d8), +1d8 against
+ * undead and fiends; dice double on a crit. Players switch it on ("smite-on" flag, lowest slot); companions smite on a crit, against
+ * undead/fiends or a tough foe, with their highest slot up to 4th. Improved Divine Smite adds 1d8 radiant to every melee weapon hit.
+ */
+function smite(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, crit: boolean, halve: boolean): number {
+  let dice = 0;
+  const undead = /undead|fiend/.test(creatureType(ctx, target));
+  if (attacker.effects.includes("improved-smite")) dice += 1;
+  let note = "";
+  if (attacker.effects.includes("divine-smite")) {
+    const available = attacker.slots.map((n, i) => (n > 0 ? i + 1 : 0)).filter((l) => l > 0);
+    let level = 0;
+    if (attacker.kind === "pc") { if (attacker.flags.includes("smite-on")) level = available[0] ?? 0; }
+    else if (attacker.kind === "companion" && available.length > 0) {
+      const tough = target.hp >= 15 || target.maxHp >= 30;
+      if (crit || undead || tough) level = crit ? Math.max(...available.filter((l) => l <= 4), available[0] as number) : (available[0] as number);
+    }
+    if (level > 0) {
+      attacker.slots[level - 1] = (attacker.slots[level - 1] as number) - 1;
+      dice += Math.min(5, 1 + level) + (undead ? 1 : 0);
+      note = ` (Divine Smite, level ${level} slot)`;
+    }
+  }
+  if (dice === 0) return 0;
+  const expr = `${crit ? dice * 2 : dice}d8`;
+  const r = roll(expr, ctx.rng);
+  const amount = halve ? Math.floor(r.total / 2) : r.total;
+  log(s, `${attacker.name}'s blade blazes with radiance for ${amount}${note}!`, "hit", [{ kind: "damage", label: note ? "Divine Smite" : "Improved Divine Smite", sides: 8, dice: [...r.rolls], kept: [...r.rolls], modifier: 0, total: r.total, outcome: crit ? "crit" : "info" }]);
+  return applyDamage(ctx, s, target, amount, "radiant", { crit, magical: true, source: "Divine Smite" });
+}
+
+/**
+ * Stunning Strike: after a melee weapon hit, spend 1 ki; the target makes a Con save against the ki DC or is stunned until the end
+ * of the monk's next turn. Players switch it on ("stun-on" flag); companions use it on a foe that is not yet stunned and is worth it.
+ */
+function stunningStrike(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant): void {
+  if (!attacker.effects.includes("stunning-strike") || (attacker.uses["feat:Ki"] ?? 0) < 1 || hasCondition(target, "stunned")) return;
+  const want = attacker.kind === "pc" ? attacker.flags.includes("stun-on") : attacker.kind === "companion" && target.hp >= 12 && (attacker.uses["feat:Ki"] ?? 0) >= 2;
+  if (!want) return;
+  attacker.uses["feat:Ki"] = (attacker.uses["feat:Ki"] as number) - 1;
+  const dc = Number(/^ki-dc:(\d+)/.exec(attacker.effects.find((e) => e.startsWith("ki-dc:")) ?? "")?.[1] ?? 10);
+  log(s, `${attacker.name} attempts a Stunning Strike (1 ki).`, "info");
+  if (rollSave(ctx, s, target, "con", dc, { label: `${target.name} CON save vs Stunning Strike` }).success) return;
+  if (addCondition(target, { name: "stunned", sourceId: attacker.id, expiresRound: s.round + 1 })) log(s, `${target.name} is stunned!`, "condition");
+}
+
 /** Rogue Sneak Attack: once per turn on a finesse/ranged hit with advantage, or with an able enemy of the target adjacent to it. */
-function sneakAttack(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption, advantage: boolean, crit: boolean): number {
+function sneakAttack(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption, mode: "normal" | "advantage" | "disadvantage", crit: boolean, halve: boolean): number {
   if (!attacker.effects.includes("sneak-attack") || attacker.flags.includes("sneak-used") || target.dead) return 0;
-  if (!(opt.finesse || opt.ranged)) return 0;
+  if (!(opt.finesse || (opt.ranged && !opt.melee) || (opt.ranged && opt.weapon))) return 0;
+  if (mode === "disadvantage") return 0;
   const ally = alliesOf(s, attacker).some((a) => conscious(a) && distance(a.pos, target.pos) <= 5 && !isIncapacitated(a));
-  if (!(advantage || ally)) return 0;
+  if (!(mode === "advantage" || ally)) return 0;
   const dice = attacker.effects.find((e) => e.startsWith("sneak:"))?.split(":")[1] ?? "1d6";
   attacker.flags.push("sneak-used");
   const expr = crit ? critDice(dice) : dice;
   const r = roll(expr, ctx.rng);
-  log(s, `${attacker.name} lands a Sneak Attack for ${r.total}!`, "hit", [{ kind: "damage", label: "Sneak Attack", sides: parseDice(expr).sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier, total: r.total, outcome: "crit" }]);
-  return applyDamage(ctx, s, target, r.total, opt.damage[0]?.type ?? "piercing", { crit, magical: opt.magical, source: "Sneak Attack" });
+  const amount = halve ? Math.floor(r.total / 2) : r.total;
+  log(s, `${attacker.name} lands a Sneak Attack for ${amount}!`, "hit", [{ kind: "damage", label: "Sneak Attack", sides: parseDice(expr).sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier, total: r.total, outcome: "crit" }]);
+  return applyDamage(ctx, s, target, amount, opt.damage[0]?.type ?? "piercing", { crit, magical: opt.magical, source: "Sneak Attack" });
 }
 
 /** Applies rider effects parsed from `extra` text: "DC 13 CON saving throw or poisoned", "grappled (escape DC 12)", etc. */
@@ -747,7 +1276,7 @@ function applyExtra(ctx: Ctx, s: CombatState, attacker: Combatant, target: Comba
   if (saveM) {
     const dc = Number(saveM[1]);
     const ab = saveM[2] as Ability;
-    const r = rollSave(ctx, s, target, ab, dc, { label: `${target.name} ${ab.toUpperCase()} save vs ${opt.name}` });
+    const r = rollSave(ctx, s, target, ab, dc, { label: `${target.name} ${ab.toUpperCase()} save vs ${opt.name}`, against: conds });
     if (r.success) return;
     for (const c of conds) if (addCondition(target, { name: c, sourceId: attacker.id, saveEnd: { ability: ab, dc } })) log(s, `${target.name} is ${c}.`, "condition");
   } else if (text.includes("grappled")) {
@@ -788,18 +1317,27 @@ function applyEnterEffects(ctx: Ctx, s: CombatState, c: Combatant): void {
 
 // ---------------------------------------------------------------- turn flow
 
-const effectiveSpeed = (c: Combatant): number => {
+export const effectiveSpeed = (c: Combatant): number => {
   if (hasCondition(c, "grappled") || hasCondition(c, "restrained") || c.exhaustion >= 5 || isIncapacitated(c)) return 0;
-  const base = c.flying ? Math.max(c.flySpeed, c.speed) : c.speed;
+  const base = Math.max(0, (c.flying ? Math.max(c.flySpeed, c.speed) : c.speed) - optionSpeedPenalty(c));
   return c.exhaustion >= 2 ? Math.floor(base / 2) : base;
 };
 
 /** Resets per-turn resources, handles surprise, death saves and recharge rolls. */
 export function beginTurn(ctx: Ctx, s: CombatState): void {
   const c = currentActor(s);
+  if (!c.dead) formsTurnStart(s, c);
   c.turn = { action: true, bonus: true, reaction: true, movement: effectiveSpeed(c), dodging: false, disengaged: false };
-  c.flags = c.flags.filter((f) => f !== "sneak-used" && f !== "bonus-spell" && f !== "levelled-spell");
+  c.flags = c.flags.filter((f) => f !== "sneak-used" && f !== "bonus-spell" && f !== "levelled-spell" && !f.startsWith("turn:"));
+  c.effects = c.effects.filter((e) => e !== "reckless" && e !== "patient-defense");
+  optionTurnStart(s, c);
+  const rageUntil = Number(/^rage-until:(\d+)/.exec(c.effects.find((e) => e.startsWith("rage-until:")) ?? "")?.[1] ?? Infinity);
+  if (s.round > rageUntil) endRage(s, c, "a minute has passed");
   for (const e of c.effects.filter((x) => x.startsWith("ac+") && x.includes(":until-turn"))) { c.ac -= acEffectBonus(e); c.effects.splice(c.effects.indexOf(e), 1); }
+  if (c.dead) return;
+  if (c.effects.includes("staggered")) c.turn.reaction = false;
+  if (c.concentration?.spell.toLowerCase() === "zephyr strike") c.turn.disengaged = true;
+  riderTurnStart(ctx, s, c);
   if (c.dead) return;
   if (c.flags.includes("surprised")) { c.turn = { action: false, bonus: false, reaction: false, movement: 0, dodging: false, disengaged: false }; log(s, `${c.name} is surprised and loses the turn.`, "condition"); return; }
   if (c.hp <= 0 && c.kind !== "monster") { deathSave(ctx, s, c); return; }
@@ -836,6 +1374,9 @@ function deathSave(ctx: Ctx, s: CombatState, c: Combatant): void {
 export function endTurn(ctx: Ctx, s: CombatState): void {
   const c = currentActor(s);
   c.flags = c.flags.filter((f) => f !== "surprised");
+  optionTurnEnd(s, c);
+  if (c.effects.includes("staggered")) { c.effects = c.effects.filter((e) => e !== "staggered"); log(s, `${c.name} steadies.`, "condition"); }
+  if (isRaging(c)) { if (!c.flags.includes("rage-kept")) endRage(s, c, "no attack or damage since last turn"); else c.flags = c.flags.filter((f) => f !== "rage-kept"); }
   for (const cond of [...c.conditions]) {
     if (cond.expiresRound !== undefined && s.round >= cond.expiresRound) { removeCondition(c, cond.name); log(s, `${c.name} is no longer ${cond.name}.`, "condition"); continue; }
     if (cond.saveEnd) {
@@ -856,7 +1397,7 @@ export function endTurn(ctx: Ctx, s: CombatState): void {
 
 /** "victory" when every foe is dead; "defeat" when every party member is dead (permadeath: unconscious members may still be saved). */
 export function evaluateOutcome(s: CombatState): void {
-  if (s.combatants.filter((c) => c.side === "foes").every((c) => c.dead)) s.over = "victory";
+  if (s.combatants.filter((c) => c.side === "foes").every((c) => !alive(c))) s.over = "victory";
   else if (s.combatants.filter((c) => c.side === "party").every((c) => c.dead || (c.hp <= 0 && !conscious(c) && c.stable && false))) s.over = "defeat";
   else if (s.combatants.filter((c) => c.side === "party").every((c) => c.dead || c.hp <= 0)) {
     // Everyone left is down: the fight is lost unless an unstable member could still be revived by a conscious ally (none exist).
@@ -866,7 +1407,7 @@ export function evaluateOutcome(s: CombatState): void {
 
 /** XP value of the defeated monsters (from stat blocks). */
 export function victoryXp(data: GameData, s: CombatState): number {
-  return s.combatants.filter((c) => c.kind === "monster" && c.dead).reduce((sum, c) => { const m = data.monsters.find(c.ref); return sum + (m?.xp ?? XP_BY_CR[m?.cr ?? "0"] ?? 0); }, 0);
+  return s.combatants.filter((c) => c.kind === "monster" && !alive(c)).reduce((sum, c) => { const m = data.monsters.find(c.ref); return sum + (m?.xp ?? XP_BY_CR[m?.cr ?? "0"] ?? 0); }, 0);
 }
 
 // ---------------------------------------------------------------- player actions
@@ -952,6 +1493,7 @@ export function attackAction(ctx: Ctx, s: CombatState, c: Combatant, targetId: s
   need(!isIncapacitated(c), `${c.name} cannot act`);
   const opt = c.attacks.find((a) => a.name === optionName);
   if (!opt) throw new Error(`${c.name} has no attack "${optionName}"`);
+  need(!opt.offHand, `${opt.name} is a bonus-action attack after the Attack action`);
   const target = byId(s, targetId);
   need(alive(target), `${target.name} is already dead`);
   const steps = opt.kind === "multiattack" ? (opt.plan ?? []).flatMap((p) => Array.from({ length: p.count }, () => p.option)) : [opt.name];
@@ -959,6 +1501,9 @@ export function attackAction(ctx: Ctx, s: CombatState, c: Combatant, targetId: s
   const blocked = attackBlockedReason(s, c, target, first);
   if (blocked) throw new Error(blocked);
   c.turn.action = false;
+  addFlag(c, "turn:attacked");
+  if (opt.monk || (opt.kind === "multiattack" && steps.some((x) => c.attacks.find((a) => a.name === x)?.monk))) addFlag(c, "turn:monk-attacked");
+  if (steps.some((x) => c.attacks.find((a) => a.name === x)?.melee)) addFlag(c, "turn:melee-attacked");
   const results: AttackResult[] = [];
   for (const step of steps) {
     if (target.dead || (target.hp <= 0 && target.kind === "monster")) break;
@@ -1028,9 +1573,18 @@ export function syncBack(data: GameData, s: CombatState, chars: readonly Charact
     if (c.side !== "party") continue;
     const ch = chars.find((x) => x.id === c.ref);
     if (!ch) continue;
+    // A druid leaves the battle in normal form, with the hit points that form had (PHB p.67).
+    if (c.wildShape) revertWildShape(s, c, "the fight is over");
     ch.hp.current = c.dead ? 0 : c.hp;
     ch.hp.temp = c.temp;
     maxSlots(data, ch).forEach((m, i) => { ch.slotsUsed[i] = Math.max(0, m - (c.slots[i] ?? 0)); });
+    const used: Record<string, number> = {};
+    for (const [name, pool] of Object.entries(featurePools(data, ch))) {
+      const left = c.uses[poolKey(name)];
+      if (left !== undefined && pool.max - left > 0) used[name] = pool.max - left;
+    }
+    if (c.uses["relentless-rage"]) used["Relentless Rage"] = c.uses["relentless-rage"];
+    if (Object.keys(used).length > 0) ch.featureUses = used; else delete ch.featureUses;
     if (c.dead) dead.push(ch);
   }
   return { dead };

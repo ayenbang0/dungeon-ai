@@ -1,0 +1,114 @@
+# Aristocrat Contact (tasha-s-cauldron-of-everything pp91-91) tables=[{'kind': 'roll', 'name': 'Aristocrat Contact', 'die': 6}]
+[p91 s8.4] Salary. Your employment under an aristocratic
+[p91 s8.4] patron brings an income of 1 gp per day, or enough
+[p91 s8.4] to maintain a modest lifestyle. At the DM's discre
+[p91 s8.4] tion, your salary increases or decreases depending
+[p91 s8.4] on the aristocrat's nature, the type of work, and the
+[p91 s8.4] length of your employment.
+[p91 s11.2] ARISTOCRAT CONTACT
+[p91 s11.2] Aside from a few exceptions, aristocrats prefer to
+[p91 s9.4] have someone else handle communication with the
+[p91 s9.4] hired help. As a result, you communicate with an
+[p91 s9.4] intermediary who serves as a go-between in your
+[p91 s9.4] dealings with your patron.
+[p91 s9.4] Roll or pick from the Aristocrat Contact table to
+[p91 s9.4] determine who serves as your patron's proxy.
+[p91 s10.6] ARISTOCRAT CONTACT
+[p91 s10.6] d6 Contact
+[p91 s10.6] Common Contact. A servant with ambitions toward
+[p91 s8.1] a title works as a go-between for your patron.
+[p91 s8.1] 2
+[p91 s8.1] Professional. A level-headed advisor or manager of
+[p91 s8.1] your patron's business directs you in keeping their
+[p91 s8.1] reckless employer safe.
+[p91 s8.1] 3
+[p91 s8.1] Family Peacemaker. A naive aristocrat appointed by
+[p91 s8.1] your patron wants your assistance in keeping the
+[p91 s8.1] peace between fractious family members, which
+[p91 s8.1] isn't your patron's priority.
+[p91 s8.1] 4
+[p91 s8.1] Intimate Connection. A common-born confidant or
+[p91 s8.1] lover of your patron guides you in creating circum
+[p91 s8.1] stances to bolster the noble family's best interests.
+[p91 s6.9] S
+[p91 s6.9] Outside Insider. An outcast noble favored by your
+[p91 s8.1] patron works with you to uphold their family's inter
+[p91 s8.1] ests despite their exile.
+[p91 s8.1] 6
+[p91 s8.1] Outsider Inside. A mysterious entity manipulates
+[p91 s8.1] a noble family's fortunes. Through your patron, it
+[p91 s8.1] employs you to help guide its chosen family along a
+[p91 s8.1] centuries-long course.
+[p91 s11.2] ARISTOCRAT RETAINERS
+[p91 s11.2] Aristocrats seek agents to pursue business, polit
+[p91 s11.2] ical, criminal, or personal agendas. In return, you
+[p91 s11.2] might serve an aristocrat merely for the salary or to
+[p91 s11.2] gain access to particular tools, information, or polit
+[p91 s11.2] ical clout. Or you could be a lesser family member,
+[p91 s11.2] expected to serve the will of family leaders. Regard
+[p91 s9.4] less of your skills or social standing, aristocratic
+[p91 s9.4] patrons with enough foresight and imagination find
+[p91 s9.4] a use for agentλ from any background.
+[p91 s9.4] The Aristocrat Retainer Roles table suggests a
+[p91 s9.4] variety of parts you might play in an aristocrat's
+[p91 s9.4] agenda and the backgrounds frequently associated
+[p91 s9.4] with each role.
+[p91 s8.9] 90
+[p91 s8.9] C H A PTER 2 I GROU P PATRONS
+[p91 s10.6] ARI STOCRAT RETAINER ROLES
+[p91 s10.6] Role
+[p91 s8.1] Advisor
+[p91 s8.1] Bodyguard
+[p91 s8.1] I nformant
+[p91 s8.1] House Staff
+[p91 s8.1] Messenger
+[p91 s8.1] Family Scion
+[p91 s10.6] Backgrounds
+[p91 s8.1] Acolyte, Charlatan, Folk Hero,
+[p91 s8.1] Hermit, Sage
+[p91 s8.1] Criminal, Folk Hero, Noble,
+[p91 s8.1] Outlander, Soldier
+[p91 s8.1] Charlatan, Criminal, Entertainer,
+[p91 s8.1] Sailor, Urchin
+[p91 s8.1] Entertainer, Guild Artisan, Sailor,
+[p91 s8.1] Soldier, Urchin
+[p91 s8.1] Charlatan, Entertainer, Outlander,
+[p91 s8.1] Sailor, Urchin
+[p91 s8.1] Any
+[p91 s11.2] ARISTOCRAT QUESTS
+[p91 s11.2] A missive from your patron proffers a different kind
+[p91 s11.2] of mission each time. For one assignment, you act
+[p91 s11.2] as an envoy during delicate trade negotiations; the
+[p91 s11.2] next, you're sent trekking through mountain passes
+[p91 s11.2] to gather a favorite flower for a party. Foes are end
+[p91 s11.2] less, and yesterday's ally might be tomorrow's tar
+[p91 s11.2] get. The only things that are certain are the variety
+[p91 s11.2] of your patron's whims and that tomorrow there will
+[p91 s11.2] surely be more.
+[p91 s9.4] The Aristocrat Quests table presents the sorts
+[p91 s9.4] of work you might conduct at your highborn pa
+[p91 s9.4] tron's request.
+[p91 s10.6] ARISTOCRAT QU ESTS
+[p91 s10.6] d6 Quest
+[p91 s10.6] Noble Union. You work within multiple noble fac
+[p91 s8.1] tions to unite rival families.
+[p91 s9.1] 2
+[p91 s9.1] Business Breakthrough. You track down and obtain
+[p91 s8.1] a wonder your patron believes is the key to their
+[p91 s8.1] financial fortunes.
+[p91 s8.1] 3
+[p91 s8.1] Sabotage Rival. You break into the business or es
+[p91 s8.1] tate of an enemy noble family and u ndermine their
+[p91 s8.1] political or professional ventures.
+[p91 s8.1] 4
+[p91 s8.1] Lost Lineage. You seek evidence of a lost branch of
+[p91 s8.1] a noble family or proof that individuals don't pos
+[p91 s8.1] sess a noble pedigree.
+[p91 s6.9] S
+[p91 s6.9] Origin of Nobility. You reveal the secret reason why
+[p91 s8.1] certain individuals were elevated to noble status
+[p91 s8.1] and how they will soon fulfill their purpose.
+[p91 s8.1] 6
+[p91 s8.1] The New Nobility. You recreate the remarkable
+[p91 s8.1] event that granted today's noble families their spe
+[p91 s8.1] cial standing, enabling the rise of new nobles.

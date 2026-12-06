@@ -9,41 +9,36 @@
   "Ahmaergo",
   "Ahmed Noke",
   "Ammalia Cassalanter",
-  "Apprentice Wizard",
-  "Aurinax",
   "Barnibus Blastwind",
   "Bed Dragon Wyrmling",
   "Black Viper",
   "Davil Starsong",
   "Drow Gunslinger",
   "Durnan",
-  "Gazer",
   "Griffon Cavalry Rider",
   "Guz",
-  "H'lam",
+  "Hlam",
   "Hrabbaz",
   "Istrid Horn",
   "Jalester Silvermane",
   "Jarlaxle Baenre",
   "Laeral Silverhand",
   "Manshoon",
-  "Martial Arts Adept",
   "Meloon Wardragon",
   "Mirt",
   "Nimblewright",
   "Remallia Haventree",
   "Skeemo Weirdbottle",
-  "Swashbuckler",
   "Tashlyn Yafeera",
   "Vajra Safahr",
   "Victoro Cassalanter",
-  "Volothamp Geddarm",
   "Walking Statue of Waterdeep",
   "Ziraj the Hunter"
  ],
  "entries": [
   {
    "name": "Ahmaergo",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -85,7 +80,7 @@
    "immunities": [],
    "conditionImmunities": [],
    "senses": [
-    "darkvision 60 ft"
+    "darkvision 60 ft."
    ],
    "passivePerception": 16,
    "languages": [
@@ -95,49 +90,43 @@
    ],
    "cr": "9",
    "xp": 5000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 194
-   },
-   "summary": "Ahmaergo is Xanathar's half-orc arena champion: a brutal pit fighter who opens with every attack he has and trusts his toughness to carry him through.",
    "traits": [
     {
      "name": "Dwarven Resilience",
-     "text": "Ahmaergo resists poison, with advantage on saves against it."
+     "text": "Advantage on saving throws against being poisoned."
     },
     {
      "name": "Indomitable (2/Day)",
-     "text": "Twice per day, Ahmaergo can reroll a failed saving throw and take the new result."
+     "text": "He can reroll a failed saving throw but must keep the new roll."
     },
     {
      "name": "Second Wind (Recharges after a Short or Long Rest)",
-     "text": "As a bonus action, Ahmaergo recovers 20 hit points, recharging on a short or long rest."
+     "text": "As a bonus action he regains 20 hit points."
     }
    ],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "Ahmaergo swings his greataxe three times."
+     "text": "Three greataxe attacks."
     },
     {
      "name": "Greataxe",
-     "text": "Greataxe blow at +9 to hit: 11 (1d12+5) slashing, plus 7 (2d6) slashing while Ahmaergo is above half health.",
      "attack": {
       "kind": "melee",
       "toHit": 9,
       "reach": "5 ft.",
-      "extra": ", plus 7 (2d6) slash ing damage if Ahmaergo has more than half his hit points remaining",
       "damage": [
        {
         "dice": "1d12+5",
         "type": "slashing"
        }
-      ]
-     }
+      ],
+      "extra": "an extra 2d6 slashing damage while Ahmaergo has more than half his hit points"
+     },
+     "text": "Melee weapon attack, +9 to hit, reach 5 ft. Hit: 1d12+5 slashing damage. An extra 2d6 slashing damage while Ahmaergo has more than half his hit points."
     },
     {
      "name": "Heavy Crossbow",
-     "text": "Ranged attack (+6 to hit, 100/400 ft.); deals 7 (1d10+2) piercing on a hit.",
      "attack": {
       "kind": "ranged",
       "toHit": 6,
@@ -148,18 +137,27 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Ranged weapon attack, +6 to hit, range 100/400 ft. Hit: 1d10+2 piercing damage."
     }
-   ]
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Xanathar's shield-dwarf majordomo and the most influential member of the Xanathar Guild after the beholder: civil on the surface, devious and corrupt underneath, and completely loyal to his master. He fights as a heavily armoured greataxe warrior.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 194
+   }
   },
   {
    "name": "Ahmed Noke",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
     "human"
    ],
-   "alignment": "neutral",
+   "alignment": "neutral evil",
    "ac": {
     "value": 12
    },
@@ -198,63 +196,15 @@
    ],
    "cr": "2",
    "xp": 450,
-   "source": {
-    "book": "the-wild-sheep-chase-v2",
-    "page": 5
-   },
-   "summary": "Ahmed Noke is the paranoid wizard of the Wild Sheep Chase: physically frail, he buffs his transformed minions (notably with enlarge) and flees on his bed-dragon when pressed.",
    "traits": [
     {
      "name": "Spellcasting",
-     "text": "Noke is a 7th-level spellcaster (Intelligence, save DC 14, +6 to hit with spells)."
+     "text": "He is a 7th-level spellcaster whose spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks), with these spells prepared. Cantrips (at will): ray of frost, mending, prestidigitation, message. First level (four slots): expeditious retreat, jump, thunderwave. Second level (three slots): enlarge/reduce, levitate. Third level (three slots): haste, slow. Fourth level (one slot): polymorph."
     }
    ],
-   "spellcasting": {
-    "ability": "int",
-    "dc": 14,
-    "attackBonus": 6,
-    "bySlotLevel": {
-     "1": {
-      "slots": 4,
-      "spells": [
-       "Expeditious Retreat",
-       "Jump",
-       "Thunderwave"
-      ]
-     },
-     "2": {
-      "slots": 3,
-      "spells": [
-       "Enlarge/Reduce",
-       "Levitate"
-      ]
-     },
-     "3": {
-      "slots": 3,
-      "spells": [
-       "Haste",
-       "Slow"
-      ]
-     },
-     "4": {
-      "slots": 1,
-      "spells": [
-       "Polymorph"
-      ]
-     }
-    },
-    "casterLevel": 7,
-    "atWill": [
-     "Ray of Frost",
-     "Mending",
-     "Prestidigitation",
-     "Message"
-    ]
-   },
    "actions": [
     {
      "name": "Dagger",
-     "text": "Melee or ranged attack (+5 to hit, 5 ft.); deals 4 (1d4+2) piercing on a hit.",
      "attack": {
       "kind": "melee-or-ranged",
       "toHit": 5,
@@ -266,12 +216,64 @@
         "type": "piercing"
        }
       ]
+     },
+     "text": "Melee or ranged weapon attack, +5 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+2 piercing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 14,
+    "attackBonus": 6,
+    "casterLevel": 7,
+    "atWill": [
+     "ray of frost",
+     "mending",
+     "prestidigitation",
+     "message"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "expeditious retreat",
+       "jump",
+       "thunderwave"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "enlarge/reduce",
+       "levitate"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "haste",
+       "slow"
+      ]
+     },
+     "4": {
+      "slots": 1,
+      "spells": [
+       "polymorph"
+      ]
      }
     }
-   ]
+   },
+   "summary": "A paranoid, resentful wizard who hates his former master Shinebright (now a sheep) and wants the sheep back; weak in melee, he buffs his minions, enlarges his bear and harries the party with ray of frost while riding his bed dragon.",
+   "source": {
+    "book": "the-wild-sheep-chase-v2",
+    "page": 5
+   }
   },
   {
    "name": "Ammalia Cassalanter",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -325,21 +327,44 @@
    ],
    "cr": "5",
    "xp": 1800,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 194
-   },
-   "summary": "Ammalia Cassalanter is a Cassalanter matriarch playing the gracious noble while quietly arranging cult business; she avoids melee and leans on enchantment magic.",
    "traits": [
     {
      "name": "Spellcasting",
-     "text": "Ammalia is a 9th-level wizard spellcaster (Intelligence, save DC 14, +6 to hit)."
+     "text": "She is a 9th-level wizard whose spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks), with these spells prepared. Cantrips (at will): friends, mage hand, mending, message. 1st level (4 slots): charm person, mage armor, magic missile. 2nd level (3 slots): hold person, invisibility, suggestion. 3rd level (3 slots): fireball, haste, tongues. 4th level (3 slots): confusion, stoneskin. 5th level (1 slot): hold monster."
     }
    ],
+   "actions": [
+    {
+     "name": "Quarterstaff",
+     "attack": {
+      "kind": "melee",
+      "toHit": 2,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6-1",
+        "type": "bludgeoning"
+       }
+      ],
+      "extra": "1d8-1 bludgeoning instead if wielded with two hands"
+     },
+     "text": "Melee weapon attack, +2 to hit, reach 5 ft. Hit: 1d6-1 bludgeoning damage. 1d8-1 bludgeoning instead if wielded with two hands."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
    "spellcasting": {
     "ability": "int",
     "dc": 14,
     "attackBonus": 6,
+    "casterLevel": 9,
+    "atWill": [
+     "friends",
+     "mage hand",
+     "mending",
+     "message"
+    ],
+    "perDay": {},
     "bySlotLevel": {
      "1": {
       "slots": 4,
@@ -378,262 +403,17 @@
        "hold monster"
       ]
      }
-    },
-    "casterLevel": 9,
-    "atWill": [
-     "friends",
-     "mage hand",
-     "mending",
-     "message"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Quarterstaff",
-     "text": "Quarterstaff strike at +2 to hit: 2 (1d6-1) bludgeoning, or 3 (1d8-1) two-handed.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 2,
-      "reach": "5 ft.",
-      "extra": ", or if used with two hands",
-      "damage": [
-       {
-        "dice": "1d6-1",
-        "type": "bludgeoning"
-       },
-       {
-        "dice": "1d8-1",
-        "type": "bludgeoning"
-       }
-      ]
-     }
     }
-   ]
-  },
-  {
-   "name": "Apprentice Wizard",
-   "size": "medium",
-   "type": "humanoid",
-   "tags": [
-    "any race"
-   ],
-   "alignment": "any alignment",
-   "ac": {
-    "value": 10
    },
-   "hp": {
-    "average": 9,
-    "dice": "2d8"
-   },
-   "speed": {
-    "walk": 30
-   },
-   "abilities": {
-    "str": 10,
-    "dex": 10,
-    "con": 10,
-    "int": 14,
-    "wis": 10,
-    "cha": 11
-   },
-   "saves": {},
-   "skills": {
-    "Arcana": 4,
-    "History": 4
-   },
-   "vulnerabilities": [],
-   "resistances": [],
-   "immunities": [],
-   "conditionImmunities": [],
-   "senses": [],
-   "passivePerception": 10,
-   "languages": [
-    "any one language (usually Common)"
-   ],
-   "cr": "1/4",
-   "xp": 50,
+   "summary": "The refined, shrewd lady of House Cassalanter, a wizard and secret worshipper of Asmodeus who with her husband Victoro traded their children's souls for wealth and power, and who plans a poisoned Founders' Day feast.",
    "source": {
     "book": "waterdeep-dragon-heist",
-    "page": 195
-   },
-   "summary": "An apprentice wizard is a junior guild mage: fragile in a fight, it hangs back and spends its two 1st-level slots (burning hands, disguise self, shield) before risking cantrips.",
-   "traits": [
-    {
-     "name": "Spellcasting",
-     "text": "The apprentice is a 1st-level wizard spellcaster (Intelligence, save DC 12, +4 to hit)."
-    }
-   ],
-   "spellcasting": {
-    "ability": "int",
-    "dc": 12,
-    "attackBonus": 4,
-    "bySlotLevel": {
-     "1": {
-      "slots": 2,
-      "spells": [
-       "burning hands",
-       "disguise self",
-       "shield"
-      ]
-     }
-    },
-    "casterLevel": 1,
-    "atWill": [
-     "fire bolt",
-     "mending",
-     "prestidigitation"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Dagger",
-     "text": "Melee or ranged attack (+2 to hit, 5 ft.); deals 2 (1d4) piercing on a hit.",
-     "attack": {
-      "kind": "melee-or-ranged",
-      "toHit": 2,
-      "reach": "5 ft.",
-      "range": "20/60 ft.",
-      "damage": [
-       {
-        "dice": "1d4",
-        "type": "piercing"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "Aurinax",
-   "size": "medium",
-   "type": "humanoid",
-   "tags": [
-    "gold dwarf"
-   ],
-   "alignment": "lawful good",
-   "ac": {
-    "value": 15,
-    "note": "chain shirt"
-   },
-   "hp": {
-    "average": 44,
-    "dice": "8d8+8"
-   },
-   "speed": {
-    "walk": 30
-   },
-   "abilities": {
-    "str": 11,
-    "dex": 14,
-    "con": 12,
-    "int": 10,
-    "wis": 13,
-    "cha": 14
-   },
-   "saves": {
-    "dex": 4,
-    "wis": 3
-   },
-   "skills": {
-    "Acrobatics": 4,
-    "Perception": 5,
-    "Performance": 6
-   },
-   "vulnerabilities": [],
-   "resistances": [],
-   "immunities": [],
-   "conditionImmunities": [],
-   "senses": [],
-   "passivePerception": 15,
-   "languages": [
-    "any two languages"
-   ],
-   "cr": "2",
-   "xp": 450,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 196
-   },
-   "summary": "Aurinax is a foppish bard NPC of Waterdeep: a talker, not a fighter, who bolsters allies with rest-song and mockery while staying out of reach.",
-   "traits": [
-    {
-     "name": "Spellcasting",
-     "text": "Aurinax is a 4th-level bard spellcaster (Charisma, save DC 12, +4 to hit)."
-    },
-    {
-     "name": "Song of Rest",
-     "text": "Allies (and Aurinax) that hear his short-rest song regain an extra 1d6 hit points when spending Hit Dice."
-    },
-    {
-     "name": "Taunt (2/Day)",
-     "text": "Twice per day as a bonus action, Aurinax taunts one hearer within 30 feet (DC 12 Charisma save) into disadvantage on checks, attacks, and saves until his next turn."
-    }
-   ],
-   "spellcasting": {
-    "ability": "cha",
-    "dc": 12,
-    "attackBonus": 4,
-    "bySlotLevel": {
-     "1": {
-      "slots": 4,
-      "spells": [
-       "charm person",
-       "healing word",
-       "heroism",
-       "sleep",
-       "thunderwave"
-      ]
-     },
-     "2": {
-      "slots": 3,
-      "spells": [
-       "invisibility",
-       "shatter"
-      ]
-     }
-    },
-    "casterLevel": 4,
-    "atWill": [
-     "friends",
-     "mage hand",
-     "vicious mockery"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Shortsword",
-     "text": "Melee attack (+4 to hit, 5 ft.); deals 5 (1d6+2) piercing on a hit.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 4,
-      "reach": "5 ft.",
-      "damage": [
-       {
-        "dice": "1d6+2",
-        "type": "piercing"
-       }
-      ]
-     }
-    },
-    {
-     "name": "Shortbow",
-     "text": "Ranged attack (+4 to hit, 80/320 ft.); deals 5 (1d6+2) piercing on a hit.",
-     "attack": {
-      "kind": "ranged",
-      "toHit": 4,
-      "range": "80/320 ft.",
-      "damage": [
-       {
-        "dice": "1d6+2",
-        "type": "piercing"
-       }
-      ]
-     }
-    }
-   ]
+    "page": 194
+   }
   },
   {
    "name": "Barnibus Blastwind",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -641,7 +421,8 @@
    ],
    "alignment": "lawful good",
    "ac": {
-    "value": 10
+    "value": 10,
+    "note": "13 with mage armor"
    },
    "hp": {
     "average": 24,
@@ -663,6 +444,7 @@
     "wis": 4
    },
    "skills": {
+    "Arcana": 5,
     "Insight": 6,
     "Investigation": 7,
     "Perception": 4
@@ -681,25 +463,48 @@
    ],
    "cr": "2",
    "xp": 450,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 196
-   },
-   "summary": "Barnibus Blastwind is a bookish wizard of Waterdeep: cautious and detection-minded, he identifies threats (and magic) before committing to a fight.",
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Barnibus carries a wand of magic detection."
+     "text": "He carries a wand of magic detection."
     },
     {
      "name": "Spellcasting",
-     "text": "Barnibus is a 7th-level wizard spellcaster (Intelligence, save DC 13, +5 to hit)."
+     "text": "He is a 7th-level wizard whose spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks), with these spells prepared. Cantrips (at will): blade ward, light, mage hand, message. 1st level (4 slots): comprehend languages, identify, mage armor, shield. 2nd level (3 slots): detect thoughts, suggestion. 3rd level (3 slots): clairvoyance, sending. 4th level (1 slot): locate creature, Otiluke's resilient sphere."
     }
    ],
+   "actions": [
+    {
+     "name": "Dagger",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 2,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d4",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee or ranged weapon attack, +2 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4 piercing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
    "spellcasting": {
     "ability": "int",
     "dc": 13,
     "attackBonus": 5,
+    "casterLevel": 7,
+    "atWill": [
+     "blade ward",
+     "light",
+     "mage hand",
+     "message"
+    ],
+    "perDay": {},
     "bySlotLevel": {
      "1": {
       "slots": 4,
@@ -731,36 +536,17 @@
        "Otiluke's resilient sphere"
       ]
      }
-    },
-    "casterLevel": 7,
-    "atWill": [
-     "blade ward",
-     "light",
-     "mage hand",
-     "message"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Dagger",
-     "text": "Melee or ranged attack (+2 to hit, 5 ft.); deals 2 (1d4) piercing on a hit.",
-     "attack": {
-      "kind": "melee-or-ranged",
-      "toHit": 2,
-      "reach": "5 ft.",
-      "range": "20/60 ft.",
-      "damage": [
-       {
-        "dice": "1d4",
-        "type": "piercing"
-       }
-      ]
-     }
     }
-   ]
+   },
+   "summary": "A prickly, secretive wizard of the Watchful Order of Magists and Protectors who investigates crimes involving magic, confiding only in his helper Saeth Cromley, a retired City Watch sergeant.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 196
+   }
   },
   {
    "name": "Bed Dragon Wyrmling",
+   "aliases": [],
    "size": "large",
    "type": "dragon",
    "tags": [],
@@ -802,16 +588,10 @@
    "languages": [],
    "cr": "4",
    "xp": 1100,
-   "source": {
-    "book": "the-wild-sheep-chase-v2",
-    "page": 5
-   },
-   "summary": "The bed-dragon wyrmling is Noke's animated bedroom furniture: a dim but loyal construct-dragon that strafes with splinter breath and favors targets that use fire.",
    "traits": [],
    "actions": [
     {
      "name": "Bite",
-     "text": "Melee attack (+6 to hit, 5 ft.); deals 15 (2d10+4) piercing on a hit.",
      "attack": {
       "kind": "melee",
       "toHit": 6,
@@ -822,21 +602,31 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 2d10+4 piercing damage."
     },
     {
      "name": "Splinter Breath",
-     "text": "The wyrmling showers a 15-foot cone with wooden splinters (recharge 5-6): DC 13 Dexterity save, 24 (7d6) piercing on failure, half on success.",
      "save": {
       "ability": "dex",
-      "dc": 13
+      "dc": 13,
+      "effect": "half damage on a successful save"
      },
-     "recharge": "5-6"
+     "recharge": "5-6",
+     "text": "It sprays wooden splinters in a 15-foot cone; each creature there makes a DC 13 Dexterity saving throw, taking 7d6 piercing damage on a failure or half as much on a success."
     }
-   ]
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Ahmed Noke's animated bed shaped like a wooden dragon, with bedsheet wings and a pillow-tipped tail; it uses its splinter breath whenever it can, favours foes who use fire, and reverts to a battered old bed if destroyed or if Noke loses concentration.",
+   "source": {
+    "book": "the-wild-sheep-chase-v2",
+    "page": 5
+   }
   },
   {
    "name": "Black Viper",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -870,7 +660,7 @@
     "Acrobatics": 7,
     "Athletics": 3,
     "Perception": 3,
-    "Hand": 7,
+    "Sleight of Hand": 7,
     "Stealth": 7
    },
    "vulnerabilities": [],
@@ -880,37 +670,32 @@
    "senses": [],
    "passivePerception": 13,
    "languages": [
-    "Common. thieves' cant"
+    "Common",
+    "thieves' cant"
    ],
    "cr": "5",
    "xp": 1800,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 197
-   },
-   "summary": "The Black Viper is Waterdeep's masked gentleman-thief: she duels with rapier and sneak attack, slips away with cunning action, and never fights fair twice.",
    "traits": [
     {
      "name": "Cunning Action",
-     "text": "On each turn, the Black Viper can Dash, Disengage, or Hide as a bonus action."
+     "text": "On each of her turns she can take the Dash, Disengage or Hide action as a bonus action."
     },
     {
      "name": "Evasion",
-     "text": "The Black Viper takes no damage on a successful Dexterity save for half, and half on a failure, unless incapacitated."
+     "text": "When an effect allows a Dexterity saving throw for half damage, she takes no damage on a success and only half on a failure; this doesn't work while she is incapacitated."
     },
     {
      "name": "Sneak Attack (1/Turn)",
-     "text": "Once per turn, her weapon hit deals an extra 14 (4d6) with advantage, or with a conscious ally beside the target and no disadvantage."
+     "text": "Once per turn she deals an extra 4d6 damage on a weapon hit if she had advantage on the attack, or if an ally of hers that isn't incapacitated is within 5 feet of the target and she doesn't have disadvantage."
     }
    ],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "The Black Viper lands three rapier strikes."
+     "text": "Three rapier attacks."
     },
     {
      "name": "Rapier",
-     "text": "Melee attack (+7 to hit, 5 ft.); deals 7 (1d6+4) piercing on a hit.",
      "attack": {
       "kind": "melee",
       "toHit": 7,
@@ -921,11 +706,11 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 1d6+4 piercing damage."
     },
     {
      "name": "Hand Crossbow",
-     "text": "Ranged attack (+7 to hit, 30/120 ft.); deals 7 (1d6+4) piercing on a hit.",
      "attack": {
       "kind": "ranged",
       "toHit": 7,
@@ -936,18 +721,26 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Ranged weapon attack, +7 to hit, range 30/120 ft. Hit: 1d6+4 piercing damage."
     }
    ],
+   "bonusActions": [],
    "reactions": [
     {
      "name": "Uncanny Dodge",
-     "text": "When an attack she can see hits her, the Black Viper halves its damage as a reaction."
+     "text": "When an attacker she can see hits her, she halves the damage from that attack."
     }
-   ]
+   ],
+   "summary": "The masked persona of a burglar and assassin who died a century ago, revived by the brash young noble Esvele Rosznar to lead a secret criminal life; a nimble rogue with rapier and hand crossbow.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 197
+   }
   },
   {
    "name": "Davil Starsong",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -989,7 +782,7 @@
    "immunities": [],
    "conditionImmunities": [],
    "senses": [
-    "darkvision 60 ft"
+    "darkvision 60 ft."
    ],
    "passivePerception": 14,
    "languages": [
@@ -1000,25 +793,48 @@
    ],
    "cr": "6",
    "xp": 2300,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 200
-   },
-   "summary": "Davil Starsong is the haunted proprietor of the Skewered Dragon: a retired adventurer turned informant who prefers talk and charm magic to blades.",
    "traits": [
     {
      "name": "Fey Ancestry",
-     "text": "Davil resists charm (advantage on saves) and cannot be magically put to sleep."
+     "text": "Advantage on saving throws against being charmed, and magic can't put him to sleep."
     },
     {
      "name": "Spellcasting",
-     "text": "Davil is a 12th-level bard spellcaster (Charisma, save DC 14, +6 to hit)."
+     "text": "He is a 12th-level bard whose spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks), with these spells prepared. Cantrips (at will): mage hand, mending, minor illusion, vicious mockery. 1st level (4 slots): cure wounds, disguise self, sleep. 2nd level (3 slots): crown of madness, invisibility, suggestion. 3rd level (3 slots): nondetection, sending, tongues. 4th level (3 slots): compulsion, freedom of movement, polymorph. 5th level (2 slots): dominate person, greater restoration. 6th level (1 slot): Otto's irresistible dance."
     }
    ],
+   "actions": [
+    {
+     "name": "Dagger",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee or ranged weapon attack, +5 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+2 piercing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
    "spellcasting": {
     "ability": "cha",
     "dc": 14,
     "attackBonus": 6,
+    "casterLevel": 12,
+    "atWill": [
+     "mage hand",
+     "mending",
+     "minor illusion",
+     "vicious mockery"
+    ],
+    "perDay": {},
     "bySlotLevel": {
      "1": {
       "slots": 4,
@@ -1026,6 +842,14 @@
        "cure wounds",
        "disguise self",
        "sleep"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "crown of madness",
+       "invisibility",
+       "suggestion"
       ]
      },
      "3": {
@@ -1057,36 +881,17 @@
        "Otto's irresistible dance"
       ]
      }
-    },
-    "casterLevel": 12,
-    "atWill": [
-     "mage hand",
-     "mending",
-     "minor illusion",
-     "vicious mockery"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Dagger",
-     "text": "Melee or ranged attack (+5 to hit, 5 ft.); deals 4 (1d4+2) piercing on a hit.",
-     "attack": {
-      "kind": "melee-or-ranged",
-      "toHit": 5,
-      "reach": "5 ft.",
-      "range": "20/60 ft.",
-      "damage": [
-       {
-        "dice": "1d4+2",
-        "type": "piercing"
-       }
-      ]
-     }
     }
-   ]
+   },
+   "summary": "A friendly, patient sun elf bard who is the Black Network's Master of Opportunities and Negotiations in Waterdeep, conducting his deals from a room and the taproom of the Yawning Portal.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 200
+   }
   },
   {
    "name": "Drow Gunslinger",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -1126,7 +931,7 @@
    "immunities": [],
    "conditionImmunities": [],
    "senses": [
-    "darkvision 120 ft"
+    "darkvision 120 ft."
    ],
    "passivePerception": 13,
    "languages": [
@@ -1135,51 +940,31 @@
    ],
    "cr": "4",
    "xp": 1100,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 202
-   },
-   "summary": "A drow gunslinger pairs elite swordplay with smuggled firearms: it keeps distance with its pistol, ignores cover, and hates daylight.",
    "traits": [
     {
      "name": "Fey Ancestry",
-     "text": "The drow resists charm (advantage on saves) and cannot be magically put to sleep."
+     "text": "Advantage on saving throws against being charmed, and magic can't put it to sleep."
     },
     {
      "name": "Gunslinger",
-     "text": "Close foes and long range do not hinder its pistol shots, and its pistol attacks ignore half and three-quarters cover."
+     "text": "Being within 5 feet of a hostile creature or shooting at long range doesn't give it disadvantage on pistol attacks, and its pistol shots ignore half and three-quarters cover."
     },
     {
      "name": "Innate Spellcasting",
-     "text": "The drow casts innately (Charisma, save DC 12, no components): dancing lights at will, plus darkness, faerie fire, and self-only levitate once per day each."
+     "text": "Its innate spellcasting ability is Charisma (spell save DC 12), needing no material components. At will: dancing lights. 1/day each: darkness, faerie fire, levitate (self only)."
     },
     {
      "name": "Sunlight Sensitivity",
-     "text": "In sunlight, the drow attacks and sight-based Perception checks suffer disadvantage."
+     "text": "In sunlight it has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
     }
    ],
-   "spellcasting": {
-    "ability": "cha",
-    "dc": 12,
-    "atWill": [
-     "dancing lights"
-    ],
-    "perDay": {
-     "1/day": [
-      "darkness",
-      "faerie fire",
-      "levitate"
-     ]
-    }
-   },
    "actions": [
     {
      "name": "Multiattack",
-     "text": "The drow fires off two shortsword cuts in close quarters."
+     "text": "Two shortsword attacks."
     },
     {
      "name": "Shortsword",
-     "text": "Melee attack (+6 to hit, 5 ft.); deals 7 (1d6+4) piercing on a hit.",
      "attack": {
       "kind": "melee",
       "toHit": 6,
@@ -1190,11 +975,11 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d6+4 piercing damage."
     },
     {
      "name": "Poisonous Pistol",
-     "text": "Ranged attack (+6 to hit, 30/90 ft.); deals 9 (1d10+4) piercing; 11 (2d10) poison on a hit.",
      "attack": {
       "kind": "ranged",
       "toHit": 6,
@@ -1209,12 +994,36 @@
         "type": "poison"
        }
       ]
-     }
+     },
+     "text": "Ranged weapon attack, +6 to hit, range 30/90 ft. Hit: 1d10+4 piercing plus 2d10 poison damage."
     }
-   ]
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 12,
+    "atWill": [
+     "dancing lights"
+    ],
+    "perDay": {
+     "1/day": [
+      "darkness",
+      "faerie fire",
+      "levitate (self only)"
+     ]
+    },
+    "bySlotLevel": {}
+   },
+   "summary": "A Bregan D'aerthe drow equipped with a Lantanese pistol, bullets and smokepowder, as deadly with a gun as the best archers are with bows; the book uses it for Fel'rekt Lafeen, Krebbyg Masq'il'yr and Soluun Xibrindas.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 202
+   }
   },
   {
    "name": "Durnan",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -1260,57 +1069,43 @@
    ],
    "cr": "9",
    "xp": 5000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 204
-   },
-   "summary": "Durnan, barkeep of the Yawning Portal and legendary ex-adventurer, is Waterdeep's toughest innkeeper: he meets trouble head-on with Grimvault and shrugs off spells.",
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Durnan wields the sword of sharpness Grimvault, plus boots of striding and springing, elven chain, and a ring of spell turning."
+     "text": "He wields Grimvault, a sword of sharpness (greatsword), and wears boots of striding and springing, elven chain and a ring of spell turning."
     },
     {
      "name": "Indomitable (Recharges after a Long Rest)",
-     "text": "Durnan can reroll one failed saving throw per long rest."
+     "text": "He can reroll a failed saving throw but must keep the new roll."
     },
     {
      "name": "Spell Turning",
-     "text": "With his ring, Durnan saves with advantage against spells targeting only him; a natural 20 against a 7th-level-or-lower spell reflects it onto its caster."
+     "text": "Wearing his ring, he has advantage on saving throws against spells that target only him (not area effects). If he rolls a 20 on such a save against a spell of 7th level or lower, the spell has no effect on him and targets its caster instead, using the caster's slot level, save DC, attack bonus and spellcasting ability."
     }
    ],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "Durnan delivers four melee weapon attacks."
+     "text": "Four melee weapon attacks."
     },
     {
-     "name": "Crimvault",
-     "text": "Grimvault cuts at +8 to hit for 11 (2d6+4) slashing (16 to objects); a natural 20 adds 14 slashing and can sever a limb on a second 20.",
+     "name": "Grimvault",
      "attack": {
       "kind": "melee",
       "toHit": 8,
       "reach": "5 ft.",
-      "extra": "If the target is an object, the hit instead deals . If the target is a creature and Durnan rolls a 20 on the d20 for the attack roll, the target takes",
       "damage": [
        {
         "dice": "2d6+4",
         "type": "slashing"
-       },
-       {
-        "dice": "16",
-        "type": "slashing"
-       },
-       {
-        "dice": "14",
-        "type": "slashing"
        }
-      ]
-     }
+      ],
+      "extra": "an object takes 16 slashing damage instead; if he rolls a 20 against a creature, it takes an extra 14 slashing damage and he rolls another d20, severing a limb (or other body part) on a 20"
+     },
+     "text": "Melee weapon attack, +8 to hit, reach 5 ft. Hit: 2d6+4 slashing damage. An object takes 16 slashing damage instead; if he rolls a 20 against a creature, it takes an extra 14 slashing damage and he rolls another d20, severing a limb (or other body part) on a 20."
     },
     {
      "name": "Double Crossbow",
-     "text": "Ranged attack (+6 to hit, 60/240 ft.); deals 13 (2d10+2) piercing on a hit.",
      "attack": {
       "kind": "ranged",
       "toHit": 6,
@@ -1321,127 +1116,21 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Ranged weapon attack, +6 to hit, range 60/240 ft. Hit: 2d10+2 piercing damage."
     }
-   ]
-  },
-  {
-   "name": "Gazer",
-   "size": "tiny",
-   "type": "aberration",
-   "tags": [],
-   "alignment": "neutral",
-   "ac": {
-    "value": 13
-   },
-   "hp": {
-    "average": 13,
-    "dice": "3d4+6"
-   },
-   "speed": {
-    "walk": 0,
-    "hover": 1,
-    "fly": 30
-   },
-   "abilities": {
-    "str": 3,
-    "dex": 17,
-    "con": 14,
-    "int": 3,
-    "wis": 10,
-    "cha": 7
-   },
-   "saves": {
-    "wis": 2
-   },
-   "skills": {
-    "Perception": 4,
-    "Stealth": 5
-   },
-   "vulnerabilities": [],
-   "resistances": [],
-   "immunities": [],
-   "conditionImmunities": [
-    "prone"
    ],
-   "senses": [
-    "darkvision 60 ft"
-   ],
-   "passivePerception": 14,
-   "languages": [],
-   "cr": "1/2",
-   "xp": 100,
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "The taciturn, darkly humorous owner of the Yawning Portal, a retired adventurer who never speaks of his past but can still wield a sword when he has to.",
    "source": {
     "book": "waterdeep-dragon-heist",
     "page": 204
-   },
-   "summary": "A gazer is a tiny would-be beholder: cowardly but vicious, it hangs back mimicking voices and gambles on random eye rays.",
-   "traits": [
-    {
-     "name": "Aggressive",
-     "text": "As a bonus action, the gazer moves up to its speed toward a hostile creature it can see."
-    },
-    {
-     "name": "Mimicry",
-     "text": "The gazer mimics heard speech; listeners detect the imitation with a DC 10 Wisdom (Insight) check."
-    }
-   ],
-   "actions": [
-    {
-     "name": "Bite",
-     "text": "Melee attack (+5 to hit, 5 ft.); deals 1 (1) piercing on a hit.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 5,
-      "reach": "5 ft.",
-      "damage": [
-       {
-        "dice": "1",
-        "type": "piercing"
-       }
-      ]
-     }
-    },
-    {
-     "name": "Eye Rays",
-     "text": "The gazer fires two random eye rays at one or two targets it can see within 60 feet, rerolling duplicates."
-    },
-    {
-     "name": "Dazing Ray",
-     "text": "DC 12 Wisdom save or be charmed until the start of the gazer's next turn, with halved speed and disadvantage on attacks.",
-     "save": {
-      "ability": "wis",
-      "dc": 12
-     }
-    },
-    {
-     "name": "Fear Ray",
-     "text": "DC 12 Wisdom save or be frightened until the start of the gazer's next turn.",
-     "save": {
-      "ability": "wis",
-      "dc": 12
-     }
-    },
-    {
-     "name": "Frost Ray",
-     "text": "DC 12 Dexterity save or take 10 (3d6) cold damage.",
-     "save": {
-      "ability": "dex",
-      "dc": 12
-     }
-    },
-    {
-     "name": "Telekinetic Ray",
-     "text": "DC 12 Strength save or be shoved 30 feet (Medium or smaller); loose objects of 10 lb or less can be moved or finely manipulated.",
-     "save": {
-      "ability": "str",
-      "dc": 12
-     }
-    }
-   ]
+   }
   },
   {
    "name": "Griffon Cavalry Rider",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -1469,7 +1158,7 @@
    },
    "saves": {},
    "skills": {
-    "Handling": 3,
+    "Animal Handling": 3,
     "Athletics": 4,
     "Perception": 3
    },
@@ -1484,36 +1173,26 @@
    ],
    "cr": "2",
    "xp": 450,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 198
-   },
-   "summary": "Griffon cavalry riders are Waterdeep's aerial watch: they dive with lances from griffon-back and wear feather-fall rings against unlucky falls.",
    "traits": [],
    "actions": [
     {
      "name": "Lance",
-     "text": "Lance charge at +4 to hit (disadvantage within 5 feet), reach 10 ft.: 8 (1d12+2) piercing, or 11 (1d12+5) while mounted.",
      "attack": {
       "kind": "melee",
       "toHit": 4,
       "reach": "10 ft.",
-      "extra": ", or while mounted",
       "damage": [
        {
         "dice": "1d12+2",
         "type": "piercing"
-       },
-       {
-        "dice": "1d12+5",
-        "type": "piercing"
        }
-      ]
-     }
+      ],
+      "extra": "the attack has disadvantage against a target within 5 ft.; 1d12+5 piercing instead while mounted"
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 10 ft. Hit: 1d12+2 piercing damage. The attack has disadvantage against a target within 5 ft.; 1d12+5 piercing instead while mounted."
     },
     {
      "name": "Dagger",
-     "text": "Melee or ranged attack (+4 to hit, 5 ft.); deals 4 (1d4+2) piercing on a hit.",
      "attack": {
       "kind": "melee-or-ranged",
       "toHit": 4,
@@ -1525,11 +1204,11 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Melee or ranged weapon attack, +4 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+2 piercing damage."
     },
     {
      "name": "Light Crossbow",
-     "text": "Ranged attack (+4 to hit, 80/320 ft.); deals 6 (1d8+2) piercing on a hit.",
      "attack": {
       "kind": "ranged",
       "toHit": 4,
@@ -1540,18 +1219,26 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Ranged weapon attack, +4 to hit, range 80/320 ft. Hit: 1d8+2 piercing damage."
     }
    ],
+   "bonusActions": [],
    "reactions": [
     {
      "name": "Feather Fall",
-     "text": "Falling, the rider triggers its ring to cast feather fall on itself; the ring then loses its magic."
+     "text": "When it falls, it can use its reaction to cast feather fall on itself once from a magic ring, after which the ring is no longer magical."
     }
-   ]
+   ],
+   "summary": "A veteran soldier of the Griffon Cavalry, the branch of Waterdeep's City Guard that flies griffon mounts.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 198
+   }
   },
   {
    "name": "Guz",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -1593,21 +1280,15 @@
    ],
    "cr": "2",
    "xp": 450,
-   "source": {
-    "book": "the-wild-sheep-chase-v2",
-    "page": 2
-   },
-   "summary": "Guz is Noke's hulking half-orc enforcer: loyal, dim, and direct, he wades into the toughest foe and trades defense for reckless greatsword swings.",
    "traits": [
     {
      "name": "Reckless",
-     "text": "Guz can take advantage on all his melee attacks for a turn, but attacks against him then have advantage until his next turn."
+     "text": "On his turn he can gain advantage on all his melee weapon attacks, but attack rolls against him then have advantage until the start of his next turn."
     }
    ],
    "actions": [
     {
      "name": "Whirling Greatsword",
-     "text": "Melee attack (+5 to hit, 5 ft.); deals 10 (2d6+3) slashing on a hit.",
      "attack": {
       "kind": "melee",
       "toHit": 5,
@@ -1617,13 +1298,23 @@
         "dice": "2d6+3",
         "type": "slashing"
        }
-      ]
-     }
+      ],
+      "extra": "the attack strikes two separate targets"
+     },
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 2d6+3 slashing damage. The attack strikes two separate targets."
     }
-   ]
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Ahmed Noke's half-orc enforcer, who arrives with collared wolves and a polymorphed brown bear to demand that the party hand back 'Master Noke's sheep'.",
+   "source": {
+    "book": "the-wild-sheep-chase-v2",
+    "page": 2
+   }
   },
   {
-   "name": "H'lam",
+   "name": "Hlam",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -1674,53 +1365,47 @@
    ],
    "cr": "16",
    "xp": 15000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 205
-   },
-   "summary": "H'lam is a reclusive martial-arts master hiding in Waterdeep: serene until roused, he dismantles armed foes bare-handed and simply refuses to fall.",
    "traits": [
     {
+     "name": "Spellcasting",
+     "text": "He is a 5th-level cleric whose spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks), with these spells prepared. Cantrips (at will): guidance, light, sacred flame, spare the dying. 1st level (4 slots): detect evil and good, healing word, sanctuary, shield of faith. 2nd level (3 slots): calm emotions, prayer of healing, silence. 3rd level (2 slots): protection from energy, remove curse, sending."
+    },
+    {
      "name": "Evasion",
-     "text": "H'lam takes no damage on a successful Dexterity save for half, and half on a failure, unless incapacitated."
+     "text": "When an effect allows a Dexterity saving throw for half damage, he takes no damage on a success and only half on a failure; this doesn't work while he is incapacitated."
     },
     {
      "name": "Magic Unarmed Strikes",
-     "text": "H'lam's unarmed strikes count as magical."
+     "text": "His unarmed strikes count as magical."
     },
     {
      "name": "Unarmored Defense",
-     "text": "Unarmored and shieldless, H'lam adds his Wisdom to his Armor Class."
+     "text": "Without armor or a shield, his AC includes his Wisdom modifier."
     }
    ],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "H'lam strikes three times with fists, darts, or a mix of both."
+     "text": "Three attacks with his unarmed strike, darts, or both."
     },
     {
      "name": "Unarmed Strike",
-     "text": "A +12 unarmed blow deals 12 (1d10+7) bludgeoning, plus a rider of H'lam's choice: DC 18 Strength drop an item, Dexterity be knocked prone, or Constitution be stunned.",
      "attack": {
       "kind": "melee",
       "toHit": 12,
       "reach": "5 ft.",
-      "extra": "If the target is a creature, Hlam can choose one of the following addi- tional effects: The target must succeed on a DC 18 Strength saving throw or dr",
       "damage": [
        {
         "dice": "1d10+7",
         "type": "bludgeoning"
        }
-      ]
+      ],
+      "extra": "against a creature he may add one effect: a DC 18 Strength save or it drops an item of his choice; a DC 18 Dexterity save or it falls prone; or a DC 18 Constitution save or it is stunned until the end of his next turn"
      },
-     "save": {
-      "ability": "str",
-      "dc": 18
-     }
+     "text": "Melee weapon attack, +12 to hit, reach 5 ft. Hit: 1d10+7 bludgeoning damage. Against a creature he may add one effect: a DC 18 Strength save or it drops an item of his choice; a DC 18 Dexterity save or it falls prone; or a DC 18 Constitution save or it is stunned until the end of his next turn."
     },
     {
      "name": "Dart",
-     "text": "Ranged attack (+12 to hit, 20/60 ft.); deals 9 (1d4+7) piercing on a hit.",
      "attack": {
       "kind": "ranged",
       "toHit": 12,
@@ -1731,43 +1416,34 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Ranged weapon attack, +12 to hit, range 20/60 ft. Hit: 1d4+7 piercing damage."
     },
     {
      "name": "Quivering Palm",
-     "text": "A precise +12 strike forces a DC 18 Constitution save: failure drops the target to 0 hit points, success still deals 55 (10d10) necrotic.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 12,
-      "reach": "5 ft.",
-      "extra": "The target must make a DC 18 Constitution saving throw. On a failed save, the target is re- duced to 0 hit points. On a successful save, the target ta",
-      "damage": [
-       {
-        "dice": "10d10",
-        "type": "necrotic"
-       }
-      ]
-     },
      "save": {
       "ability": "con",
-      "dc": 18
+      "dc": 18,
+      "effect": "reduced to 0 hit points on a failure; 10d10 necrotic damage on a success"
      },
-     "recharge": "6"
+     "recharge": "6",
+     "text": "Melee weapon attack, +12 to hit, reach 5 ft., one creature. On a hit the target makes a DC 18 Constitution saving throw: it drops to 0 hit points on a failure and takes 10d10 necrotic damage on a success."
     },
     {
      "name": "Wholeness of Body",
-     "text": "H'lam restores 60 hit points to himself.",
-     "recharge": "Recharges after a Long Rest"
+     "recharge": "Recharge after a Long Rest",
+     "text": "He regains 60 hit points."
     }
    ],
+   "bonusActions": [],
    "reactions": [
     {
      "name": "Deflect Missile",
-     "text": "Hit by a ranged weapon attack, H'lam reduces its damage by 1d10+27, catching the missile if reduced to 0 and he has a free hand."
+     "text": "When a ranged weapon attack hits him, he reduces its damage by 1d10+27; if that brings it to 0 and the missile fits in a free hand, he catches it."
     },
     {
      "name": "Slow Fall",
-     "text": "H'lam subtracts 100 from bludgeoning damage taken in a fall."
+     "text": "He reduces bludgeoning damage from a fall by 100."
     }
    ],
    "legendary": {
@@ -1775,29 +1451,76 @@
     "actions": [
      {
       "name": "Quick Step",
-      "text": "H'lam moves up to his speed without provoking opportunity attacks."
+      "text": "He moves up to his speed without provoking opportunity attacks."
      },
      {
       "name": "Unarmed Strike",
-      "text": "H'lam makes one unarmed strike.",
-      "cost": 2
+      "cost": 2,
+      "text": "He makes one unarmed strike."
      },
      {
       "name": "Invisibility",
-      "text": "H'lam turns invisible until the end of his next turn, ending early if he attacks or casts.",
-      "cost": 3
+      "cost": 3,
+      "text": "He becomes invisible until the end of his next turn, or until he attacks or casts a spell."
      }
-    ]
+    ],
+    "intro": "Hlam can take 3 legendary actions, choosing among the options below; only one can be used at a time, at the end of another creature's turn, and spent actions return at the start of his turn."
+   },
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 18,
+    "attackBonus": 10,
+    "casterLevel": 5,
+    "atWill": [
+     "guidance",
+     "light",
+     "sacred flame",
+     "spare the dying"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "detect evil and good",
+       "healing word",
+       "sanctuary",
+       "shield of faith"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "calm emotions",
+       "prayer of healing",
+       "silence"
+      ]
+     },
+     "3": {
+      "slots": 2,
+      "spells": [
+       "protection from energy",
+       "remove curse",
+       "sending"
+      ]
+     }
+    }
+   },
+   "summary": "The venerable human grand master of the Order of the Even-Handed, a monk of Tyr living in a cave on Mount Waterdeep who appears in times of peril to give advice or to set things right with his fists.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 205
    }
   },
   {
    "name": "Hrabbaz",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
-    "half ore"
+    "half-orc"
    ],
-   "alignment": "neutral",
+   "alignment": "neutral evil",
    "ac": {
     "value": 12
    },
@@ -1830,65 +1553,64 @@
    "immunities": [],
    "conditionImmunities": [],
    "senses": [
-    "darkvision 60 ft"
+    "darkvision 60 ft."
    ],
    "passivePerception": 15,
    "languages": [
     "Common",
-    "Ore"
+    "Orc"
    ],
    "cr": "5",
    "xp": 1800,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 206
-   },
-   "summary": "Hrabbaz is a Zhentarim hardcase: a relentless brawler who fights through wounds that would drop anyone else.",
    "traits": [
     {
      "name": "Indomitable (2/Day)",
-     "text": "Twice per day, Hrabbaz can reroll a failed saving throw."
+     "text": "He can reroll a failed saving throw but must keep the new roll."
     },
     {
      "name": "Relentless Endurance (Recharges after a Long Rest)",
-     "text": "Dropping to 0 (but not killed outright), Hrabbaz falls to 1 hit point instead, once per long rest."
+     "text": "When reduced to 0 hit points but not killed outright, he drops to 1 hit point instead."
     }
    ],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "Hrabbaz swings his morningstar three times."
+     "text": "Three morningstar attacks."
     },
     {
      "name": "Morningstar",
-     "text": "Morningstar smash at +8 to hit: 9 (1d8+5) piercing, plus 3 (1d6) while Hrabbaz is above half health.",
      "attack": {
       "kind": "melee",
       "toHit": 8,
       "reach": "5 ft.",
-      "extra": ", plus if Hrabbaz has more than half his hit points remaining",
       "damage": [
        {
         "dice": "1d8+5",
         "type": "piercing"
-       },
-       {
-        "dice": "1d6",
-        "type": "piercing"
        }
-      ]
-     }
+      ],
+      "extra": "an extra 1d6 piercing damage while Hrabbaz has more than half his hit points"
+     },
+     "text": "Melee weapon attack, +8 to hit, reach 5 ft. Hit: 1d8+5 piercing damage. An extra 1d6 piercing damage while Hrabbaz has more than half his hit points."
     }
-   ]
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A muscle-bound, impeccably mannered half-orc bodyguard of House Gralhund whose polish hides a murderous heart; he respects Lady Yalah far more than her husband Orond.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 206
+   }
   },
   {
    "name": "Istrid Horn",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
     "dwarf"
    ],
-   "alignment": "neutral",
+   "alignment": "neutral evil",
    "ac": {
     "value": 18,
     "note": "plate"
@@ -1909,6 +1631,7 @@
     "cha": 13
    },
    "saves": {
+    "con": 5,
     "wis": 6
    },
    "skills": {
@@ -1922,7 +1645,7 @@
    "immunities": [],
    "conditionImmunities": [],
    "senses": [
-    "darkvision 60 ft"
+    "darkvision 60 ft."
    ],
    "passivePerception": 13,
    "languages": [
@@ -1931,28 +1654,68 @@
    ],
    "cr": "8",
    "xp": 3900,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 200
-   },
-   "summary": "Istrid Horn is the Zhentarim's shrewd coin-counter: she appraises everything (including people) and keeps protective magic ready for double-crosses.",
    "traits": [
     {
      "name": "Dwarven Resilience",
-     "text": "Istrid resists poison, with advantage on saves against it."
+     "text": "Advantage on saving throws against being poisoned."
     },
     {
      "name": "Spellcasting",
-     "text": "Istrid is a 9th-level cleric spellcaster (Wisdom, save DC 14, +6 to hit)."
+     "text": "She is a 9th-level cleric whose spellcasting ability is Wisdom (spell save DC 14, +6 to hit with spell attacks), with these spells prepared. Cantrips (at will): light, mending, sacred flame, spare the dying. 1st level (4 slots): divine favor, guiding bolt, healing word, shield of faith. 2nd level (3 slots): lesser restoration, magic weapon, hold person, silence, spiritual weapon. 3rd level (3 slots): beacon of hope, crusader's mantle, dispel magic, revivify, spirit guardians, water walk. 4th level (3 slots): banishment, freedom of movement, guardian of faith, stoneskin. 5th level (1 slot): flame strike, mass cure wounds, hold monster."
     }
    ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two melee attacks."
+    },
+    {
+     "name": "Maul",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+1",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 2d6+1 bludgeoning damage."
+    },
+    {
+     "name": "Treasure Sense",
+     "recharge": "3/day",
+     "text": "She magically locates precious metals and stones, such as coins and gems, within 60 feet of her."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
    "spellcasting": {
     "ability": "wis",
     "dc": 14,
     "attackBonus": 6,
+    "casterLevel": 9,
+    "atWill": [
+     "light",
+     "mending",
+     "sacred flame",
+     "spare the dying"
+    ],
+    "perDay": {},
     "bySlotLevel": {
      "1": {
       "slots": 4,
+      "spells": [
+       "divine favor",
+       "guiding bolt",
+       "healing word",
+       "shield of faith"
+      ]
+     },
+     "2": {
+      "slots": 3,
       "spells": [
        "lesser restoration",
        "magic weapon",
@@ -1980,39 +1743,26 @@
        "guardian of faith",
        "stoneskin"
       ]
-     }
-    },
-    "casterLevel": 9
-   },
-   "actions": [
-    {
-     "name": "Multiattack",
-     "text": "Istrid makes two melee attacks."
-    },
-    {
-     "name": "Maul",
-     "text": "Melee attack (+4 to hit, 5 ft.); deals 8 (2d6+1) bludgeoning on a hit.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 4,
-      "reach": "5 ft.",
-      "damage": [
-       {
-        "dice": "2d6+1",
-        "type": "bludgeoning"
-       }
+     },
+     "5": {
+      "slots": 1,
+      "spells": [
+       "flame strike",
+       "mass cure wounds",
+       "hold monster"
       ]
      }
-    },
-    {
-     "name": "Treasure Sense",
-     "text": "Istrid magically pinpoints coins, gems, and other valuables within 60 feet of her.",
-     "recharge": "3/day"
     }
-   ]
+   },
+   "summary": "A dwarf cleric of Vergadain, god of wealth and luck, who lends money for the Black Network, enjoys having people in her debt, and sends thugs or old adventuring companions to collect.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 200
+   }
   },
   {
    "name": "Jalester Silvermane",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -2058,49 +1808,39 @@
    ],
    "cr": "4",
    "xp": 1100,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 206
-   },
-   "summary": "Jalester Silvermane is a young, earnest City Watch officer: disciplined and civic-minded, he fights defensively and stands his ground.",
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Jalester carries a badge of the Watch."
+     "text": "He carries a badge of the Watch."
     },
     {
      "name": "Second Wind (Recharges after a Short or Long Rest)",
-     "text": "As a bonus action, Jalester recovers 16 (1d10+11) hit points, recharging on a short or long rest."
+     "text": "As a bonus action he regains 1d10+11 hit points."
     }
    ],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "Jalester makes two weapon attacks."
+     "text": "Two weapon attacks."
     },
     {
      "name": "Longsword",
-     "text": "Longsword cut at +4 to hit: 6 (1d8+2) slashing, or 7 (1d10+2) two-handed.",
      "attack": {
       "kind": "melee",
       "toHit": 4,
       "reach": "5 ft.",
-      "extra": "or when used with two hands",
       "damage": [
        {
         "dice": "1d8+2",
         "type": "slashing"
-       },
-       {
-        "dice": "1d10+2",
-        "type": "slashing"
        }
-      ]
-     }
+      ],
+      "extra": "1d10+2 slashing instead if wielded with two hands"
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d8+2 slashing damage. 1d10+2 slashing instead if wielded with two hands."
     },
     {
      "name": "Dagger",
-     "text": "Melee or ranged attack (+4 to hit, 5 ft.); deals 4 (1d4+2) piercing on a hit.",
      "attack": {
       "kind": "melee-or-ranged",
       "toHit": 4,
@@ -2112,18 +1852,26 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Melee or ranged weapon attack, +4 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+2 piercing damage."
     }
    ],
+   "bonusActions": [],
    "reactions": [
     {
      "name": "Riposte",
-     "text": "Missed by a melee attack he can see, Jalester ripostes as a reaction, dealing an extra 4 damage on a hit."
+     "text": "When a creature he can see misses him with a melee attack, he makes a melee weapon attack against it as a reaction, dealing an extra 4 damage on a hit."
     }
-   ]
+   ],
+   "summary": "An earnest Cormyrean warrior in his mid-twenties who earned his spurs with the Steel Shadows mercenary company before coming to Waterdeep; he fights with longsword and dagger and carries a badge of the Watch.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 206
+   }
   },
   {
    "name": "Jarlaxle Baenre",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -2150,6 +1898,7 @@
     "cha": 19
    },
    "saves": {
+    "dex": 11,
     "wis": 8
    },
    "skills": {
@@ -2157,7 +1906,7 @@
     "Athletics": 6,
     "Deception": 14,
     "Perception": 8,
-    "Hand": 11,
+    "Sleight of Hand": 11,
     "Stealth": 16
    },
    "vulnerabilities": [],
@@ -2165,7 +1914,7 @@
    "immunities": [],
    "conditionImmunities": [],
    "senses": [
-    "darkvision 120 ft"
+    "darkvision 120 ft."
    ],
    "passivePerception": 18,
    "languages": [
@@ -2178,71 +1927,51 @@
    ],
    "cr": "15",
    "xp": 13000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 207
-   },
-   "summary": "Jarlaxle Baenre is the flamboyant drow spymaster of Bregan D'aerthe: he fights as dirty as he dresses well, layering magic items, wit, and poisoned courtesy.",
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Jarlaxle layers +3 leather, a hat of disguise, a bracer of flying daggers, an invisibility cloak, a knave's eye patch, a truth-telling ring, a +3 rapier, a portable hole, a web wand, and a diatryma-summoning feather."
+     "text": "He wears +3 leather armor, a hat of disguise, a bracer of flying daggers, a cloak of invisibility, a knave's eye patch and a ring of truth telling, wields a +3 rapier, and carries a portable hole and a wand of web; a feather of diatryma summoning decorates his hat."
     },
     {
      "name": "Evasion",
-     "text": "Jarlaxle takes no damage on a successful Dexterity save for half, and half on a failure, unless incapacitated."
+     "text": "When an effect allows a Dexterity saving throw for half damage, he takes no damage on a success and only half on a failure; this doesn't work while he is incapacitated."
     },
     {
      "name": "Fey Ancestry",
-     "text": "Jarlaxle resists charm (advantage on saves) and cannot be magically put to sleep."
+     "text": "Advantage on saving throws against being charmed, and magic can't put him to sleep."
     },
     {
      "name": "Innate Spellcasting",
-     "text": "Jarlaxle casts innately (Charisma, save DC 17, +9 to hit, no components): dancing lights at will, plus darkness, faerie fire, and self-only levitate once per day each."
+     "text": "His innate spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks), needing no material components. At will: dancing lights. 1/day each: darkness, faerie fire, levitate (self only)."
     },
     {
      "name": "Legendary Resistance (1/Day)",
-     "text": "Once per day, Jarlaxle can turn a failed saving throw into a success."
+     "text": "Once per day he can turn a failed saving throw into a success."
     },
     {
      "name": "Master Attuner",
-     "text": "Jarlaxle attunes to up to five items, including items normally reserved for sorcerers, warlocks, or wizards."
+     "text": "He can attune to up to five magic items, including items that require attunement by a sorcerer, warlock or wizard."
     },
     {
      "name": "Sneak Attack (1/Turn)",
-     "text": "Once per turn, his weapon hit deals an extra 24 (7d6) with advantage, or with a conscious ally beside the target and no disadvantage."
+     "text": "Once per turn he deals an extra 7d6 damage on a weapon hit if he had advantage on the attack, or if an ally of his that isn't incapacitated is within 5 feet of the target and he doesn't have disadvantage."
     },
     {
      "name": "Suave Defense",
-     "text": "In light or no armor without a shield, Jarlaxle adds his Charisma to his Armor Class."
+     "text": "In light or no armor and without a shield, his AC includes his Charisma modifier."
     },
     {
      "name": "Sunlight Sensitivity",
-     "text": "Without his eye patch, Jarlaxle attacks and sight-based Perception checks suffer disadvantage in sunlight."
+     "text": "When he isn't wearing his knave's eye patch, he has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
     }
    ],
-   "spellcasting": {
-    "ability": "cha",
-    "dc": 17,
-    "atWill": [
-     "dancing lights"
-    ],
-    "perDay": {
-     "1/day": [
-      "darkness",
-      "faerie fire",
-      "levitate"
-     ]
-    }
-   },
    "actions": [
     {
      "name": "Multiattack",
-     "text": "Jarlaxle makes three rapier attacks, or two dagger attacks from his bracer."
+     "text": "Three attacks with his +3 rapier, or two attacks with daggers made by his bracer of flying daggers."
     },
     {
      "name": "+3 Rapier",
-     "text": "Melee attack (+14 to hit, 5 ft.); deals 13 (1d8+9) piercing on a hit.",
      "attack": {
       "kind": "melee",
       "toHit": 14,
@@ -2253,11 +1982,11 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Melee weapon attack, +14 to hit, reach 5 ft. Hit: 1d8+9 piercing damage."
     },
     {
      "name": "Flying Dagger",
-     "text": "Ranged attack (+11 to hit, 20/60 ft.); deals 8 (1d4+6) piercing on a hit.",
      "attack": {
       "kind": "ranged",
       "toHit": 11,
@@ -2268,26 +1997,52 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Ranged weapon attack, +11 to hit, range 20/60 ft. Hit: 1d4+6 piercing damage."
     }
    ],
+   "bonusActions": [],
+   "reactions": [],
    "legendary": {
     "perRound": 3,
     "actions": [
      {
       "name": "Quick Step",
-      "text": "Jarlaxle moves up to his speed without provoking opportunity attacks."
+      "text": "He moves up to his speed without provoking opportunity attacks."
      },
      {
       "name": "Attack",
-      "text": "Jarlaxle makes one rapier attack, or two bracer-dagger attacks.",
-      "cost": 2
+      "cost": 2,
+      "text": "He makes one +3 rapier attack, or two attacks with daggers from his bracer of flying daggers."
      }
-    ]
+    ],
+    "intro": "Jarlaxle can take 3 legendary actions, choosing among the options below; only one can be used at a time, at the end of another creature's turn, and spent actions return at the start of his turn."
+   },
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 17,
+    "attackBonus": 9,
+    "atWill": [
+     "dancing lights"
+    ],
+    "perDay": {
+     "1/day": [
+      "darkness",
+      "faerie fire",
+      "levitate (self only)"
+     ]
+    },
+    "bySlotLevel": {}
+   },
+   "summary": "The flamboyant drow leader of the mercenary band Bregan D'aerthe and secret lord of Luskan, in Waterdeep disguised as Captain Zardoz Zord of the Sea Maidens Faire and scheming to win Luskan a place in the Lords' Alliance.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 207
    }
   },
   {
    "name": "Laeral Silverhand",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -2296,7 +2051,7 @@
    "alignment": "chaotic good",
    "ac": {
     "value": 18,
-    "note": "robe of the arch magi"
+    "note": "robe of the archmagi"
    },
    "hp": {
     "average": 228,
@@ -2335,7 +2090,7 @@
     "poisoned"
    ],
    "senses": [
-    "truesight 60 ft"
+    "truesight 60 ft."
    ],
    "passivePerception": 21,
    "languages": [
@@ -2348,28 +2103,99 @@
    ],
    "cr": "17",
    "xp": 18000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 208
-   },
-   "summary": "Laeral Silverhand, the Open Lord of Waterdeep and eldest of the Seven Sisters, is kindly but immeasurably powerful: she subdues rather than slays, and her silver fire answers desperation.",
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Laeral wears a white robe of the archmagi and wields a flame tongue longsword."
+     "text": "She wears a white robe of the archmagi (already counted in her statistics) and wields a flame tongue longsword."
     },
     {
      "name": "Magic Resistance",
-     "text": "In her robe of the archmagi, Laeral saves with advantage against spells and magical effects."
+     "text": "While she wears her robe of the archmagi, she has advantage on saving throws against spells and other magical effects."
     },
     {
      "name": "Spellcasting",
-     "text": "Laeral is a 19th-level wizard spellcaster (Intelligence, save DC 21, +13 to hit), with 1st- and 2nd-level spells available at will."
+     "text": "She is a 19th-level wizard whose spellcasting ability is Intelligence (spell save DC 21, +13 to hit with spell attacks), with these spells prepared. Cantrips (at will): light, mage hand, minor illusion, prestidigitation, ray of frost. 1st level (at will): detect magic, disguise self, magic missile, shield. 2nd level (at will): detect thoughts, invisibility, misty step. 3rd level (3 slots): counterspell, fly, sending, tongues. 4th level (3 slots): banishment, greater invisibility, Otiluke's resilient sphere. 5th level (3 slots): cone of cold, geas, Rary's telepathic bond. 6th level (2 slots): globe of invulnerability, mass suggestion. 7th level (1 slot): prismatic spray, teleport. 8th level (1 slot): feeblemind, power word stun. 9th level (1 slot): time stop."
     }
    ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Three attacks with her silver hair and flame tongue in any combination; before or after them she can cast one of her cantrips or 1st-level spells."
+    },
+    {
+     "name": "Silver Hair",
+     "attack": {
+      "kind": "melee",
+      "toHit": 11,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6",
+        "type": "force"
+       }
+      ],
+      "extra": "the target must succeed on a DC 19 Constitution saving throw or be paralyzed for 1 minute, repeating the save at the end of each of its turns"
+     },
+     "save": {
+      "ability": "con",
+      "dc": 19,
+      "effect": "paralyzed for 1 minute, repeating the save at the end of each of its turns"
+     },
+     "text": "Melee weapon attack, +11 to hit, reach 5 ft. Hit: 2d6 force damage. The target must succeed on a DC 19 Constitution saving throw or be paralyzed for 1 minute, repeating the save at the end of each of its turns."
+    },
+    {
+     "name": "Flame Tongue",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+1",
+        "type": "slashing"
+       },
+       {
+        "dice": "2d6",
+        "type": "fire"
+       }
+      ],
+      "extra": "1d10+1 slashing plus 2d6 fire instead if wielded with two hands"
+     },
+     "text": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 1d8+1 slashing plus 2d6 fire damage. 1d10+1 slashing plus 2d6 fire instead if wielded with two hands."
+    },
+    {
+     "name": "Spellfire",
+     "save": {
+      "ability": "dex",
+      "dc": 21,
+      "effect": "half damage on a successful save"
+     },
+     "recharge": "Recharge after a Long Rest",
+     "text": "Heatless silver fire surrounds her harmlessly until she is incapacitated or uses an action to quench it, giving her one benefit of her choice while it lasts: breathing underwater, needing no food or water, immunity to magic that would discern her thoughts, truthfulness, alignment or creature type, or resistance to cold damage and safety in temperatures down to -50 degrees Fahrenheit. While the fire lasts she has three extra action options: cast cure wounds (the target regains 1d8+5 hit points; the fire ends if a d6 then shows 1); cast revivify without material components (the fire ends on a d6 roll of 1-2); or release a 60-foot line 5 feet wide or a 30-foot cone of silver fire that deals 4d12 fire damage to unattended objects, while each creature in the area makes a DC 21 Dexterity saving throw, taking 4d12 fire damage on a failure or half as much on a success (the fire ends on a d6 roll of 1-3)."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
    "spellcasting": {
     "ability": "int",
     "dc": 21,
+    "attackBonus": 13,
+    "casterLevel": 19,
+    "atWill": [
+     "light",
+     "mage hand",
+     "minor illusion",
+     "prestidigitation",
+     "ray of frost",
+     "detect magic",
+     "disguise self",
+     "magic missile",
+     "shield",
+     "detect thoughts",
+     "invisibility",
+     "misty step"
+    ],
+    "perDay": {},
     "bySlotLevel": {
      "3": {
       "slots": 3,
@@ -2423,85 +2249,17 @@
        "time stop"
       ]
      }
-    },
-    "casterLevel": 19,
-    "atWill": [
-     "light",
-     "mage hand",
-     "minor illusion",
-     "prestidigitation",
-     "ray of frost",
-     "detect magic",
-     "disguise self",
-     "magic missile",
-     "shield",
-     "detect thoughts",
-     "invisibility",
-     "misty step"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Multiattack",
-     "text": "Laeral mixes three silver-hair and flame-tongue attacks, weaving in one cantrip or 1st-level spell before or after."
-    },
-    {
-     "name": "Silver Hair",
-     "text": "Her animated hair lashes at +11 for 7 (2d6) force, and the target must pass a DC 19 Constitution save or be paralyzed for 1 minute (repeating each turn).",
-     "attack": {
-      "kind": "melee",
-      "toHit": 11,
-      "reach": "5 ft.",
-      "extra": ", and the target must succeed on a DC 19 Constitution saving throw or be paralyzed for l minute. The target can repeat the saving throw at the end of ",
-      "damage": [
-       {
-        "dice": "2d6",
-        "type": "force"
-       }
-      ]
-     },
-     "save": {
-      "ability": "con",
-      "dc": 19
-     }
-    },
-    {
-     "name": "Flame Tongue",
-     "text": "Flame tongue slash at +7 to hit: 5 (1d8+1) slashing plus 7 (2d6) fire, or 6 (1d10+1) plus 7 (2d6) fire two-handed.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 7,
-      "reach": "5 ft.",
-      "extra": "7 (2d6) fire dam- age, or when used with two hands",
-      "damage": [
-       {
-        "dice": "1d8+1",
-        "type": "slashing"
-       },
-       {
-        "dice": "1d10+1",
-        "type": "slashing"
-       },
-       {
-        "dice": "2d6",
-        "type": "fire"
-       }
-      ]
-     }
-    },
-    {
-     "name": "Spellfire",
-     "text": "Heatless silver fire wreathes Laeral until she is incapacitated or quenches it, granting a lasting boon of her choice such as water breathing or immunity to mind-reading.",
-     "save": {
-      "ability": "dex",
-      "dc": 21
-     },
-     "recharge": "Recharges after a Long Rest"
     }
-   ]
+   },
+   "summary": "Waterdeep's Open Lord: an ageless daughter of Mystra and one of the Seven Sisters, once Witch-Queen of the North and wife of the late Khelben Arunsun, a mighty archmage who uses her magic sparingly.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 208
+   }
   },
   {
    "name": "Manshoon",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -2510,7 +2268,7 @@
    "alignment": "lawful evil",
    "ac": {
     "value": 19,
-    "note": "robe of the arch magi, staff of power"
+    "note": "robe of the archmagi, staff of power"
    },
    "hp": {
     "average": 126,
@@ -2536,14 +2294,15 @@
     "cha": 5
    },
    "skills": {
-    "Arcana": 11
+    "Arcana": 11,
+    "History": 11
    },
    "vulnerabilities": [],
    "resistances": [],
    "immunities": [],
    "conditionImmunities": [],
    "senses": [
-    "darkvision 60 ft"
+    "darkvision 60 ft."
    ],
    "passivePerception": 12,
    "languages": [
@@ -2551,34 +2310,73 @@
     "Draconic",
     "Goblin",
     "Infernal",
-    "Ore",
+    "Orc",
     "Undercommon"
    ],
    "cr": "13",
    "xp": 10000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 210
-   },
-   "summary": "Manshoon is the scheming Zhentarim archmage (or one of his clones): arrogant and meticulous, he duels from behind wards with overwhelming spellfire.",
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Manshoon wears a black robe of the archmagi and wields a staff of power (roll 2d10 for remaining charges)."
+     "text": "He wears a black robe of the archmagi and wields a staff of power, both counted in his statistics; roll 2d10 for the staff's remaining charges."
     },
     {
      "name": "Magic Resistance",
-     "text": "In his black robe of the archmagi, Manshoon saves with advantage against spells and magical effects."
+     "text": "While he wears his robe of the archmagi, he has advantage on saving throws against spells and other magical effects."
     },
     {
      "name": "Spellcasting",
-     "text": "Manshoon is an 18th-level wizard spellcaster (Intelligence, save DC 21, +15 to hit)."
+     "text": "He is an 18th-level wizard whose spellcasting ability is Intelligence (spell save DC 21, +15 to hit with spell attacks), with these spells prepared. Cantrips (at will): fire bolt, light, mage hand, prestidigitation, shocking grasp. 1st level (4 slots): detect magic, mage armor, magic missile, shield. 2nd level (3 slots): detect thoughts, mirror image, misty step. 3rd level (3 slots): counterspell, lightning bolt, sending. 4th level (3 slots): fire shield, greater invisibility, polymorph. 5th level (3 slots): Bigby's hand, scrying, wall of force. 6th level (1 slot): flesh to stone, globe of invulnerability. 7th level (1 slot): finger of death, simulacrum. 8th level (1 slot): feeblemind, mind blank. 9th level (1 slot): imprisonment, power word kill."
     }
    ],
+   "actions": [
+    {
+     "name": "Metal Fist",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d4+2 bludgeoning damage."
+    },
+    {
+     "name": "Staff of Power",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "bludgeoning"
+       }
+      ],
+      "extra": "1d8+2 bludgeoning instead if wielded with two hands; spending 1 of the staff's charges adds 1d6 force damage to a hit"
+     },
+     "text": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 1d6+2 bludgeoning damage. 1d8+2 bludgeoning instead if wielded with two hands; spending 1 of the staff's charges adds 1d6 force damage to a hit."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
    "spellcasting": {
     "ability": "int",
     "dc": 21,
     "attackBonus": 15,
+    "casterLevel": 18,
+    "atWill": [
+     "fire bolt",
+     "light",
+     "mage hand",
+     "prestidigitation",
+     "shocking grasp"
+    ],
+    "perDay": {},
     "bySlotLevel": {
      "1": {
       "slots": 4,
@@ -2649,168 +2447,23 @@
        "power word kill"
       ]
      }
-    },
-    "casterLevel": 18,
-    "atWill": [
-     "fire bolt",
-     "light",
-     "mage hand",
-     "prestidigitation",
-     "shocking grasp"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Metal Fist",
-     "text": "Melee attack (+6 to hit, 5 ft.); deals 4 (1d4+2) bludgeoning on a hit.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 6,
-      "reach": "5 ft.",
-      "damage": [
-       {
-        "dice": "1d4+2",
-        "type": "bludgeoning"
-       }
-      ]
-     }
-    },
-    {
-     "name": "Staff of Power",
-     "text": "Staff strike at +7 to hit for 5 (1d6+2) bludgeoning (6/1d8+2 two-handed); spending a charge adds 3 (1d6) force.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 7,
-      "reach": "5 ft.",
-      "extra": "or when used with two hands. Manshoon can expend 1 of the staff's charges to deal an extra on a hit",
-      "damage": [
-       {
-        "dice": "1d6+2",
-        "type": "bludgeoning"
-       },
-       {
-        "dice": "1d8+2",
-        "type": "bludgeoning"
-       },
-       {
-        "dice": "1d6",
-        "type": "force"
-       }
-      ]
-     }
     }
-   ]
-  },
-  {
-   "name": "Martial Arts Adept",
-   "size": "medium",
-   "type": "humanoid",
-   "tags": [
-    "any race"
-   ],
-   "alignment": "any alignment",
-   "ac": {
-    "value": 16
    },
-   "hp": {
-    "average": 60,
-    "dice": "11d8+11"
-   },
-   "speed": {
-    "walk": 40
-   },
-   "abilities": {
-    "str": 11,
-    "dex": 17,
-    "con": 13,
-    "int": 11,
-    "wis": 16,
-    "cha": 10
-   },
-   "saves": {},
-   "skills": {
-    "Acrobatics": 5,
-    "Insight": 5,
-    "Stealth": 5
-   },
-   "vulnerabilities": [],
-   "resistances": [],
-   "immunities": [],
-   "conditionImmunities": [],
-   "senses": [],
-   "passivePerception": 13,
-   "languages": [
-    "any one language (usually Common)"
-   ],
-   "cr": "3",
-   "xp": 700,
+   "summary": "A clone of the ancient archwizard who co-founded the Zhentarim; having survived the Manshoon Wars between the clones, he has hidden in Kolat Towers in Waterdeep's Southern Ward for years.",
    "source": {
     "book": "waterdeep-dragon-heist",
     "page": 210
-   },
-   "summary": "Martial arts adepts are monastic enforcers for hire: fast, disciplined, and hard to pin down, they stun priority targets while darts handle the rest.",
-   "traits": [
-    {
-     "name": "Unarmored Defense",
-     "text": "Unarmored and shieldless, the adept adds its Wisdom to its Armor Class."
-    }
-   ],
-   "actions": [
-    {
-     "name": "Multiattack",
-     "text": "The adept throws three unarmed strikes or three darts."
-    },
-    {
-     "name": "Unarmed Strike",
-     "text": "A +5 unarmed blow deals 7 (1d8+3) bludgeoning, plus a rider of its choice: DC 13 Strength drop an item, Dexterity be knocked prone, or Constitution be stunned.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 5,
-      "reach": "5 ft.",
-      "extra": "If the target is a creature, the adept can choose one of the following addi- tional effects: The target must succeed on a DC 13 Strength saving throw ",
-      "damage": [
-       {
-        "dice": "1d8+3",
-        "type": "bludgeoning"
-       }
-      ]
-     },
-     "save": {
-      "ability": "str",
-      "dc": 13
-     }
-    },
-    {
-     "name": "Dart",
-     "text": "Ranged attack (+5 to hit, 20/60 ft.); deals 5 (1d4+3) piercing on a hit.",
-     "attack": {
-      "kind": "ranged",
-      "toHit": 5,
-      "range": "20/60 ft.",
-      "damage": [
-       {
-        "dice": "1d4+3",
-        "type": "piercing"
-       }
-      ]
-     }
-    }
-   ],
-   "reactions": [
-    {
-     "name": "Deflect Missile",
-     "text": "Hit by a ranged weapon attack, the adept reduces its damage by 1d10+3, catching the missile if reduced to 0 with a free hand."
-    }
-   ]
+   }
   },
   {
    "name": "Meloon Wardragon",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
     "human"
    ],
-   "alignment": "neutral",
+   "alignment": "neutral evil",
    "ac": {
     "value": 18,
     "note": "plate"
@@ -2843,43 +2496,37 @@
    "immunities": [],
    "conditionImmunities": [],
    "senses": [
-    "darkvision 60 ft"
+    "darkvision 60 ft."
    ],
    "passivePerception": 12,
    "languages": [
     "Common",
     "Deep Speech",
-    "telepathy 60 fl"
+    "telepathy 60 ft."
    ],
    "cr": "9",
    "xp": 5000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 211
-   },
-   "summary": "Meloon Wardragon is a Force Grey veteran with a mind-flayer tadpole problem: a loyal bruiser fighting his own corruption one battle at a time.",
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Meloon carries the artifact axe Azuredge but cannot attune to it, gaining none of its powers."
+     "text": "He wields Azuredge but can't attune to it, so he gains none of its benefits."
     },
     {
      "name": "Indomitable (2/Day)",
-     "text": "Twice per day, Meloon can reroll a failed saving throw."
+     "text": "He can reroll a failed saving throw but must keep the new roll."
     },
     {
      "name": "Second Wind (Recharges after a Short or Long Rest)",
-     "text": "As a bonus action, Meloon recovers 20 hit points, recharging on a short or long rest."
+     "text": "As a bonus action he regains 20 hit points."
     }
    ],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "Meloon hews four times with Azuredge."
+     "text": "Four attacks with Azuredge."
     },
     {
      "name": "Azuredge",
-     "text": "Melee attack (+9 to hit, 5 ft.); deals 11 (1d12+5) slashing on a hit.",
      "attack": {
       "kind": "melee",
       "toHit": 9,
@@ -2890,12 +2537,21 @@
         "type": "slashing"
        }
       ]
-     }
+     },
+     "text": "Melee weapon attack, +9 to hit, reach 5 ft. Hit: 1d12+5 slashing damage."
     }
-   ]
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Once a lucky, good-hearted champion of Tymora and member of Force Grey, Meloon had his brain devoured and replaced by an intellect devourer in Undermountain; he now hangs around the Yawning Portal as a Xanathar Guild spy, steering adventurers toward the beholder's enemies. These statistics are for the possessed Meloon.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 211
+   }
   },
   {
    "name": "Mirt",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -2922,11 +2578,13 @@
     "cha": 15
    },
    "saves": {
-    "dex": 8
+    "dex": 8,
+    "wis": 5
    },
    "skills": {
     "Acrobatics": 8,
     "Athletics": 8,
+    "Perception": 5,
     "Persuasion": 6,
     "Stealth": 8
    },
@@ -2942,85 +2600,79 @@
    ],
    "cr": "9",
    "xp": 5000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 212
-   },
-   "summary": "Mirt the Moneylender is a Harpers-friendly ex-adventurer and serial rescuer of strays: cheerful, meddlesome, and far tougher than his years suggest.",
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Mirt wears bracers of defense and a ring of regeneration, and wields a +1 longsword and +1 dagger."
+     "text": "He wears bracers of defense and a ring of regeneration and wields a +1 longsword and a +1 dagger."
     },
     {
      "name": "Brute",
-     "text": "Mirt's melee weapons roll one extra damage die on a hit (already counted below)."
+     "text": "His melee weapons deal one extra die of damage on a hit (already included below)."
     },
     {
      "name": "Evasion",
-     "text": "Mirt takes no damage on a successful Dexterity save for half, and half on a failure, unless incapacitated."
+     "text": "When an effect allows a Dexterity saving throw for half damage, he takes no damage on a success and only half on a failure; this doesn't work while he is incapacitated."
     },
     {
      "name": "Sneak Attack (1/Turn)",
-     "text": "Once per turn, his weapon hit deals an extra 14 (4d6) with advantage, or with a conscious ally beside the target and no disadvantage."
+     "text": "Once per turn he deals an extra 4d6 damage on a weapon hit if he had advantage on the attack, or if an ally of his that isn't incapacitated is within 5 feet of the target and he doesn't have disadvantage."
     }
    ],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "Mirt makes two longsword attacks and one dagger attack."
+     "text": "Three attacks: two with his +1 longsword and one with his +1 dagger."
     },
     {
      "name": "+1 Longsword",
-     "text": "+9 to hit: 14 (2d8+5) slashing, or 16 (2d10+5) two-handed.",
      "attack": {
       "kind": "melee",
       "toHit": 9,
       "reach": "5 ft.",
-      "extra": ", or when used with two hands",
       "damage": [
        {
         "dice": "2d8+5",
         "type": "slashing"
-       },
-       {
-        "dice": "2d10+5",
-        "type": "slashing"
        }
-      ]
-     }
+      ],
+      "extra": "2d10+5 slashing instead if wielded with two hands"
+     },
+     "text": "Melee weapon attack, +9 to hit, reach 5 ft. Hit: 2d8+5 slashing damage. 2d10+5 slashing instead if wielded with two hands."
     },
     {
      "name": "+1 Dagger",
-     "text": "+9 to hit: 10 (2d4+5) piercing in melee, or 7 (1d4+5) at range 20/60.",
      "attack": {
       "kind": "melee-or-ranged",
       "toHit": 9,
       "reach": "5 ft.",
       "range": "20/60 ft.",
-      "extra": "when used as a melee weapon, or when used as a ranged weapon",
       "damage": [
        {
         "dice": "2d4+5",
         "type": "piercing"
-       },
-       {
-        "dice": "1d4+5",
-        "type": "piercing"
        }
-      ]
-     }
+      ],
+      "extra": "the 2d4+5 applies in melee; a thrown dagger deals 1d4+5 piercing instead"
+     },
+     "text": "Melee or ranged weapon attack, +9 to hit, reach 5 ft. or range 20/60 ft. Hit: 2d4+5 piercing damage. The 2d4+5 applies in melee; a thrown dagger deals 1d4+5 piercing instead."
     }
    ],
+   "bonusActions": [],
    "reactions": [
     {
      "name": "Parry",
-     "text": "Mirt adds 2 to his AC against one melee attack he can see, while wielding a melee weapon."
+     "text": "He adds 2 to his AC against one melee attack that would hit him, if he can see the attacker and holds a melee weapon."
     }
-   ]
+   ],
+   "summary": "Once called Mirt the Merciless and the Old Wolf, a wealthy former adventurer who has lived for centuries through magic; now a Masked Lord, a Harper and a close advisor to Laeral Silverhand, still deceptively strong and sharp.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 212
+   }
   },
   {
    "name": "Nimblewright",
+   "aliases": [],
    "size": "medium",
    "type": "construct",
    "tags": [],
@@ -3053,9 +2705,7 @@
    },
    "vulnerabilities": [],
    "resistances": [
-    "bludgeoning",
-    "piercing",
-    "slashing from\nnonrnagical attacks"
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
    ],
    "immunities": [],
    "conditionImmunities": [
@@ -3065,45 +2715,39 @@
     "poisoned"
    ],
    "senses": [
-    "darkvision 60 ft"
+    "darkvision 60 ft."
    ],
    "passivePerception": 12,
    "languages": [
-    "understands one language known to its creator but\ncan't speak"
+    "understands one language known to its creator but can't speak"
    ],
    "cr": "4",
    "xp": 1100,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 213
-   },
-   "summary": "Nimblewrights are clockwork assassins and bodyguards: blindingly fast fencers that parry what they cannot dodge.",
    "traits": [
     {
      "name": "Magic Resistance",
-     "text": "The nimblewright saves with advantage against spells and magical effects."
+     "text": "Advantage on saving throws against spells and other magical effects."
     },
     {
      "name": "Magic Weapons",
-     "text": "The nimblewright's weapon attacks count as magical."
+     "text": "Its weapon attacks are magical."
     },
     {
      "name": "Repairable",
-     "text": "A mending spell restores 1 hit point to a nimblewright at 1 hit point or more."
+     "text": "While it has at least 1 hit point, a mending spell cast on it restores 1 hit point."
     },
     {
      "name": "Sure-Footed",
-     "text": "The nimblewright saves with advantage against effects that would knock it prone."
+     "text": "Advantage on Strength and Dexterity saving throws against effects that would knock it prone."
     }
    ],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "The nimblewright makes two rapier attacks and one dagger attack."
+     "text": "Three attacks: two with its rapier and one with its dagger."
     },
     {
      "name": "Rapier",
-     "text": "Melee attack (+6 to hit, 5 ft.); deals 8 (1d8+4) piercing on a hit.",
      "attack": {
       "kind": "melee",
       "toHit": 6,
@@ -3114,11 +2758,11 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d8+4 piercing damage."
     },
     {
      "name": "Dagger",
-     "text": "Melee or ranged attack (+6 to hit, 5 ft.); deals 6 (1d4+4) piercing on a hit.",
      "attack": {
       "kind": "melee-or-ranged",
       "toHit": 6,
@@ -3130,18 +2774,26 @@
         "type": "piercing"
        }
       ]
-     }
+     },
+     "text": "Melee or ranged weapon attack, +6 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+4 piercing damage."
     }
    ],
+   "bonusActions": [],
    "reactions": [
     {
      "name": "Parry",
-     "text": "The nimblewright adds 2 to its AC against one melee attack it can see, while wielding a melee weapon."
+     "text": "It adds 2 to its AC against one melee attack that would hit it, if it can see the attacker and holds a melee weapon."
     }
-   ]
+   ],
+   "summary": "A magical construct of light wood built as a guard or assassin; dressed in clothes it can pass for a person, and it dances and duels like a swashbuckler, dodging and parrying as it strikes.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 213
+   }
   },
   {
    "name": "Remallia Haventree",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -3182,7 +2834,7 @@
    "immunities": [],
    "conditionImmunities": [],
    "senses": [
-    "darkvision 60 ft"
+    "darkvision 60 ft."
    ],
    "passivePerception": 12,
    "languages": [
@@ -3194,62 +2846,81 @@
    ],
    "cr": "9",
    "xp": 5000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 215
-   },
-   "summary": "Remallia Haventree is the Harpers' gracious spymaster in Waterdeep: she shelters agents behind abjuration wards and a silver-raven spy.",
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Remallia owns a figurine of wondrous power (silver raven)."
+     "text": "She has a figurine of wondrous power (silver raven)."
     },
     {
      "name": "Fey Ancestry",
-     "text": "Remallia resists charm (advantage on saves) and cannot be magically put to sleep."
+     "text": "Advantage on saving throws against being charmed, and magic can't put her to sleep."
     },
     {
      "name": "Spellcasting",
-     "text": "Remallia is a 13th-level wizard spellcaster (Intelligence, save DC 16, +8 to hit)."
+     "text": "She is a 13th-level wizard whose spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks), with these spells prepared (alarm, mage armor, shield, arcane lock, counterspell, dispel magic, banishment, stoneskin, globe of invulnerability and symbol are her abjurations of 1st level or higher). Cantrips (at will): dancing lights, mage hand, mending, message, ray of frost. 1st level (4 slots): alarm,* mage armor,* magic missile, shield. 2nd level (3 slots): arcane lock,* invisibility. 3rd level (3 slots): counterspell,* dispel magic,* fireball. 4th level (3 slots): banishment,* stoneskin. 5th level (2 slots): cone of cold, wall of force. 6th level (1 slot): flesh to stone, globe of invulnerability. 7th level (1 slot): symbol,* teleport."
     },
     {
      "name": "Arcane Ward",
-     "text": "Remallia's magical ward (30 hit points) absorbs her damage first; each abjuration of 1st level or higher she casts restores twice its level to the ward."
+     "text": "A magical ward with 30 hit points absorbs damage she takes; once it drops to 0, she takes the rest. Casting an abjuration spell of 1st level or higher restores to the ward twice the spell's level in hit points."
     }
    ],
+   "actions": [
+    {
+     "name": "Dagger",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+2 piercing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
    "spellcasting": {
     "ability": "int",
     "dc": 16,
     "attackBonus": 8,
+    "casterLevel": 13,
+    "atWill": [
+     "dancing lights",
+     "mage hand",
+     "mending",
+     "message",
+     "ray of frost"
+    ],
+    "perDay": {},
     "bySlotLevel": {
      "1": {
       "slots": 4,
       "spells": [
-       "alarm",
-       "mage armor",
-       "magic missile",
+       "alarm,* mage armor,* magic missile",
        "shield"
       ]
      },
      "2": {
       "slots": 3,
       "spells": [
-       "arcane lock",
-       "invisibility"
+       "arcane lock,* invisibility"
       ]
      },
      "3": {
       "slots": 3,
       "spells": [
-       "counterspell",
-       "fireball"
+       "counterspell,* dispel magic,* fireball"
       ]
      },
      "4": {
       "slots": 3,
       "spells": [
-       "banishment",
-       "stoneskin"
+       "banishment,* stoneskin"
       ]
      },
      "5": {
@@ -3269,47 +2940,26 @@
      "7": {
       "slots": 1,
       "spells": [
-       "symbol",
-       "teleport"
-      ]
-     }
-    },
-    "casterLevel": 13,
-    "atWill": [
-     "dancing lights",
-     "mage hand",
-     "mending",
-     "message",
-     "ray of frost"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Dagger",
-     "text": "Melee attack (+6 to hit, 5 ft.); deals 4 (1d4+2) piercing on a hit.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 6,
-      "reach": "5 ft.",
-      "range": "20/60 ft.",
-      "damage": [
-       {
-        "dice": "1d4+2",
-        "type": "piercing"
-       }
+       "symbol,* teleport"
       ]
      }
     }
-   ]
+   },
+   "summary": "Lady of House Ulbrinter, a sun elf wizard and guiding light of the Harpers in Waterdeep who took up the cause after assassins killed her husband; she hosts secret Harper meetings in her heavily warded villa.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 215
+   }
   },
   {
    "name": "Skeemo Weirdbottle",
+   "aliases": [],
    "size": "small",
    "type": "humanoid",
    "tags": [
     "gnome"
    ],
-   "alignment": "neutral",
+   "alignment": "neutral evil",
    "ac": {
     "value": 12,
     "note": "15 with mage armor"
@@ -3336,14 +2986,15 @@
    "skills": {
     "Arcana": 6,
     "History": 6,
-    "Perception": 4
+    "Perception": 4,
+    "Performance": 5
    },
    "vulnerabilities": [],
    "resistances": [],
    "immunities": [],
    "conditionImmunities": [],
    "senses": [
-    "darkvision 60 ft"
+    "darkvision 60 ft."
    ],
    "passivePerception": 14,
    "languages": [
@@ -3354,25 +3005,48 @@
    ],
    "cr": "6",
    "xp": 2300,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 201
-   },
-   "summary": "Skeemo Weirdbottle is a two-faced gnome fence: oily and helpful to your face, he sells information to the highest bidder and vanishes behind illusions.",
    "traits": [
     {
      "name": "Gnome Cunning",
-     "text": "Skeemo saves with advantage on Intelligence, Wisdom, and Charisma saves against magic."
+     "text": "Advantage on Intelligence, Wisdom and Charisma saving throws against magic."
     },
     {
      "name": "Spellcasting",
-     "text": "Skeemo is a 9th-level wizard spellcaster (Intelligence, save DC 14, +6 to hit)."
+     "text": "He is a 9th-level wizard whose spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks), with these spells prepared. Cantrips (at will): fire bolt, light, mage hand, prestidigitation. 1st level (4 slots): detect magic, mage armor, magic missile, shield. 2nd level (3 slots): misty step, suggestion. 3rd level (3 slots): counterspell, fireball, fly. 4th level (3 slots): greater invisibility, ice storm. 5th level (1 slot): cone of cold."
     }
    ],
+   "actions": [
+    {
+     "name": "Dagger",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee or ranged weapon attack, +5 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+2 piercing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
    "spellcasting": {
     "ability": "int",
     "dc": 14,
     "attackBonus": 6,
+    "casterLevel": 9,
+    "atWill": [
+     "fire bolt",
+     "light",
+     "mage hand",
+     "prestidigitation"
+    ],
+    "perDay": {},
     "bySlotLevel": {
      "1": {
       "slots": 4,
@@ -3411,132 +3085,17 @@
        "cone of cold"
       ]
      }
-    },
-    "casterLevel": 9,
-    "atWill": [
-     "fire bolt",
-     "light",
-     "mage hand",
-     "prestidigitation"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Dagger",
-     "text": "Melee or ranged attack (+5 to hit, 5 ft.); deals 4 (1d4+2) piercing on a hit.",
-     "attack": {
-      "kind": "melee-or-ranged",
-      "toHit": 5,
-      "reach": "5 ft.",
-      "range": "20/60 ft.",
-      "damage": [
-       {
-        "dice": "1d4+2",
-        "type": "piercing"
-       }
-      ]
-     }
     }
-   ]
-  },
-  {
-   "name": "Swashbuckler",
-   "size": "medium",
-   "type": "humanoid",
-   "tags": [
-    "any race"
-   ],
-   "alignment": "any non-lawful alignment",
-   "ac": {
-    "value": 17,
-    "note": "leather armor"
    },
-   "hp": {
-    "average": 66,
-    "dice": "12d8+12"
-   },
-   "speed": {
-    "walk": 30
-   },
-   "abilities": {
-    "str": 12,
-    "dex": 18,
-    "con": 12,
-    "int": 14,
-    "wis": 11,
-    "cha": 15
-   },
-   "saves": {},
-   "skills": {
-    "Acrobatics": 8,
-    "Persuasion": 6
-   },
-   "vulnerabilities": [],
-   "resistances": [],
-   "immunities": [],
-   "conditionImmunities": [],
-   "senses": [],
-   "passivePerception": 10,
-   "languages": [
-    "any one language (usually Common)"
-   ],
-   "cr": "3",
-   "xp": 700,
+   "summary": "A rock gnome wizard who is the Black Network's Master of Magic, running a cramped potion shop in the Trades Ward as a cover, and who has secretly sold his services to House Gralhund and Manshoon's agents.",
    "source": {
     "book": "waterdeep-dragon-heist",
-    "page": 217
-   },
-   "summary": "Swashbucklers are flamboyant Waterdhavian duelists: they dart in, land a flurry of precise cuts, and disengage before reprisal.",
-   "traits": [
-    {
-     "name": "Lightfooted",
-     "text": "The swashbuckler can Dash or Disengage as a bonus action on each of its turns."
-    },
-    {
-     "name": "Suave Defense",
-     "text": "In light or no armor without a shield, the swashbuckler adds its Charisma to its Armor Class."
-    }
-   ],
-   "actions": [
-    {
-     "name": "Multiattack",
-     "text": "The swashbuckler makes two rapier attacks and one dagger attack."
-    },
-    {
-     "name": "Dagger",
-     "text": "Melee or ranged attack (+6 to hit, 5 ft.); deals 6 (1d4+4) piercing on a hit.",
-     "attack": {
-      "kind": "melee-or-ranged",
-      "toHit": 6,
-      "reach": "5 ft.",
-      "range": "20/60 ft.",
-      "damage": [
-       {
-        "dice": "1d4+4",
-        "type": "piercing"
-       }
-      ]
-     }
-    },
-    {
-     "name": "Rapier",
-     "text": "Melee attack (+6 to hit, 5 ft.); deals 8 (1d8+4) piercing on a hit.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 6,
-      "reach": "5 ft.",
-      "damage": [
-       {
-        "dice": "1d8+4",
-        "type": "piercing"
-       }
-      ]
-     }
-    }
-   ]
+    "page": 201
+   }
   },
   {
    "name": "Tashlyn Yafeera",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -3582,70 +3141,65 @@
    ],
    "cr": "9",
    "xp": 5000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 201
-   },
-   "summary": "Tashlyn Yafeera is a gruff ex-gladiator selling her sword in Waterdeep: straightforward and professional, she breaks lines with her greatsword.",
    "traits": [
     {
      "name": "Indomitable (2/Day)",
-     "text": "Twice per day, Tashlyn can reroll a failed saving throw."
+     "text": "She can reroll a failed saving throw but must keep the new roll."
     },
     {
      "name": "Second Wind (Recharges after a Short or Long Rest)",
-     "text": "As a bonus action, Tashlyn recovers 20 hit points, recharging on a short or long rest."
+     "text": "As a bonus action she regains 20 hit points."
     }
    ],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "Tashlyn makes three greatsword or three shortbow attacks."
+     "text": "Three attacks, all with her greatsword or all with her shortbow."
     },
     {
      "name": "Greatsword",
-     "text": "Greatsword cut at +8 to hit: 11 (2d6+4) slashing, plus 7 (2d6) while Tashlyn is above half health.",
      "attack": {
       "kind": "melee",
       "toHit": 8,
       "reach": "5 ft.",
-      "extra": ", plus ifTashlyn has more than half her hit points remaining",
       "damage": [
        {
         "dice": "2d6+4",
         "type": "slashing"
-       },
-       {
-        "dice": "2d6",
-        "type": "slashing"
        }
-      ]
-     }
+      ],
+      "extra": "an extra 2d6 slashing damage while Tashlyn has more than half her hit points"
+     },
+     "text": "Melee weapon attack, +8 to hit, reach 5 ft. Hit: 2d6+4 slashing damage. An extra 2d6 slashing damage while Tashlyn has more than half her hit points."
     },
     {
      "name": "Shortbow",
-     "text": "Shortbow shot at +6 to hit (80/320): 5 (1d6+2) piercing, plus 7 (2d6) while Tashlyn is above half health.",
      "attack": {
       "kind": "ranged",
       "toHit": 6,
       "range": "80/320 ft.",
-      "extra": ", plus ifTashlyn has more than half her hit points remaining",
       "damage": [
        {
         "dice": "1d6+2",
         "type": "piercing"
-       },
-       {
-        "dice": "2d6",
-        "type": "piercing"
        }
-      ]
-     }
+      ],
+      "extra": "an extra 2d6 piercing damage while Tashlyn has more than half her hit points"
+     },
+     "text": "Ranged weapon attack, +6 to hit, range 80/320 ft. Hit: 1d6+2 piercing damage. An extra 2d6 piercing damage while Tashlyn has more than half her hit points."
     }
-   ]
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A haughty, quick-tempered Calishite warrior who has risen to captain in the City Guard as bodyguard to a South Gate magister, a post she uses to let Black Network agents come and go.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 201
+   }
   },
   {
    "name": "Vajra Safahr",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
@@ -3676,7 +3230,8 @@
     "dex": 4,
     "con": 3,
     "int": 12,
-    "wis": 7
+    "wis": 7,
+    "cha": 5
    },
    "skills": {
     "Arcana": 10,
@@ -3698,28 +3253,53 @@
    ],
    "cr": "13",
    "xp": 10000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 218
-   },
-   "summary": "Vajra Safahr, the Blackstaff of Waterdeep, is stern duty incarnate: she answers magical threats personally and expects backup to keep up.",
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Vajra wields the Blackstaff (roll 2d10 for remaining charges)."
+     "text": "She wields the Blackstaff, counted in her statistics; roll 2d10 for its remaining charges."
     },
     {
      "name": "Magic Resistance",
-     "text": "Vajra saves with advantage against spells and other magical effects."
+     "text": "Advantage on saving throws against spells and other magical effects."
     },
     {
      "name": "Spellcasting",
-     "text": "Vajra is an 18th-level wizard spellcaster (Intelligence, save DC 18, +12 to hit)."
+     "text": "She is an 18th-level wizard whose spellcasting ability is Intelligence (spell save DC 18, +12 to hit with spell attacks), with these spells prepared. Cantrips (at will): fire bolt, light, mage hand, message, prestidigitation. 1st level (4 slots): detect magic, identify, mage armor, thunderwave. 2nd level (3 slots): invisibility, misty step, web. 3rd level (3 slots): counterspell, fly, sending. 4th level (3 slots): banishment, fire shield, stoneskin. 5th level (3 slots): Bigby's hand, geas, telekinesis. 6th level (1 slot): chain lightning, globe of invulnerability. 7th level (1 slot): forcecage, prismatic spray. 8th level (1 slot): antimagic field, power word stun. 9th level (1 slot): imprisonment."
     }
    ],
+   "actions": [
+    {
+     "name": "Blackstaff",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "bludgeoning"
+       }
+      ],
+      "extra": "1d8+2 bludgeoning instead if wielded with two hands; spending 1 of the staff's charges adds 1d6 force damage to a hit"
+     },
+     "text": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 1d6+2 bludgeoning damage. 1d8+2 bludgeoning instead if wielded with two hands; spending 1 of the staff's charges adds 1d6 force damage to a hit."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
    "spellcasting": {
     "ability": "int",
     "dc": 18,
+    "attackBonus": 12,
+    "casterLevel": 18,
+    "atWill": [
+     "fire bolt",
+     "light",
+     "mage hand",
+     "message",
+     "prestidigitation"
+    ],
+    "perDay": {},
     "bySlotLevel": {
      "1": {
       "slots": 4,
@@ -3784,54 +3364,26 @@
       ]
      },
      "9": {
-      "slots": 0,
+      "slots": 1,
       "spells": [
        "imprisonment"
       ]
      }
-    },
-    "casterLevel": 18,
-    "atWill": [
-     "fire bolt",
-     "light",
-     "mage hand",
-     "message",
-     "prestidigitation"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Blackstaff",
-     "text": "Blackstaff blow at +7 to hit for 5 (1d6+2) bludgeoning (6/1d8+2 two-handed); spending a charge adds 3 (1d6) force.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 7,
-      "reach": "5 ft.",
-      "extra": ", or when used with two hands. Vajra can expend l of the staff's charges to deal an extra on a hit",
-      "damage": [
-       {
-        "dice": "1d6+2",
-        "type": "bludgeoning"
-       },
-       {
-        "dice": "1d8+2",
-        "type": "bludgeoning"
-       },
-       {
-        "dice": "1d6",
-        "type": "force"
-       }
-      ]
-     }
     }
-   ]
+   },
+   "summary": "The current Blackstaff, Waterdeep's High Wizard, in her mid-thirties the youngest ever to hold the post; she consults the spirits in the Blackstaff before most decisions, runs Blackstaff Academy and commands Force Grey.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 218
+   }
   },
   {
    "name": "Victoro Cassalanter",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
-    "half elf"
+    "half-elf"
    ],
    "alignment": "lawful evil",
    "ac": {
@@ -3872,7 +3424,7 @@
     "poisoned"
    ],
    "senses": [
-    "darkvision 60 ft"
+    "darkvision 60 ft."
    ],
    "passivePerception": 13,
    "languages": [
@@ -3883,29 +3435,66 @@
    ],
    "cr": "10",
    "xp": 5900,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 219
-   },
-   "summary": "Victoro Cassalanter is a devil-dealing noble patriarch: unfailingly polite while trading souls (including his children's) for power.",
    "traits": [
     {
      "name": "Special Equipment",
-     "text": "Victoro wears a ring of protection and glamoured studded leather, and carries a rod of rulership disguised as a ruby-tipped cane."
+     "text": "He wears a ring of protection and glamoured studded leather made to look like fine clothes, and carries a rod of rulership shaped as a ruby-tipped cane."
     },
     {
      "name": "Fey Ancestry",
-     "text": "Victoro resists charm (advantage on saves) and cannot be magically put to sleep."
+     "text": "Advantage on saving throws against being charmed, and magic can't put him to sleep."
     },
     {
      "name": "Spellcasting",
-     "text": "Victoro is a 15th-level cleric spellcaster (Wisdom, save DC 15, +7 to hit)."
+     "text": "He is a 15th-level cleric whose spellcasting ability is Wisdom (spell save DC 15, +7 to hit with spell attacks), with these spells prepared. Cantrips (at will): guidance, light, mending, spare the dying, thaumaturgy. 1st level (4 slots): charm person, command, detect magic, disguise self, protection from evil and good, sanctuary. 2nd level (3 slots): augury, lesser restoration, mirror image, pass without trace, spiritual weapon. 3rd level (3 slots): blink, clairvoyance, dispel magic, magic circle, protection from energy. 4th level (3 slots): banishment, dimension door, divination, freedom of movement, polymorph. 5th level (2 slots): dominate person, flame strike, modify memory, insect plague. 6th level (1 slot): heal. 7th level (1 slot): divine word. 8th level (1 slot): earthquake."
     }
    ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two rapier attacks."
+    },
+    {
+     "name": "Rapier",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+1",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d8+1 piercing damage."
+    },
+    {
+     "name": "Cloak of Shadows",
+     "recharge": "2/day",
+     "text": "He turns invisible until the end of his next turn, becoming visible as soon as he attacks or casts a spell."
+    },
+    {
+     "name": "Summon Devil",
+     "recharge": "Recharge after 9 Days",
+     "text": "He summons a barbed devil into an unoccupied space within 30 feet. It acts as his ally, can't summon other devils, and stays for 1 minute, until it or Victoro dies, or until he dismisses it as an action."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
    "spellcasting": {
     "ability": "wis",
     "dc": 15,
     "attackBonus": 7,
+    "casterLevel": 15,
+    "atWill": [
+     "guidance",
+     "light",
+     "mending",
+     "spare the dying",
+     "thaumaturgy"
+    ],
+    "perDay": {},
     "bySlotLevel": {
      "1": {
       "slots": 4,
@@ -3916,6 +3505,16 @@
        "disguise self",
        "protection from evil and good",
        "sanctuary"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "augury",
+       "lesser restoration",
+       "mirror image",
+       "pass without trace",
+       "spiritual weapon"
       ]
      },
      "3": {
@@ -3948,167 +3547,34 @@
       ]
      },
      "6": {
-      "slots": 0,
+      "slots": 1,
       "spells": [
        "heal"
       ]
      },
+     "7": {
+      "slots": 1,
+      "spells": [
+       "divine word"
+      ]
+     },
      "8": {
-      "slots": 0,
+      "slots": 1,
       "spells": [
        "earthquake"
       ]
      }
-    },
-    "casterLevel": 15,
-    "atWill": [
-     "guidance",
-     "light",
-     "mending",
-     "spare the dying",
-     "thaumaturgy"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Multiattack",
-     "text": "Victoro makes two rapier attacks."
-    },
-    {
-     "name": "Rapier",
-     "text": "Melee attack (+5 to hit, 5 ft.); deals 5 (1d8+1) piercing on a hit.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 5,
-      "reach": "5 ft.",
-      "damage": [
-       {
-        "dice": "1d8+1",
-        "type": "piercing"
-       }
-      ]
-     }
-    },
-    {
-     "name": "Cloak of Shadows",
-     "text": "Victoro turns invisible until the end of his next turn, reappearing early if he attacks or casts.",
-     "recharge": "2/day"
-    },
-    {
-     "name": "Summon Devil",
-     "text": "Victoro summons an allied barbed devil within 30 feet; it serves for 1 minute, until slain, dismissed, or Victoro dies, and cannot summon others.",
-     "recharge": "Recharges after 9 Days"
     }
-   ]
-  },
-  {
-   "name": "Volothamp Geddarm",
-   "size": "medium",
-   "type": "humanoid",
-   "tags": [
-    "human"
-   ],
-   "alignment": "chaotic good",
-   "ac": {
-    "value": 11
    },
-   "hp": {
-    "average": 31,
-    "dice": "7d8"
-   },
-   "speed": {
-    "walk": 30
-   },
-   "abilities": {
-    "str": 9,
-    "dex": 12,
-    "con": 10,
-    "int": 15,
-    "wis": 11,
-    "cha": 16
-   },
-   "saves": {
-    "con": 2,
-    "wis": 2
-   },
-   "skills": {
-    "Handling": 4,
-    "Arcana": 4,
-    "Perception": 2,
-    "History": 4,
-    "Insight": 2,
-    "Investigation": 4,
-    "Performance": 7,
-    "Persuasion": 7,
-    "Hand": 3,
-    "Survival": 2
-   },
-   "vulnerabilities": [],
-   "resistances": [],
-   "immunities": [],
-   "conditionImmunities": [],
-   "senses": [],
-   "passivePerception": 12,
-   "languages": [
-    "Common",
-    "Dwarvish",
-    "Elvish"
-   ],
-   "cr": "1/4",
-   "xp": 50,
+   "summary": "The handsome half-elf lord of House Cassalanter, outwardly a philanthropic banker and worshipper of Lathander but secretly a priest of Asmodeus who, with his wife Ammalia, bargained away their children's souls for wealth and power.",
    "source": {
     "book": "waterdeep-dragon-heist",
     "page": 219
-   },
-   "summary": "Volothamp Geddarm is Waterdeep's most famous (and least reliable) guidebook author: all bluster and anecdote until real danger appears.",
-   "traits": [
-    {
-     "name": "Spellcasting",
-     "text": "Volo is a 1st-level wizard spellcaster (Intelligence, save DC 12, +4 to hit)."
-    }
-   ],
-   "spellcasting": {
-    "ability": "int",
-    "dc": 12,
-    "attackBonus": 4,
-    "bySlotLevel": {
-     "1": {
-      "slots": 2,
-      "spells": [
-       "comprehend languages",
-       "detect magic",
-       "disguise self"
-      ]
-     }
-    },
-    "casterLevel": 1,
-    "atWill": [
-     "friends",
-     "mending",
-     "prestidigitation"
-    ]
-   },
-   "actions": [
-    {
-     "name": "Dagger",
-     "text": "Melee or ranged attack (+3 to hit, 5 ft.); deals 3 (1d4+1) piercing on a hit.",
-     "attack": {
-      "kind": "melee-or-ranged",
-      "toHit": 3,
-      "reach": "5 ft.",
-      "range": "20/60 ft.",
-      "damage": [
-       {
-        "dice": "1d4+1",
-        "type": "piercing"
-       }
-      ]
-     }
-    }
-   ]
+   }
   },
   {
    "name": "Walking Statue of Waterdeep",
+   "aliases": [],
    "size": "gargantuan",
    "type": "construct",
    "tags": [],
@@ -4142,9 +3608,8 @@
     "cold",
     "fire",
     "poison",
-    "psychic; bludgeoning",
-    "piercing",
-    "slashing from nonmagical attacks not made \nwith adamantine weapons"
+    "psychic",
+    "bludgeoning, piercing, and slashing from nonmagical attacks not made with adamantine weapons"
    ],
    "conditionImmunities": [
     "charmed",
@@ -4156,43 +3621,37 @@
     "stunned"
    ],
    "senses": [
-    "truesight 120 ft"
+    "truesight 120 ft."
    ],
    "passivePerception": 10,
    "languages": [],
    "cr": "18",
    "xp": 20000,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 220
-   },
-   "summary": "Walking Statues are Waterdeep's colossal stone guardians: slow, unstoppable, and aimed at whatever threatens the city.",
    "traits": [
     {
      "name": "Crumbling Colossus",
-     "text": "Destroyed at 0 hit points, the statue crumbles; grounded creatures within 30 feet face a DC 22 Dexterity save for 22 (4d10) bludgeoning, half on success."
+     "text": "At 0 hit points it crumbles and is destroyed; each creature on the ground within 30 feet must make a DC 22 Dexterity saving throw, taking 4d10 bludgeoning damage on a failure or half as much on a success."
     },
     {
      "name": "Immutable Form",
-     "text": "No spell or effect can alter the statue's form."
+     "text": "It is immune to spells and effects that would change its form."
     },
     {
      "name": "Magic Resistance",
-     "text": "The statue saves with advantage against spells and magical effects."
+     "text": "Advantage on saving throws against spells and other magical effects."
     },
     {
      "name": "Siege Monster",
-     "text": "The statue deals double damage to objects and structures."
+     "text": "It deals double damage to objects and structures."
     }
    ],
    "actions": [
     {
      "name": "Multiattack",
-     "text": "The statue makes two melee attacks."
+     "text": "Two melee attacks."
     },
     {
      "name": "Slam",
-     "text": "Melee attack (+16 to hit, 5 ft.); deals 29 (3d12+10) bludgeoning on a hit.",
      "attack": {
       "kind": "melee",
       "toHit": 16,
@@ -4203,11 +3662,11 @@
         "type": "bludgeoning"
        }
       ]
-     }
+     },
+     "text": "Melee weapon attack, +16 to hit, reach 5 ft. Hit: 3d12+10 bludgeoning damage."
     },
     {
      "name": "Hurled Stone",
-     "text": "Ranged attack (+16 to hit, 200/800 ft.); deals 43 (6d10+10) bludgeoning on a hit.",
      "attack": {
       "kind": "ranged",
       "toHit": 16,
@@ -4218,18 +3677,27 @@
         "type": "bludgeoning"
        }
       ]
-     }
+     },
+     "text": "Ranged weapon attack, +16 to hit, range 200/800 ft. Hit: 6d10+10 bludgeoning damage."
     }
-   ]
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "One of the eight colossal statues that can rise to defend Waterdeep against armies and overwhelming foes; only the wielder of the Blackstaff can animate the seven that still work, and some now have buildings around or on them.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 220
+   }
   },
   {
    "name": "Ziraj the Hunter",
+   "aliases": [],
    "size": "medium",
    "type": "humanoid",
    "tags": [
-    "half-ore"
+    "half-orc"
    ],
-   "alignment": "neutral",
+   "alignment": "neutral evil",
    "ac": {
     "value": 17,
     "note": "+2 leather armor"
@@ -4250,42 +3718,90 @@
     "cha": 15
    },
    "saves": {
+    "wis": 5,
     "cha": 5
    },
    "skills": {
     "Athletics": 7,
     "Intimidation": 5,
-    "Stealth": 7
+    "Stealth": 7,
+    "Survival": 5
    },
    "vulnerabilities": [],
    "resistances": [],
    "immunities": [],
    "conditionImmunities": [],
    "senses": [
-    "darkvision 60 ft"
+    "darkvision 60 ft."
    ],
    "passivePerception": 12,
    "languages": [
     "Common",
-    "Ore"
+    "Orc"
    ],
    "cr": "8",
    "xp": 3900,
-   "source": {
-    "book": "waterdeep-dragon-heist",
-    "page": 202
-   },
-   "summary": "Ziraj the Hunter is a Zhentarim knight-enforcer: he pins prey with dread and finishes it at reach, mounted or on foot.",
    "traits": [
     {
      "name": "Spellcasting",
-     "text": "Ziraj is a 10th-level paladin spellcaster (Charisma, save DC 13, +5 to hit)."
+     "text": "He is a 10th-level paladin whose spellcasting ability is Charisma (spell save DC 13, +5 to hit with spell attacks), with these spells prepared. 1st level (4 slots): command, protection from evil and good, thunderous smite. 2nd level (3 slots): branding smite, find steed. 3rd level (2 slots): blinding smite, dispel magic."
     }
    ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Three attacks, all with his glaive or all with his oversized longbow."
+    },
+    {
+     "name": "Glaive",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d10+4",
+        "type": "slashing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 1d10+4 slashing damage."
+    },
+    {
+     "name": "Oversized Longbow",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 7,
+      "range": "150/600 ft.",
+      "damage": [
+       {
+        "dice": "2d6+4",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Ranged weapon attack, +7 to hit, range 150/600 ft. Hit: 2d6+4 piercing damage."
+    },
+    {
+     "name": "Dreadful Aspect",
+     "save": {
+      "ability": "wis",
+      "dc": 13,
+      "effect": "frightened of Ziraj for 1 minute"
+     },
+     "recharge": "Recharge after a Short or Long Rest",
+     "text": "He radiates magical menace: each enemy within 30 feet must succeed on a DC 13 Wisdom saving throw or be frightened of him for 1 minute. A frightened enemy that ends its turn more than 30 feet from him repeats the save, ending the effect on a success."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
    "spellcasting": {
     "ability": "cha",
     "dc": 13,
     "attackBonus": 5,
+    "casterLevel": 10,
+    "atWill": [],
+    "perDay": {},
     "bySlotLevel": {
      "1": {
       "slots": 4,
@@ -4309,54 +3825,13 @@
        "dispel magic"
       ]
      }
-    },
-    "casterLevel": 10
-   },
-   "actions": [
-    {
-     "name": "Multiattack",
-     "text": "Ziraj makes three glaive attacks or three oversized-longbow shots."
-    },
-    {
-     "name": "Glaive",
-     "text": "Melee attack (+7 to hit, 5 ft.); deals 9 (1d10+4) slashing on a hit.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 7,
-      "reach": "5 ft.",
-      "damage": [
-       {
-        "dice": "1d10+4",
-        "type": "slashing"
-       }
-      ]
-     }
-    },
-    {
-     "name": "Oversized Longbow",
-     "text": "Ranged attack (+7 to hit, 150/600 ft.); deals 11 (2d6+4) piercing on a hit.",
-     "attack": {
-      "kind": "ranged",
-      "toHit": 7,
-      "range": "150/600 ft.",
-      "damage": [
-       {
-        "dice": "2d6+4",
-        "type": "piercing"
-       }
-      ]
-     }
-    },
-    {
-     "name": "Dreadful Aspect",
-     "text": "Foes within 30 feet face a DC 13 Wisdom save or fear Ziraj for 1 minute; leaving his 30-foot reach lets a victim retry each turn.",
-     "save": {
-      "ability": "wis",
-      "dc": 13
-     },
-     "recharge": "Recharges after a Short or Long Rest"
     }
-   ]
+   },
+   "summary": "The Black Network's silent half-orc Master of Assassination, a paladin who haunts Waterdeep's rooftops and kills with long black arrows when one of his friends asks.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 202
+   }
   }
  ]
 }

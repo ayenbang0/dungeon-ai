@@ -1,0 +1,553 @@
+# Optional Class Features (Ranger) (tasha-s-cauldron-of-everything pp57-62) tables=[]
+[p57 s17.8] RANGER
+[p57 s9.4] The ranger class receives new features and sub
+[p57 s9.4] classes .in this section.
+[p57 s12.9] OPTIONAL CLASS FEATURES
+[p57 s9.4] You gain class features in the Player's Handbook
+[p57 s9.4] when you reach certain levels in your class. This
+[p57 s9.4] section offers additional features that you can gain
+[p57 s9.4] as a ranger. Unlike the features in the Player's
+[p57 s9.4] Handbook, you don't gain the features here automat
+[p57 s9.4] ically. Consulting with your DM, you decide whether
+[p57 s9.4] to gain a feature in this section if you meet the level
+[p57 s9.4] requirement noted in the feature's description.
+[p57 s9.4] These features can be selected separately from one
+[p57 s9.4] another; you can use some, all, or none of them.
+[p57 s9.4] If you take a feature that replaces another feature,
+[p57 s9.4] you gain no benefit from the replaced one and don't
+[p57 s9.4] qualify for anything in the game that requires it.
+[p57 s9.8] DEFT EXPLORER
+[p57 s9.4] 1st-level ranger feature, which replaces the Natural
+[p57 s9.4] Explorer feature
+[p57 s9.4] You are an unsurpassed explorer and survivor, both
+[p57 s9.4] in the wilderness and in dealing with others on your
+[p57 s9.4] travels. You gain the Canny benefit below, and you
+[p57 s9.4] gain an additional benefit below when you reach 6th
+[p57 s9.4] level and 10th level in this class.
+[p57 s9.4] CANNY (lsT LEVEL)
+[p57 s9.4] Choose one of your skill proficiencies. Your profi
+[p57 s9.4] ciency bonus is doubled for any ability check you
+[p57 s9.4] make that uses the chosen skill.
+[p57 s9.4] You can also speak, read, and write two additional
+[p57 s9.4] languages of your choice.
+[p57 s9.4] ROVING (6TH LEVEL)
+[p57 s9.4] Your walking speed increases by 5, and you gain
+[p57 s9.4] a climbing speed and a swimming speed equal to
+[p57 s9.4] your walking speed.
+[p57 s9.4] TIRELESS (10TH LEVEL)
+[p57 s9.4] As an action, you can give yourself a number of
+[p57 s9.4] temporary hit points equal to 1d8 + your Wisdom
+[p57 s9.4] modifier (minimum of 1 temporary hit point). You
+[p57 s9.4] can use this action a number of times equal to your
+[p57 s9.4] proficiency bonus, and you regain all expended uses
+[p57 s9.4] when you finish a long rest.
+[p57 s9.4] In addition, whenever you finish a short rest, your
+[p57 s9.4] exhaustion level, if any, is decreased by 1.
+[p57 s9.8] FAVORED FOE
+[p57 s9.4] 1st-level ranger feature, which replaces the Favored
+[p57 s9.4] Enemy feature and works with the Foe Slayer
+[p57 s9.4] feature
+[p57 s9.4] When you hit a creature with an attack roll, you can
+[p57 s9.4] call on your mystical bond with nature to mark the
+[p57 s9.4] target as your favored enemy for 1 minute or until
+[p57 s9.4] you lose your concentration (as if you were concen
+[p57 s9.4] trating on a spell).
+[p57 s9.4] The first time on each of your turns that you hit
+[p57 s9.4] the favored enemy and deal damage to it, includ
+[p57 s9.4] ing when you mark it, you can increase that dam
+[p57 s9.4] age by 1d4.
+[p57 s9.4] You can use this feature to mark a favored enemy
+[p57 s9.4] a number of times equal to your proficiency bonus,
+[p57 s9.4] and you regain all expended uses when you finish a
+[p57 s9.4] long rest.
+[p57 s9.4] This feature's extra damage increases when you
+[p57 s9.4] reach certain levels in this class: to 1d6 at 6th level
+[p57 s9.4] and to 1d8 at 14th level.
+[p57 s5.5] A HALFLING RANGER
+[p57 s5.5] E XPLORES T H E WILDS.
+[p58 s9.8] ADDITIONAL RANGER SPELLS
+[p58 s9.4] 2nd-level ranger feature
+[p58 s9.4] The spells in the following list expand the ranger
+[p58 s9.4] spell list in the Player's Handbook. The list is orga
+[p58 s9.4] nized by spell level, not character level. Each spell is
+[p58 s9.4] in the Player's Handbook, unless it has an asterisk
+[p58 s9.4] (a spell in chapter 3). Xanathar's Guide to Every
+[p58 s9.4] thing also offers more spells.
+[p58 s7.7] l ST LEVEL
+[p58 s7.7] Entangle
+[p58 s7.7] Searing smite
+[p58 s7.7] 2 N D LEVEL
+[p58 s7.7] Aid
+[p58 s9.4] Enhance ability
+[p58 s9.4] Gust of wind
+[p58 s9.4] Magic weapon
+[p58 s9.4] Summon beast'Ť
+[p58 s7.7] 3 R D LEVE L
+[p58 s7.7] Elemental weapon
+[p58 s7.7] Meld into stone
+[p58 s7.7] Revivify
+[p58 s7.7] Summonfe('
+[p58 s7.7] 4TH LEVE L
+[p58 s7.7] Dominate beast
+[p58 s7.7] Summon elemental'ť
+[p58 s7.7] STH LEVEL
+[p58 s7.7] Greater restoration
+[p58 s9.8] FIGHTING STYLE OPTIONS
+[p58 s9.4] 2nd-level ranger feature
+[p58 s9.4] When you choose a fighting style, the following
+[p58 s9.4] styles are added to your list of options.
+[p58 s9.4] BLIND FIGHTING
+[p58 s9.4] You have blindsight with a range of 10 feet. Within
+[p58 s9.4] that range, you can effectively see anything that isn't
+[p58 s9.4] behind total cover, even if you're blinded or in dark
+[p58 s9.4] ness. Moreover, you can see an invisible creature
+[p58 s9.4] within that range, unless the creature successfully
+[p58 s9.4] hides from you.
+[p58 s9.4] DRUIDIC WARRIOR
+[p58 s9.4] You learn two cantrips of your choice from the druid
+[p58 s9.4] spell list. They count as ranger spells for you, and
+[p58 s9.4] Wisdom is your spellcasting ability for them. When
+[p58 s9.4] ever you gain a level in this class, you can replace
+[p58 s9.4] one of these cantrips with another cantrip from the
+[p58 s9.4] druid spell list.
+[p58 s9.4] THROWN WEAPON FIGHTING
+[p58 s9.4] You can draw a weapon that has the thrown prop
+[p58 s9.4] erty as part of the attack you make with the weapon.
+[p58 s9.4] In addition, when you hit with a ranged attack
+[p58 s9.4] using a thrown weapon, you gain a +2 bonus to the
+[p58 s9.4] damage roll.
+[p58 s9.8] SPELLCASTING Fo cus
+[p58 s9.4] 2nd-level ranger feature
+[p58 s9.4] You can use a druidic focus as a spellcasting focus
+[p58 s9.4] for your ranger spells. A druidic focus might be a
+[p58 s9.4] sprig of mistletoe or holly, a wand or rod made of
+[p58 s9.4] yew or another special wood, a staff drawn whole
+[p58 s9.4] from a living tree, or an object incorporating feath
+[p58 s9.4] ers, fur, bones, and teeth from sacred animals.
+[p58 s9.8] PRIMAL AWARENESS
+[p58 s9.4] 3rd-level ranger feature, which replaces the Prime
+[p58 s9.4] val Awareness feature
+[p58 s9.4] You can focus your awareness through the intercon
+[p58 s9.4] nections of nature: you learn additional spells when
+[p58 s9.4] you reach certain levels in this class if you don't
+[p58 s9.4] already know them, as shown in the Primal Aware
+[p58 s9.4] ness Spells table. These spells don't count against
+[p58 s9.4] the number of ranger spells you know.
+[p58 s10.6] PRIMAL AWAREN ESS SPELLS
+[p58 s10.6] Ranger Level Spell
+[p58 s8.1] 3rd
+[p58 s8.1] speak with animals
+[p58 s8.1] 5th
+[p58 s8.1] beast sense
+[p58 s8.1] 9th
+[p58 s8.1] speak with plants
+[p58 s8.1] 1 3th
+[p58 s8.1] locate creature
+[p58 s8.1] 1 7th
+[p58 s8.1] commune with nature
+[p58 s9.4] You can cast each of these spells once without
+[p58 s9.4] expending a spell slot. Once you cast a spell in
+[p58 s9.4] this way, you can't do so again until you finish a
+[p58 s9.4] long rest.
+[p58 s9.8] MARTIAL VERSATILITY
+[p58 s9.4] 4th-level ranger feature
+[p58 s9.4] Whenever you reach a level in this class that grants
+[p58 s9.4] the Ability Score Improvement feature, you can re
+[p58 s9.4] place a fighting style you know with another fighting
+[p58 s9.4] style available to rangers. This replacement rep
+[p58 s9.4] resents a shift of focus in your martial practice.
+[p58 s9.8] NATURE'S VEIL
+[p58 s9.4] 10th-level ranger feature, which replaces the Hide in
+[p58 s9.4] Plain Sight feature
+[p58 s9.4] You draw on the powers of nature to hide yourself
+[p58 s9.4] from view briefly. As a bonus action, you can mag
+[p58 s9.4] ically become invisible, along with any equipment
+[p58 s9.4] you are wearing or carrying, until the start of your
+[p58 s9.4] next turn.
+[p58 s9.4] You can use this feature a number of times equal
+[p58 s9.4] to your proficiency bonus, and you regain all ex
+[p58 s9.4] pended uses when you finish a long rest.
+[p58 s7.2] CHAPTER 1 I C HARACTER OPTIONS
+[p58 s7.2] 57
+[p59 s5.5] f1 UMAN
+[p59 s5.5] FEv WANDERER
+[p59 s12.9] RANGER ARCHETYPES
+[p59 s9.4] At 3rd level, a ranger gains the Ranger Archetype
+[p59 s9.4] feature, which offers you the choice of a subclass.
+[p59 s9.4] The following options are available to you when
+[p59 s9.4] making that choice: the Fey Wanderer and the
+[p59 s9.4] Swarm keeper.
+[p59 s9.8] FEY WANDERER
+[p59 s9.6] l>o yolA thi k "' kilt i "' vitAl P"'rt of the fey WA IAeri ,
+[p59 s9.6] Ae thetic? A IA if Mt, why "'re yolA o wro ,?.
+[p59 s10.6] TASHA'
+[p59 s9.4] A fey mystique surrounds you, thanks to the boon of
+[p59 s9.4] an archfey, the shining fruit you ate from a talking
+[p59 s9.4] tree, the magic spring you swam in, or some other
+[p59 s9.4] auspicious event. However you acquired your fey
+[p59 s9.4] magic, you are now.a Fey Wanderer, a ranger who
+[p59 s7.2] 5 8
+[p59 s7.2] C HA PTER 1 I CHARACTER OPTIONS
+[p59 s9.4] represents both the mortal and the fey realms. As
+[p59 s9.4] you wander the multiverse, your joyful laughter
+[p59 s9.4] brightens the hearts of the downtrodden, and your
+[p59 s9.4] martial prowess strikes terror in your foes, for great
+[p59 s9.4] is the mirth of the fey and dreadful is their fury.
+[p59 s9.4] D READFUL STRIKES
+[p59 s9.4] 3rd-level Fey Wanderer feature
+[p59 s9.4] You can augment your weapon strikes with
+[p59 s9.4] mind-scarring magic, drawn from the gloomy hol
+[p59 s9.4] lows of the Feywild. When you hit a creature with a
+[p59 s9.4] weapon, you can deal an extra 1d4 psychic damage
+[p59 s9.4] to the target, which can take this extra damage only
+[p59 s9.4] once per turn.
+[p59 s9.4] The extra damage increases to 1d6 when you
+[p59 s9.4] reach 1 1th level in this class.
+[p59 s9.4] FEY WAN DERER MAGIC
+[p59 s9.4] 3rd-level Fey Wanderer feature
+[p59 s9.4] You learn an additional spell when you reach cer
+[p59 s9.4] tain levels in this class, as shown in the Fey Wan
+[p59 s9.4] derer Spells table. Each spell counts as a ranger
+[p59 s9.4] spell for you, but it doesn't count against the number
+[p59 s9.4] of ranger spells you know.
+[p59 s10.6] FEY WAN DERER SPELLS
+[p59 s10.6] Ranger Level
+[p59 s10.6] Spell
+[p59 s8.1] 3rd
+[p59 s8.1] charm person
+[p59 s8.1] 5th
+[p59 s8.1] misty step
+[p59 s8.1] 9th
+[p59 s8.1] dispel magic
+[p59 s8.1] 1 3th
+[p59 s8.1] dimension door
+[p59 s8.1] 1 7th
+[p59 s8.1] mislead
+[p59 s9.4] You also possess a preternatural blessing from
+[p59 s9.4] a fey ally or a place of fey power. Choose your
+[p59 s9.4] blessing from the Feywild Gifts table or determine
+[p59 s9.4] it randomly.
+[p59 s10.6] FEYWI LD G I FTS
+[p59 s10.6] d6
+[p59 s10.6] Gift
+[p59 s8.1] Illusory butterflies flutter around you while you
+[p59 s8.1] take a short or long rest.
+[p59 s9.1] 2
+[p59 s9.1] Fresh, seasonal flowers sprout from your hair each
+[p59 s8.1] dawn.
+[p59 s8.1] 3
+[p59 s8.1] You faintly smell of cinnamon, lavender, nutmeg,
+[p59 s8.1] or another comforting herb or spice.
+[p59 s8.1] 4
+[p59 s8.1] You r shadow dances while no one is looking di
+[p59 s8.1] rectly at it.
+[p59 s8.1] 5
+[p59 s8.1] Horns or antlers sprout from your head.
+[p59 s8.1] 6
+[p59 s8.1] Your skin and hair change color to match the sea
+[p59 s8.1] son at each dawn.
+[p60 s9.4] OTHERWORLDLY GLAMOUR
+[p60 s9.4] 3rd-level Fey Wanderer feature
+[p60 s9.4] Your fey qualities give you a supernatural charm.
+[p60 s9.4] As a result, whenever you make a Charisma check,
+[p60 s9.4] you gain a bonus to the check equal to your Wisdom
+[p60 s9.4] modifier (minimum of +l).
+[p60 s9.4] In addition, you gain proficiency in one of the
+[p60 s9.4] following skills of your choice: Deception, Perfor
+[p60 s9.4] mance, or Persuasion.
+[p60 s9.4] BEGUILING TWIST
+[p60 s9.4] 7th-level Fey Wanderer feature
+[p60 s9.4] The magic of the Feywild guards your mind. You
+[p60 s9.4] have advantage on saving throws against being
+[p60 s9.4] charmed or frightened.
+[p60 s9.4] In addition, whenever you or a creature you can
+[p60 s9.4] see within 120 feet of you succeeds on a saving
+[p60 s9.4] throw against being charmed or frightened, you can
+[p60 s9.4] use your reaction to force a different creature you
+[p60 s9.4] can see within 1 20 feet of you to make a Wisdom
+[p60 s9.4] saving throw against your spell save DC. If the save
+[p60 s9.4] fails, the target is charmed or frightened by you
+[p60 s9.4] (your choice) for 1 minute. The target can repeat the
+[p60 s9.4] saving throw at the end of each of its turns, ending
+[p60 s9.4] the effect on itself on a successful save.
+[p60 s9.4] FEY REINFORCEMENTS
+[p60 s9.4] 11th-level Fey Wanderer feature
+[p60 s9.4] The royal courts of the Feywild have blessed you
+[p60 s9.4] with the assistance of fey beings: you know summon
+[p60 s9.4] fey (a spell in chapter 3). It doesn't count against the
+[p60 s9.4] number of ranger spells you know, and you can cast
+[p60 s9.4] it without a material component. You can also cast it
+[p60 s9.4] once without a spell slot, and you regain the ability
+[p60 s9.4] to do so when you finish a long rest.
+[p60 s9.4] Whenever you start casting the spell, you can
+[p60 s9.4] modify it so that it doesn't require concentration. If
+[p60 s9.4] you do so, the spell's duration becomes 1 minute for
+[p60 s9.4] that casting.
+[p60 s9.4] MISTY WANDERER
+[p60 s9.4] 15th-level Fey Wanderer feature
+[p60 s9.4] You can slip in and out of the Feywild to move in
+[p60 s9.4] a blink of an eye: you can cast misty step without
+[p60 s9.4] expending a spell slot. You can do so a number of
+[p60 s9.4] times equal to your Wisdom modifier (minimum of
+[p60 s9.4] once), and you regain all expended uses when you
+[p60 s9.4] finish a long rest.
+[p60 s9.4] In addition, whenever you cast misty step, you can
+[p60 s9.4] bring along one willing creature you can see within
+[p60 s9.4] 5 feet of you. That creature teleports to an unoccu
+[p60 s9.4] pied space of your choice within 5 feet of your desti
+[p60 s9.4] nation space.
+[p60 s5.5] GNOME
+[p60 s5.5] SwARMKEEPER
+[p60 s9.8] SWARMKEEPER
+[p60 s6.9] I love i wh-or" ize&, rele tle11, lpeci"lize& little
+[p60 s6.9] chM1pio 1. A &. "li i  their 1i le-mi &.e& will with
+[p60 s6.9] yoiAr ow : be"1Atif1Al. )!Alt keep them 01At of my l"b.
+[p60 s13.9] TASHA
+[p60 s9.4] Feeling a deep connection to the environment
+[p60 s9.4] around them, some rangers reach out through their
+[p60 s9.4] magical connection to the world and bond with a
+[p60 s9.4] swarm of nature spirits. The swarm becomes a po
+[p60 s9.4] tent force in battle, as well as helpful company for
+[p60 s9.4] the ranger. Some Swarmkeepers are outcasts or
+[p60 s9.4] hermits, keeping to themselves and their attendant
+[p60 s9.4] swarms rather than dealing with the discomfort of
+[p60 s9.4] others. Other Swarmkeepers enjoy building vibrant
+[p60 s9.4] communities that work for the mutual benefit of all
+[p60 s9.4] those they consider part of their swarm.
+[p60 s7.2] C H APTER 1 I CHARACTER OPTIONS
+[p60 s7.2] 59
+[p61 s9.4] GATHERED SWARM
+[p61 s9.4] 3rd-level Swarmkeeper feature
+[p61 s9.4] A swarm of intangible nature spirits has bonded
+[p61 s9.4] itself to you and can assist you in battle. Until you
+[p61 s9.4] die, the swarm remains in your space, crawling on
+[p61 s9.4] you or flying and skittering around you within your
+[p61 s9.4] space. You determine its appearance, or you gener
+[p61 s9.4] ate its appearance by rolling on the Swarm Appear
+[p61 s9.4] ance table.
+[p61 s10.6] SWARM APPEARANCE
+[p61 s10.6] d4
+[p61 s10.6] Appearance
+[p61 s8.1] Swarming insects
+[p61 s8.1] 2
+[p61 s8.1] Miniature twig blights
+[p61 s8.1] 3
+[p61 s8.1] Fluttering birds
+[p61 s8.1] 4
+[p61 s8.1] Playful pixies
+[p61 s9.4] Once on each of your turns, you can cause the
+[p61 s9.4] swarm to assist you in one of the following ways,
+[p61 s9.4] immediately after you hit a creature with an attack:
+[p61 s2.8] • The attack's target takes 1d6 piercing damage
+[p61 s2.8] from the swarm .
+[p61 s2.8] • The attack's target must succeed on a Strength
+[p61 s2.8] saving throw against your spell save DC or be
+[p61 s2.8] moved by the swarm up to 15 feet horizontally in a
+[p61 s2.8] direction of your choice.
+[p61 s2.8] • You are moved by the swarm 5 feet horizontally in
+[p61 s2.8] a direction of your choice.
+[p61 s9.4] SWARMKEEPER MAGIC
+[p61 s9.4] 3rd-level Swarmkeeper feature
+[p61 s9.4] You learn the mage hand cantrip if you don't already
+[p61 s9.4] know it. When you cast it, the hand takes the form
+[p61 s9.4] of your swarming nature spirits.
+[p61 s9.4] You also learn an additional spell of 1st level or
+[p61 s9.4] higher when you reach certain levels in this class, as
+[p61 s9.4] shown in the Swarmkeeper Spells table. Each spell
+[p61 s9.4] counts as a ranger spell for you, but it doesn't count
+[p61 s9.4] against the number of ranger spells you know.
+[p61 s10.6] SWARM KEEPER SPELLS
+[p61 s10.6] Ranger Level
+[p61 s10.6] Spell
+[p61 s8.1] 3rd
+[p61 s8.1] faerie fire, mage hand
+[p61 s8.1] 5th
+[p61 s8.1] web
+[p61 s8.1] 9th
+[p61 s8.1] gaseous form
+[p61 s8.1] 1 3th
+[p61 s8.1] arcane eye
+[p61 s8.1] 1 7th
+[p61 s8.1] insect plague
+[p61 s6.9] 60
+[p61 s6.9] CHAPTER 1 I CHARACTER OPTIONS
+[p61 s7.7] I T'S YOUR SWARM
+[p61 s8.1] A Swarmkeeper's swarm and spells are reflections
+[p61 s8.1] of the character's bond with nature spirits. Take the
+[p61 s8.1] opportunity to describe the swarm and the ranger's
+[p61 s8.1] magic in play. For example, when your ranger casts
+[p61 s8.1] gaseous form, they might appear to melt into the
+[p61 s8.1] swarm, instead of a cloud of mist, or the arcane eye
+[p61 s8.1] spell could create an extension of your swarm that
+[p61 s8.1] spies for you. Such descriptions don't change the ef
+[p61 s8.1] fects of spells, but they are an exciting opportunity to
+[p61 s8.1] explore your character's narrative through their class
+[p61 s8.1] abilities. For more guidance on customizing spells, see
+[p61 s8.1] the " Personalizing Spells" section in chapter 3.
+[p61 s8.1] Also, remember that the swarm's appearance is
+[p61 s8.1] yours to customize, and don't feel confined to a single
+[p61 s8.1] appearance. Perhaps the spirits' look changes with the
+[p61 s8.1] ranger's mood or with the seasons. You decide!
+[p61 s9.4] WRITHING TIDE
+[p61 s9.4] 7th-level Swarmkeeper feature
+[p61 s9.4] You can condense part of your swarm into a focused
+[p61 s9.4] mass that lifts you up. As a bonus action, you gain
+[p61 s9.4] a flying speed of 10 feet and can hover. This effect
+[p61 s9.4] lasts for 1 minute or until you are incapacitated.
+[p61 s9.4] You can use this feature a number of times equal
+[p61 s9.4] to your proficiency bonus, and you regain all ex
+[p61 s9.4] pended uses when you finish a long rest.
+[p61 s9.4] MIGHTY SWARM
+[p61 s9.4] 11th-level Swarmkeeper feature
+[p61 s9.4] Your Gathered Swarm grows mightier in the fol
+[p61 s9.4] lowing ways:
+[p61 s2.8] • The damage of Gathered Swarm increases to 1d8.
+[p61 s2.8] • If a creature fails its saving throw against being
+[p61 s2.8] moved by Gathered Swarm, you can also cause
+[p61 s2.8] the swarm to knock the creature prone.
+[p61 s2.8] • When you are moved by Gathered Swarm, it gives
+[p61 s2.8] you half cover until the start of your next turn.
+[p61 s9.4] SWARMING DISPERSAL
+[p61 s9.4] 15th-level Swarmkeeper feature
+[p61 s9.4] You can discorporate into your swarm, avoiding
+[p61 s9.4] danger. When you take damage, you can use your
+[p61 s9.4] reaction to give yourself resistance to that damage.
+[p61 s9.4] You vanish into your swarm and then teleport to an
+[p61 s9.4] unoccupied space that you can see within 30 feet of
+[p61 s9.4] you, where you reappear with the swarm.
+[p61 s9.4] You can use this feature a number of times equal
+[p61 s9.4] to your proficiency bonus, and you regain all ex
+[p61 s9.4] pended uses when you finish a long rest.
+[p62 s12.9] BEAST MASTER COMPANIONS
+[p62 s9.4] The Beast Master in the Player's Handbook forms
+[p62 s9.4] a mystical bond with an animal. As an alternative,
+[p62 s9.4] a Beast Master can take the feature below to form a
+[p62 s9.4] bond with a special primal beast instead.
+[p62 s9.4] PRIMAL COMPANION
+[p62 s9.4] 3rd-level Beast Master feature, which replaces the
+[p62 s9.4] Ranger's Companion feature
+[p62 s9.4] You magically summon a primal beast, which draws
+[p62 s9.4] strength from your bond with nature. The beast
+[p62 s9.4] is friendly to you and your companions and obeys
+[p62 s9.4] your commands. Choose its stat block-Beast of the
+[p62 s9.4] Land, Beast of the Sea, or Beast of the Sky-which
+[p62 s9.4] uses your proficiency bonus (PB) in several places.
+[p62 s9.4] You also determine the kind of animal the beast
+[p62 s9.4] is, choosing a kind appropriate for the stat block.
+[p62 s9.4] Whatever kind you choose, the beast bears primal
+[p62 s9.4] markings, indicating its mystical origin.
+[p62 s9.4] In combat, the beast acts during your turn. It can
+[p62 s9.4] move and use its reaction on its own, but the only
+[p62 s9.4] action it takes is the Dodge action, unless you take
+[p62 s9.4] a bonus action on your turn to command it to take
+[p62 s9.4] another action. That action can be one in its stat
+[p62 s9.4] block or some other action. You can also sacrifice
+[p62 s9.4] one of your attacks when you take the Attack action
+[p62 s9.4] to command the beast to take the Attack action. If
+[p62 s9.4] you are incapacitated, the beast can take any action
+[p62 s9.4] of its choice, not just Dodge.
+[p62 s9.4] If the beast has died within the last hour, you can
+[p62 s9.4] use your action to touch it and expend a spell slot of
+[p62 s11.0] BEAST OF THE LAND
+[p62 s6.2] Medium beast
+[p62 s10.6] Armor Class 1 3 + PB (natural armor)
+[p62 s10.6] Hit Points 5 + five times your ranger level (the beast has a
+[p62 s8.1] number of Hit Dice [d8s] equal to your ranger level)
+[p62 s8.1] Speed 40 ft., climb 40 ft.
+[p62 s10.6] STR
+[p62 s10.6] 14 (+2)
+[p62 s10.6] DEX
+[p62 s10.6] 14 (+2)
+[p62 s10.6] CON
+[p62 s10.6] 15 (+2)
+[p62 s10.6] INT
+[p62 s10.6] 8 (-1)
+[p62 s10.6] WIS
+[p62 s10.6] 14 (+2)
+[p62 s10.6] Senses darkvision 60 ft., passive Perception 12
+[p62 s10.6] Languages understands the languages you speak
+[p62 s10.6] CHA
+[p62 s10.6] 11 (+0)
+[p62 s10.6] Challenge -
+[p62 s10.6] Proficiency Bonus (PB) equals your bonus
+[p62 s7.9] Charge. If the beast moves at least 20 feet straight toward a
+[p62 s7.9] target and then hits it with a maul attack on the same turn,
+[p62 s7.9] the target takes an extra 1d6 slashing damage. If the target is
+[p62 s8.1] a creature, it must succeed on a Strength saving throw against
+[p62 s8.1] your spell save DC or be knocked prone.
+[p62 s7.9] Primal Bond. You can add your proficiency bonus to any ability
+[p62 s7.9] check or saving throw that the beast makes.
+[p62 s8.9] ACTI O N S
+[p62 s7.9] Maul. Melee Weapon Attack: your spell attack modifier to hit,
+[p62 s7.9] reach 5 ft., one target. Hit: 1d8 + 2 + PB slashing damage.
+[p62 s9.4] 1st level or higher. The beast returns to life after 1
+[p62 s9.4] minute with all its hit points restored.
+[p62 s9.4] When you finish a long rest, you can summon a
+[p62 s9.4] different primal beast. The new beast appears in
+[p62 s9.4] an unoccupied space within 5 feet of you, and you
+[p62 s9.4] choose its stat block and appearance. If you already
+[p62 s9.4] have a beast from this feature, it vanishes when
+[p62 s9.4] the new beast appears. The beast also vanishes
+[p62 s9.4] if you die.
+[p62 s11.0] BEAST OF THE SEA
+[p62 s6.2] Medium beast
+[p62 s10.6] Armor Class 1 3 + PB (natural armor)
+[p62 s10.6] Hit Points 5 + five times your ranger level (the beast has a
+[p62 s8.1] number of Hit Dice [d8s] equal to your ranger level)
+[p62 s8.1] Speed 5 ft., swim 60 ft.
+[p62 s10.6] STR
+[p62 s10.6] 14 (+2)
+[p62 s10.6] DEX
+[p62 s10.6] 14 (+2)
+[p62 s10.6] CON
+[p62 s10.6] 15 (+2)
+[p62 s10.6] INT
+[p62 s10.6] 8 (-1)
+[p62 s10.6] WIS
+[p62 s10.6] 14 (+2)
+[p62 s10.6] Senses darkvision 60 ft., passive Perception 12
+[p62 s10.6] Languages understands the languages you speak
+[p62 s10.6] CHA
+[p62 s10.6] 11 (+O)
+[p62 s10.6] Challenge -
+[p62 s10.6] Proficiency Bonus (PB) equals your bonus
+[p62 s7.9] Amphibious. The beast can breathe both air and water.
+[p62 s7.9] Primal Bond. You can add your proficiency bonus to any ability
+[p62 s7.9] check or saving throw that the beast makes.
+[p62 s8.9] ACTI O N S
+[p62 s7.9] Binding Strike. Melee Weapon Attack: your spell attack modi
+[p62 s7.9] fier to hit, reach 5 ft., one target. Hit: 1d6 + 2 + PB piercing or
+[p62 s7.9] bludgeoning damage (your choice), and the target is grappled
+[p62 s7.9] (escape DC equals your spell save DC). Until this grapple ends,
+[p62 s7.9] the beast can't use this attack on another target.
+[p62 s11.0] BEAST OF THE SKY
+[p62 s6.2] Small beast
+[p62 s10.6] Armor Class 13 + PB (natural armor)
+[p62 s10.6] Hit Points 4 + four times your ranger level (the beast has a
+[p62 s8.1] number of Hit Dice [d6s] equal to your ranger level)
+[p62 s8.1] Speed 10 ft., fly 60 ft.
+[p62 s10.6] STR
+[p62 s10.6] 6 (-2)
+[p62 s10.6] DEX
+[p62 s10.6] 1 6 (+3)
+[p62 s10.6] CON
+[p62 s10.6] 13 (+l)
+[p62 s10.6] INT
+[p62 s10.6] 8 (-1)
+[p62 s10.6] WIS
+[p62 s10.6] 14 (+2)
+[p62 s10.6] CHA
+[p62 s10.6] 11 (+O)
+[p62 s10.6] Senses darkvision 60 ft., passive Perception 12
+[p62 s10.6] Languages understands the languages you speak
+[p62 s10.6] Challenge -
+[p62 s10.6] Proficiency Bonus (PB) equals your bonus
+[p62 s7.9] Flyby. The beast doesn't provoke opportunity attacks when it
+[p62 s7.9] flies out of an enemy's reach.
+[p62 s7.9] Primal Bond. You can add your proficiency bonus to any ability
+[p62 s7.9] check or saving throw that the beast makes.
+[p62 s8.9] ACTI O N S
+[p62 s7.9] Shred. Melee Weapon Attack: your spell attack modifier to hit,
+[p62 s7.9] reach 5 ft., one target. Hit: 1d4 + 3 + PB slashing damage.
+[p62 s6.9] C H A PTER 1 I CHARACTER OPTTONS
+[p62 s6.9] 61

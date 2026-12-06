@@ -1,8 +1,12 @@
 """Builder for unit rules-phb-core (category rules, book player-s-handbook).
 
-Covers the PHB sections read so far: Chapter 1 (step intro, advancement), Chapter 4 (character
-details, inspiration), Chapter 5 (wealth, starting equipment, selling treasure, expenses), Chapter 6
-(multiclassing, feats intro) and Chapter 7 (Using Ability Scores through Saving Throws).
+Covers PHB Chapter 1 (steps, ability scores incl. point buy and standard array, hit points, advancement),
+Chapter 4 (character details, height and weight, alignment, languages, inspiration), Chapter 5 (wealth,
+starting wealth by class, armor rules and don/doff, weapon proficiency and properties, improvised/silvered/
+special weapons, adventuring gear rules, packs, container capacity, expenses with lifestyle tables, trade
+goods, services, trinkets), Chapter 6 (multiclassing prerequisites, hit points, proficiencies, class
+features, spellcasting slot table; feats intro) and Chapter 7 (Using Ability Scores through Saving Throws).
+A summary entry may carry inline "tables" (transcribed from page images) and "also" (extra source pages).
 
 Free text: tools/extract/summaries/rules-phb-core.json (own words, mechanics exact).
 Tables: transcribed below from the raw page text (OCR cells cleaned: 'O' -> 0, 'l' -> 1 in numbers).
@@ -84,7 +88,7 @@ def build_entries():
     summaries = load_summaries(UNIT)
     entries = []
     for sid, s in summaries.items():
-        tables = []
+        tables = [table(t["name"], t["columns"], t["rows"]) for t in s.get("tables", [])]
         if sid in TABLE_BUILDERS:
             key, builder = TABLE_BUILDERS[sid]
             assert s.get("table", key) == key, f"{sid}: summary table {s.get('table')} != {key}"
@@ -98,7 +102,7 @@ def build_entries():
             "text": s["text"],
             "tables": tables,
             "source": {"book": BOOK, "page": s["page"]},
-            "also": [],
+            "also": s.get("also", []),
         })
     return entries
 

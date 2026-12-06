@@ -15,13 +15,13 @@ FACTS = [
     ("Amulet of Health", "wondrous", "rare", True, None, dict(), 150),
     ("Amulet of Proof against Detection and Location", "wondrous", "uncommon", True, None, dict(), 150),
     ("Amulet of the Planes", "wondrous", "very rare", True, None, dict(), 150),
-    ("Animated Shield", "magic-armor", "very rare", True, None, dict(baseItem="shield"), 151),
+    ("Animated Shield", "shield", "very rare", True, None, dict(baseItem="shield"), 151),
     ("Apparatus of Kwalish", "wondrous", "legendary", False, None, dict(), 151),
     ("Armor, +1, +2, or +3", "magic-armor", "varies", False, None, dict(baseItem="light, medium, or heavy armor", properties=[{"name": "Bonus by rarity", "text": "+1 (rare), +2 (very rare), +3 (legendary) to AC"}]), 152),
     ("Armor of Invulnerability", "magic-armor", "legendary", True, None, dict(baseItem="plate"), 152),
     ("Armor of Resistance", "magic-armor", "rare", True, None, dict(baseItem="light, medium, or heavy armor", properties=[{"name": "Damage options", "text": "One of acid, cold, fire, force, lightning, necrotic, poison, psychic, radiant, thunder"}]), 152),
     ("Armor of Vulnerability", "magic-armor", "rare", True, None, dict(baseItem="plate"), 152),
-    ("Arrow-Catching Shield", "magic-armor", "rare", True, None, dict(baseItem="shield"), 152),
+    ("Arrow-Catching Shield", "shield", "rare", True, None, dict(baseItem="shield"), 152),
     ("Arrow of Slaying", "magic-weapon", "very rare", False, None, dict(baseItem="arrow"), 152),
     ("Bag of Beans", "wondrous", "rare", False, None, dict(), 152),
     ("Bag of Devouring", "wondrous", "very rare", False, None, dict(), 153),
@@ -57,8 +57,13 @@ FACTS = [
     ("Cloak of the Bat", "wondrous", "rare", True, None, dict(), 159),
     ("Cloak of the Manta Ray", "wondrous", "uncommon", False, None, dict(), 159),
     ("Crystal Ball", "wondrous", "varies", True, None, dict(properties=[{"name": "Rarity by version", "text": "Very rare (standard scrying); legendary Mind Reading, Telepathy, True Seeing variants"}]), 159),
-    ("Cube of Force", "wondrous", "rare", True, None, dict(charges={"max": 36, "recharge": "regain 1d20 expended charges daily at dawn"}), 159),
-    ("Cubic Gate", "wondrous", "legendary", False, None, dict(charges={"max": 3, "recharge": "regain 1d3 expended charges daily at dawn"}), 160),
+    ("Cube of Force", "wondrous", "rare", True, None, dict(charges={"max": 36, "recharge": "1d20 expended charges daily at dawn"}), 159),
+    ("Cubic Gate", "wondrous", "legendary", False, None, dict(charges={"max": 3, "recharge": "1d3 expended charges daily at dawn"}), 160),
+    # Sample sentient item (p.216-217) and sample artifacts (pp.221-224) whose names fall in A-C.
+    ("Blackrazor", "sentient", "legendary", True, "a creature of non-lawful alignment", dict(baseItem="greatsword", bonus=3), 216),
+    ("Axe of the Dwarvish Lords", "artifact", "artifact", True, None, dict(baseItem="battleaxe", bonus=3), 221),
+    ("Book of Exalted Deeds", "artifact", "artifact", True, "a creature of good alignment", dict(), 222),
+    ("Book of Vile Darkness", "artifact", "artifact", True, None, dict(), 222),
 ]
 
 ALIASES = {
@@ -134,6 +139,7 @@ def _ocr_fix(t):
     t = t.replace("ARMO ROF", "ARMOR OF").replace("INVULNERA BILITY", "INVULNERABILITY").replace("HEA LTH", "HEALTH")
     t = t.replace("C LOAK", "CLOAK").replace(" A ND ", " AND ")
     t = re.sub(r"\bBRA.?LIER\b", "BRAZIER", t)
+    t = re.sub(r"AXE OF ?TH ?E ?D ?WARVISH", "AXE OF THE DWARVISH", t, flags=re.I)
     return re.sub(r"\s+", " ", t).strip()
 
 
@@ -167,7 +173,7 @@ def heading_names():
         return bool(letters) and sum(1 for ch in letters if ch.isupper()) >= frac * len(letters)
     found = []
     for p in common.pages(BOOK):
-        if not (150 <= p["page"] <= 160):
+        if not (150 <= p["page"] <= 160 or p["page"] in (216, 221, 222)):
             continue
         texts = [" ".join(b["text"].split()) for b in p["blocks"]]
         for i, t in enumerate(texts):

@@ -1,0 +1,47 @@
+# Behind the Design: Magic Item Distribution slice lines 51-97
+[p136 s7.7] BEHIND THE DESIGN: MAGIC ITEM DISTRIBUTION
+[p136 s7.7] The Dungeon Master's Guide assumes a certain amount of
+[p136 s8.7] treasure will be found over the course of a campaign. Over
+[p136 s8.7] twenty levels of typical play, the game expects forty-five
+[p136 s8.7] rolls on the Treasure Hoard tables, distributed as follows:
+[p136 s8.7] • Seven rolls on the Challenge 0-4 table
+[p136 s8.7] • Eighteen rolls on the Challenge 5-10 table
+[p136 s8.7] • Twelve rolls on the Challenge 11-16 table
+[p136 s8.7] • Eight rolls on the Challenge 17+ table
+[p136 s8.7] Because many of the table results call for more than one
+[p136 s8.7] magic item, those forty-five rolls will result in the charac-
+[p136 s8.7] ters obtaining roughly one hundred items. The optional
+[p136 s8.7] system described here yields the same number of items,
+[p136 s8.7] distributed properly throughout the spectrum of rarity,
+[p136 s8.7] while enabling you to control exactly which items the char-
+[p136 s8.7] acters have a chance of acquiring.
+[p136 s9.5] Magic Item Tables F through I. As you can see from the
+[p136 s9.5] Treasure Hoard tables in that book, major magic items
+[p136 s9.5] are meant to be handed out much less frequently than
+[p136 s9.5] minor items, even at higher levels of play.
+[p136 s8.6] MAGIC ITEMS AWARDED BY TIER
+[p136 s8.7] Character
+[p136 s8.7] Level
+[p136 s8.7] Minor Items
+[p136 s8.7] Major Items
+[p136 s8.7] All Items
+[p136 s8.7] 1-4
+[p136 s8.7] 9
+[p136 s8.7] 2
+[p136 s8.7] 11
+[p136 s8.7] 5-10
+[p136 s8.7] 28
+[p136 s8.7] 6
+[p136 s8.7] 34
+[p136 s8.6] 11-16
+[p136 s8.6] 24
+[p136 s8.6] 6
+[p136 s8.6] 30
+[p136 s8.6] 17-20
+[p136 s8.6] 19
+[p136 s8.6] 6
+[p136 s8.6] 25
+[p136 s8.7] Total
+[p136 s8.7] 80
+[p136 s8.7] 20
+[p136 s8.7] 100

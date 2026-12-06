@@ -1,0 +1,114 @@
+# Replicate Magic Item slice lines 97-210
+[p23 s9.4] REPLICATE MAGIC ITEM
+[p23 s9.4] Using this infusion, you replicate a particular magic
+[p23 s9.4] item. You can learn this infusion multiple times;
+[p23 s9.4] each time you do so, choose a magic item that you
+[p23 s9.4] can make with it, picking from the Replicable Items
+[p23 s9.4] tables. A table's title tells you the level you must be
+[p23 s9.4] in the class to choose an item from the table. Alter
+[p23 s9.4] natively, you can choose the magic item from among
+[p23 s9.4] the common magic items in the game, not including
+[p23 s9.4] potions or scrolls.
+[p23 s9.4] In the tables, an item's entry tells you whether the
+[p23 s9.4] item requires attunement. See the item's description
+[p23 s9.4] in the Dungeon Master's Guide for more informa
+[p23 s9.4] tion about it, including the type of object required
+[p23 s9.4] for its making.
+[p24 s10.6] REPLICABLE ITEMS (2N D-LEVEL ARTI FICER)
+[p24 s10.6] Magic Item
+[p24 s10.6] Attunement
+[p24 s10.6] Alchemy jug
+[p24 s10.6] No
+[p24 s9.1] Bag of holding
+[p24 s9.1] No
+[p24 s9.1] Cap of water breathing
+[p24 s9.1] No
+[p24 s9.1] Goggles of night
+[p24 s9.1] No
+[p24 s9.1] Rope of climbing
+[p24 s9.1] No
+[p24 s9.1] Sending stones
+[p24 s9.1] No
+[p24 s9.1] Wand of magic detection
+[p24 s9.1] No
+[p24 s9.1] Wand of secrets
+[p24 s9.1] No
+[p24 s10.6] REPLICABLE ITEMS (6TH-LEVEL ARTIFICER)
+[p24 s10.6] Magic Item
+[p24 s10.6] Attunement
+[p24 s9.1] Boots of elven kind
+[p24 s9.1] No
+[p24 s9.1] Cloak of elven kind
+[p24 s9.1] Yes
+[p24 s9.1] Cloak of the manta ray
+[p24 s9.1] No
+[p24 s9.1] Eyes of charming
+[p24 s9.1] Yes
+[p24 s9.1] Gloves of thievery
+[p24 s9.1] No
+[p24 s9.1] Lantern of revealing
+[p24 s9.1] No
+[p24 s9.1] Pipes of haunting
+[p24 s9.1] No
+[p24 s9.1] Ring of water walking
+[p24 s9.1] No
+[p24 s10.6] REPLICABLE ITEMS (lOTH-lEVEL ARTI FICER)
+[p24 s10.6] Magic Item
+[p24 s10.6] Attunement
+[p24 s9.1] Boots of striding and springing
+[p24 s9.1] Yes
+[p24 s9.1] Boots of the winter/ands
+[p24 s9.1] Yes
+[p24 s9.1] Bracers of archery
+[p24 s9.1] Yes
+[p24 s9.1] Brooch of shielding
+[p24 s9.1] Yes
+[p24 s9.1] Cloak of protection
+[p24 s9.1] Yes
+[p24 s9.1] Eyes of the eagle
+[p24 s9.1] Yes
+[p24 s9.1] Gauntlets of ogre power
+[p24 s9.1] Yes
+[p24 s9.1] Gloves of missile snaring
+[p24 s9.1] Yes
+[p24 s9.1] Gloves of swimming and climbing
+[p24 s9.1] Yes
+[p24 s9.1] Hat of disguise
+[p24 s9.1] Yes
+[p24 s9.1] Headband of intellect
+[p24 s9.1] Yes
+[p24 s9.1] Helm of telepathy
+[p24 s9.1] Yes
+[p24 s9.1] Medallion of thoughts
+[p24 s9.1] Yes
+[p24 s9.1] Necklace of adaptation
+[p24 s9.1] Yes
+[p24 s9.1] Periapt of wound closure
+[p24 s9.1] Yes
+[p24 s9.1] Pipes of the sewers
+[p24 s9.1] Yes
+[p24 s9.1] Quiver of Ehlonna
+[p24 s9.1] No
+[p24 s9.1] Ring ofjumping
+[p24 s9.1] Yes
+[p24 s9.1] Ring of mind shielding
+[p24 s9.1] Yes
+[p24 s9.1] Slippers of spider climbing
+[p24 s9.1] Yes
+[p24 s9.1] Winged boots
+[p24 s9.1] Yes
+[p24 s10.6] REPLICABLE ITEMS (14TH-LEVEL ARTI FICER)
+[p24 s10.6] Magic Item
+[p24 s10.6] Attunement
+[p24 s9.1] Amulet of health
+[p24 s9.1] Belt of hill giant strength
+[p24 s9.1] Boots of levitation
+[p24 s9.1] Boots of speed
+[p24 s9.1] Bracers of defense
+[p24 s9.1] Cloak of the bat
+[p24 s9.1] Dimensional shackles
+[p24 s9.1] Gem of seeing
+[p24 s9.1] Horn of blasting
+[p24 s9.1] Ring of free action
+[p24 s9.1] Ring of protection
+[p24 s9.1] Ring of the ram

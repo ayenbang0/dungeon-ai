@@ -1,0 +1,82 @@
+# Blessed Strikes (tasha-s-cauldron-of-everything pp32-32) tables=[]
+[p32 s9.4] higher than half your proficiency bonus (rounded
+[p32 s9.4] up). The number of times you can use this feature is
+[p32 s9.4] based on the level you've reached in this class: 2nd
+[p32 s9.4] level, once; 6th level, twice; and 18th level, thrice.
+[p32 s9.4] You regain all expended uses when you finish a
+[p32 s9.4] long rest.
+[p32 s9.8] CANTRIP VERSATILITY
+[p32 s9.4] 4th-level cleric feature
+[p32 s9.4] Whenever you reach a level in this class that grants
+[p32 s9.4] the Ability Score Improvement feature, you can
+[p32 s9.4] replace one cantrip you learned from this class's
+[p32 s9.4] Spellcasting feature with another cantrip from the
+[p32 s9.4] cleric spell list.
+[p32 s9.8] BLESSED STRIKES
+[p32 s9.4] 8th-level cleric feature, which replaces the Divine
+[p32 s9.4] Strike or Potent Spellcasting feature
+[p32 s9.4] You are blessed with divine might in battle. When a
+[p32 s9.4] creature takes damage from one of your can trips or
+[p32 s9.4] weapon attacks, you can also deal 1d8 radiant dam
+[p32 s9.4] age to that creature. Once you deal this damage, you
+[p32 s9.4] can't use this feature again until the start of your
+[p32 s9.4] next turn.
+[p32 s12.9] DIVINE DOMAINS
+[p32 s9.4] At 1st level, a cleric gains the Divine Domain fea
+[p32 s9.4] ture, which offers you the choice of a subclass. The
+[p32 s9.4] following options are available to you when making
+[p32 s9.4] that choice: Order Domain, Peace Domain, and Twi
+[p32 s9.4] light Domain.
+[p32 s9.8] ORDER DOMAIN
+[p32 s9.6] fi l.\lly, I.\ whole fl.\ith l.\bo1At coiori 1 i 1i&e the liǵe\.
+[p32 s13.9] TASHA
+[p32 s9.4] The Order Domain represents discipline, as well as
+[p32 s9.4] devotion to the laws that govern a society, an insti
+[p32 s9.4] tution, or a philosophy. Clerics of Order meditate on
+[p32 s9.4] logic and justice as they serve their gods, examples
+[p32 s9.4] of which appear in the Order Deities table.
+[p32 s9.4] Clerics of Order believe that well-crafted laws es
+[p32 s9.4] tablish legitimate hierarchies, and those selected by
+[p32 s9.4] law to lead must be obeyed. Those who obey must
+[p32 s9.4] do so to the best of their ability, and if those who
+[p32 s9.4] lead fail to protect the law, they must be replaced. In
+[p32 s9.4] this manner, law weaves a web of obligations that
+[p32 s9.4] create order and security in a chaotic multiverse.
+[p32 s5.5] A CLERIC HARNESSES
+[p32 s5.5] D IV I N E POWER.
+[p32 s10.6] ORDER DEITIES
+[p32 s10.6] Example Deity
+[p32 s8.1] Aureon
+[p32 s8.1] Bane
+[p32 s8.1] Maj ere
+[p32 s8.1] Pholtus
+[p32 s8.1] Tyr
+[p32 s8.1] Wee jas
+[p32 s9.4] DOMAIN SPELLS
+[p32 s10.6] Pantheon
+[p32 s8.1] Eberron
+[p32 s8.1] Forgotten Realms
+[p32 s8.1] Dragon lance
+[p32 s8.1] Greyhawk
+[p32 s8.1] Forgotten Realms
+[p32 s8.1] Greyhawk
+[p32 s9.4] 1st-level Order Domain feature
+[p32 s9.4] You gain domain spells at the cleric levels listed in
+[p32 s9.4] the Order Domain Spells table. See the Divine Do
+[p32 s9.4] main class feature in the Player's Handbook for how
+[p32 s9.4] domain spells work.
+[p32 s10.6] ORDER DOMAIN SPELLS
+[p32 s10.6] Cleric Level
+[p32 s8.1] 1 st
+[p32 s8.1] 3rd
+[p32 s10.6] Spells
+[p32 s7.7] command, heroism
+[p32 s7.7] hold person, zone of truth
+[p32 s8.1] 5th
+[p32 s8.1] mass healing word, slow
+[p32 s8.1] 7th
+[p32 s8.1] compulsion, locate creature
+[p32 s8.1] 9th
+[p32 s8.1] commune, dominate person
+[p32 s7.2] C HAPTER 1 I C H ARACTER OPTIONS
+[p32 s7.2] 3 1

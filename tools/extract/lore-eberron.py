@@ -161,7 +161,8 @@ def main():
             "id": slug(name), "name": name, "kind": kind,
             "setting": "eberron", "summary": s["summary"],
             "details": details, "tags": s.get("tags", []),
-            "source": {"book": BOOK, "page": page}, "also": [],
+            "source": {"book": BOOK, "page": page},
+            "also": [{"book": BOOK, "page": a} for a in s.get("also", [])],
         })
     if missing:
         print(f"MISSING {len(missing)} summaries: {missing}")

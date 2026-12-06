@@ -1,0 +1,20 @@
+# Pit Trap slice lines 17-36
+[p116 s9.9] PITTRAP
+[p116 s9.9] S imple trap (level 1-4, moderate threat)
+[p116 s9.9] The simplest of pit traps consists of a 10-foot-deep bole
+[p116 s9.4] in the floor, concealed by tattered canvas that's covered
+[p116 s9.4] with leaves and dirt to look like solid ground. This type
+[p116 s9.4] of trap is useful for blocking off the entrance to a mon-
+[p116 s9.4] ster lair, and usually has narrow ledges along its sides to
+[p116 s9.4] allow for movement around it.
+[p116 s9.9] Trigger. Anyone who steps on the canvas might fall
+[p116 s9.9] into the pit.
+[p116 s10.2] Effect. The triggering creature must make a DC 10
+[p116 s10.2] Dexterity saving throw. On a successful save, the crea-
+[p116 s10.2] ture catches itself on the pit's edge or instinctively steps
+[p116 s10.2] back. On a failed s ave, the creature falls into the pit and
+[p116 s10.2] takes 3 (1d6) bludgeoning damage from the fall.
+[p116 s10.1] Countermeasures. A successful DC 10 Wis dom (Per-
+[p116 s10.1] ception) check reveals the presence of the canvas and
+[p116 s10.1] the 1-foot-wide ledge around the edges of the pit where it
+[p116 s10.1] is safe to travel.

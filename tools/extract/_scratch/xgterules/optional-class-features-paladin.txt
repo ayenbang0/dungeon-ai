@@ -1,0 +1,305 @@
+# Optional Class Features (Paladin) (tasha-s-cauldron-of-everything pp53-56) tables=[]
+[p53 s17.8] PALADIN
+[p53 s9.4] The paladin class receives new features and sub
+[p53 s9.4] classes in this section.
+[p53 s12.9] OPTIONAL CLASS FEATURES
+[p53 s9.4] You gain class features in the Player's Handbook
+[p53 s9.4] when you reach certain levels in your class. This
+[p53 s9.4] section offers additional features that you can gain
+[p53 s9.4] as a paladin. Unlike the features in the Player's
+[p53 s9.4] Handbook, you don't gain the features here automat
+[p53 s9.4] ically. Consulting with your DM, you decide whether
+[p53 s9.4] to gain a feature in this section if you meet the level
+[p53 s9.4] requirement noted in the feature's description.
+[p53 s9.4] These features can be selected separately from one
+[p53 s9.4] another; you can use some, all, or none of them.
+[p53 s9.8] ADDITIONAL PALADIN SPELLS
+[p53 s2.8] ----
+[p53 s2.8] 2nd-level paladin feature
+[p53 s9.4] The spells in the following list expand the paladin
+[p53 s9.4] spell list in the Player's Handbook. The list is orga-
+[p53 s9.4] nized by spell level, not character level. Each spell is
+[p53 s9.4] in the Player's Handbook, unless it has an asterisk
+[p53 s9.4] (a spell in chapter 3). Xanathar's Guide to Every
+[p53 s9.4] thing also offers more spells.
+[p53 s7.7] 2 N D LEVE L
+[p53 s7.7] Gentle repose
+[p53 s7.7] Prayer of healing
+[p53 s7.7] Warding bond
+[p53 s7.7] 3 R D LEVEL
+[p53 s7.7] Spirit shroud"'
+[p53 s7.7] STH LEVEL
+[p53 s7.7] Summon celestial"'
+[p53 s9.8] FIGHTING STYLE OPTIONS
+[p53 s9.4] 2nd-level paladin feature
+[p53 s9.4] When you choose a fighting style, the following
+[p53 s9.4] styles are added to your list of options.
+[p53 s9.4] BLESSED WARRIOR
+[p53 s9.4] You learn two cantrips of your choice from the
+[p53 s9.4] cleric spell list. They count as paladin spells for you,
+[p53 s9.4] and Charisma is your spellcasting ability for them.
+[p53 s9.4] Whenever you gain a level in this class, you can
+[p53 s9.4] replace one of these cantrips with another cantrip
+[p53 s9.4] from the cleric spell list.
+[p53 s9.4] BLIND FIGHTING
+[p53 s9.4] You have blindsight with a range of 10 feet. Within
+[p53 s9.4] that range, you can effectively see anything that isn't
+[p53 s9.4] behind total cover, even if you're blinded or in dark
+[p53 s9.4] ness. Moreover, you can see an invisible creature
+[p53 s9.4] within that range, unless the creature successfully
+[p53 s9.4] hides from you.
+[p54 s9.4] INTERCEPTION
+[p54 s9.4] When a creature you can see hits a target, other
+[p54 s9.4] than you, within 5 feet of you with an attack, you can
+[p54 s9.4] use your reaction to reduce the damage the target
+[p54 s9.4] takes by ldlO + your proficiency bonus (to a mini
+[p54 s9.4] mum of 0 damage). You must be wielding a shield or
+[p54 s9.4] a simple or martial weapon to use this reaction.
+[p54 s9.8] HARNESS DIVINE POWER
+[p54 s9.4] 3rd-level paladin feature
+[p54 s9.4] You can expend a use of your Channel Divinity
+[p54 s9.4] to fuel your spells. As a bonus action, you touch
+[p54 s9.4] your holy symbol, utter a prayer, and regain one
+[p54 s9.4] expended spell slot, the level of which can be no
+[p54 s9.4] higher than half your proficiency bonus (rounded
+[p54 s9.4] up). The number of times you can use this feature is
+[p54 s9.4] based on the level you've reached in this class: 3rd
+[p54 s9.4] level, once; 7th level, twice; and 15th level, thrice.
+[p54 s9.4] You regain all expended uses when you finish a
+[p54 s9.4] long rest.
+[p54 s9.8] MARTIAL VERSATILITY
+[p54 s9.4] 4th-level paladin feature
+[p54 s9.4] Whenever you reach a level in this class that grants
+[p54 s9.4] the Ability Score Improvement feature, you can re
+[p54 s9.4] place a fighting style you know with another fighting
+[p54 s9.4] style available to paladins. This replacement rep
+[p54 s9.4] resents a shift of focus in your martial practice.
+[p54 s12.9] SACRED OATHS
+[p54 s9.4] At 3rd level, a paladin gains the Sacred Oath fea
+[p54 s9.4] ture, which offers you the choice of a subclass. The
+[p54 s9.4] following options are available to you when making
+[p54 s9.4] that choice: Oath of Glory and Oath of the Watchers.
+[p54 s9.8] OATH OF GLORY
+[p54 s9.6] Yol).. Yol).1Ye it. Yol).1Ye the wiǹu\er of the co\Mic fortl).vie
+[p54 s9.6] lottery. oh, AV\E yol).1Ye oivi to tell Ab1oll).tely everyovie
+[p54 s9.6] All qbol).t it? Jl).1t reAt.
+[p54 s13.9] TA HA
+[p54 s9.4] Paladins who take the Oath of Glory believe they
+[p54 s9.4] and their companions are destined to achieve glory
+[p54 s9.4] through deeds of heroism. They train diligently and
+[p54 s9.4] encourage their companions so they're all ready
+[p54 s9.4] when destiny calls.
+[p54 s9.4] TENETS OF GLORY
+[p54 s9.4] The tenets of the Oath of Glory drive a paladin to at
+[p54 s9.4] tempt heroics that might one day shine in legend.
+[p54 s8.4] Actions over Words. Strive to be known by glori
+[p54 s8.4] ous deeds, not words.
+[p54 s5.5] T1 EFLING
+[p54 s5.5] PALAD I N O F GLORY
+[p54 s8.4] ChaJJenges Are but Tests. Face hardships
+[p54 s8.4] with courage, and encourage your allies to face
+[p54 s8.4] them with you.
+[p54 s8.4] Hone the Body. Like raw stone, your body must
+[p54 s8.4] be worked so its potential can be realized.
+[p54 s8.4] Discipline the Soul. You must marshal the dis
+[p54 s8.4] cipline to overcome failings within yourself that
+[p54 s8.4] threaten to dim the glory of you and your friends.
+[p54 s9.4] OATH SPELLS
+[p54 s9.4] 3rd-level Oath of Glory feature
+[p54 s9.4] You gain oath spells at the paladin levels listed in
+[p54 s9.4] the Oath of Glory Spells table. See the Sacred Oath
+[p54 s9.4] class feature for how oath spells work.
+[p54 s10.6] OATH OF G LORY SPELLS
+[p54 s10.6] Paladin Level Spells
+[p54 s8.1] 3rd
+[p54 s8.1] guiding bolt, heroism
+[p54 s8.1] 5th
+[p54 s8.1] enhance ability, magic weapon
+[p54 s8.1] 9th
+[p54 s8.1] haste, protection from energy
+[p54 s8.1] 1 3th
+[p54 s8.1] compulsion, freedom of movement
+[p54 s8.1] 1 7th
+[p54 s8.1] commune, flame strike
+[p54 s7.2] CHAPTER 1 I CHARACTE R OPTIONS
+[p55 s9.4] CHANNEL DIVINITY
+[p55 s9.4] 3rd-level Oath of Glory feature
+[p55 s9.4] You gain the following two Channel Divinity op
+[p55 s9.4] tions. See the Sacred Oath class feature for how
+[p55 s9.4] Channel Divinity works.
+[p55 s8.4] Peerless Athlete. As a bonus action, you can
+[p55 s8.4] use your Channel Divinity to augment your athleti
+[p55 s8.4] cism. For the next 10 minutes, you have advantage
+[p55 s8.4] on Strength (Athletics) and Dexterity (Acrobatics)
+[p55 s8.4] checks; you can carry, push, drag, and lift twice as
+[p55 s8.4] much weight as normal; and the distance of your
+[p55 s8.4] long and high jumps increases by 10 feet (this extra
+[p55 s8.4] distance costs movement as normal).
+[p55 s8.4] Inspiring Smite. Immediately after you deal dam
+[p55 s8.4] age to a creature with your Divine Smite feature,
+[p55 s8.4] you can use your Channel Divinity as a bonus action
+[p55 s9.4] and distribute temporary hit points to creatures
+[p55 s9.4] of your choice within 30 feet of you, which can in
+[p55 s9.4] clude you. The total number of temporary hit points
+[p55 s9.4] equals 2d8 + your level in this class, divided among
+[p55 s9.4] the chosen creatures however you like.
+[p55 s9.4] AURA OF ALACRITY
+[p55 s9.4] 7th-level Oath of Glory feature
+[p55 s9.4] You emanate an aura that fills you and your com
+[p55 s9.4] panions with supernatural speed, allowing you to
+[p55 s9.4] race across a battlefield in formation. Your walking
+[p55 s9.4] speed increases by 10 feet. In addition, if you aren't
+[p55 s9.4] incapacitated, the walking speed of any ally who
+[p55 s9.4] starts their turn within 5 feet of you increases by 10
+[p55 s9.4] feet until the end of that turn.
+[p55 s9.4] When you reach 18th level in this class, the range
+[p55 s9.4] of the aura increases to 10 feet.
+[p55 s9.4] GLORIOUS DEFENSE
+[p55 s9.4] 15th-level Oath of Glory feature
+[p55 s9.4] You can turn defense into a sudden strike. When
+[p55 s9.4] you or another creature you can see within 10 feet
+[p55 s9.4] of you is hit by an attack roll, you can use your re
+[p55 s9.4] action to grant a bonus to the target's AC against
+[p55 s9.4] that attack, potentially causing it to miss. The bonus
+[p55 s9.4] equals your Charisma modifier (minimum of +l). If
+[p55 s9.4] the attack misses, you can make one weapon attack
+[p55 s9.4] against the attacker as part of this reaction, pro
+[p55 s9.4] vided the attacker is within your weapon's range.
+[p55 s9.4] You can use this feature a number of times equal
+[p55 s9.4] to your Charisma modifier (minimum of once), and
+[p55 s9.4] you regain all expended uses when you finish a
+[p55 s9.4] long rest.
+[p55 s7.2] 54
+[p55 s7.2] C HAPTER 1 I C H ARACTER OPTIONS
+[p55 s9.4] LIVING LEGEND
+[p55 s9.4] 20th-level Oath of Glory feature
+[p55 s9.4] You can empower yourself with the legends
+[p55 s9.4] whether true or exaggerated-of your great deeds.
+[p55 s9.4] As a bonus action, you gain the following benefits
+[p55 s9.4] for 1 minute:
+[p55 s2.8] • You are blessed with an otherworldly presence,
+[p55 s2.8] gaining advantage on all Charisma checks.
+[p55 s2.8] • Once on each of your turns when you make a
+[p55 s2.8] weapon attack and miss, you can cause that attack
+[p55 s2.8] to hit instead.
+[p55 s2.8] If you fail a saving throw, you can use your reac
+[p55 s2.8] tion to reroll it. You must use this new roll.
+[p55 s9.4] Once you use this bonus action, you can't use it
+[p55 s9.4] again until you finish a long rest, unless you expend
+[p55 s9.4] a 5th-level spell slot to use it again.
+[p55 s9.8] OATH OF THE WATCHERS
+[p55 s9.6] T he1e pAIA'*i I Are '+ At All 1Ap to whAt I expede'*:
+[p55 s9.6] Wor\e1 they 1e '* home yolAr pArty'1 be1t IAe\h.
+[p55 s9.6] ,
+[p55 s9.6] TASHA
+[p55 s9.4] The Oath of the Watchers binds paladins to protect
+[p55 s9.4] mortal realms from the predations of extraplanar
+[p55 s9.4] creatures, many of which can lay waste to mortal
+[p55 s9.4] soldiers. Thus, the Watchers hone their minds, spir
+[p55 s9.4] its, and bodies to be the ultimate weapons against
+[p55 s9.4] such threats.
+[p55 s9.4] Paladins who follow the Watchers' oath are ever
+[p55 s9.4] vigilant in spotting the influence of extraplanar
+[p55 s9.4] forces, often establishing a network of spies and
+[p55 s9.4] informants to gather information on suspected
+[p55 s9.4] cults. To a Watcher, keeping a healthy suspicion and
+[p55 s9.4] awareness about one's surroundings is as natural as
+[p55 s9.4] wearing armor in battle.
+[p55 s9.4] TENETS OF THE WATCHERS
+[p55 s9.4] A paladin who assumes the Oath of the Watchers
+[p55 s9.4] swears to safeguard mortal realms from other
+[p55 s9.4] worldly threats.
+[p55 s8.4] Vigilance. The threats you face are cunning,
+[p55 s8.4] powerful, and subversive. Be ever alert for their
+[p55 s8.4] corruption.
+[p55 s8.4] Loyalty. Never accept gifts or favors from fiends or
+[p55 s8.4] those who truck with them. Stay true to your order,
+[p55 s8.4] your comrades, and your duty.
+[p55 s8.4] Discipline. You are the shield against the endless
+[p55 s8.4] terrors that lie beyond the stars. Your blade must be
+[p55 s8.4] forever sharp and your mind keen to survive what
+[p55 s8.4] lies beyond.
+[p56 s9.4] OATH SPELLS
+[p56 s9.4] 3rd-level Oath of the Watchers feature
+[p56 s9.4] You gain oath spells at the paladin levels listed in
+[p56 s9.4] the Oath of the Watchers table. See the Sacred Oath
+[p56 s9.4] class feature for_ how oath spells work.
+[p56 s10.6] OATH OF TH E WATCHERS SPELLS
+[p56 s10.6] Paladin Level
+[p56 s10.6] Spells
+[p56 s8.1] 3rd
+[p56 s8.1] alarm, detect magic
+[p56 s8.1] 5th
+[p56 s8.1] moonbeam, see invisibility
+[p56 s8.1] 9th
+[p56 s8.1] counterspell, nondetection
+[p56 s8.1] 1 3th
+[p56 s8.1] aura of purity, banishment
+[p56 s8.1] 1 7th
+[p56 s8.1] hold monster, scrying
+[p56 s9.4] CHANNEL DIVINITY
+[p56 s9.4] 3rd-level Oath of the Watchers feature
+[p56 s9.4] You gain the following Channel Divinity options.
+[p56 s9.4] See the Sacred Oath class feature for how Channel
+[p56 s9.4] Divinity works.
+[p56 s8.4] Watcher's Will. You can use your Channel Divin
+[p56 s8.4] ity to invest your presence with the warding power
+[p56 s8.4] of your faith. As an action, you can choose a number
+[p56 s8.4] of creatures you can see within 30 feet of you, up
+[p56 s8.4] to a number equal to your Charisma modifier (min
+[p56 s8.4] imum of one creature). For 1 minute, you and the
+[p56 s8.4] chosen creatures have advantage on Intelligence,
+[p56 s8.4] Wisdom, and Charisma saving throws.
+[p56 s8.4] Abjure the Extraplanar. You can use your Chan
+[p56 s8.4] nel Divinity to castigate unworldly beings. As an
+[p56 s8.4] action, you present your holy symbol and each
+[p56 s8.4] aberration, celestial, elemental, fey, or fiend within
+[p56 s8.4] 30 feet of you that can hear you must make a Wis
+[p56 s8.4] dom saving throw. On a failed save, the creature is
+[p56 s8.4] turned for 1 minute or until it takes damage.
+[p56 s9.4] A turned creature must spend its turns trying to
+[p56 s9.4] move as far away from you as it can, and it can't
+[p56 s9.4] willingly end its move in a space within 30 feet of
+[p56 s9.4] you. For its action, it can use only the Dash action
+[p56 s9.4] or try to escape from an effect that prevents it from
+[p56 s9.4] moving. If there's nowhere to move, the creature can
+[p56 s9.4] take the Dodge action.
+[p56 s9.4] AURA OF THE SENTINEL
+[p56 s9.4] 7th-level Oath of the Watchers feature
+[p56 s9.4] You emit an aura of alertness while you aren't in
+[p56 s9.4] capacitated. When you and any creatures of your
+[p56 s9.4] choice within 10 feet of you roll initiative, you
+[p56 s9.4] all gain a bonus to initiative equal to your profi
+[p56 s9.4] ciency bonus. .
+[p56 s9.4] At 18th level, the range of this aura increases
+[p56 s9.4] to 30 feet.
+[p56 s5.5] 0wARF PALADIN OF T H E WATCHERS
+[p56 s9.4] VIGILANT REBUKE
+[p56 s9.4] 15th-level Oath of the Watchers feature
+[p56 s9.4] You've learned how to chastise anyone who dares
+[p56 s9.4] wield beguilements against you and your wards.
+[p56 s9.4] Whenever you or a creature you can see within 30
+[p56 s9.4] feet of you succeeds on an Intelligence, a Wisdom,
+[p56 s9.4] or a Charisma saving throw, you can use your re
+[p56 s9.4] action to deal 2d8 + your Charisma modifier force
+[p56 s9.4] damage to the creature that forced the saving throw.
+[p56 s9.4] MORTAL BULWARK
+[p56 s9.4] 20th-level Oath of the Watchers feature
+[p56 s9.4] You manifest a spark of divine power in defense of
+[p56 s9.4] the mortal realms. As a bonus action, you gain the
+[p56 s9.4] following benefits for 1 minute:
+[p56 s2.8] • You gain truesight with a range of 1 20 feet.
+[p56 s2.8] • You have advantage on attack rolls against aberra
+[p56 s2.8] tions, celestials, elementals, fey, and fiends.
+[p56 s2.8] • When you hit a creature with an attack roll and
+[p56 s2.8] deal damage to it, you can also force it to make
+[p56 s2.8] a Charisma saving throw against your spell save
+[p56 s2.8] DC. On a failed save, the creature is magically
+[p56 s2.8] banished to its native plane of existence if it's cur
+[p56 s2.8] rently not there. On a successful save, the creature
+[p56 s2.8] can't be banished by this feature for 24 hours.
+[p56 s9.4] Once you use this bonus action, you can't use it
+[p56 s9.4] again until you finish a long rest, unless you expend
+[p56 s9.4] a 5th-level spell slot to use it again.
+[p56 s7.2] C HAPTER 1 I CHARACTER OPTIONS
+[p56 s7.2] 55

@@ -1,0 +1,145 @@
+# Repulsion Shield (tasha-s-cauldron-of-everything pp24-24) tables=[]
+[p24 s10.6] REPLICABLE ITEMS (2N D-LEVEL ARTI FICER)
+[p24 s10.6] Magic Item
+[p24 s10.6] Attunement
+[p24 s10.6] Alchemy jug
+[p24 s10.6] No
+[p24 s9.1] Bag of holding
+[p24 s9.1] No
+[p24 s9.1] Cap of water breathing
+[p24 s9.1] No
+[p24 s9.1] Goggles of night
+[p24 s9.1] No
+[p24 s9.1] Rope of climbing
+[p24 s9.1] No
+[p24 s9.1] Sending stones
+[p24 s9.1] No
+[p24 s9.1] Wand of magic detection
+[p24 s9.1] No
+[p24 s9.1] Wand of secrets
+[p24 s9.1] No
+[p24 s10.6] REPLICABLE ITEMS (6TH-LEVEL ARTIFICER)
+[p24 s10.6] Magic Item
+[p24 s10.6] Attunement
+[p24 s9.1] Boots of elven kind
+[p24 s9.1] No
+[p24 s9.1] Cloak of elven kind
+[p24 s9.1] Yes
+[p24 s9.1] Cloak of the manta ray
+[p24 s9.1] No
+[p24 s9.1] Eyes of charming
+[p24 s9.1] Yes
+[p24 s9.1] Gloves of thievery
+[p24 s9.1] No
+[p24 s9.1] Lantern of revealing
+[p24 s9.1] No
+[p24 s9.1] Pipes of haunting
+[p24 s9.1] No
+[p24 s9.1] Ring of water walking
+[p24 s9.1] No
+[p24 s10.6] REPLICABLE ITEMS (lOTH-lEVEL ARTI FICER)
+[p24 s10.6] Magic Item
+[p24 s10.6] Attunement
+[p24 s9.1] Boots of striding and springing
+[p24 s9.1] Yes
+[p24 s9.1] Boots of the winter/ands
+[p24 s9.1] Yes
+[p24 s9.1] Bracers of archery
+[p24 s9.1] Yes
+[p24 s9.1] Brooch of shielding
+[p24 s9.1] Yes
+[p24 s9.1] Cloak of protection
+[p24 s9.1] Yes
+[p24 s9.1] Eyes of the eagle
+[p24 s9.1] Yes
+[p24 s9.1] Gauntlets of ogre power
+[p24 s9.1] Yes
+[p24 s9.1] Gloves of missile snaring
+[p24 s9.1] Yes
+[p24 s9.1] Gloves of swimming and climbing
+[p24 s9.1] Yes
+[p24 s9.1] Hat of disguise
+[p24 s9.1] Yes
+[p24 s9.1] Headband of intellect
+[p24 s9.1] Yes
+[p24 s9.1] Helm of telepathy
+[p24 s9.1] Yes
+[p24 s9.1] Medallion of thoughts
+[p24 s9.1] Yes
+[p24 s9.1] Necklace of adaptation
+[p24 s9.1] Yes
+[p24 s9.1] Periapt of wound closure
+[p24 s9.1] Yes
+[p24 s9.1] Pipes of the sewers
+[p24 s9.1] Yes
+[p24 s9.1] Quiver of Ehlonna
+[p24 s9.1] No
+[p24 s9.1] Ring ofjumping
+[p24 s9.1] Yes
+[p24 s9.1] Ring of mind shielding
+[p24 s9.1] Yes
+[p24 s9.1] Slippers of spider climbing
+[p24 s9.1] Yes
+[p24 s9.1] Winged boots
+[p24 s9.1] Yes
+[p24 s10.6] REPLICABLE ITEMS (14TH-LEVEL ARTI FICER)
+[p24 s10.6] Magic Item
+[p24 s10.6] Attunement
+[p24 s9.1] Amulet of health
+[p24 s9.1] Belt of hill giant strength
+[p24 s9.1] Boots of levitation
+[p24 s9.1] Boots of speed
+[p24 s9.1] Bracers of defense
+[p24 s9.1] Cloak of the bat
+[p24 s9.1] Dimensional shackles
+[p24 s9.1] Gem of seeing
+[p24 s9.1] Horn of blasting
+[p24 s9.1] Ring of free action
+[p24 s9.1] Ring of protection
+[p24 s9.1] Ring of the ram
+[p24 s9.4] REPULSION SHIELD
+[p24 s9.4] Prerequisite: 6th-level artificer
+[p24 s9.4] Item: A shield (requires attunement)
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] No
+[p24 s8.1] Yes
+[p24 s8.1] No
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s9.4] A creature gains a +1 bonus to Armor Class while
+[p24 s9.4] wielding this shield.
+[p24 s9.4] The shield has 4 charges. While holding it,
+[p24 s9.4] the wielder can use a reaction immediately after
+[p24 s9.4] being hit by a melee attack to expend 1 of the
+[p24 s9.4] shield's charges and push the attacker up to 15 feet
+[p24 s9.4] away. The shield regains 1d4 expended charges
+[p24 s9.4] daily at dawn.
+[p24 s9.4] RESISTANT ARMOR
+[p24 s9.4] Prerequisite: 6th-level artificer
+[p24 s9.4] Item: A suit of armor (requires attunement)
+[p24 s9.4] While wearing this armor, a creature has resistance
+[p24 s9.4] to one of the following damage types, which you
+[p24 s9.4] choose when you infuse the item: acid, cold, fire,
+[p24 s9.4] force, lightning, necrotic, poison, psychic, radiant,
+[p24 s9.4] or thunder.
+[p24 s9.4] RETURNING WEAPON
+[p24 s9.4] Item: A simple or martial weapon with the thrown
+[p24 s9.4] property
+[p24 s9.4] This magic weapon grants a + 1 bonus to attack
+[p24 s9.4] and damage rolls made with it, and it returns to the
+[p24 s9.4] wielder's hand immediately after it is used to make
+[p24 s9.4] a ranged attack.
+[p24 s9.4] SPELL-REFUELING RING
+[p24 s9.4] Prerequisite: 6th-level artificer
+[p24 s9.4] Item: A ring (requires attunement)
+[p24 s9.4] While wearing this ring, the creature can recover
+[p24 s9.4] one expended spell slot as an action. The recovered
+[p24 s9.4] slot can be of 3rd level or lower. Once used, the ring
+[p24 s9.4] can't be used again until the next dawn.
+[p24 s7.2] C HAPTER 1 I C HARACTER OPTIONS

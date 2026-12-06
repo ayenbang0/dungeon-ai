@@ -113,8 +113,50 @@
  },
  "objects": {
   "page": 246,
-  "text": "Objects have armor class, hit points and sometimes a damage threshold, which forces a minimum damage in one hit before the object takes harm. Objects are immune to poison and psychic damage. Fragile and resilient objects differ in hit points by size.",
+  "title": "Objects",
+  "tags": [
+   "running-the-game",
+   "objects"
+  ],
+  "text": "Given time and tools, characters can destroy any destructible object; use common sense (a sword won't cut through a stone wall). An object here is a discrete inanimate item, not a building or vehicle. When time matters, give it an Armor Class (by substance, see Object Armor Class) and hit points (by size and fragility, see Object Hit Points), plus any immunities, resistances, or vulnerabilities. Huge and Gargantuan objects: normal weapons are of little use against many of them, though fire or magic can still destroy some; track hit points per Large-or-smaller section, and destroying one section can ruin the whole. Objects are immune to poison and psychic damage; some damage types may work better or worse on certain materials. Damage threshold: an object with one is immune to damage unless a single attack or effect deals at least that much, in which case it takes the damage normally; lesser damage is superficial.",
   "tables": [
+   {
+    "name": "Object Armor Class",
+    "columns": [
+     "Substance",
+     "AC"
+    ],
+    "rows": [
+     [
+      "Cloth, paper, rope",
+      "11"
+     ],
+     [
+      "Crystal, glass, ice",
+      "13"
+     ],
+     [
+      "Wood, bone",
+      "15"
+     ],
+     [
+      "Stone",
+      "17"
+     ],
+     [
+      "Iron, steel",
+      "19"
+     ],
+     [
+      "Mithral",
+      "21"
+     ],
+     [
+      "Adamantine",
+      "23"
+     ]
+    ]
+   },
    {
     "name": "Object Hit Points",
     "columns": [
@@ -145,6 +187,9 @@
      ]
     ]
    }
+  ],
+  "also": [
+   247
   ]
  },
  "combat": {
@@ -333,13 +378,18 @@
  },
  "chases": {
   "page": 252,
-  "text": "Run a chase in rounds. Each round, pursuers and quarry make checks, and distance changes according to the result. Map the chase's route and place complications that demand checks or saves. Pursuers can become the quarry in a role reversal. Resolve splitting pursuits separately, one round at a time. When a quarry escapes, check the escape factors table.",
+  "title": "Chases",
+  "tags": [
+   "running-the-game",
+   "chase"
+  ],
+  "text": "A chase needs a quarry and at least one pursuer; anyone not already in initiative rolls it, each participant takes one action and moves on its turn, and it ends when one side drops out or the quarry escapes. Set the starting distance, track it, and name the closest pursuer the lead (this can change). Dashing: a participant can freely Dash 3 + its Constitution modifier times; each extra Dash requires a DC 10 Constitution check at the end of its turn or it gains one level of exhaustion; at exhaustion level 5 (speed 0) it drops out. Exhaustion gained in the chase is removed by a short or long rest. Attacks and spells against creatures in range use normal rules; participants can't normally make opportunity attacks against each other, though outsiders can make them against participants. Ending: if neither side gives up, at the end of each round the quarry makes a Dexterity (Stealth) check against the passive Wisdom (Perception) of the pursuers; if the quarry was never out of the lead pursuer's sight it fails automatically, otherwise it escapes if it beats the highest passive score. Escape Factors grant advantage or disadvantage (both cancel); other factors at DM discretion (e.g. faerie fire gives disadvantage). Complications: each participant rolls a d20 at the end of its turn on the Urban or Wilderness table; a complication affects the next participant in initiative order, and the roller or the affected participant can spend inspiration to negate it. Characters can create their own complications (e.g. web in an alley). Design new tables for other environments. A quarry can split up, forcing pursuers to divide.",
   "tables": [
    {
     "name": "Escape Factors",
     "columns": [
      "Factor",
-     "Quarry's check"
+     "Check Has"
     ],
     "rows": [
      [
@@ -363,7 +413,117 @@
       "Disadvantage"
      ]
     ]
+   },
+   {
+    "name": "Urban Chase Complications",
+    "columns": [
+     "d20",
+     "Complication"
+    ],
+    "rows": [
+     [
+      "1",
+      "A large obstacle such as a horse or cart blocks the way. DC 15 Dexterity (Acrobatics) check to get past; on a failure it counts as 10 feet of difficult terrain."
+     ],
+     [
+      "2",
+      "A crowd blocks the way. DC 10 Strength (Athletics) or Dexterity (Acrobatics) check (your choice) to get through unimpeded; on a failure it counts as 10 feet of difficult terrain."
+     ],
+     [
+      "3",
+      "A large stained-glass window or similar barrier blocks the path. DC 10 Strength saving throw to smash through and keep going; on a failure you bounce off and fall prone."
+     ],
+     [
+      "4",
+      "A maze of barrels, crates, or similar obstacles. DC 10 Dexterity (Acrobatics) or Intelligence check (your choice) to navigate; on a failure it counts as 10 feet of difficult terrain."
+     ],
+     [
+      "5",
+      "The ground is slippery with rain, spilled oil, or some other liquid. DC 10 Dexterity saving throw or fall prone."
+     ],
+     [
+      "6",
+      "A pack of dogs fighting over food. DC 10 Dexterity (Acrobatics) check to get through unimpeded; on a failure you are bitten for 1d4 piercing damage and the dogs count as 5 feet of difficult terrain."
+     ],
+     [
+      "7",
+      "A brawl in progress. DC 15 Strength (Athletics), Dexterity (Acrobatics), or Charisma (Intimidation) check (your choice) to get past unimpeded; on a failure you take 2d4 bludgeoning damage and the brawlers count as 10 feet of difficult terrain."
+     ],
+     [
+      "8",
+      "A beggar blocks the way. DC 10 Strength (Athletics), Dexterity (Acrobatics), or Charisma (Intimidation) check (your choice) to slip past; automatic success if you toss the beggar a coin; on a failure the beggar counts as 5 feet of difficult terrain."
+     ],
+     [
+      "9",
+      "An overzealous guard mistakes you for someone else. If you move 20 feet or more on your turn, the guard makes an opportunity attack against you with a spear (+3 to hit; 1d6 + 1 piercing damage on a hit)."
+     ],
+     [
+      "10",
+      "A sharp turn to avoid something impassable. DC 10 Dexterity saving throw; on a failure you collide with something hard and take 1d4 bludgeoning damage."
+     ],
+     [
+      "11-20",
+      "No complication."
+     ]
+    ]
+   },
+   {
+    "name": "Wilderness Chase Complications",
+    "columns": [
+     "d20",
+     "Complication"
+    ],
+    "rows": [
+     [
+      "1",
+      "A rough patch of brush. DC 10 Strength (Athletics) or Dexterity (Acrobatics) check (your choice) to get past; on a failure the brush counts as 5 feet of difficult terrain."
+     ],
+     [
+      "2",
+      "Uneven ground. DC 10 Dexterity (Acrobatics) check to navigate; on a failure it counts as 10 feet of difficult terrain."
+     ],
+     [
+      "3",
+      "You run through a swarm of insects (DM picks the kind). The swarm makes an opportunity attack against you (+3 to hit; 4d4 piercing damage on a hit)."
+     ],
+     [
+      "4",
+      "A stream, ravine, or rock bed blocks the path. DC 10 Strength (Athletics) or Dexterity (Acrobatics) check (your choice) to cross; on a failure it counts as 10 feet of difficult terrain."
+     ],
+     [
+      "5",
+      "DC 10 Constitution saving throw; on a failure you are blinded by blowing sand, dirt, ash, snow, or pollen until the end of your turn, and your speed is halved while blinded this way."
+     ],
+     [
+      "6",
+      "A sudden drop. DC 10 Dexterity saving throw; on a failure you fall 1d4 x 5 feet, taking 1d6 bludgeoning damage per 10 feet fallen as normal, and land prone."
+     ],
+     [
+      "7",
+      "A hunter's snare. DC 15 Dexterity saving throw to avoid it; on a failure you are caught in a net and restrained (see the Player's Handbook rules on escaping a net)."
+     ],
+     [
+      "8",
+      "A stampede of spooked animals. DC 10 Dexterity saving throw; on a failure you are knocked about and take 1d4 bludgeoning damage and 1d4 piercing damage."
+     ],
+     [
+      "9",
+      "A patch of razorvine. DC 15 Dexterity saving throw or use 10 feet of movement (your choice) to avoid it; on a failed save you take 1d10 slashing damage."
+     ],
+     [
+      "10",
+      "A creature native to the area chases you; the DM chooses one suited to the terrain."
+     ],
+     [
+      "11-20",
+      "No complication."
+     ]
+    ]
    }
+  ],
+  "also": [
+   253,
+   254
   ]
  },
  "siege-equipment": {
@@ -624,95 +784,124 @@
  },
  "madness": {
   "page": 258,
-  "text": "Madness is short-term (a few minutes), long-term (hours), or indefinite (until cured). Resisting a madness effect usually requires a Wisdom or Charisma save. Short-term madness applies one effect from the Short-Term Madness table for 1d10 minutes. Long-term applies one effect for 1d10 x 10 hours. Indefinite madness gives a lasting character flaw until cured.",
+  "title": "Madness",
+  "tags": [
+   "running-the-game",
+   "madness"
+  ],
+  "text": "Spells (contact other plane, symbol), diseases, poisons, planar effects (psychic wind, the winds of Pandemonium) and some artifacts can inflict madness. Resisting usually takes a Wisdom or Charisma saving throw (a Sanity save if that score is used). Short-term madness: one effect from the Short-Term Madness table for 1d10 minutes. Long-term madness: one effect from the Long-Term Madness table for 1d10 x 10 hours. Indefinite madness: a new character flaw from the Indefinite Madness table that lasts until cured. Curing: calm emotions suppresses madness; lesser restoration ends short-term or long-term madness; remove curse or dispel evil might work depending on the source; indefinite madness needs greater restoration or more powerful magic.",
   "tables": [
    {
-    "name": "Short-Term Madness (1d100, lasts 1d10 minutes)",
+    "name": "Short-Term Madness",
     "columns": [
      "d100",
-     "Effect"
+     "Effect (lasts 1d10 minutes)"
     ],
     "rows": [
      [
       "01-20",
-      "Retreats into mind and becomes paralyzed; effect ends if character takes damage"
+      "The character retreats into their mind and is paralyzed; the effect ends if the character takes any damage."
      ],
      [
       "21-30",
-      "Incapacitated, spends the duration screaming, laughing, or weeping"
+      "The character is incapacitated and spends the duration screaming, laughing, or weeping."
      ],
      [
       "31-40",
-      "Frightened; must use action and movement each round to flee the source of fear"
+      "The character is frightened and must use their action and movement each round to flee from the source of the fear."
      ],
      [
       "41-50",
-      "Babbling, incapable of normal speech or spellcasting"
+      "The character babbles and can't speak normally or cast spells."
      ],
      [
       "51-60",
-      "Must use action each round to attack the nearest creature"
+      "The character must use their action each round to attack the nearest creature."
      ],
      [
       "61-70",
-      "Vivid hallucinations; disadvantage on ability checks"
+      "The character has vivid hallucinations and has disadvantage on ability checks."
      ],
      [
       "71-75",
-      "Does whatever anyone tells him or her that isn't obviously self-destructive"
+      "The character does whatever anyone tells them to do that isn't obviously self-destructive."
      ],
      [
       "76-80",
-      "Overpowering urge to eat something strange such as dirt, slime, or offal"
+      "The character has an overpowering urge to eat something strange such as dirt, slime, or offal."
      ],
      [
       "81-90",
-      "Stunned"
+      "The character is stunned."
      ],
      [
       "91-100",
-      "Falls unconscious"
+      "The character falls unconscious."
      ]
     ]
    },
    {
-    "name": "Long-Term Madness (1d100, lasts 1d10 x 10 hours) partial",
+    "name": "Long-Term Madness",
     "columns": [
      "d100",
-     "Effect"
+     "Effect (lasts 1d10 x 10 hours)"
     ],
     "rows": [
      [
       "01-10",
-      "Compelled to repeat a specific activity over and over, such as washing hands or counting coins"
+      "The character feels compelled to repeat a specific activity over and over, such as washing hands, touching things, praying, or counting coins."
      ],
      [
       "11-20",
-      "Vivid hallucinations; disadvantage on ability checks"
+      "The character has vivid hallucinations and has disadvantage on ability checks."
      ],
      [
       "21-30",
-      "Extreme paranoia; disadvantage on Wisdom and Charisma checks"
+      "The character suffers extreme paranoia and has disadvantage on Wisdom and Charisma checks."
+     ],
+     [
+      "31-40",
+      "The character regards something (usually the source of the madness) with intense revulsion, as if affected by the antipathy effect of the antipathy/sympathy spell."
+     ],
+     [
+      "41-45",
+      "The character has a powerful delusion: choose a potion; the character imagines being under its effects."
+     ],
+     [
+      "46-55",
+      "The character becomes attached to a \"lucky charm\" (a person or object) and has disadvantage on attack rolls, ability checks, and saving throws while more than 30 feet from it."
+     ],
+     [
+      "56-65",
+      "The character is blinded (25%) or deafened (75%)."
+     ],
+     [
+      "66-75",
+      "The character has uncontrollable tremors or tics, imposing disadvantage on attack rolls, ability checks, and saving throws that involve Strength or Dexterity."
+     ],
+     [
+      "76-85",
+      "The character has partial amnesia: they know who they are and keep racial traits and class features, but don't recognize other people or remember anything from before the madness took effect."
      ],
      [
       "86-90",
-      "Whenever damaged, must succeed on a DC 15 Wisdom save or be affected as though failing a saving throw against confusion"
+      "Whenever the character takes damage, they must succeed on a DC 15 Wisdom saving throw or be affected as though they failed a saving throw against the confusion spell; the confusion lasts for 1 minute."
      ],
      [
       "91-95",
-      "Loses the ability to speak"
+      "The character loses the ability to speak."
      ],
      [
       "96-100",
-      "Falls unconscious; no jostling or damage wakes the character"
+      "The character falls unconscious; no amount of jostling or damage can wake them."
      ]
     ]
    },
    {
-    "name": "Indefinite Madness flaw (1d100, lasts until cured) partial",
+    "name": "Indefinite Madness",
     "columns": [
      "d100",
-     "Flaw"
+     "Flaw (lasts until cured)"
     ],
     "rows": [
      [
@@ -725,14 +914,50 @@
      ],
      [
       "26-30",
-      "\"I try to become more like someone else I know.\""
+      "\"I try to become more like someone else I know, copying their style of dress, mannerisms, and name.\""
+     ],
+     [
+      "31-35",
+      "\"I must bend the truth, exaggerate, or outright lie to be interesting to other people.\""
+     ],
+     [
+      "36-45",
+      "\"Achieving my goal is the only thing that interests me, and I'll ignore everything else to pursue it.\""
+     ],
+     [
+      "46-50",
+      "\"I find it hard to care about anything that goes on around me.\""
+     ],
+     [
+      "51-55",
+      "\"I don't like the way people judge me all the time.\""
+     ],
+     [
+      "56-70",
+      "\"I am the smartest, wisest, strongest, fastest, and most beautiful person I know.\""
      ],
      [
       "71-80",
-      "\"I am convinced that powerful enemies are hunting me, and their agents are everywhere I go.\""
+      "\"I am convinced that powerful enemies are hunting me, their agents are everywhere I go, and they're watching me all the time.\""
+     ],
+     [
+      "81-85",
+      "\"There's only one person I can trust, and only I can see this special friend.\""
+     ],
+     [
+      "86-95",
+      "\"I can't take anything seriously; the more serious the situation, the funnier I find it.\""
+     ],
+     [
+      "96-100",
+      "\"I've discovered that I really like killing people.\""
      ]
     ]
    }
+  ],
+  "also": [
+   259,
+   260
   ]
  },
  "experience-points": {
@@ -1016,52 +1241,33 @@
  },
  "combat-options": {
   "page": 270,
-  "text": "Alternative combat rules, with the main risk being slower play. Covers initiative variants: initiative score (passive Dexterity 10 + modifier instead of rolls), side initiative (each side rolls a d20 with no modifiers; sides act in any order, highest roll first), and the speed factor (each round every participant chooses an action before rolling initiative).",
+  "title": "Combat Options",
+  "tags": [
+   "running-the-game",
+   "combat",
+   "optional-rule"
+  ],
+  "text": "Optional combat rules; the main cost of adopting them is slower play. They cover initiative variants (initiative score, side initiative, speed factor), extra action options (climb onto a bigger creature, disarm, mark, overrun, shove aside, tumble), hitting cover, cleaving through creatures, lingering injuries, massive damage, and morale. Each is a separate entry.",
   "tables": []
  },
  "creating-a-monster": {
   "page": 273,
-  "text": "Create a monster by adapting an existing stat block or building one from scratch. Massive damage: a single hit of at least half the creature's hit point maximum forces a DC 15 Constitution save or a System Shock roll. Morale: a creature may flee when surprised, when first reduced to half its hit points or fewer, or when it cannot harm the enemy on its turn. A group may flee when its leader falls or it is halved with no losses for the opposition. Flight is resolved with a DC 10 Wisdom save (made at disadvantage if the opposition is overwhelming). Creating from scratch follows steps: expected CR, basic statistics by CR, adjustments for offensive and defensive strength, final CR.",
-  "tables": [
-   {
-    "name": "System Shock",
-    "columns": [
-     "d10",
-     "Effect"
-    ],
-    "rows": [
-     [
-      "1",
-      "The creature drops to 0 hit points."
-     ],
-     [
-      "2-3",
-      "The creature drops to 0 hit points but is stable."
-     ],
-     [
-      "4-5",
-      "The creature is stunned until the end of its next turn."
-     ],
-     [
-      "6-7",
-      "The creature can't take reactions and has disadvantage on attack rolls and ability checks until the end of its next turn."
-     ],
-     [
-      "8-10",
-      "The creature can't take reactions until the end of its next turn."
-     ]
-    ]
-   }
-  ]
+  "title": "Creating a Monster",
+  "tags": [
+   "running-the-game",
+   "monster-creation"
+  ],
+  "text": "Start from a concept (what makes it unique, where it lives, its role, look and abilities). Modifying a monster: an existing Monster Manual stat block is often enough, renamed or tweaked (swap languages, alignment or senses without changing CR). Changing offense or defense (hit points, damage, AC) can change its challenge rating. Switching weapons: replace a manufactured weapon and update damage and reach; a two-handed weapon removes a shield (a hobgoblin with a halberd loses 2 AC). Adding a special trait: borrow one from another monster (e.g. Spider Climb on a goblin, Two Heads on a troll). See Creating Quick Monster Stats and Creating a Monster Stat Block for building from scratch.",
+  "tables": []
  },
  "creating-a-spell": {
   "page": 283,
-  "text": "A spell's damage should be checked against the Spell Damage table for its level. A spell so good that casters would use it at all times may be too powerful for its level; a long duration or large area can compensate for a lower level. Spells with classes follow the Monsters with Classes process.",
-  "tables": []
- },
- "creating-a-magic-item": {
-  "page": 284,
-  "text": "Create new magic items by modifying an existing one: change its damage type, swap a capability for another, or fuse properties from two items (this usually raises rarity). Create from scratch so the item lets a character do something new or do something already possible better. Healing spells use the same Spell Damage table, but a cantrip shouldn't heal.",
+  "title": "Creating a Spell",
+  "tags": [
+   "running-the-game",
+   "spell-creation"
+  ],
+  "text": "Model new spells on existing ones. A spell so good a caster would always use it is probably too strong for its level; long duration or large area can offset a weaker effect; avoid very narrow spells few will learn; keep spells true to class identity (wizards and sorcerers usually don't heal). Spell damage: use the Spell Damage table, which assumes half damage on a successful save or a missed attack; a spell that deals no damage on a successful save can deal 25 percent more. Different dice with about the same average are fine (a cantrip could use 2d4, average 5, instead of 1d10, average 5.5). Healing spells use the same table for hit points restored, but a cantrip shouldn't heal.",
   "tables": [
    {
     "name": "Spell Damage",
@@ -1125,472 +1331,2318 @@
    }
   ]
  },
+ "creating-a-magic-item": {
+  "page": 284,
+  "title": "Creating a Magic Item",
+  "tags": [
+   "running-the-game",
+   "item-creation"
+  ],
+  "text": "Modify an existing item: change its form (a holy avenger flail, a ring of the ram as a wand, a circlet instead of a cloak of protection), its damage type (a lightning flame tongue), swap one capability for another (potion of climbing into potion of stealth), or fuse two items' properties (helm of comprehending languages plus helm of telepathy), which usually raises rarity. Minor properties, quirks or sentience also change an item's flavor. A new item should let a character do something new or do something it already can do better.",
+  "tables": []
+ },
  "creating-new-character-options": {
   "page": 285,
   "text": "When the Player's Handbook options do not fit a campaign, add new races, subraces, backgrounds, and classes. Magic item power by rarity bounds the maximum spell level and static bonus an item should confer; an item that must be passed around a party may require attunement. Race creation starts from the most important trait choices, such as ability score increases and proficiencies, then fills in speed, size, and special traits.",
   "tables": []
  },
- "appendix-a-random-dungeons": {
-  "page": 290,
-  "text": "Appendix A builds a random dungeon iteratively: roll a starting area, then roll passages and doors from it, extending each open passage until it reaches a door or chamber. Passage width is rolled on the Passage Width table (d12 for a branching passage, d20 for one leaving a chamber, at least 5 feet narrower than the chamber's longest side). Limit growth to the map size; features that run off the map can serve as extra entrances.",
+ "appendix-b-monster-lists": {
+  "page": 302,
+  "title": "Appendix B: Monster Lists",
+  "tags": [
+   "running-the-game",
+   "encounter",
+   "monster-list"
+  ],
+  "text": "Monsters by Environment: tables of monsters that customarily live in each environment (arctic, coastal, desert, forest, grassland, hill, mountain, swamp, Underdark, underwater, urban), grouped by challenge rating with XP. They leave out creatures that don't normally inhabit these places, such as angels and demons. Use them to pick thematically fitting creatures when building encounters. Names follow the Monster Manual (variants noted in parentheses). The book also lists every Monster Manual creature by challenge rating (pages 306-309); those CRs are in the monster units.",
   "tables": [
    {
-    "name": "Passage",
+    "name": "Arctic Monsters",
     "columns": [
-     "d20",
-     "Detail"
+     "CR",
+     "XP",
+     "Monsters"
     ],
     "rows": [
      [
-      "1-2",
-      "Continue straight 30 ft., no doors or side passages"
+      "0",
+      "10",
+      "Commoner, owl"
+     ],
+     [
+      "1/8",
+      "25",
+      "Bandit, blood hawk, kobold, tribal warrior"
+     ],
+     [
+      "1/4",
+      "50",
+      "Giant owl, winged kobold"
+     ],
+     [
+      "1/2",
+      "100",
+      "Ice mephit, orc, scout"
+     ],
+     [
+      "1",
+      "200",
+      "Brown bear, half-ogre"
+     ],
+     [
+      "2",
+      "450",
+      "Bandit captain, berserker, druid, griffon, ogre, orc Eye of Gruumsh, orog, polar bear, saber-toothed tiger"
      ],
      [
       "3",
-      "Continue straight 20 ft., door to the right, then an additional 10 ft. ahead"
-     ],
-     [
-      "4",
-      "Continue straight 20 ft., door to the left, then an additional 10 ft. ahead"
+      "700",
+      "Manticore, veteran, winter wolf, yeti"
      ],
      [
       "5",
-      "Continue straight 20 ft.; passage ends in a door"
+      "1,800",
+      "Revenant, troll, werebear, young remorhaz"
      ],
      [
-      "6-7",
-      "Continue straight 20 ft., side passage to the right, then an additional 10 ft. ahead"
+      "6",
+      "2,300",
+      "Mammoth, young white dragon"
      ],
      [
-      "8-9",
-      "Continue straight 20 ft., side passage to the left, then an additional 10 ft. ahead"
+      "8",
+      "3,900",
+      "Frost giant"
      ],
      [
-      "10",
-      "Continue straight 20 ft., comes to a dead end; 10 percent chance of a secret door"
+      "9",
+      "5,000",
+      "Abominable yeti"
      ],
      [
-      "11-12",
-      "Continue straight 20 ft., then the passage turns left and continues 10 ft."
+      "11",
+      "7,200",
+      "Remorhaz, roc"
      ],
      [
-      "13-14",
-      "Continue straight 20 ft., then the passage turns right and continues 10 ft."
-     ],
-     [
-      "15-19",
-      "Chamber (roll on the Chamber table)"
+      "13",
+      "10,000",
+      "Adult white dragon"
      ],
      [
       "20",
-      "Stairs (roll on the Stairs table)"
+      "24,500",
+      "Ancient white dragon"
      ]
     ]
    },
    {
-    "name": "Passage Width",
+    "name": "Coastal Monsters",
     "columns": [
-     "d12",
-     "Width",
-     "d20",
-     "Width"
+     "CR",
+     "XP",
+     "Monsters"
     ],
     "rows": [
      [
-      "1-2",
-      "5 ft.",
-      "1-2",
-      "5 ft."
+      "0",
+      "10",
+      "Commoner, crab, eagle"
      ],
      [
-      "3-12",
-      "10 ft.",
-      "3-12",
-      "10 ft."
+      "1/8",
+      "25",
+      "Bandit, blood hawk, giant crab, guard, kobold, merfolk, poisonous snake, stirge, tribal warrior"
      ],
      [
-      "-",
-      "-",
-      "13-14",
-      "20 ft."
+      "1/4",
+      "50",
+      "Giant lizard, giant wolf spider, pseudodragon, pteranodon, winged kobold"
      ],
      [
-      "-",
-      "-",
-      "15-16",
-      "30 ft."
+      "1/2",
+      "100",
+      "Sahuagin, scout"
      ],
      [
-      "-",
-      "-",
+      "1",
+      "200",
+      "Giant eagle, giant toad, harpy"
+     ],
+     [
+      "2",
+      "450",
+      "Bandit captain, berserker, druid, griffon, ogre, merrow, plesiosaurus, sahuagin priestess, sea hag"
+     ],
+     [
+      "3",
+      "700",
+      "Manticore, veteran"
+     ],
+     [
+      "4",
+      "1,100",
+      "Banshee"
+     ],
+     [
+      "5",
+      "1,800",
+      "Sahuagin baron, water elemental"
+     ],
+     [
+      "6",
+      "2,300",
+      "Cyclops"
+     ],
+     [
+      "8",
+      "3,900",
+      "Young bronze dragon"
+     ],
+     [
+      "9",
+      "5,000",
+      "Young blue dragon"
+     ],
+     [
+      "11",
+      "7,200",
+      "Djinni, marid, roc"
+     ],
+     [
+      "13",
+      "10,000",
+      "Storm giant"
+     ],
+     [
+      "15",
+      "13,000",
+      "Adult bronze dragon"
+     ],
+     [
+      "16",
+      "15,000",
+      "Adult blue dragon"
+     ],
+     [
       "17",
-      "40 ft., with row of pillars down the middle"
+      "18,000",
+      "Dragon turtle"
      ],
      [
-      "-",
-      "-",
-      "18",
-      "40 ft., with double row of pillars"
+      "22",
+      "30,000",
+      "Ancient bronze dragon"
      ],
      [
-      "-",
-      "-",
-      "19",
-      "40 ft. wide, 20 ft. high"
+      "23",
+      "32,500",
+      "Ancient blue dragon"
+     ]
+    ]
+   },
+   {
+    "name": "Desert Monsters",
+    "columns": [
+     "CR",
+     "XP",
+     "Monsters"
+    ],
+    "rows": [
+     [
+      "0",
+      "10",
+      "Cat, commoner, hyena, jackal, scorpion, vulture"
      ],
      [
-      "-",
-      "-",
+      "1/8",
+      "25",
+      "Bandit, camel, flying snake, guard, kobold, mule, poisonous snake, stirge, tribal warrior"
+     ],
+     [
+      "1/4",
+      "50",
+      "Constrictor snake, giant lizard, giant poisonous snake, giant wolf spider, pseudodragon, winged kobold"
+     ],
+     [
+      "1/2",
+      "100",
+      "Dust mephit, gnoll, hobgoblin, jackalwere, scout, swarm of insects"
+     ],
+     [
+      "1",
+      "200",
+      "Death dog, giant hyena, giant spider, giant toad, giant vulture, half-ogre, lion, thri-kreen, yuan-ti pureblood"
+     ],
+     [
+      "2",
+      "450",
+      "Bandit captain, berserker, druid, giant constrictor snake, gnoll pack lord, ogre"
+     ],
+     [
+      "3",
+      "700",
+      "Giant scorpion, hobgoblin captain, mummy, phase spider, wight, yuan-ti malison"
+     ],
+     [
+      "4",
+      "1,100",
+      "Couatl, gnoll fang of Yeenoghu, lamia, weretiger"
+     ],
+     [
+      "5",
+      "1,800",
+      "Air elemental, fire elemental, revenant"
+     ],
+     [
+      "6",
+      "2,300",
+      "Cyclops, medusa, young brass dragon"
+     ],
+     [
+      "7",
+      "2,900",
+      "Yuan-ti abomination"
+     ],
+     [
+      "9",
+      "5,000",
+      "Young blue dragon"
+     ],
+     [
+      "10",
+      "5,900",
+      "Guardian naga"
+     ],
+     [
+      "11",
+      "7,200",
+      "Efreeti, gynosphinx, roc"
+     ],
+     [
+      "13",
+      "10,000",
+      "Adult brass dragon"
+     ],
+     [
+      "15",
+      "13,000",
+      "Mummy lord, purple worm"
+     ],
+     [
+      "16",
+      "15,000",
+      "Adult blue dragon"
+     ],
+     [
+      "17",
+      "18,000",
+      "Adult blue dracolich, androsphinx"
+     ],
+     [
       "20",
-      "40 ft. wide, 20 ft. high, gallery 10 ft. above floor allows access to level above"
+      "24,500",
+      "Ancient brass dragon"
+     ],
+     [
+      "23",
+      "32,500",
+      "Ancient blue dragon"
+     ]
+    ]
+   },
+   {
+    "name": "Forest Monsters",
+    "columns": [
+     "CR",
+     "XP",
+     "Monsters"
+    ],
+    "rows": [
+     [
+      "0",
+      "10",
+      "Awakened shrub, baboon, badger, cat, commoner, deer, hyena, owl"
+     ],
+     [
+      "1/8",
+      "25",
+      "Bandit, blood hawk, flying snake, giant rat, giant weasel, guard, kobold, mastiff, poisonous snake, stirge, tribal warrior, twig blight"
+     ],
+     [
+      "1/4",
+      "50",
+      "Blink dog, boar, constrictor snake, elk, giant badger, giant bat, giant frog, giant lizard, giant owl, giant poisonous snake, giant wolf spider, goblin, kenku, needle blight, panther, pixie, pseudodragon, sprite, swarm of ravens, winged kobold, wolf"
+     ],
+     [
+      "1/2",
+      "100",
+      "Ape, black bear, giant wasp, gnoll, hobgoblin, lizardfolk, orc, satyr, scout, swarm of insects, vine blight, worg"
+     ],
+     [
+      "1",
+      "200",
+      "Brown bear, bugbear, dire wolf, dryad, faerie dragon (yellow or younger), giant hyena, giant spider, giant toad, goblin boss, half-ogre, harpy, tiger, yuan-ti pureblood"
+     ],
+     [
+      "2",
+      "450",
+      "Ankheg, awakened tree, bandit captain, berserker, centaur, druid, ettercap, faerie dragon (green or older), giant boar, giant constrictor snake, giant elk, gnoll pack lord, grick, lizardfolk shaman, ogre, orc Eye of Gruumsh, orog, pegasus, swarm of poisonous snakes, wererat, will-o'-wisp"
+     ],
+     [
+      "3",
+      "700",
+      "Displacer beast, green hag, hobgoblin captain, owlbear, phase spider, veteran, werewolf, yuan-ti malison"
+     ],
+     [
+      "4",
+      "1,100",
+      "Banshee, couatl, gnoll fang of Yeenoghu, wereboar, weretiger"
+     ],
+     [
+      "5",
+      "1,800",
+      "Gorgon, revenant, shambling mound, troll, unicorn, werebear"
+     ],
+     [
+      "7",
+      "2,900",
+      "Giant ape, grick alpha, oni, yuan-ti abomination"
+     ],
+     [
+      "8",
+      "3,900",
+      "Young green dragon"
+     ],
+     [
+      "9",
+      "5,000",
+      "Treant"
+     ],
+     [
+      "10",
+      "5,900",
+      "Guardian naga, young gold dragon"
+     ],
+     [
+      "15",
+      "13,000",
+      "Adult green dragon"
+     ],
+     [
+      "17",
+      "18,000",
+      "Adult gold dragon"
+     ],
+     [
+      "22",
+      "30,000",
+      "Ancient green dragon"
+     ],
+     [
+      "24",
+      "36,500",
+      "Ancient gold dragon"
+     ]
+    ]
+   },
+   {
+    "name": "Grassland Monsters",
+    "columns": [
+     "CR",
+     "XP",
+     "Monsters"
+    ],
+    "rows": [
+     [
+      "0",
+      "10",
+      "Cat, commoner, deer, eagle, goat, hyena, jackal, vulture"
+     ],
+     [
+      "1/8",
+      "25",
+      "Blood hawk, flying snake, giant weasel, guard, poisonous snake, stirge, tribal warrior"
+     ],
+     [
+      "1/4",
+      "50",
+      "Axe beak, boar, elk, giant poisonous snake, giant wolf spider, goblin, panther (leopard), pteranodon, riding horse, wolf"
+     ],
+     [
+      "1/2",
+      "100",
+      "Cockatrice, giant goat, giant wasp, gnoll, hobgoblin, jackalwere, orc, scout, swarm of insects, worg"
+     ],
+     [
+      "1",
+      "200",
+      "Bugbear, giant eagle, giant hyena, giant vulture, goblin boss, hippogriff, lion, scarecrow, thri-kreen, tiger"
+     ],
+     [
+      "2",
+      "450",
+      "Allosaurus, ankheg, centaur, druid, giant boar, giant elk, gnoll pack lord, griffon, ogre, orc Eye of Gruumsh, orog, pegasus, rhinoceros"
+     ],
+     [
+      "3",
+      "700",
+      "Ankylosaurus, hobgoblin captain, manticore, phase spider, veteran"
+     ],
+     [
+      "4",
+      "1,100",
+      "Couatl, elephant, gnoll fang of Yeenoghu, wereboar, weretiger"
+     ],
+     [
+      "5",
+      "1,800",
+      "Bulette, gorgon, triceratops"
+     ],
+     [
+      "6",
+      "2,300",
+      "Chimera, cyclops"
+     ],
+     [
+      "8",
+      "3,900",
+      "Tyrannosaurus Rex"
+     ],
+     [
+      "10",
+      "5,900",
+      "Young gold dragon"
+     ],
+     [
+      "17",
+      "18,000",
+      "Adult gold dragon"
+     ],
+     [
+      "24",
+      "36,500",
+      "Ancient gold dragon"
+     ]
+    ]
+   },
+   {
+    "name": "Hill Monsters",
+    "columns": [
+     "CR",
+     "XP",
+     "Monsters"
+    ],
+    "rows": [
+     [
+      "0",
+      "10",
+      "Baboon, commoner, eagle, goat, hyena, raven, vulture"
+     ],
+     [
+      "1/8",
+      "25",
+      "Bandit, blood hawk, giant weasel, guard, kobold, mastiff, mule, poisonous snake, stirge, tribal warrior"
+     ],
+     [
+      "1/4",
+      "50",
+      "Axe beak, boar, elk, giant owl, giant wolf spider, goblin, panther (cougar), pseudodragon, swarm of bats, swarm of ravens, winged kobold, wolf"
+     ],
+     [
+      "1/2",
+      "100",
+      "Giant goat, gnoll, hobgoblin, orc, scout, swarm of insects, worg"
+     ],
+     [
+      "1",
+      "200",
+      "Brown bear, dire wolf, giant eagle, giant hyena, goblin boss, half-ogre, harpy, hippogriff, lion"
+     ],
+     [
+      "2",
+      "450",
+      "Bandit captain, berserker, druid, giant boar, giant elk, gnoll pack lord, griffon, ogre, orc Eye of Gruumsh, orog, pegasus, peryton"
+     ],
+     [
+      "3",
+      "700",
+      "Green hag, hobgoblin captain, manticore, phase spider, veteran, werewolf"
+     ],
+     [
+      "4",
+      "1,100",
+      "Ettin, gnoll fang of Yeenoghu, wereboar"
+     ],
+     [
+      "5",
+      "1,800",
+      "Bulette, gorgon, hill giant, revenant, troll, werebear"
+     ],
+     [
+      "6",
+      "2,300",
+      "Chimera, cyclops, galeb duhr, wyvern"
+     ],
+     [
+      "7",
+      "2,900",
+      "Stone giant, young copper dragon"
+     ],
+     [
+      "10",
+      "5,900",
+      "Young red dragon"
+     ],
+     [
+      "11",
+      "7,200",
+      "Roc"
+     ],
+     [
+      "14",
+      "11,500",
+      "Adult copper dragon"
+     ],
+     [
+      "17",
+      "18,000",
+      "Adult red dragon"
+     ],
+     [
+      "21",
+      "27,500",
+      "Ancient copper dragon"
+     ],
+     [
+      "24",
+      "36,500",
+      "Ancient red dragon"
+     ]
+    ]
+   },
+   {
+    "name": "Mountain Monsters",
+    "columns": [
+     "CR",
+     "XP",
+     "Monsters"
+    ],
+    "rows": [
+     [
+      "0",
+      "10",
+      "Eagle, goat"
+     ],
+     [
+      "1/8",
+      "25",
+      "Blood hawk, guard, kobold, stirge, tribal warrior"
+     ],
+     [
+      "1/4",
+      "50",
+      "Aarakocra, pseudodragon, pteranodon, swarm of bats, winged kobold"
+     ],
+     [
+      "1/2",
+      "100",
+      "Giant goat, orc, scout"
+     ],
+     [
+      "1",
+      "200",
+      "Giant eagle, half-ogre, harpy, hippogriff, lion"
+     ],
+     [
+      "2",
+      "450",
+      "Berserker, druid, giant elk, griffon, ogre, orc Eye of Gruumsh, orog, peryton, saber-toothed tiger"
+     ],
+     [
+      "3",
+      "700",
+      "Basilisk, hell hound, manticore, veteran"
+     ],
+     [
+      "4",
+      "1,100",
+      "Ettin"
+     ],
+     [
+      "5",
+      "1,800",
+      "Air elemental, bulette, troll"
+     ],
+     [
+      "6",
+      "2,300",
+      "Chimera, cyclops, galeb duhr, wyvern"
+     ],
+     [
+      "7",
+      "2,900",
+      "Stone giant"
+     ],
+     [
+      "8",
+      "3,900",
+      "Frost giant"
+     ],
+     [
+      "9",
+      "5,000",
+      "Cloud giant, fire giant, young silver dragon"
+     ],
+     [
+      "10",
+      "5,900",
+      "Young red dragon"
+     ],
+     [
+      "11",
+      "7,200",
+      "Roc"
+     ],
+     [
+      "16",
+      "15,000",
+      "Adult silver dragon"
+     ],
+     [
+      "17",
+      "18,000",
+      "Adult red dragon"
+     ],
+     [
+      "23",
+      "32,500",
+      "Ancient silver dragon"
+     ],
+     [
+      "24",
+      "36,500",
+      "Ancient red dragon"
+     ]
+    ]
+   },
+   {
+    "name": "Swamp Monsters",
+    "columns": [
+     "CR",
+     "XP",
+     "Monsters"
+    ],
+    "rows": [
+     [
+      "0",
+      "10",
+      "Rat, raven"
+     ],
+     [
+      "1/8",
+      "25",
+      "Giant rat, kobold, poisonous snake, stirge, tribal warrior"
+     ],
+     [
+      "1/4",
+      "50",
+      "Bullywug, constrictor snake, giant frog, giant lizard, giant poisonous snake, mud mephit, swarm of rats, swarm of ravens, winged kobold"
+     ],
+     [
+      "1/2",
+      "100",
+      "Crocodile, lizardfolk, orc, scout, swarm of insects"
+     ],
+     [
+      "1",
+      "200",
+      "Ghoul, giant spider, giant toad, yuan-ti pureblood"
+     ],
+     [
+      "2",
+      "450",
+      "Druid, ghast, giant constrictor snake, lizardfolk shaman, ogre, orc Eye of Gruumsh, swarm of poisonous snakes, will-o'-wisp"
+     ],
+     [
+      "3",
+      "700",
+      "Green hag, wight, yuan-ti malison"
+     ],
+     [
+      "5",
+      "1,800",
+      "Giant crocodile, revenant, shambling mound, troll, water elemental"
+     ],
+     [
+      "7",
+      "2,900",
+      "Young black dragon, yuan-ti abomination"
+     ],
+     [
+      "8",
+      "3,900",
+      "Hydra"
+     ],
+     [
+      "14",
+      "11,500",
+      "Adult black dragon"
+     ],
+     [
+      "21",
+      "27,500",
+      "Ancient black dragon"
+     ]
+    ]
+   },
+   {
+    "name": "Underdark Monsters",
+    "columns": [
+     "CR",
+     "XP",
+     "Monsters"
+    ],
+    "rows": [
+     [
+      "0",
+      "10",
+      "Giant fire beetle, shrieker, myconid sprout"
+     ],
+     [
+      "1/8",
+      "25",
+      "Flumph, giant rat, kobold, stirge, tribal warrior"
+     ],
+     [
+      "1/4",
+      "50",
+      "Drow, giant bat, giant centipede, giant lizard, giant poisonous snake, goblin, grimlock, kuo-toa, swarm of bats, troglodyte, violet fungus, winged kobold"
+     ],
+     [
+      "1/2",
+      "100",
+      "Darkmantle, deep gnome, gas spore, gray ooze, hobgoblin, magma mephit, myconid adult, orc, piercer, rust monster, scout, shadow, swarm of insects"
+     ],
+     [
+      "1",
+      "200",
+      "Bugbear, duergar, fire snake, ghoul, giant spider, giant toad, goblin boss, half-ogre, kuo-toa whip, quaggoth spore servant, specter"
+     ],
+     [
+      "2",
+      "450",
+      "Carrion crawler, druid, gargoyle, gelatinous cube, ghast, giant constrictor snake, gibbering mouther, grick, intellect devourer, mimic, minotaur skeleton, nothic, ochre jelly, ogre, orc Eye of Gruumsh, orog, polar bear (cave bear), quaggoth"
+     ],
+     [
+      "3",
+      "700",
+      "Doppelganger, grell, hobgoblin captain, hell hound, hook horror, kuo-toa monitor, minotaur, quaggoth thonot, phase spider, spectator, veteran, water weird, wight"
+     ],
+     [
+      "4",
+      "1,100",
+      "Black pudding, bone naga, chuul, ettin, flameskull, ghost"
+     ],
+     [
+      "5",
+      "1,800",
+      "Beholder zombie, drow elite warrior, earth elemental, otyugh, roper, salamander, troll, umber hulk, vampire spawn, wraith, xorn"
+     ],
+     [
+      "6",
+      "2,300",
+      "Chimera, cyclops, drider"
+     ],
+     [
+      "7",
+      "2,900",
+      "Drow mage, grick alpha, mind flayer, stone giant"
+     ],
+     [
+      "8",
+      "3,900",
+      "Cloaker, fomorian, mind flayer arcanist, spirit naga"
+     ],
+     [
+      "9",
+      "5,000",
+      "Fire giant"
+     ],
+     [
+      "10",
+      "5,900",
+      "Aboleth"
+     ],
+     [
+      "11",
+      "7,200",
+      "Behir, dao"
+     ],
+     [
+      "13",
+      "10,000",
+      "Beholder, young red shadow dragon"
+     ],
+     [
+      "14",
+      "11,500",
+      "Death tyrant"
+     ],
+     [
+      "15",
+      "13,000",
+      "Purple worm"
+     ]
+    ]
+   },
+   {
+    "name": "Underwater Monsters",
+    "columns": [
+     "CR",
+     "XP",
+     "Monsters"
+    ],
+    "rows": [
+     [
+      "0",
+      "10",
+      "Quipper"
+     ],
+     [
+      "1/8",
+      "25",
+      "Merfolk"
+     ],
+     [
+      "1/4",
+      "50",
+      "Constrictor snake, steam mephit"
+     ],
+     [
+      "1/2",
+      "100",
+      "Giant sea horse, reef shark, sahuagin"
+     ],
+     [
+      "1",
+      "200",
+      "Giant octopus, swarm of quippers"
+     ],
+     [
+      "2",
+      "450",
+      "Giant constrictor snake, hunter shark, merrow, plesiosaurus, sahuagin priestess, sea hag"
+     ],
+     [
+      "3",
+      "700",
+      "Killer whale"
+     ],
+     [
+      "5",
+      "1,800",
+      "Giant shark, sahuagin baron, water elemental"
+     ],
+     [
+      "11",
+      "7,200",
+      "Marid"
+     ],
+     [
+      "13",
+      "10,000",
+      "Storm giant"
+     ],
+     [
+      "17",
+      "18,000",
+      "Dragon turtle"
+     ],
+     [
+      "23",
+      "50,000",
+      "Kraken"
+     ]
+    ]
+   },
+   {
+    "name": "Urban Monsters",
+    "columns": [
+     "CR",
+     "XP",
+     "Monsters"
+    ],
+    "rows": [
+     [
+      "0",
+      "10",
+      "Cat, commoner, goat, rat, raven"
+     ],
+     [
+      "1/8",
+      "25",
+      "Bandit, cultist, flying snake, giant rat, guard, kobold, mastiff, mule, noble, pony, stirge"
+     ],
+     [
+      "1/4",
+      "50",
+      "Acolyte, draft horse, giant centipede, giant poisonous snake, kenku, pseudodragon, riding horse, skeleton, smoke mephit, swarm of bats, swarm of rats, swarm of ravens, winged kobold, zombie"
+     ],
+     [
+      "1/2",
+      "100",
+      "Crocodile, giant wasp, shadow, swarm of insects, thug, warhorse"
+     ],
+     [
+      "1",
+      "200",
+      "Ghoul, giant spider, half-ogre, specter, spy, yuan-ti pureblood"
+     ],
+     [
+      "2",
+      "450",
+      "Bandit captain, cult fanatic, gargoyle, ghast, mimic, priest, wererat, will-o'-wisp"
+     ],
+     [
+      "3",
+      "700",
+      "Doppelganger, knight, phase spider, veteran, water weird, wight"
+     ],
+     [
+      "4",
+      "1,100",
+      "Couatl, ghost, succubus or incubus"
+     ],
+     [
+      "5",
+      "1,800",
+      "Cambion, gladiator, revenant, vampire spawn"
+     ],
+     [
+      "6",
+      "2,300",
+      "Invisible stalker, mage"
+     ],
+     [
+      "7",
+      "2,900",
+      "Oni, shield guardian"
+     ],
+     [
+      "8",
+      "3,900",
+      "Assassin"
+     ],
+     [
+      "9",
+      "5,000",
+      "Gray slaad, young silver dragon"
+     ],
+     [
+      "12",
+      "8,400",
+      "Archmage"
+     ],
+     [
+      "13",
+      "10,000",
+      "Rakshasa, vampire"
+     ],
+     [
+      "15",
+      "13,000",
+      "Spellcaster or warrior vampire"
+     ],
+     [
+      "16",
+      "15,000",
+      "Adult silver dragon"
+     ],
+     [
+      "23",
+      "32,500",
+      "Ancient silver dragon"
+     ],
+     [
+      "30",
+      "155,000",
+      "Tarrasque"
+     ]
+    ]
+   }
+  ],
+  "also": [
+   303,
+   304,
+   305
+  ]
+ },
+ "appendix-c-maps": {
+  "page": 310,
+  "title": "Appendix C: Maps",
+  "tags": [
+   "running-the-game",
+   "maps"
+  ],
+  "text": "Drawing a map is fun but slow; unless you need something specific, reuse an existing one from a published adventure or online. The appendix gives sample maps (pages 310-315), such as a multi-floor building with basement, ground, 2nd and top floors, drawn at one square = 5 feet. It contains only map art, no rules.",
+  "tables": [],
+  "also": [
+   311,
+   312,
+   313,
+   314,
+   315
+  ]
+ },
+ "appendix-d-dungeon-master-inspiration": {
+  "page": 316,
+  "title": "Appendix D: Dungeon Master Inspiration",
+  "tags": [
+   "running-the-game"
+  ],
+  "text": "A reading list chosen by playtesters and the D&D team to help the DM improve as a storyteller, writer, performer and mapmaker, covering storytelling games, fiction craft, plot and character, names, medieval life and fortresses, game design and dice. See also appendix E of the Player's Handbook. No rules.",
+  "tables": []
+ },
+ "initiative-variants": {
+  "page": 270,
+  "title": "Initiative Variants",
+  "tags": [
+   "combat",
+   "optional-rule",
+   "initiative"
+  ],
+  "text": "Initiative score: instead of rolling, each creature's initiative is a passive Dexterity check, 10 + Dexterity modifier; faster but predictable. Side initiative: the players roll one d20 for the party and the DM rolls one d20 for the monsters, with no modifiers; highest wins and ties are rerolled. On a side's turn its members act in any order; the round ends when both sides have acted. With more than two sides, each side rolls and they act from highest to lowest. Speed factor: everyone rolls initiative every round, and each character or monster must choose its action before rolling. Apply the Speed Factor Initiative Modifiers (each modifier only once per turn; for spellcasting use only the highest-level spell; bonus-action modifiers also apply, e.g. a paladin casting a 2nd-level spell as a bonus action (-2) then attacking with a shortsword (+2) totals +0). As a rule of thumb, give a bonus or penalty of 2 or 5 for quick or slow actions (turning a winch to raise a portcullis might be -5). Results stay secret; the DM counts down from 30 (ties go to the higher Dexterity, otherwise roll). On its turn a creature moves normally but must take the action it chose or no action at all; then everyone chooses and rolls again.",
+  "tables": [
+   {
+    "name": "Speed Factor Initiative Modifiers",
+    "columns": [
+     "Factor",
+     "Initiative Modifier"
+    ],
+    "rows": [
+     [
+      "Spellcasting",
+      "Subtract the spell's level"
+     ],
+     [
+      "Melee, heavy weapon",
+      "-2"
+     ],
+     [
+      "Melee, light or finesse weapon",
+      "+2"
+     ],
+     [
+      "Melee, two-handed weapon",
+      "-2"
+     ],
+     [
+      "Ranged, loading weapon",
+      "-5"
+     ]
+    ]
+   },
+   {
+    "name": "Speed Factor Initiative Modifiers by Creature Size",
+    "columns": [
+     "Creature Size",
+     "Initiative Modifier"
+    ],
+    "rows": [
+     [
+      "Tiny",
+      "+5"
+     ],
+     [
+      "Small",
+      "+2"
+     ],
+     [
+      "Medium",
+      "+0"
+     ],
+     [
+      "Large",
+      "-2"
+     ],
+     [
+      "Huge",
+      "-5"
+     ],
+     [
+      "Gargantuan",
+      "-8"
      ]
     ]
    }
   ]
  },
- "starting-area": {
-  "page": 290,
-  "text": "The Starting Area table produces a chamber or set of corridors at the dungeon's entrance. Pick one door or passage into the starting area as the dungeon's entrance, then roll for each other exit. Passages extend 10 feet past the starting area before the Passage table applies.",
+ "action-options": {
+  "page": 271,
+  "title": "Action Options",
+  "tags": [
+   "combat",
+   "optional-rule"
+  ],
+  "text": "Climb onto a Bigger Creature: a creature can grapple to jump on another (Small or Medium creatures rarely succeed against Huge or Gargantuan ones without magic), or treat a suitably large opponent as terrain: after any checks to get into position, it uses its action for a Strength (Athletics) or Dexterity (Acrobatics) check contested by the target's Dexterity (Acrobatics); on a win it moves into the target's space and clings on, moving with it, treating its space as difficult terrain, and having advantage on attack rolls against it. Whether the larger creature can attack it depends on where it clings (DM's call). The larger creature can use its action to dislodge it (knock off, scrape against a wall, grab and throw) with a Strength (Athletics) check contested by the clinger's Strength (Athletics) or Dexterity (Acrobatics), clinger's choice. Disarm: a weapon attack roll contested by the target's Strength (Athletics) or Dexterity (Acrobatics); on a win the target drops the item, with no damage. The attacker has disadvantage if the item is held with two or more hands; the target has advantage if larger than the attacker, disadvantage if smaller. Mark: a creature that makes a melee attack marks the target until the end of the attacker's next turn; its opportunity attacks against the marked target have advantage and don't use its reaction, but it can't make them if anything prevents reactions, and it is limited to one opportunity attack per turn. Overrun: as an action or bonus action, a Strength (Athletics) check contested by the hostile creature's Strength (Athletics), with advantage if the mover is larger and disadvantage if smaller; on a win it can move through that creature's space once this turn. Shove Aside: using the Player's Handbook shove attack, the attacker pushes the target 5 feet sideways to a different space within its reach instead of away, with disadvantage on its Strength (Athletics) check. Tumble: as an action or bonus action, a Dexterity (Acrobatics) check contested by the hostile creature's Dexterity (Acrobatics); on a win the tumbler can move through its space once this turn.",
+  "tables": []
+ },
+ "hitting-cover": {
+  "page": 272,
+  "title": "Hitting Cover",
+  "tags": [
+   "combat",
+   "optional-rule"
+  ],
+  "text": "When a ranged attack misses a target that has cover, check whether the roll would have hit without the cover. If the roll falls in the band that misses only because of the cover, the object providing the cover is struck instead. If the cover is another creature and the attack roll exceeds that creature's AC, the covering creature is hit.",
+  "tables": []
+ },
+ "cleaving-through-creatures": {
+  "page": 272,
+  "title": "Cleaving through Creatures",
+  "tags": [
+   "combat",
+   "optional-rule"
+  ],
+  "text": "Speeds up fights against hordes. When a melee attack reduces an undamaged creature to 0 hit points, excess damage can carry over to another creature within reach: if the original attack roll would hit it, it takes the remaining damage. If that creature was also undamaged and drops to 0, repeat, until there are no valid targets or the carried damage fails to drop an undamaged creature to 0 hit points.",
+  "tables": []
+ },
+ "injuries": {
+  "page": 272,
+  "title": "Injuries",
+  "tags": [
+   "combat",
+   "optional-rule",
+   "injury"
+  ],
+  "text": "Optional lingering injuries. The DM decides when to check; typical triggers are taking a critical hit, dropping to 0 hit points without dying outright, or failing a death saving throw by 5 or more. Roll on the Lingering Injuries table (it assumes a humanoid body; adapt for other shapes). Variant: instead of the listed effect, the character gains a flaw of the same name, which the player roleplays and which can earn inspiration when it matters.",
   "tables": [
    {
-    "name": "Starting Area",
+    "name": "Lingering Injuries",
     "columns": [
-     "d10",
-     "Configuration"
+     "d20",
+     "Injury"
     ],
     "rows": [
      [
       "1",
-      "Square, 20 x 20 ft.; passage on each wall"
+      "Lose an Eye. Disadvantage on Wisdom (Perception) checks that rely on sight and on ranged attack rolls. Magic such as the regenerate spell restores the eye. With no eyes left after this injury, you're blinded."
      ],
      [
       "2",
-      "Square, 20 x 20 ft.; door on two walls, passage in third wall"
+      "Lose an Arm or a Hand. You can no longer hold anything with two hands and can hold only one object at a time. Magic such as regenerate restores the lost appendage."
      ],
      [
       "3",
-      "Square, 40 x 40 ft.; doors on three walls"
+      "Lose a Foot or Leg. Your speed on foot is halved, and you need a cane or crutch to move unless you have a peg leg or other prosthesis. You fall prone after using the Dash action. You have disadvantage on Dexterity checks made to balance. Magic such as regenerate restores the lost appendage."
      ],
      [
       "4",
-      "Rectangle, 80 x 20 ft., with row of pillars down the middle; two passages leading from each long wall, doors on each short wall"
+      "Limp. Your speed on foot is reduced by 5 feet. After using the Dash action you must succeed on a DC 10 Dexterity saving throw or fall prone. Magical healing removes the limp."
+     ],
+     [
+      "5-7",
+      "Internal Injury. Whenever you try to take an action in combat, make a DC 15 Constitution saving throw; on a failure you lose your action and can't use reactions until the start of your next turn. Heals if you receive magical healing or spend ten days doing nothing but resting."
+     ],
+     [
+      "8-10",
+      "Broken Ribs. As Internal Injury, except the save DC is 10."
+     ],
+     [
+      "11-13",
+      "Horrible Scar. The disfigurement can't easily be hidden. Disadvantage on Charisma (Persuasion) checks and advantage on Charisma (Intimidation) checks. Magical healing of 6th level or higher, such as heal and regenerate, removes the scar."
+     ],
+     [
+      "14-16",
+      "Festering Wound. Your hit point maximum is reduced by 1 every 24 hours the wound persists; if it drops to 0, you die. Heals if you receive magical healing, or after ten successes on DC 15 Wisdom (Medicine) checks made once every 24 hours by someone tending it."
+     ],
+     [
+      "17-20",
+      "Minor Scar. No adverse effect. Magical healing of 6th level or higher, such as heal and regenerate, removes the scar."
+     ]
+    ]
+   }
+  ]
+ },
+ "massive-damage": {
+  "page": 273,
+  "title": "Massive Damage",
+  "tags": [
+   "combat",
+   "optional-rule"
+  ],
+  "text": "When a creature takes damage from a single source equal to or greater than half its hit point maximum, it must succeed on a DC 15 Constitution saving throw or roll on the System Shock table. Example: a creature with a hit point maximum of 30 makes the save if it takes 15 or more damage from one source.",
+  "tables": [
+   {
+    "name": "System Shock",
+    "columns": [
+     "d10",
+     "Effect"
+    ],
+    "rows": [
+     [
+      "1",
+      "The creature drops to 0 hit points."
+     ],
+     [
+      "2-3",
+      "The creature drops to 0 hit points but is stable."
+     ],
+     [
+      "4-5",
+      "The creature is stunned until the end of its next turn."
+     ],
+     [
+      "6-7",
+      "The creature can't take reactions and has disadvantage on attack rolls and ability checks until the end of its next turn."
+     ],
+     [
+      "8-10",
+      "The creature can't take reactions until the end of its next turn."
+     ]
+    ]
+   }
+  ]
+ },
+ "morale": {
+  "page": 273,
+  "title": "Morale",
+  "tags": [
+   "combat",
+   "optional-rule"
+  ],
+  "text": "Optional rule for when monsters and NPCs flee. A creature might flee if it is surprised, when it is reduced to half its hit points or fewer for the first time in the battle, or when it has no way to harm the opposing side on its turn. A group might flee if all its members are surprised, its leader is reduced to 0 hit points, incapacitated, taken prisoner, or removed from battle, or it is reduced to half its original size with no losses on the opposing side. Resolve with a DC 10 Wisdom saving throw by the creature or the group's leader, made with disadvantage if the opposition is overwhelming (or the DM can rule it fails automatically). If the leader can't save, the group member with the next highest Charisma makes it. On a failure the creature or group flees by the most expeditious route, or surrenders if escape is impossible. A surrendering group attacked by its conquerors might fight on, and further flee or surrender attempts are unlikely. A failed save can still hurt the adventurers, e.g. a fleeing ogre alerting the dungeon or running off with treasure.",
+  "tables": []
+ },
+ "creating-quick-monster-stats": {
+  "page": 274,
+  "title": "Creating Quick Monster Stats",
+  "tags": [
+   "monster-creation"
+  ],
+  "text": "Step 1, Expected CR: pick a challenge rating; one monster with CR equal to the party level is a fair fight for four characters, and monsters meant for pairs or groups should have a lower CR. Step 2, Basic Statistics: read AC, hit points, attack bonus, damage per round and save DC for that CR from the Monster Statistics by Challenge Rating table. Step 3, Adjust: raise or lower any of these to fit the concept. Step 4, Final CR. Defensive CR: find the CR whose Hit Points band contains the monster's hit points; if its AC is at least two points above or below that CR's Armor Class, move the defensive CR up or down by 1 for every 2 points of difference. Offensive CR: find the CR whose Damage/Round band contains its damage output; if its attack bonus (or save DC, for monsters that rely on saving-throw effects) is at least two points above or below that CR's value, adjust by 1 for every 2 points of difference; use the bonus or DC that comes up most often. The final CR is the average of the defensive and offensive CRs, rounded up or down to the nearest CR (e.g. defensive 2 and offensive 3 gives 3). Proficiency bonus follows the final CR; XP comes from the Experience Points by Challenge Rating table (a CR 0 monster is worth 0 XP if it poses no threat, otherwise 10). Playtest and adjust.",
+  "tables": [
+   {
+    "name": "Monster Statistics by Challenge Rating",
+    "columns": [
+     "CR",
+     "Prof. Bonus",
+     "Armor Class",
+     "Hit Points",
+     "Attack Bonus",
+     "Damage/Round",
+     "Save DC"
+    ],
+    "rows": [
+     [
+      "0",
+      "+2",
+      "<= 13",
+      "1-6",
+      "<= +3",
+      "0-1",
+      "<= 13"
+     ],
+     [
+      "1/8",
+      "+2",
+      "13",
+      "7-35",
+      "+3",
+      "2-3",
+      "13"
+     ],
+     [
+      "1/4",
+      "+2",
+      "13",
+      "36-49",
+      "+3",
+      "4-5",
+      "13"
+     ],
+     [
+      "1/2",
+      "+2",
+      "13",
+      "50-70",
+      "+3",
+      "6-8",
+      "13"
+     ],
+     [
+      "1",
+      "+2",
+      "13",
+      "71-85",
+      "+3",
+      "9-14",
+      "13"
+     ],
+     [
+      "2",
+      "+2",
+      "13",
+      "86-100",
+      "+3",
+      "15-20",
+      "13"
+     ],
+     [
+      "3",
+      "+2",
+      "13",
+      "101-115",
+      "+4",
+      "21-26",
+      "13"
+     ],
+     [
+      "4",
+      "+2",
+      "14",
+      "116-130",
+      "+5",
+      "27-32",
+      "14"
      ],
      [
       "5",
-      "Rectangle, 20 x 40 ft.; passage on each wall"
+      "+3",
+      "15",
+      "131-145",
+      "+6",
+      "33-38",
+      "15"
      ],
      [
       "6",
-      "Circle, 40 ft. diameter; one passage at each cardinal direction"
+      "+3",
+      "15",
+      "146-160",
+      "+6",
+      "39-44",
+      "15"
      ],
      [
       "7",
-      "Circle, 40 ft. diameter; one passage in each cardinal direction; well in middle of room (might lead down to lower level)"
+      "+3",
+      "15",
+      "161-175",
+      "+6",
+      "45-50",
+      "15"
      ],
      [
       "8",
-      "Square, 20 x 20 ft.; door on two walls, passage on third wall, secret door on fourth wall"
+      "+3",
+      "16",
+      "176-190",
+      "+7",
+      "51-56",
+      "16"
      ],
      [
       "9",
-      "Passage, 10 ft. wide; T intersection"
+      "+4",
+      "16",
+      "191-205",
+      "+7",
+      "57-62",
+      "16"
      ],
      [
       "10",
-      "Passage, 10 ft. wide; four-way intersection"
-     ]
-    ]
-   }
-  ]
- },
- "doors": {
-  "page": 291,
-  "text": "Whenever a roll indicates a door, roll on the Door Type table for its nature, then the Beyond a Door table for what lies on the far side. Roll the Exit Location table for where the door sits. Doors may be stuck at the GM's discretion.",
-  "tables": [
-   {
-    "name": "Door Type",
-    "columns": [
-     "d20",
-     "Door Type"
-    ],
-    "rows": [
-     [
-      "1-10",
-      "Wooden"
+      "+4",
+      "17",
+      "206-220",
+      "+7",
+      "63-68",
+      "16"
      ],
      [
-      "11-12",
-      "Wooden, barred or locked"
+      "11",
+      "+4",
+      "17",
+      "221-235",
+      "+8",
+      "69-74",
+      "17"
+     ],
+     [
+      "12",
+      "+4",
+      "17",
+      "236-250",
+      "+8",
+      "75-80",
+      "17"
      ],
      [
       "13",
-      "Stone"
+      "+5",
+      "18",
+      "251-265",
+      "+8",
+      "81-86",
+      "18"
      ],
      [
       "14",
-      "Stone, barred or locked"
+      "+5",
+      "18",
+      "266-280",
+      "+8",
+      "87-92",
+      "18"
      ],
      [
       "15",
-      "Iron"
+      "+5",
+      "18",
+      "281-295",
+      "+8",
+      "93-98",
+      "18"
      ],
      [
       "16",
-      "Iron, barred or locked"
+      "+5",
+      "18",
+      "296-310",
+      "+9",
+      "99-104",
+      "18"
      ],
      [
       "17",
-      "Portcullis"
+      "+6",
+      "19",
+      "311-325",
+      "+10",
+      "105-110",
+      "19"
      ],
      [
       "18",
-      "Portcullis, locked in place"
+      "+6",
+      "19",
+      "326-340",
+      "+10",
+      "111-116",
+      "19"
      ],
      [
       "19",
-      "Secret door"
+      "+6",
+      "19",
+      "341-355",
+      "+10",
+      "117-122",
+      "19"
      ],
      [
       "20",
-      "Secret door, barred or locked"
+      "+6",
+      "19",
+      "356-400",
+      "+10",
+      "123-140",
+      "19"
+     ],
+     [
+      "21",
+      "+7",
+      "19",
+      "401-445",
+      "+11",
+      "141-158",
+      "20"
+     ],
+     [
+      "22",
+      "+7",
+      "19",
+      "446-490",
+      "+11",
+      "159-176",
+      "20"
+     ],
+     [
+      "23",
+      "+7",
+      "19",
+      "491-535",
+      "+11",
+      "177-194",
+      "20"
+     ],
+     [
+      "24",
+      "+7",
+      "19",
+      "536-580",
+      "+12",
+      "195-212",
+      "21"
+     ],
+     [
+      "25",
+      "+8",
+      "19",
+      "581-625",
+      "+12",
+      "213-230",
+      "21"
+     ],
+     [
+      "26",
+      "+8",
+      "19",
+      "626-670",
+      "+12",
+      "231-248",
+      "21"
+     ],
+     [
+      "27",
+      "+8",
+      "19",
+      "671-715",
+      "+13",
+      "249-266",
+      "22"
+     ],
+     [
+      "28",
+      "+8",
+      "19",
+      "716-760",
+      "+13",
+      "267-284",
+      "22"
+     ],
+     [
+      "29",
+      "+9",
+      "19",
+      "761-805",
+      "+13",
+      "285-302",
+      "22"
+     ],
+     [
+      "30",
+      "+9",
+      "19",
+      "806-850",
+      "+14",
+      "303-320",
+      "23"
      ]
     ]
    },
    {
-    "name": "Exit Location",
+    "name": "Experience Points by Challenge Rating",
     "columns": [
-     "d20",
-     "Location"
+     "CR",
+     "XP"
     ],
     "rows": [
      [
-      "1-7",
-      "Wall opposite entrance"
+      "0",
+      "0 or 10"
      ],
      [
-      "8-12",
-      "Wall left of entrance"
+      "1/8",
+      "25"
      ],
      [
-      "13-17",
-      "Wall right of entrance"
+      "1/4",
+      "50"
      ],
      [
-      "18-20",
-      "Same wall as entrance"
-     ]
-    ]
-   },
-   {
-    "name": "Beyond a Door",
-    "columns": [
-     "d20",
-     "Feature"
-    ],
-    "rows": [
-     [
-      "1-10",
-      "Door (roll on the Door Type table)"
+      "1/2",
+      "100"
      ],
      [
-      "11-20",
-      "Corridor, 10 ft. long"
+      "1",
+      "200"
+     ],
+     [
+      "2",
+      "450"
+     ],
+     [
+      "3",
+      "700"
+     ],
+     [
+      "4",
+      "1,100"
+     ],
+     [
+      "5",
+      "1,800"
+     ],
+     [
+      "6",
+      "2,300"
+     ],
+     [
+      "7",
+      "2,900"
+     ],
+     [
+      "8",
+      "3,900"
+     ],
+     [
+      "9",
+      "5,000"
+     ],
+     [
+      "10",
+      "5,900"
+     ],
+     [
+      "11",
+      "7,200"
+     ],
+     [
+      "12",
+      "8,400"
+     ],
+     [
+      "13",
+      "10,000"
+     ],
+     [
+      "14",
+      "11,500"
+     ],
+     [
+      "15",
+      "13,000"
+     ],
+     [
+      "16",
+      "15,000"
+     ],
+     [
+      "17",
+      "18,000"
+     ],
+     [
+      "18",
+      "20,000"
+     ],
+     [
+      "19",
+      "22,000"
+     ],
+     [
+      "20",
+      "25,000"
+     ],
+     [
+      "21",
+      "33,000"
+     ],
+     [
+      "22",
+      "41,000"
+     ],
+     [
+      "23",
+      "50,000"
+     ],
+     [
+      "24",
+      "62,000"
+     ],
+     [
+      "25",
+      "75,000"
+     ],
+     [
+      "26",
+      "90,000"
+     ],
+     [
+      "27",
+      "105,000"
+     ],
+     [
+      "28",
+      "120,000"
+     ],
+     [
+      "29",
+      "135,000"
+     ],
+     [
+      "30",
+      "155,000"
      ]
     ]
    }
   ]
  },
- "chambers": {
-  "page": 291,
-  "text": "Use the Chamber table for a room's dimensions, then the Chamber Exits table for the number of exits (Normal or Large column). For each exit, roll Exit Location and Exit Type. Use the Stocking a Dungeon tables for contents.",
+ "creating-a-monster-stat-block": {
+  "page": 275,
+  "title": "Creating a Monster Stat Block",
+  "tags": [
+   "monster-creation"
+  ],
+  "text": "Full method in 20 steps (use Monster Manual examples when unsure). 1 Name. 2 Size (Tiny to Gargantuan; sets the hit die and space). 3 Type. 4 Alignment (unaligned if it has no concept of morals). 5 Ability scores (1 to 30; modifiers as for characters). 6 Expected CR (gives proficiency bonus). 7 Armor Class: take the table value for the expected CR, or derive it from armor worn (plus shield), or natural armor = 10 + Dex modifier + natural bonus (thick hide usually +1 to +3; a gorgon has +9). 8 Hit points: use the table, or assign Hit Dice of the size's die plus Con modifier per die (Medium, 5 Hit Dice, Con 13 = 5d8 + 5, average 27). 9 Vulnerabilities, resistances, immunities: when gauging CR, multiply hit points by the Effective Hit Points table factor (a CR 6 monster with 150 hp resistant to nonmagical bludgeoning, piercing and slashing counts as 225); vulnerability to several common types (especially bludgeoning, piercing, slashing) halves effective hit points. 10 Attack bonus: table value, or proficiency bonus + Str (melee) or Dex (ranged) modifier. 11 Damage: table range, or weapon dice (Large doubles the weapon dice, Huge triples, Gargantuan quadruples; a creature has disadvantage with a weapon sized for a larger attacker and can't use one two or more sizes larger). Damage output is the sum of its best round of attacks; if it varies, average the first three rounds (a young white dragon: (90 + 37 + 37) / 3 = 54). Count auras, reactions, legendary and lair actions. 12 Save DCs: table value, or 8 + proficiency bonus + relevant ability modifier. 13 Special traits, actions, reactions: use the Monster Features table to adjust effective AC, hit points, attack bonus or damage. 14 Speed (immobile = 0 ft.); a monster that can fly and deal damage at range with expected CR 10 or lower gets +2 effective AC. 15 Saving throw bonuses (proficiency bonus + modifier); three or four of them add 2 to effective AC, five or more add 4. 16 Final CR (as in step 4 of quick stats). 17 Skills (proficiency bonus, doubled for heightened mastery; no CR effect). 18 Condition immunities (no CR effect). 19 Senses; passive Perception = 10 + Wis modifier, or 10 + Perception bonus if proficient. 20 Languages and telepathy (no CR effect). Attack riders worth adding: extra damage of another type, grapple, knock prone, or a condition on a failed save.",
   "tables": [
    {
-    "name": "Chamber",
+    "name": "Hit Dice by Size",
     "columns": [
-     "d20",
-     "Chamber"
+     "Monster Size",
+     "Hit Die",
+     "Average HP per Die"
     ],
     "rows": [
      [
-      "1-2",
-      "Square, 20 x 20 ft."
+      "Tiny",
+      "d4",
+      "2 1/2"
      ],
      [
-      "3-4",
-      "Square, 30 x 30 ft."
+      "Small",
+      "d6",
+      "3 1/2"
      ],
      [
-      "5-6",
-      "Square, 40 x 40 ft."
+      "Medium",
+      "d8",
+      "4 1/2"
      ],
      [
-      "7-9",
-      "Rectangle, 20 x 30 ft."
+      "Large",
+      "d10",
+      "5 1/2"
      ],
      [
-      "10-12",
-      "Rectangle, 30 x 40 ft."
+      "Huge",
+      "d12",
+      "6 1/2"
      ],
      [
-      "13-14",
-      "Rectangle, 40 x 50 ft. (Large)"
-     ],
-     [
-      "15",
-      "Rectangle, 50 x 80 ft. (Large)"
-     ],
-     [
-      "16",
-      "Circle, 30 ft. diameter"
-     ],
-     [
-      "17",
-      "Circle, 50 ft. diameter"
-     ],
-     [
-      "18",
-      "Octagon, 40 x 40 ft."
-     ],
-     [
-      "19",
-      "Octagon, 60 x 60 ft."
-     ],
-     [
-      "20",
-      "Trapezoid, roughly 40 x 60 ft."
+      "Gargantuan",
+      "d20",
+      "10 1/2"
      ]
     ]
-   }
-  ]
- },
- "stairs": {
-  "page": 291,
-  "text": "Stairs can be ramps, chimneys, open shafts, elevators, or ladders. About 30 feet separates levels in most dungeons. Use the Stairs table to determine what they lead to.",
-  "tables": [
+   },
    {
-    "name": "Stairs",
+    "name": "Effective Hit Points Based on Resistances and Immunities",
     "columns": [
-     "d20",
-     "Stairs"
+     "Expected Challenge Rating",
+     "HP Multiplier for Resistances",
+     "HP Multiplier for Immunities"
     ],
     "rows": [
      [
       "1-4",
-      "Down one level to a chamber"
+      "x 2",
+      "x 2"
      ],
      [
-      "5-8",
-      "Down one level to a passage 20 ft. long"
+      "5-10",
+      "x 1.5",
+      "x 2"
      ],
      [
-      "9",
-      "Down two levels to a chamber"
+      "11-16",
+      "x 1.25",
+      "x 1.5"
      ],
      [
-      "10",
-      "Down two levels to a passage 20 ft. long"
-     ],
-     [
-      "11",
-      "Down three levels to a chamber"
-     ],
-     [
-      "12",
-      "Down three levels to a passage 20 ft. long"
-     ],
-     [
-      "13",
-      "Up one level to a chamber"
-     ],
-     [
-      "14",
-      "Up one level to a passage 20 ft. long"
-     ],
-     [
-      "15",
-      "Up to a dead end"
-     ],
-     [
-      "16",
-      "Down to a dead end"
-     ],
-     [
-      "17",
-      "Chimney up one level to a passage 20 ft. long"
-     ],
-     [
-      "18",
-      "Chimney up two levels to a passage 20 ft. long"
-     ],
-     [
-      "19",
-      "Shaft (with or without elevator) down one level to a chamber"
-     ],
-     [
-      "20",
-      "Shaft (with or without elevator) up one level to a chamber and down one level to a chamber"
+      "17 or more",
+      "x 1",
+      "x 1.25"
      ]
     ]
    }
   ]
  },
- "connecting-areas": {
-  "page": 292,
-  "text": "After the map is drawn, add doors between adjacent chambers and passages that are not otherwise connected. In a multi-level dungeon, stairs, pits, and vertical passages must line up between levels. Random rolls can yield incongruous results; adjust them as you see fit.",
-  "tables": []
- },
- "stocking-a-dungeon": {
-  "page": 292,
-  "text": "Stock every reasonably large space with sights, sounds, objects, and creatures. You don't need every detail plotted: a list of monsters, treasures, and one or two key elements per area is enough. Each chamber's purpose guides its furnishings. Tables give purposes for each dungeon type; a Death Trap dungeon, for example, places a guardroom, a vault (75 percent chance trapped), and a trap designed to kill or capture on d20 rolls.",
+ "monster-features": {
+  "page": 280,
+  "title": "Monster Features",
+  "tags": [
+   "monster-creation"
+  ],
+  "text": "Monster Manual features and how each changes a monster's effective statistics when calculating its challenge rating (the monster's real statistics don't change). A dash means no effect on CR. Not every monster needs special traits; more of them make it harder to run. Innate Spellcasting and Spellcasting: account for spells that out-damage its normal attacks or raise its AC or hit points.",
   "tables": [
    {
-    "name": "Dungeon: Death Trap (Purpose)",
+    "name": "Monster Features",
     "columns": [
-     "d20",
-     "Purpose"
+     "Name",
+     "Example Monster",
+     "Effect on Challenge Rating"
     ],
     "rows": [
      [
-      "1",
-      "Antechamber or waiting room for spectators"
+      "Aggressive",
+      "Orc",
+      "Increase the monster's effective per-round damage output by 2."
      ],
      [
-      "2-8",
-      "Guardroom fortified against intruders"
+      "Ambusher",
+      "Doppelganger",
+      "Increase the monster's effective attack bonus by 1."
      ],
      [
-      "9-11",
-      "Vault for holding important treasures, accessible only by locked or secret door (75 percent chance of being trapped)"
+      "Amorphous",
+      "Black pudding",
+      "-"
      ],
      [
-      "12-14",
-      "Room containing a puzzle that must be solved to bypass a trap or monster"
+      "Amphibious",
+      "Kuo-toa",
+      "-"
      ],
      [
-      "15-19",
-      "Trap designed to kill or capture creatures"
+      "Angelic Weapons",
+      "Deva",
+      "Increase the monster's effective per-round damage by the amount noted in the trait."
      ],
      [
-      "20",
-      "Observation room, allowing guards or spectators to observe creatures moving through the dungeon"
+      "Antimagic Susceptibility",
+      "Flying sword",
+      "-"
+     ],
+     [
+      "Avoidance",
+      "Demilich",
+      "Increase the monster's effective AC by 1."
+     ],
+     [
+      "Blind Senses",
+      "Grimlock",
+      "-"
+     ],
+     [
+      "Blood Frenzy",
+      "Sahuagin",
+      "Increase the monster's effective attack bonus by 4."
+     ],
+     [
+      "Breath Weapon",
+      "Ancient black dragon",
+      "For effective damage output, assume the breath weapon hits two targets and each fails its saving throw."
+     ],
+     [
+      "Brute",
+      "Bugbear",
+      "Increase the monster's effective per-round damage by the amount noted in the trait."
+     ],
+     [
+      "Chameleon Skin",
+      "Troglodyte",
+      "-"
+     ],
+     [
+      "Change Shape",
+      "Ancient brass dragon",
+      "-"
+     ],
+     [
+      "Charge",
+      "Centaur",
+      "Increase the monster's damage on one attack by the amount noted in the trait."
+     ],
+     [
+      "Charm",
+      "Vampire",
+      "-"
+     ],
+     [
+      "Constrict",
+      "Constrictor snake",
+      "Increase the monster's effective AC by 1."
+     ],
+     [
+      "Damage Absorption",
+      "Flesh golem",
+      "-"
+     ],
+     [
+      "Damage Transfer",
+      "Darkmantle",
+      "Double the monster's effective hit points. Add one-third of the monster's hit points to its per-round damage."
+     ],
+     [
+      "Death Burst",
+      "Magmin",
+      "Increase the monster's effective damage output for 1 round by the amount noted in the trait, and assume it affects two creatures."
+     ],
+     [
+      "Devil Sight",
+      "Barbed devil",
+      "-"
+     ],
+     [
+      "Dive",
+      "Aarakocra",
+      "Increase the monster's effective damage on one attack by the amount noted in the trait."
+     ],
+     [
+      "Echolocation",
+      "Hook horror",
+      "-"
+     ],
+     [
+      "Elemental Body",
+      "Azer",
+      "Increase the monster's effective per-round damage by the amount noted in the trait."
+     ],
+     [
+      "Enlarge",
+      "Duergar",
+      "Increase the monster's effective per-round damage by the amount noted in the trait."
+     ],
+     [
+      "Etherealness",
+      "Night hag",
+      "-"
+     ],
+     [
+      "False Appearance",
+      "Gargoyle",
+      "-"
+     ],
+     [
+      "Fey Ancestry",
+      "Drow",
+      "-"
+     ],
+     [
+      "Fiendish Blessing",
+      "Cambion",
+      "Apply the monster's Charisma modifier to its actual AC."
+     ],
+     [
+      "Flyby",
+      "Peryton",
+      "-"
+     ],
+     [
+      "Frightful Presence",
+      "Ancient black dragon",
+      "Increase the monster's effective hit points by 25% if the monster is meant to face characters of 10th level or lower."
+     ],
+     [
+      "Grappler",
+      "Mimic",
+      "-"
+     ],
+     [
+      "Hold Breath",
+      "Lizardfolk",
+      "-"
+     ],
+     [
+      "Horrifying Visage",
+      "Banshee",
+      "See Frightful Presence."
+     ],
+     [
+      "Illumination",
+      "Flameskull",
+      "-"
+     ],
+     [
+      "Illusory Appearance",
+      "Green hag",
+      "-"
+     ],
+     [
+      "Immutable Form",
+      "Iron golem",
+      "-"
+     ],
+     [
+      "Incorporeal Movement",
+      "Ghost",
+      "-"
+     ],
+     [
+      "Innate Spellcasting",
+      "Djinni",
+      "See step 13 under \"Creating a Monster Stat Block.\""
+     ],
+     [
+      "Inscrutable",
+      "Androsphinx",
+      "-"
+     ],
+     [
+      "Invisibility",
+      "Imp",
+      "-"
+     ],
+     [
+      "Keen Senses",
+      "Hell hound",
+      "-"
+     ],
+     [
+      "Labyrinthine Recall",
+      "Minotaur",
+      "-"
+     ],
+     [
+      "Leadership",
+      "Hobgoblin captain",
+      "-"
+     ],
+     [
+      "Legendary Resistance",
+      "Ancient black dragon",
+      "Each per-day use increases the monster's effective hit points based on the expected challenge rating: 1-4, 10 hp; 5-10, 20 hp; 11 or higher, 30 hp."
+     ],
+     [
+      "Life Drain",
+      "Wight",
+      "-"
+     ],
+     [
+      "Light Sensitivity",
+      "Shadow demon",
+      "-"
+     ],
+     [
+      "Magic Resistance",
+      "Balor",
+      "Increase the monster's effective AC by 2."
+     ],
+     [
+      "Magic Weapons",
+      "Balor",
+      "-"
+     ],
+     [
+      "Martial Advantage",
+      "Hobgoblin",
+      "Increase the effective damage of one attack per round by the amount gained from this trait."
+     ],
+     [
+      "Mimicry",
+      "Kenku",
+      "-"
+     ],
+     [
+      "Nimble Escape",
+      "Goblin",
+      "Increase the monster's effective AC and effective attack bonus by 4 (assuming the monster hides every round)."
+     ],
+     [
+      "Otherworldly Perception",
+      "Kuo-toa",
+      "-"
+     ],
+     [
+      "Pack Tactics",
+      "Kobold",
+      "Increase the monster's effective attack bonus by 1."
+     ],
+     [
+      "Parry",
+      "Hobgoblin warlord",
+      "Increase the monster's effective AC by 1."
+     ],
+     [
+      "Possession",
+      "Ghost",
+      "Double the monster's effective hit points."
+     ],
+     [
+      "Pounce",
+      "Tiger",
+      "Increase the monster's effective damage for 1 round by the amount it deals with the bonus action gained from this trait."
+     ],
+     [
+      "Psychic Defense",
+      "Githzerai monk",
+      "Apply the monster's Wisdom modifier to its actual AC if the monster isn't wearing armor or wielding a shield."
+     ],
+     [
+      "Rampage",
+      "Gnoll",
+      "Increase the monster's effective per-round damage by 2."
+     ],
+     [
+      "Reactive",
+      "Marilith",
+      "-"
+     ],
+     [
+      "Read Thoughts",
+      "Doppelganger",
+      "-"
+     ],
+     [
+      "Reckless",
+      "Minotaur",
+      "-"
+     ],
+     [
+      "Redirect Attack",
+      "Goblin boss",
+      "-"
+     ],
+     [
+      "Reel",
+      "Roper",
+      "-"
+     ],
+     [
+      "Regeneration",
+      "Troll",
+      "Increase the monster's effective hit points by 3 x the number of hit points the monster regenerates each round."
+     ],
+     [
+      "Rejuvenation",
+      "Lich",
+      "-"
+     ],
+     [
+      "Relentless",
+      "Wereboar",
+      "Increase the monster's effective hit points based on the expected challenge rating: 1-4, 7 hp; 5-10, 14 hp; 11-16, 21 hp; 17 or higher, 28 hp."
+     ],
+     [
+      "Shadow Stealth",
+      "Shadow demon",
+      "Increase the monster's effective AC by 4."
+     ],
+     [
+      "Shapechanger",
+      "Wererat",
+      "-"
+     ],
+     [
+      "Siege Monster",
+      "Earth elemental",
+      "-"
+     ],
+     [
+      "Slippery",
+      "Kuo-toa",
+      "-"
+     ],
+     [
+      "Spellcasting",
+      "Lich",
+      "See step 13 under \"Creating a Monster Stat Block.\""
+     ],
+     [
+      "Spider Climb",
+      "Ettercap",
+      "-"
+     ],
+     [
+      "Standing Leap",
+      "Bullywug",
+      "-"
+     ],
+     [
+      "Steadfast",
+      "Bearded devil",
+      "-"
+     ],
+     [
+      "Stench",
+      "Troglodyte",
+      "Increase the monster's effective AC by 1."
+     ],
+     [
+      "Sunlight Sensitivity",
+      "Kobold",
+      "-"
+     ],
+     [
+      "Superior Invisibility",
+      "Faerie dragon",
+      "Increase the monster's effective AC by 2."
+     ],
+     [
+      "Sure-Footed",
+      "Dao",
+      "-"
+     ],
+     [
+      "Surprise Attack",
+      "Bugbear",
+      "Increase the monster's effective damage for 1 round by the amount noted in the trait."
+     ],
+     [
+      "Swallow",
+      "Behir",
+      "Assume the monster swallows one creature and deals 2 rounds of acid damage to it."
+     ],
+     [
+      "Teleport",
+      "Balor",
+      "-"
+     ],
+     [
+      "Terrain Camouflage",
+      "Bullywug",
+      "-"
+     ],
+     [
+      "Tunneler",
+      "Umber hulk",
+      "-"
+     ],
+     [
+      "Turn Immunity",
+      "Revenant",
+      "-"
+     ],
+     [
+      "Turn Resistance",
+      "Lich",
+      "-"
+     ],
+     [
+      "Two Heads",
+      "Ettin",
+      "-"
+     ],
+     [
+      "Undead Fortitude",
+      "Zombie",
+      "Increase the monster's effective hit points based on the expected challenge rating: 1-4, 7 hp; 5-10, 14 hp; 11-16, 21 hp; 17 or higher, 28 hp."
+     ],
+     [
+      "Web",
+      "Giant spider",
+      "Increase the monster's effective AC by 1."
+     ],
+     [
+      "Web Sense",
+      "Giant spider",
+      "-"
+     ],
+     [
+      "Web Walker",
+      "Giant spider",
+      "-"
+     ],
+     [
+      "Wounded Fury",
+      "Quaggoth",
+      "Increase the monster's damage for 1 round by the amount noted in the trait."
      ]
     ]
    }
   ]
- },
- "appendix-b-monster-lists": {
-  "page": 302,
-  "text": "Appendix B lists monsters by environment, with challenge ratings and XP values for quick encounter building. Heading-level entry only; the table bodies are not yet transcribed (see notes).",
-  "tables": []
- },
- "appendix-c-maps": {
-  "page": 310,
-  "text": "Appendix C provides mapping guidance for dungeons and wildernesses and Wilderness Survival notes. Heading-level entry only; the body text is not yet transcribed (see notes).",
-  "tables": []
- },
- "appendix-d-dungeon-master-inspiration": {
-  "page": 316,
-  "text": "Appendix D gives inspiration for dungeon design, including dungeon-type prompts and other adventure ideas. Heading-level entry only; the body text is not yet transcribed (see notes).",
-  "tables": []
  }
 }

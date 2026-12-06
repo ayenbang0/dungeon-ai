@@ -1,0 +1,146 @@
+# Creature Paintings (tasha-s-cauldron-of-everything pp173-174) tables=[]
+[p173 s6.9] 172
+[p173 s12.9] CREATURE PAINTINGS
+[p173 s9.4] Difficulty: Easy
+[p173 s9.4] This short puzzle works anywhere that makes sense
+[p173 s9.4] for characters to peruse several paintings, such as
+[p173 s9.4] in a museum or manor. These paintings could even
+[p173 s9.4] appear in a sketchbook found in a dusty old drawer.
+[p173 s9.4] This counting puzzle leads to a name of a creature.
+[p173 s9.4] Fit this into your campaign by making the name
+[p173 s9.4] of the creature the first item on a scavenger hunt or
+[p173 s9.4] the first clue in a larger mystery.
+[p173 s8.1] This gallery is decorated with seven framed paintings
+[p173 s8.1] of creatures. A few chairs and benches have been
+[p173 s8.1] placed in front of the art for viewing.
+[p173 s8.1] A plaque mounted on one of the walls bears the
+[p173 s8.1] following dedication: "In order to gain all knowledge,
+[p173 s8.1] one must know where to start. Count on your enemies
+[p173 s8.1] to reveal the source of the secret. This room is dedi
+[p173 s8.1] cated to the defeat of all monsters within."
+[p173 s9.4] Characters should be free to explore the gallery and
+[p173 s9.4] inspect the paintings and dedication to discover the
+[p173 s9.4] parts of the puzzle.
+[p173 s9.8] PUZZLE FEATURES
+[p173 s9.4] There are seven paintings on the walls. The paint
+[p173 s9.4] ings feature a gruesome werewolf under a full
+[p173 s9.4] moon, a trio of gnolls fighting over a spear, a grin
+[p173 s9.4] ning beholder, two trolls sitting under a tree, five
+[p173 s9.4] kobolds around a bonfire, two gelatinous cubes
+[p173 s9.4] patrolling a dungeon corridor, and three dragons
+[p173 s9.4] in flight.
+[p173 s9.8] SOLUTION
+[p173 s9.4] Each painting features a number of creatures of
+[p173 s9.4] a particular kind, as summarized in the Creature
+[p173 s9.4] Paintings table. Counting into each creature's name
+[p173 s9.4] by the number of creatures in the painting reveals a
+[p173 s9.4] letter. When unscrambled, the letters spell out "owl
+[p173 s9.4] bear." Characters are likely to reveal these letters in
+[p173 s9.4] random order. Arranging them in the correct order
+[p173 s9.4] is part of the puzzle.
+[p173 s10.6] CREATU R E PAI NTINGS
+[p173 s10.6] Painting
+[p173 s10.6] Number
+[p173 s10.6] Letter
+[p173 s8.1] G nolls
+[p173 s8.1] 3
+[p173 s8.1] 0
+[p173 s8.1] Werewolf
+[p173 s8.1] w
+[p173 s8.1] Ko bolds
+[p173 s8.1] 5
+[p173 s8.1] L
+[p173 s8.1] Beholder
+[p173 s8.1] B
+[p173 s8.1] Gelatinous Cubes
+[p173 s8.1] 2
+[p173 s8.1] E
+[p173 s8.1] Dragons
+[p173 s8.1] 3
+[p173 s8.1] A
+[p173 s8.1] Trolls
+[p173 s8.1] 2
+[p173 s8.1] R
+[p173 s7.2] CHAPTER 4 I DUNGEON MASTER'S TOOLS
+[p173 s11.2] SIGNIFICANCE OF "0WLBEAR"
+[p173 s11.2] This puzzle's solution, "owlbear," might be the pass
+[p173 s11.2] phrase to bypass a future trap or unlock a magically
+[p173 s11.2] sealed door. It might also be a clue that points to
+[p173 s11.2] a hidden treasure. For example, there might be a
+[p173 s11.2] stuffed owlbear in another room that has treasure
+[p173 s11.2] hidden inside it.
+[p173 s9.8] HINT CHECKS
+[p173 s9.4] Any character has the option of making these ability
+[p173 s9.4] checks to receive a hint:
+[p173 s9.1] Intelligence (Investigation) DC 10. The charac-
+[p173 s9.4] ter deduces that the number of creatures in a
+[p173 s9.4] painting is important and uses that number to
+[p173 s9.4] determine which letter of the creature's name they
+[p173 s9.4] should review.
+[p173 s9.4] Wisdom (Perception) DC 10. When looking at the
+[p173 s9.4] dedication, the words "count on" alert the charac
+[p173 s9.4] ter that they should count the creatures.
+[p173 s9.8] CUSTOMIZING THE PUZZLE
+[p173 s9.4] You can replace the monsters in the artwork with
+[p173 s9.4] distinctive objects, members of obvious professions,
+[p173 s9.4] and anything else that might logically be in a group.
+[p173 s9.4] Then, follow the letter-counting method detailed in
+[p173 s9.4] this puzzle to determine how many subjects should
+[p173 s9.4] feature in each piece of art.
+[p173 s2.8] "'
+[p173 s2.8] <
+[p173 s2.8] R
+[p173 s2.8] 0
+[p173 s2.8] 15
+[p173 s2.8] ::>
+[p173 s2.8] :s
+[p173 s2.8] u
+[p174 s12.9] RECKLESS STEPS
+[p174 s9.4] Difficulty: Easy
+[p174 s9.4] This puzzle features a word search on floor tiles,
+[p174 s9.4] which might present a barrier to exploration in
+[p174 s9.4] myriad scenarios. To cross safely, characters must
+[p174 s9.4] first uncover what words they're searching for and
+[p174 s9.4] then find them in the tiles.
+[p174 s8.1] You ·enter a cobweb-filled room lit by torches on oppo
+[p174 s8.1] site walls. Dust on the floor has collected in grooves
+[p174 s8.1] that cover rows of five-foot-square tiles. On the oppo
+[p174 s8.1] site wall, a solitary arch leads from the room. One wall
+[p174 s8.1] bears the following inscription:
+[p174 s9.4] Eight appear before your eyes,
+[p174 s9.4] And eight remain in schooled disguise.
+[p174 s9.4] Avoid all magic in this room,
+[p174 s9.4] Lest reckless steps ensure your doom.
+[p174 s9.4] The tiles covering the floor of this room each bear a
+[p174 s9.4] single letter written in the Common alphabet, mak
+[p174 s9.4] ing the room a giant word search. Traps beneath
+[p174 s9.4] many of the tiles threaten those who move through
+[p174 s9.4] the room heedless of the hidden words.
+[p174 s9.8] PUZZLE FEATURES
+[p174 s9.4] The floor of this 60-foot-by-70-foot room is made
+[p174 s9.4] of 5-foot-square stone tiles laid out in a grid. Each
+[p174 s9.4] tile has a letter chiseled into it, as shown in puzzle
+[p174 s9.4] handout 1 at the end of this chapter. Place a copy of
+[p174 s9.4] the handout for this puzzle on the table, and allow
+[p174 s9.4] players to use miniatures to show how their charac
+[p174 s9.4] ters navigate the room.
+[p174 s9.4] To safely walk across the room, a character must
+[p174 s9.4] step on the correct tiles. Stepping on an incorrect
+[p174 s9.4] tile sets off a trap.
+[p174 s11.2] TRAPS
+[p174 s11.2] Certain tiles (as indicated in this trap's "Solution"
+[p174 s11.2] section) are trapped. A trapped tile is triggered
+[p174 s11.2] when more than 20 pounds of weight are placed
+[p174 s11.2] on it, activating the pressure plate underneath and
+[p174 s11.2] causing jets of poisonous gas to spout from the
+[p174 s11.2] cracks between the tiles. Any creature above the
+[p174 s11.2] trapped floor tile or one of its adjacent tiles must
+[p174 s11.2] make a DC 15 Constitution saving throw, taking 1 1
+[p174 s11.2] (2d10) poison damage on a failed save, or half as
+[p174 s11.2] much damage on a successful one.
+[p174 s9.4] As an action, a character can disable a trap with
+[p174 s9.4] a successful DC 15 Dexterity check using thieves'
+[p174 s9.4] tools. If a character fails to disable the trap, the tile's
+[p174 s9.4] trap can no longer be disabled.
+[p174 s9.4] Characters can attempt to jump over trapped tiles,
+[p174 s9.4] using the jump rules in the Player's Handbook.

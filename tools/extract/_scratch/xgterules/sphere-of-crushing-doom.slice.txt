@@ -1,0 +1,63 @@
+# Sphere of Crushing Doom slice lines 79-141
+[p120 s9.0] SPHERE OF CRUSHING D OOM
+[p120 s9.0] Complex.trap (level 5-10, deadly threat)
+[p120 s9.7] The court jester devised a deadly trap to foil anyone who
+[p120 s9.7] sought to steal his magic fool's cap. The jester's tomb
+[p120 s9.7] is located at the end of a 10-foot-wide, 150-foot-long
+[p120 s9.7] hallway that descends sharply from north to south. The
+[p120 s9.7] entrance to the tomb is a door on the eastern wall at the
+[p120 s9.7] bottom of the s lope, at the south end of the hall.
+[p120 s9.6] Trigger. This trap activates as soon as the door lead-
+[p120 s9.6] ing to the jester's coffin is opened. A magic portal opens
+[p120 s9.6] at the northern end of the ha! I way and disgorges a n
+[p120 s9.6] enormous steel s phere, which hurtles down the s lope.
+[p120 s9.6] When it reaches the bottom of the slope, a second portal
+[p120 s7.0] CHAPTER 2 J DUNGEON MASTER'S TOOLS
+[p121 s9.6] briefly appears and teleports the sphere back to the top
+[p121 s9.6] of the slope to begin the process again.
+[p121 s9.9] Initiative. The trap acts on initiative count 10 (but see
+[p121 s9.9] the dynamic element below).
+[p121 s10.2] Active Element. AJthough the trap is complex in na-
+[p121 s10.2] ture, it has a single active element. That's all it needs.
+[p121 s10.2] Sphere of Crushing Doom (Initiative 10). The trap's
+[p121 s10.0] active element is a sphere of steel that almost fills
+[p121 s10.0] the 10-foot width of the hallway and rolls to the
+[p121 s10.0] bottom of the slope on its turn. Each creature in
+[p121 s10.0] the sphere's path must ma ke a DC 20 Strength
+[p121 s10.0] saving throw. On a failed save, a creature takes 22
+[p121 s10.0] (4dl0) bludgeoning damage and is knocked prone.
+[p121 s10.0] On a s uccessful save, a creature ta kes half as much
+[p121 s10.0] damage and isn't knocked prone. Objects that block
+[p121 s10.0] the sphere, such as a conjured wall, take maximum
+[p121 s10.0] damage from the impact.
+[p121 s10.1] Dynamic Element. The longer it rolls, the more lethal
+[p121 s10.1] the sphere becomes.
+[p121 s10.3] Speed Kills. After its turn, the sphere gains speed,
+[p121 s9.6] represented by its da mage increasing by 11 (2d10).
+[p121 s9.6] While its damage is 55 (lOdlO) or greater, it acts on
+[p121 s9.6] initiative count 20 and 10.
+[p121 s10.1] Countermeasures. The trap can be neutralized either
+[p121 s10.1] by stopping the sphere or preventing it from teleporting.
+[p121 s10.1] Stop the Sphere. Stopping the sphere is the easiest
+[p121 s9.6] way to disrupt the trap. A wall of force can do so
+[p121 s9.6] easily, as can any object placed in its path that has
+[p121 s9.6] enough hit points to absorb damage from the sphere
+[p121 s9.6] without being destroyed.
+[p121 s9.6] Disrupt the Portals. Either portal can be neutra lized
+[p121 s9.6] with three successful DC 20 Intelligence (Arcana)
+[p121 s9.6] checks, but the process of analyzing a portal to
+[p121 s9.6] disrupt it takes time. Faint runes in the ceiling and
+[p121 s9.6] floor at both ends of the hallway are involved in the
+[p121 s9.6] functioning of the portals. A creature must first
+[p121 s9.6] use an action to examine a set of runes, then use a
+[p121 s9.6] s ubsequent action to attempt to vandalize the runes.
+[p121 s9.6] Each successful check reduces the sphere's damage
+[p121 s9.6] by 11 (2d10), as the disrupted sphere loses speed
+[p121 s9.6] moving through the failing portal.
+[p121 s9.6] AJternatively, a set of runes can be disabled with
+[p121 s9.6] three successful castings of dispel m agic (DC 19)
+[p121 s9.6] targeting any of the runes in the set.
+[p121 s9.6] If the southern portal is destroyed, the sphere
+[p121 s9.6] slams into the south wall and comes to a halt. It
+[p121 s9.6] blocks the door to the tomb, but the characters
+[p121 s9.6] can escape.

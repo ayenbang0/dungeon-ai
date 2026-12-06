@@ -1,0 +1,177 @@
+# Awarding Magic Items (xanathar-s-guide-to-everything pp136-136) tables=[{'kind': 'grid', 'name': 'Magic Items Awarded by Tier', 'columns': ['Character Level', 'Minor Items', 'Major Items', 'All Items']}, {'kind': 'grid', 'name': 'Magic Items Awarded by Rarity', 'columns': []}]
+[p136 s14.4] AWARDING MAGIC ITEMS
+[p136 s9.4] Magic items are prized by D&D adventurers of a ll sorts
+[p136 s9.4] and are often the main reward in an adventure. The
+[p136 s9.4] rules for magic items are presented, along w ith the
+[p136 s9.4] Treasure Hoard tables, in chapter 7 of the Dungeon
+[p136 s9.4] Master's Guide. This section expands on those rules by
+[p136 s9.4] offering you an alternative way of determining which
+[p136 s9.4] magic items end up in the characters' possession and by
+[p136 s9.4] adding a collection of common magic items to the game.
+[p136 s9.4] The section ends with tables that group magic items ac-
+[p136 s9.4] cording to rarity.
+[p136 s9.6] The system in the Dungeon Master's Guide is de-
+[p136 s9.6] s igned so that you can generate a ll treasure randomly,
+[p136 s9.6] and the tables also govern the number of magic items
+[p136 s9.6] the cha racters receive. In short, the tables do the work.
+[p136 s9.6] But a DM who's designing or modifying a n adventure
+[p136 s9.6] might prefer to choose the magic items that come into
+[p136 s9.6] play. If you're in that s ituation, you can use the rules in
+[p136 s9.6] this section to personalize your treasure hoards while
+[p136 s9.6] staying within the game's limits for how many items the
+[p136 s9.6] characters s hould ultimately accumulate.
+[p136 s9.1] DISTRIBUTION BY RARITY
+[p136 s9.1] This a lternative method of treasure determination fo-
+[p136 s9.1] cuses on choosing magic items based on their rarity,
+[p136 s9.1] rather than by rolling on the tables in the Dungeon Mas-
+[p136 s9.1] ter's Guide. This method uses two tables: Magic Items
+[p136 s9.1] Awarded by Tier a nd Magic Items Awarded by Rarity.
+[p136 s10.4] By Tier. The Magic Items Awarded by Tier table
+[p136 s10.4] shows the number of magic items a D&D party typically
+[p136 s10.4] gains during a campaign, culminating in the group's
+[p136 s10.4] having accumulated one hundred magic items by 20th
+[p136 s10.4] level. T he table shows how many of those items are
+[p136 s10.4] meant to be handed out during each of the four tiers of
+[p136 s10.4] play. The emphasis on characters receiving more items
+[p136 s10.4] during the second tier (levels 5-10) than in other tiers
+[p136 s10.4] is by design. The second tier is where much of the play
+[p136 s10.4] occurs in a typical D&D campaign, and the items gained
+[p136 s10.4] in that tier prepare the characters for higher-level
+[p136 s10.4] adventures.
+[p136 s10.4] By Rarity. The Magic Items Awarded by Rarity table
+[p136 s10.4] takes the numbers from the Magic Items Awarded by
+[p136 s10.4] Tier table and breaks them down to show the number of
+[p136 s9.4] items of each rarity the characters are expected to have
+[p136 s9.4] when they reach the end of a tier.
+[p136 s10.0] Minor and Major Items. Both tables in this section
+[p136 s10.0] make a distinction between minor magic items and ma-
+[p136 s10.0] jor magic items. This distinction exists in the Dungeon
+[p136 s9.9] Master's Guide, yet those terms aren't used there. In
+[p136 s9.9] that book, the minor items are those listed on Magic
+[p136 s9.9] Item Tables A through E, and the major items are on
+[p136 s8.7] MAGIC ITEMS AWARDED BY RARITY
+[p136 s7.7] BEHIND THE DESIGN: MAGIC ITEM DISTRIBUTION
+[p136 s7.7] The Dungeon Master's Guide assumes a certain amount of
+[p136 s8.7] treasure will be found over the course of a campaign. Over
+[p136 s8.7] twenty levels of typical play, the game expects forty-five
+[p136 s8.7] rolls on the Treasure Hoard tables, distributed as follows:
+[p136 s8.7] • Seven rolls on the Challenge 0-4 table
+[p136 s8.7] • Eighteen rolls on the Challenge 5-10 table
+[p136 s8.7] • Twelve rolls on the Challenge 11-16 table
+[p136 s8.7] • Eight rolls on the Challenge 17+ table
+[p136 s8.7] Because many of the table results call for more than one
+[p136 s8.7] magic item, those forty-five rolls will result in the charac-
+[p136 s8.7] ters obtaining roughly one hundred items. The optional
+[p136 s8.7] system described here yields the same number of items,
+[p136 s8.7] distributed properly throughout the spectrum of rarity,
+[p136 s8.7] while enabling you to control exactly which items the char-
+[p136 s8.7] acters have a chance of acquiring.
+[p136 s9.5] Magic Item Tables F through I. As you can see from the
+[p136 s9.5] Treasure Hoard tables in that book, major magic items
+[p136 s9.5] are meant to be handed out much less frequently than
+[p136 s9.5] minor items, even at higher levels of play.
+[p136 s8.6] MAGIC ITEMS AWARDED BY TIER
+[p136 s8.7] Character
+[p136 s8.7] Level
+[p136 s8.7] Minor Items
+[p136 s8.7] Major Items
+[p136 s8.7] All Items
+[p136 s8.7] 1-4
+[p136 s8.7] 9
+[p136 s8.7] 2
+[p136 s8.7] 11
+[p136 s8.7] 5-10
+[p136 s8.7] 28
+[p136 s8.7] 6
+[p136 s8.7] 34
+[p136 s8.6] 11-16
+[p136 s8.6] 24
+[p136 s8.6] 6
+[p136 s8.6] 30
+[p136 s8.6] 17-20
+[p136 s8.6] 19
+[p136 s8.6] 6
+[p136 s8.6] 25
+[p136 s8.7] Total
+[p136 s8.7] 80
+[p136 s8.7] 20
+[p136 s8.7] 100
+[p136 s9.2] CHOOSING ITEMS LEVEL BY LEVEL
+[p136 s9.2] You decide when to place an item in an adventure that
+[p136 s9.2] you're creating or modifying, usually because you think
+[p136 s9.6] the story calls for a magic item, the characters need one,
+[p136 s9.6] or the players would be especially pleased to get one.
+[p136 s9.7] When you want to select an item as treasure for an en-
+[p136 s9.7] counter, the Magic Items Awarded by Rarity table serves
+[p136 s9.7] as your item budget. Here's how to use it:
+[p136 s9.4] 1. jot down a copy of the table in your notes, so that you
+[p136 s9.4] can make adjustments to the numbers as you select
+[p136 s9.4] items to be placed in an adventure.
+[p136 s9.4] 2. Refer to the line in the Level/CR column that corre-
+[p136 s9.4] sponds to one of the following values (your choice):
+[p136 s9.4] the level of the player characters, the challenge rating
+[p136 s9.4] of the magic item's owner, or the challenge rating of
+[p136 s9.4] the group of creatures guarding the item. The entries
+[p136 s9.4] in that row of the table indicate the total number of
+[p136 s9.4] items that would be appropriate for the characters to
+[p136 s9.4] receive by the end of the tier represented by that row.
+[p136 s12.5] ------Minor Magic Items------
+[p136 s12.5] Major Magic Items
+[p136 s8.7] Level/CR
+[p136 s8.7] Common
+[p136 s8.7] Uncommon
+[p136 s8.7] Rare
+[p136 s8.7] Very Rare
+[p136 s8.7] Legendary
+[p136 s8.7] Uncommon
+[p136 s8.7] Rare
+[p136 s8.7] Very Rare
+[p136 s8.7] Legendary
+[p136 s8.6] 1-4
+[p136 s8.6] 6
+[p136 s8.6] 2
+[p136 s8.6] 0
+[p136 s8.6] 0
+[p136 s8.6] 2
+[p136 s8.6] 0
+[p136 s8.6] 0
+[p136 s8.6] 0
+[p136 s8.6] 5-10
+[p136 s8.6] 10
+[p136 s8.6] 12
+[p136 s8.6] 5
+[p136 s8.6] 0
+[p136 s8.6] 5
+[p136 s8.6] 0
+[p136 s8.6] 0
+[p136 s7.9] 11-16
+[p136 s7.9] 3
+[p136 s7.9] 6
+[p136 s7.9] 9
+[p136 s7.9] 5
+[p136 s7.9] 1
+[p136 s7.9] 1
+[p136 s7.9] 2
+[p136 s7.9] 2
+[p136 s7.9] 1
+[p136 s8.6] 17+
+[p136 s8.6] 0
+[p136 s8.6] 0
+[p136 s8.6] 4
+[p136 s8.6] 9
+[p136 s8.6] 6
+[p136 s8.6] 0
+[p136 s8.6] l
+[p136 s8.6] 2
+[p136 s8.6] 3
+[p136 s8.7] Total
+[p136 s8.7] 19
+[p136 s8.7] 20
+[p136 s8.7] 19
+[p136 s8.7] 15
+[p136 s8.7] 7
+[p136 s8.7] 8
+[p136 s8.7] 4
+[p136 s8.7] 4
+[p136 s8.7] 4
+[p136 s7.0] CHAPTER 2 I DUNC EON M1\STER'S TOOLS

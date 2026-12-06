@@ -1,0 +1,97 @@
+# Martial Versatility (tasha-s-cauldron-of-everything pp43-43) tables=[]
+[p43 s9.4] THROWN WEAPON FIGHTING
+[p43 s9.4] You can draw a weapon that has the thrown prop
+[p43 s9.4] erty as part of the attack you make with the weapon.
+[p43 s9.4] In addition, when you hit with a ranged attack
+[p43 s9.4] using a thrown weapon, you gain a +2 bonus to the
+[p43 s9.4] damage roll.
+[p43 s9.4] UNARMED FIGHTING
+[p43 s9.4] Your unarmed strikes can deal bludgeoning damage
+[p43 s9.4] equal to 1d6 + your Strength modifier on a hit. If you
+[p43 s9.4] aren't wielding any weapons or a shield when you
+[p43 s9.4] make the attack roll, the d6 becomes a d8.
+[p43 s9.4] At the start of each of your turns, you can deal
+[p43 s9.4] 1d4 bludgeoning damage to one creature grap
+[p43 s9.4] pled by you.
+[p43 s9.8] MARTIAL VERSATILITY
+[p43 s9.4] 4th-level fighter feature
+[p43 s9.4] Whenever you reach a level in this class that grants
+[p43 s9.4] the Ability Score Improvement feature, you can do
+[p43 s9.4] one of the following, as you shift the focus of your
+[p43 s9.4] martial practice:
+[p43 s2.8] • Replace a fighting style you know with another
+[p43 s2.8] fighting style available to fighters.
+[p43 s2.8] If you know any maneuvers from the Battle Mas
+[p43 s2.8] ter archetype, you can replace one maneuver you
+[p43 s2.8] know with a different maneuver.
+[p43 s12.9] MANEUVER OPTIONS
+[p43 s9.4] If you have access to maneuvers, the following ma
+[p43 s9.4] neuvers are added to the list of options available to
+[p43 s9.4] you. Maneuvers are available to Battle Masters but
+[p43 s9.4] also to characters who have a special feature like
+[p43 s9.4] the Superior Technique fighting style or the Martial
+[p43 s9.4] Adept feat.
+[p43 s9.8] AMBUSH
+[p43 s9.4] When you make a Dexterity (Stealth) check or an
+[p43 s9.4] initiative roll, you can expend one superiority die
+[p43 s9.4] and add the die to the roll, provided you aren't in
+[p43 s9.4] capacitated.
+[p43 s9.8] BAIT AND SWITCH
+[p43 s9.4] When you're within 5 feet of a creature on your
+[p43 s9.4] turn, you can expend one superiority die and switch
+[p43 s9.4] places with that creature, provided you spend at
+[p43 s9.4] least 5 feet of movement and the creature is willing
+[p43 s9.4] and isn't incapacitated. This movement doesn't pro
+[p43 s9.4] voke opportunity attacks.
+[p43 s9.4] Roll the superiority die. Until the start of your next
+[p43 s9.4] turn, you or the other creature (your choice) gains a
+[p43 s9.4] bonus to AC equal to the number rolled.
+[p43 s7.2] 42
+[p43 s7.2] C H A PTER 1 I CHARACTER OPTIONS
+[p43 s9.8] BRACE
+[p43 s9.4] When a creature you can see moves into the reach
+[p43 s9.4] you have with the melee weapon you're wielding,
+[p43 s9.4] you can use your reaction to expend one superiority
+[p43 s9.4] die and make one attack against the creature, using
+[p43 s9.4] that weapon. If the attack hits, add the superiority
+[p43 s9.4] die to the weapon's damage roll.
+[p43 s9.8] COMMANDING PRESENCE
+[p43 s9.4] When you make a Charisma (Intimidation), a Cha
+[p43 s9.4] risma (Performance), or a Charisma (Persuasion)
+[p43 s9.4] check, you can expend one superiority die and add
+[p43 s9.4] the superiority die to the ability check.
+[p43 s9.8] GRAPPLING STRIKE
+[p43 s9.4] Immediately after you hit a creature with a melee
+[p43 s9.4] attack on your turn, you can expend one superiority
+[p43 s9.4] die and then try to grapple the target as a bonus
+[p43 s9.4] action (see the Player's Handbook for rules on grap
+[p43 s9.4] pling). Add the superiority die to your Strength (Ath
+[p43 s9.4] letics) check.
+[p43 s13.9] Qu1cK Toss
+[p43 s9.4] As a bonus action, you can expend one superiority
+[p43 s9.4] die and make a ranged attack with a weapon that
+[p43 s9.4] has the thrown property. You can draw the weapon
+[p43 s9.4] as part of making th is attack. If you hit, add the su
+[p43 s9.4] periority die to the weapon's damage roll.
+[p43 s9.8] TACTICAL ASSESSMENT
+[p43 s9.4] When you make an Intelligence (Investigation), an
+[p43 s9.4] Intelligence (History), or a Wisdom (Insight) check,
+[p43 s9.4] you can expend one superiority die and add the su
+[p43 s9.4] periority die to the ability check.
+[p43 s12.9] MARTIAL ARCHETYPES
+[p43 s9.4] At 3rd level, a fighter gains the Martial Archetype
+[p43 s9.4] feature, which offers you the choice of a subclass.
+[p43 s9.4] The following options are available to you when
+[p43 s9.4] making that choice: Psi Warrior and Rune Knight.
+[p43 s9.8] Psi WARRIOR
+[p43 s9.6] BrAi I over brAw ? Mi IA over MA+ter? The1e CA 9
+[p43 s9.6] wArrior\ rihtl+ A \wer, "Wh+ Mt both?"
+[p43 s13.9] TA l/A
+[p43 s9.4] Awake to the psionic power within, a Psi Warrior
+[p43 s9.4] is a fighter who augments their physical might
+[p43 s9.4] with psi-infused weapon strikes, telekinetic lashes,
+[p43 s9.4] and barriers of mental force. Many githyanki
+[p43 s9.4] train to become such warriors, as do some of the
+[p43 s9.4] most disciplined high elves. In the world of Eber
+[p43 s9.4] ron, many young kalashtar dream of becoming
+[p43 s9.4] Psi Warriors.

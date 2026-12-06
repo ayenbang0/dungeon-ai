@@ -1,0 +1,152 @@
+/**
+ * The whole run as one plain-JSON document: party, current floor, light, clock, an optional fight in progress and the message log.
+ * One job: define that shape and save/load it (versioned, atomic) in the user data dir. Permadeath deletes the save.
+ */
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import type { Character } from "../engine/character.js";
+import { autoPickClassOptions, normalizeClassOptions } from "../engine/classOptions.js";
+import type { GameData } from "../engine/data.js";
+import type { CombatState, RollEvent } from "../engine/combat.js";
+import type { Layout } from "../engine/dungeon.js";
+import type { LightKind, Pos } from "../engine/environment.js";
+import type { PlacedTreasure } from "../engine/populate.js";
+import { resolveDataDir } from "../memory/store.js";
+
+export const SAVE_VERSION = 1;
+export const SAVE_FILE = "save.json";
+
+export type Phase = "explore" | "combat" | "dead" | "won";
+
+export interface Msg { turn: number; text: string; kind: "info" | "good" | "bad" | "gm" | "loot" | "combat" | "warn" }
+
+/** A monster waiting somewhere on the floor (by catalog name, so saves stay small). */
+export interface Sleeper { name: string; pos: Pos }
+
+export interface FloorEncounter {
+  roomId: number;
+  difficulty: string;
+  foes: Sleeper[];
+  cleared: boolean;
+  /** The campaign villain's lair. */
+  boss: boolean;
+  /** The party has seen these monsters. */
+  spotted: boolean;
+  /** Campaign encounter this group comes from (adventure book), if any. */
+  title?: string;
+}
+
+/**
+ * A hidden trap (DMG "Traps"): spotted by passive Wisdom (Perception) against `dc`, avoided with a DEX save against `saveDc`.
+ * Pits drop the victim `fallFeet` (falling rule); darts make an attack roll for the "Damage Severity by Level" dice.
+ */
+export interface Trap { pos: Pos; kind: "pit" | "darts"; dc: number; saveDc: number; attackBonus: number; damage: string; fallFeet: number; found: boolean; sprung: boolean }
+
+export interface FloorState {
+  depth: number;
+  layout: Layout;
+  encounters: FloorEncounter[];
+  treasures: PlacedTreasure[];
+  /** One char per cell, row-major: "1" when the party has ever seen the cell. */
+  explored: string;
+  /** Party member positions, index-aligned with GameState.party. */
+  positions: Pos[];
+  /** Rooms whose arrival has been narrated. */
+  visitedRooms: number[];
+  traps: Trap[];
+}
+
+export interface LightState {
+  /** A carried light is burning. */
+  lit: boolean;
+  kind?: LightKind;
+  /** Burn time left on the current torch or flask, in seconds. */
+  secondsLeft: number;
+}
+
+export interface CampaignInfo { id: string; title: string; premise: string; villain?: string }
+
+export interface GameState {
+  version: number;
+  runId: string;
+  seed: string;
+  rngState: number;
+  /** Exploration steps and combat rounds taken (memory turn counter). */
+  turn: number;
+  /** In-world clock in seconds since the descent began. */
+  seconds: number;
+  /** Clock time of the last finished long rest (one per 24 hours). */
+  lastLongRest: number;
+  depth: number;
+  finalDepth: number;
+  campaign?: CampaignInfo;
+  bossName: string;
+  bossDefeated: boolean;
+  /** party[0] is the player character; the rest are companions. */
+  party: Character[];
+  floor: FloorState;
+  light: LightState;
+  combat: CombatState | null;
+  /** Index of the floor encounter being fought, -1 for wandering monsters. */
+  combatEncounter: number | null;
+  messages: Msg[];
+  /** Dice rolled outside the combat log, waiting to be animated. */
+  rollQueue: RollEvent[];
+  /** Combat log entries already copied into `messages`. */
+  combatLogSeen: number;
+  deeds: string[];
+  kills: number;
+  phase: Phase;
+  deathCause?: string;
+}
+
+export const MAX_MESSAGES = 200;
+
+/** Appends a message (keeps the last MAX_MESSAGES). */
+export function say(g: GameState, text: string, kind: Msg["kind"] = "info"): void {
+  g.messages.push({ turn: g.turn, text, kind });
+  if (g.messages.length > MAX_MESSAGES) g.messages.splice(0, g.messages.length - MAX_MESSAGES);
+}
+
+export const pc = (g: GameState): Character => g.party[0] as Character;
+
+export function savePath(dir: string = resolveDataDir()): string { return join(dir, SAVE_FILE); }
+
+/** Writes the save atomically (temp file + rename). A fight in progress is saved too. */
+export function saveGame(g: GameState, dir: string = resolveDataDir()): string {
+  mkdirSync(dir, { recursive: true });
+  const path = savePath(dir);
+  const tmp = `${path}.${process.pid}.tmp`;
+  writeFileSync(tmp, JSON.stringify(g), "utf8");
+  renameSync(tmp, path);
+  return path;
+}
+
+export class SaveError extends Error {
+  constructor(message: string) { super(message); this.name = "SaveError"; }
+}
+
+/**
+ * Loads the save, or null when there is none. Throws SaveError for an unreadable or incompatible file (never silently discards it).
+ * Post: a fight in progress shares the floor's Environment object again (combat mutates the floor it is fought on).
+ */
+export function loadGame(dir: string = resolveDataDir(), data?: GameData): GameState | null {
+  const path = savePath(dir);
+  if (!existsSync(path)) return null;
+  let g: GameState;
+  try { g = JSON.parse(readFileSync(path, "utf8")) as GameState; } catch (e) { throw new SaveError(`save file is not valid JSON: ${(e as Error).message}`); }
+  if (typeof g !== "object" || g === null || g.version !== SAVE_VERSION) throw new SaveError(`save file version ${(g as { version?: unknown })?.version} is not ${SAVE_VERSION}`);
+  if (!Array.isArray(g.party) || g.party.length === 0 || !g.floor?.layout?.env) throw new SaveError("save file is missing the party or the floor");
+  if (g.combat) g.combat.env = g.floor.layout.env;
+  // Saves from before class options: empty Metamagic/invocation/maneuver lists, and Battle Master maneuvers moved out of the features.
+  if (data) for (const ch of g.party) { normalizeClassOptions(data, ch); if (ch.companion) autoPickClassOptions(data, ch); }
+  return g;
+}
+
+/** Permadeath: the run is over and its save is removed. */
+export function deleteSave(dir: string = resolveDataDir()): void {
+  const path = savePath(dir);
+  if (existsSync(path)) rmSync(path);
+}
+
+export const hasSave = (dir: string = resolveDataDir()): boolean => existsSync(savePath(dir));

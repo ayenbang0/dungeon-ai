@@ -1,0 +1,75 @@
+# Scribing a Spell Scroll slice lines 30-104
+[p134 s9.1] SCRIBING A SPELL SCROLL
+[p134 s9.1] With time and patience, a spellcaster can transfer a
+[p134 s9.1] spell to a scroll, creating a spell scroll.
+[p134 s10.1] Resources. Scribing a spell scroll takes an amount of
+[p134 s10.1] time and money related to the level of the spell the char-
+[p134 s10.1] acter wants to scribe, as shown in the Spell Scroll Costs
+[p134 s10.1] table. In addition, the character must have proficiency
+[p134 s10.1] in the Arcana skill and must provide any material com-
+[p134 s10.1] ponents required for the casting of the spell. Moreover,
+[p134 s10.1] the character must have the spell prepared, or it must be
+[p134 s10.1] among the character's known spells, in order to scribe a
+[p134 s10.1] scroll of that spell.
+[p134 s11.0] If the scribed spell is a can trip, the version on the
+[p134 s11.0] scroll works as if the caster were 1st level.
+[p134 s8.1] SPELL SCROLL COSTS
+[p134 s8.4] Spell Level
+[p134 s8.4] Time
+[p134 s8.4] Cost
+[p134 s8.5] Cantrip
+[p134 s8.5] l day
+[p134 s8.5] 15 gp
+[p134 s8.5] lst
+[p134 s8.5] l day
+[p134 s8.5] 25 gp
+[p134 s8.5] 2nd
+[p134 s8.5] 3 days
+[p134 s8.5] 250 gp
+[p134 s8.5] 3rd
+[p134 s8.5] l workweek
+[p134 s8.5] 500 gp
+[p134 s8.5] 4th
+[p134 s8.5] 2 workweeks
+[p134 s8.5] 2,500 gp
+[p134 s8.4] 5th
+[p134 s8.4] 4 workweeks
+[p134 s8.4] 5,000 gp
+[p134 s8.6] 6th
+[p134 s8.6] 8 workweeks
+[p134 s8.6] 15,000 gp
+[p134 s8.4] 7th
+[p134 s8.4] 16 workweeks
+[p134 s8.4] 25,000 gp
+[p134 s8.4] 8th
+[p134 s8.4] 32 workweeks
+[p134 s8.4] 50,000 gp
+[p134 s8.4] 9th
+[p134 s8.4] 48 workweeks
+[p134 s8.4] 250,000 gp
+[p134 s9.9] Complications. Crafting a spelf scroll is a solitary
+[p134 s9.9] task, unlikely to attract much attention. The complica-
+[p134 s9.9] tions that arise are more likely to involve the preparation
+[p134 s9.9] needed for the activity. Every workweek spent scribing
+[p134 s9.6] brings a 10 percent cha nce of a complication, examples
+[p134 s9.6] of which are on the Scribe a Scroll Complications table.
+[p134 s8.0] SCRIBE A SCROLL COMPLICATIONS
+[p134 s8.5] d6
+[p134 s8.5] Complication
+[p134 s8.4] You bought up the last of the rare ink used to craft
+[p134 s8.4] scrolls, angering a wizard in town.
+[p134 s8.4] 2
+[p134 s8.4] The priest of a temple of good accuses you of traf-
+[p134 s8.4] ficking in dark magic.*
+[p134 s8.4] 3
+[p134 s7.8] 4
+[p134 s8.3] 5
+[p134 s8.3] 6
+[p134 s8.4] A wizard eager to collect one of your spells in a
+[p134 s8.4] book presses you to sell the scroll.
+[p134 s8.5] Due to a strange error in creating the scroll, it is
+[p134 s8.5] instead a random spell of the same level.
+[p134 s8.6] The rare parchment you bought for your scroll has
+[p134 s8.4] a barely visible map on it.
+[p134 s8.6] A thief attempts to break into your workroom.*
+[p134 s5.0] '~Might involve a rival

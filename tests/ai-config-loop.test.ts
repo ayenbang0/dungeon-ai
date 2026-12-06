@@ -70,7 +70,7 @@ describe("ai config", () => {
   it("loads defaults when no file exists", async () => {
     const config = await loadConfig(join(tempDir, "missing-dir"));
     expect(config.provider).toBe("mock");
-    expect(config.models.anthropic).toBe("claude-sonnet-4-5");
+    expect(config.models.anthropic).toBe("claude-sonnet-5-5");
   });
 
   // If this fails: secret env vars are ignored and key-based providers fail.

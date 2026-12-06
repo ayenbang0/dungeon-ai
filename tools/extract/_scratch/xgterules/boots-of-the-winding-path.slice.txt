@@ -1,0 +1,9 @@
+# Boots of the Winding Path slice lines 0-8
+[p22 s9.4] BOOTS OF THE WINDING PATH
+[p22 s9.4] Prerequisite: 6th-level artificer
+[p22 s9.4] Item: A pair of boots (requires attunement)
+[p22 s9.4] While wearing these boots, a creature can teleport
+[p22 s9.4] up to 15 feet as a bonus action to an unoccupied
+[p22 s9.4] space the creature can see. The creature must
+[p22 s9.4] have occupied that space at some point during the
+[p22 s9.4] current turn.

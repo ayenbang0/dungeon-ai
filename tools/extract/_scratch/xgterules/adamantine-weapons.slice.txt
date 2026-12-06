@@ -1,0 +1,15 @@
+# Adamantine Weapons slice lines 18-32
+[p79 s14.9] ADAMANTINE WEAPONS
+[p79 s9.8] Adamantine is an ultrahard metal found in meteorites
+[p79 s9.8] and extraordinary mineral veins. In addition to being
+[p79 s9.8] used to craft adamantine armor, the metal is a lso used
+[p79 s9.8] for weapons.
+[p79 s9.6] Melee weapons and ammunition made of or coated
+[p79 s9.6] with adamantine are unusually effective when used
+[p79 s9.6] to break objects. Whenever an adamantine weapon
+[p79 s9.6] or piece of ammunition hits a n object, the hit is a
+[p79 s9.6] critical hit.
+[p79 s9.9] The adamantine version of a melee weapon or of
+[p79 s9.9] ten pieces of ammunition costs 500 gp more than the
+[p79 s9.9] normal version, whether the weapon or ammunition is
+[p79 s9.9] made of the metal or coated with it.

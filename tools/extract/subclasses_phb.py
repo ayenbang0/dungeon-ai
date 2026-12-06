@@ -119,20 +119,10 @@ SUBCLASSES = {
         (2, "Bonus Cantrip"), (2, "Natural Recovery"),
         (3, "Circle Spells"), (6, "Land's Stride"),
         (10, "Nature's Ward"), (14, "Nature's Sanctuary")],
-        {3: ["hold person", "spike growth", "mirror image", "misty step",
-              "blur", "silence", "barkskin", "spider climb", "invisibility",
-              "pass without trace", "darkness", "Melf's acid arrow", "web"],
-         5: ["sleet storm", "slow", "water breathing", "water walk",
-              "create food and water", "protection from energy",
-              "call lightning", "plant growth", "daylight", "haste",
-              "lightning bolt", "meld into stone", "stinking cloud",
-              "gaseous form"],
-         7: ["freedom of movement", "ice storm", "control water", "blight",
-              "hallucinatory terrain", "divination", "stone shape",
-              "stoneskin", "locate creature", "greater invisibility"],
-         9: ["commune with nature", "cone of cold", "conjure elemental",
-              "scrying", "insect plague", "wall of stone", "dream",
-              "tree stride", "passwall", "cloudkill"]}),
+        # Circle spells depend on the chosen land, so none is granted to every Land druid: grantedSpells is
+        # empty and the eight land tables (LAND_SPELLS, PHB PDF p.69, image-checked) go into the Circle Spells
+        # text. The schema's grantedSpells has no field for an option/land; see notes/subclasses-phb.md.
+        {}),
     "Circle of the Moon": ("Druid", [70], [
         (2, "Combat Wild Shape"), (2, "Circle Forms"),
         (6, "Primal Strike"), (10, "Elemental Wild Shape"),
@@ -353,6 +343,26 @@ FEATURE_ALIASES = {
 }
 
 # granted spell -> fragment that must appear in raw text (fallback only)
+# PHB PDF p.69 (image-checked): land -> druid level -> circle spells.
+LAND_SPELLS = {
+    "Arctic": {3: ["hold person", "spike growth"], 5: ["sleet storm", "slow"],
+               7: ["freedom of movement", "ice storm"], 9: ["commune with nature", "cone of cold"]},
+    "Coast": {3: ["mirror image", "misty step"], 5: ["water breathing", "water walk"],
+              7: ["control water", "freedom of movement"], 9: ["conjure elemental", "scrying"]},
+    "Desert": {3: ["blur", "silence"], 5: ["create food and water", "protection from energy"],
+               7: ["blight", "hallucinatory terrain"], 9: ["insect plague", "wall of stone"]},
+    "Forest": {3: ["barkskin", "spider climb"], 5: ["call lightning", "plant growth"],
+               7: ["divination", "freedom of movement"], 9: ["commune with nature", "tree stride"]},
+    "Grassland": {3: ["invisibility", "pass without trace"], 5: ["daylight", "haste"],
+                  7: ["divination", "freedom of movement"], 9: ["dream", "insect plague"]},
+    "Mountain": {3: ["spider climb", "spike growth"], 5: ["lightning bolt", "meld into stone"],
+                 7: ["stone shape", "stoneskin"], 9: ["passwall", "wall of stone"]},
+    "Swamp": {3: ["darkness", "Melf's acid arrow"], 5: ["water walk", "stinking cloud"],
+              7: ["freedom of movement", "locate creature"], 9: ["insect plague", "scrying"]},
+    "Underdark": {3: ["spider climb", "web"], 5: ["gaseous form", "stinking cloud"],
+                  7: ["greater invisibility", "stone shape"], 9: ["cloudkill", "insect plague"]},
+}
+
 SPELL_ALIASES = {
     "burning hands": "BURNINGHAND",
     "faerie fire": "AERIEFIRE",
@@ -452,7 +462,20 @@ def main():
                     frags = [frags]
                 assert norm(s) in raw or any(f in raw for f in frags), (
                     f"spell not in raw: {name} / {s}")
-            gspells.append({"level": level, "spells": spells})
+            # Warlock expanded-spell tables are printed by spell level; store warlock class levels
+            # (spell level n becomes available at warlock level 2n-1), like every other subclass unit.
+            key = 2 * level - 1 if class_name == "Warlock" else level
+            gspells.append({"level": key, "spells": spells})
+        if name == "Circle of the Land":
+            ctext = prose["features"]["Circle Spells"].lower()
+            for land, by_lvl in LAND_SPELLS.items():
+                assert land.lower() in ctext, f"land missing from Circle Spells text: {land}"
+                for lvl, sps in by_lvl.items():
+                    for sp in sps:
+                        frags = SPELL_ALIASES.get(sp, norm(sp))
+                        frags = [frags] if isinstance(frags, str) else frags
+                        assert norm(sp) in raw or any(f in raw for f in frags), f"land spell not in raw: {land} / {sp}"
+                        assert sp.lower() in ctext, f"land spell missing from Circle Spells text: {land} / {sp}"
         entries.append({
             "name": name,
             "className": class_name,

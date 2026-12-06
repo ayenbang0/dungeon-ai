@@ -1,0 +1,215 @@
+# Tinker's Tools (xanathar-s-guide-to-everything pp85-86) tables=[{'kind': 'dc', 'name': "Tinker's Tools"}]
+[p85 s9.0] POTTER'S TOOLS
+[p85 s9.0] Potter's tools are used to create a variety of ceramic ob-
+[p85 s9.0] jects, most typically pots and similar vessels.
+[p85 s9.8] Comp onents. Potter's tools include potter's needles,
+[p85 s9.8] ribs, scrapers, a knife, and calipers.
+[p85 s9.9] History. Your expertise a ids you in identifying ce-
+[p85 s9.9] ramic objects, including when they were created and
+[p85 s9.9] their likely place or culture of origin.
+[p85 s9.7] Investigation, Perception. You gain additional ins ight
+[p85 s9.7] when inspecting ceramics, uncovering clues others
+[p85 s9.7] would overlook by spotting minor irregularities.
+[p85 s9.9] Reconstruction. By examining pottery shards, you
+[p85 s9.9] can determine an object's original, intact form and its
+[p85 s9.9] likely purpose.
+[p85 s7.6] P OTT ER'S TOO LS
+[p85 s8.7] Activity
+[p85 s8.5] Determine what a vessel once held
+[p85 s8.5] Create a serviceable pot
+[p85 s8.5] Find a weak point in a ceramic o bject
+[p85 s9.1] SMITH'S TOOLS
+[p85 s8.2] DC
+[p85 s8.6] 10
+[p85 s8.6] 15
+[p85 s8.6] 20
+[p85 s9.7] Smith's tools allow you to work metal, beating it to
+[p85 s9.7] alter its s hape, repair damage, or work raw ingots into
+[p85 s9.7] useful items.
+[p85 s9.7] Components. Smith's tools include hammers, tongs,
+[p85 s9.7] charcoal, rags, and a whetstone.
+[p85 s6.9] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p85 s9.8] Arcana and History. Your expertise lends you ad-
+[p85 s9.8] ditional insight when examining metal objects, s uch
+[p85 s9.8] as weapons.
+[p85 s9.6] Investigation. You can spot clues and make deduc-
+[p85 s9.6] tions that others might overlook when an investigation
+[p85 s9.6] involves armor, weapons, or other metalwork.
+[p85 s9.7] Repair. With access to your tools and an open flame
+[p85 s9.7] bot enough to make metal pliable, you can restore 10 hit
+[p85 s9.7] points to a damaged metal object for each hour of work.
+[p85 s7.6] S MITH'S T OOLS
+[p85 s8.7] Activity
+[p85 s8.5] Sharpen a dull blade
+[p85 s8.5] Repair a suit of armor
+[p85 s8.5] Sunder a nonmagical metal object
+[p85 s9.2] THIEVES' TOOLS
+[p85 s8.2] DC
+[p85 s8.6] 10
+[p85 s8.6] 15
+[p85 s8.6] 15
+[p85 s9.4] Perhaps the most common tools used by adventurers,
+[p85 s9.4] thieves' tools are designed for picking locks and foiling
+[p85 s9.4] traps. Proficiency with the tools a lso grants you a gen-
+[p85 s9.4] eral knowledge of traps and locks.
+[p85 s9.5] Comp onents. Thieves' tools include a small file, a set
+[p85 s9.5] of lock picks, a small mirror mounted on a metal handle,
+[p85 s9.5] a set of narrow-bladed scissors, and a pair of pliers.
+[p85 s9.5] History. Your knowledge of traps grants you insight
+[p85 s9.5] when answering questions about locations that are re-
+[p85 s9.5] nowned for their traps.
+[p85 s9.5] Investigation and Perception. You gain additional in-
+[p85 s9.5] sight when looking for traps, because you have learned
+[p85 s9.5] a variety of common s igns that betray their presence.
+[p85 s10.1] Set a Trap. Just as you can disable traps, you can als o
+[p85 s10.1] set them. As part of a short rest, you can create a trap
+[p85 s9.4] using items you have on hand. The total of your check
+[p85 s9.4] becomes the DC for someone else's attempt to discover
+[p85 s9.4] or disable the trap. The trap deals damage appropriate
+[p85 s9.4] to the materials used in crafting it (such as poison or a
+[p85 s9.4] weapon) or damage equal to half the total of your check,
+[p85 s9.4] whichever the DM deems appropriate.
+[p85 s8.5] THI EVES' T OOLS
+[p85 s8.7] Activity
+[p85 s8.4] Pick a lock
+[p85 s8.0] Disable a trap
+[p85 s9.1] TINKER'S TOOLS
+[p85 s8.2] DC
+[p85 s8.4] Varies
+[p85 s8.4] Varies
+[p85 s9.4] A set of tinker's tools is designed to enable you to repair
+[p85 s9.4] many munda ne objects. Though you can't manufacture
+[p85 s9.4] much with tinker's tools, you can mend torn clothes,
+[p85 s9.4] sharpen a worn sword, and patch a tattered suit of
+[p85 s9.4] chain m ail.
+[p85 s9.8] Components. Tinker's tools include a variety of hand
+[p85 s9.8] tools, thread, needles, a whetstone, scraps of cloth a nd
+[p85 s9.8] leather, and a small pot of glue.
+[p85 s9.9] History. You can determine the age and origin of ob-
+[p85 s9.9] jects, even if you have only a few pieces remaining from
+[p85 s9.4] the original.
+[p85 s9.6] Investigation. When you inspect a damaged ob-
+[p85 s9.6] ject, you gain knowledge of how it was damaged and
+[p85 s9.5] how long ago.
+[p86 s10.0] Repair. You can restore 10 hit points to a damaged ob-
+[p86 s10.0] ject for each hour of work. For any object, you need ac-
+[p86 s9.9] cess to the raw materials required to repair it. For metal
+[p86 s9.9] objects, you need access to an open flame hot enough to
+[p86 s9.9] make the metal pliable.
+[p86 s8.4] TINKER'S TOOLS
+[p86 s8.1] Activity
+[p86 s8.5] Temporarily repair a disabled device
+[p86 s8.5] Repair an item in half the time
+[p86 s8.5] Improvise a temporary item using scraps
+[p86 s8.9] WEAVER'S TOOLS
+[p86 s9.0] DC
+[p86 s8.6] 10
+[p86 s8.6] 15
+[p86 s8.6] 20
+[p86 s9.5] Weaver's tools allow you to create cloth and tailor it into
+[p86 s9.5] articles of clothing.
+[p86 s10.1] Components. Weaver's tools include thread, needles,
+[p86 s10.1] and scraps of cloth. You know how to work a loom, but
+[p86 s10.1] such equipment is too large to transport.
+[p86 s10.1] Arcana, History. Your expertise lends you additional
+[p86 s10.1] insight when examining cloth objects, including cloaks
+[p86 s10.1] and robes.
+[p86 s10.0] Investigation. Using your knowledge of the process of
+[p86 s10.0] creating cloth objects, you can spot clues and make de-
+[p86 s10.0] ductions that others would overlook when you examine
+[p86 s10.0] tapestries, upholstery, clothing, and other woven items.
+[p86 s10.1] Repair. As part of a short rest, you can repair a s ingle
+[p86 s10.1] damaged cloth object.
+[p86 s10.1] Craft Clothing. Assuming you have access to suf-
+[p86 s10.1] ficient cloth and thread, you can create a n outfit for a
+[p86 s10.1] creature as part of a long rest.
+[p86 s8.3] WEAVER'S TOOLS
+[p86 s8.1] Activity
+[p86 s8.1] Repurpose cloth
+[p86 s8.1] Mend a hole in a piece of cloth
+[p86 s8.1] Tailor an outfit
+[p86 s8.9] WOODCARVER'S TOOLS
+[p86 s9.1] DC
+[p86 s8.6] 10
+[p86 s8.6] 10
+[p86 s8.6] 15
+[p86 s9.6] Woodcarver's tools a llow you to craft intricate objects
+[p86 s9.6] from wood, such as wooden tokens or arrows.
+[p86 s10.1] Components. Woodcarver's tools consist of a knife, a
+[p86 s10.1] gouge, a nd a small saw.
+[p86 s10.1] Arcana, History. Your expertise lends you additional
+[p86 s10.1] ins ight when you examine wooden objects, such as figu-
+[p86 s10.1] rines or arrows.
+[p86 s10.1] Nature. Your knowledge of wooden objects gives you
+[p86 s10.1] some added insight when you examine trees.
+[p86 s10.2] Repair. As part of a short rest, you can repair a single
+[p86 s10.2] damaged wooden object.
+[p86 s10.0] Craft Arrows. As part of a short rest, you can craft
+[p86 s10.0] up to five arrows. As part of a long rest, you can craft
+[p86 s10.0] up to twenty. You must have enough wood on hand to
+[p86 s10.0] produce them.
+[p86 s8.9] WooocARVER's TooLs
+[p86 s8.1] Activity
+[p86 s8.1] Craft a small wooden figurine
+[p86 s8.1] Carve an intricate pattern in wood
+[p86 s9.0] DC
+[p86 s8.6] 10
+[p86 s8.6] 15
+[p86 s14.6] SPELLCASTING
+[p86 s14.6] This section expands on the spellcasting rules pre-
+[p86 s9.7] sented in the Player's Handbook and the Dungeon Mas-
+[p86 s9.7] ter's Guide, providing clarifications and new options.
+[p86 s11.3] PERCEIVING A CASTER AT WORK
+[p86 s9.5] Many spells create obvious effects: explosions of fire,
+[p86 s9.5] walls of ice, teleportation, and the like. Other spells,
+[p86 s9.5] such as charm person, display no visible, audible, or oth-
+[p86 s9.5] erwise perceptible s ign of their effects, and could easily
+[p86 s9.5] go unnoticed by someone una ffected by them. As noted
+[p86 s9.5] in the Player's Handbook, you normally don't know that
+[p86 s9.5] a spell has been cast unless the spell produces a notice-
+[p86 s9.5] able effect.
+[p86 s9.5] But what about the act of casting a spell? Is it possible
+[p86 s9.5] for someone to perceive that a spell is being cast in their
+[p86 s9.5] presence? To be perceptible, the casting of a spell must
+[p86 s9.5] involve a verbal, somatic, or material component. The
+[p86 s9.5] form of a material component doesn't matter for the
+[p86 s9.5] purposes of perception, whether it's an object specified
+[p86 s9.5] in the spell's description, a component pouch, or a spell-
+[p86 s9.5] casting focus.
+[p86 s9.6] If the need for a spell's components has been removed
+[p86 s9.6] by a special ability, such as the sorcerer's Subtle Spell
+[p86 s9.6] feature or the Innate Spellcasting trait possessed by
+[p86 s9.6] many creatures, the casting of the s pell is imperceptible.
+[p86 s9.6] If an imperceptible casting produces a perceptible ef-
+[p86 s9.6] fect, it's normally impossible to determine who cast the
+[p86 s9.6] spell in the absence of other evidence.
+[p86 s11.3] IDENTIFYING A SPELL
+[p86 s9.8] Sometimes a character wants to identify a spell that
+[p86 s9.8] someone else is casting or that was already cast. To do
+[p86 s9.8] so, a character can use their reaction to identify a spell
+[p86 s9.8] as it's being cast, or they can use an action on their turn
+[p86 s9.8] to identify a spell by its effect after it is cast.
+[p86 s10.2] If the character perceived the casting, the spell's ef-
+[p86 s10.2] fect, or both, the character can make an Intelligence (Ar-
+[p86 s10.2] cana) check with the reaction or action. The DC equals
+[p86 s9.5] 15 + the spel l's level. If the spell is cast as a class spell
+[p86 s9.5] and the character is a member of that class, the check
+[p86 s9.5] is made with advantage. For example, if the spellcaster
+[p86 s9.5] casts a spell as a cleric, another cleric has advantage on
+[p86 s9.5] the check to identify the spell. Some spells aren't asso-
+[p86 s9.5] ciated with any class when they're cast, such as when a
+[p86 s9.5] monster uses its Innate Spellcasting trait.
+[p86 s9.9] This Intelligence (Arcana) check represents the fact
+[p86 s9.9] that identifying a spell requires a quick mind and famil-
+[p86 s9.9] iarity with.the theory and practice of casting. This is
+[p86 s9.9] true even for a character whose spellcasting ability is
+[p86 s9.9] Wisdom or Charisma. Being able to cast spells doesn't
+[p86 s9.9] by itself make you adept at deducing exactly what others
+[p86 s9.9] are doing when they cast their spells.
+[p86 s11.1] INVALID SPELL TARGETS
+[p86 s9.4] A spell specifies what a caster can target with it: any
+[p86 s9.4] type of creature, a creature of a certain type (humanoid
+[p86 s9.4] or beast, for instance), an object, an area, the caster,
+[p86 s9.4] or something else. But w hat happens if a spell tar-
+[p86 s9.4] gets something that isn't a valid target? For example,
+[p86 s7.6] CHAPTER 2 I DUNGEON MASTER'S TOOLS

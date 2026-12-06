@@ -12,6 +12,7 @@
   "Aasimar",
   "Air Genasi",
   "Deep Gnome",
+  "Devil's Tongue Tiefling",
   "Dragonborn",
   "Drow",
   "Duergar",
@@ -19,6 +20,7 @@
   "Earth Genasi",
   "Eladrin",
   "Elf",
+  "Feral Tiefling",
   "Fire Genasi",
   "Forest Gnome",
   "Genasi",
@@ -27,8 +29,17 @@
   "Gold Dwarf",
   "Goliath",
   "Half-Elf",
+  "Half-Elf (Aquatic Descent, Swim Speed)",
+  "Half-Elf (Drow Descent, Drow Magic)",
+  "Half-Elf (Keen Senses)",
+  "Half-Elf (Moon or Sun Elf Descent, Cantrip)",
+  "Half-Elf (Moon or Sun Elf Descent, Elf Weapon Training)",
+  "Half-Elf (Wood Elf Descent, Elf Weapon Training)",
+  "Half-Elf (Wood Elf Descent, Fleet of Foot)",
+  "Half-Elf (Wood Elf Descent, Mask of the Wild)",
   "Half-Orc",
   "Halfling",
+  "Hellfire Tiefling",
   "High Elf",
   "Hill Dwarf",
   "Human",
@@ -43,6 +54,7 @@
   "Tiefling",
   "Variant Human",
   "Water Genasi",
+  "Winged Tiefling",
   "Wood Elf"
  ],
  "entries": [
@@ -190,6 +202,31 @@
    "parent": "Gnome"
   },
   {
+   "name": "Devil's Tongue Tiefling",
+   "abilityScoreIncrease": {},
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Infernal"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Devil's Tongue",
+     "text": "You know vicious mockery. At 3rd level you can cast charm person as a 2nd-level spell, and at 5th level enthrall, each once per long rest, using Charisma. This replaces Infernal Legacy."
+    }
+   ],
+   "summary": "Tiefling variant with a gift for cutting words and charm. Optional Faerun variant your DM must allow; Devil's Tongue, Hellfire, and Winged are mutually exclusive, but Feral can be combined with any of them.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 119
+   },
+   "also": [],
+   "parent": "Tiefling"
+  },
+  {
    "name": "Dragonborn",
    "abilityScoreIncrease": {
     "str": 2,
@@ -206,11 +243,11 @@
    "traits": [
     {
      "name": "Draconic Ancestry",
-     "text": "Choose one dragon type from the Draconic Ancestry table; it sets your breath weapon's shape and damage type."
+     "text": "Choose a dragon type; it sets your breath weapon and resistance. Lines are 5 by 30 ft., cones 15 ft. Black: acid line, Dex. Blue: lightning line, Dex. Brass: fire line, Dex. Bronze: lightning line, Dex. Copper: acid line, Dex. Gold: fire cone, Dex. Green: poison cone, Con. Red: fire cone, Dex. Silver: cold cone, Con. White: cold cone, Con."
     },
     {
      "name": "Breath Weapon",
-     "text": "As an action, exhale in a 15-foot cone or 5-by-30-foot line per your ancestry. Targets save (DC 8 + Con mod + proficiency) for 2d6 damage, half on success, rising to 5d6 by level. Recharges on a short or long rest."
+     "text": "As an action, exhale in a 15-foot cone or 5-by-30-foot line per your ancestry. Targets save (DC 8 + Con mod + proficiency) for 2d6 damage, half on success, rising to 3d6 at 6th level, 4d6 at 11th, and 5d6 at 16th. Recharges on a short or long rest."
     },
     {
      "name": "Damage Resistance",
@@ -462,6 +499,34 @@
     "page": 24
    },
    "also": []
+  },
+  {
+   "name": "Feral Tiefling",
+   "abilityScoreIncrease": {
+    "dex": 2,
+    "int": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Infernal"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Feral",
+     "text": "Your Dexterity score increases by 2 and your Intelligence score by 1. This replaces the tiefling's Ability Score Increase trait."
+    }
+   ],
+   "summary": "Tiefling variant not of Asmodeus's blood whose quickness replaces the usual intellect. Optional Faerun variant your DM must allow; Devil's Tongue, Hellfire, and Winged are mutually exclusive, but Feral can be combined with any of them.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 119
+   },
+   "also": [],
+   "parent": "Tiefling"
   },
   {
    "name": "Fire Genasi",
@@ -724,6 +789,260 @@
    ]
   },
   {
+   "name": "Half-Elf (Aquatic Descent, Swim Speed)",
+   "abilityScoreIncrease": {},
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {
+    "swim": 30
+   },
+   "languages": [
+    "Common",
+    "Elvish",
+    "One extra language"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Replaces",
+     "text": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow."
+    },
+    {
+     "name": "Swim Speed",
+     "text": "You have a swimming speed of 30 feet."
+    }
+   ],
+   "summary": "Half-elf of aquatic elf heritage who gains a swimming speed instead of Skill Versatility.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 117
+   },
+   "also": [],
+   "parent": "Half-Elf"
+  },
+  {
+   "name": "Half-Elf (Drow Descent, Drow Magic)",
+   "abilityScoreIncrease": {},
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish",
+    "One extra language"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Replaces",
+     "text": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow."
+    },
+    {
+     "name": "Drow Magic",
+     "text": "You know dancing lights. At 3rd level you can cast faerie fire once per long rest, and at 5th level darkness once per long rest, using Charisma."
+    }
+   ],
+   "summary": "Half-elf of drow descent who takes the drow's innate magic instead of Skill Versatility.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 117
+   },
+   "also": [],
+   "parent": "Half-Elf"
+  },
+  {
+   "name": "Half-Elf (Keen Senses)",
+   "abilityScoreIncrease": {},
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish",
+    "One extra language"
+   ],
+   "proficiencies": [
+    "Perception"
+   ],
+   "traits": [
+    {
+     "name": "Replaces",
+     "text": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow."
+    },
+    {
+     "name": "Keen Senses",
+     "text": "You have proficiency in the Perception skill."
+    }
+   ],
+   "summary": "Faerunian half-elf variant who trades Skill Versatility for the elves' keen senses.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 117
+   },
+   "also": [],
+   "parent": "Half-Elf"
+  },
+  {
+   "name": "Half-Elf (Moon or Sun Elf Descent, Cantrip)",
+   "abilityScoreIncrease": {},
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish",
+    "One extra language"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Replaces",
+     "text": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow."
+    },
+    {
+     "name": "Cantrip",
+     "text": "You know one cantrip of your choice from the wizard spell list; Intelligence is your spellcasting ability for it."
+    }
+   ],
+   "summary": "Half-elf of moon or sun elf descent who takes the high elf's cantrip instead of Skill Versatility.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 117
+   },
+   "also": [],
+   "parent": "Half-Elf"
+  },
+  {
+   "name": "Half-Elf (Moon or Sun Elf Descent, Elf Weapon Training)",
+   "abilityScoreIncrease": {},
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish",
+    "One extra language"
+   ],
+   "proficiencies": [
+    "Longsword",
+    "Shortsword",
+    "Shortbow",
+    "Longbow"
+   ],
+   "traits": [
+    {
+     "name": "Replaces",
+     "text": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow."
+    },
+    {
+     "name": "Elf Weapon Training",
+     "text": "You have proficiency with the longsword, shortsword, shortbow, and longbow."
+    }
+   ],
+   "summary": "Half-elf of moon or sun elf descent who takes the high elf's weapon training instead of Skill Versatility.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 117
+   },
+   "also": [],
+   "parent": "Half-Elf"
+  },
+  {
+   "name": "Half-Elf (Wood Elf Descent, Elf Weapon Training)",
+   "abilityScoreIncrease": {},
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish",
+    "One extra language"
+   ],
+   "proficiencies": [
+    "Longsword",
+    "Shortsword",
+    "Shortbow",
+    "Longbow"
+   ],
+   "traits": [
+    {
+     "name": "Replaces",
+     "text": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow."
+    },
+    {
+     "name": "Elf Weapon Training",
+     "text": "You have proficiency with the longsword, shortsword, shortbow, and longbow."
+    }
+   ],
+   "summary": "Half-elf of wood elf descent who takes the wood elf's weapon training instead of Skill Versatility.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 117
+   },
+   "also": [],
+   "parent": "Half-Elf"
+  },
+  {
+   "name": "Half-Elf (Wood Elf Descent, Fleet of Foot)",
+   "abilityScoreIncrease": {},
+   "size": "Medium",
+   "speed": 35,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish",
+    "One extra language"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Replaces",
+     "text": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow."
+    },
+    {
+     "name": "Fleet of Foot",
+     "text": "Your base walking speed increases to 35 feet."
+    }
+   ],
+   "summary": "Half-elf of wood elf descent who takes the wood elf's swift stride instead of Skill Versatility.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 117
+   },
+   "also": [],
+   "parent": "Half-Elf"
+  },
+  {
+   "name": "Half-Elf (Wood Elf Descent, Mask of the Wild)",
+   "abilityScoreIncrease": {},
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish",
+    "One extra language"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Replaces",
+     "text": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow."
+    },
+    {
+     "name": "Mask of the Wild",
+     "text": "You can try to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena."
+    }
+   ],
+   "summary": "Half-elf of wood elf descent who takes the wood elf's natural concealment instead of Skill Versatility.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 117
+   },
+   "also": [],
+   "parent": "Half-Elf"
+  },
+  {
    "name": "Half-Orc",
    "abilityScoreIncrease": {
     "str": 2,
@@ -802,6 +1121,31 @@
     "page": 29
    },
    "also": []
+  },
+  {
+   "name": "Hellfire Tiefling",
+   "abilityScoreIncrease": {},
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Infernal"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Hellfire",
+     "text": "From 3rd level you can cast burning hands as a 2nd-level spell once per day. This replaces the hellish rebuke part of Infernal Legacy; you still know thaumaturgy and gain darkness at 5th level."
+    }
+   ],
+   "summary": "Tiefling variant whose infernal fire bursts out as a spray of flame. Optional Faerun variant your DM must allow; Devil's Tongue, Hellfire, and Winged are mutually exclusive, but Feral can be combined with any of them.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 119
+   },
+   "also": [],
+   "parent": "Tiefling"
   },
   {
    "name": "High Elf",
@@ -1262,6 +1606,33 @@
    },
    "also": [],
    "parent": "Genasi"
+  },
+  {
+   "name": "Winged Tiefling",
+   "abilityScoreIncrease": {},
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {
+    "fly": 30
+   },
+   "languages": [
+    "Common",
+    "Infernal"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Winged",
+     "text": "Bat-like wings sprout from your shoulder blades, giving you a flying speed of 30 feet. This replaces Infernal Legacy."
+    }
+   ],
+   "summary": "Tiefling variant with bat-like wings. Optional Faerun variant your DM must allow; Devil's Tongue, Hellfire, and Winged are mutually exclusive, but Feral can be combined with any of them.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 119
+   },
+   "also": [],
+   "parent": "Tiefling"
   },
   {
    "name": "Wood Elf",

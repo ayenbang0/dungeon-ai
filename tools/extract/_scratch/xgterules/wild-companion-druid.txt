@@ -1,0 +1,102 @@
+# Wild Companion (tasha-s-cauldron-of-everything pp36-36) tables=[]
+[p36 s9.4] VIGILANT BLESSING
+[p36 s9.4] 1st-level Twilight Domain feature
+[p36 s9.4] The night has taught you to be vigilant. As an action,
+[p36 s9.4] you give one creature you touch (including possibly
+[p36 s9.4] yourself) advantage on the next initiative roll the
+[p36 s9.4] creature makes. This benefit ends immediately after
+[p36 s9.4] the roll or if you use this feature again.
+[p36 s9.4] CHANNEL DIVINITY: TWILIGHT SANCTUARY
+[p36 s9.4] 2nd-level Twilight Domain feature
+[p36 s9.4] You can use your Channel Divinity to refresh your
+[p36 s9.4] allies with soothing twilight.
+[p36 s9.4] As an action, you present your holy symbol, and a
+[p36 s9.4] sphere of twilight emanates from you. The sphere
+[p36 s9.4] is centered on you, has a 30-foot radius, and is filled
+[p36 s9.4] with dim light. The sphere moves with you, and it
+[p36 s9.4] lasts for 1 minute or until you are incapacitated or
+[p36 s9.4] die. Whenever a creature (including you) ends its
+[p36 s9.4] turn in the sphere, you can grant that creature one
+[p36 s9.4] of these benefits:
+[p36 s2.8] • You grant it temporary hit points equal to 1d6 plus
+[p36 s2.8] your cleric level.
+[p36 s2.8] • You end one effect on it causing it to be charmed
+[p36 s2.8] or frightened.
+[p36 s9.4] STEPS OF NIGHT
+[p36 s9.4] 6th-level Twilight Domain feature
+[p36 s9.4] You can draw on the mystical power of night to rise
+[p36 s9.4] into the air. As a bonus action when you are in dim
+[p36 s9.4] light or darkness, you can magically give yourself
+[p36 s9.4] a flying speed equal to your walking speed for 1
+[p36 s9.4] minute. You can use this bonus action a number of
+[p36 s9.4] times equal to your proficiency bonus, and you re
+[p36 s9.4] gain all expended uses when you finish a long rest.
+[p36 s9.4] DIVINE STRIKE
+[p36 s9.4] 8th-level Twilight Domain feature
+[p36 s9.4] You gain the ability to infuse your weapon strikes
+[p36 s9.4] with divine energy. Once on each of your turns
+[p36 s9.4] when you hit a creature with a weapon attack, you
+[p36 s9.4] can cause the attack to deal an extra 1d8 radiant
+[p36 s9.4] damage. When you reach 14th level, the extra dam
+[p36 s9.4] age increases to 2d8.
+[p36 s9.4] TWILIGHT SHROUD
+[p36 s9.4] 17th-level Twilight Domain feature
+[p36 s9.4] The twilight that you summon offers a protective
+[p36 s9.4] embrace: you and your allies have half cover while
+[p36 s9.4] in the sphere created by your Twilight Sanctuary.
+[p36 s17.8] DRUID
+[p36 s9.4] The druid class receives new features and sub
+[p36 s9.4] classes in this section.
+[p36 s10.6] I
+[p36 s12.9] OPTIONAL CLASS FEATURES
+[p36 s9.4] You gain class features in the Player's Handbook
+[p36 s9.4] when you reach certain levels in your class. This
+[p36 s9.4] section offers additional features that you can gain
+[p36 s9.4] as a druid. Unlike the features in the Player's Hand
+[p36 s9.4] book, you don't gain the features here automatically.
+[p36 s9.4] Consulting with your DM, you decide whether to
+[p36 s9.4] gain a feature in this section if you meet the level re
+[p36 s9.4] quirement noted in the feature's description. These
+[p36 s9.4] features can be selected separately from one an
+[p36 s9.4] other; you can use some, all, or none of them.
+[p36 s9.8] ADDITIONAL DRUID SPELLS
+[p36 s9.4] 1st-level druid feature
+[p36 s9.4] The spells in the following list expand the druid
+[p36 s9.4] spell list in the Player's Handbook. The list is orga
+[p36 s9.4] nized by spell level, not character level. If a spell can
+[p36 s9.4] be cast as a ritual, the ritual tag appears after the
+[p36 s9.4] spell's name. Each spell is in the Player's Handbook,
+[p36 s9.4] unless it has an asterisk (a spell in chapter 3). Xana
+[p36 s9.4] thar's Guide to Everything also offers more spells.
+[p36 s7.7] l ST LEVEL
+[p36 s7.7] Protection from evil and good
+[p36 s7.7] 2 N D LEV EL
+[p36 s7.7] Augury (ritual)
+[p36 s7.7] Continual flame
+[p36 s7.7] Enlarge/reduce
+[p36 s7.7] Summon beast"'
+[p36 s7.7] 3RD LEVEL
+[p36 s7.7] Aura of vitality
+[p36 s7.7] Elemental weapon
+[p36 s7.7] Revivify
+[p36 s7.7] Summon fey"'
+[p36 s9.8] WILD COMPANION
+[p36 s9.4] 2nd-level druid feature
+[p36 s7.7] 4TH LEVEL
+[p36 s7.7] Divination (ritual)
+[p36 s7.7] Fire shield
+[p36 s7.7] Summon elemental"'
+[p36 s7.7] STH LEVEL
+[p36 s7.7] Cone of cold
+[p36 s7.7] 6TH LEVEL
+[p36 s7.7] Flesh to stone
+[p36 s7.7] ]TH LEVEL
+[p36 s7.7] Symbol
+[p36 s7.7] 8TH LEVEL
+[p36 s7.7] Incendiary cloud
+[p36 s9.4] You gain the ability to summon a spirit that assumes
+[p36 s9.4] an animal form: as an action, you can expend a use
+[p36 s9.4] of your Wild Shape feature to cast the find familiar
+[p36 s9.4] spell, without material components.
+[p36 s7.2] C HA PTER 1 I C HARACT E R O PTIONS
+[p36 s7.2] 35

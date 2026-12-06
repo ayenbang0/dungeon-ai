@@ -1,0 +1,434 @@
+# Optional Class Features (Warlock) (tasha-s-cauldron-of-everything pp71-75) tables=[]
+[p71 s8.9] \. ! "
+[p71 s8.9] *
+[p71 s8.9] ''r''
+[p71 s8.9] WARLOCK
+[p71 s22.8] JI
+[p71 s9.4] The warlock class receives new features and sub
+[p71 s9.4] classes in this section.
+[p71 s12.9] OPTIONAL CLASS FEATURES
+[p71 s9.4] You gain class features in the Player's Handbook
+[p71 s9.4] when you reach certain levels in your class. This
+[p71 s9.4] section offers additional features that you can gain
+[p71 s9.4] as a warlock. Unlike the features in the Player's
+[p71 s9.4] Handbook, you don't gain the features here automat
+[p71 s9.4] ically. Consulting with your DM, you decide whether
+[p71 s9.4] to gain a feature in this section if you meet the level
+[p71 s9.4] requirement noted in the feature's description.
+[p71 s9.4] These features can be selected separately from one
+[p71 s9.4] another; you can use some, all, or none of them.
+[p71 s9.8] ADDITIONAL WARLOCK SPELLS
+[p71 s9.4] 1st-level warlock feature
+[p71 s9.4] The spells in the following list expand the warlock
+[p71 s9.4] spell list in the Player's Handbook. The list is orga
+[p71 s9.4] nized by spell level, not character level. Each spell is
+[p71 s9.4] in the Player's Handbook, unless it has an asterisk
+[p71 s9.4] (a spell in chapter 3). Xanathar's Guide to Every
+[p71 s9.4] thing also offers more spells.
+[p71 s7.7] CA NTR I P (o LEVE L)
+[p71 s7.7] Booming blade;,
+[p71 s7.7] Greenjlame blade;,
+[p71 s7.7] Lightning lure"'
+[p71 s7.7] Mind sliver;,
+[p71 s7.7] Sword burst;,
+[p71 s7.7] 3 R D LEVEL
+[p71 s7.7] Intellect fortress*
+[p71 s7.7] Spirit shroud*
+[p71 s7.7] Summon fey''
+[p71 s7.7] Summon shadowspawn''
+[p71 s7.7] Summon undead''
+[p71 s7.7] 4TH LEVEL
+[p71 s7.7] Summon aberration''
+[p71 s7.7] STH LEVE L
+[p71 s7.7] Mislead
+[p71 s7.7] Planar binding
+[p71 s7.7] Teleportation circle
+[p71 s7.7] 6TH LEVEL
+[p71 s7.7] Summon fiend*
+[p71 s7.7] Tasha's otherworldly guise*
+[p71 s7.7] ]TH LEVEL
+[p71 s7.7] Dream of the blue veil*
+[p71 s7.7] 9TH LEVEL
+[p71 s7.7] Blade of disaster;,
+[p71 s7.7] Gate
+[p71 s7.7] Weird
+[p71 s7.2] 70
+[p71 s7.2] C H A PT E R 1 / CHARACTER OPTIONS
+[p71 s9.8] PACT BOON OPTION
+[p71 s9.4] 3rd-level warlock feature
+[p71 s9.4] When you choose your Pact Boon feature, the fol
+[p71 s9.4] lowing option is available to you.
+[p71 s11.2] PACT OF THE TALISMAN
+[p71 s11.2] Your patron gives you an amulet, a talisman that
+[p71 s11.2] can aid the wearer when the need is great. When
+[p71 s11.2] the wearer fails an ability check, they can add a d4
+[p71 s11.2] to the roll, potentially turning the roll into a success.
+[p71 s11.2] This benefit can be used a number of times equal to
+[p71 s11.2] your proficiency bonus, and all expended uses are
+[p71 s11.2] restored when you finish a long rest.
+[p71 s9.4] If you lose the talisman, you can perform a 1-hour
+[p71 s9.4] ceremony to receive a replacement from your pa
+[p71 s9.4] tron. This ceremony can be performed during a
+[p71 s9.4] short or long rest, and it destroys the previous amu
+[p71 s9.4] let. The talisman turns to ash when you die.
+[p71 s9.8] ELDRITCH VERSATILITY
+[p71 s9.4] 4th-level warlock feature
+[p71 s9.4] Whenever you reach a level in this class that grants
+[p71 s9.4] the Ability Score Improvement feature, you can do
+[p71 s9.4] one of the following, representing a change of focus
+[p71 s9.4] in your occult studies:
+[p71 s2.8] • Replace one cantrip you learned from this class's
+[p71 s2.8] Pact Magic feature with another cantrip from the
+[p71 s2.8] warlock spell list.
+[p71 s2.8] • Replace the option you chose for the Pact Boon
+[p71 s2.8] feature with one of that feature's other options.
+[p71 s2.8] • If you're 1 2th level or higher, replace one spell
+[p71 s2.8] from your Mystic Arcanum feature with another
+[p71 s2.8] warlock spell of the same level.
+[p71 s9.4] If this change makes you ineligible for any of your
+[p71 s9.4] Eldritch Invocations, you must also replace them
+[p71 s9.4] now, choosing invocations for which you qualify.
+[p71 s12.9] ELDRITCH INVOCATION
+[p71 s12.9] OPTIONS
+[p71 s9.4] When you choose eldritch invocations, you have ac
+[p71 s9.4] cess to these additional options.
+[p71 s11.2] BOND OF THE TALISMAN
+[p71 s11.2] Prerequisite: 12th-level warlock, Pact of the Talis
+[p71 s9.4] man feature
+[p71 s9.4] While someone else is wearing your talisman, you
+[p71 s9.4] can use your action to teleport to the unoccupied
+[p71 s9.4] space closest to them, provided the two of you are
+[p71 s9.4] on the same plane of existence. The wearer of your
+[p71 s9.4] talisman can do the same thing, using their action
+[p71 s9.4] to teleport to you. The teleportation can be used a
+[p71 s9.4] number of times equal to your proficiency bonus,
+[p71 s9.4] and all expended uses are restored when you finish
+[p71 s9.4] a long rest.
+[p72 s11.2] ELDRITCH MIND
+[p72 s11.2] You have advantage on Constitution saving throws
+[p72 s9.4] that you make to maintain your concentration
+[p72 s9.4] on a spell.
+[p72 s11.2] FAR SCRIBE
+[p72 s11.2] Prerequisite: 5th-level warlock, Pact of the Tome
+[p72 s11.2] feature
+[p72 s9.4] A new page appears in your Book of Shadows. With
+[p72 s9.4] your permission, a creature can use its action to
+[p72 s9.4] write its name on that page, which can contain a
+[p72 s9.4] number of names equal to your proficiency bonus.
+[p72 s9.4] You can cast the sending spell, targeting a crea
+[p72 s9.4] ture whose name is on the page, without using a
+[p72 s9.4] spell slot and without using material components.
+[p72 s9.4] To do so, you must write the message on the page.
+[p72 s9.4] The target hears the message in their mind, and
+[p72 s9.4] if the target replies, their message appears on the
+[p72 s9.4] page, rather than in your mind. The writing disap
+[p72 s9.4] pears after 1 minute.
+[p72 s9.4] As an action, you can magically erase a name on
+[p72 s9.4] the page by touching it.
+[p72 s11.2] GIFT OF THE PROTECTORS
+[p72 s11.2] Prerequisite: 9th-level warlock, Pact of the Tome
+[p72 s11.2] feature
+[p72 s9.4] A new page appears in your Book of Shadows. With
+[p72 s9.4] your permission, a creature can use its action to
+[p72 s9.4] write its name on that page, which can contain a
+[p72 s9.4] number of names equal to your proficiency bonus.
+[p72 s9.4] When any creature whose name is on the page
+[p72 s9.4] is reduced to 0 hit points but not killed outright,
+[p72 s9.4] the creature magically drops to 1 hit point instead.
+[p72 s9.4] Once this magic is triggered, no creature can benefit
+[p72 s9.4] from it until you finish a long rest.
+[p72 s9.4] As an action, you can magically erase a name on
+[p72 s9.4] the page by touching it.
+[p72 s11.2] INVESTMENT OF THE CHAIN MASTER
+[p72 s11.2] Prerequisite: Pact of the Chain feature
+[p72 s9.4] When you cast find familiar, you infuse the sum
+[p72 s9.4] moned familiar with a measure of your eldritch
+[p72 s9.4] power, granting the creature the following benefits:
+[p72 s2.8] • The familiar gains either a flying speed or a swim
+[p72 s2.8] ming speed (your choice) of 40 feet.
+[p72 s2.8] • As a bonus action, you can command the familiar
+[p72 s2.8] to take the Attack action.
+[p72 s2.8] • The familiar's weapon attacks are considered
+[p72 s2.8] magical for the purpose of overcoming immunity
+[p72 s2.8] and resistance to nonmagical attacks.
+[p72 s2.8] • If the familiar forces a creature to make a saving
+[p72 s2.8] throw, it uses your spell save DC.
+[p72 s2.8] • When the familiar takes damage, you can use
+[p72 s2.8] your reaction to grant it resistance against
+[p72 s2.8] that damage.
+[p72 s11.2] PROTECTION OF THE TALISMAN
+[p72 s5.5] A T I E FL I NG WARLOCK
+[p72 s5.5] CALLS O N THE POWER
+[p72 s5.5] O F H I S TAL I SMAN.
+[p72 s9.4] Prerequisite: 7th-level warlock, Pact of the Talisman
+[p72 s9.4] feature
+[p72 s9.4] When the wearer of your talisman fails a saving
+[p72 s9.4] throw, they can add a d4 to the roll, potentially turn
+[p72 s9.4] ing the save into a success. This benefit can be used
+[p72 s9.4] a number of times equal to your proficiency bonus,
+[p72 s9.4] and all expended uses are restored when you finish
+[p72 s9.4] a long rest.
+[p72 s11.2] REBUKE OF THE TALISMAN
+[p72 s11.2] Prerequisite: Pact of the Talisman feature
+[p72 s9.4] When the wearer of your talisman is hit by an at
+[p72 s9.4] tacker you can see within 30 feet of you, you can use
+[p72 s9.4] your reaction to deal psychic damage to the attacker
+[p72 s9.4] equal to your proficiency bonus and push it up to 10
+[p72 s9.4] feet away from the talisman's wearer.
+[p72 s11.2] UNDYING SERVITUDE
+[p72 s11.2] Prerequisite: 5th-level warlock
+[p72 s9.4] You can cast animate dead without using a spell
+[p72 s9.4] slot. Once you do so, you can't cast it in this way
+[p72 s9.4] again until you finish a long rest.
+[p72 s7.2] CHAPTER 1 I CHARACTER OPTIONS
+[p72 s7.2] 71
+[p73 s5.5] HUMAN WARLOCä
+[p73 s5.5] OF THE FATHOMLESS
+[p73 s12.9] OTHERWORLDLY PATRONS
+[p73 s9.4] At 1st level, a warlock gains the Otherworldly
+[p73 s9.4] Patron feature, which offers you the choice of a
+[p73 s9.4] subclass. The following options are available to
+[p73 s9.4] you when making that choice: the Fathomless and
+[p73 s9.4] the Genie.
+[p73 s9.8] THE FATHOMLESS
+[p73 s6.9] I ever 1A J.er1tooJ. why ome people et o jittery f.\bo1At
+[p73 s6.9] te tf.\cle . Hf.\ve yolA ever hf.\J. odop!A iiri? O e of the
+[p73 s6.9] few. piece of eviJ.e ce of f.\ be evole + MIAltiver e.
+[p73 s13.9] TASHA
+[p73 s9.4] You have plunged into a pact with the deeps. An
+[p73 s9.4] entity of the ocean, the Elemental Plane of Water,
+[p73 s9.4] or another otherworldly sea now allows you to draw
+[p73 s9.4] on its thalassic power. Is it merely using you to learn
+[p73 s9.4] about terrestrial realms, or does it want you to open
+[p73 s9.4] cosmic floodgates and drown the world?
+[p73 s7.2] 72
+[p73 s7.2] CHA PTER 1 I CHAR ACTER OPTIONS
+[p73 s9.4] Perhaps you were born into a generational cult
+[p73 s9.4] that venerates the Fathomless and its spawn. Or
+[p73 s9.4] you might have been shipwrecked and on the brink
+[p73 s9.4] of drowning when your patron's grasp offered you
+[p73 s9.4] a chance at life. Whatever the reason for your pact,
+[p73 s9.4] the sea and its unknown depths call to you.
+[p73 s9.4] Entities of the deep that might empower a warlock
+[p73 s9.4] include krakens, ancient water elementals, godlike
+[p73 s9.4] hallucinations dreamed into being by kuo-toa, mer
+[p73 s9.4] folk demigods, and sea hag covens.
+[p73 s11.2] EXPANDED SPELL LIST
+[p73 s11.2] 1st-level Fathomless feature
+[p73 s9.4] The Fathomless lets you choose from an expanded
+[p73 s9.4] list of spells when you learn a warlock spell. The
+[p73 s9.4] following spells are added to the warlock spell
+[p73 s9.4] list for you.
+[p73 s10.6] FATHOM LESS EXPANDED SPELLS
+[p73 s10.6] Spell Level
+[p73 s10.6] Spells
+[p73 s8.1] 1st
+[p73 s8.1] create or destroy water, thunderwave
+[p73 s8.1] 2nd
+[p73 s8.1] gust of wind, silence
+[p73 s8.1] 3rd
+[p73 s8.1] lightning bolt, sleet storm
+[p73 s8.1] 4th
+[p73 s8.1] control water, summon elemental
+[p73 s8.1] (water only; a spell in chapter 3)
+[p73 s8.1] 5th
+[p73 s8.1] Bigby's hand (appears as a tentacle),
+[p73 s8.1] cone of cold
+[p73 s11.2] TENTACLE OF THE DEEPS
+[p73 s9.4] 1st-level Fathomless feature
+[p73 s9.4] You can magically summon a spectral tentacle that
+[p73 s9.4] strikes at your foes. As a bonus action, you create a
+[p73 s9.4] 10-foot-long tentacle at a point you can see within
+[p73 s9.4] 60 feet of you. The tentacle lasts for 1 minute or un
+[p73 s9.4] til you use this feature to create another tentacle.
+[p73 s9.4] When you create the tentacle, you can make a me
+[p73 s9.4] lee spell attack against one creature within 10 feet
+[p73 s9.4] of it. On a hit, the target takes 1d8 cold damage, and
+[p73 s9.4] its speed is reduced by 10 feet until the. start of your
+[p73 s9.4] next turn. When you reach 10th level in this class,
+[p73 s9.4] the damage increases to 2d8.
+[p73 s9.4] As a bonus action on your turn, you can move the
+[p73 s9.4] tentacle up to 30 feet and repeat the attack.
+[p73 s9.4] You can summon the tentacle a number of times
+[p73 s9.4] equal to your proficiency bonus, and you regain all
+[p73 s9.4] expended uses when you finish a long rest.
+[p73 s11.2] GIFT OF THE SEA
+[p73 s11.2] 1st-level Fathomless feature
+[p73 s9.4] You gain a swimming speed of 40 feet, and you can
+[p73 s9.4] breathe underwater.
+[p74 s11.2] OCEANIC SOUL
+[p74 s11.2] 6th-level Fathomless feature
+[p74 s9.4] You are now even more at home in the depths. You
+[p74 s9.4] gain resistance to cold damage. In addition, when
+[p74 s9.4] you are fully sub.merged, any creature that is also
+[p74 s9.4] fully submerged can understand your speech, and
+[p74 s9.4] you can understand theirs.
+[p74 s11.2] GUARDIAN COIL
+[p74 s11.2] 6th-level Fathomless feature
+[p74 s9.4] Your Tentacle of the Deeps can defend you and
+[p74 s9.4] others, interposing itself between them and harm.
+[p74 s9.4] When you or a creature you can see takes damage
+[p74 s9.4] while within 10 feet of the tentacle, you can use your
+[p74 s9.4] reaction to choose one of those creatures and re
+[p74 s9.4] duce the damage to that creature by 1d8. When you
+[p74 s9.4] reach 10th level in this class, the damage reduced
+[p74 s9.4] by the tentacle increases to 2d8.
+[p74 s11.2] GRASPING TENTACLES
+[p74 s11.2] 10th-level Fathomless feature
+[p74 s9.4] You learn the spell Evard's black tentacles. It counts
+[p74 s9.4] as a warlock spell for you, but it doesn't count
+[p74 s9.4] against the number of spells you know. You can also
+[p74 s9.4] cast it once without a spell slot, and you regain the
+[p74 s9.4] ability to do so when you finish a long rest.
+[p74 s9.4] Whenever you cast this spell, your patron's magic
+[p74 s9.4] bolsters you, granting you a number of temporary
+[p74 s9.4] hit points equal to your warlock level. Moreover,
+[p74 s9.4] damage can't break your concentration on this spell.
+[p74 s11.2] FATHOMLESS PLUNGE
+[p74 s11.2] 14th-level Fathomless feature
+[p74 s9.4] You can magically open temporary conduits to
+[p74 s9.4] watery destinations. As an action, you can teleport
+[p74 s9.4] yourself and up to five other willing creatures that
+[p74 s9.4] you can see within 30 feet of you. Amid a whirl of
+[p74 s9.4] tentacles, you all vanish and then reappear up to
+[p74 s9.4] 1 mile away in a body of water you've seen (pond
+[p74 s9.4] size or larger) or within 30 feet of it, each of you
+[p74 s9.4] appearing in an unoccupied space within 30 feet of
+[p74 s9.4] the others.
+[p74 s9.4] Once you use this feature, you can't use it again
+[p74 s9.4] until you finish a short or long rest.
+[p74 s10.6] G E N I E EXPAN DED SPELLS
+[p74 s10.6] Spell Level Genie Spells
+[p74 s10.6] Dao Spells
+[p74 s9.8] THE GENIE
+[p74 s8.9] I kMw r Ei  hotA i  i C,re+hAwk i rotAh, btAt whe
+[p74 s8.9] e ie or WArlock offer +otA cheAp re +, YIA .
+[p74 s13.9] TASHA'
+[p74 s9.4] You have made a pact with one of the rarest kinds
+[p74 s9.4] of genie, a noble genie. Such entities rule vast fiefs
+[p74 s9.4] on the Elemental Planes and have great influence
+[p74 s9.4] over lesser genies and elemental creatures. Noble
+[p74 s9.4] genies are varied in their motivations, but most are
+[p74 s9.4] arrogant and wield power that rivals that of lesser
+[p74 s9.4] deities. They delight in turn,ing the table on mortals,
+[p74 s9.4] who often bind genies into servitude, and readily en
+[p74 s9.4] ter into pacts that expand their reach.
+[p74 s9.4] You choose your patron's kind or determine it ran
+[p74 s9.4] domly, using the Genie Kind table.
+[p74 s10.6] G E N I E KI N D
+[p74 s10.6] d4
+[p74 s10.6] Kind
+[p74 s10.6] Element
+[p74 s8.1] Dao
+[p74 s8.1] Earth
+[p74 s8.1] 2
+[p74 s8.1] Djinni
+[p74 s8.1] Air
+[p74 s8.1] 3
+[p74 s8.1] Efreeti
+[p74 s8.1] Fire
+[p74 s8.1] 4
+[p74 s8.1] Ma rid
+[p74 s8.1] Water
+[p74 s11.2] EXPANDED SPELL LIST
+[p74 s11.2] 1st-level Genie feature
+[p74 s9.4] The Genie lets you choose from an expanded list of
+[p74 s9.4] spells when you learn a warlock spell. The Genie
+[p74 s9.4] Expanded Spells table shows the genie spells that
+[p74 s9.4] are added to the warlock spell list for you, along
+[p74 s9.4] with the spells associated in the table with your pa
+[p74 s9.4] tron's kind: dao, djinni, efreeti, or marid.
+[p74 s11.2] GENIE'S VESSEL
+[p74 s11.2] 1st-level Genie feature
+[p74 s9.4] Your patron gifts you a magical vessel that grants
+[p74 s9.4] you a measure of the genie's power. The vessel is
+[p74 s9.4] a Tiny object, and you can use it as a spellcasting
+[p74 s9.4] focus for your warlock spells. You decide what the
+[p74 s9.4] object is, or you can determine what it is randomly
+[p74 s9.4] by rolling on the Genie's Vessel table.
+[p74 s10.6] Djinni Spells
+[p74 s10.6] Efreeti Spells
+[p74 s10.6] Marid Spells
+[p74 s8.1] l st
+[p74 s8.1] detect evil and good
+[p74 s8.1] sanctuary
+[p74 s8.1] thunderwave
+[p74 s8.1] burning hands
+[p74 s8.1] fog cloud
+[p74 s8.1] 2nd
+[p74 s8.1] phantasmal force
+[p74 s8.1] spike growth
+[p74 s8.1] 3rd
+[p74 s8.1] create food and
+[p74 s8.1] meld into stone
+[p74 s8.1] water
+[p74 s8.1] 4th
+[p74 s8.1] phantasmal killer
+[p74 s8.1] stone shape
+[p74 s8.1] 5th
+[p74 s8.1] creation
+[p74 s8.1] wall of stone
+[p74 s8.1] 9th
+[p74 s8.1] wish
+[p74 s9.4] gust of wind
+[p74 s9.4] wind wall
+[p74 s9.4] greater invisibility
+[p74 s9.4] seeming
+[p74 s9.4] scorching ray
+[p74 s9.4] blur
+[p74 s9.4] fireball
+[p74 s9.4] sleet storm
+[p74 s9.4] fire shield
+[p74 s9.4] control water
+[p74 s9.4] flame strike
+[p74 s9.4] cone of cold
+[p74 s7.2] CHAPTER 1 I CHARACTER OPTIONS
+[p74 s7.2] 73
+[p75 s10.6] G E N I E'S VESSEL
+[p75 s10.6] d6
+[p75 s10.6] Vessel
+[p75 s8.1] Oil lamp
+[p75 s8.1] 2
+[p75 s8.1] Urn
+[p75 s8.1] 3
+[p75 s8.1] Ring with a compartment
+[p75 s8.1] 4
+[p75 s8.1] Stoppered bottle
+[p75 s8.1] 5
+[p75 s8.1] Hollow statuette
+[p75 s8.1] 6
+[p75 s8.1] Ornate lantern
+[p75 s9.4] While you are touching the vessel, you can use it
+[p75 s9.4] in the following ways:
+[p75 s9.1] Bottled Respite. As an action, you can magically
+[p75 s9.4] vanish and enter your vessel, which remains
+[p75 s9.4] in the space you left. The interior of the vessel
+[p75 s9.4] is an extradimensional space in the shape of a
+[p75 s9.4] 20-foot-radius cylinder, 20 feet high, and resem
+[p75 s9.4] bles your vessel. The interior is appointed with
+[p75 s9.4] cushions and low tables and is a comfortable
+[p75 s9.4] temperature. While inside, you can hear the area
+[p75 s9.4] around your vessel as if you were in its space. You
+[p75 s7.2] 74
+[p75 s7.2] CHAPTER 1 I CHARACTER OPTIONS
+[p75 s9.4] can remain inside the vessel up to a number of
+[p75 s9.4] hours equal to twice your proficiency bonus. You
+[p75 s9.4] exit the vessel early if you use a bonus action to
+[p75 s9.4] leave, if you die, or if the vessel is destroyed. When
+[p75 s9.4] you exit the vessel, you appear in the unoccupied
+[p75 s9.4] space closest to it. Any objects left in the vessel
+[p75 s9.4] remain there until carried out, and if the vessel is
+[p75 s9.4] destroyed, every object stored there harmlessly
+[p75 s9.4] appears in the unoccupied spaces closest to the
+[p75 s9.4] vessel's former space. Once you enter the vessel,
+[p75 s9.4] you can't enter again until you finish a long rest.
+[p75 s9.4] Genie's Wrath. Once during each of your turns
+[p75 s9.4] when you hit with an attack roll, you can deal ex
+[p75 s9.4] tra damage to the target equal to your proficiency
+[p75 s9.4] bonus. The type of this damage is determined by
+[p75 s9.4] your patron: bludgeoning (dao), thunder (djinni),
+[p75 s9.4] . fire (efreeti), or cold (marid).
+[p75 s9.4] The vessel's AC equals your spell save DC. Its
+[p75 s9.4] hit points equal your warlock level plus your profi
+[p75 s9.4] ciency bonus, and it is immune to poison and psy
+[p75 s9.4] chic damage.

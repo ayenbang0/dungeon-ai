@@ -1,0 +1,262 @@
+# Guild (tasha-s-cauldron-of-everything pp94-96) tables=[{'kind': 'patron', 'name': 'Guild'}]
+[p94 s11.2] CRIMINAL SYNDICATE QUESTS
+[p94 s11.2] Your work as a syndicate member involves more
+[p94 s9.4] than simple street swindles or pickpocketing.
+[p94 s9.4] Someone with your skills cooperates with others
+[p94 s9.4] for greater purposes that offer both dangerous
+[p94 s9.4] risks and splendid rewards. The law of the land
+[p94 s9.4] is your most persistent enemy, but other crimi
+[p94 s9.4] nal syndicates challenge you as well-or become
+[p94 s9.4] your targets.
+[p94 s9.4] The Criminal Syndicate Quests table explores
+[p94 s9.4] what kind of work you do for the organization.
+[p94 s10.6] CRI M I NAL SYN DICATE QU ESTS
+[p94 s10.6] d6 Quest
+[p94 s10.6] Acquisition and Retrieval. You acquire assets for the
+[p94 s8.1] syndicate. You steal important documents or clear
+[p94 s8.1] out locations for use as hideouts.
+[p94 s8.1] 2
+[p94 s8.1] Heists. You plan and execute elaborate robberies
+[p94 s8.1] that require the combined skills of your team.
+[p94 s8.1] 3
+[p94 s8.1] Gang Warfare. You ensure that no other crime syn
+[p94 s8.1] dicate gains a significant foothold in your territory.
+[p94 s8.1] 4
+[p94 s8.1] Enforcement. You keep the corrupt, headstrong, and
+[p94 s8.1] avaricious members of your syndicate in line with
+[p94 s8.1] the goals and rules of the organization.
+[p94 s8.1] 5
+[p94 s8.1] Assassination. You dispatch prominent people-the
+[p94 s8.1] sort who have numerous bodyguards and elaborate
+[p94 s8.1] security systems to circumvent.
+[p94 s8.1] 6
+[p94 s8.1] Topple the Powerful. Your syndicate is criminal and
+[p94 s8.1] your methods illegal, but your goals are righteous.
+[p94 s8.1] You help people who are powerless against exploita
+[p94 s8.1] tion by the powerful.
+[p94 s9.8] GUILD
+[p94 s9.6] T here'\ power i 1roi.tp\. o e bee\ A pe\t, b1.1t Mboǿ+
+[p94 s9.6] me\\e\ with the \wArm.
+[p94 s2.8] '
+[p94 s2.8] TASHA
+[p94 s9.4] Your group has ties to a powerful consortium of
+[p94 s9.4] professionals who work together for mutual benefit.
+[p94 s9.4] You might be long-time members of such a guild, de
+[p94 s9.4] scended from a family of crafters or merchants from
+[p94 s9.4] which you inherited membership, or perhaps you're
+[p94 s9.4] working to earn entrance on your own merits. If you
+[p94 s9.4] serve the guild's interests well, it promises to take
+[p94 s9.4] care of you. Guilds hate to waste valuable assets,
+[p94 s9.4] after all-that's just bad business.
+[p94 s11.2] TYPES OF GUILD
+[p94 s11.2] The guild structure covers a swath of business ven
+[p94 s9.4] tures, differentiated by their specialty. A conglom
+[p94 s9.4] erate of blacksmiths, jewelers, carpenters, tailors,
+[p94 s9.4] alchemists, scribes, and sages all could organize as
+[p94 s9.4] a guild. Whatever their trade, these experts share
+[p94 s9.4] contacts, exchange resources such as materials or
+[p94 s9.4] tools, and leverage their collective influence to affect
+[p94 s9.4] politics for their benefit. Alternatively, merchants
+[p94 s9.4] and other business owners might also organize into
+[p94 s9.4] guilds. Merchant barons who effectively rule a city
+[p94 s9.4] or nation through iron-clad control of the economy
+[p94 s9.4] or a network of innkeepers who share news and
+[p94 s9.4] supply routes could both represent guild patrons.
+[p94 s9.4] A guild could even embody a more sinister group,
+[p94 s9.4] such as one that deals in terrifying wares like
+[p94 s9.4] deadly monsters, dangerous knowledge, or souls.
+[p94 s9.4] Roll or pick from the Guild Types table to deter
+[p94 s9.4] mine the general sort of organization you oper
+[p94 s9.4] ate within.
+[p94 s10.6] G U I LD TYPES
+[p94 s10.6] d6 Guild
+[p94 s10.6] Crafters' Guild. This conglomerate of artisans pools
+[p94 s8.1] its resources and influence to ensure a steady ex
+[p94 s8.1] change of gold for its crafts.
+[p94 s8.1] 2
+[p94 s8.1] Merchant Consortium. These entrepreneurs don't
+[p94 s8.1] create the wares they peddle, instead specializing in
+[p94 s8.1] linking products to prospective owners. If they don't
+[p94 s8.1] have it, they find it.
+[p94 s8.1] 3
+[p94 s8.1] Miracle Makers' Association. The magically inclined
+[p94 s8.1] crafters of this guild specialize in imbuing physical
+[p94 s8.1] goods with magical effects. Rumor has it they can
+[p94 s8.1] strip the magic from existing enchanted items and
+[p94 s8.1] might be willing to buy or trade adventurers' spoils.
+[p94 s8.1] 4
+[p94 s8.1] Moneychangers. These merchants deal in all forms
+[p94 s8.1] of currency, acting as bankers, loan agents, and cru
+[p94 s8.1] cial contacts for adventurers and other individuals
+[p94 s8.1] who deal with large sums of wealth. They exchange
+[p94 s8.1] coin for gemstones as readily as they find buyers for
+[p94 s8.1] historical relics and recovered art.
+[p94 s8.1] 5
+[p94 s8.1] Philosophical Faction. These like-minded individuals
+[p94 s8.1] follow specific teachi ngs, spreading word of their
+[p94 s8.1] expertise through their services and training.
+[p94 s8.1] 6
+[p94 s8.1] Identity Traders. These enigmatic dealers buy and
+[p94 s8.1] sell documents, memories, and the trappings of
+[p94 s8.1] thoroughly lived lives, selling them to those in need
+[p94 s8.1] of the ultimate fresh start.
+[p94 s7.2] CHAPT E R 2 I GROUP PATRONS
+[p94 s7.2] 93
+[p95 s11.2] GUILD PERKS
+[p95 s11.2] With a guild as your group's patron, you gain the
+[p95 s11.2] following perks. These perks require an annual
+[p95 s11.2] contribution of 15 gp paid to the guild (replacing the
+[p95 s11.2] 5 gp per month cost for characters with the Guild
+[p95 s11.2] Artisan background). These dues fund the guild's
+[p95 s11.2] services and activities.
+[p95 s8.4] Accommodations. You can stay at your organi
+[p95 s8.4] zation's guildhall. The rooms are comparable to
+[p95 s8.4] those in a comfortable inn, but at a modest price (5
+[p95 s8.4] sp per day).
+[p95 s8.4] Equipment. You can requisition the use of spe
+[p95 s8.4] cialized tools, laboratories, libraries, or other craft
+[p95 s8.4] ing space and equipment to use within the guildhall.
+[p95 s8.4] When you make an ability check with a set of arti
+[p95 s8.4] san's tools using the guild's equipment, add double
+[p95 s8.4] your normal proficiency bonus to the check.
+[p95 s8.4] Resources. You can leverage the guild's exten
+[p95 s8.4] sive contacts to locate exotic materials for crafting,
+[p95 s8.4] spell components, or magic items, or buyers for
+[p95 s8.4] them (a downtime activity in the Dungeon Master's
+[p95 s8.4] Guide and Xanathar's Guide to Everything). You
+[p95 s8.9] 94
+[p95 s8.9] CHAPTER 2 I GROU P PATRONS
+[p95 s9.4] can locate or sell legal commodities using the
+[p95 s9.4] guild's resources, and any prices tip in your favor by
+[p95 s9.4] 10 percent.
+[p95 s9.4] Training. The guild retains knowledgeable tutors
+[p95 s9.4] in subjects pertinent to its interests. When you un
+[p95 s9.4] dertake the training downtime activity (as described
+[p95 s9.4] in the Player's Handbook and Xanathar's Guide to
+[p95 s9.4] Everything), the training takes half as long if you
+[p95 s9.4] are studying a subject the guild specializes in. The
+[p95 s9.4] DM decides if the guild has tutors available for a
+[p95 s9.4] given subject.
+[p95 s11.2] GUILD CONTACT
+[p95 s11.2] Even as a member in good standing of the guild,
+[p95 s11.2] you can't simply stroll up to the guild master and
+[p95 s11.2] d.emand their attention. Your superiors within the
+[p95 s11.2] guild manage work contracts, request the use of
+[p95 s11.2] guild resources, and facilitate getting your group
+[p95 s11.2] in contact with the right people to assist their
+[p95 s11.2] interests.
+[p95 s9.4] Roll or pick from the Guild Contact table to deter
+[p95 s9.4] mine your immediate contact within the guild.
+[p96 s10.6] G U I LD CONTACT
+[p96 s10.6] d6 Contact
+[p96 s10.6] The Perfectionist. Your contact is a skilled but ob
+[p96 s8.1] sessive creator consumed with the quest to create
+[p96 s8.1] something perfect that will define their life's work
+[p96 s8.1] and secure their legacy. They lose sight of right and
+[p96 s8.1] wrong in pursuit of the finest materials and exciting
+[p96 s8.1] opportunities.
+[p96 s8.1] 2 .Attentive Overseer. A guild representative takes
+[p96 s8.1] personal interest in your group's tasks. They follow
+[p96 s8.1] your exploits and know of your adventures before
+[p96 s8.1] you return to report. Despite the unsettling depth
+[p96 s8.1] of their knowledge, they seem genuinely eager to
+[p96 s8.1] shepherd your work.
+[p96 s8.1] 3
+[p96 s8.1] Hidden Benefactor. Whoever your contact is, they
+[p96 s8.1] don't communicate directly. They send messages
+[p96 s8.1] via couriers or letters. No one in the guild knows
+[p96 s8.1] who the contact is, or if they do, they aren't telling
+[p96 s8.1] you. Regardless, the contact's information is good,
+[p96 s8.1] and they pay on time.
+[p96 s8.1] 4
+[p96 s8.1] Discerning Mentor. No matter how well you per
+[p96 s8.1] form, or how perfect your creations, nothing is ever
+[p96 s8.1] good enough for this contact. They point out every
+[p96 s8.1] flaw and missed opportunity. Are they bitter, lashing
+[p96 s8.1] out at anyone around them, or do they recognize
+[p96 s8.1] your potential and try to push you to greatness?
+[p96 s8.1] 5
+[p96 s8.1] Golem Guide. Your guild contact is the soul of a
+[p96 s8.1] long-dead artisan preserved in a construct body.
+[p96 s8.1] This golem is wise and knowledgeable, but it has
+[p96 s8.1] difficulty grasping the passage of time and the state
+[p96 s8.1] of the world compared to its original era.
+[p96 s8.1] 6
+[p96 s8.1] Fallen Muse. Your contact is a fallen celestial.
+[p96 s8.1] Whether they regret their transgressions or hunger
+[p96 s8.1] for vengeance, they provide divine inspiration and
+[p96 s8.1] guidance to you and to the guild. Somehow your
+[p96 s8.1] group and the guild inspire their hope for ascension.
+[p96 s11.2] GUILD REPRESENTATIVES
+[p96 s11.2] As a guild member, you might be a professional
+[p96 s11.2] who works directly toward the guild's specialty or
+[p96 s11.2] whose fortunes align with the guild's interests. Al
+[p96 s11.2] ternatively, you could provide the guild with services
+[p96 s11.2] to which their members aren't suited. For example,
+[p96 s11.2] guards, explorers, negotiators, and spies can be
+[p96 s11.2] useful to a guild, whether its interests lie in trade
+[p96 s11.2] goods, entertainment, or more questionable ven
+[p96 s11.2] tures. Whether a guild operates entirely within the
+[p96 s11.2] law and how public its interests are also influences
+[p96 s11.2] which of your skills it deems most valuable.
+[p96 s9.4] The Guild Representative Roles table suggests po
+[p96 s9.4] sitions you might fill in a guild and the backgrounds
+[p96 s9.4] frequently associated with each role.
+[p96 s10.6] G U I LD REPRESENTATIVE ROLES
+[p96 s10.6] Role
+[p96 s8.1] Researcher
+[p96 s8.1] Negotiator
+[p96 s8.1] Saboteur
+[p96 s8.1] Guard
+[p96 s8.1] Explorer
+[p96 s8.1] Expert
+[p96 s11.2] GUILD QUESTS
+[p96 s10.6] Backgrounds
+[p96 s8.1] Acolyte, Entertainer, Guild Artisan,
+[p96 s8.1] Sage
+[p96 s8.1] Charlatan, Entertainer, Guild Artisan,
+[p96 s8.1] Noble, Sailor
+[p96 s8.1] Charlatan, Criminal, Guild Artisan,
+[p96 s8.1] Soldier, Urchin
+[p96 s8.1] Criminal, Folk Hero, Outlander,
+[p96 s8.1] Sailor, Soldier
+[p96 s8.1] Acolyte, Folk Hero, Guild Artisan,
+[p96 s8.1] Outlander, Sailor
+[p96 s8.1] Any
+[p96 s9.4] As a member of the guild, you're called on to ply
+[p96 s9.4] your skills in the organization's service. You are
+[p96 s9.4] required to undertake various tasks, either for the
+[p96 s9.4] guild's benefit or on behalf of an influential client.
+[p96 s9.4] Competition is fierce in the business world, and the
+[p96 s9.4] challenges presented by rivals or circumstances can
+[p96 s9.4] pressure you into dealings you find distasteful.
+[p96 s9.4] The Guild Quests table presents a few options for
+[p96 s9.4] the sorts of work the guild requires of you.
+[p96 s10.6] GUILD QU ESTS
+[p96 s10.6] d6 Quest
+[p96 s10.6] Deliver Goods. You need to deliver an order to an
+[p96 s8.1] important customer or partner of the guild. The de
+[p96 s8.1] livery must arrive by a critical deadline-regardless
+[p96 s8.1] of who or what tries to stop you.
+[p96 s8.1] 2
+[p96 s8.1] Acquire Materials. Your guild requires materials
+[p96 s8.1] that are rare and difficult to procure, either for a
+[p96 s8.1] guild project or for a paying client. Your group must
+[p96 s8.1] gather the missing components from a dangerous
+[p96 s8.1] location or a recalcitrant owner while outpacing a
+[p96 s8.1] rival to the prize.
+[p96 s8.1] 3
+[p96 s8.1] Eliminate a Rival. A competitor has humiliated the
+[p96 s8.1] guild one too many times, and it's time for that to
+[p96 s8.1] stop. Your group is charged with assuring the rival
+[p96 s8.1] never darkens the guild's reputation again. Can you
+[p96 s8.1] trick them into permanent disgrace, or must you
+[p96 s8.1] resort to more direct methods?
+[p96 s8.1] 4
+[p96 s8.1] The Masterpiece. An exquisite work of art for an
+[p96 s8.1] influential client, either created by your guild or ac
+[p96 s8.1] quired through agents, has gone missing. You must
+[p96 s8.1] track down its whereabouts and secure it before
+[p96 s8.1] time runs out and the guild suffers a penalty.
+[p96 s7.2] C HAPTER 2 I GROUP PATRONS
+[p96 s7.2] 95

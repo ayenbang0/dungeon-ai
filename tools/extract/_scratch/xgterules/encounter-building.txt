@@ -1,0 +1,605 @@
+# Encounter Building (xanathar-s-guide-to-everything pp89-91) tables=[{'kind': 'grid', 'name': 'Solo Monster Challenge Rating', 'columns': ['Character Level', '4 Characters', '5 Characters', '6 Characters']}, {'kind': 'grid', 'name': 'Multiple Monsters (Levels 1-5)', 'columns': ['Character Level', 'CR 1/8', 'CR 1/4', 'CR 1/2', 'CR 1', 'CR 2', 'CR 3']}, {'kind': 'grid', 'name': 'Multiple Monsters (Levels 6-10)', 'columns': ['Character Level', 'CR 1/2', 'CR 1', 'CR 2', 'CR 3', 'CR 4', 'CR 5']}, {'kind': 'grid', 'name': 'Multiple Monsters (Levels 11-15)', 'columns': ['Character Level', 'CR 1', 'CR 2', 'CR 3', 'CR 4', 'CR 5', 'CR 6', 'CR 7']}, {'kind': 'grid', 'name': 'Multiple Monsters (Levels 16-20)', 'columns': ['Character Level', 'CR 2', 'CR 3', 'CR 4', 'CR 5', 'CR 6', 'CR 7', 'CR 8']}]
+[p89 s9.9] ber of rows a cone contains, divide its length by 5. For
+[p89 s9.9] example, a 30-foot cone contains six rows.
+[p89 s9.7] Here's how to create the rows. Starting with a square
+[p89 s9.7] adjacent to the cone's point of origin, place one token.
+[p89 s9.7] The square can be orthogonally or diagonally adjacent
+[p89 s9.6] to the point of origin. In every row beyond that one,
+[p89 s9.6] place as many tokens as you placed in the previous row,
+[p89 s9.6] plus one more token. Place this row's tokens so that
+[p89 s9.6] their squares each share a side with a square in the
+[p89 s9.6] previous row. If the cone is orthogonally adjacent to the
+[p89 s9.6] point of origin, you'll have one more token to place in the
+[p89 s9.6] row; place it on one end or the other of the row you just
+[p89 s9.6] created (you don't have to pick the side chosen in dia-
+[p89 s9.6] gram 2.5). Keep placing tokens in this way until you've
+[p89 s9.6] created all of the cone's rows.
+[p89 s10.3] Lines. A line can extend from its source orthogonally
+[p89 s10.3] or diagonally, as shown in diagram 2.6.
+[p89 s14.8] ENCOUNTER BUILDING
+[p89 s14.8] This section introduces new guidelines on building com-
+[p89 s14.8] bat encounters for an adventure. They are an alternative
+[p89 s14.8] to the rules in "Creating Encounters" in chapter 3 of the
+[p89 s14.8] Dungeon Master's Guide. This approach uses the same
+[p89 s9.9] math that underlies the rules presented in that book, but
+[p89 s9.9] it makes a few adjustments to the way that math is pre-
+[p89 s9.9] sented to produce a more flexible system.
+[p89 s9.9] This encounter-building system assumes that, as DM,
+[p89 s9.9] you want to have a clear understanding of the threat
+[p89 s9.6] posed by a group of monsters. It will be useful to you if
+[p89 s9.6] you want to emphasize combat in your adventure, if you
+[p89 s9.6] want to ensure that a foe isn't too deadly for a group of
+[p89 s9.6] characters, and if you want to understand the relation-
+[p89 s9.6] ship between a character's level and a monster's chal-
+[p89 s9.6] lenge rating.
+[p89 s9.6] Building an encounter using these guidelines follows
+[p89 s9.6] a series of steps.
+[p89 s11.3] STEP l: ASSESS THE CHARACTERS
+[p89 s9.6] To build an encounter using this system, first take stock
+[p89 s9.6] of the player characters. This system uses the charac-
+[p89 s9.6] ters' levels to determine the numbers and challenge
+[p89 s9.6] ratings of creatures you can pit them against without
+[p89 s9.6] making a fight too hard or too easy. Even though char-
+[p89 s9.6] acter level is important, you should also take note of
+[p89 s9.6] each character's hit point maximum and saving throw
+[p89 s9.6] modifiers, as well as how much damage the mightiest
+[p89 s9.6] characters can deal with a single attack. Character level
+[p89 s9.6] and challenge rating are good for defining the difficulty
+[p89 s9.6] of an encounter, but they don't tell the whole story. You'll
+[p89 s9.6] make use of these additional character statistics when
+[p89 s9.6] you select monsters for an encounter in step 4.
+[p89 s11.4] STEP 2: CHOOSE ENCOUNTER SIZE
+[p89 s9.8] Determine whether you want to create a battle that pits
+[p89 s9.8] one creature against the characters , or if you want to
+[p89 s9.8] use multiple monsters. If the fight is against a single
+[p89 s9.8] opponent, your best candidate for that foe is one of the
+[p89 s9.8] game's legendary creatures, which are designed to fill
+[p89 s9.8] this need. If the battle involves multiple monsters, de-
+[p89 s9.8] cide roughly how many creatures you want to use before
+[p89 s9.8] continuing with step 3.
+[p89 s11.3] STEP 3: DETERMINE NUMBERS AND
+[p89 s11.3] CHALLENGE RATINGS
+[p89 s9.6] The process for building fights that feature only one leg-
+[p89 s9.6] endary monster is simple. The Solo Monster Challenge
+[p89 s9.6] Rating table shows you which cha llenge rating (CR) to
+[p89 s9.6] use for a legendary creature opposing a party of four to
+[p89 s9.6] six characters, creating a satisfying but difficult battle.
+[p89 s9.6] For example, for a party of five 9th-level characters, a
+[p89 s9.6] CR 12 legendary creature makes an optimal encounter.
+[p89 s9.8] For a more perilous battle, match up the characters
+[p89 s9.8] with a legendary creature whose cha llenge rating is 1 or
+[p89 s9.8] 2 higher than optimal. For an easy fight, use a legendary
+[p89 s9.8] creature whose challenge rating is 3 or more lower than
+[p89 s9.8] the challenge rating for an optimal encounter.
+[p89 s8.4] SOLO MONSTER CHALLENGE RATING
+[p89 s9.3] Character
+[p89 s9.3] Party Siz
+[p89 s9.3] level
+[p89 s9.3] 6 Characters
+[p89 s9.3] S Characters
+[p89 s9.3] 4 Characters
+[p89 s9.3] 1st
+[p89 s9.3] 2
+[p89 s9.3] 2
+[p89 s9.3] 2nd
+[p89 s9.3] 4
+[p89 s9.3] 3
+[p89 s9.3] 2
+[p89 s9.3] 3rd
+[p89 s9.3] 5
+[p89 s9.3] 4
+[p89 s9.3] 3
+[p89 s9.3] 4th
+[p89 s9.3] 6
+[p89 s9.3] 5
+[p89 s9.3] 4
+[p89 s9.3] 5th
+[p89 s9.3] 9
+[p89 s9.3] 8
+[p89 s9.3] 7
+[p89 s9.3] 6th
+[p89 s9.3] 10
+[p89 s9.3] 9
+[p89 s9.3] 8
+[p89 s9.3] 7th
+[p89 s9.3] 11
+[p89 s9.3] 10
+[p89 s9.3] 9
+[p89 s9.3] 8th
+[p89 s9.3] 12
+[p89 s9.3] 11
+[p89 s9.3] 10
+[p89 s9.3] 9th
+[p89 s9.3] 13
+[p89 s9.3] 12
+[p89 s9.3] 11
+[p89 s9.3] 10th
+[p89 s9.3] 14
+[p89 s9.3] 13
+[p89 s9.3] 12
+[p89 s9.3] 11th
+[p89 s9.3] 15
+[p89 s9.3] 14
+[p89 s9.3] 13
+[p89 s9.3] 12th
+[p89 s9.3] 17
+[p89 s9.3] 16
+[p89 s9.3] 15
+[p89 s9.3] 13th
+[p89 s9.3] 18
+[p89 s9.3] 17
+[p89 s9.3] 16
+[p89 s9.3] 14th
+[p89 s9.3] 19
+[p89 s9.3] 18
+[p89 s9.3] 17
+[p89 s9.3] 15th
+[p89 s9.3] 20
+[p89 s9.3] 19
+[p89 s9.3] 18
+[p89 s9.3] 16th
+[p89 s9.3] 21
+[p89 s9.3] 20
+[p89 s9.3] 19
+[p89 s9.3] 17th
+[p89 s9.3] 22
+[p89 s9.3] 21
+[p89 s9.3] 20
+[p89 s9.3] 18th
+[p89 s9.3] 22
+[p89 s9.3] 21
+[p89 s9.3] 20
+[p89 s9.3] 19th
+[p89 s9.3] 23
+[p89 s9.3] 22
+[p89 s9.3] 21
+[p89 s9.3] 20th
+[p89 s9.3] 24
+[p89 s9.3] 23
+[p89 s9.3] 22
+[p89 s11.0] If your encounter features multiple monsters, bala nc-
+[p89 s11.0] ing it takes a little more work. Refer to the Multiple
+[p89 s11.0] Monsters tables, which are broken up by level ranges,
+[p89 s11.0] providing information for how to balance encounters for
+[p89 s11.0] characters of 1st-5th level, 6th-10th level, 11th-15th
+[p89 s11.0] level, and 16th-20th level.
+[p89 s9.9] First, you need to note the challenge rating for each
+[p89 s9.9] creature the party will face. Then, to create your encoun-
+[p89 s9.9] ter, find the level of each character on the appropriate ta-
+[p89 s9.9] ble. Each table shows what a single character of a given
+[p89 s9.9] level is equivalent to in terms of challenge rating-a
+[p89 s9.9] value represented by a ratio that compares numbers of
+[p89 s9.9] characters to a single monster ranked by challenge rat-
+[p89 s9.9] ing. The first number in each expression is the number
+[p89 s9.9] of characters of the given level. The second number tells
+[p89 s9.9] how many monsters of the listed cha llenge rating those
+[p89 s9.9] characters are equivalent to.
+[p90 s9.8] For example, reading the row for 1st-level characters
+[p90 s9.8] from the 1st-5th Level table, we see that one 1st-level
+[p90 s9.8] character is the equiva lent of two CR 1/8 monsters or
+[p90 s9.8] one CR 1/4 monster. The ratio reverses for higher cha l-
+[p90 s9.8] lenge ratings, where a single monster is more powerful
+[p90 s9.8] than a single 1st-level character. One CR 1/2 creature is
+[p90 s9.8] equivalent to three 1st-level characters, while one CR 1
+[p90 s9.8] opponent is equivalent to five.
+[p90 s9.8] Let's say you have a party of four 3rd-level characters.
+[p90 s9.8] Using the table, you can see that one CR 2 foe is a good
+[p90 s9.8] match for the entire party, but that the characters w ill
+[p90 s9.8] likely have a hard time handling a CR 3 creature.
+[p90 s9.8] Using the same guidelines, you can mix and match
+[p90 s9.8] challenge ratings to put together a group of creatures
+[p90 s9.8] to oppose four 3rd-level characters. For example, you
+[p90 s9.8] could select one CR 1 creature. That's worth two 3rd-
+[p90 s9.8] level characters, leaving you with two characters' worth
+[p90 s9.8] of mons ters to allocate. You could then add two CR 1/4
+[p90 s9.8] monsters to account for one other character and one CR
+[p90 s9.8] 1/2 mons ter to account for the final character. In total,
+[p90 s9.8] your encounter has one CR 1, one CR 1/2, and two CR
+[p90 s9.5] 1/4 creatures.
+[p90 s9.5] For groups in which the characters are of different lev-
+[p90 s9.5] els, you have two options. You can group all characters
+[p90 s9.5] of the same level. together, match them with monsters,
+[p90 s9.5] and then combine all the creatures into one encounter.
+[p90 s9.5] Alternatively, you can determine the group's average
+[p90 s9.5] level and treat each character as being of that level for
+[p90 s9.5] the purpose of selecting appropriate monsters.
+[p90 s9.7] The above guidelines a re designed to create a fight
+[p90 s9.7] that will challenge a party while still being winnable.
+[p90 s9.7] If you want to create an easier encounter that w ill
+[p90 s9.7] challenge characters but not threaten to defeat them,
+[p90 s9.7] you can treat the party as if it were roughly one-third
+[p90 s9.8] smaller than it is. For example, to make an easy encoun-
+[p90 s9.8] ter for a party of five characters, put them up against
+[p90 s9.8] monsters that would be a tough fight for three charac-
+[p90 s9.8] ters. Likewise, you can treat the party as up to ha lf again
+[p90 s9.8] larger to build a battle that is potentially deadly, though
+[p90 s9.8] still not likely to be an automatic defeat. A party of four
+[p90 s9.8] characters facing an encounter designed for six charac-
+[p90 s9.8] ters would fall into this category.
+[p90 s9.0] WEAK MONSTERS AND HIGH-LEVEL
+[p90 s8.9] CHARACTERS
+[p90 s8.9] To save space on the tables and keep them simple, some
+[p90 s8.9] of the lower challenge ratings are missing from the high-
+[p90 s8.9] er-level tables. For low challenge ratings not appearing
+[p90 s8.9] on the table, assume a 1:12 ratio, indicating that twelve
+[p90 s8.9] creatures of those challenge ratings are equivalent to
+[p90 s8.9] one character of a specific level.
+[p90 s10.2] STEP 4: SELECT MONSTERS
+[p90 s9.5] After using the tables from the previous step to deter-
+[p90 s9.5] mine the challenge ratings of the monsters in your en-
+[p90 s9.5] counter, you're ready to pick individual monsters. This
+[p90 s9.5] process is more of an art than a science.
+[p90 s9.5] In addition to assessing monsters by challenge rating,
+[p90 s9.5] it's important to look at how certain monsters might
+[p90 s5.0] IA,/\c,"'c,~i"'~ c, tol o{ .,,..i..,.io"'s is IAc.rJ..
+[p90 s8.7] l\01.A ,..,.J. I.At ~·Ui"'~ ,,,,.,J. .,..,.J. •c.ti"'~ IAc.t{ o{ llA ........
+[p90 s8.7] ll' s tc,sitr if '101.A cc,"' Lu1t G"' ''1' o"' <c,clA o"''·
+[p90 s9.7] So stick witlA l,.._, <l<v<"' lots· 0
+[p91 s8.4] MULTIPLE MONSTERS: lST-STH LEVEL
+[p91 s8.9] Character
+[p91 s8.9] ---------...hallenge Rating·-------
+[p91 s8.8] Level
+[p91 s8.8] 1st
+[p91 s8.8] 2nd
+[p91 s8.6] 3rd
+[p91 s8.6] 4th
+[p91 s8.6] 5th
+[p91 s9.2] 1/8
+[p91 s8.5] 1:2
+[p91 s8.5] 1:3
+[p91 s8.5] 1:5
+[p91 s8.5] 1:8
+[p91 s8.5] 1 :12
+[p91 s8.3] 1 /4
+[p91 s8.3] 1/2
+[p91 s8.3] 1
+[p91 s7.9] 5:1
+[p91 s7.9] 3:1
+[p91 s8.1] 2
+[p91 s8.1] 3
+[p91 s8.3] 1 :1
+[p91 s8.5] 1:2
+[p91 s8.5] 1:2
+[p91 s8.5] 1:4
+[p91 s8.5] 1:8
+[p91 s8.1] 3:1
+[p91 s8.6] 1 :1
+[p91 s8.6] 6:1
+[p91 s8.6] 1 :1
+[p91 s8.6] 2:1
+[p91 s8.6] 4:1
+[p91 s8.6] 6:1
+[p91 s8.6] 1:2
+[p91 s8.6] 1:1
+[p91 s8.6] 2:1
+[p91 s8.6] 4:1
+[p91 s8.5] 1:4
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.4] MULTIPLE MONSTERS: 6TH-10TH LEVEL
+[p91 s7.8] 4
+[p91 s8.0] 6:1
+[p91 s7.9] 3:1
+[p91 s8.1] 5
+[p91 s8.5] 5:1
+[p91 s8.5] 6
+[p91 s8.2] 6:1
+[p91 s8.9] Character
+[p91 s8.9] ------------Challenge Rating·------------
+[p91 s8.8] Level
+[p91 s8.5] 6th
+[p91 s8.5] 7th
+[p91 s8.5] 8th
+[p91 s8.5] 9th
+[p91 s8.5] 10th
+[p91 s9.1] 1/8
+[p91 s9.1] 1 :12
+[p91 s9.1] 1:12
+[p91 s8.5] 1:12
+[p91 s8.5] 1 :12
+[p91 s8.5] 1 :12
+[p91 s9.1] 1/4
+[p91 s9.1] 1:9
+[p91 s9.1] 1:12
+[p91 s8.5] 1:12
+[p91 s8.5] 1:12
+[p91 s8.5] 1:12
+[p91 s8.8] 1/2
+[p91 s8.8] 1:5
+[p91 s8.8] 1:6
+[p91 s8.5] 1:7
+[p91 s8.5] 1:8
+[p91 s8.5] 1:10
+[p91 s8.3] 1
+[p91 s8.5] 1:2
+[p91 s8.5] 1:3
+[p91 s8.5] 1:4
+[p91 s8.5] 1:4
+[p91 s8.5] 1:5
+[p91 s8.1] 2
+[p91 s8.6] 1 :1
+[p91 s8.6] l :1
+[p91 s8.5] 1:2
+[p91 s8.5] 1:2
+[p91 s8.5] 1:2
+[p91 s8.4] MULTIPLE MONSTERS: llTH-lSTH LEVEL
+[p91 s8.4] 3
+[p91 s8.4] 4
+[p91 s8.4] 5
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 4:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 1 :1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s7.9] 1:1
+[p91 s7.9] 1:1
+[p91 s7.9] 2:1
+[p91 s8.6] 1 :1
+[p91 s8.6] 1 :1
+[p91 s8.6] 2:1
+[p91 s8.5] 6
+[p91 s8.5] 5:1
+[p91 s8.2] 4:1
+[p91 s8.1] 3:1
+[p91 s8.1] 3:1
+[p91 s8.2] 2:1
+[p91 s8.5] 7
+[p91 s8.0] 6:1
+[p91 s8.1] 5:1
+[p91 s8.2] 4:1
+[p91 s8.2] 4:1
+[p91 s7.9] 3:1
+[p91 s8.4] 8
+[p91 s8.2] 6:1
+[p91 s7.9] 5:1
+[p91 s8.0] 4:1
+[p91 s8.1] 9
+[p91 s8.0] 6:1
+[p91 s7.9] 5:1
+[p91 s8.7] 10
+[p91 s8.0] 6:1
+[p91 s8.9] Character
+[p91 s8.9] Level
+[p91 s16.3] --------------\.hallenge Rating•-------------
+[p91 s8.4] 1
+[p91 s8.4] 2
+[p91 s8.4] 3
+[p91 s8.4] 4
+[p91 s8.4] 5
+[p91 s8.4] 6
+[p91 s8.0] 2:1
+[p91 s8.0] 2:1
+[p91 s8.6] 1 :1
+[p91 s8.6] 1 :1
+[p91 s8.1] 1 :1
+[p91 s9.1] 7
+[p91 s9.1] 8
+[p91 s9.1] 9
+[p91 s9.1] 10
+[p91 s9.1] 11
+[p91 s9.1] 12
+[p91 s9.1] 13
+[p91 s9.1] 14
+[p91 s9.1] 15
+[p91 s8.8] 11th
+[p91 s8.8] 12th
+[p91 s8.8] 13th
+[p91 s8.8] 14th
+[p91 s8.5] 15th
+[p91 s8.5] 1:6
+[p91 s8.5] 1:3
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 4:1
+[p91 s8.5] 5:1
+[p91 s8.5] 6:1
+[p91 s8.5] 1:8
+[p91 s8.5] 1:3
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 3:1
+[p91 s8.5] 4:1
+[p91 s8.5] 5:1
+[p91 s8.5] 6:1
+[p91 s8.1] 5:1
+[p91 s8.2] 4:1
+[p91 s8.2] 4:1
+[p91 s8.5] 1:9
+[p91 s8.5] 1:4
+[p91 s8.5] 1:2
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 3:1
+[p91 s8.5] 4:1
+[p91 s8.5] 6:1
+[p91 s7.9] 5:1
+[p91 s7.9] 5:1
+[p91 s7.9] 1:10
+[p91 s7.9] 1:4
+[p91 s7.9] 1:3
+[p91 s7.9] 1:2
+[p91 s7.9] 1:1
+[p91 s7.9] 1:12
+[p91 s7.9] 1:5
+[p91 s7.9] 1:3
+[p91 s7.9] 1:2
+[p91 s7.9] 1:1
+[p91 s8.3] MULTIPLE MONSTERS: 16TH-20TH LEVEL
+[p91 s8.5] 2:1
+[p91 s8.5] 1 :1
+[p91 s7.9] 2:1
+[p91 s7.9] 2:1
+[p91 s8.1] 3:1
+[p91 s8.0] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 4:1
+[p91 s7.9] 3:1
+[p91 s7.9] 3:1
+[p91 s8.0] 6:1
+[p91 s7.9] 5:1
+[p91 s7.9] 6:1
+[p91 s8.9] Character
+[p91 s8.7] Level
+[p91 s8.9] -----------------Challenge Rating·-----------------
+[p91 s8.4] 2
+[p91 s8.4] 3
+[p91 s8.4] 4
+[p91 s8.4] 5
+[p91 s8.4] 6
+[p91 s8.4] 7
+[p91 s8.4] 8
+[p91 s8.2] 2:1
+[p91 s8.6] 1 :1
+[p91 s8.1] 1 :1
+[p91 s8.3] l :1
+[p91 s8.6] 1 :1
+[p91 s8.3] 9
+[p91 s8.3] 10
+[p91 s8.3] 11
+[p91 s8.3] 12
+[p91 s8.3] 13
+[p91 s8.3] 14
+[p91 s7.9] 5:1
+[p91 s8.2] 4:1
+[p91 s8.2] 4:1
+[p91 s7.9] 3:1
+[p91 s7.9] 3:1
+[p91 s8.5] 15
+[p91 s7.9] 5:1
+[p91 s7.9] 4:1
+[p91 s8.2] 4:1
+[p91 s8.5] 4:1
+[p91 s7.9] 3:1
+[p91 s8.8] 16
+[p91 s8.2] 6:1
+[p91 s8.1] 5:1
+[p91 s7.9] 5:1
+[p91 s8.2] 4:1
+[p91 s8.2] 4:1
+[p91 s8.7] 17
+[p91 s8.7] 18
+[p91 s8.7] 19
+[p91 s8.7] 20
+[p91 s8.5] 16th
+[p91 s8.5] 17th
+[p91 s8.5] 18th
+[p91 s8.5] 19th
+[p91 s8.6] 20th
+[p91 s8.5] 1:5
+[p91 s8.5] 1:3
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 4:1
+[p91 s8.5] 4:1
+[p91 s8.5] 1:7
+[p91 s8.5] 1:4
+[p91 s8.5] 1:3
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 3:1
+[p91 s8.5] 6:1
+[p91 s8.0] 6:1
+[p91 s8.1] 5:1
+[p91 s8.0] 4:1
+[p91 s8.5] 1:7
+[p91 s8.5] 1:5
+[p91 s8.5] 1:3
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 3:1
+[p91 s8.5] 3:1
+[p91 s8.5] 6:1
+[p91 s8.0] 6:1
+[p91 s7.9] 5:1
+[p91 s7.9] 1:8
+[p91 s7.9] 1:5
+[p91 s7.9] 1:3
+[p91 s7.9] 1:2
+[p91 s7.9] 1:2
+[p91 s7.9] 1:1
+[p91 s7.9] 1:1
+[p91 s7.9] 2:1
+[p91 s7.9] 2:1
+[p91 s7.9] 2:1
+[p91 s7.9] 3:1
+[p91 s7.9] 6:1
+[p91 s8.5] 5:1
+[p91 s8.5] 1:9
+[p91 s8.5] 1 :6
+[p91 s8.5] 1 :4
+[p91 s8.5] 1:2
+[p91 s8.5] 1:2
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 1:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 2:1
+[p91 s8.5] 6:1
+[p91 s9.9] stack up against your group. Hit points, attacks, and
+[p91 s9.9] saving throws are all usefuJ indicators. Compare the
+[p91 s9.9] damage a monster can deal to the hit point maximum of
+[p91 s9.9] each character. Be wary of any monster that is capable
+[p91 s9.9] of dropping a character with a single attack, unless you
+[p91 s9.9] are designing the fight to be especially deadly.
+[p91 s9.6] In the same way, compare the monsters' hit points to
+[p91 s9.6] the damage output of the party's strongest characters,
+[p91 s9.6] again looking for targets that can be killed with one
+[p91 s9.6] blow. Having a significant number of foes drop in the
+[p91 s9.6] first rounds of combat can make an encounter too easy.
+[p91 s9.7] Likewise, look at whether a monster's deadliest
+[p91 s9.7] abilities call for saving throws that most of the party
+[p91 s9.7] members are weak with, and compare the characters'
+[p91 s9.7] offensive abilities to the monsters' saving throws.
+[p91 s11.0] If the only creatures you can choose from at the de-
+[p91 s11.0] sired challenge rating aren't a good match for the char-
+[p91 s11.0] acters' statistics, don't be afraid to go back to step 3. By
+[p91 s11.0] altering your challenge rating targets and adjusting the
+[p91 s7.1] CHAPTER 2
+[p91 s7.1] DUNGEON MASTER'S TOOLS
+[p91 s9.9] number of creatures in the encounter, you can come up
+[p91 s9.9] with different options for building the e ncounter.
+[p91 s11.3] STEP 5: Ann FLAVOR
+[p91 s10.0] The events that unfold during an encounter have to do
+[p91 s10.0] with a lot more than swinging weapons a nd casting
+[p91 s10.0] spells. The most interesting confrontations also take
+[p91 s10.0] into account the personality or behavior of the monsters,
+[p91 s10.0] perhaps determining whether they can be communi-
+[p91 s10.0] cated with or whether they're all acting in concert. Other
+[p91 s10.0] possible factors include the nature of the physical envi-
+[p91 s10.0] ronment, such as whether it includes obstacles or other
+[p91 s10.0] features that might come into play, and the ever-present
+[p91 s10.0] possibility of something unexpected taking place.
+[p91 s11.1] If you al ready have ideas for how to flesh out your
+[p91 s11.1] encounter in these ways, go right a head and finish your
+[p91 s11.1] creation. Otherwise, take a look at the following sec-
+[p91 s11.1] tions for some basic advice on adding flavor elements to
+[p91 s11.1] the simple mechanics of the fight.

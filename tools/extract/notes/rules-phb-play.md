@@ -1,0 +1,13 @@
+# rules-phb-play: open issues
+
+- Expected names are the PHB table of contents (text page 4) for ch. 8-10, App. A-D, plus the 15 conditions from App. A. Entries are a superset; some titles were written from the chapter text and have not been checked line-by-line against the raw text.
+- Only partial dumps were read for ch. 8 (pp. 182-188), ch. 9 (pp. 189-199) and ch. 10 (pp. 201-206). Several subsections (Forced March, Mounts and Vehicles, Stealth, Falling, Suffocating, Recuperating, Researching, Training, Crafting, Damage Types table, Cover table, Outer Planes table) were condensed without a full re-read and need a verification pass against the page images (raw/_img, via pymupdf at 150 dpi) before trust.
+- Titles not matching printed headings: "Difficult Terrain (Combat)", "Attack Rolls (Spells)", "Variant: Playing on a Grid" and "Two-Weapon Fighting" are disambiguators or headings I could not confirm in the printed text.
+- Appendix D (p. 304) and the pantheon subsections (pp. 294-300) were only partly read.
+- Not covered: Chapter 9 "Mounted Combat" and "Underwater Combat" subsections, and the Creature/Object rules beyond the notes above, were reduced to one-line summaries.
+
+## Changes in the coverage-fix pass
+- **Appendix B deity tables (PHB PDF pp.294-300).** Nine tables were transcribed from the page images: Forgotten Realms (37 rows), Greyhawk (25), Dragonlance (21), Eberron (21), Nonhuman Deities (24), Celtic (14), Greek (19), Egyptian (14), Norse (20). They are hand tables in the summaries file, and each entry's `also` lists its table pages. The text layer of these pages is too garbled to cross-check automatically.
+- **Typo.** The Appendix B intro text read "deric"; it now reads "cleric".
+- **Monster Manual introduction (MM PDF pp.7-12).** Added 15 entries with book "monster-manual", and the unit's `books` is now [player-s-handbook, monster-manual]. The entries are the 14 "Monster Statistics: ..." sections (Size, Type, Alignment, Armor Class and Hit Points, Speed, Saving Throws and Skills, Vulnerabilities/Resistances/Immunities, Senses, Languages and Telepathy, Challenge and Experience Points, Special Traits and Spellcasting, Actions, Reactions and Limited Usage, Equipment) plus Legendary Creatures (Monster Manual). The tables are Size Categories (6 rows), Hit Dice by Size (6), Proficiency Bonus by Challenge Rating (34) and Experience Points by Challenge Rating (34). Every number in these tables appears in the MM text of the page or a neighbouring page.
+- **Expected list.** The MM entries are NOT in `expected`, which still holds the 37 PHB contents names. Their titles have a "Monster Statistics:" prefix because the MM headings (Size, Type, Speed, Senses, ...) would collide with PHB titles.

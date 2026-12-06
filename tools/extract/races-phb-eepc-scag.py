@@ -64,6 +64,20 @@ NAME_PROOFS = [
     ("Ghostwise Halfling", SCAG, r"GHOSTWISE"),
     ("Aasimar", DMG, r"AASIMAR"),
     ("Eladrin", DMG, r"ELADRIN"),
+    # SCAG sidebars (PDF p117 "Half-Elf Variants", p119 "Tiefling Variants"); names are descriptive, the proofs
+    # match the sidebar text that defines each option.
+    ("Half-Elf (Keen Senses)", SCAG, r"HALF-ELF VARIANTS.{0,200}Keen Senses"),
+    ("Half-Elf (Wood Elf Descent, Elf Weapon Training)", SCAG, r"wood elf descent can choose the wood elf's\s+Elf Weapon Training"),
+    ("Half-Elf (Wood Elf Descent, Fleet of Foot)", SCAG, r"wood elf's\s+Elf Weapon Training, Fleet of Foot"),
+    ("Half-Elf (Wood Elf Descent, Mask of the Wild)", SCAG, r"Fleet of Foot, or Mask of the Wild"),
+    ("Half-Elf (Moon or Sun Elf Descent, Elf Weapon Training)", SCAG, r"moon elf or sun elf descent can choose the\s+high elf's Elf Weapon Training"),
+    ("Half-Elf (Moon or Sun Elf Descent, Cantrip)", SCAG, r"high elf's Elf Weapon Training or Cantrip"),
+    ("Half-Elf (Drow Descent, Drow Magic)", SCAG, r"drow descent can choose the drow's\s+Drow Magic"),
+    ("Half-Elf (Aquatic Descent, Swim Speed)", SCAG, r"aquatic heritage can choose a swimming\s+speed of 30 feet"),
+    ("Feral Tiefling", SCAG, r"Feral\. Your Intelligence score increases"),
+    ("Devil's Tongue Tiefling", SCAG, r"Devil's Tongue\. You know the vicious mockery"),
+    ("Hellfire Tiefling", SCAG, r"Hellfire\. Once you reach 3rd level"),
+    ("Winged Tiefling", SCAG, r"Winged\. You have bat-like wings"),
 ]
 
 # ASI-line counts per book range (independent heuristic; fuzzy for PDF artifacts).
@@ -165,6 +179,34 @@ SPECS = [
      ["Darkvision", "Celestial Resistance", "Celestial Legacy"], 286, [], DMG),
     ("Eladrin", "Elf", {"int": 1}, "Medium", 30, {}, ["Common", "Elvish"], [],
      ["Elf Weapon Training", "Fey Step"], 286, [], DMG),
+    # SCAG Half-Elf Variants sidebar (PDF p117): each option replaces Skill Versatility. ASI {} = parent's ASI applies.
+    ("Half-Elf (Keen Senses)", "Half-Elf", {}, "Medium", 30, {}, ["Common", "Elvish", "One extra language"],
+     ["Perception"], ["Replaces", "Keen Senses"], 117, [], SCAG),
+    ("Half-Elf (Wood Elf Descent, Elf Weapon Training)", "Half-Elf", {}, "Medium", 30, {},
+     ["Common", "Elvish", "One extra language"], ["Longsword", "Shortsword", "Shortbow", "Longbow"],
+     ["Replaces", "Elf Weapon Training"], 117, [], SCAG),
+    ("Half-Elf (Wood Elf Descent, Fleet of Foot)", "Half-Elf", {}, "Medium", 35, {},
+     ["Common", "Elvish", "One extra language"], [], ["Replaces", "Fleet of Foot"], 117, [], SCAG),
+    ("Half-Elf (Wood Elf Descent, Mask of the Wild)", "Half-Elf", {}, "Medium", 30, {},
+     ["Common", "Elvish", "One extra language"], [], ["Replaces", "Mask of the Wild"], 117, [], SCAG),
+    ("Half-Elf (Moon or Sun Elf Descent, Elf Weapon Training)", "Half-Elf", {}, "Medium", 30, {},
+     ["Common", "Elvish", "One extra language"], ["Longsword", "Shortsword", "Shortbow", "Longbow"],
+     ["Replaces", "Elf Weapon Training"], 117, [], SCAG),
+    ("Half-Elf (Moon or Sun Elf Descent, Cantrip)", "Half-Elf", {}, "Medium", 30, {},
+     ["Common", "Elvish", "One extra language"], [], ["Replaces", "Cantrip"], 117, [], SCAG),
+    ("Half-Elf (Drow Descent, Drow Magic)", "Half-Elf", {}, "Medium", 30, {},
+     ["Common", "Elvish", "One extra language"], [], ["Replaces", "Drow Magic"], 117, [], SCAG),
+    ("Half-Elf (Aquatic Descent, Swim Speed)", "Half-Elf", {}, "Medium", 30, {"swim": 30},
+     ["Common", "Elvish", "One extra language"], [], ["Replaces", "Swim Speed"], 117, [], SCAG),
+    # SCAG Tiefling Variants sidebar (PDF p119). Feral restates the ASI (replacement); the others keep the parent's ASI.
+    ("Feral Tiefling", "Tiefling", {"dex": 2, "int": 1}, "Medium", 30, {}, ["Common", "Infernal"], [],
+     ["Feral"], 119, [], SCAG),
+    ("Devil's Tongue Tiefling", "Tiefling", {}, "Medium", 30, {}, ["Common", "Infernal"], [],
+     ["Devil's Tongue"], 119, [], SCAG),
+    ("Hellfire Tiefling", "Tiefling", {}, "Medium", 30, {}, ["Common", "Infernal"], [],
+     ["Hellfire"], 119, [], SCAG),
+    ("Winged Tiefling", "Tiefling", {}, "Medium", 30, {"fly": 30}, ["Common", "Infernal"], [],
+     ["Winged"], 119, [], SCAG),
 ]
 
 

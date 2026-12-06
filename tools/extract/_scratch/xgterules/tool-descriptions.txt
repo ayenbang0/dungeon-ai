@@ -1,0 +1,214 @@
+# Tool Descriptions (xanathar-s-guide-to-everything pp79-80) tables=[]
+[p79 s9.8] When you finish a long rest during which you slept in
+[p79 s9.8] medium or heavy armor, you regain only one quarter of
+[p79 s9.8] your spent Hit Dice (minimum of one die). If you have
+[p79 s9.8] any levels of exhaustion, the rest doesn't reduce your
+[p79 s9.8] exhaustion level.
+[p79 s11.6] GOING WITHOUT A LONG REST
+[p79 s9.6] A long rest is never ma ndatory, but going without sleep
+[p79 s9.6] does have its consequences. If you want to account for
+[p79 s9.6] the effects of sleep deprivation on characters and crea-
+[p79 s9.6] tures, use these rules.
+[p79 s9.7] Whenever you end a 24-hour period without finishing
+[p79 s9.7] a long rest, you must s ucceed on a DC 10 Constitution
+[p79 s9.7] saving throw or s uffer one level of exhaustion.
+[p79 s9.8] It becomes harder to fight off exhaustion if you stay
+[p79 s9.8] awake for multiple days. After the first 24 hours, the
+[p79 s9.8] DC increases by 5 for each consecutive 24-hour period
+[p79 s9.8] without a long rest. The DC resets to 10 when you finish
+[p79 s9.8] a long rest.
+[p79 s14.9] ADAMANTINE WEAPONS
+[p79 s9.8] Adamantine is an ultrahard metal found in meteorites
+[p79 s9.8] and extraordinary mineral veins. In addition to being
+[p79 s9.8] used to craft adamantine armor, the metal is a lso used
+[p79 s9.8] for weapons.
+[p79 s9.6] Melee weapons and ammunition made of or coated
+[p79 s9.6] with adamantine are unusually effective when used
+[p79 s9.6] to break objects. Whenever an adamantine weapon
+[p79 s9.6] or piece of ammunition hits a n object, the hit is a
+[p79 s9.6] critical hit.
+[p79 s9.9] The adamantine version of a melee weapon or of
+[p79 s9.9] ten pieces of ammunition costs 500 gp more than the
+[p79 s9.9] normal version, whether the weapon or ammunition is
+[p79 s9.9] made of the metal or coated with it.
+[p79 s14.9] TYING KNOTS
+[p79 s14.9] The rules are purposely open-ended concerning mun-
+[p79 s10.0] dane tasks like tying knots, but sometimes knowing
+[p79 s10.0] how well a knot was fashioned is important in a dra-
+[p79 s10.0] matic scene when someone is trying to untie a knot or
+[p79 s10.0] slip out of one. Here's an optional rule for determining
+[p79 s9.7] the effectiveness of a knot.
+[p79 s10.0] The creature who ties the knot makes an Intelligence
+[p79 s10.0] (Sleight of Hand) check when doing so. The total of the
+[p79 s10.0] check becomes the DC for an attempt to untie the knot
+[p79 s10.0] with an Intelligence (Sleight of Hand) check or to slip
+[p79 s10.0] out of it with a Dexterity (Acrobatics) check.
+[p79 s9.7] This rule intentionally links Sleight of Hand with
+[p79 s9.7] Intelligence, rather than Dexterity. This is an example
+[p79 s9.7] of how to apply the rule in the "Varia nt: Skills with
+[p79 s9.7] Different Abilities" section in chapter 7 of the Play-
+[p79 s9.7] er's Handbook.
+[p79 s15.0] TOOL PROFICIENCIES
+[p79 s15.0] Tool proficiencies are a useful way to highlight a charac-
+[p79 s15.0] ter's background and talents. At the game table, though,
+[p79 s15.0] the use of tools sometimes overlaps with the use of
+[p79 s15.0] skills, and it can be unclear bow to use them together in
+[p79 s15.0] certain situations. This section offers various ways that
+[p79 s15.0] tools can be used in the game.
+[p79 s11.3] TOOLS AND SKILLS TOGETHER
+[p79 s9.6] Tools have more s pecific applications than skills. The
+[p79 s9.6] History skill applies to any event in the past. A tool such
+[p79 s9.6] as a forgery kit is used to make fake objects and little
+[p79 s9.6] else. Thus, why would a character who has the opportu-
+[p79 s9.6] nity to acquire one or the other want to gain a tool profi-
+[p79 s9.6] ciency instead of proficiency in a skill?
+[p79 s9.6] To make tool proficiencies more attractive choices for
+[p79 s9.6] the characters, you can use the methods outlined below.
+[p79 s9.9] Advantage. If the use of a tool and the use of a skill
+[p79 s9.9] both apply to a check, and a character is proficient with
+[p79 s9.9] the tool and the skill, consider allowing the character
+[p79 s9.9] to make the check with advantage. This simple benefit
+[p79 s9.9] can go a long way toward encouraging players to pick
+[p79 s9.9] up tool proficiencies. In the tool descriptions that follow,
+[p79 s9.9] this benefit is often expressed as additional insight (or
+[p79 s9.9] something similar), which translates into a n increased
+[p79 s9.9] chance that the check will be a success.
+[p79 s10.3] Added Benefit. In addition, consider giving characters
+[p79 s10.3] who have both a relevant skill and a relevant tool profi-
+[p79 s10.3] ciency an added benefit on a s uccessful check. This ben-
+[p79 s10.3] efit might be in the form of more detailed information or
+[p79 s10.3] could simulate the effect of a different sort of successful
+[p79 s10.3] check. For example, a character proficient with mason's
+[p79 s10.3] tools makes a successful Wisdom (Perception) check to
+[p79 s10.3] find a secret door in a stone wall. Not only does the char-
+[p79 s10.3] acter notice the door's presence, but you decide that the
+[p79 s10.3] tool proficiency entitles the character to an automatic
+[p79 s10.3] success on an Intelligence (Investigation) check to deter-
+[p79 s10.3] mine how to open the door.
+[p79 s11.5] TOOL DESCRIPTIONS
+[p79 s10.0] The following sections go into detail about the tools pre-
+[p79 s10.0] sented in the Player's Handbook, offering advice on how
+[p79 s9.6] to use the m in a campaign.
+[p79 s10.1] Components. The first paragraph in each description
+[p79 s10.1] gives details on what a set of supplies or tools is made
+[p79 s10.1] up of. A character who is proficient with a tool knows
+[p79 s10.1] how to use all of its component parts.
+[p79 s10.2] Skills. Every tool potentially provides advantage on a
+[p79 s10.2] check when used in conjunction with certain skills, pro-
+[p79 s10.2] vided a character is proficient with the tool a nd the skill.
+[p79 s10.2] As DM, you can allow a character to make a check using
+[p79 s10.2] the indicated skill with advantage. Paragraphs that be-
+[p79 s10.2] gin with skill names discuss these possibilities. In each
+[p79 s10.2] of these paragraphs, the benefits apply only to someone
+[p79 s10.2] who has proficiency with the tool, not someone who sim-
+[p79 s10.2] ply owns it.
+[p79 s9.7] With respect to skills, the system is mildly abstract in
+[p79 s9.7] terms of what a tool proficiency represents; essentially,
+[p79 s9.7] it assumes that a character who has proficiency with a
+[p79 s9.7] tool also has learned about facets of the trade or pro-
+[p79 s9.7] fession that are not necessarily associated with the use
+[p79 s9.7] of the tool.
+[p79 s9.8] In addition, you can consider giving a character extra
+[p79 s9.8] information or an added benefit on a skill check. The
+[p79 s9.8] text provides some examples a nd ideas when this oppor-
+[p79 s9.8] tunity is relevant.
+[p79 s10.0] Special Use. Proficiency with a tool usually brings
+[p79 s10.0] with it a particula r benefit in the form of a special use,
+[p79 s10.0] as described in this paragraph.
+[p80 s10.4] Sample DCs. A table at the end of each section lists
+[p80 s10.4] activities that a tool can be used to perform, and s ug-
+[p80 s10.4] gested DCs for the necessary ability checks.
+[p80 s9.3] ALCHEMIST'S SUPPLIES
+[p80 s9.3] Alchemist's supplies enable a character to produce use-
+[p80 s9.3] ful concoctions, such as acid or alchemist's fire.
+[p80 s10.1] Components. Alchemist's s upplies include two glass
+[p80 s10.1] beakers, a metal frame to hold a beaker in place over
+[p80 s10.1] a n open fla me, a glass stirring rod, a small mortar and
+[p80 s9.8] pestle, and a pouch of common alchemical ingredients,
+[p80 s9.8] including salt, powdered iron, a nd purified water.
+[p80 s10.1] Arcana. Proficiency w ith alchemist's supplies allows
+[p80 s10.1] you to unlock more information on Arcana checks in-
+[p80 s9.4] volving potions a nd similar materials.
+[p80 s10.0] Investigation. When you inspect an a rea for clues,
+[p80 s10.0] proficiency with alchemist's supplies grants additional
+[p80 s10.0] insight into any chemicals or other s ubstances that
+[p80 s10.0] might have been used in the area.
+[p80 s10.3] Alchemical Crafting. You can use this tool proficiency
+[p80 s10.3] to create alchemical items. A character can s pend
+[p80 s10.3] money to collect raw materials, which weigh 1 pound
+[p80 s10.3] for every 50 gp spent. T he DM can allow a character to
+[p80 s10.3] make a check us ing the indicated skill with advantage.
+[p80 s10.3] As part of a long rest, you can use alchemist's supplies
+[p80 s10.3] to make one dose of acid, alchemist's fire, antitoxin,
+[p80 s10.3] oil, perfume, or soap. S ubtract half the value of the cre-
+[p80 s10.3] ated item from the total gp worth of raw materials you
+[p80 s10.3] a re carrying.
+[p80 s8.5] ALCHEMIST'S SUPPLIES
+[p80 s8.4] Activity
+[p80 s8.4] Create a puff of thick smoke
+[p80 s8.4] Identify a poison
+[p80 s8.4] Identify a substance
+[p80 s8.4] Start a fi re
+[p80 s8.5] Neutralize acid
+[p80 s8.9] BREWER'S SUPPLIES
+[p80 s9.1] DC
+[p80 s9.3] 10
+[p80 s9.3] 10
+[p80 s9.3] 15
+[p80 s9.3] 15
+[p80 s9.3] 20
+[p80 s9.7] Brewing is the art of producing beer. Not only does beer
+[p80 s9.7] serve as an alcoholic beverage, but the process of brew-
+[p80 s9.7] ing purifies water. Crafting beer takes weeks of fermen-
+[p80 s9.7] tation, but only a few hours of work.
+[p80 s10.2] Components. Brewer's supplies include a large
+[p80 s10.2] glassjug, a quantity of hops, a s iphon, and several feet
+[p80 s10.2] of tubing.
+[p80 s10.2] History. Proficiency with brewer's supplies gives
+[p80 s10.2] you additional insight on Intelligence (History) checks
+[p80 s9.7] concerning events that involve alcohol as a signifi-
+[p80 s9.7] cant element.
+[p80 s10.1] Medicine. This tool proficiency grants additiona l
+[p80 s10.1] ins ight when you treat anyone suffering from alcohol
+[p80 s10.1] poisoning or when you can use alcohol to dull pa in.
+[p80 s10.1] Persuasion. A stiff drink can help soften the hardest
+[p80 s10.1] heart. Your proficiency with brewer's s upplies can help
+[p80 s10.1] you ply someone with drink, giving them just enough
+[p80 s10.1] alcohol to mellow their mood.
+[p80 s10.2] Potable Water. Your knowledge of brewing e nables
+[p80 s10.2] you to purify water that would otherwise be undrink-
+[p80 s10.2] able. As part of a long rest, you can purify up to 6 gal-
+[p80 s10.2] lons of water, or 1 gallon as part of a short rest.
+[p80 s8.3] BREWER'S SUPPLIES
+[p80 s8.4] Activity
+[p80 s8.4] DC
+[p80 s8.6] Detect poison or impurities in a drink
+[p80 s8.6] 10
+[p80 s8.6] Identify alcohol
+[p80 s8.6] 15
+[p80 s8.6] Ignore effects of alcohol
+[p80 s8.6] 20
+[p80 s9.1] CALLIGRAPHER'S SUPPLIES
+[p80 s9.1] Calligraphy treats writing as a delicate, beautiful art.
+[p80 s9.1] Calligraphers produce text that is pleasing to the eye,
+[p80 s9.1] using a style that is difficult to forge. Their supplies a lso
+[p80 s9.1] give them some ability to examine scripts and determine
+[p80 s9.1] if they a re legitimate, since a calligrapher's training in-
+[p80 s9.1] volves long hours of studying writing and attempting to
+[p80 s9.4] replicate its style and design.
+[p80 s10.1] Components. Calligrapher's s upplies include ink, a
+[p80 s10.1] dozen sheets of parchment, a nd three quills.
+[p80 s10.1] Arcana. Although calligraphy is of little help in deci-
+[p80 s10.1] phering the content of magical writings, proficiency with
+[p80 s10.1] these s upplies can aid in ide ntifying who wrote a script
+[p80 s10.1] of a magical nature.
+[p80 s10.0] History. This tool proficiency can augment the
+[p80 s10.0] benefit of s uccessful checks made to analyze or inves-
+[p80 s10.0] tigate a ncient writings, scrolls, or other texts, includ-
+[p80 s10.0] ing runes etched in stone or messages in frescoes or
+[p80 s10.0] other displays.
+[p80 s10.2] Decipher Treasure Map. This tool proficiency grants
+[p80 s10.2] you expertise in examining maps. You can make an
+[p80 s10.2] Intelligence check to determine a map's age, whether a
+[p80 s9.4] map includes any hidden messages, or s imilar facts.
+[p80 s7.0] CHAPTER 2 I DUNGEON MASTcR·s TOOLS

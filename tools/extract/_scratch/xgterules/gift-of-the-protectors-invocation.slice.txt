@@ -1,0 +1,15 @@
+# Gift of the Protectors slice lines 21-35
+[p72 s11.2] GIFT OF THE PROTECTORS
+[p72 s11.2] Prerequisite: 9th-level warlock, Pact of the Tome
+[p72 s11.2] feature
+[p72 s9.4] A new page appears in your Book of Shadows. With
+[p72 s9.4] your permission, a creature can use its action to
+[p72 s9.4] write its name on that page, which can contain a
+[p72 s9.4] number of names equal to your proficiency bonus.
+[p72 s9.4] When any creature whose name is on the page
+[p72 s9.4] is reduced to 0 hit points but not killed outright,
+[p72 s9.4] the creature magically drops to 1 hit point instead.
+[p72 s9.4] Once this magic is triggered, no creature can benefit
+[p72 s9.4] from it until you finish a long rest.
+[p72 s9.4] As an action, you can magically erase a name on
+[p72 s9.4] the page by touching it.

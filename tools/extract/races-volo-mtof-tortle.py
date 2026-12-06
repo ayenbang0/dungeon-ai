@@ -46,6 +46,8 @@ ABILITY = {"strength": "str", "dexterity": "dex", "constitution": "con",
 def parse_asi(section):
     """Parse {'str': 2, ...} from 'Your X score increases by N' sentences."""
     asi = {}
+    # OCR splits words with a middle dot at line ends ("in\u00b7 creases", MToF Sea Elf p63).
+    section = re.sub(r"(\w)[\u00b7-]\s+(\w)", r"\1\2", section)
     for m in re.finditer(r"(\w+)\s+score\s+increases\s+by\s+(\d+)", section, re.I):
         asi[ABILITY[m.group(1).lower()]] = int(m.group(2))
     for m in re.finditer(r"(\w+)\s+score\s+is\s+reduced\s+by\s+(\d+)", section, re.I):
@@ -93,7 +95,12 @@ def parse_languages(section):
     langs = []
     for part in re.split(r",|\band\b", m.group(1)):
         p = part.strip().lower()
-        if not p or "choice" in p:
+        if not p:
+            continue
+        if "choice" in p:
+            # "one other language of your choice" (Tabaxi): keep the open pick like the PHB unit does.
+            if "one" in p and "One extra language" not in langs:
+                langs.append("One extra language")
             continue
         langs.append(LANG_FIX.get(p, part.strip()))
     return langs
@@ -280,7 +287,7 @@ SPECS = [
     dict(name="Triton", book=VOLO, start="TRITON TRAITS", end="MONSTROUS ADVENTURERS", page=118, profs=[]),
     dict(name="Bugbear", book=VOLO, start="BUGBEAR TRAITS", end="GOBLIN TRAITS", page=120, profs=["Stealth"]),
     dict(name="Goblin", book=VOLO, start="GOBLIN TRAITS", end="HOBGOBLIN TRAITS", page=120, profs=[]),
-    dict(name="Hobgoblin", book=VOLO, start="HOBGOBLIN TRAITS", end="KOBOLD TRAITS", page=120, profs=["light armor"]),
+    dict(name="Hobgoblin", book=VOLO, start="HOBGOBLIN TRAITS", end="KOBOLD TRAITS", page=120, profs=["light armor", "Two martial weapons of your choice"]),
     dict(name="Kobold", book=VOLO, start="KOBOLD TRAITS", end="0RC TRAITS", page=120, profs=[]),
     dict(name="Orc", book=VOLO, start="0RC TRAITS", end="YUAN-TI PUREBLOOD TRAITS", page=121, profs=["Intimidation"]),
     dict(name="Yuan-ti Pureblood", book=VOLO, start="YUAN-TI PUREBLOOD TRAITS", end="HEIGHT AND WEIGHT", page=121, profs=[]),
@@ -329,6 +336,7 @@ SPECS = [
     dict(name="Tortle", book=TORTLE, start=None, end=None, page=4, profs=["Survival"]),
 ]
 
+LANG_EXTRA = {"Githyanki": ["One extra language"]}
 SIZE_OVERRIDE = {"Aasimar": "Medium", "Githyanki": "Medium", "Githzerai": "Medium"}
 
 # Transcribed from the books' own lists: Volo ch.2 intro (p.104) names the
@@ -455,6 +463,10 @@ def main():
         else:
             langs = parse_languages(section) or (pref["languages"] if pref else [])
         assert langs, f"no languages for {name}"
+        # Githyanki Decadent Mastery grants a free language outside the Languages sentence (MToF p97).
+        for extra in LANG_EXTRA.get(name, []):
+            if extra not in langs:
+                langs.append(extra)
 
         slow = dehyphen(section).lower()
         for p in spec["profs"]:
@@ -504,7 +516,9 @@ def main():
     assert "Common" in by_name["Tabaxi"]["languages"]
     assert by_name["Githyanki"]["proficiencies"] == [
         "light armor", "medium armor", "shortsword", "longsword", "greatsword"]
-    assert by_name["Hobgoblin"]["proficiencies"] == ["light armor"]
+    assert by_name["Hobgoblin"]["proficiencies"] == ["light armor", "Two martial weapons of your choice"]
+    assert by_name["Sea Elf"]["abilityScoreIncrease"] == {"dex": 2, "con": 1}
+    assert by_name["Tabaxi"]["languages"] == ["Common", "One extra language"]
     assert by_name["Protector Aasimar"]["languages"] == ["Common", "Celestial"]
     assert by_name["Fallen Aasimar"]["speed"] == 30
     assert by_name["Fallen Aasimar"]["size"] == "Medium"

@@ -1,0 +1,105 @@
+# Members Only (tasha-s-cauldron-of-everything pp183-183) tables=[]
+[p183 s9.8] H INT CHECKS
+[p183 s9.4] Any character has the option of making these ability
+[p183 s9.4] checks to receive a hint:
+[p183 s9.1] Intelligence (Arcana) DC 10. The character recalls
+[p183 s9.4] up to three of the material components for spells
+[p183 s9.4] on the list they don't currently know.
+[p183 s9.4] Wisdom (Insight) DC 15. The character suspects
+[p183 s9.4] that the jumbled letters in the middle-or some
+[p183 s9.4] number of them-probably spell out a command
+[p183 s9.4] word, pass-phrase, or important clue.
+[p183 s9.4] Wisdom (Perception) DC 10. The character notices
+[p183 s9.4] that straight lines drawn between spells and mate
+[p183 s9.4] rial components cross through some of the letters
+[p183 s9.4] in the center.
+[p183 s9.8] CUSTOMIZING THE PUZZLE
+[p183 s9.4] While spells and components make easy to associ
+[p183 s9.4] ate lists, you might also consider creating your own
+[p183 s9.4] version of this puzzle using paired sets of monsters
+[p183 s9.4] and creature types, planes of existence and their
+[p183 s9.4] native inhabitants, famous figures in a setting and
+[p183 s9.4] their homelands, and so forth.
+[p183 s11.2] LOWERING THE DIFFICULTY
+[p183 s11.2] If your party doesn't include characters with con
+[p183 s11.2] siderable magical expertise, consider adding art to
+[p183 s11.2] the room's walls or on decorative book covers that
+[p183 s11.2] reveal connections between the listed spells and
+[p183 s11.2] components. These images might give away a few
+[p183 s11.2] connections between the lists or lower the DCs of
+[p183 s11.2] the puzzle's hint checks.
+[p183 s11.2] RAISING THE DIFFICULTY
+[p183 s11.2] Rather than using common spells the characters
+[p183 s11.2] might be familiar with, a more challenging version
+[p183 s11.2] of this puzzle might feature lost spells or other lore
+[p183 s11.2] the party has no way of knowing. Only by consulting
+[p183 s11.2] experts, undertaking research, or further adventur
+[p183 s11.2] ing might the party reveal the connections between
+[p183 s11.2] the two lists.
+[p183 s12.9] MEMBERS ONLY
+[p183 s9.4] Difficulty: Medium
+[p183 s9.4] A secret club, cultist meeting, or thieves' guild re
+[p183 s9.4] quires a password to enter. In this puzzle, those
+[p183 s9.4] who guard a certain door are so secretive that they
+[p183 s9.4] change the password constantly, fearing someone
+[p183 s9.4] might have infiltrated their members' ranks.
+[p183 s8.1] You watch a figure approach an oak door with a slide
+[p183 s8.1] window. The figure knocks, and a guard opens the
+[p183 s8.1] window and says, "Six." The figure replies, "Three."
+[p183 s8.1] The guard then opens the door, allowing the figure
+[p183 s8.1] to enter.
+[p183 s7.2] 182
+[p183 s7.2] CHAPTER 4 I DUNGEON MASTER'S TOOLS
+[p183 s9.4] This building seems to have only one entrance: the
+[p183 s9.4] oak door with a small slide window. A guard opens
+[p183 s9.4] the window and speaks a seemingly random num
+[p183 s9.4] ber to anyone who knocks on the door.
+[p183 s9.8] PUZZLE FEATURES
+[p183 s9.4] Even after observing the building from all angles,
+[p183 s9.4] characters only see members entering through the
+[p183 s9.4] one door after speaking to the guard.
+[p183 s11.2] DOOR
+[p183 s11.2] The door is made of oak reinforced with 3-ioch-wide
+[p183 s11.2] iron bars. Three deadbolts secure the door, which
+[p183 s11.2] is also barred from the inside, so there are no locks
+[p183 s11.2] that can be picked from the outside.
+[p183 s11.2] GUARD
+[p183 s11.2] A guard stands on the other side of the door around
+[p183 s11.2] the clock, and the only way to speak with the guard
+[p183 s11.2] is through the door's slide window. The guard can
+[p183 s11.2] be any sort of talking creature, such as an assassin,
+[p183 s11.2] a cult fanatic, or a thug. More monstrous options
+[p183 s11.2] include a bugbear, wereboar, or nycaloth.
+[p183 s9.4] If a character knocks on the door, the guard slides
+[p183 s9.4] open the window and gruffly gives a number, expect
+[p183 s9.4] ing the proper response. The guard gives a different
+[p183 s9.4] number each time someone knocks. Any proper
+[p183 s9.4] response grants a single character entry, and the
+[p183 s9.4] guard only allows one member to enter at a time.
+[p183 s9.4] Characters who provide incorrect answers and
+[p183 s9.4] attempt to enter again must disguise themselves
+[p183 s9.4] in some way or be refused entry. The guard only
+[p183 s9.4] willingly opens the door for someone who speaks
+[p183 s9.4] the correct password. The guard raises the alarm if
+[p183 s9.4] unauthorized people try to open or bypass the door,
+[p183 s9.4] calling six more guards to help defend the entrance.
+[p183 s11.2] MEMBERS
+[p183 s11.2] If the characters continue watching the door, they
+[p183 s11.2] see up to four more visitors approach it. To eaves
+[p183 s11.2] drop on each exchange, the characters must suc
+[p183 s11.2] ceed on a DC 1 2 group Dexterity (Stealth) check to
+[p183 s11.2] remain hidden; if the group check fails, the visitor
+[p183 s11.2] notices they're being observed and speaks quietly
+[p183 s11.2] enough that their answer can't be overheard.
+[p183 s9.1] Second Visitor. The guard opens the window and
+[p183 s9.4] says, "Twelve." The visitor responds with "Six"
+[p183 s9.4] and is allowed inside.
+[p183 s9.4] Third Visitor. The guard opens the window and
+[p183 s9.4] says, "Teo." The visitor responds with "Five" and
+[p183 s9.4] is turned away.
+[p183 s9.4] Fourth Visitor. The guard opens the window and
+[p183 s9.4] says, "Seven." The visitor responds with "Five"
+[p183 s9.4] and is allowed inside.
+[p183 s9.4] Fifth Visitor. The guard opens the window and
+[p183 s9.4] says, "Zero." The visitor responds with "One" and
+[p183 s9.4] is turned away.

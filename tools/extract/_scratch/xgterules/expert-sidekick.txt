@@ -1,0 +1,202 @@
+# Expert (tasha-s-cauldron-of-everything pp144-145) tables=[{'kind': 'grid', 'name': 'The Expert', 'columns': ['Level', 'Proficiency Bonus', 'Features']}]
+[p144 s4.8] •
+[p144 s11.2] BONUS PROFICIENCIES
+[p144 s11.2] 1st-level Expert feature
+[p144 s9.4] The sidekick gains proficiency in one saving throw
+[p144 s9.4] of your choice: Dexterity, Intelligence, or Charisma.
+[p144 s9.4] In addition, the sidekick gains proficiency in five
+[p144 s9.4] skills of your choice, and it gains proficiency with
+[p144 s9.4] light armor. If it is a humanoid or has a simple or
+[p144 s9.4] martial weapon in its stat block, it also gains profi
+[p144 s9.4] ciency with all simple weapons and with two tools of
+[p144 s9.4] your choice.
+[p144 s11.2] HELPFUL
+[p144 s11.2] 1st-level Expert feature
+[p144 s9.4] The sidekick is adept at giving well-timed assis
+[p144 s9.4] tance; the sidekick can take the Help action as a
+[p144 s9.4] bonus action.
+[p144 s11.2] CUNNING ACTION
+[p144 s11.2] 2nd-level Expert feature
+[p144 s9.4] The sidekick's agility or quick thinking allows it to
+[p144 s9.4] act speedily. On its turn in combat, it can take the
+[p144 s9.4] Dash, Disengage, or Hide action as a bonus action.
+[p144 s11.2] EXPERTISE
+[p144 s11.2] 3rd-level Expert feature
+[p144 s9.4] Choose two of the sidekick's skill proficiencies.
+[p144 s9.4] The sidekick's proficiency bonus is doubled for any
+[p144 s9.4] ability check it makes that uses any of the chosen
+[p144 s9.4] proficiencies.
+[p144 s5.5] [)(PERTS, LEFT TO R I GHT: A TORTLE,
+[p144 s5.5] A W 1 NGEO KoeoLo, ANO A KENKU
+[p144 s10.6] TH E EXPERT
+[p144 s10.6] Level
+[p144 s8.1] 1 st
+[p144 s8.1] 2nd
+[p144 s8.1] 3rd
+[p144 s8.1] 4th
+[p144 s8.1] 5th
+[p144 s8.1] 6th
+[p144 s8.1] 7th
+[p144 s8.1] 8th
+[p144 s8.1] 9th
+[p144 s8.1] 1 0th
+[p144 s8.1] 1 1th
+[p144 s8.1] 1 2th
+[p144 s8.1] 1 3th
+[p144 s8.1] 14th
+[p144 s8.1] 1 5th
+[p144 s8.1] 1 6th
+[p144 s8.1] 1 7th
+[p144 s8.1] 1 8th
+[p144 s8.1] 19th
+[p144 s8.1] 20th
+[p144 s10.6] Proficiency
+[p144 s10.6] Bonus
+[p144 s10.6] Features
+[p144 s8.1] +2
+[p144 s8.1] Bonus Proficiencies, Helpful
+[p144 s8.1] +2
+[p144 s8.1] Cunning Action
+[p144 s8.1] +2
+[p144 s8.1] Expertise
+[p144 s8.1] +2
+[p144 s8.1] Ability Score Improvement
+[p144 s8.1] +3
+[p144 s8.1] +3
+[p144 s8.1] Coordinated Strike
+[p144 s8.1] +3
+[p144 s8.1] Evasion
+[p144 s8.1] +3
+[p144 s8.1] Ability Score Improvement
+[p144 s8.1] +4
+[p144 s8.1] +4
+[p144 s8.1] Ability Score Improvement
+[p144 s8.1] +4
+[p144 s8.1] I nspiring Help (1d6)
+[p144 s8.1] +4
+[p144 s8.1] Ability Score Improvement
+[p144 s8.1] +S
+[p144 s8.1] +S
+[p144 s8.1] Reliable Talent
+[p144 s8.1] +S
+[p144 s8.1] Expertise
+[p144 s8.1] +S
+[p144 s8.1] Ability Score Improvement
+[p144 s8.1] +6
+[p144 s8.1] +6
+[p144 s8.1] Sharp Mind
+[p144 s8.1] +6
+[p144 s8.1] Ability Score Improvement
+[p144 s8.1] +6
+[p144 s8.1] I nspiring Help (2d6)
+[p144 s7.2] CHAPTER 4 I DU NGEON M ASTER'S TOOLS
+[p144 s7.2] 143
+[p145 s6.9] 144
+[p145 s9.4] At 15th level, choose two more of the sidekick's
+[p145 s9.4] skill proficiencies to gain this benefit.
+[p145 s11.2] ABILITY SCORE IMPROVEMENT
+[p145 s11.2] 4th-level Expert feature
+[p145 s9.4] At 4th level and again at 8th, 10th, 1 2th, 16th, and
+[p145 s9.4] 19th level, the sidekick increases one ability score of
+[p145 s9.4] your choice by 2, or the sidekick increases two abil
+[p145 s9.4] ity scores of your choice by 1. The sidekick can't in
+[p145 s9.4] crease an ability score above 20 using this feature.
+[p145 s11.2] COORDINATED STRIKE
+[p145 s11.2] 6th-level Expert feature
+[p145 s9.4] The sidekick is adept at fighting in concert with a
+[p145 s9.4] companion. When the sidekick uses its Helpful fea
+[p145 s9.4] ture to aid an ally in attacking a creature, that target
+[p145 s9.4] can be up to 30 feet away from the sidekick, and the
+[p145 s9.4] sidekick can deal an extra 2d6 damage to it the next
+[p145 s9.4] time the sidekick hits it with an attack roll before
+[p145 s9.4] the end of the current turn. The extra damage is the
+[p145 s9.4] same type of damage dealt by the attack.
+[p145 s11.2] EVASION
+[p145 s9.4] 7th-level Expert feature
+[p145 s9.4] Because of extraordinary good luck, the sidekick
+[p145 s9.4] is skilled at avoiding danger. When the sidekick
+[p145 s9.4] is subjected to an effect that allows it to make a
+[p145 s9.4] Dexterity saving throw to take only half damage, it
+[p145 s9.4] instead takes no damage if it succeeds on the saving
+[p145 s9.4] throw, and only half damage if it failed. The sidekick
+[p145 s9.4] doesn't benefit from this feature while incapacitated.
+[p145 s11.2] INSPIRING HELP
+[p145 s11.2] 11th-level Expert feature
+[p145 s9.4] When the sidekick takes the Help action, the crea
+[p145 s9.4] ture who receives the help also gains a 1d6 bonus to
+[p145 s9.4] the d20 roll. If that roll is an attack roll, the creature
+[p145 s9.4] can forgo adding the bonus to it, and then if the
+[p145 s9.4] attack hits, the creature can add the bonus to the
+[p145 s9.4] attack's damage roll against one target.
+[p145 s9.4] At 20th level, the bonus increases to 2d6.
+[p145 s11.2] RELIABLE TALENT
+[p145 s11.2] 14th-level Expert feature
+[p145 s9.4] The sidekick has refined its skills to an exceptional
+[p145 s9.4] degree. Whenever the sidekick makes an ability
+[p145 s9.4] check that includes its whole proficiency bonus, it
+[p145 s9.4] can treat a d20 roll of 9 or lower as a 10.
+[p145 s11.2] SHARP MIND
+[p145 s11.2] 18th-level Expert feature
+[p145 s9.4] The sidekick gains proficiency in one of the follow
+[p145 s9.4] ing saving throws of your choice: Intelligence, Wis
+[p145 s9.4] dom, or Charisma.
+[p145 s6.9] CHAPTER 4 I DUNGEON MASTER'S TOOLS
+[p145 s9.8] SPELLCASTER
+[p145 s9.4] A sidekick who becomes a Spellcaster walks the
+[p145 s9.4] paths of magic. The sidekick might be a hedge wiz
+[p145 s9.4] ard, a priest, a soothsayer, a magical performer, or a
+[p145 s9.4] person with magic in their veins.
+[p145 s9.4] To gain the Spellcaster class, a creature must
+[p145 s9.4] have at least one language in its stat block that it
+[p145 s9.4] can speak.
+[p145 s9.4] A sidekick gains the following class features as
+[p145 s9.4] it gains levels in this class, as summarized on the
+[p145 s9.4] Spellcaster table.
+[p145 s11.2] BONUS PROFICIENCIES
+[p145 s11.2] 1st-level Spellcaster feature
+[p145 s9.4] The sidekick gains proficiency in one saving throw
+[p145 s9.4] of your choice: Wisdom, Intelligence, or Charisma.
+[p145 s9.4] In addition, the sidekick gains proficiency in two
+[p145 s9.4] skills of your choice from the following list: Arcana,
+[p145 s9.4] History, Insight, Investigation, Medicine, Perfor
+[p145 s9.4] mance, Persuasion, and Religion.
+[p145 s9.4] The sidekick gains proficiency with light armor,
+[p145 s9.4] and if it is a humanoid or has a simple or martial
+[p145 s9.4] weapon in its stat block, it also gains proficiency
+[p145 s9.4] with all simple weapons.
+[p145 s11.2] SPELLCASTING
+[p145 s11.2] 1st-level Spellcaster feature
+[p145 s9.4] The sidekick gains the ability to cast spells. (If the
+[p145 s9.4] creature already has the Spellcasting trait, this fea
+[p145 s9.4] ture replaces that trait.) Choose the Spellcaster's
+[p145 s9.4] role: Mage, Healer, or Prodigy. This choice deter
+[p145 s9.4] mines the spell list and spellcasting ability used by
+[p145 s9.4] the sidekick, as shown on the Spellcasting table.
+[p145 s10.6] SPELLCASTI N G
+[p145 s10.6] Role
+[p145 s10.6] Spell List
+[p145 s10.6] Ability
+[p145 s8.1] Mage
+[p145 s8.1] Wizard
+[p145 s8.1] Intelligence
+[p145 s8.1] Healer
+[p145 s8.1] Cleric and Druid
+[p145 s8.1] Wisdom
+[p145 s8.1] Prodigy
+[p145 s8.1] Bard and Warlock
+[p145 s8.1] Charisma
+[p145 s8.4] Spell Slots. The Spellcaster table shows how
+[p145 s8.4] many spell slots the sidekick has to cast its Spell
+[p145 s8.4] caster spells of 1st level and higher. To cast one of
+[p145 s9.4] these spells, the sidekick must expend a slot of the
+[p145 s9.4] spell's level or higher. The sidekick regains all ex
+[p145 s9.4] pended spell slots when it finishes a long rest.
+[p145 s8.4] . Spells Known. The sidekick knows two cantrips
+[p145 s8.4] and one 1st-level spell of your choice from its spell
+[p145 s8.4] list. Here are recommendations for a 1st-level spell
+[p145 s8.4] caster of each role:
+[p145 s9.1] Mage: mage hand, ray of frost, thunderwave
+[p145 s9.1] Healer: cure wounds, guidance, sacred flame
+[p145 s9.1] Prodigy: eldritch blast, healing word, light
+[p145 s9.4] The Cantrips Known and Spells Known columns
+[p145 s9.4] of the Spellcaster table shows when the sidekick

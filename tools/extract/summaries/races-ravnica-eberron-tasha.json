@@ -1,0 +1,278 @@
+{
+ "Centaur": {
+  "summary": "Fey horse-bodied folk of Ravnica who prize open space, nature, tradition and clan, serving the Gruul and Selesnya as cavalry, scouts and keepers of memory.",
+  "traits": [
+   {"name": "Fey", "text": "Your creature type is fey instead of humanoid."},
+   {"name": "Charge", "text": "If you move at least 30 feet in a straight line toward a target and then hit it with a melee weapon attack on that turn, you can immediately make one hoof attack against it as a bonus action."},
+   {"name": "Hooves", "text": "Your hooves are natural melee weapons usable for unarmed strikes; a hit deals bludgeoning damage equal to 1d4 + your Strength modifier instead of the normal unarmed strike damage."},
+   {"name": "Equine Build", "text": "You count as one size larger for carrying capacity and for the weight you can push or drag. Climbs that need hands and feet are hard for you: each foot of such climbing costs 4 extra feet of movement instead of 1."},
+   {"name": "Survivor", "text": "You gain proficiency in one skill of your choice from Animal Handling, Medicine, Nature, or Survival."}
+  ]
+ },
+ "Loxodon": {
+  "summary": "Serene elephant-headed humanoids of Ravnica, patient stoneworkers and fiercely loyal community members, most often found in the Selesnya Conclave.",
+  "traits": [
+   {"name": "Powerful Build", "text": "You count as one size larger for carrying capacity and for the weight you can push, drag, or lift."},
+   {"name": "Loxodon Serenity", "text": "You have advantage on saving throws against being charmed or frightened."},
+   {"name": "Natural Armor", "text": "Your thick hide gives you AC 12 + your Constitution modifier when you wear no armor. You may use it instead of worn armor if the armor would give a lower AC; a shield still adds its bonus."},
+   {"name": "Trunk", "text": "Your trunk has a 5-foot reach, can lift up to five times your Strength score in pounds, and works as a snorkel. It can lift, drop, hold, push or pull an object or creature, open or close a door or container, grapple, or make an unarmed strike (the DM may allow other simple tasks). It cannot wield weapons or shields, use tools or magic items, or perform somatic components or other precise work."},
+   {"name": "Keen Smell", "text": "You have advantage on Wisdom (Perception), Wisdom (Survival), and Intelligence (Investigation) checks that involve smell."}
+  ]
+ },
+ "Minotaur": {
+  "summary": "Bull-headed warriors of Ravnica, zealous in battle yet tactically keen, most famous in the Boros Legion's Ordruun line but also found among the Gruul and Rakdos.",
+  "traits": [
+   {"name": "Horns", "text": "Your horns are natural melee weapons usable for unarmed strikes; a hit deals piercing damage equal to 1d6 + your Strength modifier instead of the normal bludgeoning unarmed damage."},
+   {"name": "Goring Rush", "text": "Right after you take the Dash action on your turn and move at least 20 feet, you can make one melee horn attack as a bonus action."},
+   {"name": "Hammering Horns", "text": "Right after you hit a creature with a melee attack as part of the Attack action on your turn, you can use a bonus action to try to shove it with your horns. It must be within 5 feet and no more than one size larger than you; unless it succeeds on a Strength save against DC 8 + your proficiency bonus + your Strength modifier, you push it up to 10 feet away."},
+   {"name": "Imposing Presence", "text": "You gain proficiency in your choice of Intimidation or Persuasion."}
+  ]
+ },
+ "Simic Hybrid": {
+  "summary": "Humans, elves, or vedalken magically fused with animal traits by the Simic Combine's Guardian Project to make adaptable soldiers.",
+  "traits": [
+   {"name": "Ability Score Increase", "text": "Constitution increases by 2 and one other ability score of your choice increases by 1."},
+   {"name": "Darkvision", "text": "You see in dim light within 60 feet as if it were bright light, and in darkness as if it were dim light, though only in shades of gray."},
+   {"name": "Animal Enhancement", "text": "You pick one enhancement at 1st level and a second at 5th level. 1st-level options: Manta Glide, Nimble Climber, or Underwater Adaptation. At 5th level pick one of those you did not take, or Grappling Appendages, Carapace, or Acid Spit."},
+   {"name": "Manta Glide", "text": "When you fall and are not incapacitated, you can reduce the fall by up to 100 feet when working out falling damage, and you can move up to 2 feet sideways for each 1 foot you drop."},
+   {"name": "Nimble Climber", "text": "You gain a climbing speed equal to your walking speed."},
+   {"name": "Underwater Adaptation", "text": "You can breathe both air and water and gain a swimming speed equal to your walking speed."},
+   {"name": "Grappling Appendages (5th level)", "text": "Two extra claws or tentacles grow beside your arms. As an action you can use one to try to grapple a creature. Each is a natural weapon for unarmed strikes dealing bludgeoning damage equal to 1d6 + your Strength modifier; right after a hit you can try to grapple the target as a bonus action. They cannot manipulate objects precisely or wield weapons, magic items, or other specialized gear."},
+   {"name": "Carapace (5th level)", "text": "Patches of thick shell give you a +1 bonus to AC while you are not wearing heavy armor."},
+   {"name": "Acid Spit (5th level)", "text": "As an action, spray acid at one creature or object you can see within 30 feet: it takes 2d10 acid damage unless it succeeds on a Dexterity save against DC 8 + your Constitution modifier + your proficiency bonus. Damage rises to 3d10 at 11th level and 4d10 at 17th level. Uses equal your Constitution modifier (minimum 1), regained on a long rest."}
+  ]
+ },
+ "Vedalken": {
+  "summary": "Tall blue-skinned rationalists of Ravnica who delight in endless improvement, drawn to the Azorius, Simic, and Izzet guilds.",
+  "traits": [
+   {"name": "Vedalken Dispassion", "text": "You have advantage on all Intelligence, Wisdom, and Charisma saving throws."},
+   {"name": "Tireless Precision", "text": "You gain proficiency in one skill from Arcana, History, Investigation, Medicine, Performance, or Sleight of Hand, and with one tool of your choice. Whenever you make an ability check with that skill or tool, roll a d4 and add it to the total."},
+   {"name": "Partially Amphibious", "text": "Breathing through your skin, you can stay underwater for up to 1 hour; after that you must finish a long rest before using this trait again."}
+  ]
+ },
+ "Changeling": {
+  "summary": "Pale, silver-haired shapeshifters of Eberron who change faces and personas as easily as clothing, often living hidden among humans as spies, grifters, or wanderers.",
+  "traits": [
+   {"name": "Ability Score Increase", "text": "Charisma increases by 2, and your choice of Dexterity or Intelligence increases by 1."},
+   {"name": "Change Appearance", "text": "As an action you can change your look or return to your natural form, choosing height, weight, features, voice, coloring, hair, sex, and other details, even appearing as another race, without changing any game statistics. You cannot copy a creature you have never seen, change size, or change your basic body shape, and your gear does not change with you. You revert when you die. If someone becomes suspicious of your disguise, you have advantage on Charisma (Deception) checks to avoid detection."},
+   {"name": "Changeling Instincts", "text": "You gain proficiency in two skills of your choice from Deception, Intimidation, Insight, and Persuasion."},
+   {"name": "Unsettling Visage", "text": "When a creature you can see makes an attack roll against you, you can use your reaction to give it disadvantage, deciding before you know whether it hits. Doing so reveals your shapeshifting nature to every creature within 30 feet that can see you. Usable once per short or long rest."},
+   {"name": "Divergent Persona", "text": "You gain proficiency with one tool of your choice and create a distinct persona (name, race, gender, age, and other details) tied to it. While wearing that persona, your proficiency bonus is doubled for ability checks using that tool."}
+  ]
+ },
+ "Kalashtar": {
+  "summary": "Humans bound by bloodline to renegade quori spirits of light from Dal Quor, wise and compassionate telepaths hunted by the Dreaming Dark.",
+  "traits": [
+   {"name": "Ability Score Increase", "text": "Wisdom and Charisma each increase by 1, and one ability score of your choice increases by 1."},
+   {"name": "Dual Mind", "text": "When you make a Wisdom saving throw, you can use your reaction to gain advantage on it, just before or after rolling but before any effects of the roll occur."},
+   {"name": "Mental Discipline", "text": "You have resistance to psychic damage."},
+   {"name": "Mind Link", "text": "You can speak telepathically to any creature you can see within 60 feet; it need not share your language but must understand at least one language or be telepathic. While speaking telepathically to a creature, you can use a bonus action to let it reply telepathically to you until the start of your next turn, provided it is within 60 feet and can see you."},
+   {"name": "Psychic Glamour", "text": "Pick one skill from Insight, Intimidation, Performance, or Persuasion; you have advantage on all ability checks with it."},
+   {"name": "Severed from Dreams", "text": "You sleep without connecting to the plane of dreams, so you are immune to spells and effects that require you to dream (such as dream), though not to effects that put you to sleep (such as sleep)."}
+  ]
+ },
+ "Shifter": {
+  "summary": "Descendants of lycanthropes who can briefly bring out the beast within, lithe and fur-covered, valuing self-reliance and freedom, common in the Eldeen Reaches.",
+  "traits": [
+   {"name": "Darkvision", "text": "You see in dim light within 60 feet as if it were bright light, and in darkness as if it were dim light, though only in shades of gray."},
+   {"name": "Keen Senses", "text": "You have proficiency in the Perception skill."},
+   {"name": "Shifting", "text": "As a bonus action you take on a more bestial look for 1 minute, until you die, or until you end it as a bonus action. When you shift you gain temporary hit points equal to your level + your Constitution modifier (minimum 1), plus a benefit from your subrace. Once you shift, you must finish a short or long rest to do so again."},
+   {"name": "Subrace", "text": "Choose one subrace: Beasthide, Longtooth, Swiftstride, or Wildhunt."}
+  ]
+ },
+ "Beasthide Shifter": {
+  "summary": "Stoic, sturdy shifters whose beast within is usually a bear or boar.",
+  "traits": [
+   {"name": "Tough", "text": "You have proficiency in the Athletics skill."},
+   {"name": "Shifting Feature", "text": "When you shift you gain an extra 1d6 temporary hit points, and while shifted you have a +1 bonus to AC."}
+  ]
+ },
+ "Longtooth Shifter": {
+  "summary": "Fierce, aggressive but loyal shifters with canine or other predator traits.",
+  "traits": [
+   {"name": "Fierce", "text": "You have proficiency in the Intimidation skill."},
+   {"name": "Shifting Feature", "text": "While shifted, you can make an unarmed strike with your fangs as a bonus action; on a hit it deals piercing damage equal to 1d6 + your Strength modifier instead of normal unarmed damage."}
+  ]
+ },
+ "Swiftstride Shifter": {
+  "summary": "Graceful, quick, often feline shifters who are aloof and hard to pin down.",
+  "traits": [
+   {"name": "Graceful", "text": "You have proficiency in the Acrobatics skill."},
+   {"name": "Swift Stride", "text": "Your walking speed increases by 5 feet."},
+   {"name": "Shifting Feature", "text": "While shifted, your walking speed increases by another 5 feet, and you can use your reaction to move up to 10 feet when an enemy ends its turn within 5 feet of you, without provoking opportunity attacks."}
+  ]
+ },
+ "Wildhunt Shifter": {
+  "summary": "Sharp, intuitive shifters who make excellent hunters and often lead shifter communities spiritually.",
+  "traits": [
+   {"name": "Natural Tracker", "text": "You have proficiency in the Survival skill."},
+   {"name": "Mark the Scent", "text": "As a bonus action, mark one creature you can see within 10 feet. Until the end of your next long rest, your proficiency bonus is doubled for ability checks to find it, and you always know its location while it is within 60 feet. Usable once per short or long rest."},
+   {"name": "Shifting Feature", "text": "While shifted, you have advantage on Wisdom checks."}
+  ]
+ },
+ "Warforged": {
+  "summary": "Living constructs of wood, stone and metal built by House Cannith to fight the Last War, now seeking purpose beyond it.",
+  "traits": [
+   {"name": "Warforged Resilience", "text": "You have advantage on saves against being poisoned and resistance to poison damage; you are immune to disease; you do not need to eat, drink, or breathe; and you do not need to sleep, do not suffer exhaustion from lack of rest, and cannot be magically put to sleep."},
+   {"name": "Sentry's Rest", "text": "A long rest requires you to spend at least six hours inactive and motionless instead of sleeping; you look inert but are not unconscious and can see and hear normally."},
+   {"name": "Integrated Protection", "text": "Built-in layers set your AC: you gain no benefit from worn armor, though a shield's bonus still applies. Whenever you finish a long rest, pick a defensive mode from the Integrated Protection table whose prerequisite you meet: Darkwood Core (no prerequisite): 11 + Dexterity modifier, plus proficiency bonus if proficient with light armor. Composite Plating (medium armor proficiency): 13 + Dexterity modifier (maximum 2) + proficiency bonus. Heavy Plating (heavy armor proficiency): 16 + proficiency bonus, with disadvantage on Dexterity (Stealth) checks."},
+   {"name": "Subrace", "text": "Choose one subrace: envoy, juggernaut, or skirmisher."}
+  ]
+ },
+ "Envoy Warforged": {
+  "summary": "Rare specialist warforged built for a particular non-combat function such as healer, assassin, or entertainer.",
+  "traits": [
+   {"name": "Ability Score Increase", "text": "Two different ability scores of your choice each increase by 1."},
+   {"name": "Specialized Design", "text": "You gain proficiency in one skill and one tool of your choice and fluency in one language of your choice."},
+   {"name": "Integrated Tool", "text": "Choose one tool you are proficient with; it is built into your body, and you double your proficiency bonus for ability checks with it. You need free hands to use it."}
+  ]
+ },
+ "Juggernaut Warforged": {
+  "summary": "Towering warforged war machines, 6 to 7 feet tall and up to 450 pounds, built for close combat.",
+  "traits": [
+   {"name": "Iron Fists", "text": "Your unarmed strikes can deal bludgeoning damage equal to 1d4 + your Strength modifier instead of the normal damage."},
+   {"name": "Powerful Build", "text": "You count as one size larger for carrying capacity and for the weight you can push, drag, or lift."}
+  ]
+ },
+ "Skirmisher Warforged": {
+  "summary": "Lean, fast warforged scouts designed to work the edges of a battle.",
+  "traits": [
+   {"name": "Swift", "text": "Your walking speed increases by 5 feet."},
+   {"name": "Light Step", "text": "When traveling alone for an extended time (an hour or more), you can move stealthily at a normal pace."}
+  ]
+ },
+ "Mark of Detection": {
+  "summary": "Half-elf dragonmark of House Medani that sharpens observation and intuition, letting its bearer sense poisons and magic.",
+  "traits": [
+   {"name": "Replaces", "text": "These traits replace the half-elf's Ability Score Increase, Skill Versatility, and Languages; other half-elf traits are kept."},
+   {"name": "Ability Score Increase", "text": "Intelligence and Charisma each increase by 1, and one ability score of your choice increases by 1."},
+   {"name": "Deductive Intuition", "text": "When you make an Intelligence (Investigation) or Wisdom (Insight) check, you can roll one Intuition die (a d4) and add it to the check."},
+   {"name": "Sense Threats", "text": "You can cast detect magic and detect poison and disease, but only as rituals, using Intelligence as your spellcasting ability."}
+  ]
+ },
+ "Mark of Finding": {
+  "summary": "Hunter's dragonmark of House Tharashk, carried by humans and half-orcs, that guides its bearer to prey. This entry is the human version.",
+  "traits": [
+   {"name": "Replaces", "text": "These traits replace all of your race's Player's Handbook traits except Age, Size, and Speed."},
+   {"name": "Ability Score Increase (Human)", "text": "Dexterity and Wisdom each increase by 1, and one ability score of your choice increases by 1."},
+   {"name": "Darkvision", "text": "You see in dim light within 60 feet as if it were bright light, and in darkness as if it were dim light, though only in shades of gray."},
+   {"name": "Hunter's Intuition", "text": "When you make a Wisdom (Perception) or Wisdom (Survival) check, you can roll one Intuition die (a d4) and add it to the check."},
+   {"name": "Imprint Prey", "text": "As a bonus action, imprint one creature you can see within 30 feet as your quarry until it dies or you use this trait again; you can also imprint a creature when you succeed on a Wisdom (Survival) check to track it. When tracking your quarry, double your Intuition die result. While it is within 60 feet you sense its location: it cannot hide from you, gains no benefit from invisibility, and your attacks ignore its half cover. Usable once per short or long rest."},
+   {"name": "Nature's Voice", "text": "At 3rd level you can cast locate animals or plants, but only as a ritual."}
+  ]
+ },
+ "Mark of Finding (Half-Orc)": {
+  "summary": "Half-orc version of House Tharashk's Mark of Finding; identical to the human version except for the ability score increase.",
+  "traits": [
+   {"name": "Replaces", "text": "These traits replace all of the half-orc's Player's Handbook traits except Age, Size, and Speed."},
+   {"name": "Ability Score Increase (Half-Orc)", "text": "Strength and Wisdom each increase by 1, and one ability score of your choice increases by 1."},
+   {"name": "Darkvision", "text": "You see in dim light within 60 feet as if it were bright light, and in darkness as if it were dim light, though only in shades of gray."},
+   {"name": "Hunter's Intuition", "text": "When you make a Wisdom (Perception) or Wisdom (Survival) check, you can roll one Intuition die (a d4) and add it to the check."},
+   {"name": "Imprint Prey", "text": "As a bonus action, imprint one creature you can see within 30 feet as your quarry until it dies or you use this trait again; you can also imprint a creature when you succeed on a Wisdom (Survival) check to track it. When tracking your quarry, double your Intuition die result. While it is within 60 feet you sense its location: it cannot hide from you, gains no benefit from invisibility, and your attacks ignore its half cover. Usable once per short or long rest."},
+   {"name": "Nature's Voice", "text": "At 3rd level you can cast locate animals or plants, but only as a ritual."}
+  ]
+ },
+ "Mark of Handling": {
+  "summary": "Human dragonmark of House Vadalis granting a primal bond with beasts and even simple monstrosities.",
+  "traits": [
+   {"name": "Replaces", "text": "These traits replace the human Ability Score Increase trait."},
+   {"name": "Ability Score Increase", "text": "Dexterity and Wisdom each increase by 1, and one ability score of your choice increases by 1."},
+   {"name": "Wild Intuition", "text": "When you make a Wisdom (Animal Handling) or Intelligence (Nature) check, you can roll one Intuition die (a d4) and add it to the check."},
+   {"name": "Expert Handling", "text": "You can use the Help action to aid an allied animal companion or mount within 30 feet of you instead of 5 feet."},
+   {"name": "Primal Connection", "text": "You can cast animal friendship once with this trait, regaining the use on a short or long rest; Wisdom is your spellcasting ability for it."},
+   {"name": "The Bigger They Are", "text": "Spells you cast that affect only beasts also affect monstrosities with an Intelligence of 3 or lower."}
+  ]
+ },
+ "Mark of Healing": {
+  "summary": "Halfling subrace of House Jorasco whose dragonmark senses ailments and restores vitality with a touch.",
+  "traits": [
+   {"name": "Medical Intuition", "text": "When you make a Wisdom (Medicine) check, you can roll one Intuition die (a d4) and add it to the check."},
+   {"name": "Healing Touch", "text": "As an action, spend one of your Hit Dice to heal yourself or a creature you touch: roll the die, add your Wisdom modifier, and the target regains that many hit points. Usable once per short or long rest."}
+  ]
+ },
+ "Mark of Hospitality": {
+  "summary": "Halfling subrace of House Ghallanda whose dragonmark keeps places clean, seasons food, and eases social connection.",
+  "traits": [
+   {"name": "Innkeeper's Charms", "text": "You know the friends and prestidigitation cantrips, using Charisma as your spellcasting ability."},
+   {"name": "Ever Hospitable", "text": "When you make a Charisma (Persuasion) check or an ability check involving brewer's supplies or cook's utensils, you can roll one Intuition die (a d4) and add it to the check."}
+  ]
+ },
+ "Mark of Making": {
+  "summary": "Human dragonmark of House Cannith that guides every act of creation, mending items and crafting temporary magic gear.",
+  "traits": [
+   {"name": "Replaces", "text": "These traits replace the human Ability Score Increase trait."},
+   {"name": "Ability Score Increase", "text": "Intelligence and Dexterity each increase by 1, and either Intelligence or Dexterity increases by 1 more."},
+   {"name": "Artisan's Intuition", "text": "When you make an ability check with artisan's tools, roll 1d4 and add it to the result."},
+   {"name": "Maker's Gift", "text": "You know the mending cantrip and gain proficiency with one type of artisan's tools."},
+   {"name": "Magecraft", "text": "You can make a temporary magic item from common materials tied to one cantrip of your choice from the wizard spell list; you know that cantrip while you have the item. At the end of a long rest you can swap to a new item and a new wizard cantrip. Intelligence is your spellcasting ability for these cantrips."},
+   {"name": "Spellsmith", "text": "Spend one minute to enchant a nonmagical weapon or suit of armor: for the next hour it is a magic item with +1 to AC (armor) or +1 to attack and damage rolls (weapon). Usable once per long rest."}
+  ]
+ },
+ "Mark of Passage": {
+  "summary": "Human dragonmark of House Orien that enhances every kind of movement, up to short-range teleportation.",
+  "traits": [
+   {"name": "Replaces", "text": "These traits replace the human Ability Score Increase trait."},
+   {"name": "Ability Score Increase", "text": "Dexterity increases by 2 and one other ability score of your choice increases by 1."},
+   {"name": "Courier's Speed", "text": "Your base walking speed increases to 40 feet."},
+   {"name": "Intuitive Motion", "text": "When you make a Strength (Athletics) check or any ability check to operate or maintain a land vehicle, you can roll one Intuition die (a d4) and add it to the check."},
+   {"name": "Determined Stride", "text": "When you take the Dash action, difficult terrain costs you no extra movement that turn."},
+   {"name": "Shared Passage", "text": "As a bonus action, teleport up to your walking speed to an unoccupied space you can see, optionally bringing one willing creature of your size or smaller within 5 feet of you (with gear up to its carrying capacity). Usable once per long rest."}
+  ]
+ },
+ "Mark of Scribing": {
+  "summary": "Gnome subrace of House Sivis whose dragonmark translates languages and carries words across distances.",
+  "traits": [
+   {"name": "Gifted Scribe", "text": "You are proficient with calligrapher's supplies and forgery kits, and when you make an ability check with either you can roll one Intuition die (a d4) and add it to the check."},
+   {"name": "Scribe's Insight", "text": "You can cast comprehend languages once with this trait, regaining the use on a long rest; Intelligence is your spellcasting ability for it."},
+   {"name": "Whispering Wind", "text": "You know the message cantrip, using Intelligence as your spellcasting ability."},
+   {"name": "Extra Language", "text": "You can speak, read, and write one extra language of your choice."}
+  ]
+ },
+ "Mark of Sentinel": {
+  "summary": "Human dragonmark of House Deneith that heightens senses and reflexes to protect others.",
+  "traits": [
+   {"name": "Replaces", "text": "These traits replace the human Ability Score Increase trait."},
+   {"name": "Ability Score Increase", "text": "Strength and Wisdom each increase by 1, and one ability score of your choice increases by 1."},
+   {"name": "Sentinel's Intuition", "text": "When you roll initiative or make a Wisdom (Perception) check to notice a threat, you can roll one Intuition die (a d4) and add it to the check."},
+   {"name": "Sentinel's Shield", "text": "You know the blade ward cantrip. You can cast shield once with this trait, regaining the use after a short or long rest."},
+   {"name": "Vigilant Guardian", "text": "As an action, designate an ally you can see as your ward. You have advantage on Wisdom (Insight) and Wisdom (Perception) checks to spot threats to your ward, and when you are within 5 feet of your ward and it is targeted by an attack you can see, you can use your reaction to swap places with it and become the attack's target."}
+  ]
+ },
+ "Mark of Shadow": {
+  "summary": "Elf subrace of Houses Phiarlan and Thuranni whose dragonmark weaves illusions from shadow, prized by entertainers, spies, and assassins.",
+  "traits": [
+   {"name": "Natural Talent", "text": "You gain proficiency with one musical instrument or in the Performance skill."},
+   {"name": "Gift of the Shadows", "text": "When you make a Charisma (Performance) or Dexterity (Stealth) check, you can roll one Intuition die (a d4) and add it to the check."},
+   {"name": "Shape Shadows", "text": "You know the minor illusion cantrip, using Charisma as your spellcasting ability."},
+   {"name": "Slip Into Shadow", "text": "You can take the Hide action as a bonus action even with no cover or while observed. Whether it succeeds or fails, you must finish a short or long rest before doing so again."}
+  ]
+ },
+ "Mark of Storm": {
+  "summary": "Half-elf dragonmark of House Lyrandar giving mastery of wind and water.",
+  "traits": [
+   {"name": "Replaces", "text": "These traits replace the half-elf's Ability Score Increase, Skill Versatility, and Languages; other half-elf traits are kept."},
+   {"name": "Ability Score Increase", "text": "Dexterity and Charisma each increase by 1, and one ability score of your choice increases by 1."},
+   {"name": "Sea Monkey", "text": "Your base walking speed is 30 feet and you have a swimming speed of 30 feet."},
+   {"name": "Windwright's Intuition", "text": "When you make a Dexterity (Acrobatics) check or any ability check to operate or maintain a water or air vehicle, you can roll one Intuition die (a d4) and add it to the check."},
+   {"name": "Storm's Blessing", "text": "You have resistance to lightning damage."},
+   {"name": "Headwinds", "text": "You know the gust cantrip. From 3rd level you can cast gust of wind once with this trait, regaining the use on a long rest."}
+  ]
+ },
+ "Mark of Warding": {
+  "summary": "Dwarf subrace of House Kundarak whose dragonmark seals portals, weaves wards, and reveals the workings of locks.",
+  "traits": [
+   {"name": "Master of Locks", "text": "When you make an Intelligence (History), Intelligence (Investigation), or thieves' tools check involving locks or trap mechanisms, you can roll one Intuition die (a d4) and add it to the check."},
+   {"name": "Wards and Seals", "text": "You can cast alarm as a ritual. From 3rd level you can cast arcane lock once with this trait, regaining the use on a long rest. Intelligence is your spellcasting ability for these spells."}
+  ]
+ },
+ "Custom Lineage": {
+  "summary": "Tasha's build-your-own origin used in place of a published race at 1st level, giving full control over how your heritage shaped you.",
+  "traits": [
+   {"name": "Creature Type", "text": "You are a humanoid, and you decide your appearance and whether you resemble any kin."},
+   {"name": "Size", "text": "You are Small or Medium (your choice)."},
+   {"name": "Ability Score Increase", "text": "One ability score of your choice increases by 2."},
+   {"name": "Feat", "text": "You gain one feat of your choice for which you qualify."},
+   {"name": "Variable Trait", "text": "Choose either darkvision with a range of 60 feet or proficiency in one skill of your choice."}
+  ]
+ }
+}

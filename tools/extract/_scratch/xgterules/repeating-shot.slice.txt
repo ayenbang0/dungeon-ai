@@ -1,0 +1,13 @@
+# Repeating Shot slice lines 85-97
+[p23 s9.4] REPEATING SHOT
+[p23 s9.4] Item: A simple or martial weapon with the ammuni
+[p23 s9.4] tion property (requires attunement)
+[p23 s9.4] This magic weapon grants a + 1 bonus to attack and
+[p23 s9.4] damage rolls made with it when it's used to make a
+[p23 s9.4] ranged attack, and it ignores the loading property if
+[p23 s9.4] it has it.
+[p23 s9.4] If you load no ammunition in the weapon, it pro
+[p23 s9.4] duces its own, automatically creating one piece of
+[p23 s9.4] magic ammunition when you make a ranged attack
+[p23 s9.4] with it. The ammunition created by the weapon van
+[p23 s9.4] ishes the instant after it hits or misses a target.

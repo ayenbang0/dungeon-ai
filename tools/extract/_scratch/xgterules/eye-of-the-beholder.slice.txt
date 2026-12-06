@@ -1,0 +1,107 @@
+# Eye of the Beholder slice lines 84-190
+[p178 s12.9] EYE OF THE BEHOLDER
+[p178 s9.4] Difficulty: Medium
+[p178 s9.4] This map puzzle is designed to lead a party through
+[p178 s9.4] a dungeon where a roaming beholder doesn't wish
+[p178 s9.4] to be disturbed. A series of clues tie to the word
+[p178 s9.4] "eye," and the characters must determine how to get
+[p178 s9.4] through the area safely.
+[p178 s8.1] A disorienting wave sweeps over you. Suddenly,
+[p178 s8.1] your surroundings are unfamiliar and shrouded
+[p178 s8.1] i n shadows.
+[p178 s8.1] Out of the gloom appears a hooded goblin carrying
+[p178 s8.1] a lantern.
+[p178 s8.1] "Hello, friends!" the goblin says. "I can help you
+[p178 s8.1] through these parts-if you can figure out my riddles.
+[p178 s8.1] You don't want to make a wrong turn in here, as there
+[p178 s8.1] are eyes everywhere. Solve the riddles and follow my
+[p178 s8.1] directions to the letter."
+[p178 s9.4] The goblin is friendly, and its offer is genuine. ft's
+[p178 s9.4] name is Igor (pronounced eye-gar), which it reveals
+[p178 s9.4] only if asked. The characters find themselves in
+[p178 s9.4] a maze that emits magical darkness that can't be
+[p178 s9.4] dispelled. No vision can penetrate this darkness,
+[p178 s9.4] and only the goblin's lantern can illuminate it. Igor's
+[p178 s9.4] lantern emits light in a 5-foot radius, but only so
+[p178 s9.4] long as the goblin holds it. The lantern goes dark if
+[p178 s9.4] any other creature takes custody of it.
+[p178 s9.8] PUZZLE FEATURES
+[p178 s9.4] The magical maze the characters find themselves in
+[p178 s9.4] is comprised of an endless series of identical cham
+[p178 s9.4] bers. Each chamber has four passages, one at each
+[p178 s9.4] cardinal direction. The gobJin guide poses riddles
+[p178 s9.4] that can lead the party along the path that ultimately
+[p178 s7.2] CHAPTER 4 I DUNGEON MASTER'S TOOLS
+[p179 s9.4] exits the maze. Each time the party moves through
+[p179 s9.4] the correct passage and enters a new room, the gob
+[p179 s9.4] lin provides them with a new riddle that hints which
+[p179 s9.4] direction to travel in next. If they make an error,
+[p179 s9.4] the characters encounter a monster of your choice
+[p179 s9.4] and then must backtrack from their last correct
+[p179 s9.4] turn. After three wrong turns, the party encounters
+[p179 s9.4] the beholder.
+[p179 s11.2] HALLWAYS
+[p179 s11.2] The halls of this maze are 60 feet long and 10 feet
+[p179 s11.2] wide. If the characters move away from the guide
+[p179 s11.2] during combat or for any other reason, the goblin
+[p179 s11.2] encourages them to follow him back to the last cor
+[p179 s11.2] rect turn.
+[p179 s11.2] THE GOBLIN'S RIDDLES
+[p179 s11.2] Upon meeting the characters (and to discourage
+[p179 s11.2] them from attacking), the goblin makes it clear
+[p179 s11.2] there is no way out of the maze without his help.
+[p179 s11.2] Characters can determine that the goblin is sincere
+[p179 s11.2] in wanting to help with a successful DC 10 Wisdom
+[p179 s11.2] (Insight) check.
+[p179 s7.2] 178
+[p179 s7.2] CHAPTER 4 I DUNGEON MASTER'S TOOLS
+[p179 s9.4] Once the goblin has the characters' attention, it
+[p179 s9.4] provides the first riddle, then waits for the party to
+[p179 s9.4] venture down a passage of its choice. The goblin
+[p179 s9.4] stops at each intersection and either provides the
+[p179 s9.4] next riddle (if the party chose the correct path) or
+[p179 s9.4] avoids the monster the group encounters (if the
+[p179 s9.4] party chose the incorrect path), leading the charac
+[p179 s9.4] ters back to the last correct chamber along the path
+[p179 s9.4] after any battle.
+[p179 s9.4] The goblin's riddles (and their answers) are
+[p179 s9.4] as follows:
+[p179 s2.8] • What beast has the sharpest eye? (Eagle)
+[p179 s2.8] • Threads get pulled through the eye of
+[p179 s2.8] what? (Needle)
+[p179 s2.8] • What is the eye to the soul? (Window)
+[p179 s2.8] • Whose eye matters to a witch's brew? (Newt)
+[p179 s2.8] • This eye curses you with misfortune. (Evil)
+[p179 s2.8] • This eye brings a temporary calm. (Storm)
+[p179 s2.8] • Roll a one on a six-sided die. Roll another and get
+[p179 s2.8] the same. Take both together, and what's their
+[p179 s2.8] name? (Snake eyes)
+[p179 s9.8] SOLUTION
+[p179 s9.4] The answer to each riddle begins with a letter in
+[p179 s9.4] dicating the direction of the path the characters
+[p179 s9.4] should follow next. The path provided by the riddles'
+[p179 s9.4] answers takes the following route: east, north, west,
+[p179 s9.4] north, east, south, south. This path leads the charac
+[p179 s9.4] ters through some chambers more than once, which
+[p179 s9.4] is a necessary part of the magic that will allow them
+[p179 s9.4] to escape.
+[p179 s9.8] HINT CHECKS
+[p179 s9.4] Any character has the option of making these ability
+[p179 s9.4] checks to receive a hint:
+[p179 s9.1] Charisma (Persuasion) DC 15. The goblin provides
+[p179 s9.4] a hint in the form of a synonym of the riddle's an
+[p179 s9.4] swer (for example, "lizard" for "newt").
+[p179 s9.4] Intelligence (Investigation) DC 10. After a few rid
+[p179 s9.4] dles are answered correctly, a character notices
+[p179 s9.4] that all the answers relate to eyes.
+[p179 s9.4] Wisdom (Insight) DC 15. After one or more correct
+[p179 s9.4] answers are given, the character realizes that
+[p179 s9.4] each answer corresponds to a cardinal direction.
+[p179 s9.8] CUSTOMIZING THE PUZZLE
+[p179 s9.4] .The characters can easily persuade the goblin to
+[p179 s9.4] join their party. What other secrets does the goblin
+[p179 s9.4] know? Does he have an agenda for helping the char
+[p179 s9.4] acters find their freedom? And why has he lingered
+[p179 s9.4] in the maze if he knows the way out? There might
+[p179 s9.4] be more to this guide than meets the eye.
+

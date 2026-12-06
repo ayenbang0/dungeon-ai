@@ -1,0 +1,6814 @@
+{
+ "unit": "monsters-toa-tyranny",
+ "category": "monsters",
+ "books": [
+  "tomb-of-annihilation",
+  "tyranny-of-dragons-hoard-of-the-dragon-queen",
+  "tyranny-of-dragons-the-rise-of-tiamat"
+ ],
+ "expected": [
+  "Acererak (Tomb of Annihilation)",
+  "Albino Dwarf Warrior",
+  "Aldani (Lobsterfolk)",
+  "Almiraj",
+  "Ambush Drake",
+  "Ankylosaurus Zombie",
+  "Artus Cimber",
+  "Assassin Vine",
+  "Atropal",
+  "Azbara Jos",
+  "Blagothkus",
+  "Captain Othelstan",
+  "Champion (Tomb of Annihilation)",
+  "Chwinga",
+  "Dragonbait",
+  "Dragonclaw",
+  "Dragonfang",
+  "Dragonsoul",
+  "Dragonwing",
+  "Dralmorrer Borngray",
+  "Eblis",
+  "Flying Monkey",
+  "Frulam Mondath",
+  "Giant Four-Armed Gargoyle",
+  "Giant Snapping Turtle",
+  "Girallon Zombie",
+  "Guard Drake (Tyranny of Dragons)",
+  "Ice Toad",
+  "Jaculi",
+  "Jamna Gleamsilver",
+  "Kamadan",
+  "Langdedrosa Cyanwrath",
+  "Liara Portyr",
+  "Mantrap",
+  "Mwaxanaré",
+  "Naergoth Bladelord",
+  "Neronvain",
+  "Pharblex Spattergoo",
+  "Pterafolk",
+  "Ras Nsi",
+  "Rath Modar",
+  "Rezmir",
+  "Severin",
+  "Stone Juggernaut",
+  "Su-monster",
+  "Tabaxi Hunter",
+  "Tabaxi Minstrel",
+  "Talis the White",
+  "Tiamat",
+  "Tri-flower Frond",
+  "Tyrannosaurus Zombie",
+  "Volothamp \"Volo\" Geddarm",
+  "Xandala",
+  "Yellow Musk Creeper",
+  "Yellow Musk Zombie",
+  "Zindar",
+  "Zorbo"
+ ],
+ "entries": [
+  {
+   "name": "Acererak (Tomb of Annihilation)",
+   "aliases": [],
+   "size": "medium",
+   "type": "undead",
+   "tags": [],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 21,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 285,
+    "dice": "30d8+150"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 16,
+    "con": 20,
+    "int": 27,
+    "wis": 21,
+    "cha": 20
+   },
+   "saves": {
+    "con": 12,
+    "int": 15,
+    "wis": 12
+   },
+   "skills": {
+    "Arcana": 22,
+    "History": 22,
+    "Insight": 12,
+    "Perception": 12,
+    "Religion": 15
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "cold",
+    "lightning"
+   ],
+   "immunities": [
+    "necrotic",
+    "poison",
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+   ],
+   "conditionImmunities": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "stunned"
+   ],
+   "senses": [
+    "truesight 120 ft."
+   ],
+   "passivePerception": 22,
+   "languages": [
+    "Abyssal",
+    "Common",
+    "Draconic",
+    "Dwarvish",
+    "Elvish",
+    "Giant",
+    "Infernal",
+    "Primordial",
+    "Undercommon"
+   ],
+   "cr": "23",
+   "xp": 50000,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 210
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Special Equipment",
+     "text": "Carries the Staff of the Forgotten One, wears a talisman of the sphere, and controls a sphere of annihilation."
+    },
+    {
+     "name": "Legendary Resistance (3/Day)",
+     "text": "Three times a day, turns a failed saving throw into a success."
+    },
+    {
+     "name": "Rejuvenation",
+     "text": "At 0 hit points his body crumbles to dust, leaving his gear; 1d10 days later he re-forms at full hit points within 5 feet of his hidden phylactery."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "20th-level wizard using Intelligence (save DC 23, +15 to hit with spell attacks). His cantrips and his 1st- to 3rd-level spells can be cast at will; higher levels use slots (three each of 4th-7th, two each of 8th and 9th)."
+    },
+    {
+     "name": "Turn Resistance",
+     "text": "Advantage on saves against effects that turn undead."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Paralyzing Touch",
+     "text": "Melee spell attack, +8 to hit, reach 5 ft., one creature. Hit: 3d6 cold damage, and the target must pass a DC 20 Constitution save or be paralyzed for 1 minute, repeating the save at the end of each of its turns.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "3d6",
+        "type": "cold"
+       }
+      ]
+     },
+     "save": {
+      "ability": "con",
+      "dc": 20
+     }
+    },
+    {
+     "name": "Staff (+3 Quarterstaff)",
+     "text": "Melee weapon attack, +11 to hit, reach 5 ft. Hit: 1d6+4 bludgeoning (1d8+4 two-handed) plus 3d6 necrotic.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 11,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+4",
+        "type": "bludgeoning"
+       },
+       {
+        "dice": "3d6",
+        "type": "necrotic"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Invoke Curse",
+     "text": "Spends 1 staff charge to curse a creature within 60 feet unless it passes a DC 23 Constitution save: it can't regain hit points and is vulnerable to necrotic damage until greater restoration, remove curse or similar magic lifts it.",
+     "save": {
+      "ability": "con",
+      "dc": 23
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "legendary": {
+    "perRound": 3,
+    "intro": "Takes 3 legendary actions per round, one at a time at the end of another creature's turn; spent actions return at the start of his turn.",
+    "actions": [
+     {
+      "name": "At-Will Spell",
+      "text": "Casts one of his at-will spells."
+     },
+     {
+      "name": "Melee Attack",
+      "text": "Uses Paralyzing Touch or makes one staff attack."
+     },
+     {
+      "name": "Frightening Gaze",
+      "text": "One creature within 10 feet must pass a DC 20 Wisdom save or be frightened for 1 minute (repeat save each turn); a creature that succeeds or recovers is immune to the gaze for 24 hours.",
+      "save": {
+       "ability": "wis",
+       "dc": 20
+      },
+      "cost": 2
+     },
+     {
+      "name": "Talisman of the Sphere",
+      "text": "Moves his sphere of annihilation up to 90 feet.",
+      "cost": 2
+     },
+     {
+      "name": "Disrupt Life",
+      "text": "Every creature within 20 feet makes a DC 20 Constitution save, taking 12d6 necrotic damage on a failure or half on a success.",
+      "save": {
+       "ability": "con",
+       "dc": 20
+      },
+      "cost": 3
+     }
+    ]
+   },
+   "spellcasting": {
+    "ability": "int",
+    "dc": 23,
+    "attackBonus": 15,
+    "casterLevel": 20,
+    "atWill": [
+     "mage hand",
+     "ray of frost",
+     "shocking grasp",
+     "ray of sickness",
+     "shield",
+     "arcane lock",
+     "knock",
+     "animate dead",
+     "counterspell"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "4": {
+      "slots": 3,
+      "spells": [
+       "blight",
+       "ice storm",
+       "phantasmal killer"
+      ]
+     },
+     "5": {
+      "slots": 3,
+      "spells": [
+       "cloudkill",
+       "hold monster",
+       "wall of force"
+      ]
+     },
+     "6": {
+      "slots": 3,
+      "spells": [
+       "chain lightning",
+       "circle of death",
+       "disintegrate"
+      ]
+     },
+     "7": {
+      "slots": 3,
+      "spells": [
+       "finger of death",
+       "plane shift",
+       "teleport"
+      ]
+     },
+     "8": {
+      "slots": 2,
+      "spells": [
+       "maze",
+       "mind blank"
+      ]
+     },
+     "9": {
+      "slots": 2,
+      "spells": [
+       "power word kill",
+       "time stop"
+      ]
+     }
+    }
+   },
+   "summary": "The ancient lich behind the death curse and the Tomb of the Nine Gods; a 20th-level wizard who commands a sphere of annihilation and rebuilds himself beside his hidden phylactery. This is Acererak in his archlich body as printed in Tomb of Annihilation, not the Monster Manual's demilich variant of the same name."
+  },
+  {
+   "name": "Albino Dwarf Warrior",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "dwarf"
+   ],
+   "alignment": "any alignment",
+   "ac": {
+    "value": 13,
+    "note": "hide armor"
+   },
+   "hp": {
+    "average": 30,
+    "dice": "4d8+12"
+   },
+   "speed": {
+    "walk": 25
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 13,
+    "con": 17,
+    "int": 12,
+    "wis": 14,
+    "cha": 11
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 4,
+    "Stealth": 3,
+    "Survival": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "poison"
+   ],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "Common",
+    "Dwarvish"
+   ],
+   "cr": "1/4",
+   "xp": 50,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 211
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Dwarven Resilience",
+     "text": "Advantage on saving throws against poison."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Handaxe",
+     "text": "Melee or ranged weapon attack, +3 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d6+1 slashing damage.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d6+1",
+        "type": "slashing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A pale, sun-shy dwarf of the Chultan jungle tribes, fighting with thrown or swung handaxes."
+  },
+  {
+   "name": "Aldani (Lobsterfolk)",
+   "aliases": [],
+   "size": "medium",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "lawful neutral",
+   "ac": {
+    "value": 14,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 49,
+    "dice": "9d8+9"
+   },
+   "speed": {
+    "walk": 20,
+    "swim": 30
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 8,
+    "con": 12,
+    "int": 10,
+    "wis": 14,
+    "cha": 10
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 4,
+    "Survival": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "Common"
+   ],
+   "cr": "1",
+   "xp": 200,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 211
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Amphibious",
+     "text": "Breathes both air and water."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two claw attacks."
+    },
+    {
+     "name": "Claw",
+     "text": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1d8+1 slashing and the target is grappled (escape DC 11); each of its two claws can hold one target.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+1",
+        "type": "slashing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A shy, shape-changing lobsterfolk that lives in Chult's lakes and rivers and grapples foes with its pincers."
+  },
+  {
+   "name": "Almiraj",
+   "aliases": [],
+   "size": "small",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 13
+   },
+   "hp": {
+    "average": 3,
+    "dice": "1d6"
+   },
+   "speed": {
+    "walk": 50
+   },
+   "abilities": {
+    "str": 2,
+    "dex": 16,
+    "con": 10,
+    "int": 2,
+    "wis": 14,
+    "cha": 10
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 4,
+    "Stealth": 5
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 30 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [],
+   "cr": "0",
+   "xp": 10,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 212
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Keen Senses",
+     "text": "Advantage on Wisdom (Perception) checks that use hearing or sight."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Horn",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d4+3 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+3",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A timid, rabbit-like beast with a single horn; it flees more often than it fights."
+  },
+  {
+   "name": "Ambush Drake",
+   "aliases": [],
+   "size": "medium",
+   "type": "dragon",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 13,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 22,
+    "dice": "4d6+8"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 15,
+    "con": 14,
+    "int": 4,
+    "wis": 11,
+    "cha": 6
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 4,
+    "Stealth": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "poison"
+   ],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "understands Draconic but can't speak it"
+   ],
+   "cr": "1/2",
+   "xp": 100,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 89
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Pack Tactics",
+     "text": "Has advantage on an attack roll when an ally that isn't incapacitated is within 5 feet of the target."
+    },
+    {
+     "name": "Surprise Attack",
+     "text": "If it surprises a creature and hits it in the first round of combat, the attack deals an extra 2d6 damage."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+1 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+1",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A small, wingless dragon bred by the Cult of the Dragon to hunt in packs and strike from hiding."
+  },
+  {
+   "name": "Ankylosaurus Zombie",
+   "aliases": [],
+   "size": "huge",
+   "type": "undead",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 14,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 68,
+    "dice": "8d12+16"
+   },
+   "speed": {
+    "walk": 20
+   },
+   "abilities": {
+    "str": 19,
+    "dex": 9,
+    "con": 15,
+    "int": 2,
+    "wis": 6,
+    "cha": 3
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 8,
+   "languages": [],
+   "cr": "3",
+   "xp": 700,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 241
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Undead Fortitude",
+     "text": "When damage drops it to 0 hit points it makes a Constitution save (DC 5 + the damage) to stay at 1 hit point instead, unless the damage was radiant or from a critical hit."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Tail",
+     "text": "Melee weapon attack, +6 to hit, reach 10 ft. Hit: 4d6+4 bludgeoning, and a creature must pass a DC 14 Strength save or fall prone.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "10 ft.",
+      "damage": [
+       {
+        "dice": "4d6+4",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "save": {
+      "ability": "str",
+      "dc": 14
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A slow, barely aware undead ankylosaurus that clubs foes with its tail."
+  },
+  {
+   "name": "Artus Cimber",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "neutral good",
+   "ac": {
+    "value": 14,
+    "note": "studded leather"
+   },
+   "hp": {
+    "average": 82,
+    "dice": "15d8+15"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 10,
+    "dex": 15,
+    "con": 13,
+    "int": 17,
+    "wis": 16,
+    "cha": 18
+   },
+   "saves": {
+    "dex": 5,
+    "cha": 7
+   },
+   "skills": {
+    "Deception": 7,
+    "History": 9,
+    "Insight": 6,
+    "Survival": 9
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "cold (while wearing the Ring of Winter)"
+   ],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 13,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Dwarvish",
+    "Goblin"
+   ],
+   "cr": "7",
+   "xp": 2900,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 213
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Special Equipment",
+     "text": "Wears the Ring of Winter, which hides him and itself from divination and scrying and, while attuned, stops his aging and makes him immune to cold. Wields Bookmark, a +3 dagger; as a bonus action it can light or darken a 20-foot glow, point north like a compass, cast dimension door once per dawn, or cast compulsion once per dawn (DC 15, range 90 feet, beast spiders only)."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Three attacks with Bookmark or his longbow."
+    },
+    {
+     "name": "Bookmark (+3 Dagger)",
+     "text": "Melee weapon attack, +8 to hit, reach 5 ft. Hit: 1d4+5 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+5",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Longbow",
+     "text": "Ranged weapon attack, +5 to hit, range 150/600 ft. Hit: 1d8+2 piercing damage.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 5,
+      "range": "150/600 ft.",
+      "damage": [
+       {
+        "dice": "1d8+2",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ring of Winter",
+     "text": "The ring holds 12 charges, refilled at dawn. 1 charge: chill a 120-foot-radius sphere within 300 feet, dropping 20 degrees per minute down to -30 °F until he ends it. Or cast spells from it (save DC 17): Bigby's hand made of ice (2), cone of cold (2), flesh to ice (3), ice storm (2), Otiluke's freezing sphere (3), sleet storm (1), spike growth with ice spikes (1), wall of ice (2). Or create an inanimate ice object (2) or an ice construct modeled on a beast of challenge 2 or less (4), which appears within 60 feet and melts after 24 hours or at 0 hit points."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A century-old adventurer kept young by the Ring of Winter, searching Chult for Alisanda; he fights with the magic dagger Bookmark and wields the ring's icy powers."
+  },
+  {
+   "name": "Assassin Vine",
+   "aliases": [],
+   "size": "large",
+   "type": "plant",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 13,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 85,
+    "dice": "10d10+30"
+   },
+   "speed": {
+    "walk": 5,
+    "climb": 5
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 10,
+    "con": 16,
+    "int": 1,
+    "wis": 10,
+    "cha": 1
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [
+    "cold",
+    "fire"
+   ],
+   "immunities": [],
+   "conditionImmunities": [
+    "blinded",
+    "deafened",
+    "exhaustion",
+    "prone"
+   ],
+   "senses": [
+    "blindsight 30 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [],
+   "cr": "3",
+   "xp": 700,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 214
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "False Appearance",
+     "text": "While motionless it looks like an ordinary plant."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Constrict",
+     "text": "Melee weapon attack, +6 to hit, reach 20 ft., one creature. Hit: 2d6+4 bludgeoning and the target is grappled (escape DC 14) and restrained, taking 6d6 poison at the start of each of its turns; only one target at a time.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "20 ft.",
+      "damage": [
+       {
+        "dice": "2d6+4",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Entangling Vines",
+     "text": "Animates plants in a 15-foot square within 30 feet, making it difficult terrain; creatures there must pass a DC 13 Strength save or be restrained (DC 13 Strength (Athletics) check as an action to escape). Lasts 1 minute or until the vine dies or uses this again.",
+     "save": {
+      "ability": "str",
+      "dc": 13
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A carnivorous vine that lies still among ordinary plants, then strangles and poisons whatever wanders within reach."
+  },
+  {
+   "name": "Atropal",
+   "aliases": [],
+   "size": "huge",
+   "type": "undead",
+   "tags": [
+    "titan"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 7
+   },
+   "hp": {
+    "average": 225,
+    "dice": "18d12+108"
+   },
+   "speed": {
+    "walk": 0,
+    "fly": 50,
+    "hover": 1
+   },
+   "abilities": {
+    "str": 19,
+    "dex": 5,
+    "con": 22,
+    "int": 25,
+    "wis": 19,
+    "cha": 24
+   },
+   "saves": {
+    "con": 11,
+    "wis": 9
+   },
+   "skills": {},
+   "vulnerabilities": [
+    "radiant"
+   ],
+   "resistances": [],
+   "immunities": [
+    "cold",
+    "necrotic",
+    "bludgeoning, piercing, and slashing damage from nonmagical attacks"
+   ],
+   "conditionImmunities": [
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "poisoned",
+    "prone"
+   ],
+   "senses": [
+    "darkvision 120 ft.",
+    "truesight 120 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "understands Celestial but utters only obscene nonsense"
+   ],
+   "cr": "13",
+   "xp": 10000,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 215
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Magic Resistance",
+     "text": "Advantage on saving throws against spells and other magical effects."
+    },
+    {
+     "name": "Negative Energy Aura",
+     "text": "Creatures within 30 feet can't regain hit points and take 3d6 necrotic damage when they start their turn there. A vorpal sword can sever its umbilical cord instead of dealing damage, ending this aura."
+    },
+    {
+     "name": "Turn Resistance Aura",
+     "text": "It and other undead within 30 feet have advantage on saves against turning."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Touch",
+     "text": "Melee weapon attack, +9 to hit, reach 5 ft. Hit: 3d6 necrotic damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "3d6",
+        "type": "necrotic"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ray of Cold",
+     "text": "Ranged spell attack, +12 to hit, range 120 ft. Hit: 6d6 cold damage.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 12,
+      "range": "120 ft.",
+      "damage": [
+       {
+        "dice": "6d6",
+        "type": "cold"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Life Drain",
+     "text": "One creature within 120 feet makes a DC 19 Constitution save, taking 8d8 necrotic on a failure or half on a success; the atropal heals half the damage dealt.",
+     "save": {
+      "ability": "con",
+      "dc": 19
+     }
+    },
+    {
+     "name": "Summon Wraith",
+     "text": "Summons an obedient wraith within 30 feet; it vanishes at 0 hit points or when the atropal dies.",
+     "recharge": "6"
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "legendary": {
+    "perRound": 3,
+    "intro": "Takes 3 legendary actions per round, one at a time at the end of another creature's turn; spent actions return at the start of its turn.",
+    "actions": [
+     {
+      "name": "Touch",
+      "text": "Makes one touch attack."
+     },
+     {
+      "name": "Ray of Cold",
+      "text": "Uses Ray of Cold.",
+      "cost": 2
+     },
+     {
+      "name": "Wail",
+      "text": "Every creature within 120 feet that hears it must pass a DC 19 Constitution save or gain 1 level of exhaustion.",
+      "save": {
+       "ability": "con",
+       "dc": 19
+      },
+      "cost": 3
+     }
+    ]
+   },
+   "summary": "A stillborn godling of undeath tethered to negative energy; it drains life, summons wraiths and saps the living with its aura."
+  },
+  {
+   "name": "Azbara Jos",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 13,
+    "note": "16 with mage armor"
+   },
+   "hp": {
+    "average": 39,
+    "dice": "6d8+12"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 9,
+    "dex": 16,
+    "con": 14,
+    "int": 16,
+    "wis": 13,
+    "cha": 11
+   },
+   "saves": {
+    "int": 5,
+    "wis": 3
+   },
+   "skills": {
+    "Arcana": 5,
+    "Deception": 2,
+    "Insight": 3,
+    "Stealth": 5
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 11,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Infernal",
+    "Primordial",
+    "Thayan"
+   ],
+   "cr": "4",
+   "xp": 1100,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 89
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Special Equipment",
+     "text": "Carries two scrolls of mage armor."
+    },
+    {
+     "name": "Potent Cantrips",
+     "text": "When his evocation cantrip misses or the target saves, the target still takes half the cantrip's damage but no other effect."
+    },
+    {
+     "name": "Sculpt Spells",
+     "text": "When casting an evocation that affects creatures he can see, he can pick 1 + the spell's level of them to automatically succeed on their saves and take no damage where they would take half."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "6th-level wizard using Intelligence (save DC 13, +5 to hit). Cantrips: mage hand, prestidigitation, ray of frost, shocking grasp. 1st (4 slots): fog cloud, magic missile, shield, thunderwave. 2nd (3): invisibility, misty step, scorching ray. 3rd (3): counterspell, dispel magic, fireball."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Dagger",
+     "text": "Melee or ranged weapon attack, +5 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+3 piercing damage.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d4+3",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 13,
+    "attackBonus": 5,
+    "casterLevel": 6,
+    "atWill": [
+     "mage hand",
+     "prestidigitation",
+     "ray of frost",
+     "shocking grasp"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "fog cloud",
+       "magic missile",
+       "shield",
+       "thunderwave"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "invisibility",
+       "misty step",
+       "scorching ray"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "counterspell",
+       "dispel magic",
+       "fireball"
+      ]
+     }
+    }
+   },
+   "summary": "A Red Wizard of Thay and evoker advising the Cult of the Dragon, who shapes his blasts to spare allies."
+  },
+  {
+   "name": "Blagothkus",
+   "aliases": [],
+   "size": "huge",
+   "type": "giant",
+   "tags": [
+    "cloud giant"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 17,
+    "note": "splint"
+   },
+   "hp": {
+    "average": 138,
+    "dice": "12d12+60"
+   },
+   "speed": {
+    "walk": 40
+   },
+   "abilities": {
+    "str": 26,
+    "dex": 13,
+    "con": 20,
+    "int": 16,
+    "wis": 15,
+    "cha": 15
+   },
+   "saves": {
+    "con": 9,
+    "wis": 6,
+    "cha": 6
+   },
+   "skills": {
+    "Arcana": 7,
+    "Insight": 6,
+    "Intimidation": 6,
+    "Perception": 6
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 16,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Giant"
+   ],
+   "cr": "9",
+   "xp": 5000,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 90
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Keen Smell",
+     "text": "Advantage on Wisdom (Perception) checks that use smell."
+    },
+    {
+     "name": "Innate Spellcasting",
+     "text": "Can cast fog cloud and levitate three times a day each (save DC 15), without material components."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "5th-level wizard using Intelligence (save DC 15, +7 to hit). Cantrips: light, mage hand, prestidigitation. 1st (4 slots): detect magic, identify, magic missile, shield. 2nd (3): gust of wind, misty step, shatter. 3rd (2): fly, lightning bolt."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two morningstar attacks."
+    },
+    {
+     "name": "Morningstar",
+     "text": "Melee weapon attack, +10 to hit, reach 10 ft. Hit: 3d8+8 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 10,
+      "reach": "10 ft.",
+      "damage": [
+       {
+        "dice": "3d8+8",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 15,
+    "attackBonus": 7,
+    "casterLevel": 5,
+    "atWill": [
+     "light",
+     "mage hand",
+     "prestidigitation"
+    ],
+    "perDay": {
+     "3/day": [
+      "fog cloud",
+      "levitate"
+     ]
+    },
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "detect magic",
+       "identify",
+       "magic missile",
+       "shield"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "gust of wind",
+       "misty step",
+       "shatter"
+      ]
+     },
+     "3": {
+      "slots": 2,
+      "spells": [
+       "fly",
+       "lightning bolt"
+      ]
+     }
+    }
+   },
+   "summary": "The cloud giant lord of the flying castle Skyreach, allied with the Cult of the Dragon; he also studies wizardry."
+  },
+  {
+   "name": "Captain Othelstan",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 19,
+    "note": "splint, shield"
+   },
+   "hp": {
+    "average": 93,
+    "dice": "11d10+33"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 19,
+    "dex": 10,
+    "con": 16,
+    "int": 13,
+    "wis": 14,
+    "cha": 12
+   },
+   "saves": {
+    "str": 7,
+    "con": 6
+   },
+   "skills": {
+    "Athletics": 7,
+    "Intimidation": 4,
+    "Perception": 5,
+    "Religion": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 15,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Giant"
+   ],
+   "cr": "5",
+   "xp": 1800,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 90
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Action Surge (Recharges when Othelstan Finishes a Short or Long Rest)",
+     "text": "Once per rest he can take one extra action on his turn."
+    },
+    {
+     "name": "Tiamat's Blessing of Retribution",
+     "text": "When reduced to 0 hit points he immediately regains 20; if he has 20 hit points or fewer at the end of his next turn, he dies."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two flail or spear attacks, or two thrown spears."
+    },
+    {
+     "name": "Flail",
+     "text": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 1d8+4 bludgeoning damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+4",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Spear",
+     "text": "Melee or ranged weapon attack, +7 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d6+4 piercing damage.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 7,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d6+4",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "The fanatical commander of the cult's war camp, a fighter blessed by Tiamat to rise again once when struck down."
+  },
+  {
+   "name": "Champion (Tomb of Annihilation)",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "any race"
+   ],
+   "alignment": "any alignment",
+   "ac": {
+    "value": 18,
+    "note": "plate"
+   },
+   "hp": {
+    "average": 143,
+    "dice": "22d8+44"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 20,
+    "dex": 15,
+    "con": 14,
+    "int": 10,
+    "wis": 14,
+    "cha": 12
+   },
+   "saves": {
+    "str": 9,
+    "con": 6
+   },
+   "skills": {
+    "Athletics": 9,
+    "Intimidation": 5,
+    "Perception": 6
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 16,
+   "languages": [
+    "any one language (usually Common)"
+   ],
+   "cr": "9",
+   "xp": 5000,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 217
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Indomitable (2/Day)",
+     "text": "Twice a day, rerolls a failed saving throw."
+    },
+    {
+     "name": "Second Wind (Recharges after a Short or Long Rest)",
+     "text": "As a bonus action, regains 20 hit points."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Three greatsword or shortbow attacks."
+    },
+    {
+     "name": "Greatsword",
+     "text": "Melee weapon attack, +9 to hit, reach 5 ft. Hit: 2d6+5 slashing, plus 2d6 slashing while it has more than half its hit points.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+5",
+        "type": "slashing"
+       }
+      ],
+      "extra": "plus 2d6 slashing damage while the champion has more than half its hit points"
+     }
+    },
+    {
+     "name": "Shortbow",
+     "text": "Ranged weapon attack, +6 to hit, range 80/320 ft. Hit: 1d6+2 piercing, plus 2d6 piercing while it has more than half its hit points.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 6,
+      "range": "80/320 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "piercing"
+       }
+      ],
+      "extra": "plus 2d6 piercing damage while the champion has more than half its hit points"
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A veteran warrior at the peak of martial training who hits harder while still fresh. Tomb of Annihilation's printing; unlike Volo's Guide champion it shoots a shortbow rather than a light crossbow."
+  },
+  {
+   "name": "Chwinga",
+   "aliases": [],
+   "size": "tiny",
+   "type": "elemental",
+   "tags": [],
+   "alignment": "neutral",
+   "ac": {
+    "value": 15
+   },
+   "hp": {
+    "average": 5,
+    "dice": "2d4"
+   },
+   "speed": {
+    "walk": 20,
+    "climb": 20,
+    "swim": 20
+   },
+   "abilities": {
+    "str": 1,
+    "dex": 20,
+    "con": 10,
+    "int": 14,
+    "wis": 16,
+    "cha": 16
+   },
+   "saves": {},
+   "skills": {
+    "Acrobatics": 7,
+    "Perception": 7,
+    "Stealth": 7
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "blindsight 60 ft."
+   ],
+   "passivePerception": 17,
+   "languages": [],
+   "cr": "0",
+   "xp": 0,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 217
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Evasion",
+     "text": "On a Dexterity save for half damage it takes none on a success and half on a failure."
+    },
+    {
+     "name": "Innate Spellcasting",
+     "text": "Wisdom-based, no material or verbal components; at will: druidcraft, guidance, pass without trace, resistance."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Magical Gift",
+     "text": "Gives a humanoid within 5 feet a supernatural charm of the DM's choice.",
+     "recharge": "1/Day"
+    },
+    {
+     "name": "Natural Shelter",
+     "text": "Magically hides inside a rock, living plant or fresh water in its space, where nothing can target it; it emerges as an action or is pushed out unharmed if the shelter is destroyed."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "wis",
+    "atWill": [
+     "druidcraft",
+     "guidance",
+     "pass without trace",
+     "resistance"
+    ],
+    "perDay": {},
+    "bySlotLevel": {}
+   },
+   "summary": "A tiny, shy nature spirit of Chult that hides in rocks, plants and water and sometimes grants a lucky visitor a supernatural charm."
+  },
+  {
+   "name": "Dragonbait",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "saurial"
+   ],
+   "alignment": "lawful good",
+   "ac": {
+    "value": 17,
+    "note": "breastplate, shield"
+   },
+   "hp": {
+    "average": 120,
+    "dice": "16d8+48"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 15,
+    "dex": 13,
+    "con": 17,
+    "int": 14,
+    "wis": 16,
+    "cha": 18
+   },
+   "saves": {
+    "wis": 6,
+    "cha": 7
+   },
+   "skills": {
+    "Athletics": 5,
+    "Medicine": 6
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 13,
+   "languages": [
+    "understands Common but can't speak"
+   ],
+   "cr": "5",
+   "xp": 1800,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 219
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Divine Health",
+     "text": "Immune to disease."
+    },
+    {
+     "name": "Magic Resistance Aura",
+     "text": "While he holds his holy avenger, he and friendly creatures within 10 feet have advantage on saves against spells and magical effects."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two melee weapon attacks."
+    },
+    {
+     "name": "Holy Avenger (+3 Longsword)",
+     "text": "Melee weapon attack, +8 to hit, reach 5 ft. Hit: 1d8+5 slashing (1d10+5 two-handed); fiends and undead take an extra 2d10 radiant.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+5",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Sense Alignment",
+     "text": "Learns the alignment of one creature within 60 feet unless it is shielded from divination."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A saurial paladin and Artus Cimber's loyal companion, armed with a holy avenger; he speaks through scents rather than words."
+  },
+  {
+   "name": "Dragonclaw",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 14,
+    "note": "leather armor"
+   },
+   "hp": {
+    "average": 16,
+    "dice": "3d8+3"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 9,
+    "dex": 16,
+    "con": 13,
+    "int": 11,
+    "wis": 10,
+    "cha": 12
+   },
+   "saves": {
+    "wis": 2
+   },
+   "skills": {
+    "Deception": 3,
+    "Stealth": 5
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 10,
+   "languages": [
+    "Common",
+    "Draconic"
+   ],
+   "cr": "1",
+   "xp": 200,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 90
+   },
+   "also": [
+    {
+     "book": "tyranny-of-dragons-the-rise-of-tiamat",
+     "page": 90
+    }
+   ],
+   "traits": [
+    {
+     "name": "Dragon Fanatic",
+     "text": "Advantage on saves against being charmed or frightened; while it can see a dragon or a higher-ranking Cult of the Dragon member friendly to it, it ignores those conditions entirely."
+    },
+    {
+     "name": "Fanatical Advantage",
+     "text": "Once per turn, a weapon hit made with advantage deals an extra 2d6 damage."
+    },
+    {
+     "name": "Pack Tactics",
+     "text": "Has advantage on an attack roll when an ally that isn't incapacitated is within 5 feet of the target."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two scimitar attacks."
+    },
+    {
+     "name": "Scimitar",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "slashing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "An entry-level Cult of the Dragon fighter, zealous and dangerous in groups."
+  },
+  {
+   "name": "Dragonfang",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 15,
+    "note": "studded leather"
+   },
+   "hp": {
+    "average": 78,
+    "dice": "12d8+24"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 11,
+    "dex": 16,
+    "con": 14,
+    "int": 12,
+    "wis": 12,
+    "cha": 14
+   },
+   "saves": {
+    "wis": 3
+   },
+   "skills": {
+    "Deception": 4,
+    "Stealth": 5
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "one of the following: acid, cold, fire, lightning, or poison"
+   ],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 11,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Infernal"
+   ],
+   "cr": "5",
+   "xp": 1800,
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 90
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Dragon Fanatic",
+     "text": "Advantage on saves against being charmed or frightened; while it can see a dragon or a higher-ranking Cult of the Dragon member friendly to it, it ignores those conditions entirely."
+    },
+    {
+     "name": "Fanatic Advantage",
+     "text": "Once per turn, a weapon hit made with advantage deals an extra 3d6 damage."
+    },
+    {
+     "name": "Limited Flight",
+     "text": "As a bonus action it gains a 30-foot flying speed until the end of its turn."
+    },
+    {
+     "name": "Pack Tactics",
+     "text": "Has advantage on an attack roll when an ally that isn't incapacitated is within 5 feet of the target."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two shortsword attacks."
+    },
+    {
+     "name": "Shortsword",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 piercing plus 2d6 damage of the type it resists.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "piercing"
+       },
+       {
+        "dice": "2d6",
+        "type": "varies (the creature's chosen resistance type)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Orb of Dragon's Breath",
+     "text": "Ranged spell attack, +5 to hit, range 90 ft. Hit: 5d8 damage of the type it resists; twice a day.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 5,
+      "range": "90 ft.",
+      "damage": [
+       {
+        "dice": "5d8",
+        "type": "varies (the creature's chosen resistance type)"
+       }
+      ]
+     },
+     "recharge": "2/Day"
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A mid-ranking Cult of the Dragon warrior with draconic resistance to one damage type (acid, cold, fire, lightning or poison), which also colors its attacks; it can briefly fly."
+  },
+  {
+   "name": "Dragonsoul",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 16,
+    "note": "studded leather"
+   },
+   "hp": {
+    "average": 110,
+    "dice": "17d8+34"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 11,
+    "dex": 18,
+    "con": 14,
+    "int": 13,
+    "wis": 12,
+    "cha": 16
+   },
+   "saves": {
+    "wis": 4
+   },
+   "skills": {
+    "Deception": 6,
+    "Stealth": 7
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "one of the following: acid, cold, fire, lightning, or poison"
+   ],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 11,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Infernal"
+   ],
+   "cr": "7",
+   "xp": 2900,
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 90
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Dragon Fanatic",
+     "text": "Advantage on saves against being charmed or frightened; while it can see a dragon or a higher-ranking Cult of the Dragon member friendly to it, it ignores those conditions entirely."
+    },
+    {
+     "name": "Fanatic Advantage",
+     "text": "Once per turn, a weapon hit made with advantage deals an extra 3d6 damage."
+    },
+    {
+     "name": "Limited Flight",
+     "text": "As a bonus action it gains a 30-foot flying speed until the end of its turn."
+    },
+    {
+     "name": "Pack Tactics",
+     "text": "Has advantage on an attack roll when an ally that isn't incapacitated is within 5 feet of the target."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two shortsword attacks."
+    },
+    {
+     "name": "Shortsword",
+     "text": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 1d6+3 piercing plus 3d6 damage of the type it resists.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "piercing"
+       },
+       {
+        "dice": "3d6",
+        "type": "varies (the creature's chosen resistance type)"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Orb of Dragon's Breath",
+     "text": "Ranged spell attack, +7 to hit, range 90 ft. Hit: 6d8 damage of the type it resists; three times a day.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 7,
+      "range": "90 ft.",
+      "damage": [
+       {
+        "dice": "6d8",
+        "type": "varies (the creature's chosen resistance type)"
+       }
+      ]
+     },
+     "recharge": "3/Day"
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "An elite Cult of the Dragon zealot with draconic resistance to one damage type (acid, cold, fire, lightning or poison), channeling that element through blade and orb."
+  },
+  {
+   "name": "Dragonwing",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 14,
+    "note": "leather armor"
+   },
+   "hp": {
+    "average": 33,
+    "dice": "6d8+6"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 11,
+    "dex": 16,
+    "con": 13,
+    "int": 11,
+    "wis": 11,
+    "cha": 13
+   },
+   "saves": {
+    "wis": 2
+   },
+   "skills": {
+    "Deception": 3,
+    "Stealth": 5
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "one of the following: acid, cold, fire, lightning, or poison"
+   ],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 10,
+   "languages": [
+    "Common",
+    "Draconic"
+   ],
+   "cr": "2",
+   "xp": 450,
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 91
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Dragon Fanatic",
+     "text": "Advantage on saves against being charmed or frightened; while it can see a dragon or a higher-ranking Cult of the Dragon member friendly to it, it ignores those conditions entirely."
+    },
+    {
+     "name": "Fanatical Advantage",
+     "text": "Once per turn, a weapon hit made with advantage deals an extra 2d6 damage."
+    },
+    {
+     "name": "Limited Flight",
+     "text": "As a bonus action it gains a 30-foot flying speed until the end of its turn."
+    },
+    {
+     "name": "Pack Tactics",
+     "text": "Has advantage on an attack roll when an ally that isn't incapacitated is within 5 feet of the target."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two scimitar attacks."
+    },
+    {
+     "name": "Scimitar",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 slashing plus 1d6 damage of the type it resists.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "slashing"
+       },
+       {
+        "dice": "1d6",
+        "type": "varies (the creature's chosen resistance type)"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A Cult of the Dragon soldier with draconic resistance to one damage type (acid, cold, fire, lightning or poison) and short bursts of flight."
+  },
+  {
+   "name": "Dralmorrer Borngray",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "high-elf"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 16,
+    "note": "studded leather armor, shield"
+   },
+   "hp": {
+    "average": 52,
+    "dice": "7d10+14"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 14,
+    "con": 14,
+    "int": 16,
+    "wis": 10,
+    "cha": 8
+   },
+   "saves": {
+    "str": 6,
+    "con": 4
+   },
+   "skills": {
+    "Arcana": 5,
+    "Deception": 1,
+    "Insight": 2,
+    "Perception": 2,
+    "Religion": 5
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "Common",
+    "Bullywug",
+    "Draconic",
+    "Elvish",
+    "Goblin",
+    "Sylvan"
+   ],
+   "cr": "3",
+   "xp": 700,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 91
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Fey Ancestry",
+     "text": "Advantage on saves against being charmed, and magic can't put him to sleep."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "7th-level caster using Intelligence (save DC 13, +5 to hit), wizard list. Cantrips: fire bolt, prestidigitation, shocking grasp. 1st (4 slots): longstrider, magic missile, shield, thunderwave. 2nd (2): magic weapon, misty step."
+    },
+    {
+     "name": "War Magic",
+     "text": "After using his action to cast a cantrip, he can make one weapon attack as a bonus action."
+    },
+    {
+     "name": "Weapon Bond",
+     "text": "As a bonus action, teleports his longsword to his hand if it is on the same plane."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two attacks with his longsword or dagger."
+    },
+    {
+     "name": "Longsword",
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d8+4 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+4",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Dagger",
+     "text": "Melee or ranged weapon attack, +6 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+4 piercing damage.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d4+4",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 13,
+    "attackBonus": 5,
+    "casterLevel": 7,
+    "atWill": [
+     "fire bolt",
+     "prestidigitation",
+     "shocking grasp"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "longstrider",
+       "magic missile",
+       "shield",
+       "thunderwave"
+      ]
+     },
+     "2": {
+      "slots": 2,
+      "spells": [
+       "magic weapon",
+       "misty step"
+      ]
+     }
+    }
+   },
+   "summary": "A high-elf eldritch knight who serves the cult as a dragon-hatchery guardian, mixing swordplay with wizard spells."
+  },
+  {
+   "name": "Eblis",
+   "aliases": [],
+   "size": "large",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 13
+   },
+   "hp": {
+    "average": 26,
+    "dice": "4d10+4"
+   },
+   "speed": {
+    "walk": 30,
+    "fly": 40
+   },
+   "abilities": {
+    "str": 11,
+    "dex": 16,
+    "con": 12,
+    "int": 12,
+    "wis": 14,
+    "cha": 11
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 14,
+   "languages": [
+    "Auran",
+    "Common"
+   ],
+   "cr": "1",
+   "xp": 200,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 220
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Innate Spellcasting",
+     "text": "Intelligence-based (save DC 11), no material components; once per day each: blur, hypnotic pattern, minor illusion."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two beak attacks."
+    },
+    {
+     "name": "Beak",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d4+3 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+3",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 11,
+    "atWill": [],
+    "perDay": {
+     "1/day": [
+      "blur",
+      "hypnotic pattern",
+      "minor illusion"
+     ]
+    },
+    "bySlotLevel": {}
+   },
+   "summary": "A cruel, stork-like monstrosity that lures travelers with illusions and pecks them apart."
+  },
+  {
+   "name": "Flying Monkey",
+   "aliases": [],
+   "size": "small",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 3,
+    "dice": "1d6"
+   },
+   "speed": {
+    "walk": 20,
+    "climb": 20,
+    "fly": 30
+   },
+   "abilities": {
+    "str": 8,
+    "dex": 14,
+    "con": 11,
+    "int": 5,
+    "wis": 12,
+    "cha": 6
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 11,
+   "languages": [],
+   "cr": "0",
+   "xp": 10,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 221
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Pack Tactics",
+     "text": "Has advantage on an attack roll when an ally that isn't incapacitated is within 5 feet of the target."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +1 to hit, reach 5 ft. Hit: 1d4-1 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 1,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4-1",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A small winged monkey that mobs foes in flocks."
+  },
+  {
+   "name": "Frulam Mondath",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 16,
+    "note": "chain mail"
+   },
+   "hp": {
+    "average": 44,
+    "dice": "8d8+8"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 14,
+    "dex": 10,
+    "con": 13,
+    "int": 11,
+    "wis": 18,
+    "cha": 15
+   },
+   "saves": {
+    "wis": 6,
+    "cha": 4
+   },
+   "skills": {
+    "Deception": 4,
+    "History": 2,
+    "Religion": 2
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 14,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Infernal"
+   ],
+   "cr": "2",
+   "xp": 450,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 91
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Spellcasting",
+     "text": "5th-level cleric using Wisdom (save DC 14, +6 to hit). Cantrips: light, sacred flame, thaumaturgy. 1st (4 slots): command, cure wounds, healing word, sanctuary. 2nd (3): calm emotions, hold person, spiritual weapon. 3rd (2): mass healing word, spirit guardians."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two halberd attacks."
+    },
+    {
+     "name": "Halberd",
+     "text": "Melee weapon attack, +5 to hit, reach 10 ft. Hit: 1d10+2 bludgeoning damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "10 ft.",
+      "damage": [
+       {
+        "dice": "1d10+2",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 14,
+    "attackBonus": 6,
+    "casterLevel": 5,
+    "atWill": [
+     "light",
+     "sacred flame",
+     "thaumaturgy"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "command",
+       "cure wounds",
+       "healing word",
+       "sanctuary"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "calm emotions",
+       "hold person",
+       "spiritual weapon"
+      ]
+     },
+     "3": {
+      "slots": 2,
+      "spells": [
+       "mass healing word",
+       "spirit guardians"
+      ]
+     }
+    }
+   },
+   "summary": "A Wearer of Purple who commands the cult camp near Greenest; a priestess of Tiamat who fights with a halberd."
+  },
+  {
+   "name": "Giant Four-Armed Gargoyle",
+   "aliases": [],
+   "size": "large",
+   "type": "elemental",
+   "tags": [],
+   "alignment": "chaotic evil",
+   "ac": {
+    "value": 17,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 147,
+    "dice": "14d10+70"
+   },
+   "speed": {
+    "walk": 30,
+    "fly": 60
+   },
+   "abilities": {
+    "str": 19,
+    "dex": 11,
+    "con": 20,
+    "int": 6,
+    "wis": 11,
+    "cha": 9
+   },
+   "saves": {
+    "wis": 4
+   },
+   "skills": {
+    "Perception": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "bludgeoning, piercing, and slashing damage from nonmagical attacks not made with adamantine weapons"
+   ],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "exhaustion",
+    "petrified",
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "Terran"
+   ],
+   "cr": "10",
+   "xp": 5900,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 222
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "False Appearance",
+     "text": "While motionless it looks like an inanimate statue."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Five attacks: one bite and four claws."
+    },
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +8 to hit, reach 5 ft. Hit: 2d6+4 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+4",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Claw",
+     "text": "Melee weapon attack, +8 to hit, reach 5 ft. Hit: 2d4+4 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d4+4",
+        "type": "slashing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A towering four-armed gargoyle that poses as a statue until it tears into intruders."
+  },
+  {
+   "name": "Giant Snapping Turtle",
+   "aliases": [],
+   "size": "large",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 17,
+    "note": "natural armor, 12 while prone"
+   },
+   "hp": {
+    "average": 75,
+    "dice": "10d10+20"
+   },
+   "speed": {
+    "walk": 30,
+    "swim": 40
+   },
+   "abilities": {
+    "str": 19,
+    "dex": 10,
+    "con": 14,
+    "int": 2,
+    "wis": 12,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 11,
+   "languages": [],
+   "cr": "3",
+   "xp": 700,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 223
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Amphibious",
+     "text": "Breathes both air and water."
+    },
+    {
+     "name": "Stable",
+     "text": "When an effect would knock it prone it can make a DC 10 Constitution save to stay upright. A prone turtle lies on its back and must pass a DC 10 Dexterity check and spend all its movement to right itself."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 4d6+4 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "4d6+4",
+        "type": "slashing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A massive river turtle with a crushing bite that is hard to flip, and helpless once it is."
+  },
+  {
+   "name": "Girallon Zombie",
+   "aliases": [],
+   "size": "large",
+   "type": "undead",
+   "tags": [],
+   "alignment": "chaotic evil",
+   "ac": {
+    "value": 11,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 59,
+    "dice": "7d10+21"
+   },
+   "speed": {
+    "walk": 30,
+    "climb": 30
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 12,
+    "con": 16,
+    "int": 3,
+    "wis": 7,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 8,
+   "languages": [],
+   "cr": "3",
+   "xp": 700,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 241
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Aggressive",
+     "text": "As a bonus action, moves up to its speed toward a hostile creature it can see."
+    },
+    {
+     "name": "Undead Fortitude",
+     "text": "When damage drops it to 0 hit points it makes a Constitution save (DC 5 + the damage) to stay at 1 hit point instead, unless the damage was radiant or from a critical hit."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Five attacks: one bite and four claws."
+    },
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d6+4 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+4",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Claw",
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d4+4 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+4",
+        "type": "slashing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "An undead four-armed ape, slower than a living girallon but just as savage."
+  },
+  {
+   "name": "Guard Drake (Tyranny of Dragons)",
+   "aliases": [],
+   "size": "medium",
+   "type": "dragon",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 14,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 52,
+    "dice": "7d8+21"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 16,
+    "dex": 11,
+    "con": 16,
+    "int": 4,
+    "wis": 10,
+    "cha": 7
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 2
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "lightning"
+   ],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "understands Draconic but can't speak it"
+   ],
+   "cr": "2",
+   "xp": 450,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 92
+   },
+   "also": [
+    {
+     "book": "tyranny-of-dragons-the-rise-of-tiamat",
+     "page": 91
+    }
+   ],
+   "traits": [],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two attacks: one bite and one tail."
+    },
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d8+3 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+3",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Tail",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 bludgeoning damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A loyal, wingless dragon raised by the cult as a watchdog, biting and tail-slapping intruders. The Tyranny of Dragons printing, which gives it resistance to lightning damage; Volo's Guide's basic guard drake has no resistance."
+  },
+  {
+   "name": "Ice Toad",
+   "aliases": [],
+   "size": "medium",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "neutral",
+   "ac": {
+    "value": 12,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 32,
+    "dice": "5d8+10"
+   },
+   "speed": {
+    "walk": 30,
+    "swim": 30
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 10,
+    "con": 14,
+    "int": 8,
+    "wis": 10,
+    "cha": 6
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 2
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "cold"
+   ],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "Ice Toad"
+   ],
+   "cr": "1",
+   "xp": 200,
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 91
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Amphibious",
+     "text": "Breathes both air and water."
+    },
+    {
+     "name": "Cold Aura",
+     "text": "Creatures that start their turn within 5 feet of it take 1d6 cold damage."
+    },
+    {
+     "name": "Standing Leap",
+     "text": "Long jump up to 20 feet and high jump up to 10 feet, with or without a run-up."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1d8+1 piercing plus 1d8 cold, and a Medium or smaller target is grappled (escape DC 11); it can't bite anyone else while grappling.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+1",
+        "type": "piercing"
+       },
+       {
+        "dice": "1d8",
+        "type": "cold"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A large, intelligent toad of the frozen north whose body radiates freezing cold."
+  },
+  {
+   "name": "Jaculi",
+   "aliases": [],
+   "size": "large",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 14,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 16,
+    "dice": "3d10"
+   },
+   "speed": {
+    "walk": 30,
+    "climb": 20
+   },
+   "abilities": {
+    "str": 15,
+    "dex": 14,
+    "con": 11,
+    "int": 2,
+    "wis": 8,
+    "cha": 3
+   },
+   "saves": {},
+   "skills": {
+    "Athletics": 4,
+    "Perception": 1,
+    "Stealth": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "blindsight 30 ft."
+   ],
+   "passivePerception": 11,
+   "languages": [],
+   "cr": "1/2",
+   "xp": 100,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 226
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Camouflage",
+     "text": "Advantage on Dexterity (Stealth) checks made to hide."
+    },
+    {
+     "name": "Keen Smell",
+     "text": "Advantage on Wisdom (Perception) checks that use smell."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 2d6+2 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+2",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Spring",
+     "text": "Springs up to 30 feet in a straight line and bites a target in reach, with advantage if it sprang at least 10 feet; a hit adds 2d6 piercing."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A camouflaged jungle serpent that springs from trees onto passing prey."
+  },
+  {
+   "name": "Jamna Gleamsilver",
+   "aliases": [],
+   "size": "small",
+   "type": "humanoid",
+   "tags": [
+    "gnome"
+   ],
+   "alignment": "neutral",
+   "ac": {
+    "value": 15,
+    "note": "leather armor"
+   },
+   "hp": {
+    "average": 22,
+    "dice": "4d6+8"
+   },
+   "speed": {
+    "walk": 25
+   },
+   "abilities": {
+    "str": 8,
+    "dex": 17,
+    "con": 14,
+    "int": 15,
+    "wis": 10,
+    "cha": 12
+   },
+   "saves": {
+    "dex": 5,
+    "int": 4
+   },
+   "skills": {
+    "Acrobatics": 5,
+    "Deception": 3,
+    "Insight": 2,
+    "Perception": 4,
+    "Persuasion": 3,
+    "Stealth": 7
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "Common",
+    "Gnomish",
+    "Goblin",
+    "Sylvan"
+   ],
+   "cr": "1",
+   "xp": 200,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 92
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Cunning Action",
+     "text": "As a bonus action, takes the Dash, Disengage or Hide action."
+    },
+    {
+     "name": "Gnome Cunning",
+     "text": "Advantage on Intelligence, Wisdom and Charisma saves against magic."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "4th-level caster using Intelligence (save DC 12, +4 to hit), wizard list. Cantrips: mage hand, minor illusion, prestidigitation, ray of frost. 1st (3 slots): charm person, color spray, disguise self, longstrider."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two shortsword attacks."
+    },
+    {
+     "name": "Shortsword",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 piercing, or 1d6+3 plus 1d6 piercing against a Medium or larger target.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 12,
+    "attackBonus": 4,
+    "casterLevel": 4,
+    "atWill": [
+     "mage hand",
+     "minor illusion",
+     "prestidigitation",
+     "ray of frost"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 3,
+      "spells": [
+       "charm person",
+       "color spray",
+       "disguise self",
+       "longstrider"
+      ]
+     }
+    }
+   },
+   "summary": "A gnome rogue and illusionist spy for the Zhentarim who hides in plain sight and strikes with twin shortswords."
+  },
+  {
+   "name": "Kamadan",
+   "aliases": [],
+   "size": "large",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 13
+   },
+   "hp": {
+    "average": 67,
+    "dice": "9d10+18"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 16,
+    "dex": 16,
+    "con": 14,
+    "int": 3,
+    "wis": 14,
+    "cha": 10
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 4,
+    "Stealth": 7
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 14,
+   "languages": [],
+   "cr": "4",
+   "xp": 1100,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 226
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Keen Smell",
+     "text": "Advantage on Wisdom (Perception) checks that use smell."
+    },
+    {
+     "name": "Pounce",
+     "text": "After moving 20 feet straight at a creature and hitting it with a claw, the target must pass a DC 13 Strength save or fall prone; it can then make a bite and a snakes attack against it as a bonus action."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two attacks: a bite or claw, and its snakes."
+    },
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Claw",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Snakes",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft., one creature. Hit: 1d6+3 piercing, and the target makes a DC 12 Constitution save, taking 6d6 poison on a failure or half on a success.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "piercing"
+       }
+      ]
+     },
+     "save": {
+      "ability": "con",
+      "dc": 12
+     }
+    },
+    {
+     "name": "Sleep Breath",
+     "text": "Exhales a 30-foot cone of gas; creatures there must pass a DC 12 Constitution save or fall unconscious for 10 minutes, waking if damaged or roused by someone's action.",
+     "save": {
+      "ability": "con",
+      "dc": 12
+     },
+     "recharge": "Recharges after a Short or Long Rest"
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A leopard with six snakes sprouting from its shoulders that knocks prey down, poisons it and can breathe sleeping gas."
+  },
+  {
+   "name": "Langdedrosa Cyanwrath",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "half-dragon"
+   ],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 17,
+    "note": "splint"
+   },
+   "hp": {
+    "average": 57,
+    "dice": "6d12+18"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 19,
+    "dex": 13,
+    "con": 16,
+    "int": 10,
+    "wis": 14,
+    "cha": 12
+   },
+   "saves": {
+    "str": 6,
+    "con": 5
+   },
+   "skills": {
+    "Athletics": 6,
+    "Intimidation": 3,
+    "Perception": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "lightning"
+   ],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "blindsight 10 ft.",
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "Common",
+    "Draconic"
+   ],
+   "cr": "4",
+   "xp": 1100,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 92
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Action Surge (Recharges when Langdedrosa Finishes a Short or Long Rest)",
+     "text": "Once per rest he can take one extra action on his turn."
+    },
+    {
+     "name": "Improved Critical",
+     "text": "His weapon attacks score a critical hit on a 19 or 20."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two attacks with his greatsword or spear."
+    },
+    {
+     "name": "Greatsword",
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 2d6+4 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+4",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Spear",
+     "text": "Melee or ranged weapon attack, +6 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d6+4 piercing damage.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d6+4",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Lightning Breath",
+     "text": "Breathes a 30-foot line 5 feet wide; creatures in it make a DC 13 Dexterity save, taking 4d10 lightning on a failure or half on a success.",
+     "save": {
+      "ability": "dex",
+      "dc": 13
+     },
+     "recharge": "5-6"
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A blue half-dragon champion of the cult who duels heroes at Greenest and breathes lightning."
+  },
+  {
+   "name": "Liara Portyr",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 15,
+    "note": "studded leather, shield"
+   },
+   "hp": {
+    "average": 84,
+    "dice": "13d8+26"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 16,
+    "dex": 12,
+    "con": 15,
+    "int": 14,
+    "wis": 14,
+    "cha": 16
+   },
+   "saves": {
+    "con": 4,
+    "wis": 4
+   },
+   "skills": {
+    "Athletics": 5,
+    "Deception": 5,
+    "Insight": 4,
+    "Intimidation": 5
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 12,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Dwarvish"
+   ],
+   "cr": "4",
+   "xp": 1100,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 228
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Brave",
+     "text": "Advantage on saves against being frightened."
+    },
+    {
+     "name": "Flaming Fury",
+     "text": "Once per turn when she hits with a melee weapon, she can add 3d6 fire damage."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Three melee attacks."
+    },
+    {
+     "name": "Battleaxe",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d8+3 slashing, or 1d10+3 two-handed.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+3",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Heavy Crossbow",
+     "text": "Ranged weapon attack, +3 to hit, range 100/400 ft. Hit: 1d10+1 piercing damage.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 3,
+      "range": "100/400 ft.",
+      "damage": [
+       {
+        "dice": "1d10+1",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "The ambitious Flaming Fist commander of Fort Beluarian, a capable fighter whose blade bursts into flame."
+  },
+  {
+   "name": "Mantrap",
+   "aliases": [],
+   "size": "large",
+   "type": "plant",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 45,
+    "dice": "7d10+7"
+   },
+   "speed": {
+    "walk": 5
+   },
+   "abilities": {
+    "str": 15,
+    "dex": 14,
+    "con": 12,
+    "int": 1,
+    "wis": 10,
+    "cha": 2
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [
+    "blinded",
+    "deafened",
+    "exhaustion",
+    "prone"
+   ],
+   "senses": [
+    "tremorsense 30 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [],
+   "cr": "1",
+   "xp": 200,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 228
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Attractive Pollen (1/Day)",
+     "text": "As a reaction when it senses creatures, releases pollen in a 30-foot radius; beasts and humanoids there must pass a DC 11 Wisdom save or spend all their movement approaching it, repeating the save at the end of each of their turns."
+    },
+    {
+     "name": "False Appearance",
+     "text": "While motionless it looks like an ordinary tropical plant."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Engulf",
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft., one Medium or smaller creature. Hit: the target is trapped in its jaws, blinded, restrained and behind total cover, taking 4d6 acid at the start of each of its turns until the mantrap dies; it holds one creature at a time."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A giant flytrap-like plant that lures creatures with pollen and digests them in its leafy jaws."
+  },
+  {
+   "name": "Mwaxanaré",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "lawful neutral",
+   "ac": {
+    "value": 10
+   },
+   "hp": {
+    "average": 13,
+    "dice": "3d8"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 6,
+    "dex": 10,
+    "con": 11,
+    "int": 13,
+    "wis": 12,
+    "cha": 16
+   },
+   "saves": {},
+   "skills": {
+    "Deception": 5,
+    "Nature": 3,
+    "Persuasion": 5,
+    "Religion": 3
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 11,
+   "languages": [
+    "Auran",
+    "Common",
+    "telepathy 30 ft."
+   ],
+   "cr": "1/8",
+   "xp": 25,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 229
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Spellcasting",
+     "text": "2nd-level warlock using Charisma (save DC 13, +5 to hit), regaining slots on a short or long rest. Cantrips: eldritch blast, mage hand. 1st level (2 slots): charm person, protection from evil and good, unseen servant."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Dagger",
+     "text": "Melee or ranged weapon attack, +2 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4 piercing damage.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 2,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d4",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 13,
+    "attackBonus": 5,
+    "casterLevel": 2,
+    "atWill": [
+     "eldritch blast",
+     "mage hand"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 2,
+      "spells": [
+       "charm person",
+       "protection from evil and good",
+       "unseen servant"
+      ]
+     }
+    }
+   },
+   "summary": "The teenage heir of Omu's royal line, sheltered by the aarakocra; a fledgling warlock of the Wind Dukes with telepathy."
+  },
+  {
+   "name": "Naergoth Bladelord",
+   "aliases": [],
+   "size": "medium",
+   "type": "undead",
+   "tags": [],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 18,
+    "note": "plate"
+   },
+   "hp": {
+    "average": 135,
+    "dice": "18d8+54"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 20,
+    "dex": 12,
+    "con": 16,
+    "int": 12,
+    "wis": 14,
+    "cha": 16
+   },
+   "saves": {
+    "dex": 5,
+    "wis": 6
+   },
+   "skills": {
+    "Perception": 6,
+    "Stealth": 5
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "necrotic",
+    "bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+   ],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "exhaustion",
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 16,
+   "languages": [
+    "Common",
+    "Draconic"
+   ],
+   "cr": "11",
+   "xp": 7200,
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 91
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Sunlight Sensitivity",
+     "text": "In sunlight it has disadvantage on attack rolls and on sight-based Wisdom (Perception) checks."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Three longsword or longbow attacks; one longsword attack can be swapped for Life Drain."
+    },
+    {
+     "name": "Life Drain",
+     "text": "Melee weapon attack, +9 to hit, reach 5 ft., one creature. Hit: 5d6+3 necrotic, and the target must pass a DC 15 Constitution save or have its hit point maximum lowered by the damage until a long rest, dying if it reaches 0. A humanoid killed this way rises 24 hours later as one of his zombies (twelve at most) unless restored to life or destroyed.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "5d6+3",
+        "type": "necrotic"
+       }
+      ]
+     },
+     "save": {
+      "ability": "con",
+      "dc": 15
+     }
+    },
+    {
+     "name": "Longsword",
+     "text": "Melee weapon attack, +9 to hit, reach 5 ft. Hit: 1d8+5 slashing (1d10+5 two-handed) plus 3d6 necrotic.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+5",
+        "type": "slashing"
+       },
+       {
+        "dice": "3d6",
+        "type": "necrotic"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Longbow",
+     "text": "Ranged weapon attack, +5 to hit, range 150/600 ft. Hit: 1d8+1 piercing plus 3d6 necrotic.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 5,
+      "range": "150/600 ft.",
+      "damage": [
+       {
+        "dice": "1d8+1",
+        "type": "piercing"
+       },
+       {
+        "dice": "3d6",
+        "type": "necrotic"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A death knight-like undead elf warrior serving the cult, whose life-draining blade raises its victims as zombies."
+  },
+  {
+   "name": "Neronvain",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "elf"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 17
+   },
+   "hp": {
+    "average": 117,
+    "dice": "18d8+36"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 8,
+    "dex": 17,
+    "con": 15,
+    "int": 16,
+    "wis": 13,
+    "cha": 18
+   },
+   "saves": {
+    "con": 6,
+    "wis": 5
+   },
+   "skills": {
+    "Arcana": 7,
+    "Perception": 5
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "charmed",
+    "frightened",
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 15,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Elvish",
+    "Infernal"
+   ],
+   "cr": "9",
+   "xp": 5000,
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 92
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Draconic Majesty",
+     "text": "Adds his Charisma bonus to his AC (already counted)."
+    },
+    {
+     "name": "Fey Ancestry",
+     "text": "Magic can't put him to sleep."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two attacks with his shortsword or Eldritch Arrow."
+    },
+    {
+     "name": "Shortsword",
+     "text": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 1d6+3 piercing plus 3d8 poison.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "piercing"
+       },
+       {
+        "dice": "3d8",
+        "type": "poison"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Eldritch Arrow",
+     "text": "Ranged spell attack, +7 to hit, range 120 ft. Hit: 2d10 force plus 2d8 poison.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 7,
+      "range": "120 ft.",
+      "damage": [
+       {
+        "dice": "2d10",
+        "type": "force"
+       },
+       {
+        "dice": "2d8",
+        "type": "poison"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Poisonous Cloud",
+     "text": "Fills a 20-foot-radius sphere within 50 feet with poison gas that spreads around corners and lasts until his next turn; creatures starting their turn in it must pass a DC 16 Constitution save or be poisoned for 1 minute (repeat the save each turn).",
+     "save": {
+      "ability": "con",
+      "dc": 16
+     },
+     "recharge": "2/Day"
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "An elf prince transformed by draconic magic who serves the cult; his blade and eldritch arrows drip poison."
+  },
+  {
+   "name": "Pharblex Spattergoo",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "bullywug"
+   ],
+   "alignment": "chaotic evil",
+   "ac": {
+    "value": 15,
+    "note": "studded leather armor, shield"
+   },
+   "hp": {
+    "average": 59,
+    "dice": "7d8+28"
+   },
+   "speed": {
+    "walk": 20,
+    "swim": 40
+   },
+   "abilities": {
+    "str": 15,
+    "dex": 12,
+    "con": 18,
+    "int": 11,
+    "wis": 16,
+    "cha": 7
+   },
+   "saves": {
+    "str": 4,
+    "con": 6
+   },
+   "skills": {
+    "Perception": 5,
+    "Religion": 2,
+    "Stealth": 3
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 15,
+   "languages": [
+    "Common",
+    "Bullywug"
+   ],
+   "cr": "3",
+   "xp": 700,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 92
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Amphibious",
+     "text": "Breathes both air and water."
+    },
+    {
+     "name": "Poison Strike (3/Day)",
+     "text": "Once per turn, three times a day, a melee hit can deal an extra 2d8 poison damage."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "6th-level druid using Wisdom (save DC 13, +5 to hit). Cantrips: druidcraft, guidance, poison cloud. 1st (4 slots): cure wounds, entangle, healing word, thunderwave. 2nd (3): barkskin, beast sense, spike growth. 3rd (3): plant growth, water walk."
+    },
+    {
+     "name": "Standing Leap",
+     "text": "Can long jump up to 20 feet and high jump up to 10 feet as part of his movement without a run-up."
+    },
+    {
+     "name": "Swamp Camouflage",
+     "text": "Advantage on Dexterity (Stealth) checks to hide in swampy terrain."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "One bite and one spear attack."
+    },
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d4+2 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Spear",
+     "text": "Melee or ranged weapon attack, +5 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d6+2 piercing damage.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 13,
+    "attackBonus": 5,
+    "casterLevel": 6,
+    "atWill": [
+     "druidcraft",
+     "guidance",
+     "poison cloud"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "cure wounds",
+       "entangle",
+       "healing word",
+       "thunderwave"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "barkskin",
+       "beast sense",
+       "spike growth"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "plant growth",
+       "water walk"
+      ]
+     }
+    }
+   },
+   "summary": "The bullywug shaman who rules a swamp tribe in the Mere of Dead Men, a druid with a poisonous strike."
+  },
+  {
+   "name": "Pterafolk",
+   "aliases": [],
+   "size": "large",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 12,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 26,
+    "dice": "4d10+4"
+   },
+   "speed": {
+    "walk": 30,
+    "fly": 50
+   },
+   "abilities": {
+    "str": 15,
+    "dex": 13,
+    "con": 12,
+    "int": 9,
+    "wis": 10,
+    "cha": 11
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 2,
+    "Survival": 2
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 12,
+   "languages": [
+    "Common"
+   ],
+   "cr": "1",
+   "xp": 200,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 230
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Terror Dive",
+     "text": "If it dives at least 30 feet straight at a target while flying and hits it with a melee weapon attack, the target is frightened until the end of its next turn."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Three attacks (one bite, two claws), or two melee javelin attacks."
+    },
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 2d4+2 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d4+2",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Claw",
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+2 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Javelin",
+     "text": "Melee or ranged weapon attack, +4 to hit, reach 5 ft. or range 30/120 ft. Hit: 2d6+2 piercing damage.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "range": "30/120 ft.",
+      "damage": [
+       {
+        "dice": "2d6+2",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A winged reptilian raider of Chult that dives from the sky to terrify and snatch prey."
+  },
+  {
+   "name": "Ras Nsi",
+   "aliases": [],
+   "size": "medium",
+   "type": "monstrosity",
+   "tags": [
+    "shapechanger",
+    "yuan-ti"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 15,
+    "note": "bracers of defense"
+   },
+   "hp": {
+    "average": 127,
+    "dice": "17d8+51"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 17,
+    "dex": 16,
+    "con": 17,
+    "int": 18,
+    "wis": 18,
+    "cha": 21
+   },
+   "saves": {
+    "con": 6,
+    "wis": 7
+   },
+   "skills": {
+    "Deception": 8,
+    "Persuasion": 8,
+    "Religion": 7,
+    "Stealth": 6
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "Abyssal",
+    "Common",
+    "Draconic"
+   ],
+   "cr": "7",
+   "xp": 2900,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 231
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Special Equipment",
+     "text": "Wears bracers of defense, wields a flame tongue longsword and carries a sending stone paired with one held by the guide Salida."
+    },
+    {
+     "name": "Shapechanger",
+     "text": "Uses an action to turn into a Medium snake or back; his statistics stay the same, his gear doesn't change, and he keeps his form if he dies."
+    },
+    {
+     "name": "Innate Spellcasting",
+     "text": "Charisma-based (save DC 16), no material components. At will: animal friendship (snakes only). 3/day: suggestion."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "11th-level wizard using Intelligence (save DC 15, +7 to hit). Cantrips: chill touch, fire bolt, mage hand, mending, poison spray. 1st (4 slots): expeditious retreat, false life, magic missile, shield. 2nd (3): blindness/deafness, hold person, misty step. 3rd (3): animate dead, counterspell, fireball. 4th (3): blight, polymorph. 5th (2): contact other plane, geas. 6th (1): create undead."
+    },
+    {
+     "name": "Magic Resistance",
+     "text": "Advantage on saving throws against spells and other magical effects."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Three melee attacks, only one of which can be Constrict."
+    },
+    {
+     "name": "Bite (Snake Form Only)",
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d4+3 piercing plus 2d6 poison damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+3",
+        "type": "piercing"
+       },
+       {
+        "dice": "2d6",
+        "type": "poison"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Constrict",
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft., one creature. Hit: 2d6+3 bludgeoning, and the target is grappled (escape DC 14) and restrained; he can constrict only one target at a time.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+3",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Flame Tongue Longsword (Yuan-ti Form Only)",
+     "text": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d8+3 slashing (1d10+3 two-handed) plus 2d6 fire.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+3",
+        "type": "slashing"
+       },
+       {
+        "dice": "2d6",
+        "type": "fire"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 15,
+    "attackBonus": 7,
+    "casterLevel": 11,
+    "atWill": [
+     "animal friendship",
+     "chill touch",
+     "fire bolt",
+     "mage hand",
+     "mending",
+     "poison spray"
+    ],
+    "perDay": {
+     "3/day": [
+      "suggestion"
+     ]
+    },
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "expeditious retreat",
+       "false life",
+       "magic missile",
+       "shield"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "blindness/deafness",
+       "hold person",
+       "misty step"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "animate dead",
+       "counterspell",
+       "fireball"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "blight",
+       "polymorph"
+      ]
+     },
+     "5": {
+      "slots": 2,
+      "spells": [
+       "contact other plane",
+       "geas"
+      ]
+     },
+     "6": {
+      "slots": 1,
+      "spells": [
+       "create undead"
+      ]
+     }
+    }
+   },
+   "summary": "A fallen Chultan paladin turned yuan-ti malison and wizard who leads the yuan-ti of Omu; the Soulmonger's death curse is wasting him, so his hit point maximum starts at 107 instead of 127 and drops by 1 for every day of the adventure."
+  },
+  {
+   "name": "Rath Modar",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 13,
+    "note": "16 with mage armor"
+   },
+   "hp": {
+    "average": 71,
+    "dice": "11d8+22"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 11,
+    "dex": 16,
+    "con": 14,
+    "int": 18,
+    "wis": 14,
+    "cha": 10
+   },
+   "saves": {
+    "int": 7,
+    "wis": 5
+   },
+   "skills": {
+    "Arcana": 7,
+    "Deception": 3,
+    "Insight": 5,
+    "Stealth": 6
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 12,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Infernal",
+    "Primordial",
+    "Thayan"
+   ],
+   "cr": "6",
+   "xp": 2300,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 93
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Special Equipment",
+     "text": "Carries a staff of fire and scrolls of dimension door, feather fall and fireball."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "11th-level wizard using Intelligence (save DC 15, +7 to hit). Cantrips: fire bolt, minor illusion, prestidigitation, shocking grasp. 1st (4 slots): chromatic orb, color spray, mage armor, magic missile. 2nd (3): detect thoughts, mirror image, phantasmal force. 3rd (3): counterspell, fireball, major image. 4th (3): confusion, greater invisibility. 5th (2): mislead, seeming. 6th (1): globe of invulnerability."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Quarterstaff",
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d8 bludgeoning damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [
+    {
+     "name": "Illusory Self",
+     "text": "When a creature he can see attacks him, an illusory double makes the attack miss automatically, then vanishes; usable once per short or long rest.",
+     "recharge": "Recharges when Rath Finishes a Short or Long Rest"
+    }
+   ],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 15,
+    "attackBonus": 7,
+    "casterLevel": 11,
+    "atWill": [
+     "fire bolt",
+     "minor illusion",
+     "prestidigitation",
+     "shocking grasp"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "chromatic orb",
+       "color spray",
+       "mage armor",
+       "magic missile"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "detect thoughts",
+       "mirror image",
+       "phantasmal force"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "counterspell",
+       "fireball",
+       "major image"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "confusion",
+       "greater invisibility"
+      ]
+     },
+     "5": {
+      "slots": 2,
+      "spells": [
+       "mislead",
+       "seeming"
+      ]
+     },
+     "6": {
+      "slots": 1,
+      "spells": [
+       "globe of invulnerability"
+      ]
+     }
+    }
+   },
+   "summary": "A Red Wizard of Thay and master illusionist who serves as an adviser to the Cult of the Dragon."
+  },
+  {
+   "name": "Rath Modar (Rise of Tiamat)",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 13,
+    "note": "16 with mage armor"
+   },
+   "hp": {
+    "average": 71,
+    "dice": "11d8+22"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 11,
+    "dex": 16,
+    "con": 14,
+    "int": 18,
+    "wis": 14,
+    "cha": 10
+   },
+   "saves": {
+    "int": 7,
+    "wis": 5
+   },
+   "skills": {
+    "Arcana": 7,
+    "Deception": 3,
+    "Insight": 5,
+    "Stealth": 6
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 12,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Infernal",
+    "Primordial",
+    "Thayan"
+   ],
+   "cr": "6",
+   "xp": 2300,
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 92
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Special Equipment",
+     "text": "Carries a staff of fire and three scrolls: dimension door, feather fall and fireball."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "11th-level wizard using Intelligence (save DC 15, +7 to hit). Cantrips: fire bolt, minor illusion, prestidigitation, shocking grasp. 1st (4 slots): chromatic orb, color spray, mage armor, magic missile. 2nd (3): detect thoughts, mirror image, phantasmal force. 3rd (3): counterspell, fireball, major image. 4th (3): confusion, greater invisibility. 5th (2): mislead, seeming. 6th (1): globe of invulnerability."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Quarterstaff",
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6 bludgeoning, or 1d8 two-handed.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [
+    {
+     "name": "Illusory Self",
+     "text": "When a creature he can see attacks him, an illusory double makes the attack miss automatically, then vanishes.",
+     "recharge": "Recharges after a Short or Long Rest"
+    }
+   ],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 15,
+    "attackBonus": 7,
+    "casterLevel": 11,
+    "atWill": [
+     "fire bolt",
+     "minor illusion",
+     "prestidigitation",
+     "shocking grasp"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "chromatic orb",
+       "color spray",
+       "mage armor",
+       "magic missile"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "detect thoughts",
+       "mirror image",
+       "phantasmal force"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "counterspell",
+       "fireball",
+       "major image"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "confusion",
+       "greater invisibility"
+      ]
+     },
+     "5": {
+      "slots": 2,
+      "spells": [
+       "mislead",
+       "seeming"
+      ]
+     },
+     "6": {
+      "slots": 1,
+      "spells": [
+       "globe of invulnerability"
+      ]
+     }
+    }
+   },
+   "summary": "The Rise of Tiamat printing of the Red Wizard illusionist Rath Modar; same spells as in Hoard of the Dragon Queen, but his quarterstaff is listed as versatile and his reaction recharges on any rest."
+  },
+  {
+   "name": "Rezmir",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "half-black dragon"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 13,
+    "note": "15 with the Black Dragon Mask"
+   },
+   "hp": {
+    "average": 90,
+    "dice": "12d8+36"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 16,
+    "con": 16,
+    "int": 15,
+    "wis": 12,
+    "cha": 14
+   },
+   "saves": {
+    "dex": 6,
+    "wis": 4
+   },
+   "skills": {
+    "Arcana": 5,
+    "Stealth": 9
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "acid"
+   ],
+   "conditionImmunities": [
+    "charmed",
+    "frightened"
+   ],
+   "senses": [
+    "blindsight 10 ft.",
+    "darkvision 120 ft."
+   ],
+   "passivePerception": 11,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Infernal",
+    "Giant",
+    "Netherese"
+   ],
+   "cr": "7",
+   "xp": 2900,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 94
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Special Equipment",
+     "text": "Has the Black Dragon Mask, the greatsword Hazirawn and an insignia of claws."
+    },
+    {
+     "name": "Amphibious",
+     "text": "Breathes both air and water."
+    },
+    {
+     "name": "Dark Advantage",
+     "text": "Once per turn, a weapon hit made with advantage deals an extra 3d6 damage."
+    },
+    {
+     "name": "Draconic Majesty",
+     "text": "While unarmored and wearing the Black Dragon Mask she adds her Charisma bonus to AC (already counted)."
+    },
+    {
+     "name": "Immolation",
+     "text": "At 0 hit points her body crumbles to ash."
+    },
+    {
+     "name": "Legendary Resistance (1/Day)",
+     "text": "Once a day, while wearing the mask, turns a failed save into a success."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Greatsword (Hazirawn)",
+     "text": "Melee weapon attack, +9 to hit, reach 5 ft. Hit: 2d6+6 slashing plus 2d6 necrotic, and a creature can't regain hit points for 1 minute (DC 15 Constitution save at the end of each of its turns ends it).",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+6",
+        "type": "slashing"
+       },
+       {
+        "dice": "2d6",
+        "type": "necrotic"
+       }
+      ]
+     },
+     "save": {
+      "ability": "con",
+      "dc": 15
+     }
+    },
+    {
+     "name": "Caustic Bolt",
+     "text": "Ranged spell attack, +8 to hit, range 90 ft. Hit: 4d8 acid damage.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 8,
+      "range": "90 ft.",
+      "damage": [
+       {
+        "dice": "4d8",
+        "type": "acid"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Acid Breath",
+     "text": "Breathes a 30-foot line 5 feet wide; creatures in it make a DC 14 Dexterity save, taking 5d8 acid on a failure or half on a success.",
+     "save": {
+      "ability": "dex",
+      "dc": 14
+     },
+     "recharge": "5-6"
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "legendary": {
+    "perRound": 2,
+    "intro": "While wearing the Black Dragon Mask she can take up to two legendary actions between her turns, together or spread out, each at the start or end of a turn.",
+    "actions": [
+     {
+      "name": "Darkness",
+      "text": "Fills a 15-foot radius around a point within 60 feet with magical darkness that spreads around corners and lasts while she concentrates, up to 1 minute; darkvision can't see through it, no natural light brightens it, and it dispels overlapping light from spells of 2nd level or lower.",
+      "cost": 2
+     },
+     {
+      "name": "Melee Attack",
+      "text": "Makes one melee attack.",
+      "cost": 1
+     },
+     {
+      "name": "Hide",
+      "text": "Takes the Hide action.",
+      "cost": 1
+     }
+    ]
+   },
+   "summary": "A half-black-dragon Wearer of Purple who guards the cult's hoard and wields the Black Dragon Mask and the sword Hazirawn."
+  },
+  {
+   "name": "Severin",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 16
+   },
+   "hp": {
+    "average": 150,
+    "dice": "20d8+60"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 10,
+    "dex": 13,
+    "con": 16,
+    "int": 17,
+    "wis": 12,
+    "cha": 20
+   },
+   "saves": {
+    "dex": 5,
+    "wis": 5
+   },
+   "skills": {
+    "Arcana": 7,
+    "Religion": 7
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "acid",
+    "cold",
+    "lightning",
+    "poison",
+    "bludgeoning, piercing, and slashing damage from nonmagical weapons"
+   ],
+   "immunities": [
+    "fire"
+   ],
+   "conditionImmunities": [
+    "charmed",
+    "frightened",
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 11,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Infernal"
+   ],
+   "cr": "11",
+   "xp": 7200,
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 93
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Special Equipment",
+     "text": "Wears the Mask of the Dragon Queen."
+    },
+    {
+     "name": "Draconic Majesty",
+     "text": "Adds his Charisma bonus to his AC (already counted)."
+    },
+    {
+     "name": "Ignite Enemy",
+     "text": "While masked, any creature he deals fire damage to catches fire, taking 1d10 fire at the start of each of its turns until a creature within reach uses an action to put it out."
+    },
+    {
+     "name": "Legendary Resistance (5/Day)",
+     "text": "While masked, five times a day he can turn a failed save into a success."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Burning Touch",
+     "text": "Melee spell attack, +5 to hit, reach 5 ft. Hit: 4d8 fire damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "4d8",
+        "type": "fire"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Flaming Orb",
+     "text": "Ranged spell attack, +5 to hit, range 90 ft. Hit: 9d8 fire damage.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 5,
+      "range": "90 ft.",
+      "damage": [
+       {
+        "dice": "9d8",
+        "type": "fire"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Scorching Burst",
+     "text": "Creatures within 5 feet of a point he can see within 60 feet make a DC 17 Dexterity save, taking 4d8 fire on a failure or half on a success.",
+     "save": {
+      "ability": "dex",
+      "dc": 17
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "legendary": {
+    "perRound": 3,
+    "intro": "While wearing the Mask of the Dragon Queen he takes 3 legendary actions per round, one at a time at the end of another creature's turn; they refresh at the start of his turn.",
+    "actions": [
+     {
+      "name": "Attack",
+      "text": "Makes one attack."
+     },
+     {
+      "name": "Fiery Teleport",
+      "text": "Teleports with his gear up to 60 feet to a space he can see; creatures within 5 feet of where he was take 1d10 fire.",
+      "cost": 2
+     },
+     {
+      "name": "Hellish Chains",
+      "text": "Binds a creature within 30 feet in fiery chains: it is restrained and takes 6d6 fire at the start of each of its turns, ending the effect with a DC 17 Strength save at the end of each of its turns.",
+      "save": {
+       "ability": "str",
+       "dc": 17
+      },
+      "cost": 3
+     }
+    ]
+   },
+   "summary": "The leader of the Cult of the Dragon, a human transformed by the Mask of the Dragon Queen; while wearing the mask he gains darkvision 60 ft., immunity to fire, resistance to acid, cold, lightning, poison and nonmagical weapons, immunity to charm, fear and poison, and legendary actions."
+  },
+  {
+   "name": "Stone Juggernaut",
+   "aliases": [],
+   "size": "large",
+   "type": "construct",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 15,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 157,
+    "dice": "15d10+75"
+   },
+   "speed": {
+    "walk": 50
+   },
+   "abilities": {
+    "str": 22,
+    "dex": 1,
+    "con": 21,
+    "int": 2,
+    "wis": 11,
+    "cha": 3
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison",
+    "bludgeoning, piercing, and slashing damage from nonmagical attacks not made with adamantine weapons"
+   ],
+   "conditionImmunities": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone"
+   ],
+   "senses": [
+    "blindsight 120 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [],
+   "cr": "12",
+   "xp": 8400,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 232
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Devastating Roll",
+     "text": "Can roll through a prone creature's space; a creature whose space it first enters on a turn makes a DC 17 Dexterity save, taking 10d10 bludgeoning on a failure or half on a success."
+    },
+    {
+     "name": "Immutable Form",
+     "text": "Immune to spells and effects that would change its form."
+    },
+    {
+     "name": "Regeneration",
+     "text": "If it has at least 1 hit point it regains all its hit points each dawn; at 0 hit points it is destroyed for good."
+    },
+    {
+     "name": "Siege Monster",
+     "text": "Deals double damage to objects and structures."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Slam",
+     "text": "Melee weapon attack, +10 to hit, reach 5 ft. Hit: 3d12+6 bludgeoning, and a Large or smaller creature must pass a DC 17 Strength save or fall prone.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 10,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "3d12+6",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "save": {
+      "ability": "str",
+      "dc": 17
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A rolling stone construct that guards the Tomb of the Nine Gods; it moves 50 feet in one direction chosen at the start of its turn, slamming creatures prone and then rolling over them."
+  },
+  {
+   "name": "Su-monster",
+   "aliases": [],
+   "size": "medium",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "chaotic evil",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 27,
+    "dice": "5d8+5"
+   },
+   "speed": {
+    "walk": 30,
+    "climb": 30
+   },
+   "abilities": {
+    "str": 14,
+    "dex": 15,
+    "con": 12,
+    "int": 9,
+    "wis": 13,
+    "cha": 9
+   },
+   "saves": {},
+   "skills": {
+    "Athletics": 6,
+    "Perception": 3
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 13,
+   "languages": [],
+   "cr": "1",
+   "xp": 200,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 233
+   },
+   "also": [],
+   "traits": [],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two attacks: one bite and one claws."
+    },
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d4+2 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Claws",
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 2d4+2 slashing, or 4d4+2 if it hangs by its tail with all four limbs free.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d4+2",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Psychic Crush",
+     "text": "One creature within 30 feet must pass a DC 11 Wisdom save or take 5d6 psychic damage and be stunned for 1 minute, repeating the save at the end of each of its turns.",
+     "save": {
+      "ability": "wis",
+      "dc": 11
+     },
+     "recharge": "5-6"
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A vicious, psionic ape that hangs by its tail to rake prey with all four limbs."
+  },
+  {
+   "name": "Tabaxi Hunter",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "tabaxi"
+   ],
+   "alignment": "chaotic good",
+   "ac": {
+    "value": 14,
+    "note": "leather armor"
+   },
+   "hp": {
+    "average": 40,
+    "dice": "9d8"
+   },
+   "speed": {
+    "walk": 30,
+    "climb": 20
+   },
+   "abilities": {
+    "str": 10,
+    "dex": 17,
+    "con": 11,
+    "int": 13,
+    "wis": 14,
+    "cha": 15
+   },
+   "saves": {},
+   "skills": {
+    "Athletics": 2,
+    "Perception": 4,
+    "Stealth": 5,
+    "Survival": 6
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "Common plus any one language"
+   ],
+   "cr": "1",
+   "xp": 200,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 233
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Feline Agility",
+     "text": "When it moves on its turn in combat it can double its speed until the turn ends; it can't do this again until it spends a turn moving 0 feet."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two attacks with its claws, shortsword or shortbow."
+    },
+    {
+     "name": "Claws",
+     "text": "Melee weapon attack, +2 to hit, reach 5 ft. Hit: 1d4 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 2,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Shortsword",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Shortbow",
+     "text": "Ranged weapon attack, +5 to hit, range 80/320 ft. Hit: 1d6+3 piercing damage.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 5,
+      "range": "80/320 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A cat-folk wilderness guide and tracker, quick on its feet and handy with sword and bow."
+  },
+  {
+   "name": "Tabaxi Minstrel",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "tabaxi"
+   ],
+   "alignment": "chaotic good",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 22,
+    "dice": "5d8"
+   },
+   "speed": {
+    "walk": 30,
+    "climb": 20
+   },
+   "abilities": {
+    "str": 10,
+    "dex": 15,
+    "con": 11,
+    "int": 14,
+    "wis": 12,
+    "cha": 16
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 3,
+    "Performance": 7,
+    "Persuasion": 5,
+    "Stealth": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 13,
+   "languages": [
+    "Common plus any two languages"
+   ],
+   "cr": "1/4",
+   "xp": 50,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 234
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Feline Agility",
+     "text": "When it moves on its turn in combat it can double its speed until the turn ends; it can't do this again until it spends a turn moving 0 feet."
+    },
+    {
+     "name": "Inspire (1/Day)",
+     "text": "During a short rest, 1 minute of performance gives up to five creatures of its choice that see and hear it 8 temporary hit points when the rest ends."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two claws attacks or two dart attacks."
+    },
+    {
+     "name": "Claws",
+     "text": "Melee weapon attack, +2 to hit, reach 5 ft. Hit: 1d4 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 2,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Dart",
+     "text": "Ranged weapon attack, +4 to hit, range 20/60 ft. Hit: 1d4+2 piercing damage.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 4,
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A wandering cat-folk storyteller and musician whose performances bolster companions."
+  },
+  {
+   "name": "Talis the White",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "half-elf"
+   ],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 18,
+    "note": "+1 scale mail, shield"
+   },
+   "hp": {
+    "average": 58,
+    "dice": "9d8+18"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 14,
+    "dex": 12,
+    "con": 14,
+    "int": 10,
+    "wis": 16,
+    "cha": 16
+   },
+   "saves": {
+    "wis": 6,
+    "cha": 6
+   },
+   "skills": {
+    "Deception": 6,
+    "Insight": 6,
+    "Perception": 6,
+    "Persuasion": 6
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 16,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Elvish",
+    "Infernal"
+   ],
+   "cr": "5",
+   "xp": 1800,
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 94
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Special Equipment",
+     "text": "Wears +1 scale mail and carries a wand of winter."
+    },
+    {
+     "name": "Fey Ancestry",
+     "text": "Advantage on saves against being charmed, and magic can't put her to sleep."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "9th-level cleric using Wisdom (save DC 14, +6 to hit). Cantrips: guidance, resistance, thaumaturgy. 1st (4 slots): command, cure wounds, healing word, inflict wounds. 2nd (3): blindness/deafness, lesser restoration, spiritual weapon (a spear). 3rd (3): dispel magic, mass healing word, sending. 4th (3): death ward, freedom of movement. 5th (1): insect plague."
+    },
+    {
+     "name": "Winter Strike (3/Day)",
+     "text": "Once per turn, three times a day, a melee hit can deal an extra 2d8 cold damage."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Spear",
+     "text": "Melee or ranged weapon attack, +5 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d6+2 piercing damage.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 14,
+    "attackBonus": 6,
+    "casterLevel": 9,
+    "atWill": [
+     "guidance",
+     "resistance",
+     "thaumaturgy"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "command",
+       "cure wounds",
+       "healing word",
+       "inflict wounds"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "blindness/deafness",
+       "lesser restoration",
+       "spiritual weapon"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "dispel magic",
+       "mass healing word",
+       "sending"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "death ward",
+       "freedom of movement"
+      ]
+     },
+     "5": {
+      "slots": 1,
+      "spells": [
+       "insect plague"
+      ]
+     }
+    }
+   },
+   "summary": "A half-elf Wearer of Purple and cleric of Tiamat who carries a wand of winter and hopes to rise in the cult."
+  },
+  {
+   "name": "Tiamat",
+   "aliases": [],
+   "size": "gargantuan",
+   "type": "fiend",
+   "tags": [],
+   "alignment": "chaotic evil",
+   "ac": {
+    "value": 25,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 615,
+    "dice": "30d20+300"
+   },
+   "speed": {
+    "walk": 60,
+    "fly": 120
+   },
+   "abilities": {
+    "str": 30,
+    "dex": 10,
+    "con": 30,
+    "int": 26,
+    "wis": 26,
+    "cha": 28
+   },
+   "saves": {
+    "str": 19,
+    "dex": 9,
+    "wis": 17
+   },
+   "skills": {
+    "Arcana": 17,
+    "Perception": 26,
+    "Religion": 17
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "poison",
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+   ],
+   "conditionImmunities": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "frightened",
+    "poisoned",
+    "stunned"
+   ],
+   "senses": [
+    "darkvision 240 ft.",
+    "truesight 120 ft."
+   ],
+   "passivePerception": 36,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Infernal"
+   ],
+   "cr": "30",
+   "xp": 155000,
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 93
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Discorporation",
+     "text": "At 0 hit points her body is destroyed and her essence returns to her realm in the Nine Hells, unable to take form for a while."
+    },
+    {
+     "name": "Innate Spellcasting (3/Day)",
+     "text": "Three times a day casts divine word (save DC 26), using Charisma."
+    },
+    {
+     "name": "Legendary Resistance (5/Day)",
+     "text": "Five times a day turns a failed save into a success."
+    },
+    {
+     "name": "Limited Magic Immunity",
+     "text": "Unless she chooses otherwise, spells of 6th level or lower don't affect her; she has advantage on saves against other spells and magical effects."
+    },
+    {
+     "name": "Magic Weapons",
+     "text": "Her weapon attacks count as magical."
+    },
+    {
+     "name": "Multiple Heads",
+     "text": "Gets one reaction per turn instead of per round, has advantage on saves against being knocked unconscious, and spends an unspent legendary action instead of being stunned when she fails a save against stunning."
+    },
+    {
+     "name": "Regeneration",
+     "text": "Regains 30 hit points at the start of her turn."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "May use Frightful Presence, then makes three attacks: two claws and one tail."
+    },
+    {
+     "name": "Claw",
+     "text": "Melee weapon attack, +19 to hit, reach 15 ft. Hit: 4d6+10 slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 19,
+      "reach": "15 ft.",
+      "damage": [
+       {
+        "dice": "4d6+10",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Tail",
+     "text": "Melee weapon attack, +19 to hit, reach 25 ft. Hit: 4d8+10 piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 19,
+      "reach": "25 ft.",
+      "damage": [
+       {
+        "dice": "4d8+10",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Frightful Presence",
+     "text": "Creatures of her choice within 240 feet that know she is there must pass a DC 26 Wisdom save or be frightened for 1 minute (repeat the save each turn); a creature that succeeds or recovers is immune for 24 hours.",
+     "save": {
+      "ability": "wis",
+      "dc": 26
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "legendary": {
+    "perRound": 5,
+    "intro": "Takes 5 legendary actions per round, one at a time at the end of another creature's turn; each option belongs to one of her five heads (a bite and a breath for each), and once she uses one head's option she can't use another option of that head until her next turn.",
+    "actions": [
+     {
+      "name": "Bite",
+      "text": "Melee weapon attack, +19 to hit, reach 20 ft. Hit: 4d10+10 slashing plus 4d6 damage whose type depends on the head: acid (black), lightning (blue), poison (green), fire (red) or cold (white).",
+      "attack": {
+       "kind": "melee",
+       "toHit": 19,
+       "reach": "20 ft.",
+       "damage": [
+        {
+         "dice": "4d10+10",
+         "type": "slashing"
+        },
+        {
+         "dice": "4d6",
+         "type": "acid"
+        }
+       ],
+       "extra": "the 4d6 rider is acid (black head), lightning (blue), poison (green), fire (red) or cold (white); the first printed type is stored"
+      }
+     },
+     {
+      "name": "Acid Breath (Black Dragon Head)",
+      "text": "A 120-foot line 10 feet wide; DC 27 Dexterity save, 15d8 acid on a failure or half on a success.",
+      "save": {
+       "ability": "dex",
+       "dc": 27
+      },
+      "cost": 2
+     },
+     {
+      "name": "Lightning Breath (Blue Dragon Head)",
+      "text": "A 120-foot line 10 feet wide; DC 27 Dexterity save, 16d10 lightning on a failure or half on a success.",
+      "save": {
+       "ability": "dex",
+       "dc": 27
+      },
+      "cost": 2
+     },
+     {
+      "name": "Poison Breath (Green Dragon Head)",
+      "text": "A 90-foot cone; DC 27 Constitution save, 22d6 poison on a failure or half on a success.",
+      "save": {
+       "ability": "con",
+       "dc": 27
+      },
+      "cost": 2
+     },
+     {
+      "name": "Fire Breath (Red Dragon Head)",
+      "text": "A 90-foot cone; DC 27 Dexterity save, 26d6 fire on a failure or half on a success.",
+      "save": {
+       "ability": "dex",
+       "dc": 27
+      },
+      "cost": 2
+     },
+     {
+      "name": "Cold Breath (White Dragon Head)",
+      "text": "A 90-foot cone; DC 27 Dexterity save, 16d8 cold on a failure or half on a success.",
+      "save": {
+       "ability": "dex",
+       "dc": 27
+      },
+      "cost": 2
+     }
+    ]
+   },
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 26,
+    "atWill": [],
+    "perDay": {
+     "3/day": [
+      "divine word"
+     ]
+    },
+    "bySlotLevel": {}
+   },
+   "summary": "The five-headed Dragon Queen, queen of evil dragons, whose heads breathe acid, lightning, poison, fire and cold; defeat only drives her back to the Nine Hells."
+  },
+  {
+   "name": "Tri-flower Frond",
+   "aliases": [],
+   "size": "medium",
+   "type": "plant",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 10
+   },
+   "hp": {
+    "average": 11,
+    "dice": "2d8+2"
+   },
+   "speed": {
+    "walk": 5
+   },
+   "abilities": {
+    "str": 1,
+    "dex": 10,
+    "con": 12,
+    "int": 1,
+    "wis": 10,
+    "cha": 1
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [
+    "blinded",
+    "deafened",
+    "exhaustion",
+    "prone"
+   ],
+   "senses": [
+    "blindsight 30 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [],
+   "cr": "1/2",
+   "xp": 100,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 235
+   },
+   "also": [],
+   "traits": [],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Uses its orange, then yellow, then red blossom."
+    },
+    {
+     "name": "Orange Blossom",
+     "text": "One creature within 5 feet must pass a DC 11 Constitution save or be poisoned and unconscious for 1 hour, repeating the save at the end of each minute.",
+     "save": {
+      "ability": "con",
+      "dc": 11
+     }
+    },
+    {
+     "name": "Yellow Blossom",
+     "text": "One creature within 5 feet must pass a DC 11 Dexterity save or be coated in sap that deals 5 acid at the start of each of its turns; each pint or flask of water poured on it reduces that by 1.",
+     "save": {
+      "ability": "dex",
+      "dc": 11
+     }
+    },
+    {
+     "name": "Red Blossom",
+     "text": "Melee weapon attack, +2 to hit, reach 5 ft., one creature. Hit: 1d4 piercing and the target is grappled (escape DC 11), taking 2d4 poison at the start of each of its turns; one target at a time, and another creature in reach can use an action to free it.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 2,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A tall jungle plant with three trumpet-shaped blossoms, each harming in a different way: sleep poison, acid sap and a grasping, poisoning tendril."
+  },
+  {
+   "name": "Tyrannosaurus Zombie",
+   "aliases": [],
+   "size": "huge",
+   "type": "undead",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 11,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 136,
+    "dice": "13d12+52"
+   },
+   "speed": {
+    "walk": 40
+   },
+   "abilities": {
+    "str": 25,
+    "dex": 6,
+    "con": 19,
+    "int": 1,
+    "wis": 3,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 6,
+   "languages": [],
+   "cr": "8",
+   "xp": 3900,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 242
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Disgorge Zombie",
+     "text": "As a bonus action it spits out a normal zombie within 10 feet that acts on its own initiative; then roll a d6, and on a 1 it has no zombies left and loses this trait. If it dies with this trait, 1d4 zombies burst from the corpse at the start of its next turn."
+    },
+    {
+     "name": "Undead Fortitude",
+     "text": "When damage drops it to 0 hit points it makes a Constitution save (DC 5 + the damage) to stay at 1 hit point instead, unless the damage was radiant or from a critical hit."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "One bite and one tail attack, not both against the same target."
+    },
+    {
+     "name": "Bite",
+     "text": "Melee weapon attack, +10 to hit, reach 10 ft. Hit: 4d12+7 piercing, and a Medium or smaller target is grappled (escape DC 17) and restrained; while grappling it can't bite another target or disgorge zombies.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 10,
+      "reach": "10 ft.",
+      "damage": [
+       {
+        "dice": "4d12+7",
+        "type": "piercing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Tail",
+     "text": "Melee weapon attack, +10 to hit, reach 10 ft. Hit: 3d8+7 bludgeoning damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 10,
+      "reach": "10 ft.",
+      "damage": [
+       {
+        "dice": "3d8+7",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "An undead tyrannosaurus whose gullet is packed with ordinary zombies that it spits out to join the fight."
+  },
+  {
+   "name": "Volothamp \"Volo\" Geddarm",
+   "aliases": [
+    "Volothamp Geddarm",
+    "Volo"
+   ],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "chaotic good",
+   "ac": {
+    "value": 11
+   },
+   "hp": {
+    "average": 31,
+    "dice": "7d8"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 9,
+    "dex": 12,
+    "con": 10,
+    "int": 15,
+    "wis": 11,
+    "cha": 16
+   },
+   "saves": {
+    "con": 2,
+    "wis": 2
+   },
+   "skills": {
+    "Animal Handling": 4,
+    "Arcana": 4,
+    "Deception": 5,
+    "History": 4,
+    "Insight": 2,
+    "Investigation": 4,
+    "Perception": 2,
+    "Performance": 7,
+    "Persuasion": 7,
+    "Sleight of Hand": 3,
+    "Survival": 2
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 12,
+   "languages": [
+    "Common",
+    "Dwarvish",
+    "Elvish"
+   ],
+   "cr": "1/4",
+   "xp": 50,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 236
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Spellcasting",
+     "text": "1st-level wizard using Intelligence (save DC 12, +4 to hit). Cantrips: friends, mending, prestidigitation. 1st level (2 slots): comprehend languages, detect magic, disguise self."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Dagger",
+     "text": "Melee or ranged weapon attack, +3 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+1 piercing damage.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "range": "20/60 ft.",
+      "damage": [
+       {
+        "dice": "1d4+1",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 12,
+    "attackBonus": 4,
+    "casterLevel": 1,
+    "atWill": [
+     "friends",
+     "mending",
+     "prestidigitation"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 2,
+      "spells": [
+       "comprehend languages",
+       "detect magic",
+       "disguise self"
+      ]
+     }
+    }
+   },
+   "summary": "The boastful traveling author Volo, in Port Nyanzaru to sell his latest book; a talker, not a fighter, with a little wizard magic."
+  },
+  {
+   "name": "Xandala",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "half-elf"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 13,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 71,
+    "dice": "11d8+22"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 10,
+    "dex": 11,
+    "con": 14,
+    "int": 18,
+    "wis": 16,
+    "cha": 18
+   },
+   "saves": {
+    "int": 7,
+    "wis": 6
+   },
+   "skills": {
+    "Arcana": 7,
+    "Deception": 10,
+    "History": 7,
+    "Insight": 6,
+    "Survival": 6
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 13,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Dwarvish",
+    "Elvish",
+    "Halfling"
+   ],
+   "cr": "7",
+   "xp": 2900,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 237
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Spellcasting",
+     "text": "9th-level sorcerer using Charisma (save DC 15, +7 to hit). Cantrips: acid splash, fire bolt, light, mage hand, ray of frost. 1st (4 slots): chromatic orb, feather fall, shield. 2nd (4): invisibility, misty step. 3rd (3): fireball, fly. 4th (3): ice storm, polymorph. 5th (1): dominate person."
+    },
+    {
+     "name": "Quickened Spell (3/Day)",
+     "text": "Three times a day she can cast a 1-action spell as a bonus action instead."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Quarterstaff",
+     "text": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1d6 bludgeoning, or 1d8 two-handed.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 15,
+    "attackBonus": 7,
+    "casterLevel": 9,
+    "atWill": [
+     "acid splash",
+     "fire bolt",
+     "light",
+     "mage hand",
+     "ray of frost"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "chromatic orb",
+       "feather fall",
+       "shield"
+      ]
+     },
+     "2": {
+      "slots": 4,
+      "spells": [
+       "invisibility",
+       "misty step"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "fireball",
+       "fly"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "ice storm",
+       "polymorph"
+      ]
+     },
+     "5": {
+      "slots": 1,
+      "spells": [
+       "dominate person"
+      ]
+     }
+    }
+   },
+   "summary": "A half-elf sorcerer of draconic blood who poses as Artus Cimber's daughter to steal the Ring of Winter."
+  },
+  {
+   "name": "Yellow Musk Creeper",
+   "aliases": [],
+   "size": "medium",
+   "type": "plant",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 6
+   },
+   "hp": {
+    "average": 60,
+    "dice": "11d8+11"
+   },
+   "speed": {
+    "walk": 5,
+    "climb": 5
+   },
+   "abilities": {
+    "str": 12,
+    "dex": 3,
+    "con": 12,
+    "int": 1,
+    "wis": 10,
+    "cha": 3
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [
+    "blinded",
+    "deafened",
+    "exhaustion",
+    "prone"
+   ],
+   "senses": [
+    "blindsight 30 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [],
+   "cr": "2",
+   "xp": 450,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 238
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "False Appearance",
+     "text": "While motionless it looks like an ordinary flowering vine."
+    },
+    {
+     "name": "Regeneration",
+     "text": "Regains 10 hit points at the start of its turn unless it took fire, necrotic or radiant damage since its last turn; it dies only if it starts its turn at 0 hit points and doesn't regenerate."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Touch",
+     "text": "Melee weapon attack, +3 to hit, reach 5 ft., one creature. Hit: 3d8 psychic. A humanoid killed by it is implanted with a bulb and rises as a yellow musk zombie 24 hours later, unless it is raised first or the corpse receives remove curse or similar magic.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "3d8",
+        "type": "psychic"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Yellow Musk",
+     "text": "Humanoids within 30 feet must pass a DC 11 Wisdom save or be charmed for 1 minute, spending their turns moving toward the creeper; they repeat the save at the end of each of their turns.",
+     "save": {
+      "ability": "wis",
+      "dc": 11
+     },
+     "recharge": "3/Day"
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A parasitic flowering vine that charms humanoids with musk, kills them with a psychic touch and plants a bulb that raises their corpse as a zombie host."
+  },
+  {
+   "name": "Yellow Musk Zombie",
+   "aliases": [],
+   "size": "medium",
+   "type": "undead",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 9
+   },
+   "hp": {
+    "average": 33,
+    "dice": "6d8+6"
+   },
+   "speed": {
+    "walk": 20
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 9,
+    "con": 12,
+    "int": 1,
+    "wis": 6,
+    "cha": 3
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [
+    "charmed",
+    "exhaustion"
+   ],
+   "senses": [
+    "blindsight 30 ft."
+   ],
+   "passivePerception": 8,
+   "languages": [],
+   "cr": "1/4",
+   "xp": 50,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 238
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Undead Fortitude",
+     "text": "When damage drops it to 0 hit points it makes a Constitution save (DC 5 + the damage) to stay at 1 hit point instead, unless the damage was fire or from a critical hit."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Slam",
+     "text": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1d8+1 bludgeoning damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+1",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A corpse animated by a yellow musk creeper vine growing inside it; it guards the young plant until the creeper bursts free."
+  },
+  {
+   "name": "Zindar",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "half-dragon"
+   ],
+   "alignment": "lawful good",
+   "ac": {
+    "value": 13,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 110,
+    "dice": "17d8+34"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 14,
+    "dex": 10,
+    "con": 14,
+    "int": 16,
+    "wis": 15,
+    "cha": 18
+   },
+   "saves": {
+    "con": 5,
+    "wis": 5
+   },
+   "skills": {
+    "Arcana": 6,
+    "History": 9,
+    "Insight": 5,
+    "Investigation": 9
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "fire"
+   ],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "blindsight 10 ft.",
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Dwarvish",
+    "Primordial"
+   ],
+   "cr": "8",
+   "xp": 3900,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 240
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Spellcasting",
+     "text": "14th-level sorcerer using Charisma (save DC 15, +7 to hit). Cantrips: fire bolt, friends, light, mage hand, mending, message. 1st (6 slots): magic missile, shield, sleep. 2nd (4): detect thoughts, knock. 3rd (3): clairvoyance, tongues. 4th (3): dominate beast, stoneskin. 5th (3): hold monster, telekinesis. 6th (1): true seeing. 7th (1): fire storm."
+    },
+    {
+     "name": "Dragon Wings",
+     "text": "As a bonus action he grows dragon wings, gaining a 30-foot flying speed until he dismisses them as a bonus action."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Quarterstaff",
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+2 bludgeoning, or 1d8+2 two-handed.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Breath Weapon",
+     "text": "Either fire breath, a 15-foot cone where creatures make a DC 15 Dexterity save for 4d10 fire (half on a success), or weakening breath, a 15-foot cone where creatures that fail a DC 15 Strength save have disadvantage on Strength attack rolls, checks and saves for 1 minute (repeat the save each turn).",
+     "recharge": "5-6"
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 15,
+    "attackBonus": 7,
+    "casterLevel": 14,
+    "atWill": [
+     "fire bolt",
+     "friends",
+     "light",
+     "mage hand",
+     "mending",
+     "message"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 6,
+      "spells": [
+       "magic missile",
+       "shield",
+       "sleep"
+      ]
+     },
+     "2": {
+      "slots": 4,
+      "spells": [
+       "detect thoughts",
+       "knock"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "clairvoyance",
+       "tongues"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "dominate beast",
+       "stoneskin"
+      ]
+     },
+     "5": {
+      "slots": 3,
+      "spells": [
+       "hold monster",
+       "telekinesis"
+      ]
+     },
+     "6": {
+      "slots": 1,
+      "spells": [
+       "true seeing"
+      ]
+     },
+     "7": {
+      "slots": 1,
+      "spells": [
+       "fire storm"
+      ]
+     }
+    }
+   },
+   "summary": "A half-gold-dragon sorcerer who runs Port Nyanzaru's docks for the merchant princes; friendly to adventurers and able to sprout wings and breathe fire."
+  },
+  {
+   "name": "Zorbo",
+   "aliases": [],
+   "size": "small",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 10,
+    "note": "see Natural Armor feature"
+   },
+   "hp": {
+    "average": 27,
+    "dice": "6d6+6"
+   },
+   "speed": {
+    "walk": 30,
+    "climb": 30
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 11,
+    "con": 13,
+    "int": 3,
+    "wis": 12,
+    "cha": 7
+   },
+   "saves": {},
+   "skills": {
+    "Athletics": 3
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 11,
+   "languages": [],
+   "cr": "1/2",
+   "xp": 100,
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 242
+   },
+   "also": [],
+   "traits": [
+    {
+     "name": "Magic Resistance",
+     "text": "Advantage on saving throws against spells and other magical effects."
+    },
+    {
+     "name": "Natural Armor",
+     "text": "Its AC depends on what it stands or climbs on: 15 on wood or bone, 17 on earth or stone, 19 on metal, otherwise 10."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Destructive Claws",
+     "text": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 2d6+1 slashing. If the target wears armor, carries a shield or has a magic item that raises its AC, it makes a DC 11 Dexterity save; on a failure one such item (target's choice) takes a permanent, cumulative -1 to its AC bonus and the zorbo gains +1 AC until its next turn. Armor reduced to AC 10, or a shield or item reduced to 0 bonus, is destroyed.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+1",
+        "type": "slashing"
+       }
+      ]
+     },
+     "save": {
+      "ability": "dex",
+      "dc": 11
+     }
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A koala-like omnivore whose hide takes on the toughness of whatever it stands on and whose claws rot armor."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+# Repulsion Shield slice lines 98-121
+[p24 s9.4] REPULSION SHIELD
+[p24 s9.4] Prerequisite: 6th-level artificer
+[p24 s9.4] Item: A shield (requires attunement)
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] No
+[p24 s8.1] Yes
+[p24 s8.1] No
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s8.1] Yes
+[p24 s9.4] A creature gains a +1 bonus to Armor Class while
+[p24 s9.4] wielding this shield.
+[p24 s9.4] The shield has 4 charges. While holding it,
+[p24 s9.4] the wielder can use a reaction immediately after
+[p24 s9.4] being hit by a melee attack to expend 1 of the
+[p24 s9.4] shield's charges and push the attacker up to 15 feet
+[p24 s9.4] away. The shield regains 1d4 expended charges
+[p24 s9.4] daily at dawn.

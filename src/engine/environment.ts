@@ -236,14 +236,14 @@ export function computeLightField(env: Environment, carried: readonly LightSourc
 
 // ---------------------------------------------------------------- vision
 
-export interface Senses { darkvision: number; blindsight: number; truesight: number; tremorsense: number }
+export interface Senses { darkvision: number; blindsight: number; truesight: number; tremorsense: number; /** Devil's Sight: see normally in darkness, magical or not (PHB p.110). */ devilsSight?: number }
 export const NO_SENSES: Senses = { darkvision: 0, blindsight: 0, truesight: 0, tremorsense: 0 };
 
 /** Parses lists like ["darkvision 60 ft.", "blindsight 30 ft. (blind beyond this radius)"] and free text containing "Darkvision". */
 export function parseSenses(texts: readonly string[]): Senses {
   const s = { ...NO_SENSES };
   for (const t of texts) for (const m of t.toLowerCase().matchAll(/(superior darkvision|darkvision|blindsight|truesight|tremorsense)[^0-9]{0,12}?(\d+)/g)) {
-    const key = (m[1] === "superior darkvision" ? "darkvision" : m[1]) as keyof Senses;
+    const key = (m[1] === "superior darkvision" ? "darkvision" : m[1]) as "darkvision" | "blindsight" | "truesight" | "tremorsense";
     s[key] = Math.max(s[key], Number(m[2]));
   }
   return s;
@@ -284,7 +284,8 @@ export function perceives(env: Environment, field: LightField, v: Viewer, t: Vie
   let reason: string | undefined;
   const light = lightAt(field, t.pos);
   const dv = v.senses.darkvision >= dist && !magicalDarkAt(field, t.pos);
-  if (light === "dim" && !dv) { sight = "lightly-obscured"; reason = "dim light"; }
+  if (light === "dark" && (v.senses.devilsSight ?? 0) >= dist) { /* Devil's Sight: darkness, magical or not, is no obstacle */ }
+  else if (light === "dim" && !dv) { sight = "lightly-obscured"; reason = "dim light"; }
   else if (light === "dark") {
     if (dv) { sight = "lightly-obscured"; reason = "darkness (darkvision)"; } else return { sight: "unseen", reason: "darkness" };
   }

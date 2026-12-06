@@ -1,0 +1,21 @@
+# Academy Factotum Roles slice lines 0-20
+[p87 s10.6] ACADEMY FACTOTUM ROLES
+[p87 s10.6] Role
+[p87 s10.6] Backgrounds
+[p87 s8.1] Student
+[p87 s8.1] Acolyte, Guild Artisan, Noble,
+[p87 s8.1] Outlander, Sage, Urchin
+[p87 s8.1] Groundskeeper
+[p87 s8.1] . Charlatan, Hermit, Outlander,
+[p87 s8.1] Soldier, Urchin
+[p87 s8.1] Professor
+[p87 s8.1] Acolyte, Entertainer, Folk Hero,
+[p87 s8.1] Noble, Sage
+[p87 s8.1] Researcher
+[p87 s8.1] Financier
+[p87 s8.1] Expert Speaker
+[p87 s8.1] Acolyte, Charlatan, Guild Artisan,
+[p87 s8.1] Hermit, Sage
+[p87 s8.1] Charlatan, Criminal, Noble, Sailor,
+[p87 s8.1] U rchin
+[p87 s8.1] Any

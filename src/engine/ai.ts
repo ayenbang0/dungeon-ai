@@ -14,7 +14,10 @@ import {
 } from "./combat.js";
 import { averageDice } from "./dice.js";
 import { type Pos, COVER_RANK, distanceFeet, posKey } from "./environment.js";
-import { canPayCast, castKind, castSpell, parseArea, resolveTargeting, scaledDamage } from "./spellcast.js";
+import { castKind, castSpell, castableSpells, parseArea, resolveTargeting, scaledDamage } from "./spellcast.js";
+import { carefulCount, grantFor, knownMetamagic, singleTargetSpell, sorceryPoints, validateMetamagic } from "./metamagic.js";
+import { aiFeaturesAfter, aiFeaturesBefore, isTurned } from "./features.js";
+import { riderSpec, scaleRiderDice } from "./riders.js";
 import { abilityMod } from "./tables.js";
 
 /** One executable option for this turn with its estimated value (higher is better). */
@@ -65,7 +68,7 @@ function leadOption(c: Combatant, opt: AttackOption): AttackOption | undefined {
 
 /** Attack options usable at all this turn (recharged / uses left). */
 function weaponOptions(c: Combatant): AttackOption[] {
-  return c.attacks.filter((a) => (a.kind === "attack" || a.kind === "multiattack") && limitedUseBlock(c, a) === null && leadOption(c, a) !== undefined);
+  return c.attacks.filter((a) => (a.kind === "attack" || a.kind === "multiattack") && !a.offHand && limitedUseBlock(c, a) === null && leadOption(c, a) !== undefined);
 }
 
 /** Farthest distance from which any usable weapon option can strike. */
@@ -128,27 +131,73 @@ function payingSlot(c: Combatant, level: number): number | undefined | null {
 function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly Combatant[]): Candidate[] {
   const out: Candidate[] = [];
   const seenSpell = new Set<string>();
+  // Spells this caster can pay for right now (per-day uses, slots); a used-up innate spell is never chosen.
+  const castable = castableSpells(ctx, c).filter((x) => x.usable);
+  const payable = new Set(castable.map((x) => x.name.toLowerCase()));
+  // Sorcerer Metamagic (PHB p.102): Quickened once the action is spent, Twinned single-target spells, Heightened and Careful saves,
+  // Empowered big damage rolls. Points are kept for Quickened/Twinned/Heightened before Empowered spends the last ones.
+  const quickable = new Set(castable.filter((x) => x.quicken).map((x) => x.name.toLowerCase()));
+  const metaKnown = knownMetamagic(c);
+  const pts = sorceryPoints(c);
   for (const name of c.spells) {
     const spell = ctx.data.spells.find(name);
     if (!spell || seenSpell.has(spell.name)) continue;
     seenSpell.add(spell.name);
     const kind = legal(() => castKind(spell));
     if (kind === null || (kind === "reaction")) continue;
-    if (kind === "action" ? !c.turn.action : !c.turn.bonus) continue;
+    const quick = kind === "action" && !c.turn.action && quickable.has(spell.name.toLowerCase());
+    if (!quick && (kind === "action" ? !c.turn.action : !c.turn.bonus)) continue;
     if (c.flags.includes("bonus-spell") && !(kind === "action" && spell.level === 0)) continue;
     if (kind === "bonus" && c.flags.includes("levelled-spell")) continue;
-    const slot = payingSlot(c, spell.level);
+    if (!payable.has(spell.name.toLowerCase())) continue;
+    // Eldritch Invocation grants pay their own way (at will, or once per long rest), see spellcast.ts resourceFor.
+    const grant = spell.level > 0 ? grantFor(c, spell) : undefined;
+    const slot = grant && grant.mode !== "slot-once" ? undefined : payingSlot(c, spell.level);
     if (slot === null) continue;
-    if (c.kind === "monster" && !canPayCast(c, spell)) continue;
-    const slotLevel = slot ?? spell.level;
+    if (c.kind === "monster" && spell.level > 0 && !ctx.data.spells.find(name)) continue;
+    const slotLevel = grant?.mode === "atwill" ? grant.level : slot ?? spell.level;
     const parts = scaledDamage(spell, slotLevel, c.level);
     const m = spell.mechanics;
     const dc = c.spellDc ?? 8 + c.proficiency + abilityMod(c.abilities[c.spellAbility ?? "int"]);
     const atk = c.spellAttack ?? c.proficiency + abilityMod(c.abilities[c.spellAbility ?? "int"]);
-    const resourcePenalty = c.kind === "monster" ? 0 : spell.level * 1.5;
+    const resourcePenalty = c.kind === "monster" || grant?.mode === "atwill" ? 0 : spell.level * 1.5 + (quick ? 3 : 0);
     const concPenalty = spell.concentration && c.concentration ? 8 : 0;
-    const cast = (req: { targetIds?: string[]; point?: Pos }): void => { castSpell(ctx, s, c, { spell: spell.name, ...(slot !== undefined ? { slotLevel: slot } : {}), ...req }); };
+    const base: string[] = quick ? ["Quickened Spell"] : [];
+    const okMeta = (meta: string[]): boolean => legal(() => validateMetamagic(c, spell, slotLevel, meta)) !== null;
+    /** Adds Empowered Spell when the roll is big and points remain after `meta`. */
+    const withEmpower = (meta: string[]): string[] => {
+      const dice = parts.reduce((n, p) => n + (/^(\d+)d/.exec(p.dice)?.[1] ? Number(/^(\d+)d/.exec(p.dice)?.[1]) : 0), 0);
+      const spent = (meta.includes("Quickened Spell") ? 2 : 0) + (meta.includes("Heightened Spell") ? 3 : 0) + (meta.includes("Twinned Spell") ? Math.max(1, slotLevel) : 0) + (meta.includes("Careful Spell") ? 1 : 0);
+      const more = [...meta, "Empowered Spell"];
+      return metaKnown.includes("Empowered Spell") && dice >= 4 && pts - spent >= 3 && okMeta(more) ? more : meta;
+    };
+    const cast = (req: { targetIds?: string[]; point?: Pos }, meta: string[] = base): void => {
+      castSpell(ctx, s, c, { spell: spell.name, ...(slot !== undefined ? { slotLevel: slot } : {}), ...req, ...(meta.length > 0 ? { metamagic: meta } : {}) });
+    };
+    const metaLabel = (meta: string[]): string => (meta.length > 0 ? ` [${meta.join(", ")}]` : "");
 
+    const rider = riderSpec(spell.name);
+    if (rider) {
+      // A "next weapon hit" spell is only worth casting right before a weapon attack this turn that it would ride on.
+      if (!c.turn.action || c.effects.some((e) => e.startsWith("rider:")) || (spell.concentration && c.concentration)) continue;
+      const fits = (o: AttackOption, f: Combatant): boolean => {
+        const d = distanceFeet(c.pos, f.pos);
+        const melee = o.melee && d <= o.reach;
+        if (rider.weapon === "melee") return melee;
+        if (rider.weapon === "ranged") return o.ranged && !melee && d <= o.rangeNormal;
+        return melee || (o.ranged && d <= o.rangeNormal);
+      };
+      const mark = foes.filter((f) => weaponOptions(c).some((o) => fits(o, f))).sort((a, b) => b.hp - a.hp)[0];
+      if (!mark || mark.hp < 12) continue;
+      const dice = scaleRiderDice(rider.dice ?? "0d6", rider.perSlot, spell.level, slotLevel, rider.maxDice);
+      // Burst riders hit everyone near the mark, friends included: count foes for and allies (and the caster) against.
+      const near = (x: Combatant): boolean => x.id !== mark.id && alive(x) && distanceFeet(x.pos, mark.pos) <= (rider.radius ?? 5);
+      const burst = rider.effect === "burst" || rider.effect === "lightning";
+      const extra = burst ? averageDice(dice) * (1 + foes.filter(near).length - 1.5 * [c, ...alliesOf(s, c)].filter(near).length) : averageDice(dice);
+      const v = extra * 0.65 + (rider.save ? 3 + spell.level * 2 : 0) - resourcePenalty;
+      if (v > 0) out.push({ score: 100 + v, label: `${spell.name} (next hit on ${mark.name})`, run: () => cast({}) });
+      continue;
+    }
     if (m.healing) {
       for (const a of [c, ...alliesOf(s, c)].filter((x) => alive(x) && x.hp < x.maxHp * 0.5)) {
         if (!legal(() => resolveTargeting(s, c, spell, { targetIds: [a.id] }))) continue;
@@ -158,6 +207,14 @@ function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly 
       continue;
     }
     const offensive = m.attack !== undefined || m.save !== undefined;
+    if (!offensive && grant?.self) {
+      // Self-buff invocations: Armor of Shadows (Mage Armor), Fiendish Vigor (False Life).
+      const lname = spell.name.toLowerCase();
+      const gain = lname === "mage armor" ? 13 + abilityMod(c.abilities.dex) - c.ac : 0;
+      if (lname === "mage armor" && gain > 0 && !c.effects.includes("mage-armor")) out.push({ score: gain * 2, label: `${spell.name} (invocation)`, run: () => cast({}) });
+      if (lname === "false life" && c.temp === 0) out.push({ score: 2.5, label: `${spell.name} (invocation)`, run: () => cast({}) });
+      continue;
+    }
     if (!offensive) {
       if (spell.concentration && c.concentration) continue;
       if (spell.name.toLowerCase() === "bless" && !c.effects.some((e) => e.startsWith("bless"))) {
@@ -182,14 +239,39 @@ function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly 
         seen.add(posKey(f.pos));
         const tg = legal(() => resolveTargeting(s, c, spell, { point: f.pos }));
         if (!tg || tg.targets.length === 0) continue;
-        const v = tg.targets.reduce((sum, t) => sum + valueOn(t), 0) - resourcePenalty - concPenalty;
-        if (v > 0) out.push({ score: v, label: `${spell.name} at ${posKey(f.pos)}`, run: () => cast({ point: f.pos }) });
+        let v = tg.targets.reduce((sum, t) => sum + valueOn(t), 0) - resourcePenalty - concPenalty;
+        let meta = base;
+        const friends = tg.targets.filter((t) => t.side === c.side);
+        if (!quick && m.save && friends.length > 0 && metaKnown.includes("Careful Spell") && okMeta(["Careful Spell"])) {
+          // Careful Spell: friends in the area automatically succeed (still taking half damage from a half-on-save spell).
+          const safe = [...friends].sort((a, b) => valueOn(a) - valueOn(b)).slice(0, carefulCount(c));
+          const after = safe.reduce((sum, t) => sum - valueOn(t) - (half ? avgDamage(parts, t) * 0.5 * 1.5 : 0), 0) - 1;
+          if (after > 0) { v += after; meta = ["Careful Spell"]; }
+        }
+        meta = withEmpower(meta);
+        const chosen = meta;
+        if (v > 0) out.push({ score: v, label: `${spell.name} at ${posKey(f.pos)}${metaLabel(chosen)}`, run: () => cast({ point: f.pos }, chosen) });
       }
     } else {
+      const twinCost = Math.max(1, slotLevel);
+      const canTwin = !quick && metaKnown.includes("Twinned Spell") && pts >= twinCost && singleTargetSpell(spell, slotLevel);
       for (const f of foes) {
         if (!legal(() => resolveTargeting(s, c, spell, { targetIds: [f.id] }))) continue;
         const v = valueOn(f) + (f.hp <= avgDamage(parts, f) ? 6 : 0) + targetValue(c, f) * 0.5 - resourcePenalty - concPenalty;
-        if (v > 0) out.push({ score: v, label: `${spell.name} on ${f.name}`, run: () => cast({ targetIds: [f.id] }) });
+        let meta = base;
+        let bonus = 0;
+        if (!quick && m.save && (controlConds || spell.level >= 3) && pts >= 3 && f.hp >= 20 && metaKnown.includes("Heightened Spell") && okMeta(["Heightened Spell"])) { meta = ["Heightened Spell"]; bonus = 2; }
+        meta = withEmpower(meta);
+        const chosen = meta;
+        if (v + bonus > 0) out.push({ score: v + bonus, label: `${spell.name} on ${f.name}${metaLabel(chosen)}`, run: () => cast({ targetIds: [f.id] }, chosen) });
+        if (canTwin && v > 0) {
+          // Twinned Spell: a second creature in range for (spell level, min 1) sorcery points.
+          const second = foes.filter((g) => g.id !== f.id && legal(() => resolveTargeting(s, c, spell, { targetIds: [f.id, g.id] })) !== null).sort((a, b) => valueOn(b) - valueOn(a))[0];
+          if (!second) continue;
+          const twin = withEmpower(["Twinned Spell"]);
+          const v2 = valueOn(second) - twinCost * 1.5;
+          if (v2 > 0 && okMeta(twin)) out.push({ score: v + v2, label: `${spell.name} on ${f.name} and ${second.name}${metaLabel(twin)}`, run: () => cast({ targetIds: [f.id, second.id] }, twin) });
+        }
       }
     }
   }
@@ -266,6 +348,9 @@ export function playAiTurn(ctx: Ctx, s: CombatState): void {
   const foes = (): Combatant[] => enemiesOf(s, c).filter((e) => conscious(e) && (canSee(s, c, e) || distanceFeet(c.pos, e.pos) <= 5));
   const known = (): Combatant[] => enemiesOf(s, c).filter((e) => conscious(e));
   if (hasCondition(c, "prone") && c.turn.movement >= Math.floor(c.speed / 2) && known().some((e) => distanceFeet(c.pos, e.pos) <= 10)) standUp(s, c);
+  if (isTurned(c)) { flee(ctx, s, c); return; }
+  aiFeaturesBefore(ctx, s, c);
+  if (s.over) return;
   const act = (): boolean => {
     for (let guard = 0; guard < 4; guard++) {
       const best = bestCandidate(ctx, s, c, foes());
@@ -283,8 +368,20 @@ export function playAiTurn(ctx: Ctx, s: CombatState): void {
     if (advance(ctx, s, c, targets)) acted = act() || acted;
   }
   if (s.over) return;
+  aiFeaturesAfter(ctx, s, c, () => { acted = act() || acted; });
+  if (s.over) return;
   if (c.turn.action && !isIncapacitated(c) && known().some((e) => distanceFeet(c.pos, e.pos) <= 5)) dodge(s, c);
   else if (!acted && c.turn.action) log(s, `${c.name} bides their time.`, "info");
+}
+
+/** Turned undead: Dash and get as far as possible from the creature that turned it; no attacks. */
+function flee(ctx: Ctx, s: CombatState, c: Combatant): void {
+  const turner = s.combatants.find((x) => c.effects.includes(`turned@${x.id}`));
+  if (!turner) return;
+  if (c.turn.action) dash(s, c);
+  const far = standableCells(s, c).sort((a, b) => distanceFeet(b.pos, turner.pos) - distanceFeet(a.pos, turner.pos) || a.cost - b.cost)[0];
+  if (far && far.cost > 0 && distanceFeet(far.pos, turner.pos) > distanceFeet(c.pos, turner.pos)) moveTo(ctx, s, c, far.pos);
+  log(s, `${c.name} flees in terror.`, "condition");
 }
 
 /**

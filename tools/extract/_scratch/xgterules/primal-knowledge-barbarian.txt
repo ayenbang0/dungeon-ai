@@ -1,0 +1,83 @@
+# Primal Knowledge (tasha-s-cauldron-of-everything pp25-25) tables=[]
+[p25 s22.8] JI
+[p25 s17.8] BARBARIAN
+[p25 s9.4] The barbarian class receives new features and sub
+[p25 s9.4] classes. in this section.
+[p25 s12.9] OPTIONAL CLASS FEATURES
+[p25 s9.4] You gain class features in the Player's Handbook
+[p25 s9.4] when you reach certain levels in your class. This
+[p25 s9.4] section offers additional features that you can gain
+[p25 s9.4] as a barbarian.
+[p25 s9.4] Unlike the features in the Player's Handbook, you
+[p25 s9.4] don't gain the features here automatically. Consult
+[p25 s9.4] ing with your DM, you decide whether to gain a fea
+[p25 s9.4] ture in this section if you meet the level requirement
+[p25 s9.4] noted in the feature's description. These features
+[p25 s9.4] can be selected separately from one another; you
+[p25 s9.4] can use one, both, or none of them.
+[p25 s9.8] PRIMAL KNOWLEDGE
+[p25 s9.4] 3rd-level barbarian feature
+[p25 s9.4] When you reach 3rd level and again at 10th level,
+[p25 s9.4] you gain proficiency in one skill of your choice from
+[p25 s9.4] the list of skills available to barbarians at 1st level.
+[p25 s9.8] INSTINCTIVE POUNCE
+[p25 s9.4] 7th-level barbarian feature
+[p25 s9.4] As part of the bonus action you take to enter your
+[p25 s9.4] rage, you can move up to half your speed.
+[p25 s5.5] 11 UMAN BARBARIAN
+[p25 s5.5] OF THE B E AST
+[p25 s7.2] 24
+[p25 s7.2] C HAPTER 1 I CHARACTER OPTIONS
+[p25 s12.9] PRIMAL PATHS
+[p25 s9.4] At 3rd level, a barbarian gains the Primal Path
+[p25 s9.4] feature, which offers you the choice of a subclass.
+[p25 s9.4] The following options are available to you when
+[p25 s9.4] making that choice: Path of the Beast and Path of
+[p25 s9.4] Wild Magic.
+[p25 s9.8] PATH OF THE BEAST
+[p25 s9.6] YolA hAve to re1ped ǴV1yoV1e who let1 their iV1V1er beA\t
+[p25 s9.6] 01At for A bri1k jo AVllA heAlthy throAt-rippiV1.
+[p25 s9.6] ,
+[p25 s9.6] TASHA
+[p25 s9.4] Barbarians who walk the Path of the Beast draw
+[p25 s9.4] their rage from a bestial spark burning within their
+[p25 s9.4] souls. That beast bursts forth in the throes of rage,
+[p25 s9.4] physically transforming the barbarian.
+[p25 s9.4] Such a barbarian might be inhabited by a primal
+[p25 s9.4] spirit or be descended from shape-shifters. You can
+[p25 s9.4] choose the origin of your feral might or determine it
+[p25 s9.4] by rolling on the Origin of the Beast table.
+[p25 s10.6] ORIGI N O F THE BEAST
+[p25 s10.6] d4
+[p25 s10.6] Origin
+[p25 s9.1] 2
+[p25 s9.1] 3
+[p25 s9.1] 4
+[p25 s8.1] One of your parents is a lycanthrope, and you've
+[p25 s8.1] inherited some of their curse.
+[p25 s8.1] You are descended from an archdruid and inher
+[p25 s8.1] ited the ability to partially change shape.
+[p25 s8.1] A fey spirit gifted you with the ability to adopt dif
+[p25 s8.1] ferent bestial aspects.
+[p25 s8.1] An ancient animal spirit dwells within you, allow
+[p25 s8.1] ing you to walk this path.
+[p25 s9.4] FORM OF THE BEAST
+[p25 s9.4] 3rd-level Path of the Beast feature
+[p25 s9.4] When you enter your rage, you can transform, re
+[p25 s9.4] vealing the bestial power within you. Until the rage
+[p25 s9.4] ends, you manifest a natural weapon. It counts as
+[p25 s9.4] a simple melee weapon for you, and you add your
+[p25 s9.4] Strength modifier to the attack and damage rolls
+[p25 s9.4] when you attack with it, as normal.
+[p25 s9.4] You choose the weapon's form each time you rage:
+[p25 s9.1] Bite. Your mouth transforms into a bestial muzzle
+[p25 s9.4] or great mandibles (your choice). It deals 1d8
+[p25 s2.8] · piercing damage on a hit. Once on each of your
+[p25 s2.8] turns when you damage a creature with this bite,
+[p25 s2.8] you regain a number of hit points equal to your
+[p25 s9.4] proficiency bonus, provided you have less than
+[p25 s9.4] half your hit points when you hit.
+[p25 s9.4] Claws. Each of your hands transforms into a claw,
+[p25 s9.4] which you can use as a weapon if it's empty. It
+[p25 s9.4] deals 1d6 slashing damage on a hit. Once on each
+[p25 s9.4] of your turns when you attack with a claw using

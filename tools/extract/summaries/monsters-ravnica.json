@@ -1,0 +1,876 @@
+{
+ "Goblin Gang Member": {
+  "summary": "A goblin street thug from Krenko's gang in the Tenth District; quick to stab or shoot and quicker to slip away.",
+  "traits": {
+   "Nimble Escape": "Can Disengage or Hide as a bonus action on each of its turns."
+  }
+ },
+ "Krenko": {
+  "summary": "The scheming goblin boss of a small Tenth District gang; fights with a poisoned scimitar and shoves his underlings into harm's way.",
+  "traits": {
+   "Nimble Escape": "Can Disengage or Hide as a bonus action on each of his turns."
+  },
+  "actions": {
+   "Multiattack": "Two scimitar attacks."
+  },
+  "reactions": {
+   "Redirect Attack": "When a creature he can see targets him with an attack, he swaps places with another goblin within 5 feet, which becomes the target instead."
+  }
+ },
+ "Loading Rig": {
+  "summary": "A Large mechanical work frame worn like armor to haul cargo; it can be turned on intruders but tends to stall when damaged.",
+  "traits": {
+   "Antimagic Susceptibility": "Incapacitated inside an antimagic field. If targeted by dispel magic, it must succeed on a Constitution save against the caster's spell save DC or fall unconscious for 1 minute.",
+   "Unstable": "Whenever it takes damage it must succeed on a DC 10 Constitution save or become incapacitated with speed 0, until someone restarts it with an action and a DC 10 Intelligence (Arcana) check."
+  },
+  "actions": {
+   "Multiattack": "Two melee attacks."
+  }
+ },
+ "Battleforce Angel": {
+  "summary": "A Boros angel that leads soldiers from the front, striking with a radiant longsword and boosting nearby allies.",
+  "actions": {
+   "Multiattack": "Two melee attacks, and it also uses Battlefield Inspiration.",
+   "Longsword": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d8+3 slashing (1d10+3 two-handed) plus 4d8 radiant damage; a target within 5 feet of one of the angel's allies takes an extra 1d4 radiant.",
+   "Battlefield Inspiration": "Up to three creatures it can see within 30 feet each add a d4 to attack rolls and saving throws until the end of the angel's next turn."
+  }
+ },
+ "Firemane Angel": {
+  "summary": "A Boros champion angel that seeks out the strongest enemy for single combat, wielding a blazing longsword and fire spells.",
+  "traits": {
+   "Relentless": "Once per short or long rest, if 21 damage or less would drop it to 0 hit points, it drops to 1 hit point instead."
+  },
+  "actions": {
+   "Multiattack": "Two melee attacks.",
+   "Longsword": "Melee weapon attack, +10 to hit, reach 5 ft. Hit: 1d8+6 slashing (1d10+6 two-handed) plus 5d8 fire or radiant damage, the angel's choice."
+  },
+  "extra": {
+   "Longsword": "the 5d8 extra damage is fire or radiant, the angel's choice"
+  }
+ },
+ "Deathpact Angel": {
+  "summary": "An Orzhov angel that enforces debts, charming debtors and then draining or paralyzing them while it reaps with a necrotic scythe.",
+  "traits": {
+   "Exploitation of the Debtors": "As a bonus action, deals 2d10 necrotic damage to a creature it has charmed within 30 feet and gains that much temporary hit points."
+  },
+  "actions": {
+   "Multiattack": "Two scythe attacks; Chains of Obligation can replace one of them.",
+   "Chains of Obligation": "A creature it has charmed within 90 feet must succeed on a DC 19 Charisma save or be paralyzed for 1 minute or until it takes damage."
+  }
+ },
+ "Archon of the Triumvirate": {
+  "summary": "An Azorius archon that rides a summoned mount, judges lawbreakers on sight, and pacifies or banishes those who resist arrest.",
+  "traits": {
+   "Eye of the Law": "As a bonus action, learns which laws a creature it can see within 120 feet has broken in the past 24 hours.",
+   "Mount": "As a bonus action it can teleport onto its mount if both are on the same plane. While mounted and able to act it can't be surprised, and it and its mount have advantage on Dexterity saves. If it drops to 0 hit points while mounted, so does the mount."
+  },
+  "actions": {
+   "Multiattack": "Two Hammer of Justice attacks.",
+   "Hammer of Justice": "Melee weapon attack, +10 to hit, reach 5 ft. Hit: 2d6+5 bludgeoning plus 4d8 force damage; a creature must succeed on a DC 18 Strength save or fall prone.",
+   "Pacifying Presence": "Chosen creatures it can see within 120 feet must succeed on a DC 18 Wisdom save or drop held weapons, lose concentration, and be charmed for 1 minute (repeat the save each turn). A creature that saves or recovers is immune for 24 hours."
+  },
+  "legendary": {
+   "Rejoin Mount": "If unmounted, it teleports onto its steed when both are on the same plane.",
+   "Smite": "Makes a Hammer of Justice attack, then its mount can use its reaction for one melee weapon attack.",
+   "Detention": "A creature it can see within 60 feet must succeed on a DC 18 Charisma save or be sent to a harmless demiplane until the end of the archon's next turn, then return to its space or the nearest free one."
+  },
+  "extra": {
+   "Hammer of Justice": "DC 18 STR save or prone"
+  }
+ },
+ "Arclight Phoenix": {
+  "summary": "An Izzet-made elemental bird of living lightning that crackles through foes, takes damage touching the ground, and is reborn from a mizzium egg.",
+  "traits": {
+   "Grounded Lightning": "Takes 2d10 force damage the first time each turn it touches the ground.",
+   "Illumination": "Sheds bright light in a 15-foot radius and dim light for 15 feet more.",
+   "Lightning Form": "Can pass through a 1-inch gap without squeezing. A creature that touches it or hits it in melee from within 5 feet takes 2d8 lightning damage. It can enter and stop in a hostile creature's space; the first time each turn it enters one, that creature takes 2d8 lightning damage.",
+   "Crackling Death": "On death it explodes: creatures within 30 feet make a DC 18 Dexterity save, taking 8d8 lightning damage, half on a success. It leaves a warm Tiny egg that hatches a new phoenix when caught in a lightning-damage spell or when a creature touching it spends spell slots totaling level 13 or more."
+  },
+  "actions": {
+   "Arclight Touch": "Melee weapon attack, +10 to hit, reach 5 ft. Hit: 6d8 lightning damage, then the lightning leaps to another creature it can see within 30 feet of the target, which must succeed on a DC 18 Dexterity save or take 6d8 lightning damage."
+  },
+  "extra": {
+   "Arclight Touch": "arcs to a second creature within 30 ft.: DC 18 DEX save or 6d8 lightning"
+  }
+ },
+ "Conclave Dryad": {
+  "summary": "A Selesnya dryad warrior who fights with a vine-wrapped staff and longbow, rides a summoned plant elk, and can shut down magic items.",
+  "traits": {
+   "Speak with Beasts and Plants": "Can talk with beasts and plants as if they shared a language."
+  },
+  "actions": {
+   "Multiattack": "Three attacks with its vine staff, longbow, or a mix.",
+   "Vine Staff": "Melee weapon attack, +9 to hit, reach 5 ft. Hit: 2d6+5 bludgeoning damage; a creature must succeed on a DC 17 Dexterity save or be restrained by vines for 1 minute, escaping with an action and a DC 17 Strength (Athletics) or Dexterity (Acrobatics) check.",
+   "Summon Mount": "Once per day, summons a mount within 60 feet for 8 hours (until it or the dryad dies or is dismissed): an elk that is a plant, has Intelligence 6, and understands Sylvan without speaking. Within 1 mile the dryad can speak to it telepathically.",
+   "Suppress Magic": "A non-artifact magic item it can see within 120 feet loses its magic for 10 minutes, or until the dryad is incapacitated, dies, or ends it as a bonus action."
+  },
+  "extra": {
+   "Vine Staff": "DC 17 DEX save or restrained for 1 minute"
+  }
+ },
+ "Cackler": {
+  "summary": "A small Rakdos imp-demon that mimics voices, mocks victims with spells, and leaves a mind-scarring laugh when it dies.",
+  "traits": {
+   "Last Laugh": "When it dies, each creature within 10 feet must succeed on a DC 11 Wisdom save or take 1d4 psychic damage.",
+   "Mimicry": "Imitates sounds and voices it has heard; a listener sees through it with a DC 11 Wisdom (Insight) check."
+  }
+ },
+ "Master of Cruelties": {
+  "summary": "A Rakdos demon of bloody spectacle whose presence drives crowds to brawl, growing stronger with each death nearby.",
+  "traits": {
+   "Aura of Blood Lust": "Any other creature starting its turn within 30 feet must succeed on a DC 17 Wisdom save or immediately take the Attack action with one melee attack against a random creature in reach (or a ranged attack, throwing its weapon if needed, against a random creature in range).",
+   "Feed on the Crowd": "When a creature within 60 feet dies, it gains 15 temporary hit points and advantage on attacks, checks, and saves until the end of its next turn."
+  },
+  "actions": {
+   "Multiattack": "Two melee spear attacks.",
+   "Spear": "Melee or ranged weapon attack, +8 to hit, reach 5 ft. or range 20/60 ft. Hit: 2d6+4 piercing (2d8+4 two-handed in melee) plus 3d8 psychic damage.",
+   "Captivating Presence": "Each creature within 120 feet must succeed on a DC 17 Wisdom save or be charmed for 1 hour with speed 0, repeating the save whenever it takes damage. A creature that saves is immune to every master of cruelties' Captivating Presence for 24 hours."
+  }
+ },
+ "Sire of Insanity": {
+  "summary": "A huge Rakdos demon that erodes the minds of everyone near it and bends crowds with illusion and suggestion.",
+  "traits": {
+   "Aura of Mind Erosion": "A creature starting its turn within 30 feet makes a DC 18 Wisdom save: success grants 24-hour immunity; failure gives disadvantage on Wisdom and Charisma checks and saves for 1 minute. The sire can switch the aura off at the start of its turn until its next turn."
+  },
+  "actions": {
+   "Multiattack": "One bite and one claws attack."
+  }
+ },
+ "Devkarin Lich": {
+  "summary": "A Golgari elf necromancer turned undead, regenerating unless burned and casting necromantic magic while its touch poisons.",
+  "traits": {
+   "Regeneration": "Regains 10 hit points at the start of its turn unless it took fire or radiant damage since its last turn; it only dies if it starts its turn at 0 hit points and doesn't regenerate.",
+   "Turn Resistance": "Advantage on saves against effects that turn undead.",
+   "Undead Fortitude": "When damage drops it to 0 hit points, it makes a Constitution save with DC 5 + the damage taken and drops to 1 hit point instead on a success; radiant damage and critical hits bypass this."
+  },
+  "actions": {
+   "Noxious Touch": "Melee spell attack, +9 to hit, reach 5 ft. Hit: 4d6 poison damage, and the target must succeed on a DC 17 Constitution save or be poisoned for 1 minute, repeating the save at the end of each of its turns."
+  },
+  "legendary": {
+   "Cantrip": "Casts one of its cantrips.",
+   "Noxious Touch": "Uses Noxious Touch.",
+   "Disrupt Life": "Each creature within 30 feet makes a DC 17 Constitution save, taking 6d6 necrotic damage, half on a success."
+  },
+  "extra": {
+   "Noxious Touch": "DC 17 CON save or poisoned for 1 minute"
+  }
+ },
+ "Bloodfray Giant": {
+  "summary": "A Rakdos hill-giant brute that drags victims in with a long chain and lashes out at anyone who hurts those near it.",
+  "actions": {
+   "Chain": "Melee weapon attack, +9 to hit, reach 20 ft. Hit: 3d6+6 bludgeoning damage; a creature is grappled (escape DC 17) and restrained while grappled, and the giant can't use its chain on anyone else meanwhile."
+  },
+  "reactions": {
+   "Furious Defense": "When a foe within 20 feet damages a creature the giant can see, the giant makes a chain attack against that foe."
+  },
+  "extra": {
+   "Chain": "grappled (escape DC 17) and restrained"
+  }
+ },
+ "Guardian Giant": {
+  "summary": "A Boros-allied giant sentry that never sleeps on watch and shields nearby allies from attacks.",
+  "traits": {
+   "Vigilant": "Can't be surprised."
+  },
+  "actions": {
+   "Multiattack": "Three spear attacks."
+  },
+  "reactions": {
+   "Protection": "When an attacker it can see attacks a creature within 10 feet of it, it imposes disadvantage on that roll."
+  }
+ },
+ "Orzhov Giant": {
+  "summary": "A hulking Orzhov enforcer that locks onto one chosen target and hacks at it with a brutal greataxe.",
+  "traits": {
+   "Focus": "As a bonus action it picks a creature it can see within 30 feet as its focus for 1 minute or until either drops to 0 hit points. It adds a d4 to attack rolls against the focus and subtracts a d4 when attacking anything else."
+  },
+  "actions": {
+   "Multiattack": "Two greataxe attacks.",
+   "Greataxe": "Melee weapon attack, +9 to hit, reach 10 ft. Hit: 3d12+6 slashing damage; on a critical hit it rolls the damage dice three times instead of twice."
+  }
+ },
+ "Sunder Shaman": {
+  "summary": "A Gruul stone-giant shaman that fights recklessly, hits harder after being hurt, and hurls boulders that knock foes flat.",
+  "traits": {
+   "Reckless": "At the start of its turn it may take advantage on its melee weapon attacks that turn, granting advantage to attacks against it until its next turn.",
+   "Stone Camouflage": "Advantage on Dexterity (Stealth) checks to hide in rocky terrain."
+  },
+  "actions": {
+   "Multiattack": "Two slam attacks; if it took damage since its last turn, the first one that hits deals an extra 4d8 damage.",
+   "Rock": "Ranged weapon attack, +10 to hit, range 60/240 ft. Hit: 4d10+6 bludgeoning damage; a creature must succeed on a DC 18 Strength save or fall prone."
+  },
+  "extra": {
+   "Rock": "DC 18 STR save or prone"
+  }
+ },
+ "Flying Horror": {
+  "summary": "A Dimir-bred winged aberration that terrifies prey with a shriek before tearing into the frightened.",
+  "traits": {
+   "Fear Frenzy": "Advantage on attack rolls against frightened creatures.",
+   "Sunlight Sensitivity": "In sunlight it has disadvantage on attack rolls and sight-based Wisdom (Perception) checks."
+  },
+  "actions": {
+   "Frightening Screech": "Each creature within 30 feet that can hear it must succeed on a DC 13 Wisdom save or be frightened for 1 minute (repeat the save each turn). A creature that saves or recovers is immune for 24 hours."
+  }
+ },
+ "Shadow Horror": {
+  "summary": "A Dimir aberration of living shadow that slips between shadows, passes through walls, and lashes everything nearby with darkness.",
+  "traits": {
+   "Incorporeal Movement": "Moves through creatures and objects as difficult terrain, taking 1d10 force damage if it ends its turn inside an object.",
+   "Shadow Stealth": "Can Hide as a bonus action in dim light or darkness.",
+   "Shadow Stride": "As a bonus action it steps into a shadow within 5 feet and emerges within 5 feet of another shadow up to 60 feet away; both shadows must come from Small or larger things.",
+   "Sunlight Sensitivity": "In sunlight it has disadvantage on attack rolls and sight-based Wisdom (Perception) checks."
+  },
+  "actions": {
+   "Multiattack": "One bite and two claw attacks.",
+   "Claw": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 3d6+3 slashing damage, and the target must succeed on a DC 16 Wisdom save or be frightened of the horror until the end of its next turn.",
+   "Lashing Shadows": "Every creature within 60 feet other than horrors must succeed on a DC 16 Dexterity save or take 6d8 necrotic damage."
+  },
+  "extra": {
+   "Claw": "DC 16 WIS save or frightened until the end of its next turn"
+  }
+ },
+ "Skittering Horror": {
+  "summary": "A huge many-legged Dimir horror that scuttles over walls and ceilings and freezes victims with its maddening presence.",
+  "traits": {
+   "Spider Climb": "Climbs difficult surfaces, even upside down on ceilings, without checks.",
+   "Sunlight Sensitivity": "In sunlight it has disadvantage on attack rolls and sight-based Wisdom (Perception) checks."
+  },
+  "actions": {
+   "Multiattack": "Uses Maddening Presence, then one bite and two claws attacks.",
+   "Maddening Presence": "A creature it can see within 30 feet that can see or hear it must make a DC 17 Wisdom save or be paralyzed until the end of its next turn; on a success it is immune for 24 hours."
+  }
+ },
+ "Indentured Spirit": {
+  "summary": "The ghost of an Orzhov debtor still bound to work off its debt, drifting through walls and withering the living at its masters' command.",
+  "traits": {
+   "Incorporeal Movement": "Moves through creatures and objects as difficult terrain, taking 1d10 force damage if it ends its turn inside an object."
+  }
+ },
+ "Fluxcharger": {
+  "summary": "An Izzet storm elemental that slams with fiery fists or throws jumping arcs of lightning that hurt it to unleash, and boosts lightning spells around it.",
+  "traits": {
+   "Amplify Lightning": "A lightning-damage spell whose area includes one or more fluxchargers deals an extra 2d8 lightning damage."
+  },
+  "actions": {
+   "Multiattack": "Two slam attacks, or Arc Lightning twice.",
+   "Arc Lightning": "Ranged spell attack, +7 to hit, range 30 ft. Hit: 3d10 lightning damage, and the bolt jumps to another creature it can see within 30 feet of the target, which must succeed on a DC 15 Dexterity save or take 3d8 lightning damage. Hit or miss, the fluxcharger then takes 1d10 force damage."
+  },
+  "extra": {
+   "Arc Lightning": "arcs to a second creature: DC 15 DEX save or 3d8 lightning; the fluxcharger takes 1d10 force"
+  }
+ },
+ "Galvanice Weird": {
+  "summary": "An Izzet elemental of ice and lightning whose shocking slam stops foes from reacting and which bursts when destroyed.",
+  "traits": {
+   "Death Burst": "When it dies it explodes: creatures within 10 feet make a DC 13 Dexterity save, taking 2d6 lightning damage, half on a success."
+  },
+  "actions": {
+   "Slam": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+2 bludgeoning plus 2d4 lightning damage; a creature must succeed on a DC 13 Constitution save or be unable to take reactions until the start of the weird's next turn."
+  },
+  "extra": {
+   "Slam": "DC 13 CON save or no reactions until the weird's next turn"
+  }
+ },
+ "Category 1 Krasis": {
+  "summary": "A small Simic hybrid creature built from spliced animal traits, a guard beast that bites and claws; the book pairs each krasis with optional adaptation tables (not included here).",
+  "actions": {
+   "Multiattack": "One bite and one claws attack."
+  }
+ },
+ "Category 2 Krasis": {
+  "summary": "A Large Simic-engineered hybrid beast, heavier than the first category, that bites and claws; adaptations from the book's tables can be added.",
+  "actions": {
+   "Multiattack": "One bite and one claws attack."
+  }
+ },
+ "Category 3 Krasis": {
+  "summary": "A huge Simic krasis, the largest category, whose tail sweep knocks enemies down; adaptations from the book's tables can be added.",
+  "actions": {
+   "Multiattack": "One bite, one claws, and one tail attack.",
+   "Tail": "Melee weapon attack, +11 to hit, reach 15 ft. Hit: 6d8+6 bludgeoning damage; a creature must succeed on a DC 19 Strength save or fall prone."
+  },
+  "extra": {
+   "Tail": "DC 19 STR save or prone"
+  }
+ },
+ "Nightveil Specter": {
+  "summary": "A Dimir undead agent that rides a gloamwing, stuns minds with psychic blasts, and steals hours of memory from the helpless.",
+  "traits": {
+   "Mount": "As a bonus action it can teleport onto its gloamwing if both are on the same plane. While mounted and able to act it can't be surprised, and it and the gloamwing have advantage on Dexterity saves."
+  },
+  "actions": {
+   "Multiattack": "Two scythe attacks.",
+   "Mind Twist": "Psychic energy fills a 60-foot cone: each creature in it must succeed on a DC 15 Wisdom save or take 5d8 psychic damage and be stunned for 1 minute, repeating the save at the end of each of its turns.",
+   "Reap Memory": "Three times per day it touches an incapacitated creature and picks one hour of the last 24; unless the creature succeeds on a DC 15 Intelligence save it forgets that hour, recovering it only if the specter dies within 24 hours."
+  }
+ },
+ "Gloamwing": {
+  "summary": "The undead flying steed of a nightveil specter, bound to its rider's life and averse to sunlight.",
+  "traits": {
+   "Death Link": "It is destroyed if its specter rider drops to 0 hit points.",
+   "Sunlight Sensitivity": "In sunlight it has disadvantage on attack rolls and sight-based Wisdom (Perception) checks."
+  },
+  "actions": {
+   "Multiattack": "One bite and one claws attack."
+  }
+ },
+ "Skyswimmer": {
+  "summary": "A gargantuan Simic sky-whale krasis with a long-reaching slam and a maw that swallows smaller creatures whole.",
+  "actions": {
+   "Multiattack": "One bite and two slam attacks.",
+   "Bite": "Melee weapon attack, +11 to hit, reach 10 ft. Hit: 3d10+6 piercing damage. A Large or smaller creature must succeed on a DC 19 Dexterity save or be swallowed: blinded, restrained, total cover from outside, and 6d6 acid damage at the start of each of the skyswimmer's turns. If a swallowed creature deals it 30 or more damage in one turn, it must succeed on a DC 18 Constitution save at the end of that turn or spit the creature out prone within 10 feet. If it dies, the creature can crawl free using 15 feet of movement, ending prone."
+  },
+  "extra": {
+   "Bite": "Large or smaller: DC 19 DEX save or swallowed (blinded, restrained, 6d6 acid each turn)"
+  }
+ },
+ "Servitor Thrull": {
+  "summary": "A small Orzhov-made servant construct that throws itself in front of attacks meant for its masters.",
+  "reactions": {
+   "Self-Sacrifice": "When a creature within 5 feet is hit by an attack, the thrull trades places with it and takes the hit instead."
+  }
+ },
+ "Winged Thrull": {
+  "summary": "A small flying Orzhov thrull used as a messenger and lookout, ready to take a blow for its masters.",
+  "reactions": {
+   "Self-Sacrifice": "When a creature within 5 feet is hit by an attack, the thrull trades places with it and takes the hit instead."
+  }
+ },
+ "Blood Drinker Vampire": {
+  "summary": "An Orzhov-aligned vampire noble who duels with a rapier, grapples prey, and charms the humanoids it feeds on.",
+  "actions": {
+   "Multiattack": "Three melee attacks, no more than one of them a bite.",
+   "Bite": "Melee weapon attack, +7 to hit, reach 5 ft., against a willing creature or one it has grappled or that is incapacitated or restrained. Hit: 1d6+4 piercing plus 2d6 necrotic damage. A humanoid must succeed on a DC 15 Charisma save or be charmed and infatuated for 1 minute. The target's hit point maximum drops by the necrotic damage (until a long rest; death at 0) and the vampire heals that much.",
+   "Unarmed Strike": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d8+3 bludgeoning damage, and with a free hand it can grapple the creature (escape DC 14)."
+  },
+  "reactions": {
+   "Parry": "Adds 3 to its AC against one melee attack that would hit it, if it sees the attacker and holds a melee weapon."
+  },
+  "extra": {
+   "Bite": "humanoid: DC 15 CHA save or charmed 1 minute; max HP reduced by the necrotic damage, vampire heals that much",
+   "Unarmed Strike": "can grapple (escape DC 14)"
+  }
+ },
+ "Mind Drinker Vampire": {
+  "summary": "A Dimir vampire spy that hides in shadows, uses psionic charms, and siphons thoughts as well as blood.",
+  "traits": {
+   "Shadow Stealth": "Can Hide as a bonus action in dim light or darkness.",
+   "Sunlight Sensitivity": "In sunlight it has disadvantage on attack rolls and sight-based Wisdom (Perception) checks."
+  },
+  "actions": {
+   "Multiattack": "Two attacks, no more than one of them a bite.",
+   "Bite": "Melee weapon attack, +6 to hit, reach 5 ft., against a willing creature or one it has grappled or that is incapacitated or restrained. Hit: 1d6+4 piercing plus 2d6 necrotic damage; the target's hit point maximum drops by the necrotic damage (until a long rest; death at 0) and the vampire heals that much.",
+   "Unarmed Strike": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d8+4 bludgeoning damage, and with a free hand it can grapple the creature (escape DC 13).",
+   "Mind Siphon": "A creature it can see within 30 feet makes a DC 14 Intelligence save, with disadvantage if the vampire has drunk its blood before. Failure: 8d6 psychic damage and the vampire reads its surface thoughts and emotions. Success: half damage and the vampire senses only its general mood."
+  },
+  "extra": {
+   "Bite": "max HP reduced by the necrotic damage; vampire heals that much",
+   "Unarmed Strike": "can grapple (escape DC 13)"
+  }
+ },
+ "Wurm": {
+  "summary": "A huge Gruul-country burrowing wurm whose passage shakes the ground and which swallows smaller creatures whole.",
+  "traits": {
+   "Earth Tremors": "While it moves overland or underground, a creature coming within 30 feet of it for the first time on a turn must succeed on a DC 20 Dexterity save or take 3d6 bludgeoning damage and fall prone; anchored structures and objects take 3d6 force damage the same way.",
+   "Tunneler": "Burrows through solid rock at half its burrow speed, leaving a 10-foot-wide tunnel."
+  },
+  "actions": {
+   "Bite": "Melee weapon attack, +12 to hit, reach 10 ft. Hit: 5d6+7 piercing damage. A Medium or smaller creature must succeed on a DC 20 Dexterity save or be swallowed: blinded, restrained, total cover from outside, and 5d6 acid damage at the start of each of the wurm's turns. If creatures inside deal it 30 or more damage in one turn, it must succeed on a DC 21 Constitution save at the end of that turn or spit them all out prone within 10 feet. If it dies, a swallowed creature can crawl free using 20 feet of movement, ending prone."
+  },
+  "extra": {
+   "Bite": "Medium or smaller: DC 20 DEX save or swallowed (blinded, restrained, 5d6 acid each turn)"
+  }
+ },
+ "Soldier": {
+  "summary": "A rank-and-file guild soldier, usually Boros, who fights best shoulder to shoulder with comrades.",
+  "traits": {
+   "Formation Tactics": "Advantage on saves against being charmed, frightened, grappled, or restrained while within 5 feet of an ally."
+  },
+  "actions": {
+   "Multiattack": "Two melee attacks."
+  }
+ },
+ "Isperia": {
+  "summary": "The sphinx guildmaster of the Azorius Senate: a gargantuan lawgiver who casts cleric magic, imprisons wrongdoers, and forbids foes chosen actions by decree.",
+  "traits": {
+   "Inscrutable": "Immune to effects that would sense her emotions or read her thoughts and to divination spells she refuses; Wisdom (Insight) checks to read her intentions or sincerity have disadvantage."
+  },
+  "actions": {
+   "Multiattack": "Two claw attacks; she can cast a 1-action spell in place of one of them.",
+   "Claw": "Melee weapon attack, +12 to hit, reach 5 ft. Hit: 3d10+5 slashing damage. A creature must succeed on a DC 23 Wisdom save or take 4d6 psychic damage after each attack it makes against her before the start of her next turn.",
+   "Supreme Legal Authority": "Up to three creatures she can see within 90 feet must each succeed on a DC 23 Intelligence save or be barred for 1 minute from one action of her choice (Attack, Cast a Spell, Dash, Disengage, Dodge, Help, Hide, Ready, Search, or Use an Object). A target repeats the DC 23 save at the end of each of its turns; one that succeeds is immune for 24 hours."
+  },
+  "legendary": {
+   "Claw Attack": "Makes one claw attack.",
+   "Cast a Spell": "Casts a prepared spell of 3rd level or lower, spending a slot as usual.",
+   "Supreme Legal Authority": "Uses Supreme Legal Authority."
+  },
+  "extra": {
+   "Claw": "DC 23 WIS save or take 4d6 psychic after each attack it makes against her until her next turn"
+  }
+ },
+ "Lawmage": {
+  "summary": "An Azorius wizard who enforces the law with binding and warding spells such as hold person and slow."
+ },
+ "Precognitive Mage": {
+  "summary": "An Azorius seer who glimpses the immediate future, stunning foes with visions and tipping the odds of any roll it can see.",
+  "actions": {
+   "Glimpse the Temporal Flood": "One creature it can see within 120 feet takes 4d8 psychic damage and must succeed on a DC 14 Intelligence save or be stunned until the end of its next turn."
+  },
+  "reactions": {
+   "Precognitive Insight": "Three times per day, when it or a creature it can see makes an attack roll, save, or ability check, it gives that roll advantage or disadvantage."
+  }
+ },
+ "Aurelia": {
+  "summary": "The angel guildmaster of the Boros Legion, a towering warleader who fights with a radiant longsword, rallies allies, and cows enemies with fear.",
+  "actions": {
+   "Multiattack": "Three longsword attacks, and she uses Leadership.",
+   "Longsword": "Melee weapon attack, +15 to hit, reach 5 ft. Hit: 1d8+8 slashing (1d10+8 two-handed) plus 6d8 radiant damage.",
+   "Leadership": "One creature she can see within 30 feet that can hear her may add a d10 to one attack roll or save before the start of her next turn.",
+   "Warleader's Helix": "Ranged spell attack, +17 to hit, range 60 ft. Hit: 12d8 radiant damage, and she can have another creature she sees within 10 feet of the target regain 6d8 hit points."
+  },
+  "reactions": {
+   "Parry": "Adds 7 to her AC against one melee attack that would hit her, if she sees the attacker and holds a melee weapon.",
+   "Unyielding": "When an effect would move her or knock her prone, she can use her reaction to be neither moved nor knocked prone."
+  },
+  "legendary": {
+   "Command Allies": "Up to three creatures she can see within 30 feet that can see or hear her may each use a reaction to make one weapon attack with advantage.",
+   "Longsword Attack": "Makes one longsword attack.",
+   "Frighten Foes": "Up to five creatures she can see within 30 feet must succeed on a DC 25 Wisdom save or be frightened of her until the end of her next turn; targets within 5 feet of her save with disadvantage."
+  },
+  "extra": {
+   "Warleader's Helix": "another creature within 10 ft. of the target regains 6d8 hit points"
+  }
+ },
+ "Firefist": {
+  "summary": "A Boros battle cleric in plate who swings a greatsword and calls down fire and holy power for the Legion.",
+  "actions": {
+   "Multiattack": "Two greatsword attacks."
+  },
+  "reactions": {
+   "Guided Attack": "Once per short or long rest, when it or a creature it can see within 30 feet makes an attack roll, it adds +10 to that roll."
+  }
+ },
+ "Frontline Medic": {
+  "summary": "A Boros field healer in heavy armor who patches up soldiers mid-battle with cleric spells and holds the line with a spear."
+ },
+ "Reckoner": {
+  "summary": "A Boros enforcer who strikes first, backing a longsword with lightning magic and punishing anyone who hits it.",
+  "traits": {
+   "First Strike": "Advantage on initiative rolls."
+  },
+  "reactions": {
+   "Lightning Backlash": "When a creature hits it with an attack, the attacker takes lightning damage equal to half the damage dealt (Recharge 5-6)."
+  }
+ },
+ "Lazav": {
+  "summary": "The faceless shapechanger who leads House Dimir, a master spy who wears any guise, guards his mind completely, and strikes with psychic-laced blades.",
+  "traits": {
+   "Elusive": "No attack roll has advantage against him unless he is incapacitated.",
+   "Shapechanger Savant": "As a bonus action he polymorphs into a Small or Medium humanoid he has seen, keeping his statistics apart from size; his gear does not change.",
+   "Psychic Defenses": "Unless incapacitated, he is immune to magic that would read his thoughts, detect his lies, or reveal his alignment or creature type, and telepathy reaches him only if he allows it."
+  },
+  "actions": {
+   "Multiattack": "Three shortsword attacks.",
+   "Shortsword": "Melee weapon attack, +13 to hit, reach 5 ft. Hit: 1d6+7 piercing plus 3d6 psychic damage, and the target has disadvantage on its next attack roll before Lazav's next turn."
+  },
+  "legendary": {
+   "Attack": "Makes one weapon attack.",
+   "Cast a Spell": "Casts one of his innate spells.",
+   "Shifting Nightmare": "He flickers through nightmarish forms; each creature within 10 feet must succeed on a DC 21 Dexterity save or take 4d8 damage of a type he picks from acid, cold, fire, lightning, or necrotic."
+  },
+  "extra": {
+   "Shortsword": "target has disadvantage on its next attack roll before Lazav's next turn"
+  }
+ },
+ "Mind Mage": {
+  "summary": "A Dimir psionic mage who reads, alters, and erases memories, relying on charms and suggestion rather than force.",
+  "traits": {
+   "Special Equipment": "Carries a spies' murmur (a magic item from chapter 5 of the book)."
+  }
+ },
+ "Thought Spy": {
+  "summary": "A Dimir infiltrator trained in stealth and minor psionics, slipping into rival guilds to steal secrets.",
+  "traits": {
+   "Cunning Action": "Can Dash, Disengage, or Hide as a bonus action on each of its turns."
+  },
+  "actions": {
+   "Multiattack": "Two melee attacks, or three ranged dagger attacks."
+  }
+ },
+ "Golgari Shaman": {
+  "summary": "A Golgari elf druid who teaches the cycle of rot and growth, raising the dead and spreading fungal decay.",
+  "traits": {
+   "Fey Ancestry": "Advantage on saves against being charmed, and magic can't put it to sleep."
+  },
+  "actions": {
+   "Fungal Rot": "Melee spell attack, +6 to hit, reach 5 ft. Hit: 2d8 necrotic damage, and the target makes a DC 14 Constitution save, taking 4d8 poison damage on a failure or half as much on a success."
+  },
+  "reactions": {
+   "Feed on Death": "When a creature within 30 feet drops to 0 hit points, the shaman gains 1d10 temporary hit points."
+  },
+  "extra": {
+   "Fungal Rot": "then a DC 14 CON save: 4d8 poison, half on a success"
+  }
+ },
+ "Borborygmos": {
+  "summary": "The cyclops guildmaster of the Gruul Clans, a rampaging giant who crushes foes with maul and stomp, terrifies them, and barrels through their ranks.",
+  "traits": {
+   "Poor Depth Perception": "Disadvantage on attack rolls against targets more than 30 feet away."
+  },
+  "actions": {
+   "Multiattack": "Can use Frightful Presence, then makes one maul and one stomp attack.",
+   "Maul": "Melee weapon attack, +13 to hit, reach 10 ft. Hit: 6d6+7 bludgeoning damage; a creature must succeed on a DC 21 Strength save or fall prone.",
+   "Frightful Presence": "Chosen creatures within 60 feet that can see or hear him must succeed on a DC 17 Wisdom save or be frightened for 1 minute (repeat the save each turn). A creature that saves or recovers is immune for 24 hours."
+  },
+  "legendary": {
+   "Attack": "Makes one weapon attack.",
+   "Bellow": "One creature he can see within 60 feet must succeed on a DC 17 Wisdom save or be frightened of him for 1 minute, or stunned instead if it was already frightened; it repeats the save each turn and gains 24-hour immunity once free.",
+   "Wide Berth": "Moves up to half his speed, able to pass through spaces of creatures smaller than Huge. The first time he enters a creature's space it makes a DC 21 Dexterity save: on a success it is pushed 5 feet away, on a failure it falls prone and he can make a stomp attack against it."
+  },
+  "extra": {
+   "Maul": "DC 21 STR save or prone"
+  }
+ },
+ "Anarch": {
+  "summary": "A Gruul raider who charges straight at enemies and smashes anything built by the other guilds.",
+  "traits": {
+   "Aggressive": "As a bonus action it can move up to its speed toward a hostile creature it can see."
+  }
+ },
+ "Druid of the Old Ways": {
+  "summary": "A Gruul druid who keeps the ancient wild rites, talks with beasts and plants, and calls fire, animals, and walls of thorns against civilization.",
+  "traits": {
+   "Speak with Beasts and Plants": "Can talk with beasts and plants as if they shared a language."
+  }
+ },
+ "Rubblebelt Stalker": {
+  "summary": "A Gruul ambusher who hides in the ruins of the Rubblebelt and strikes before enemies can react.",
+  "traits": {
+   "Ambusher": "Advantage on attack rolls in the first round of combat against creatures that haven't taken a turn yet.",
+   "Nimble Escape": "Can Disengage or Hide as a bonus action on each of its turns.",
+   "Ruin Dweller": "Advantage on Dexterity (Stealth) checks to hide in ruins, and rubble difficult terrain does not slow it."
+  },
+  "actions": {
+   "Multiattack": "Three shortsword attacks.",
+   "Shortsword": "Melee attack, +4 to hit, reach 5 ft. Hit: 1d6+2 piercing damage."
+  }
+ },
+ "Niv-Mizzet": {
+  "summary": "The ancient dragon genius who founded and leads the Izzet League, a master wizard who can hold two spells at once and reshapes his spells' energy at will.",
+  "traits": {
+   "Locus of the Firemind": "Can concentrate on two spells at the same time, with advantage on saves to keep concentration.",
+   "Master Chemister": "When he casts a damaging spell he can switch its damage to cold, fire, force, lightning, or thunder."
+  },
+  "actions": {
+   "Multiattack": "One bite and two claw attacks.",
+   "Fire Breath": "Exhales fire in a 90-foot cone; each creature in it makes a DC 25 Dexterity save, taking 26d6 fire damage, half on a success."
+  },
+  "legendary": {
+   "Cantrip": "Casts one of his cantrips.",
+   "Tail Attack": "Makes one tail attack.",
+   "Wing Attack": "Each creature within 15 feet must succeed on a DC 25 Dexterity save or take 2d4+9 bludgeoning damage and fall prone; then he may fly up to half his flying speed.",
+   "Dracogenius": "Regains one expended spell slot of 3rd level or lower."
+  }
+ },
+ "Scorchbringer Guard": {
+  "summary": "An Izzet guard armed with a flamethrower fed from a volatile tank on its back.",
+  "traits": {
+   "Explosive Tank": "When the guard dies, or rolls a 1 on its Scorchbringer recharge, its tank explodes in a 10-foot radius: each creature there makes a DC 12 Dexterity save, taking 2d6 fire damage, half on a success. The blast ignites unattended flammable objects and destroys the scorchbringer."
+  },
+  "actions": {
+   "Scorchbringer": "Sprays flame in a 30-foot line 5 feet wide; each creature in it makes a DC 12 Dexterity save, taking 2d6 fire damage, half on a success."
+  }
+ },
+ "Blood Witch": {
+  "summary": "A Rakdos warlock-performer who hexes victims and makes them dance to her will between bursts of dark magic and twin blades.",
+  "traits": {
+   "Blood Witch Dance": "As a bonus action it targets a creature it can see within 30 feet that is cursed by its hex; the creature must succeed on a DC 15 Charisma save or use its reaction to move up to 30 feet in a direction the witch chooses.",
+   "Devil's Sight": "Magical darkness doesn't hinder its darkvision."
+  },
+  "actions": {
+   "Multiattack": "One longsword and one shortsword attack."
+  }
+ },
+ "Rakdos Lampooner": {
+  "summary": "A Rakdos satirist and bard who mocks victims with cutting words and enchantments before the crowd joins in."
+ },
+ "Trostani": {
+  "summary": "The dryad triad that leads the Selesnya Conclave: a large fey who heals and binds, steps between trees, constricts foes, and suppresses their magic.",
+  "traits": {
+   "Speak with Beasts and Plants": "Can talk with beasts and plants as if they shared a language.",
+   "Tree Stride": "Once per turn she can spend 10 feet of movement to enter a living tree within reach and emerge within 5 feet of another living tree up to 60 feet away; both trees must be Large or bigger."
+  },
+  "actions": {
+   "Multiattack": "Takes three actions: Constrict, Touch of Order, and casting a spell with a 1-action casting time.",
+   "Constrict": "Melee weapon attack, +11 to hit, reach 5 ft. Hit: 3d6+5 bludgeoning damage, and the creature is grappled (escape DC 19) and restrained while grappled; she can hold up to three creatures.",
+   "Touch of Order": "Melee spell attack, +16 to hit, reach 5 ft. Hit: 3d8+10 radiant damage, and she can suppress one non-artifact magic item she sees on the target until the start of her next turn.",
+   "Wrath of Mat'Selesnya": "Whirling branches fill a 30-foot cube at a point she can see within 60 feet; each creature there makes a DC 24 Dexterity save, taking 6d6 bludgeoning plus 6d6 slashing damage, half on a success."
+  },
+  "legendary": {
+   "Voice of Harmony": "Makes one melee attack with advantage.",
+   "Voice of Life": "Gives 20 temporary hit points to another creature she can see within 120 feet.",
+   "Voice of Order": "Casts dispel magic.",
+   "Chorus of the Conclave": "Casts suggestion, using one of her daily casts of it.",
+   "Awaken Grove Guardians": "One or two trees she can see within 120 feet become awakened trees (Monster Manual) for 1 minute or until she ends it as a bonus action; they understand Druidic, obey her spoken orders, and otherwise follow her and Dodge."
+  },
+  "extra": {
+   "Constrict": "grappled (escape DC 19) and restrained",
+   "Touch of Order": "suppresses one non-artifact magic item of the target until her next turn"
+  }
+ },
+ "Horncaller": {
+  "summary": "A Selesnya beast-caller who summons and directs animals, sending a beast ally to strike alongside its staff.",
+  "traits": {
+   "Speak with Beasts": "Can talk with beasts as if they shared a language."
+  },
+  "actions": {
+   "Multiattack": "Two staff melee attacks, and it uses One with the Worldsoul.",
+   "One with the Worldsoul": "A beast it can see within 30 feet that can hear it uses its reaction to make one melee attack against a target the horncaller can see."
+  }
+ },
+ "Zegana": {
+  "summary": "The merfolk prime speaker of the Simic Combine, a powerful wizard whose trident blasts foes back with thunder and who can call down crushing waves.",
+  "actions": {
+   "Prime Speaker's Trident": "Melee or ranged weapon attack, +10 to hit, reach 5 ft. or range 20/60 ft. Hit: 2d6+5 piercing damage, then each creature in a 15-foot cube from the prongs makes a DC 18 Constitution save: on a failure it takes 2d8 thunder damage (3d8 underwater) and is pushed 10 feet; on a success, half damage and no push.",
+   "Deluge": "A wave crashes on an area within 120 feet, up to 30 feet long, 10 feet wide, and 10 feet tall; each creature in it makes a DC 18 Dexterity save, taking 4d8 bludgeoning damage and falling prone on a failure, or half damage on a success. The water douses unprotected flames, then vanishes."
+  },
+  "legendary": {
+   "Adaptive Skin": "Gains resistance to acid, fire, lightning, or thunder damage (her choice) until the start of her next turn.",
+   "Trident": "Makes one melee attack with the Prime Speaker's Trident.",
+   "Enlarge": "Casts enlarge/reduce on herself to enlarge, without using a spell slot.",
+   "Deluge": "Uses Deluge if it is available."
+  },
+  "extra": {
+   "Prime Speaker's Trident": "15-ft. cube from the prongs: DC 18 CON save or 2d8 thunder (3d8 underwater) and pushed 10 ft.; half on a success"
+  }
+ },
+ "Biomancer": {
+  "summary": "A Simic researcher-wizard who reshapes living bodies with magic and keeps nearby allies knitting back together.",
+  "traits": {
+   "Bolstering Presence": "Each ally that starts its turn within 30 feet of it regains 1d10 hit points."
+  }
+ },
+ "Felidar": {
+  "summary": "A Large celestial wildcat revered in Selesnya, which pounces on foes and can form a lasting telepathic bond with one chosen companion.",
+  "traits": {
+   "Bonding": "After watching a creature it can see from within 30 feet for at least 1 hour, it can bond with it until it bonds with another or the creature dies. Bonded pair: telepathy up to 100 feet; the felidar senses the creature's direction and distance on the same plane; either can use an action to perceive through the other's senses (losing its own) until the start of its next turn.",
+   "Keen Hearing and Sight": "Advantage on Wisdom (Perception) checks that rely on hearing or sight.",
+   "Pounce": "If it moves at least 20 feet straight at a creature and hits it with a claw attack that turn, the target must succeed on a DC 15 Strength save or fall prone; it can then make a bonus-action claw attack against the prone target."
+  },
+  "actions": {
+   "Multiattack": "One bite and one claws attack."
+  }
+ },
+ "Blistercoil Weird": {
+  "summary": "An Izzet steam elemental of fire and water that grows when fed magical fire and finally bursts, setting anything it touches alight.",
+  "traits": {
+   "Feed on Fire": "Magical fire damage makes it grow one size (as far as space allows); while Large or bigger it has advantage on Strength checks and saves. If it starts its turn Gargantuan it explodes: creatures within 30 feet make a DC 12 Dexterity save, taking 8d6 fire damage, half on a success; unattended flammables ignite, and it shrinks back to Medium.",
+   "Form of Fire and Water": "Can pass through a 1-inch gap without squeezing and can enter and stop in a hostile creature's space. The first time each turn it enters a creature's space, that creature takes 1d10 fire damage and catches fire, taking 1d10 fire damage at the start of each of its turns until someone uses an action to douse it.",
+   "Heated Body": "A creature that touches it or hits it in melee from within 5 feet takes 1d10 fire damage.",
+   "Illumination": "Sheds bright light in a 30-foot radius and dim light for 30 feet more."
+  },
+  "actions": {
+   "Slam": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d8+3 bludgeoning plus 2d6 fire damage; while Large or bigger it deals 2d8+3 bludgeoning plus 4d6 fire instead."
+  },
+  "extra": {
+   "Slam": "while Large or bigger: 2d8+3 bludgeoning plus 4d6 fire instead"
+  }
+ },
+ "Kraul Warrior": {
+  "summary": "An insectile Golgari kraul soldier that fights in swarms, climbing walls and ganging up on lone foes.",
+  "traits": {
+   "Hive Mind": "Immune to being charmed or frightened while within 30 feet of another kraul.",
+   "Pack Tactics": "Advantage on an attack roll against a creature that has one of its conscious allies within 5 feet of it.",
+   "Spider Climb": "Climbs difficult surfaces, even upside down on ceilings, without checks."
+  }
+ },
+ "Kraul Death Priest": {
+  "summary": "A kraul necromancer of the Golgari that animates the dead, withers foes, and feeds its swarm on each death nearby.",
+  "traits": {
+   "Feed on Death": "When a creature within 30 feet drops to 0 hit points, the kraul or a creature of its choice within 30 feet gains 1d10 temporary hit points, unless the kraul is incapacitated.",
+   "Hive Mind": "Immune to being charmed or frightened while within 30 feet of another kraul.",
+   "Pack Tactics": "Advantage on an attack roll against a creature that has one of its conscious allies within 5 feet of it.",
+   "Spider Climb": "Climbs difficult surfaces, even upside down on ceilings, without checks."
+  },
+  "actions": {
+   "Multiattack": "One quarterstaff attack and one spell with a 1-action casting time."
+  }
+ },
+ "Hybrid Brute": {
+  "summary": "A Simic hybrid altered for strength and life in water, tearing into enemies with clawed hands.",
+  "actions": {
+   "Multiattack": "Two claw attacks."
+  }
+ },
+ "Hybrid Flier": {
+  "summary": "A winged Simic hybrid that harries foes from the air with javelins and gobs of acid.",
+  "actions": {
+   "Multiattack": "Two javelin attacks; Spit Acid can replace one."
+  }
+ },
+ "Hybrid Poisoner": {
+  "summary": "A Simic hybrid assassin with toxic skin whose touch poisons and keeps eating at the victim.",
+  "traits": {
+   "Assassinate": "On its first turn it has advantage on attacks against creatures that haven't acted yet, and any hit on a surprised creature is a critical hit.",
+   "Poisonous Skin": "A creature that touches it or hits it in melee from within 5 feet takes 1d6 poison damage."
+  },
+  "actions": {
+   "Toxic Touch": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 2d6 bludgeoning damage, and the target must succeed on a DC 12 Constitution save or be poisoned for 1 minute; at the end of each of its turns it repeats the save, ending the effect on a success or taking 1d6 poison damage on a failure."
+  },
+  "extra": {
+   "Toxic Touch": "DC 12 CON save or poisoned; 1d6 poison at the end of each turn until it saves"
+  }
+ },
+ "Hybrid Shocker": {
+  "summary": "A glowing eel-like Simic hybrid that grabs prey with long tentacles and shocks it repeatedly.",
+  "traits": {
+   "Electrified Body": "A creature that touches it or hits it in melee from within 5 feet takes 1d10 lightning damage.",
+   "Illumination": "Sheds bright light in a 10-foot radius and dim light for 10 feet more."
+  },
+  "actions": {
+   "Multiattack": "One shocking touch and one tentacles attack.",
+   "Tentacles": "Melee weapon attack, +4 to hit, reach 15 ft., one creature. Hit: the target is grappled (escape DC 11) and pulled up to 15 feet straight toward the hybrid. While grappled it takes 1d10 lightning damage at the start of each of its turns, and the hybrid can't use its tentacles on anyone else."
+  }
+ },
+ "Hybrid Spy": {
+  "summary": "A Simic hybrid scout with color-shifting skin and clinging limbs, built for infiltration.",
+  "traits": {
+   "Chameleon Skin": "Advantage on Dexterity (Stealth) checks to hide.",
+   "Spider Climb": "Climbs difficult surfaces, even upside down on ceilings, without checks."
+  },
+  "actions": {
+   "Multiattack": "Two shortsword attacks."
+  }
+ },
+ "Skyjek Roc": {
+  "summary": "A Large roc bred as the flying mount of Azorius skyjek patrols, with keen eyes and tearing beak and talons.",
+  "traits": {
+   "Keen Sight": "Advantage on Wisdom (Perception) checks that rely on sight."
+  },
+  "actions": {
+   "Multiattack": "One beak and one talons attack."
+  }
+ },
+ "Nivix Cyclops": {
+  "summary": "An Izzet-modified cyclops that surges into motion whenever magic is cast nearby, charging in to slam the caster's foes.",
+  "actions": {
+   "Multiattack": "Two slam attacks."
+  },
+  "reactions": {
+   "Spell Vitalization": "Right after any creature casts a spell of 1st level or higher within 120 feet, it can move up to twice its speed without provoking opportunity attacks, then make one slam attack."
+  }
+ },
+ "Undercity Medusa": {
+  "summary": "A Golgari medusa lurking in the undercity, ambushing intruders with claws and a petrifying gaze.",
+  "traits": {
+   "Surprise Attack": "In the first round of combat it has advantage on attacks against surprised creatures and deals an extra 3d6 damage each time it hits one."
+  },
+  "actions": {
+   "Multiattack": "Two claw attacks, and it may use Petrifying Gaze before or after them.",
+   "Petrifying Gaze": "One creature it can see within 60 feet that can see its eyes makes a DC 14 Constitution save. Failing by 5 or more petrifies it at once; any other failure restrains it as it starts turning to stone, and it repeats the save at the end of its next turn, becoming petrified on a failure or recovering on a success. Petrification lasts until undone by greater restoration or similar magic."
+  }
+ },
+ "Jarad Vod Savo": {
+  "summary": "The lich guildmaster of the Golgari Swarm, a regenerating undead elf wizard wreathed in spores who poisons with a touch and drains life around him.",
+  "traits": {
+   "Regeneration": "Regains 25 hit points at the start of his turn unless he took fire or radiant damage since his last turn; he only dies if he starts his turn at 0 hit points and doesn't regenerate.",
+   "Spore Infusion": "As a bonus action his spore cloud deals 2d10 poison damage to a creature he can see within 10 feet.",
+   "Turn Resistance": "Advantage on saves against effects that turn undead.",
+   "Undead Fortitude": "When damage drops him to 0 hit points, he makes a Constitution save with DC 5 + the damage taken and drops to 1 hit point instead on a success; radiant damage and critical hits bypass this."
+  },
+  "actions": {
+   "Multiattack": "One Noxious Touch and one Staff of Svogthir attack; a 1-action spell can replace one of them.",
+   "Noxious Touch": "Melee spell attack, +12 to hit, reach 5 ft. Hit: 8d6 poison damage, and the target must succeed on a DC 20 Constitution save or be poisoned for 1 minute, repeating the save at the end of each of its turns.",
+   "Staff of Svogthir": "Melee weapon attack, +12 to hit, reach 5 ft. Hit: 2d6+5 bludgeoning plus 3d8 poison plus 3d8 necrotic damage."
+  },
+  "legendary": {
+   "Cantrip": "Casts one of his cantrips.",
+   "Noxious Touch": "Uses Noxious Touch.",
+   "Disrupt Life": "Each creature within 30 feet makes a DC 20 Constitution save, taking 10d6 necrotic damage, half on a success."
+  },
+  "extra": {
+   "Noxious Touch": "DC 20 CON save or poisoned for 1 minute"
+  }
+ },
+ "Cosmotronic Blastseeker": {
+  "summary": "An Izzet battle mage with a warhammer and gear-powered spells who can reroll weak damage and trust luck once a day.",
+  "traits": {
+   "Empowered Spell": "Three times per day, when rolling spell damage it can reroll up to four of the damage dice and must keep the new results.",
+   "Tides of Chaos": "Once per day it makes one attack roll, ability check, or save with advantage."
+  }
+ },
+ "Counterflux Blastseeker": {
+  "summary": "An Izzet mage whose gear-driven spells can leave a zone that weakens or strengthens everyone's defenses against magic.",
+  "traits": {
+   "Counterflux Overcast": "Recharge 5-6. Right after casting a spell it rolls a d6: on 1-3 it creates an invisible 15-foot-radius sphere centered on itself, lasting until the end of its next turn, in which creatures have disadvantage on saves against spells and magical effects; on 4-6 the sphere gives advantage on those saves instead."
+  }
+ },
+ "Flux Blastseeker": {
+  "summary": "An Izzet mage whose overcharged spells either swap its place with another creature or set off a thunderclap around it.",
+  "traits": {
+   "Fluxbending Overcast": "Recharge 5-6. Right after casting a spell it rolls a d6: on 1-3 it teleports, trading places with a creature it can see within 30 feet; on 4-6 it and every creature within 10 feet must succeed on a DC 16 Constitution save or take 2d10 thunder damage."
+  }
+ },
+ "Galvanic Blastseeker": {
+  "summary": "An Izzet storm mage who channels lightning bolts and thunder, risking backlash for extra power and riding gusts of wind.",
+  "traits": {
+   "Galvanic Overcast": "Recharge 5-6. When it casts lightning bolt or thunderwave it may roll a die: odd, it takes 2d8 force damage; even, every target that fails its save also takes 2d8 lightning damage.",
+   "Heart of the Storm": "When it casts lightning bolt or thunderwave, all other creatures within 10 feet of it take 3 lightning damage.",
+   "Gust-Propelled Leap": "As a bonus action it flies up to 10 feet without provoking opportunity attacks."
+  }
+ },
+ "Obzedat Ghost": {
+  "summary": "One of the five ghost councilors who rule the Orzhov Syndicate from beyond death; each has a personal power, and together they command obedience and summon indentured spirits.",
+  "traits": {
+   "Council of Five": "Each ghost has one extra trait by identity. Enezesku: can cast ray of enfeeblement at will. Fautomni: Undead Fortitude (Constitution save, DC 5 + damage taken, to drop to 1 hit point instead of 0; not against radiant damage or critical hits). Karlov: after regaining hit points, has advantage on attacks on his next turn. Vuliev: can cast misty step at will. Xil Xaxosz: on dropping to 0 hit points explodes, and creatures within 5 feet make a DC 16 Constitution save, taking 4d6 necrotic damage, half on a success.",
+   "Ethereal Sight": "Sees 60 feet into the Ethereal Plane from the Material Plane, and the reverse.",
+   "Incorporeal Movement": "Moves through creatures and objects as difficult terrain, taking 1d10 force damage if it ends its turn inside an object."
+  },
+  "actions": {
+   "Life Drain": "Melee weapon attack, +8 to hit, reach 5 ft., one creature. Hit: 4d8 necrotic damage and the ghost heals half the damage dealt; the target must succeed on a DC 13 Constitution save or lose that much hit point maximum until a long rest, dying if it reaches 0.",
+   "Convene the Ghost Council": "Summons the other four Obzedat members, who appear at the start of its next turn within 30 feet and roll initiative."
+  },
+  "legendary": {
+   "Forced Obedience": "A target that all the Obzedat ghosts can see must succeed on a DC 16 Wisdom save or bow until the end of its next turn, taking no actions or reactions and having speed 0.",
+   "Indentured Spirits": "The ghosts conjure 1d6 indentured spirits within 60 feet of one of them."
+  },
+  "extra": {
+   "Life Drain": "ghost heals half the damage; DC 13 CON save or hit point maximum reduced by the damage"
+  },
+  "legendaryIntro": "The council acts only when all five ghosts are within 30 feet of one another, sharing 3 actions per round, one option at a time, at the end of another creature's turn; the pool refreshes on the turn of the ghost with the highest initiative."
+ },
+ "Rakdos": {
+  "summary": "The demon lord who founded and leads the Cult of Rakdos, a huge flaming fiend whose presence enthralls crowds and whose scythe and claws feed on slaughter.",
+  "traits": {
+   "Captivating Presence": "A creature that starts its turn within 30 feet must make a DC 25 Wisdom save or be charmed by him for 1 minute or until it is more than 30 feet away; a success grants 24-hour immunity.",
+   "Cruel Entertainment": "When a creature he can see within 60 feet drops to 0 hit points, he gains 25 temporary hit points."
+  },
+  "actions": {
+   "Multiattack": "Two attacks with Curtain-Call Scythe or claws."
+  },
+  "legendary": {
+   "Sadistic Revelry": "Every ally of his and every creature he has charmed within 60 feet must use its reaction to move up to half its speed toward the nearest creature it can see (unless already within 5 feet of it) and then make one melee attack against it if able.",
+   "Scythe": "Uses Curtain-Call Scythe.",
+   "Touch of Pain": "Makes a claw attack against a creature within 10 feet; the target must succeed on a DC 25 Constitution save or be poisoned for 1 minute, unable to maintain concentration while poisoned, repeating the save at the end of each of its turns."
+  }
+ },
+ "Rakdos Performer": {
+  "summary": "A Rakdos circus performer, either a blade juggler, a fire eater, or a high-wire acrobat, whose act turns deadly; each type has its own actions.",
+  "traits": {
+   "Nimble": "Can Disengage as a bonus action on each of its turns.",
+   "Performer Type": "Each performer is a blade juggler, a fire eater, or a high-wire acrobat, and uses only that type's actions."
+  },
+  "actions": {
+   "Multiattack (Blade Juggler)": "Blade juggler: three dagger attacks.",
+   "Multiattack (Fire Eater)": "Fire eater: two bladed chain attacks.",
+   "Spew Flame (Fire Eater)": "Fire eater: breathes flame in a 15-foot cone; each creature in it makes a DC 13 Dexterity save, taking 2d8 fire damage, half on a success.",
+   "Multiattack (High-Wire Acrobat)": "High-wire acrobat: two barbed pole attacks.",
+   "Barbed Pole (High-Wire Acrobat)": "High-wire acrobat: melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d8+3 piercing damage, and it can then jump up to 20 feet without provoking opportunity attacks."
+  },
+  "extra": {
+   "Barbed Pole (High-Wire Acrobat)": "can then jump up to 20 ft. without provoking opportunity attacks"
+  }
+ }
+}

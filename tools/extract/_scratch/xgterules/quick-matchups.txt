@@ -1,0 +1,186 @@
+# Quick Matchups (xanathar-s-guide-to-everything pp92-92) tables=[]
+[p92 s23.2] ---
+[p92 s8.9] MONSTER P ERSONALITY
+[p92 s8.9] To address the question of a monster's personality, you
+[p92 s8.9] can use the tables in chapter 4 of the Dungeon Master's
+[p92 s8.9] Guide, use the Monster Personality table below, or sim-
+[p92 s8.9] ply jot down a few notes based on a creature's Monster
+[p92 s8.9] Manual description. During the battle, you can use these
+[p92 s8.9] ideas to inform how you portray the monsters and their
+[p92 s8.9] actions. To keep things s imple, you can assign the same
+[p92 s8.9] personality traits to an entire group of monsters. For ex-
+[p92 s8.9] ample, one bandit gang might be an unruly mob of brag-
+[p92 s8.9] garts, while the members of another gang are always on
+[p92 s8.9] edge and ready to flee at the first sign of danger.
+[p92 s8.4] MONSTER PERSONALITY
+[p92 s8.6] d8
+[p92 s8.6] Personality
+[p92 s8.2] 1
+[p92 s8.2] Cowardly; looking to surrender
+[p92 s8.2] 2
+[p92 s8.2] Greedy; wants treasure
+[p92 s8.2] 3
+[p92 s8.2] Braggart; makes a show of bravery but runs from
+[p92 s8.2] danger
+[p92 s8.0] 4
+[p92 s8.2] 5
+[p92 s8.2] Fanat ic; ready to die fighting
+[p92 s8.2] Rabble; poorly trained and easily rattled
+[p92 s8.2] 6
+[p92 s8.2] Brave; stands its grou nd
+[p92 s8.2] 7
+[p92 s8.2] joker; taunts its enemies
+[p92 s8.2] 8
+[p92 s8.2] Bully; refuses to believe it can lose
+[p92 s8.8] MONSTER RELATIONSHIPS
+[p92 s8.8] Do rivalries, hatreds, or attachments exist among the
+[p92 s8.8] monsters in an encounter? I.f so, you can use s uch re-
+[p92 s8.8] lationships to inform the monsters' behavior during
+[p92 s8.8] combat. The death of a much-revered leader might
+[p92 s8.8] throw its followers into a frenzy. On the other hand, a
+[p92 s8.8] monster might decide to flee if its spouse is killed, or a
+[p92 s8.8] mistreated toady might be eager to surrender and betray
+[p92 s8.8] its master in return for its life.
+[p92 s8.3] MONSTER RELATIONSHIPS
+[p92 s8.6] d6
+[p92 s8.6] Relationship
+[p92 s8.1] 1
+[p92 s8.4] 2
+[p92 s8.0] 3
+[p92 s7.8] 4
+[p92 s8.2] 5
+[p92 s8.0] 6
+[p92 s8.3] Has a rival; wants one random ally to suffer
+[p92 s8.2] Is abused by others; hangs back, betrays at first
+[p92 s8.2] opportunity
+[p92 s8.1] Is worshiped; allies will die for it
+[p92 s8.2] Is outcast by group; its allies ignore it
+[p92 s8.2] Is outcast by choice; cares only for itself
+[p92 s8.2] Is seen as a bully; its allies want to see it defeated
+[p92 s9.0] TERRAIN AND TRAPS
+[p92 s9.0] A few elements that make a battlefield something other
+[p92 s9.7] than a large area of flat ground can go a long way to-
+[p92 s9.7] ward spicing up an encounter. Consider setting your en-
+[p92 s9.7] counter in an area that would provide challenges even if
+[p92 s9.7] a fight were not taking place there. What potential perils
+[p92 s9.7] or other features might draw the characters' attention,
+[p92 s9.7] either before or during the fight? Why are monsters lurk-
+[p92 s9.7] ing in this a rea to begin with-does it offer good hiding
+[p92 s9.7] places, for instance?
+[p92 s9.4] To add deta ils to an encounter area at random, look to
+[p92 s9.4] the tables in appendix A of the Dungeon Master's Guide
+[p92 s9.4] to determine room and area features, potential hazards,
+[p92 s9.4] obstacles, traps, and more.
+[p92 s8.9] RANDOM EVENTS
+[p92 s8.9] Consider what might happen in an encounter area if the
+[p92 s8.9] characters were to never enter it. Do the guards serve in
+[p92 s8.9] shifts? What other characters or monsters might visit?
+[p92 s8.9] Do creatures gather there to eat or gossip? Are there
+[p92 s8.9] any natural phenomena-such as strong winds, earth
+[p92 s8.9] tremors, or rain squalls-that sometimes take place
+[p92 s8.9] in the area? Random events can add a fun element of
+[p92 s8.9] the unexpected to an encounter.Just when you think
+[p92 s8.9] a fight's outcome is evident, an unforeseen event can
+[p92 s8.9] make things more compelling.
+[p92 s9.4] A number of the tables in the Dungeon Master's Guide
+[p92 s9.4] can suggest random events. The tables used for encoun-
+[p92 s9.4] ter location, weird locales, and wilderness weather in
+[p92 s9.4] chapter 5 of that book are a good starting point for out-
+[p92 s9.4] door encounters. The tables in appendix A can be useful
+[p92 s9.4] for indoor and outdoor encounters-especially the tables
+[p92 s9.4] for obstacles, traps, and tricks. Finally, consult the ran-
+[p92 s9.4] dom encounter tables in the next section of this book for
+[p92 s9.4] inspiration.
+[p92 s11.7] QUICK MATCHUPS
+[p92 s9.8] The guidelines above assume that you are concerned
+[p92 s9.8] about balance in your combat encounters and have
+[p92 s9.8] enough time to prepare them. If you don't have much
+[p92 s9.8] time, or if you want s impler but less precise guidelines,
+[p92 s9.8] the Quick Matchups table below offers an alternative.
+[p92 s9.8] This table gives you a way to match a character of
+[p92 s9.8] a certain level with a number of monsters. The table
+[p92 s9.8] lists the challenge ratings to use for including one, two,
+[p92 s9.8] and four monsters per character for each level. For in-
+[p92 s9.8] s tance, looking at the 3rd-level entry on the table, you
+[p92 s9.8] can see that a CR 1/2 monster is equivalent to one 3rd-
+[p92 s9.8] level character, as are two CR 1/4 monsters and four
+[p92 s9.8] CR 1/8 ones.
+[p92 s8.5] QUICK MATCHUPS
+[p92 s8.4] Character
+[p92 s8.2] Level
+[p92 s8.6] 1st
+[p92 s8.4] 2nd
+[p92 s8.2] 3rd
+[p92 s8.2] 4th
+[p92 s8.4] 5th
+[p92 s8.4] 6th
+[p92 s8.2] 7th
+[p92 s8.4] 8th
+[p92 s8.5] 9th
+[p92 s8.4] 10th
+[p92 s8.2] 11th
+[p92 s8.2] 12th
+[p92 s8.2] 13th
+[p92 s8.2] 14th
+[p92 s8.2] 15th
+[p92 s8.2] 16th
+[p92 s8.2] 17th
+[p92 s8.3] 18th
+[p92 s8.4] 19th
+[p92 s8.3] 20th
+[p92 s8.1] 1 Monster
+[p92 s8.2] 1/ 4
+[p92 s8.2] 1/2
+[p92 s8.4] 1/2
+[p92 s8.2] 2
+[p92 s8.2] 2
+[p92 s8.2] 3
+[p92 s8.2] 3
+[p92 s8.2] 4
+[p92 s8.2] 4
+[p92 s8.2] 4
+[p92 s8.2] 5
+[p92 s8.2] 6
+[p92 s8.2] 6
+[p92 s8.2] 7
+[p92 s8.2] 7
+[p92 s8.6] 8
+[p92 s8.6] 8
+[p92 s8.2] 9
+[p92 s8.2] 10
+[p92 s8.3] 2 Monsters
+[p92 s8.2] 1/8
+[p92 s8.2] 1/ 4
+[p92 s8.2] 1/4
+[p92 s8.2] 1/2
+[p92 s8.5] 2
+[p92 s8.5] 2
+[p92 s8.0] 2
+[p92 s8.5] 3
+[p92 s8.0] 3
+[p92 s8.5] 4
+[p92 s8.5] 4
+[p92 s7.7] 4
+[p92 s8.0] 4
+[p92 s8.0] 5
+[p92 s8.5] 5
+[p92 s8.2] 6
+[p92 s8.2] 6
+[p92 s8.6] 4 Monsters
+[p92 s8.4] 1/8
+[p92 s8.2] 1/4
+[p92 s8.2] 1/2
+[p92 s8.2] 1/2
+[p92 s8.4] 1/2
+[p92 s7.8] 1
+[p92 s8.2] 2
+[p92 s8.2] 2
+[p92 s8.2] 2
+[p92 s8.2] 2
+[p92 s8.0] 3
+[p92 s8.0] 3
+[p92 s8.0] 3
+[p92 s8.2] 3
+[p92 s7.8] 4
+[p92 s8.0] 4
+[p92 s7.0] CHAPTER 2 I DUNGEON MASTER'S TOOLS

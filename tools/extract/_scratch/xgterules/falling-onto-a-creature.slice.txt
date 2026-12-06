@@ -1,0 +1,10 @@
+# Falling onto a Creature slice lines 13-22
+[p171 s11.2] FALLING ONTO A CREATURE
+[p171 s11.2] If a creature falls into the space of a second creature
+[p171 s11.2] and neither of them is Tiny, the second creature
+[p171 s11.2] must succeed on a DC 15 Dexterity saving throw or
+[p171 s11.2] be impacted by the falling creature, and any damage
+[p171 s11.2] resulting from the fall is divided evenly between
+[p171 s11.2] them. The impacted creature is also knocked prone,
+[p171 s11.2] unless it is two or more sizes larger than the fall
+[p171 s11.2] ing creature.

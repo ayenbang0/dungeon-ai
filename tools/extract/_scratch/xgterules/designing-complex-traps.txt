@@ -1,0 +1,331 @@
+# Designing Complex Traps tables=[]
+[p122 s9.7] Disable the Statues. A statue can be disabled by
+[p122 s9.4] blocking the flow of gas from its mouth. Heavily
+[p122 s9.4] damaging a statue is a bad idea, for doing so leaves
+[p122 s9.4] the gas vents open. Reducing a statue to 0 hit points
+[p122 s9.4] (AC 17; 20 hp; resistance to fire, piercing, and
+[p122 s9.4] s lashing damage; immune to poison and psychic
+[p122 s9.4] damage) or making a successful DC 20 Strength
+[p122 s9.4] check to break it cracks the statue and increases the
+[p122 s9.4] Poison Gas damage by 5 (ldlO). A successful DC 20
+[p122 s9.4] Dexterity check using thieves' tools, or a successful
+[p122 s9.4] DC 15 Strength check made to block up the statue
+[p122 s9.4] with a cloak or similar object, decreases the poison
+[p122 s9.4] damage by 5 (ldlO). Once a character succeeds on
+[p122 s9.4] the check, someone must remain next to the statue
+[p122 s9.4] to keep it blocked up. When all four statues are
+[p122 s9.4] blocked in this manner, the trap deactivates.
+[p122 s11.3] DESIGNING COMPLEX TRAPS
+[p122 s9.6] Creating a complex trap takes more work than building
+[p122 s9.6] a simple one, but with some practice, you can learn the
+[p122 s9.6] process and make it move quickly.
+[p122 s9.6] Familiarize yourself with the advice on designing a
+[p122 s9.6] simple trap before proceeding with the guidelines on
+[p122 s9.6] complex traps.
+[p122 s8.9] PURPOSE
+[p122 s8.9] Complex traps are typically designed to protect an area
+[p122 s8.9] by killing or disabling intruders. It is worth your time to
+[p122 s8.9] consider who made the trap, the trap's purpose, and its
+[p122 s8.9] desired result. Does the trap protect a treasure? Does it
+[p122 s8.9] target only certain kinds of intruders?
+[p122 s8.9] LEVEL AND LETHALITY
+[p122 s8.9] Complex traps use the same level designations and
+[p122 s8.9] lethality descriptors that simple traps do. Refer to that
+[p122 s8.9] section for a discussion of how level and lethality help
+[p122 s8.9] determine saving throw a nd check DCs, attack bonuses,
+[p122 s8.9] and other numerical elements of a complex trap.
+[p122 s9.1] MAP
+[p122 s9.1] A complex trap has multiple parts, typically relies on
+[p122 s9.1] the characters' positions to resolve some of its effects,
+[p122 s9.1] and can bring several effects to bear in each round.
+[p122 s9.1] The traps are called complex for a reason! To begin the
+[p122 s9.5] design process, consider drawing a map of the area to
+[p122 s9.5] be affected by the trap on graph paper, using a scale of 5
+[p122 s9.5] feet per square. This level of detail allows you to develop
+[p122 s9.5] a clear idea of what the trap can do and how each of its
+[p122 s9.5] parts interact. Your map is the starting point and context
+[p122 s9.5] for the rest of the design process.
+[p122 s9.6] Don't limit yourself to one room. Look at the passages
+[p122 s9.6] and rooms around the area of the trap and think about
+[p122 s9.6] the role they can play. The trap might cause doors to
+[p122 s9.6] lock and barriers to fall into place to prevent escape.
+[p122 s9.6] It could cause darts to fire from the walls in one area,
+[p122 s9.4] forcing characters to enter rooms where other devices
+[p122 s9.4] trigger and threaten them.
+[p122 s9.6] Consider how terrain and furniture can add to the
+[p122 s9.6] trap's danger. A chasm or a pit might create a buffer that
+[p122 s9.6] allows a trap to send bolts of magic at the characters,
+[p122 s9.6] while making it difficult or even impossible for them to
+[p122 s9.6] reach the runes they must deface to foil that attack.
+[p122 s9.7] Think of your map like a script. Where do the charac-
+[p122 s9.7] ters want to go? What does the trap protect? How can
+[p122 s9.7] the characters get there? What are their likely escape
+[p122 s9.7] routes? Answering these questions tells you where the
+[p122 s9.7] trap's various elements should be placed.
+[p122 s9.0] ACTIVE ELEMENTS
+[p122 s9.0] A complex trap's active elements work the same way as
+[p122 s9.0] a simple trap's effects, except that a complex trap acti-
+[p122 s9.0] vates in every round. Otherwise, the guidelines for pick-
+[p122 s9.0] ing saving throw DCs, attack bonuses, and damage are
+[p122 s9.0] the same. To make your trap logically consistent, make
+[p122 s9.0] sure the elements you design can activate each round.
+[p122 s9.0] For instance, ordinary crossbows rigged to fire at the
+[p122 s9.0] characters would need a mechanfam for reloading them
+[p122 s9.0] between attacks.
+[p122 s9.5] In terms of lethality, it's better to have multiple dan-
+[p122 s9.5] gerous effects in a trap than a single deadly one. For
+[p122 s9.5] example, the Path of Blades trap uses two dangerous
+[p122 s9.5] elements and one moderate element.
+[p122 s9.4] It's useful to create multiple active elements, with each
+[p122 s9.4] affecting a different area. It's also a good idea to use
+[p122 s9.4] a variety of effects. Some parts of the trap might deal
+[p122 s9.4] damage, and others might immobilize characters or
+[p122 s9.4] isolate them from the rest of the party. A bashing lever
+[p122 s9.4] might knock characters into an area engulfed by jets of
+[p122 s9.4] flame. Think about how the elements can work together.
+[p122 s8.9] CONSTANT ELEMENTS
+[p122 s8.9] In addition to the active steps a complex trap takes, it
+[p122 s8.9] s hould also present a continual hazard. Often, the active
+[p122 s8.9] and constant effects are the same thing. Imagine a hall-
+[p122 s8.9] way filled with whirling saw blades. On the trap's turn,
+[p122 s8.9] the blades attack anyone in the hall. In addition, anyone
+[p122 s8.9] who lingers in the hallway takes damage at the end of
+[p122 s8.9] each of their turns, accounting for the constant threat
+[p122 s8.9] that the blades pose.
+[p122 s9.4] A constant element should apply its effect to any
+[p122 s9.4] creature that ends its turn in that element's area. If an
+[p122 s9.4] active element presents a threat when it isn't the trap's
+[p122 s9.4] turn, define the threat it poses as a constant element.
+[p122 s9.4] As a rule of thumb, keep the saving throw DC or attack
+[p122 s9.4] bonus the same as for the active element but reduce the
+[p122 s9.4] damage by half.
+[p122 s9.4] Avoid filling the entire encounter area with constant
+[p122 s9.4] elements. Part of the challenge of a complex trap lies in
+[p122 s9.4] figuring out which areas are safe. A moment's respite
+[p122 s9.4] can help add an element of pacing to an encounter with
+[p122 s9.4] a complex trap and give the characters the feeling that
+[p122 s9.4] they aren't in constant peril. For example, walls that
+[p122 s9.4] s lam together might need to reset between slams, mak-
+[p122 s9.4] ing them harmless when it isn't their turn to act.
+[p122 s8.9] DYNAMIC ELEMENTS
+[p122 s8.9] Just as a battle is more interesting if the monsters
+[p122 s9.6] change their tactics or unveil new abilities in later
+[p122 s9.6] rounds, so too are complex traps more fun if their na-
+[p122 s9.6] ture changes in some way. The whirling blades that
+[p122 s9.6] protect a treasure chest do more damage each round as
+[p122 s9.6] they speed up. The poison gas in a room grows thicker
+[p122 s9.6] as more of it floods the chamber, dealing greater dam-
+[p122 s9.6] age and affecting line of sight. The necrotic aura around
+[p122 s9.6] an idol of Demogorgon produces random effects each
+[p122 s7.0] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p123 s9.7] time its active element is triggered. As water floods a
+[p123 s9.7] chamber, the characters must swim across areas they
+[p123 s9.7] could walk through just a round or two earlier.
+[p123 s10.0] Since a complex trap remains active over the course
+[p123 s10.0] of several rounds, it might be possible to predict its
+[p123 s10.0] future behavior by examining how it functions. This
+[p123 s10.0] information can give its targets a much better chance of
+[p123 s10.0] thwarting it. To minimize this possibility, design your
+[p123 s10.0] trap so that it presents multiple threats that can change
+[p123 s10.0] each round. The changes can include how a trap targets
+[p123 s10.0] creatures (different attacks or saving throws), the dam-
+[p123 s10.0] age or effects it produces, the areas it covers, and so
+[p123 s10.0] on. Some traps might have a random effect each round,
+[p123 s10.0] while others follow a carefully programmed sequence
+[p123 s10.0] of attacks.
+[p123 s9.8] Dynamic elements usually occur according to a sched-
+[p123 s9.8] ule. For a room that floods, you can plan out how the
+[p123 s9.8] rising water level affects the area each round. The water
+[p123 s9.8] might be ankle deep at the end of the first round, knee
+[p123 s9.8] deep the next, and so on. Not only does the water bring a
+[p123 s9.8] risk of drowning, it also makes it harder to move across
+[p123 s9.8] the area. On the other hand, the rising water level might
+[p123 s9.8] allow characters to swim to the upper reaches of the
+[p123 s9.8] chamber that they couldn't get to from the floor.
+[p123 s9.8] Dynamic elements can a lso come into play in reaction
+[p123 s9.8] to the characters' actions. Disarming one element of the
+[p123 s9.8] trap might make the others deadlier. Disabling a rune
+[p123 s9.8] that triggers a fire-breathing statue might cause the
+[p123 s9.8] statue to explode.
+[p123 s7.5] CHAPTER 2 ( DUNGEON MASTER'S TOOLS
+[p123 s9.1] TRIGGERS
+[p123 s9.1] The advice on triggers given for simple traps also ap-
+[p123 s9.7] plies to complex traps, with one exception. Complex
+[p123 s9.7] traps have multiple triggers, or are designed such that
+[p123 s9.7] avoiding a trigger prevents intruders from reaching the
+[p123 s9.7] area the trap guards. Other complex traps use magical
+[p123 s9.7] triggers that activate on specific cues, such as when a
+[p123 s9.7] door opens or someone enters an area without wearing
+[p123 s9.7] the correct badge, amulet, or robe.
+[p123 s9.8] Look at your map and consider when you want the
+[p123 s9.8] trap to spring into action. It's best to have a complex trap
+[p123 s9.8] trigger after the characters have committed to exploring
+[p123 s9.8] a n area. A simple trap might activate when the charac-
+[p123 s9.8] ters open a door. A complex trap that triggers so early
+[p123 s9.8] leaves the characters still outside the trapped room, in
+[p123 s9.8] a place where they could decide to close the door and
+[p123 s9.8] move on. A simple trap aims to keep intruders out. A
+[p123 s9.8] complex trap wants to lure them in, so that when it acti-
+[p123 s9.8] vates, the intruders must deal with the trap before they
+[p123 s9.8] can escape.
+[p123 s10.1] The trigger for a complex trap should be as foolproof
+[p123 s10.1] as you can make it. A complex trap represents a serious
+[p123 s10.1] expenditure of effort and magical power. No one builds
+[p123 s10.1] such a trap and makes it easy to avoid. Wisdom (Per-
+[p123 s10.1] ception) and Intelligence (Investigation) checks might
+[p123 s10.1] be unable to spot a trigger, especially a magical one, but
+[p123 s10.1] they can still give hints about the trap before it triggers.
+[p123 s10.1] Bloodstains, ashes, gouges in the floor, and other clues
+[p123 s10.1] of that sort can serve as evidence of the trap's presence.
+[p123 s9.2] INITIATIVE
+[p123 s9.2] A complex trap acts repeatedly, but unlike characters
+[p123 s9.2] and monsters, traps don't roll for initiative. As mechan-
+[p123 s9.2] ical or magical devices, their active elements operate in
+[p123 s9.2] a periodic manner. When designing a complex trap, you
+[p123 s9.2] need to decide when and how often its active elements
+[p123 s9.2] produce their effects.
+[p123 s9.8] In a trap with multiple active elements that work in
+[p123 s9.8] concert, those different elements would act on different
+[p123 s9.8] initiative counts. For instance, on initiative count 20,
+[p123 s9.8] blades sweep across a treasure vault, driving the charac-
+[p123 s9.8] ters back into the hallway. On initiative count 10, magic
+[p123 s9.8] darts fire from statues in the hallway while a portcullis
+[p123 s9.8] falls to confine the characters.
+[p123 s10.0] Initiative 10. If a trap's active element takes time to
+[p123 s10.0] build up its effects, then it acts on initiative count 10.
+[p123 s10.0] This option is good for a trap that functions alongside
+[p123 s10.0] allied monsters or other guardians; the delay before it
+[p123 s10.0] acts can give guards the chance to move out of its area
+[p123 s10.0] or force characters into the area before the trap triggers.
+[p123 s10.0] Initiative 20. If an element is designed to surprise
+[p123 s10.0] intruders and hit them before they can react, then it acts
+[p123 s10.0] on initiative count 20. This option is generally best for a
+[p123 s10.0] complex trap. Think of it as the default. Such a trap acts
+[p123 s10.0] quickly enough to take advantage of most characters,
+[p123 s10.0] with nimble characters like rogues, rangers, and monks
+[p123 s10.0] having the best chance to move out of the area before
+[p123 s10.0] the element activates.
+[p123 s9.9] Initiative 20 and 10. Some active elements are in-
+[p123 s9.9] credibly fast acting, laying waste to intruders in a few
+[p123 s9.9] moments unless countered. They act on initiative count
+[p123 s9.9] 20 and 10.
+[p124 s9.1] DEFEATING COMPLEX TRAPS
+[p124 s9.1] A complex trap is never defeated with a single check. In-
+[p124 s9.1] stead, each successful check foils some part of it or de-
+[p124 s9.1] grades its performance. Each element of the trap must
+[p124 s9.1] be overcome individually to defeat the trap as a whole.
+[p124 s9.7] As part of determining how your trap can be over-
+[p124 s9.7] come, look at your map and consider where the cha rac-
+[p124 s9.7] ters must be located to attempt an action that can foil
+[p124 s9.7] part of the trap. As a rule, the characters should need to
+[p124 s9.7] be near or adjacent to an element to have a chance of af-
+[p124 s9.7] fecting it. An element can be designed so that it protects
+[p124 s9.7] itself. A fighter might be able to break a whirling blade,
+[p124 s9.7] but moving close enough to attack it requires giving the
+[p124 s9.7] blade a chance to strike.
+[p124 s9.7] What methods are effective against your trap? Obvi-
+[p124 s9.7] ous candidates a re activities covered by the same sorts
+[p124 s9.7] of checks used to defeat s imple traps, but use your
+[p124 s9.7] knowledge of the trap's design to identify other options.
+[p124 s9.7] A valve that leaks poison gas into a room can be stopped
+[p124 s9.7] up. A statue that emits a deadly aura can be pushed over
+[p124 s9.7] and smashed. Attacks, spells, and special abilities can
+[p124 s9.7] all play a role in undermining a trap.
+[p124 s9.6] Leave room for improvisation by the characters. Don't
+[p124 s9.6] create a few predetermined solutions and wait for the
+[p124 s9.6] players to figure out the right approach. If you under-
+[p124 s9.6] stand the mechanism behind how a trap works, that
+[p124 s9.7] makes it much easier for you to respond to the players'
+[p124 s9.7] ideas. If a character wants to try something you haven't
+[p124 s9.7] allowed for, pick an ability, assess the chance of suc-
+[p124 s9.7] cess, and ask for a roll.
+[p124 s10.1] Shutting down one part of a complex trap usually
+[p124 s10.1] requires multiple successes. As a default, it takes three
+[p124 s10.1] successful checks or actions to disable an element. The
+[p124 s10.1] first successful check might reduce the element's saving
+[p124 s10.1] throw DC or attack bonus. The second successful check
+[p124 s10.1] might halve the element's damage, and the final suc-
+[p124 s10.1] cessful check shuts it down.
+[p124 s9.7] For elements that don't attack, allow each successful
+[p124 s9.7] check to reduce that element's effectiveness by one-
+[p124 s9.7] third. A lock's DC is decreased, or a gate opens wide
+[p124 s9.7] enough to allow a Small character to squeeze through
+[p124 s9.7] it. A mechanism pumping poison gas into the room be-
+[p124 s9.7] comes defective, causing the gas's damage to increase
+[p124 s9.7] more s lowly or not at all.
+[p124 s9.4] It takes time to disable a complex trap. Three charac-
+[p124 s9.4] ters can't make checks in rapid s uccession to disarm a
+[p124 s9.4] complex trap in a matter of seconds. Each would get in
+[p124 s6.9] C OMP LEX TRAPS AND L EGEN D ARY M O NST ERS
+[p124 s6.9] A complex trap is like a legendary monster in some ways.
+[p124 s8.5] It has several tricks it can use on its turn, and it remains
+[p124 s8.5] a threat throughout the round, not just on its turn. The
+[p124 s8.5] trap's active elements are like a legendary creature's nor-
+[p124 s8.5] mal actions, and its constant elements are equivalent to
+[p124 s8.5] legendary actions-except they are tied to specific areas in
+[p124 s8.5] the trapped room.
+[p124 s8.6] Although a legendary creature can move, improvise
+[p124 s8.6] actions, and so forth, a trap is set to a specific script-an
+[p124 s8.6] aspect that has the potential to make a complex trap stale
+[p124 s8.6] and predictable. That's where dynamic elements come in.
+[p124 s8.6] They keep the players on their toes and make dealing with
+[p124 s8.6] a complex trap feel like a challenging, evolving situation.
+[p124 s9.4] another character's way and disrupt the effort. Once a
+[p124 s9.4] character succeeds on a check, another character can't
+[p124 s9.4] attempt the same check against the same trap element
+[p124 s9.4] until the end of the successful character's next turn.
+[p124 s9.5] Not all of the characters' options need to be focused
+[p124 s9.5] on stopping a trap from operating. Think of what charac-
+[p124 s9.5] ters can do to mitigate or avoid a trap's effects. Making
+[p124 s9.5] the trap vulnerable to this sort of effort is a way to en-
+[p124 s9.5] gage characters who might be ill-suited to confront the
+[p124 s9.5] trap directly. A successful Intelligence (Religion) check
+[p124 s9.5] might provide insight into the imagery displayed by a
+[p124 s9.5] trap in a temple or sh rine, giving other characters a clue
+[p124 s9.5] about how and where to direct their effor ts. A character
+[p124 s9.5] could stand in front of a dart trap while holding a s hield
+[p124 s9.5] that the darts can target harmlessly, while other charac-
+[p124 s9.5] ters trigger that element as they work to disable it.
+[p124 s14.3] DOWNTIME REVISITED
+[p124 s14.3] It's possible for the cha racters to start a campaign at 1st
+[p124 s14.3] level, dive into an epic story, a nd reach 10th level and
+[p124 s14.3] beyond in a short amount of game time. Although that
+[p124 s14.3] pace works fine for many campaigns, some DMs prefer
+[p124 s14.3] a campa ign story with pauses built into it-times when
+[p124 s14.3] adventurers are not going on adventures. T he downtime
+[p124 s14.3] rules given in this section can be used as alternatives to
+[p124 s14.3] the approach in the Player's Handbook and the Dungeon
+[p124 s14.3] Master's Guide, or you can use the material here to in-
+[p124 s14.3] spire the creation of your own options.
+[p124 s9.4] By engaging the characters in downtime activities that
+[p124 s9.4] take weeks or even months to complete, you can give
+[p124 s9.4] your campaign a longer time line-one in which events
+[p124 s9.4] in the world play out over years. Wars begin and end, ty-
+[p124 s9.4] rants come and go, and royal lines rise and fall over the
+[p124 s9.4] course of the story that you and the characters tell.
+[p124 s9.6] Downtime rules also provide ways for characters to
+[p124 s9.6] spend-or be relieved of-the monetary treasure they
+[p124 s9.6] amass on their adventures.
+[p124 s9.9] The system presented here consists of two elements.
+[p124 s9.9] First, it introduces the concept of rivals. Second, it de-
+[p124 s9.9] tails a number of downtime activities that characters
+[p124 s9.9] can undertake.
+[p124 s11.0] RIVALS
+[p124 s9.4] Rivals are NPCs who oppose the characters and make
+[p124 s9.4] their presence felt whenever the characters are engag-
+[p124 s9.4] ing in downtime. A rival might be a villain you have
+[p124 s9.4] featured in past adventures or plan to use in the future.
+[p124 s9.4] Rivals can also include good or neutral folk who are at
+[p124 s9.4] odds with' the characters, whether because they have
+[p124 s9.4] opposing goals or they simply dislike one another. The
+[p124 s9.4] cultist of Orcus whose plans the characters have foiled,
+[p124 s9.4] the ambitious merchant prince who wants to rule the
+[p124 s9.4] city with an iron fist, and the nosy high priest of Helm
+[p124 s9.4] who is convinced the cha racters are up to no good are
+[p124 s9.4] all examples of rivals.
+[p124 s9.4] A rival's agenda changes over time. Though the char-
+[p124 s9.4] acters engage in downtime only between adventures,
+[p124 s9.4] their rivals rarely rest, continuing to spin plots and work
+[p124 s9.4] against the characters even when the characters are off
+[p124 s9.4] doing something else.
+[p124 s7.0] CHAPTER 2 I DUNGEON .MAST.ER'S TOOLS

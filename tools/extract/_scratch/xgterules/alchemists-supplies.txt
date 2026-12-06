@@ -1,0 +1,98 @@
+# Alchemist's Supplies (xanathar-s-guide-to-everything pp80-80) tables=[{'kind': 'dc', 'name': "Alchemist's Supplies"}]
+[p80 s10.4] Sample DCs. A table at the end of each section lists
+[p80 s10.4] activities that a tool can be used to perform, and s ug-
+[p80 s10.4] gested DCs for the necessary ability checks.
+[p80 s9.3] ALCHEMIST'S SUPPLIES
+[p80 s9.3] Alchemist's supplies enable a character to produce use-
+[p80 s9.3] ful concoctions, such as acid or alchemist's fire.
+[p80 s10.1] Components. Alchemist's s upplies include two glass
+[p80 s10.1] beakers, a metal frame to hold a beaker in place over
+[p80 s10.1] a n open fla me, a glass stirring rod, a small mortar and
+[p80 s9.8] pestle, and a pouch of common alchemical ingredients,
+[p80 s9.8] including salt, powdered iron, a nd purified water.
+[p80 s10.1] Arcana. Proficiency w ith alchemist's supplies allows
+[p80 s10.1] you to unlock more information on Arcana checks in-
+[p80 s9.4] volving potions a nd similar materials.
+[p80 s10.0] Investigation. When you inspect an a rea for clues,
+[p80 s10.0] proficiency with alchemist's supplies grants additional
+[p80 s10.0] insight into any chemicals or other s ubstances that
+[p80 s10.0] might have been used in the area.
+[p80 s10.3] Alchemical Crafting. You can use this tool proficiency
+[p80 s10.3] to create alchemical items. A character can s pend
+[p80 s10.3] money to collect raw materials, which weigh 1 pound
+[p80 s10.3] for every 50 gp spent. T he DM can allow a character to
+[p80 s10.3] make a check us ing the indicated skill with advantage.
+[p80 s10.3] As part of a long rest, you can use alchemist's supplies
+[p80 s10.3] to make one dose of acid, alchemist's fire, antitoxin,
+[p80 s10.3] oil, perfume, or soap. S ubtract half the value of the cre-
+[p80 s10.3] ated item from the total gp worth of raw materials you
+[p80 s10.3] a re carrying.
+[p80 s8.5] ALCHEMIST'S SUPPLIES
+[p80 s8.4] Activity
+[p80 s8.4] Create a puff of thick smoke
+[p80 s8.4] Identify a poison
+[p80 s8.4] Identify a substance
+[p80 s8.4] Start a fi re
+[p80 s8.5] Neutralize acid
+[p80 s8.9] BREWER'S SUPPLIES
+[p80 s9.1] DC
+[p80 s9.3] 10
+[p80 s9.3] 10
+[p80 s9.3] 15
+[p80 s9.3] 15
+[p80 s9.3] 20
+[p80 s9.7] Brewing is the art of producing beer. Not only does beer
+[p80 s9.7] serve as an alcoholic beverage, but the process of brew-
+[p80 s9.7] ing purifies water. Crafting beer takes weeks of fermen-
+[p80 s9.7] tation, but only a few hours of work.
+[p80 s10.2] Components. Brewer's supplies include a large
+[p80 s10.2] glassjug, a quantity of hops, a s iphon, and several feet
+[p80 s10.2] of tubing.
+[p80 s10.2] History. Proficiency with brewer's supplies gives
+[p80 s10.2] you additional insight on Intelligence (History) checks
+[p80 s9.7] concerning events that involve alcohol as a signifi-
+[p80 s9.7] cant element.
+[p80 s10.1] Medicine. This tool proficiency grants additiona l
+[p80 s10.1] ins ight when you treat anyone suffering from alcohol
+[p80 s10.1] poisoning or when you can use alcohol to dull pa in.
+[p80 s10.1] Persuasion. A stiff drink can help soften the hardest
+[p80 s10.1] heart. Your proficiency with brewer's s upplies can help
+[p80 s10.1] you ply someone with drink, giving them just enough
+[p80 s10.1] alcohol to mellow their mood.
+[p80 s10.2] Potable Water. Your knowledge of brewing e nables
+[p80 s10.2] you to purify water that would otherwise be undrink-
+[p80 s10.2] able. As part of a long rest, you can purify up to 6 gal-
+[p80 s10.2] lons of water, or 1 gallon as part of a short rest.
+[p80 s8.3] BREWER'S SUPPLIES
+[p80 s8.4] Activity
+[p80 s8.4] DC
+[p80 s8.6] Detect poison or impurities in a drink
+[p80 s8.6] 10
+[p80 s8.6] Identify alcohol
+[p80 s8.6] 15
+[p80 s8.6] Ignore effects of alcohol
+[p80 s8.6] 20
+[p80 s9.1] CALLIGRAPHER'S SUPPLIES
+[p80 s9.1] Calligraphy treats writing as a delicate, beautiful art.
+[p80 s9.1] Calligraphers produce text that is pleasing to the eye,
+[p80 s9.1] using a style that is difficult to forge. Their supplies a lso
+[p80 s9.1] give them some ability to examine scripts and determine
+[p80 s9.1] if they a re legitimate, since a calligrapher's training in-
+[p80 s9.1] volves long hours of studying writing and attempting to
+[p80 s9.4] replicate its style and design.
+[p80 s10.1] Components. Calligrapher's s upplies include ink, a
+[p80 s10.1] dozen sheets of parchment, a nd three quills.
+[p80 s10.1] Arcana. Although calligraphy is of little help in deci-
+[p80 s10.1] phering the content of magical writings, proficiency with
+[p80 s10.1] these s upplies can aid in ide ntifying who wrote a script
+[p80 s10.1] of a magical nature.
+[p80 s10.0] History. This tool proficiency can augment the
+[p80 s10.0] benefit of s uccessful checks made to analyze or inves-
+[p80 s10.0] tigate a ncient writings, scrolls, or other texts, includ-
+[p80 s10.0] ing runes etched in stone or messages in frescoes or
+[p80 s10.0] other displays.
+[p80 s10.2] Decipher Treasure Map. This tool proficiency grants
+[p80 s10.2] you expertise in examining maps. You can make an
+[p80 s10.2] Intelligence check to determine a map's age, whether a
+[p80 s9.4] map includes any hidden messages, or s imilar facts.
+[p80 s7.0] CHAPTER 2 I DUNGEON MASTcR·s TOOLS

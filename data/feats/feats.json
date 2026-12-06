@@ -214,8 +214,8 @@
    "name": "Crusher",
    "benefits": [
     "Raise Strength or Constitution by 1, to 20 at most.",
-    "Once per turn, shift a creature up to one size larger 5 feet when bludgeoning damage hits it.",
-    "Crits with bludgeoning give all attacks advantage against that target until your next turn."
+    "Once per turn, when a bludgeoning hit lands on a creature no more than one size larger, move it 5 feet to an unoccupied space.",
+    "A bludgeoning crit gives all attacks advantage against that target until the start of your next turn."
    ],
    "summary": "Heavy hitter whose bludgeoning blows shove foes and set them up.",
    "source": {
@@ -240,7 +240,7 @@
    "name": "Dragon Fear",
    "benefits": [
     "Raise Strength, Constitution, or Charisma by 1, to 20 at most.",
-    "Spend a Breath Weapon use to roar instead: creatures of your choice within 30 feet save (DC 8 + proficiency + Charisma) or become frightened for 1 minute; deaf or blind-immune targets auto-succeed; a damaged victim can retry each time it takes damage."
+    "Spend a Breath Weapon use to roar instead: creatures of your choice within 30 feet make a Wisdom save (DC 8 + proficiency + Charisma) or are frightened of you for 1 minute; a target that can't hear or see you succeeds automatically, and a frightened target that takes damage can repeat the save."
    ],
    "summary": "Dragonborn whose roar replaces breath with a frightening bellow.",
    "source": {
@@ -433,7 +433,7 @@
    "benefits": [
     "Raise Intelligence or Charisma by 1, to 20 at most.",
     "Reroll 1s on fire damage dice of spells you cast, keeping the new roll.",
-    "When you cast a fire-damage spell, wreath yourself in flame until next turn: bright light 30 feet plus dim 30 more, and attackers within 5 feet take 1d4 fire on a hit."
+    "When you cast a fire-damage spell, flames wreathe you until the end of your next turn: bright light 30 feet plus dim 30 more, and any creature within 5 feet that hits you with a melee attack takes 1d4 fire damage."
    ],
    "summary": "Tiefling wreathed in hellfire that punishes melee attackers.",
    "source": {
@@ -448,7 +448,7 @@
    "benefits": [
     "Advantage on attacks against a creature you grapple.",
     "Pin a grappled foe with a second grapple check, restraining you both until the grapple ends.",
-    "Larger foes no longer escape your grapples automatically."
+    "Creatures one size larger than you no longer automatically succeed on checks to escape your grapple."
    ],
    "summary": "Close-quarters wrestler who pins foes and holds bigger prey.",
    "source": {
@@ -481,7 +481,7 @@
     "book": "wayfinders-guide-to-eberron",
     "page": 110
    },
-   "prerequisite": "Dragonmark",
+   "prerequisite": "8th level, a dragonmark",
    "abilityIncrease": "Increase one ability tied to your mark by 1"
   },
   {
@@ -652,7 +652,7 @@
     "Learn two Battle Master maneuvers with a save DC of 8 + proficiency + Strength or Dexterity.",
     "Gain one d6 superiority die, or one more if you have them; regained on short or long rest."
    ],
-   "summary": "Part-time Blade Master with two maneuvers and a superiority die.",
+   "summary": "Part-time Battle Master with two maneuvers and a superiority die.",
    "source": {
     "book": "player-s-handbook",
     "page": 169
@@ -772,7 +772,7 @@
    "benefits": [
     "Your poison damage ignores resistance.",
     "Apply poison as a bonus action instead of an action.",
-    "With a poisoner's kit, 1 hour, and 50 gp of materials, brew proficiency bonus doses lasting 1 minute on a weapon; victims save DC 14 Constitution or take 2d8 poison and stay poisoned until your next turn ends."
+    "Gain poisoner's kit proficiency; with it, 1 hour, and 50 gp of materials, brew doses equal to your proficiency bonus. Applied to a weapon or ammunition, a dose lasts 1 minute or until you hit; a creature it damages must succeed on a DC 14 Constitution save or take 2d8 poison damage and be poisoned until the end of your next turn."
    ],
    "summary": "Toxicologist who coats blades fast and brews potent doses.",
    "source": {
@@ -847,7 +847,7 @@
    "name": "Second Chance",
    "benefits": [
     "Raise Dexterity, Constitution, or Charisma by 1, to 20 at most.",
-    "When a visible creature hits you, use your reaction to force a reroll; once per combat roll or per short or long rest."
+    "When a creature you can see hits you with an attack roll, use your reaction to make it reroll; you regain this after you roll initiative or finish a short or long rest."
    ],
    "summary": "Halfling who forces an attacker's hit into a reroll.",
    "source": {
@@ -952,8 +952,8 @@
    "name": "Slasher",
    "benefits": [
     "Raise Strength or Dexterity by 1, to 20 at most.",
-    "Once per turn, a slashing hit cuts the target's speed by 10 feet until your next turn.",
-    "A slashing crit gives the victim disadvantage on all attacks until your next turn."
+    "Once per turn, a slashing hit cuts the target's speed by 10 feet until the start of your next turn.",
+    "A slashing crit gives the victim disadvantage on all attacks until the start of your next turn."
    ],
    "summary": "Vicious cutter who slows foes and ruins a crit victim's aim.",
    "source": {

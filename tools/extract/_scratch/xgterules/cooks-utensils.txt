@@ -1,0 +1,260 @@
+# Cook's Utensils (xanathar-s-guide-to-everything pp81-82) tables=[{'kind': 'dc', 'name': "Cook's Utensils"}]
+[p81 s8.5] CALLIGRAPHER'S SUPPLIES
+[p81 s8.0] Activity
+[p81 s8.0] Identify writer of nonmagical script
+[p81 s8.0] Determine writer's state of mind
+[p81 s8.0] Spot forged text
+[p81 s8.6] Forge a signature
+[p81 s9.1] CARPENTER'S TOOLS
+[p81 s8.1] DC
+[p81 s8.6] 10
+[p81 s8.6] 15
+[p81 s8.6] 15
+[p81 s8.6] 20
+[p81 s9.8] Skill at carpentry enables a character to construct
+[p81 s9.8] wooden structures. A carpenter can build a house, a
+[p81 s9.8] shack, a wooden cabinet, or similar items.
+[p81 s10.2] Components. Carpenter's tools include a saw, a ham-
+[p81 s10.2] mer, nails, a hatchet, a square, a ruler, an adze, a plane,
+[p81 s10.2] and a chisel.
+[p81 s9.9] History. This tool proficiency aids you in identifying
+[p81 s9.9] the use and the origin of wooden buildings and other
+[p81 s9.9] large wooden objects.
+[p81 s10.0] Investigation. You gain additional insight when in-
+[p81 s10.0] specting areas within wooden structures, because you
+[p81 s9.7] know tricks of construction that can conceal areas from
+[p81 s9.7] discovery.
+[p81 s10.1] Perception. You can spot irregularities in wooden
+[p81 s10.1] walls or floors, making it easier to find trap doors and
+[p81 s10.1] secret passages.
+[p81 s10.1] Stealth. You can quickly assess the weak spots in a
+[p81 s10.1] wooden floor, making it easier to avoid the places that
+[p81 s10.1] creak and groan when they're stepped on.
+[p81 s9.9] Fortify. With 1 minute of work and raw materials,
+[p81 s9.9] you can make a door or window harder to force open.
+[p81 s9.9] Increase the DC needed to open it by 5.
+[p81 s10.2] Temporary Shelter. As part of a long rest, you can
+[p81 s10.2] construct a lean-to or a similar s helter to keep your
+[p81 s10.2] group dry and in the shade for the duration of the rest.
+[p81 s10.2] Because it was fashioned quickly from whatever wood
+[p81 s10.2] was available, the shelter collapses 1d3 days after being
+[p81 s10.2] assembled.
+[p81 s8.3] CARPENTER'S TOOLS
+[p81 s8.0] Activity
+[p81 s8.6] Build a simple wooden structure
+[p81 s8.6] Design a complex wooden structure
+[p81 s8.6] Find a weak point in a wooden wall
+[p81 s8.6] Pry apart a door
+[p81 s9.1] CARTOGRAPHER'S TOOLS
+[p81 s8.0] DC
+[p81 s8.6] 10
+[p81 s8.6] 15
+[p81 s8.6] 15
+[p81 s8.6] 20
+[p81 s9.7] Using cartographer's tools, you can create accurate
+[p81 s9.7] maps to make travel easier for yourself a nd those who
+[p81 s9.7] come after you. These maps can range from large-scale
+[p81 s9.7] depictions of mountain ranges to diagrams that show
+[p81 s9.7] the layout of a dungeon level.
+[p81 s10.2] Components. Cartographer's tools consist of a
+[p81 s10.2] quill, ink, parchment, a pair of compasses, calipers,
+[p81 s10.2] and a ruler.
+[p81 s10.1] Arcana, History, Religion. You can use your knowl-
+[p81 s10.1] edge of maps and locations to unearth more detailed
+[p81 s10.1] information when you use these skills. For instance, you
+[p81 s10.1] might spot hidden messages in a map, identify when the
+[p81 s10.1] map was made to determine if geographical features
+[p81 s10.1] have changed since then, and so forth.
+[p81 s7.0] CHAPTER 2 I DUNGEON \1'\STER'S TOOLS
+[p81 s10.0] Nature. Your familiarity with physical geography
+[p81 s10.0] makes it easier for you to a nswer questions or solve is-
+[p81 s10.0] sues relating to the terrain around you.
+[p81 s10.0] Survival. Your understanding of geography makes it
+[p81 s10.0] easier to find paths to civilization, to predict areas where
+[p81 s10.0] villages or towns might be found, and to avoid becom-
+[p81 s10.0] ing lost. You have studied so many maps that common
+[p81 s10.0] patterns, such as how trade routes evolve and where
+[p81 s10.0] settlements a rise in relation to geographic locations, are
+[p81 s10.0] familiar to you.
+[p81 s9.9] Craft a Map. While traveling, you can draw a map as
+[p81 s9.9] you go in addition to engaging in other activity.
+[p81 s8.3] CARTOGRAPHER'S TOOLS
+[p81 s8.0] Activity
+[p81 s8.0] DC
+[p81 s8.0] Determine a map's age and origin
+[p81 s8.0] 10
+[p81 s8.0] Estimate direction and distance to a landmark
+[p81 s8.0] 15
+[p81 s8.0] Discern that a map is fake
+[p81 s8.0] 15
+[p81 s8.0] Fill in a missing part of a map
+[p81 s8.0] 20
+[p81 s9.0] COBBLER'S TOOLS
+[p81 s9.0] Although the cobbler's trade might seem too humble for
+[p81 s9.0] an adventurer, a good pair of boots will see a character
+[p81 s9.0] across rugged wilderness and through deadly dungeons.
+[p81 s9.9] Components. Cobbler's tools consist of a hammer,
+[p81 s9.9] an awl, a knife, a shoe stand, a cutter, spare leather,
+[p81 s9.9] and thread.
+[p81 s10.2] Arcana, History. Your knowledge of shoes aids you in
+[p81 s10.2] identifying the magical properties of enchanted boots or
+[p81 s10.2] the history of such items.
+[p81 s10.0] Investigation. Footwear holds a surprising number
+[p81 s10.0] of secrets. You can learn where someone has recently
+[p81 s10.0] visited by examining the wear a nd the dirt that has ac-
+[p81 s10.0] cumulated on their shoes. Your experience in repairing
+[p81 s10.0] shoes makes it easier for you to identify where damage
+[p81 s9.6] might come from.
+[p81 s10.1] Maintain Shoes. As part of a long rest, you can repair
+[p81 s10.1] your companions' shoes. For the next 24 hours, up to six
+[p81 s10.1] creatures of your choice who wear shoes you worked on
+[p81 s10.1] can travel up to 10 hours a day without making saving
+[p81 s10.1] throws to avoid exhaustion.
+[p81 s10.0] Craft Hidden Compartment. With 8 hours of work,
+[p81 s10.0] you can add a hidden compartment to a pair of shoes.
+[p81 s10.0] The compartment can hold an object up to 3 inches long
+[p81 s10.0] a nd 1 inch wide and deep. You make an Intelligence
+[p81 s10.0] check using your tool proficiency to determine the In-
+[p81 s9.6] telligence (Investigation) check DC needed to find the
+[p81 s9.6] compartment.
+[p81 s8.3] COBBLER'S TOOLS
+[p81 s8.0] Activity
+[p81 s8.0] Determine a shoe's age and origin
+[p81 s8.0] Find a hidden compartment in a boot heel
+[p81 s9.3] COOK'S UTENSILS
+[p81 s8.1] DC
+[p81 s8.6] 10
+[p81 s8.6] 15
+[p81 s9.6] Adventuring is a hard life. With a cook along on the jour-
+[p81 s9.6] ney, your meals will be much better than the typical mix
+[p81 s9.6] of hardtack and dried fruit.
+[p81 s10.2] Components. Cook's utensils include a metal pot,
+[p81 s10.2] knives, forks, a stirring spoon, and a ladle.
+[p82 s9.9] History. Your knowledge of cooking techniques al-
+[p82 s9.9] lows you to assess the social patterns involved in a cul-
+[p82 s9.9] ture's eating habits.
+[p82 s9.9] Medicine. When administering treatment, you can
+[p82 s9.9] transform medicine that is bitter or sour into a pleasing
+[p82 s9.9] concoction.
+[p82 s10.0] Survival. When foraging for food, you can make do
+[p82 s10.0] with ingredients you scavenge that others would be un-
+[p82 s10.0] able to transform into nourishing meals.
+[p82 s10.2] Prepare Meals. As part of a short rest, you can pre-
+[p82 s10.2] pare a tasty meal that helps your companions regain
+[p82 s10.2] their strength. You a nd up to five creatures of your
+[p82 s10.2] choice regain 1 extra hit point per Hit Die spent during
+[p82 s10.2] a s hort rest, provided you have access to your cook's
+[p82 s9.5] utens ils and sufficient food.
+[p82 s8.4] COOK'S UTENSILS
+[p82 s9.3] Activity
+[p82 s9.3] Create a typical meal
+[p82 s8.6] Duplicate a meal
+[p82 s8.6] Spot poison or impurities in food
+[p82 s8.6] Create a gourmet meal
+[p82 s9.4] DISGUISE KIT
+[p82 s9.0] DC
+[p82 s8.6] 10
+[p82 s8.6] 10
+[p82 s8.6] 15
+[p82 s8.6] 15
+[p82 s9.7] The perfect tool for anyone who wants to engage in
+[p82 s9.4] trickery, a disguise kit enables its owner to adopt a
+[p82 s9.4] false identity.
+[p82 s10.1] Components. A disguise kit includes cosmetics, hair
+[p82 s10.1] dye, s ma ll props, and a few pieces of clothing.
+[p82 s10.0] Deception. In certain cases, a disguise can improve
+[p82 s10.0] your ability to weave convincing lies.
+[p82 s10.0] Intimidation. The right disguise can make you look
+[p82 s10.0] more fearsome, whether you want to scare someone
+[p82 s10.0] away by pos ing as a plague victim or intimidate a gang
+[p82 s10.0] of thugs by taking the appearance of a bully.
+[p82 s10.1] Performance. A cunning disguise can enhance an au-
+[p82 s10.1] dience's enjoyment of a performance, provided the dis-
+[p82 s10.1] guise is properly designed to evoke the desired reaction.
+[p82 s10.0] Persuasion. Folk tend to trust a person in uniform. If
+[p82 s10.0] you disguise yourself as an authority figure, your efforts
+[p82 s9.4] to persuade others are often more effective.
+[p82 s9.9] Create Disguise. As pa rt of a long rest, you can
+[p82 s9.9] create a disguise. It takes you 1 mfoute to don such a
+[p82 s9.9] disguise once you have created it. You can carry only
+[p82 s9.9] one such disguise on you at a time without drawing
+[p82 s9.9] undue attention, unless you have a bag of holding or
+[p82 s9.9] a similar method to keep them hidden. Each disguise
+[p82 s9.9] weighs 1 pound.
+[p82 s9.4] At other times, it takes 10 minutes to craft a disguise
+[p82 s9.4] that involves moderate changes to your appearance,
+[p82 s9.4] and 30 minutes for one that requires more exten-
+[p82 s9.4] s ive changes.
+[p82 s8.4] DISGUISE KIT
+[p82 s9.3] Activity
+[p82 s9.3] DC
+[p82 s9.3] Cover injuries or distinguishing marks
+[p82 s9.3] 10
+[p82 s9.3] Spot a disguise being used by someone else
+[p82 s9.3] 15
+[p82 s9.3] Copy a humanoid's appearance
+[p82 s9.3] 20
+[p82 s8.8] FORGERY KIT
+[p82 s8.8] A forgery kit is designed to duplicate documents and to
+[p82 s8.8] make it easier to copy a person's seal or s ignature.
+[p82 s10.0] Components. A forgery kit includes several different
+[p82 s10.0] types of ink, a variety of parchments and papers, several
+[p82 s10.0] quills, seals and sealing wax, gold and silver leaf, and
+[p82 s10.0] small tools to sculpt melted wax to mimic a seal.
+[p82 s10.1] Arcana. A forgery kit can be used in conjunction
+[p82 s10.1] with the Arcana s kill to determine if a magic item is
+[p82 s10.1] real or fake.
+[p82 s10.2] Deception. A well-crafted forgery, such as papers pro-
+[p82 s10.2] claiming you to be a noble or a writ that grants you safe
+[p82 s9.4] passage, can lend credence to a lie.
+[p82 s10.1] History. A forgery kit combined with your knowledge
+[p82 s10.1] of history improves your ability to create fake historical
+[p82 s10.1] documents or to tell if a n old document is authentic.
+[p82 s9.9] Investigation. When you examine objects, proficiency
+[p82 s9.9] with a forgery kit is useful for determining how an ob-
+[p82 s9.9] ject was made and whether it is genuine.
+[p82 s10.2] Other Tools. Knowledge of other tools makes your
+[p82 s10.2] forgeries that much more believable. For example, you
+[p82 s10.2] could combine proficiency with a forgery kit and profi-
+[p82 s10.2] ciency with cartographer's tools to make a fake map.
+[p82 s10.2] Quick Fake. As part of a short rest, you can produce
+[p82 s10.2] a forged document no more than one page in length. As
+[p82 s9.8] part of a long rest, you can produce a document that is
+[p82 s9.8] up to four pages long. Your Intelligence check using a
+[p82 s9.8] forgery kit determines the DC for someone else's Intelli-
+[p82 s9.8] gence (Inves tigation) check to spot the fake.
+[p82 s8.0] FORGERY KIT
+[p82 s9.3] Activity
+[p82 s8.6] Mimic handwriting
+[p82 s8.6] Duplicate a wax seal
+[p82 s8.9] GAMING SET
+[p82 s9.0] DC
+[p82 s8.6] 15
+[p82 s8.6] 20
+[p82 s9.4] Proficiency with a gaming set applies to one type of
+[p82 s9.4] game, s uch as Three-Dragon Ante or games of chance
+[p82 s9.5] that use dice.
+[p82 s10.1] Components. A gaming set has all the pieces needed
+[p82 s10.1] to play a specific game or type of game, s uch as a com-
+[p82 s10.1] plete deck of cards or a board and tokens.
+[p82 s9.9] History. Your mastery of a game includes knowledge
+[p82 s9.9] of its history, as well as of important events it was con-
+[p82 s9.9] nected to or prominent historical figures involved with it.
+[p82 s9.9] Insight. P laying games with someone is a good way to
+[p82 s9.9] gain understanding of their personality, granting you a
+[p82 s9.7] better ability to discern their lies from their truths and
+[p82 s9.7] read their mood.
+[p82 s10.3] SleightofHand. S leight of Hand is a useful skill for
+[p82 s10.3] cheating at a game, as it allows you to swap pieces,
+[p82 s10.3] palm cards, or alter a die roll. Alternatively, engrossing
+[p82 s10.3] a target in a game by manipulating the components w ith
+[p82 s10.3] dexterous movements is a great distraction for a pick-
+[p82 s10.3] pocketing attempt.
+[p82 s8.6] GAMING SET
+[p82 s9.3] Activity
+[p82 s9.3] Catch a player cheating
+[p82 s9.3] Gain insight into an opponent's personality
+[p82 s9.0] DC
+[p82 s8.5] 15
+[p82 s8.5] 15
+[p82 s7.2] CHAPTER 2 I DUNGEON MJ\STER"S TOOLS

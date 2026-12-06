@@ -1,0 +1,18 @@
+# Metamagic Options slice lines 0-17
+[p67 s9.8] METAMAGIC OPTIONS
+[p67 s9.4] 3rd-level sorcerer feature
+[p67 s9.4] When you choose Metamagic options, you have ac
+[p67 s9.4] cess to the following additional options.
+[p67 s9.4] SEEKING SPELL
+[p67 s9.4] If you make an attack roll for a spell and miss, you
+[p67 s9.4] can spend 2 sorcery points to reroll the d20, and
+[p67 s9.4] you must use the new roll.
+[p67 s9.4] You can use Seeking Spell even if you have al
+[p67 s9.4] ready used a different Metamagic option during the
+[p67 s9.4] casting of the spell.
+[p67 s9.4] TRANSMUTED SPELL
+[p67 s9.4] When you cast a spell that deals a type of damage
+[p67 s9.4] from the following list, you can spend 1 sorcery
+[p67 s9.4] point to change that damage type to one of the
+[p67 s9.4] other listed types: acid, cold, fire, lightning, poi
+[p67 s9.4] son, thunder.

@@ -1,0 +1,217 @@
+# Religious Service tables=[{'kind': 'roll', 'name': 'Religious Service Complications'}]
+[p132 s8.6] GA M BLING CO MPLICAT ION S
+[p132 s8.1] d6
+[p132 s8.1] Complication
+[p132 s8.6] 2
+[p132 s8.5] 3
+[p132 s8.0] 4
+[p132 s8.3] 5
+[p132 s8.1] 6
+[p132 s8.1] You are accused of cheating. You decide whether
+[p132 s8.1] you actually did cheat or were framed.'~
+[p132 s8.3] The town guards raid the gambling hall and throw
+[p132 s8.1] you in jail/'
+[p132 s8.1] A noble in town loses badly to you and loudly vows
+[p132 s8.1] to get revenge.*
+[p132 s8.1] You won a sum from a low-ranking member of a
+[p132 s8.1] thieves' guild, and the guild wants its money back.
+[p132 s8.1] A local crime boss insists you start frequenting the
+[p132 s8.1] boss's gambling parlor and no others.
+[p132 s8.1] A high-stakes gambler comes to town and insists
+[p132 s8.1] that you take part in a game.
+[p132 s8.3] *Might involve a rival
+[p132 s9.7] PIT FIGHTING
+[p132 s9.7] Pit fighting includes boxing, wrestling, and other nonle-
+[p132 s8.8] thal forms of combat in an organized setting with prede-
+[p132 s8.8] ter mined matches. If you want to introduce competitive
+[p132 s8.8] fighting in a battle-to-the-death situation, the standard
+[p132 s8.8] combat rules apply to that sort of activity.
+[p132 s10.4] Resources. Engaging in this activity requires one
+[p132 s10.4] workweek of effort from a character.
+[p132 s10.6] Resolution. The character must make a series of
+[p132 s10.6] checks, with a DC determined at random based on the
+[p132 s10.6] quality of the opposition that the character runs into.
+[p132 s10.6] A big part of the challenge in pit fighting lies in the un-
+[p132 s10.6] known nature of a character's opponents.
+[p132 s9.0] The character makes three checks: Strength (Athlet-
+[p132 s9.0] ics), Dexterity (Acrobatics), and a special Constitution
+[p132 s9.0] check that has a bonus equal to a roll of the character's
+[p132 s9.0] largest Hit Die (this roll doesn't spend that die). ff de-
+[p132 s9.0] sired, the character can replace one of these skill checks
+[p132 s9.0] with an attack roll using one of the character's weapons.
+[p132 s9.0] The DC for each of the checks is 5 + 2d10; generate a
+[p132 s9.0] separate DC for each one. ConsuJt the Pit Fighting Re-
+[p132 s9.0] sults table to see how the character did.
+[p132 s8.4] PIT FIGHTING RESULT S
+[p132 s8.1] Result
+[p132 s8.1] 0 successes
+[p132 s8.1] 1 success
+[p132 s8.1] 2 successes
+[p132 s8.1] 3 successes
+[p132 s7.9] Value
+[p132 s8.1] Lose your bouts, earning nothing.
+[p132 s8.1] Win 50 gp.
+[p132 s8.1] Win 100 gp.
+[p132 s8.1] Win 200 gp.
+[p132 s10.2] Complications. Characters involved in pit fighting
+[p132 s10.2] must deal with their opponents, the people who bet on
+[p132 s10.2] matches, and the matches' promoters. Every workweek
+[p132 s10.2] spent pit fighting brings a 10 percent chance of a compli·
+[p132 s10.2] cation, examples of which are on the P it Fighting Com-
+[p132 s10.2] plications table.
+[p132 s7.6] P IT FIGHTI N G COM PLIC AT I O N S
+[p132 s8.1] d6
+[p132 s8.1] Complication
+[p132 s7.8] 1
+[p132 s8.5] 2
+[p132 s8.5] 3
+[p132 s7.7] 4
+[p132 s8.1] 5
+[p132 s8.0] 6
+[p132 s8.1] An opponent swears to take revenge on you.'~
+[p132 s8.1] A crime boss approaches you and offers to pay you
+[p132 s8.1] to intentionally lose a few matches.'~
+[p132 s8.1] You defeat a popular local champion, drawing the
+[p132 s8.1] crowd's ire.
+[p132 s8.1] You defeat a noble's servant, drawing the wrath of
+[p132 s8.1] the noble's house.*
+[p132 s8.1] You are accused of cheating. Whether the allega·
+[p132 s8.1] tion is true or not, your reputation is tarnished.*
+[p132 s8.1] You accidentally deliver a near-fatal wound to a foe.
+[p132 s7.3] '°'Might involve a rival
+[p132 s9.0] RELAXATION
+[p132 s9.0] Sometimes the best thing to do between adventures is
+[p132 s9.0] relax. Whether a character wants a bard-earned vaca-
+[p132 s9.0] tion or needs to recover from injuries, relaxation is the
+[p132 s9.0] ideal option for adventurers who need a break. This op·
+[p132 s9.0] tion is also ideal for players who don't want to make use
+[p132 s9.0] of the downtime system.
+[p132 s10.8] Resources. Relaxation requires one week. A charac-
+[p132 s10.8] ter needs to maintain at least a modest lifestyle while
+[p132 s10.8] relaxing to gain the benefit of the activity.
+[p132 s10.5] Resolution. Characters who maintain at least a mod-
+[p132 s10.5] est lifestyle while relaxing gain several benefits. While
+[p132 s8.6] relaxing, a character gains advantage on saving throws
+[p132 s8.6] to recover from long-acting diseases and poisons. In
+[p132 s8.6] addition, at the end of the week, a character can end one
+[p132 s8.6] effect that keeps the character from regaining hit points,
+[p132 s8.6] or can restore one ability score that has been reduced to
+[p132 s8.6] less than its normal value. T his benefit cannot be used
+[p132 s8.6] if the harmful effect was caused by a spell or some other
+[p132 s8.6] magical effect with an ongoing duration.
+[p132 s10.2] Complications. Relaxation rarely comes with com-
+[p132 s10.2] plications. I f you want to make life complicated for the
+[p132 s10.2] characters, introduce an action or an event connected
+[p132 s10.2] to a rival.
+[p132 s9.0] RELIGIOUS SERVICE
+[p132 s9.0] Characters with a religious bent might want to spend
+[p132 s9.0] downtime in ser vice to a temple, either by attending
+[p132 s9.0] rites or by prosely tizing in the community. Someone
+[p132 s9.0] w ho undertakes this activity has a chance of winning
+[p132 s9.0] the favor of the temple's leaders.
+[p132 s10.2] Resources. Performing religious service requires ac-
+[p132 s10.2] cess to, and often attendance at, a temple whose beliefs
+[p132 s10.2] and etho~ align with the character's. If such a place is
+[p132 s10.2] available, the activity takes one workweek of time but
+[p132 s10.2] involves no gold piece expenditure.
+[p132 s10.2] Resolution. At the end of the required time, the char-
+[p132 s10.2] acter chooses to make either an Intelligence (Religion)
+[p132 s10.2] check or a Charisma (Persuasion) check. The total of
+[p132 s10.2] the check determines the benefits of service, as shown
+[p132 s10.2] on the Religious Service table.
+[p133 s7.5] R ELIGIOUS S ERV IC E
+[p133 s8.6] Check
+[p133 s8.6] Total
+[p133 s8.6] Result
+[p133 s8.8] 1-10
+[p133 s8.8] No effect. Your efforts fail to make a lasting
+[p133 s8.8] impression.
+[p133 s8.7] 11-20
+[p133 s8.6] 21+
+[p133 s8.6] You earn one favor.
+[p133 s8.5] You earn two favors.
+[p133 s9.6] A favor, in broad terms, is a promise of future assis-
+[p133 s9.6] tance from a representative of the temple. It can be
+[p133 s9.6] expended to ask the temple for help in dealing with a
+[p133 s9.6] s pecific problem, for general political or socia l support,
+[p133 s9.6] or to reduce the cost of cleric spellcasting by 50 percent.
+[p133 s9.6] A favor could also take the form of a deity's intervention,
+[p133 s9.6] s uch as an omen, a vision, or a minor miracle provided
+[p133 s9.6] at a key moment. This latte r sort of favor is expended by
+[p133 s9.7] the DM, who a lso determines its nature.
+[p133 s9.7] Favors earned need not be expended immediately, but
+[p133 s9.7] only a certain number can be stored up. A character can
+[p133 s9.7] have a maximum number of unused favors equal to 1 +
+[p133 s9.7] the character's Charisma modifier (minimum of one un-
+[p133 s9.7] used favor).
+[p133 s9.9] Complications. Temples can be labyrinths of political
+[p133 s9.9] and social scheming. Even the best-intentioned sect can
+[p133 s9.9] fall prone to rivalries. A character who serves a temple
+[p133 s9.9] risks becoming embroiled in such struggles. Every
+[p133 s7.4] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p133 s9.7] workweek spent in religious service brings a 10 percent
+[p133 s9.7] chance of a complication, examples of which are on the
+[p133 s9.7] Religious Service Complications table.
+[p133 s7.5] R ELIG IOUS S ERV ICE CO M PLICAT IONS
+[p133 s8.8] d6
+[p133 s8.8] Complication
+[p133 s8.5] You have offended a priest through your words or
+[p133 s8.5] actions.*
+[p133 s8.5] 2
+[p133 s8.5] Blasphemy is sti ll blasphemy, even if you did it by
+[p133 s8.5] accident.
+[p133 s8.5] 3
+[p133 s8.5] A secret sect in the temple offers you membership.
+[p133 s8.6] 4
+[p133 s8.6] Another temple tries to recruit you as a spy.'~
+[p133 s8.6] 5
+[p133 s8.6] The temple elders implore you to take up a holy
+[p133 s8.6] quest.
+[p133 s8.6] 6
+[p133 s8.6] You accidentally discover that an important person
+[p133 s8.6] in the temple is a fiend worshiper.
+[p133 s8.7] *Might involve a rival
+[p133 s9.0] RESEARCH
+[p133 s9.0] Forewarned is forearmed. The research downtime ac-
+[p133 s9.0] tivity allows a character to delve into lore concerning a
+[p133 s9.0] monster, a location, a magic item, or some other partic-
+[p133 s9.0] ular topic.
+[p133 s10.5] Resources. Typically, a character needs access to a
+[p133 s10.5] library or a sage to conduct research. Assuming such
+[p133 s10.5] access is available, conducting research requires one
+[p133 s10.5] workweek of effort and at least 50 gp spent on materials,
+[p133 s10.5] bribes, gifts, and other expenses.
+[p133 s10.6] Resolution. The character declares the focus of the
+[p133 s10.6] research-a specific person, place, or thing. After one
+[p133 s10.6] workweek, the character makes an Intelligence check
+[p133 s10.6] with a +1 bonus per 100 gp s pent beyond the initial
+[p133 s9.7] 100 gp, to a maximum of +6. In addition, a character
+[p133 s9.7] who has access to a particularly well-stocked library
+[p133 s9.7] or knowledgeable sages gains advantage on this check.
+[p133 s9.7] Determine how much lore a cha racter learns using the
+[p133 s9.7] Research Outcomes table.
+[p133 s8.1] RESEARCH OUTCOMES
+[p133 s8.6] Check
+[p133 s8.6] Total
+[p133 s8.4] 1-5
+[p133 s8.6] 6-10
+[p133 s7.8] 11-20
+[p133 s8.6] 21+
+[p133 s8.8] Outcome
+[p133 s8.6] No effect.
+[p133 s8.6] You learn one piece of lore.
+[p133 s8.6] You learn two pieces of lore.
+[p133 s8.6] You learn three pieces of lore.
+[p133 s9.9] Each piece of lore is the equivalent of one true state-
+[p133 s9.9] ment about a person, place, or thing. Examples include
+[p133 s9.9] knowledge of a creature's resistances, the password
+[p133 s9.9] needed to enter a sealed dungeon level, the spells com-
+[p133 s9.9] monly prepared by an order of wizards, a nd so on.
+[p133 s9.6] As DM, you are the fina l arbiter concerning exactly
+[p133 s9.6] what a character learns. For a monster or an NPC, you
+[p133 s9.6] can reveal elements of statistics or personality. For a lo-
+[p133 s9.6] cation, you can reveal secrets about it, such as a hidden
+[p133 s9.6] entrance, the answer to a riddle, or the nature of a crea-
+[p133 s9.6] ture that guards the place.
+[p133 s10.0] Complications. The greatest risk in research is un-
+[p133 s10.0] covering false information. Not all lore is accurate or

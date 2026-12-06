@@ -1,0 +1,18 @@
+# Sleep of Ages slice lines 73-90
+[p116 s9.0] SLEEP OF A GES
+[p116 s9.0] Simple trap (level 11-16, deadly threat)
+[p116 s9.5] When a s leep of ages trap activates, a pressure plate
+[p116 s9.5] unleashes a s pell that threatens to send intruders into a
+[p116 s9.5] deep slumber. The dungeon's guardians can then more
+[p116 s9.5] easily dispose of the sleepers.
+[p116 s9.9] Trigger. Stepping on the pressure plate triggers
+[p116 s9.9] this trap.
+[p116 s9.9] Effect. When activated, this trap casts a sleep s pell
+[p116 s9.9] centered on the press ure plate, using a 9 th-level
+[p116 s9.9] s pell s lot.
+[p116 s10.1] Countermeasures. A successful DC 20 Wisdom (Per-
+[p116 s10.1] ception) check reveals the pressure plate. A s uccessful
+[p116 s10.1] DC 20 Intelligence (Arcana) check made within 5 feet of
+[p116 s10.1] the pressure plate disables the trap, and a check with a
+[p116 s10.1] total of 10 or lower triggers it. A s uccessful dispel magic
+[p116 s10.1] (DC 19) cast oo the pressure plate destroys the trap.

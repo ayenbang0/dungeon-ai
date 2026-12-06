@@ -1,0 +1,153 @@
+# Scribing a Spell Scroll tables=[{'kind': 'roll', 'name': 'Scribing a Spell Scroll Complications'}]
+[p134 s9.5] truthful, and a rival with a scholarly bent might try to
+[p134 s9.5] lead the character astray, especially if the object of the
+[p134 s9.5] research is known to the rival. The rival might plant
+[p134 s9.5] false information, bribe sages to give bad advice, or steal
+[p134 s9.5] key tomes needed to find the truth.
+[p134 s9.6] In addition, a character might run into other com-
+[p134 s9.6] plications during research. Every workweek spent in
+[p134 s9.6] research brings a 10 percent chance of a complication,
+[p134 s9.6] examples of which are on the Research Complica-
+[p134 s9.6] tions table.
+[p134 s8.0] RESEARCH COMPLICATIONS
+[p134 s8.7] d6
+[p134 s8.7] Complication
+[p134 s8.4] You accidentally damage a rare book.
+[p134 s7.3] 2
+[p134 s7.3] You offend a sage, who demands an extravagant
+[p134 s7.3] gift.*
+[p134 s8.5] 3
+[p134 s8.5] If you had known that book was cursed, you never
+[p134 s8.5] would have opened it.
+[p134 s8.5] 4
+[p134 s8.5] A sage becomes obsessed with convincing you of a
+[p134 s8.5] number of strange t heories about reality."'
+[p134 s8.5] 5
+[p134 s8.5] Your actions cause you to be banned from a library
+[p134 s8.4] until you make reparations.*
+[p134 s8.4] 6
+[p134 s8.4] You uncovered useful lore, but only by promising
+[p134 s8.4] to complete a dangerous task in return.
+[p134 s5.0] '~Might involve a rival
+[p134 s9.1] SCRIBING A SPELL SCROLL
+[p134 s9.1] With time and patience, a spellcaster can transfer a
+[p134 s9.1] spell to a scroll, creating a spell scroll.
+[p134 s10.1] Resources. Scribing a spell scroll takes an amount of
+[p134 s10.1] time and money related to the level of the spell the char-
+[p134 s10.1] acter wants to scribe, as shown in the Spell Scroll Costs
+[p134 s10.1] table. In addition, the character must have proficiency
+[p134 s10.1] in the Arcana skill and must provide any material com-
+[p134 s10.1] ponents required for the casting of the spell. Moreover,
+[p134 s10.1] the character must have the spell prepared, or it must be
+[p134 s10.1] among the character's known spells, in order to scribe a
+[p134 s10.1] scroll of that spell.
+[p134 s11.0] If the scribed spell is a can trip, the version on the
+[p134 s11.0] scroll works as if the caster were 1st level.
+[p134 s8.1] SPELL SCROLL COSTS
+[p134 s8.4] Spell Level
+[p134 s8.4] Time
+[p134 s8.4] Cost
+[p134 s8.5] Cantrip
+[p134 s8.5] l day
+[p134 s8.5] 15 gp
+[p134 s8.5] lst
+[p134 s8.5] l day
+[p134 s8.5] 25 gp
+[p134 s8.5] 2nd
+[p134 s8.5] 3 days
+[p134 s8.5] 250 gp
+[p134 s8.5] 3rd
+[p134 s8.5] l workweek
+[p134 s8.5] 500 gp
+[p134 s8.5] 4th
+[p134 s8.5] 2 workweeks
+[p134 s8.5] 2,500 gp
+[p134 s8.4] 5th
+[p134 s8.4] 4 workweeks
+[p134 s8.4] 5,000 gp
+[p134 s8.6] 6th
+[p134 s8.6] 8 workweeks
+[p134 s8.6] 15,000 gp
+[p134 s8.4] 7th
+[p134 s8.4] 16 workweeks
+[p134 s8.4] 25,000 gp
+[p134 s8.4] 8th
+[p134 s8.4] 32 workweeks
+[p134 s8.4] 50,000 gp
+[p134 s8.4] 9th
+[p134 s8.4] 48 workweeks
+[p134 s8.4] 250,000 gp
+[p134 s9.9] Complications. Crafting a spelf scroll is a solitary
+[p134 s9.9] task, unlikely to attract much attention. The complica-
+[p134 s9.9] tions that arise are more likely to involve the preparation
+[p134 s9.9] needed for the activity. Every workweek spent scribing
+[p134 s9.6] brings a 10 percent cha nce of a complication, examples
+[p134 s9.6] of which are on the Scribe a Scroll Complications table.
+[p134 s8.0] SCRIBE A SCROLL COMPLICATIONS
+[p134 s8.5] d6
+[p134 s8.5] Complication
+[p134 s8.4] You bought up the last of the rare ink used to craft
+[p134 s8.4] scrolls, angering a wizard in town.
+[p134 s8.4] 2
+[p134 s8.4] The priest of a temple of good accuses you of traf-
+[p134 s8.4] ficking in dark magic.*
+[p134 s8.4] 3
+[p134 s7.8] 4
+[p134 s8.3] 5
+[p134 s8.3] 6
+[p134 s8.4] A wizard eager to collect one of your spells in a
+[p134 s8.4] book presses you to sell the scroll.
+[p134 s8.5] Due to a strange error in creating the scroll, it is
+[p134 s8.5] instead a random spell of the same level.
+[p134 s8.6] The rare parchment you bought for your scroll has
+[p134 s8.4] a barely visible map on it.
+[p134 s8.6] A thief attempts to break into your workroom.*
+[p134 s5.0] '~Might involve a rival
+[p134 s9.0] SELLING A MAGIC ITEM
+[p134 s9.0] Selling a magic item is by no means an easy task. Con
+[p134 s9.0] artists and thieves are always looking out for an easy
+[p134 s9.0] score, and there's no guarantee that a character will re-
+[p134 s9.0] ceive a good offer even if a legitimate buyer is found.
+[p134 s9.8] R esources. A character can find a buyer for one
+[p134 s9.8] magic item by spending one workweek and 25 gp, which
+[p134 s9.8] is used to spread word of the desired sale. A character
+[p134 s9.8] mus t pick one item at a time to sell.
+[p134 s10.0] Resolution. A character who wants to sell an item
+[p134 s10.0] must make a Charisma (Persuasion) check to determine
+[p134 s10.0] what kind of offer comes in. The character can always
+[p134 s10.0] opt not to sell, instead forfeiting the workweek of effort
+[p134 s10.0] and trying again later. Use the Magic Item Base Prices
+[p134 s10.0] and Magic Item Offer tables to determine the sale price.
+[p134 s8.5] MAGIC ITEM BASE PRICES
+[p134 s8.4] Rarity
+[p134 s8.4] Base Price"'
+[p134 s8.6] Common
+[p134 s8.6] 100 gp
+[p134 s8.6] Uncommon
+[p134 s8.6] 400 gp
+[p134 s8.4] Rare
+[p134 s8.4] 4,000 gp
+[p134 s8.4] Very rare
+[p134 s8.4] 40,000 gp
+[p134 s8.4] Legendary
+[p134 s8.4] 200,000 gp
+[p134 s8.4] "'Halved for a consumable item like a potion or scroll
+[p134 s8.5] MAGIC ITEM OFFER
+[p134 s8.4] Check
+[p134 s8.4] Tota l
+[p134 s8.7] 1-10
+[p134 s8.7] 11-20
+[p134 s8.4] 21+
+[p134 s8.4] Offer
+[p134 s8.6] 50% of base price
+[p134 s8.6] 100% of base price
+[p134 s8.4] 150% of base price
+[p134 s9.9] Complications. T he main risk in selling a magic item
+[p134 s9.9] lies in attracting thieves and anyone else who wants the
+[p134 s9.9] item but doesn't want to pay for it. Other folk might try to
+[p134 s9.9] undermine a deal in order to bolster their own business
+[p134 s9.9] or seek to discredit the character as a legitimate seller.
+[p134 s9.9] Every workweek spent trying to sell an item brings a 10
+[p134 s9.9] percent chance of a complication, examples of which are
+[p134 s9.9] on the Magic Item Sale Complications table.
+[p134 s7.0] CHAPTER 2 J DUNGEON MASTER'S TOOLS

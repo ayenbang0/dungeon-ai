@@ -1,0 +1,20 @@
+# Fighting Style Options slice lines 31-50
+[p53 s9.8] FIGHTING STYLE OPTIONS
+[p53 s9.4] 2nd-level paladin feature
+[p53 s9.4] When you choose a fighting style, the following
+[p53 s9.4] styles are added to your list of options.
+[p53 s9.4] BLESSED WARRIOR
+[p53 s9.4] You learn two cantrips of your choice from the
+[p53 s9.4] cleric spell list. They count as paladin spells for you,
+[p53 s9.4] and Charisma is your spellcasting ability for them.
+[p53 s9.4] Whenever you gain a level in this class, you can
+[p53 s9.4] replace one of these cantrips with another cantrip
+[p53 s9.4] from the cleric spell list.
+[p53 s9.4] BLIND FIGHTING
+[p53 s9.4] You have blindsight with a range of 10 feet. Within
+[p53 s9.4] that range, you can effectively see anything that isn't
+[p53 s9.4] behind total cover, even if you're blinded or in dark
+[p53 s9.4] ness. Moreover, you can see an invisible creature
+[p53 s9.4] within that range, unless the creature successfully
+[p53 s9.4] hides from you.
+

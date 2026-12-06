@@ -1,0 +1,62 @@
+# Magical Guidance (tasha-s-cauldron-of-everything pp67-67) tables=[]
+[p67 s9.8] METAMAGIC OPTIONS
+[p67 s9.4] 3rd-level sorcerer feature
+[p67 s9.4] When you choose Metamagic options, you have ac
+[p67 s9.4] cess to the following additional options.
+[p67 s9.4] SEEKING SPELL
+[p67 s9.4] If you make an attack roll for a spell and miss, you
+[p67 s9.4] can spend 2 sorcery points to reroll the d20, and
+[p67 s9.4] you must use the new roll.
+[p67 s9.4] You can use Seeking Spell even if you have al
+[p67 s9.4] ready used a different Metamagic option during the
+[p67 s9.4] casting of the spell.
+[p67 s9.4] TRANSMUTED SPELL
+[p67 s9.4] When you cast a spell that deals a type of damage
+[p67 s9.4] from the following list, you can spend 1 sorcery
+[p67 s9.4] point to change that damage type to one of the
+[p67 s9.4] other listed types: acid, cold, fire, lightning, poi
+[p67 s9.4] son, thunder.
+[p67 s9.8] SORCEROUS VERSATILITY
+[p67 s9.4] 4th-level sorcerer feature
+[p67 s9.4] Whenever you reach a level in this class that grants
+[p67 s9.4] the Ability Score Improvement feature, you can do
+[p67 s9.4] one of the following, representing the magic within
+[p67 s9.4] you flowing in new ways:
+[p67 s2.8] • Replace one of the options you chose for the
+[p67 s2.8] Metamagic feature with a different Metamagic op
+[p67 s2.8] tion available to you.
+[p67 s2.8] • Replace one cantrip you learned from this class's
+[p67 s2.8] Spellcasting feature with another cantrip from the
+[p67 s2.8] sorcerer spell list.
+[p67 s9.8] MAGICAL GUIDANCE
+[p67 s9.4] 5th-level sorcerer feature
+[p67 s9.4] You can tap into your inner wellspring of magic to
+[p67 s9.4] try to conjure success from failure. When you make
+[p67 s9.4] an ability check that fails, you can spend 1
+[p67 s9.4] sorcery point to reroll the d20, and you must
+[p67 s9.4] use the new roll, potentially turning the fail-
+[p67 s9.4] ure into a success.
+[p67 s7.2] 66
+[p67 s7.2] CHAPTER l I CHA RACTER OPTIONS
+[p67 s12.9] SORCEROUS ORIGINS
+[p67 s9.4] At 1st level, a sorcerer gains the Sorcerous Origin
+[p67 s9.4] feature, which offers you the choice of a subclass.
+[p67 s9.4] The following options are available to you when
+[p67 s9.4] making that choice: the Aberrant Mind and the
+[p67 s9.4] Clockwork Soul.
+[p67 s9.8] ABERRANT MIND
+[p67 s9.6] Te tAcle\1 p\ychic power\, bei \ froM beyo ci the
+[p67 s9.6] \fAY\-o e per\o '\ bAci cireAM i\ AMfher per\o '\
+[p67 s9.6] ooci tiMe.
+[p67 s13.9] TASNA ·
+[p67 s9.4] An alien influence has wrapped its tendrils around
+[p67 s9.4] your mind, giving you psionic power. You can now
+[p67 s9.4] touch other minds with that power and alter the
+[p67 s9.4] world around you by using it to control the magical
+[p67 s9.4] energy of the multiverse. Will this power shine from
+[p67 s9.4] you as a hopeful beacon to others? Or will you be a
+[p67 s9.4] source of terror to those who feel the stab of your
+[p67 s9.4] mind and witness the strange manifestations of
+[p67 s9.4] your might?
+[p67 s5.5] A SORCERER USES
+[p67 s5.5] TRANSMUTED SPELL.

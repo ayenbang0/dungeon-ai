@@ -1,0 +1,204 @@
+# What's on the Menu (tasha-s-cauldron-of-everything pp188-189) tables=[]
+[p188 s8.1] "My doll knows all six-the first for the first, the sec
+[p188 s8.1] ond for the second, the third for the third, the fourth
+[p188 s8.1] for the fourth, the fifth for the fifth, and the sixth for
+[p188 s8.1] the sixth."
+[p188 s9.8] SOLUTION
+[p188 s9.4] Once the characters learn all six names, they must
+[p188 s9.4] extrai::t one letter from each name, as noted in the
+[p188 s9.4] Remembered Names table. An alcove's number
+[p188 s9.4] determines which letter to extract; for example,
+[p188 s9.4] "Alexia" is the name connected to the verse in al
+[p188 s9.4] cove 6, and the sixth Jetter in that name is A.
+[p188 s10.6] REM EM BERED NAMES
+[p188 s10.6] Alcove
+[p188 s10.6] Name
+[p188 s10.6] Letter
+[p188 s8.1] Sam
+[p188 s8.1] s
+[p188 s6.9] 2
+[p188 s6.9] Delia
+[p188 s6.9] E
+[p188 s8.1] 3
+[p188 s8.1] Fifi
+[p188 s8.1] F
+[p188 s8.1] 4
+[p188 s8.1] Tobias
+[p188 s8.1] I
+[p188 s6.9] s
+[p188 s6.9] Johana
+[p188 s6.9] N
+[p188 s8.1] 6
+[p188 s8.1] Alexia
+[p188 s8.1] A
+[p188 s9.4] The doll's name is Sefina. Once Dolora is told this,
+[p188 s9.4] she picks up the doll, speaks its name, and disap
+[p188 s9.4] pears with it, her spirit having been laid to rest. If
+[p188 s9.4] there's some piece of information you wish to have
+[p188 s9.4] the spirit reveal to the party, such as the location of
+[p188 s9.4] a nearby treasure or the secret of a more dangerous
+[p188 s9.4] spirit, Dolora whispers this as she fades away.
+[p188 s9.8] HINT CHECKS
+[p188 s9.4] Any character has the option of making these ability
+[p188 s9.4] checks to receive a hint:
+[p188 s9.1] Charisma (Persuasion) DC 10. Dolora thinks of
+[p188 s9.4] the character as her friend. When this character
+[p188 s9.4] figures out the answer to a riddle, Dolora calls out
+[p188 s9.4] the name of the person it's about unprompted (for
+[p188 s9.4] example, as soon as the character says "mother"
+[p188 s9.4] aloud, Dolora calls out "Delia").
+[p188 s9.4] Charisma (Intimidation) DC 15. The character
+[p188 s9.4] frightens Dolora into divulging information. She
+[p188 s9.4] tells the character that she remembers the names
+[p188 s9.4] of people she knew. Dolora also reveals that it's
+[p188 s9.4] important that their names be spelled correctly,
+[p188 s9.4] though she doesn't say why.
+[p188 s9.4] Intelligence (Investigation) DC 15. The character
+[p188 s9.4] interprets Dolora's cryptic clue about the doll as
+[p188 s9.4] follows: "all six" refers to the six letters of the
+[p188 s9.4] doll's name, which can be determined by gather
+[p188 s9.4] ing information from the verses in the six alcoves.
+[p188 s12.9] WHAT'S ON THE MENU
+[p188 s9.4] Difficulty: Hard
+[p188 s9.4] The characters discover that a popular local tavern
+[p188 s9.4] is a front for a secret organization that they seek
+[p188 s9.4] to join or infiltrate. The name of the tavern can be
+[p188 s9.4] whatever you want it to be. One suggestion is the
+[p188 s9.4] Cloak & Dagger.
+[p188 s9.4] To get their foot in the proverbial door, the char
+[p188 s9.4] acters must speak the correct password to the
+[p188 s9.4] tavern-keeper, Holda Heidrun. They can discover
+[p188 s9.4] this password by solving a puzzle hidden in the
+[p188 s9.4] tavern's menu.
+[p188 s8.1] The tavern is crowded with happy people enjoying
+[p188 s8.1] their food and drinks. Behind the bar, a stocky woman
+[p188 s8.1] is wiping down the wooden bar top. She looks up as
+[p188 s8.1] you enter and nods toward an empty table before her
+[p188 s8.1] attention is d rawn elsewhere. You see a copy of the
+[p188 s8.1] tavern's menu on the table.
+[p188 s9.4] Customize the tavern and flesh out its occupants as
+[p188 s9.4] you see fit.
+[p188 s9.4] In addition to being the tavern-keeper, Holda
+[p188 s9.4] Heidrun is the keeper of many secrets. If the char
+[p188 s9.4] acters prod her for information, she asks for the
+[p188 s9.4] password, and if the characters don't know it, she
+[p188 s9.4] divulges nothing of consequence. "If you're worth
+[p188 s9.4] your weight in copper," she says, "you'd speak the
+[p188 s9.4] password to earn my trust."
+[p188 s9.8] PUZZLE FEATURES
+[p188 s9.4] A sign at the bar declares that a meal costs 1 sp, a
+[p188 s9.4] mug of ale costs 4 cp, a glass of fine wine costs 1
+[p188 s9.4] sp, and a bottle of fine wine costs 3 sp. The menu
+[p188 s9.4] on the table contains a list of specialties the tavern
+[p188 s9.4] serves, and how much each item costs. Only the
+[p188 s9.4] menu is needed to solve the puzzle.
+[p188 s11.2] MENU
+[p188 s11.2] Characters who peruse the menu see the items
+[p188 s11.2] listed in the Menu Items table, in the order given.
+[p188 s10.6] M E N U ITEMS
+[p188 s10.6] Item
+[p188 s10.6] Price
+[p188 s8.1] Corn and lentil soup
+[p188 s8.1] 12 cp
+[p188 s8.1] Rabbit stew
+[p188 s8.1] l cp
+[p188 s8.1] Ale and ch_eese pastry
+[p188 s8.1] 7 cp
+[p188 s8.1] Brandied ham and carrots
+[p188 s8.1] 9 cp
+[p188 s8.1] Grilled fish and carrots
+[p188 s8.1] 6 cp
+[p188 s8.1] Seared boar and potatoes
+[p188 s8.1] 9 cp
+[p188 s8.1] Dragonfire mead
+[p188 s8.1] 1 1 cp
+[p188 s7.2] CHAPT E R 4 I DUNGEON M ASTE R'S TOOLS
+[p188 s7.2] 187
+[p189 s10.6] 'W:n1e, 6L}\.9b.9b
+[p189 s8.9] , f>O't'tL€
+[p189 s9.8] SOLUTION
+[p189 s9.4] Arrange the menu items in alphabetical order, then
+[p189 s9.4] count into each item by the number of letters indi
+[p189 s9.4] cated in its price, as shown in the What's On the
+[p189 s9.4] Menu Solution table. Stringing the seven letters
+[p189 s9.4] together forms the password: chimera.
+[p189 s10.6] WHAT'S ON THE M E N U SOLUTION
+[p189 s10.6] Item (Price)
+[p189 s8.1] Ale and cheese pastry (7 cp)
+[p189 s8.1] Brandied ham and carrots (9 cp)
+[p189 s8.1] Corn and lentil soup (12 cp)
+[p189 s8.1] Dragonfire mead (11 cp)
+[p189 s8.1] Grilled fish and carrots (6 cp)
+[p189 s8.1] Rabbit stew (1 cp)
+[p189 s8.1] Seared boar and potatoes (3 cp)
+[p189 s10.6] Letter
+[p189 s8.1] C (7th letter)
+[p189 s8.1] H (9th letter)
+[p189 s6.9] I (12th letter)
+[p189 s8.1] M (11th letter)
+[p189 s8.1] E (6th letter)
+[p189 s8.1] R (1st letter)
+[p189 s8.1] A (3rd letter)
+[p189 s9.4] The characters can figure out the password with
+[p189 s9.4] out putting the menu items in alphabetical order.
+[p189 s9.4] Once they get all seven letters, they must solve the
+[p189 s9.4] anagram to get the password.
+[p189 s9.4] Speaking the correct password to Holda grants
+[p189 s9.4] access to whatever secrets she's keeping-fuel for
+[p189 s9.4] the characters' next adventure.
+[p189 s7.2] 188
+[p189 s7.2] C HAPTER 4 I DUNGEON MASTER'S TOOLS
+[p189 s9.8] H INT CHECKS
+[p189 s9.4] Any character has the option of making these ability
+[p189 s9.4] checks to receive a hint:
+[p189 s9.1] Charisma (Intimidation or Persuasion) DC 15.
+[p189 s9.4] The character convinces Holda to whisper the
+[p189 s9.4] following hint: "Count your lucky coppers that we
+[p189 s9.4] have seven choices on the menu for you."
+[p189 s9.4] Dexterity (Stealth) DC 15. The character blends
+[p189 s9.4] in with the crowd to eavesdrop on another table,
+[p189 s9.4] overhearing the patrons discussing how they must
+[p189 s9.4] have gotten a misprinted menu because the prices
+[p189 s9.4] don't seem right, or bemoaning the fact that the
+[p189 s9.4] menu doesn't list items in alphabetical order.
+[p189 s9.4] Intelligence (History) DC 15. The character recalls
+[p189 s9.4] stories of how secret messages used to be sent
+[p189 s9.4] through taverns using common items anyone
+[p189 s9.4] could access, such as menus.
+[p189 s9.4] Wisdom (Perception) DC 15. The character notices
+[p189 s9.4] the prices on the menu don't make much sense.
+[p189 s9.4] For example, why is rabbit stew so much cheaper
+[p189 s9.4] than corn and lentil stew?
+[p189 s9.8] CUSTOMIZING THE PUZZLE
+[p189 s2.8] hijk-
+[p189 s2.8] "Chimera" might not be the password but rather
+[p189 s2.8] a reference to something or someone else in the
+[p189 s2.8] tavern. Characters who solve the puzzle and suc
+[p189 s2.8] ceed on a DC 15 Wisdom (Perception) check might
+[p189 s2.8] notice another patron wearing a cloak pin shaped
+[p189 s2.8] like a chimera, or spot a shield emblazoned with a
+[p189 s2.8] chimera hanging on a wall that conceals a secret
+[p189 s2.8] door. Only after speaking to the patron or seeing
+[p189 s2.8] what's on the other side of the secret door do the
+[p189 s2.8] characters obtain the actual password, which can
+[p189 s2.8] be anything you want.
+[p189 s9.4] You can easily change "chimera" to something
+[p189 s9.4] else by swapping out menu items, choosing different
+[p189 s9.4] letters within the replacement items, and adjusting
+[p189 s9.4] the prices accordingly.
+[p189 s11.2] LOWERING THE DIFFICULTY
+[p189 s11.2] Other tavern patrons can provide additional hints
+[p189 s11.2] by talking among themselves in places where the
+[p189 s11.2] characters can overhear them. A patron might say
+[p189 s11.2] something like, "This inn keeps getting more expen
+[p189 s11.2] sive. With these fancy new meals, I'm surprised they
+[p189 s11.2] aren't charging a copper per letter!"
+[p189 s9.4] A too-helpful barmaid might take pity on the strug
+[p189 s9.4] gling characters and walk them through the various
+[p189 s9.4] menu items in the order that would allow them to
+[p189 s9.4] skip the anagram (ale and cheese pastry, brandied
+[p189 s9.4] ham and carrots, corn and lentil soup, dragonfire
+[p189 s9.4] mead, grilled fish and carrots, rabbit stew, and
+[p189 s9.4] seared boar and potatoes). She might even recom
+[p189 s9.4] mend that the characters "start with the ale and
+[p189 s9.4] cheese pastry, and continue on from there."

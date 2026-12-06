@@ -1,0 +1,23 @@
+# Painter's Supplies slice lines 68-90
+[p84 s9.0] PAINTER'S SUPPLIES
+[p84 s9.0] DC
+[p84 s9.0] 10
+[p84 s9.0] 15
+[p84 s9.4] Proficiency with painter's supplies represents your
+[p84 s9.4] ability to paint and draw. You also acquire an under-
+[p84 s9.4] standing of art history, which can aid you in examining
+[p84 s9.4] works of art.
+[p84 s10.1] Components. Painter's supplies include an easel, can-
+[p84 s10.1] vas, paints, brushes, charcoal sticks, and a palette.
+[p84 s10.0] Arcana, History, Religion. Your expertise aids you in
+[p84 s10.0] uncovering lore of any sort that is attached to a work of
+[p84 s10.0] art, s uch as the magical properties of a painting or the
+[p84 s10.0] origins of a strange mural found in a dungeon.
+[p84 s9.9] Investigation, Perception. When you inspect a
+[p84 s9.9] painting or a similar work of visual art, your knowledge
+[p84 s9.9] of the practices behind creating it can grant you addi-
+[p84 s9.9] tional insight.
+[p84 s10.1] Painting and Drawing. As part of a short or long rest,
+[p84 s10.1] you can produce a simple work of art. Although your
+[p84 s10.1] work might lack precision, you can capture a n image or
+[p84 s10.1] a scene, or make a quick copy of a piece of art you saw.

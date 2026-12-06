@@ -126,7 +126,10 @@
     "book": "tasha-s-cauldron-of-everything",
     "page": 120
    },
-   "rarity": "very rare"
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   }
   },
   {
    "name": "Alchemical Compendium",
@@ -139,12 +142,12 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "wizard"
    },
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "1d3 expended charges daily at dawn"
     }
    }
   },
@@ -202,7 +205,7 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "sorcerer"
    }
   },
   {
@@ -216,12 +219,12 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "wizard"
    },
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "1d3 expended charges daily at dawn"
     }
    }
   },
@@ -236,12 +239,12 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "wizard"
    },
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "1d3 expended charges daily at dawn"
     }
    }
   },
@@ -260,8 +263,9 @@
    "magic": {
     "charges": {
      "max": 12,
-     "recharge": "dawn"
-    }
+     "recharge": "all expended charges daily at dawn"
+    },
+    "bonus": 3
    }
   },
   {
@@ -272,7 +276,10 @@
     "book": "tasha-s-cauldron-of-everything",
     "page": 123
    },
-   "rarity": "varies"
+   "rarity": "varies",
+   "attunement": {
+    "required": true
+   }
   },
   {
    "name": "Bead of Nourishment",
@@ -305,12 +312,12 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "druid or warlock"
    },
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "1d3 expended charges daily at dawn"
     }
    }
   },
@@ -332,10 +339,13 @@
     "page": 123
    },
    "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
    "magic": {
     "charges": {
      "max": 10,
-     "recharge": "dawn"
+     "recharge": "all expended charges daily at dawn"
     }
    }
   },
@@ -393,7 +403,7 @@
    "rarity": "very rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "druid or warlock"
    }
   },
   {
@@ -457,7 +467,10 @@
     "book": "tasha-s-cauldron-of-everything",
     "page": 124
    },
-   "rarity": "uncommon"
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   }
   },
   {
    "name": "Crook of Rao",
@@ -470,6 +483,12 @@
    "rarity": "artifact",
    "attunement": {
     "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 6,
+     "recharge": "1d6 expended charges daily at dawn"
+    }
    }
   },
   {
@@ -483,7 +502,13 @@
    "rarity": "very rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "wizard"
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "1d3 expended charges daily at dawn"
+    }
    }
   },
   {
@@ -497,7 +522,7 @@
    "rarity": "common",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "warlock"
    }
   },
   {
@@ -515,7 +540,7 @@
    "magic": {
     "charges": {
      "max": 8,
-     "recharge": "dawn"
+     "recharge": "1d8 expended charges daily at dawn"
     }
    }
   },
@@ -530,7 +555,7 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "cleric"
+    "by": "cleric or paladin"
    },
    "magic": {
     "baseItem": "flail"
@@ -557,12 +582,12 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "wizard"
    },
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "1d3 expended charges daily at dawn"
     }
    }
   },
@@ -585,6 +610,9 @@
     "page": 127
    },
    "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
    "magic": {
     "bonus": 1
    }
@@ -600,7 +628,7 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "sorcerer"
    }
   },
   {
@@ -637,7 +665,7 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "sorcerer"
    }
   },
   {
@@ -650,7 +678,8 @@
    },
    "rarity": "uncommon",
    "attunement": {
-    "required": true
+    "required": true,
+    "by": "sorcerer"
    }
   },
   {
@@ -664,12 +693,12 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "wizard"
    },
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "1d3 expended charges daily at dawn"
     }
    }
   },
@@ -682,10 +711,13 @@
     "page": 129
    },
    "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "all expended charges daily at dawn"
     }
    }
   },
@@ -707,10 +739,14 @@
     "page": 129
    },
    "rarity": "uncommon",
+   "attunement": {
+    "required": true,
+    "by": "cleric or paladin"
+   },
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "all expended charges daily at dawn"
     }
    }
   },
@@ -735,7 +771,7 @@
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "all expended charges daily at dawn"
     }
    }
   },
@@ -750,7 +786,7 @@
    "rarity": "common",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "wizard"
    }
   },
   {
@@ -764,7 +800,13 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "wizard"
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "1d3 expended charges daily at dawn"
+    }
    }
   },
   {
@@ -779,7 +821,7 @@
    "magic": {
     "charges": {
      "max": 10,
-     "recharge": "dawn"
+     "recharge": "1d6 + 4 expended charges daily at dawn"
     }
    }
   },
@@ -795,7 +837,7 @@
    "magic": {
     "charges": {
      "max": 4,
-     "recharge": "dawn"
+     "recharge": "1d4 expended charges daily at dawn"
     }
    }
   },
@@ -807,7 +849,10 @@
     "book": "tasha-s-cauldron-of-everything",
     "page": 130
    },
-   "rarity": "common"
+   "rarity": "common",
+   "attunement": {
+    "required": true
+   }
   },
   {
    "name": "Instrument of Illusions",
@@ -837,7 +882,7 @@
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "all expended charges daily at dawn"
     }
    }
   },
@@ -852,12 +897,12 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "wizard"
    },
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "1d3 expended charges daily at dawn"
     }
    }
   },
@@ -869,7 +914,10 @@
     "book": "tasha-s-cauldron-of-everything",
     "page": 130
    },
-   "rarity": "very rare"
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   }
   },
   {
    "name": "Lock of Trickery",
@@ -914,7 +962,7 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "bard"
    }
   },
   {
@@ -925,7 +973,10 @@
     "book": "tasha-s-cauldron-of-everything",
     "page": 132
    },
-   "rarity": "common"
+   "rarity": "common",
+   "attunement": {
+    "required": true
+   }
   },
   {
    "name": "Mighty Servant of Leuk-o",
@@ -986,7 +1037,8 @@
    },
    "rarity": "uncommon",
    "attunement": {
-    "required": true
+    "required": true,
+    "by": "druid or ranger"
    }
   },
   {
@@ -1020,7 +1072,7 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "sorcerer"
    }
   },
   {
@@ -1054,12 +1106,12 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "wizard"
    },
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "1d3 expended charges daily at dawn"
     }
    }
   },
@@ -1114,12 +1166,12 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "wizard"
    },
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "1d3 expended charges daily at dawn"
     }
    }
   },
@@ -1134,7 +1186,7 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "bard"
    }
   },
   {
@@ -1168,7 +1220,7 @@
    "rarity": "common",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "spellcaster"
    }
   },
   {
@@ -1195,7 +1247,7 @@
    "rarity": "rare",
    "attunement": {
     "required": true,
-    "by": "a"
+    "by": "sorcerer"
    }
   },
   {
@@ -1209,7 +1261,7 @@
   },
   {
    "name": "Shield of Expression",
-   "kind": "magic-armor",
+   "kind": "shield",
    "summary": "Shield bearing a face whose expression you can change as a bonus action.",
    "source": {
     "book": "xanathar-s-guide-to-everything",
@@ -1294,7 +1346,7 @@
    "magic": {
     "charges": {
      "max": 10,
-     "recharge": "dawn"
+     "recharge": "1d6 + 4 expended charges daily at dawn"
     }
    }
   },
@@ -1309,7 +1361,8 @@
    "rarity": "common",
    "magic": {
     "charges": {
-     "max": 10
+     "max": 10,
+     "recharge": "1d6 + 4 expended charges daily at dawn"
     }
    }
   },
@@ -1424,7 +1477,7 @@
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "all expended charges daily at dawn"
     }
    }
   },
@@ -1436,10 +1489,11 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 141
    },
+   "rarity": "common",
    "magic": {
     "charges": {
      "max": 7,
-     "recharge": "dawn"
+     "recharge": "1d6 + 1 expended charges daily at dawn"
     }
    }
   },
@@ -1455,7 +1509,7 @@
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "all expended charges daily at dawn"
     }
    }
   },
@@ -1471,7 +1525,7 @@
    "magic": {
     "charges": {
      "max": 3,
-     "recharge": "dawn"
+     "recharge": "all expended charges daily at dawn"
     }
    }
   },

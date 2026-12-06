@@ -1,0 +1,486 @@
+# Hill Encounters (xanathar-s-guide-to-everything pp102-104) tables=[{'kind': 'tiers', 'name': 'Hill Encounters'}]
+[p102 s43.2] -
+[p102 s8.7] dlOO
+[p102 s8.8] 20-21
+[p102 s8.8] 22-24
+[p102 s9.0] 25-28
+[p102 s9.0] 29-32
+[p102 s9.0] 33-36
+[p102 s9.0] 37-40
+[p102 s9.0] 41-44
+[p102 s9.0] 45-46
+[p102 s9.0] 47-48
+[p102 s9.0] 49-50
+[p102 s9.0] 51-52
+[p102 s9.0] 53-54
+[p102 s9.0] 55-58
+[p102 s9.0] 59-62
+[p102 s9.0] 63-66
+[p102 s9.0] 67-70
+[p102 s9.0] 71-74
+[p102 s9.0] 75-76
+[p102 s9.0] 77-78
+[p102 s9.0] 79-80
+[p102 s9.0] 81-82
+[p102 s9.0] 83-84
+[p102 s9.0] 85-87
+[p102 s9.0] 88-90
+[p102 s8.2] 91-92
+[p102 s8.2] 93-94
+[p102 s8.8] 95-96
+[p102 s8.8] 97
+[p102 s8.8] 98-99
+[p102 s8.8] 00
+[p102 s8.8] Encounter
+[p102 s8.8] 1d6 elephants
+[p102 s8.8] A stretch of land littered with rotting war ma-
+[p102 s8.8] chines, bones, and banners of forgotten armies
+[p102 s8.8] 1d8 + l bugbears
+[p102 s8.8] l gnoll pack lord with 1d4 + l giant hyenas
+[p102 s8.8] 2d4 scarecrows
+[p102 s8.8] ldl2 lions
+[p102 s8.8] l d l 0 thri-kreen
+[p102 s8.8] l allosaurus
+[p102 s8.8] l tiger
+[p102 s8.8] 1d2 giant eagles or 1d2 giant vultures
+[p102 s8.8] l goblin boss with 2d4 goblins
+[p102 s8.8] 1d2 pegasi
+[p102 s8.8] l ankylosaurus
+[p102 s8.8] 1d2 couatls
+[p102 s8.8] l ore Eye ofGruumsh with 1d8 + l ores
+[p102 s8.8] 2d4 hippogriffs
+[p102 s8.8] 1d4 + l rhinoceroses
+[p102 s8.8] l hobgoblin captain with 2d6 hobgoblins
+[p102 s8.8] 1d3 phase spiders
+[p102 s8.8] 1d6 + 2 giant boars
+[p102 s8.8] 2d4 giant elk
+[p102 s8.8] 1d4 ogres and 1d4 orogs
+[p102 s8.8] A hot wind that carries the stench of rot
+[p102 s8.8] 1d3 weretigers
+[p102 s8.8] 1 bulette
+[p102 s8.8] A tribe of 2d20 + 20 nomads (tribal warriors) on
+[p102 s8.8] riding horses following a herd of antelope (deer).
+[p102 s8.8] The nomads are willing to trade food, leather, and
+[p102 s8.8] information fo r weapons.
+[p102 s8.8] 1d6 + 2 wereboars
+[p102 s8.8] l young gold dragon
+[p102 s8.8] 1d4 triceratops
+[p102 s8.8] 1d3 tyrannosaurus rexes
+[p102 s8.4] GRASSLAND ENCOUNTERS (LEVELS 11-16)
+[p102 s8.8] dlOO
+[p102 s8.8] Encounter
+[p102 s8.2] 01-05
+[p102 s8.2] 3d6 wereboars
+[p102 s8.2] 06-10
+[p102 s8.2] 2dl0 gnoll fangs ofYeenoghu
+[p102 s8.0] 11-15
+[p102 s8.0] 1d4bulettes
+[p102 s8.0] 16-17
+[p102 s8.0] An old road of paved stones, partly reclaimed by
+[p102 s8.0] wilderness, that travels for 1d8 miles in either di-
+[p102 s8.8] rection before ending
+[p102 s8.8] 18-27
+[p102 s8.8] 28-30
+[p102 s8.8] 31-40
+[p102 s8.2] 41-46
+[p102 s8.2] 47-56
+[p102 s8.2] 57-61
+[p102 s8.2] 62-66
+[p102 s8.2] 67-69
+[p102 s8.8] l dl 2 couatls
+[p102 s8.8] A witch (mage) dwelling in a crude hut. She offers
+[p102 s8.8] potions of healing, antitoxins, and other consum-
+[p102 s8.8] able items for sale in exchange for food and news.
+[p102 s8.8] 2dl0 elephants
+[p102 s8.8] 2d4 weretigers
+[p102 s8.8] 1d8 + l cyclopes
+[p102 s8.8] 1d3 chimeras
+[p102 s8.8] 5 triceratops
+[p102 s8.8] A giant hole 50 feet across that descends nearly
+[p102 s8.8] 500 feet before opening into an empty cave
+[p102 s8.7] dlOO
+[p102 s8.8] 70-79
+[p102 s8.8] 80-88
+[p102 s8.8] 89-90
+[p102 s8.0] 91-96
+[p102 s8.0] 97-99
+[p102 s8.8] 00
+[p102 s8.8] Encounter
+[p102 s8.8] 1d4 + 3 gorgons
+[p102 s8.8] 1d3 young gold dragons
+[p102 s8.8] A circular section of grass nearly a quarter-mile
+[p102 s8.8] across that appears to have been pressed down;
+[p102 s8.8] 1d4 more such circles connected by lines can be
+[p102 s8.8] seen from overhead.
+[p102 s8.8] 2d4 tyrannosaurus rexes
+[p102 s8.8] l adult gold dragon
+[p102 s8.8] l ancient gold dragon
+[p102 s8.4] GRASSLAND ENCOUNTERS (LEVELS 17-20)
+[p102 s8.8] dl OO
+[p102 s8.8] Encounter
+[p102 s8.8] 01-10
+[p102 s8.8] 11-20
+[p102 s8.8] 21-25
+[p102 s8.8] 2d6 triceratops
+[p102 s8.8] ldlO gorgons
+[p102 s8.8] 2d6 hyenas feeding on the carcass of a dead
+[p102 s8.8] dinosaur
+[p102 s8.8] 26-35
+[p102 s8.8] 3d6 bulettes
+[p102 s8.8] 36-40
+[p102 s8.8] 41-50
+[p102 s8.8] 51-60
+[p102 s8.0] 61-65
+[p102 s8.8] 66-75
+[p102 s8.8] 76-80
+[p102 s8.9] 81-90
+[p102 s8.9] 91-96
+[p102 s8.9] 97-99
+[p102 s8.9] 00
+[p102 s8.8] A fiery chariot that races across the sky
+[p102 s8.9] 1d3 young gold dragons
+[p102 s8.9] 2d4 cyclopes
+[p102 s8.9] A valley where all the grass has died and the
+[p102 s8.9] ground is littered with stumps and fallen tree
+[p102 s8.9] trunks, all petrified
+[p102 s8.8] 2dl0 bugbears with 4d6 goblins and 2d10 wolves
+[p102 s8.8] A friendly adventuring party of 1d6 + 1 characters
+[p102 s8.8] of varying races, classes, and levels (average level
+[p102 s8.8] 1d6 + 2). They share information about their recent
+[p102 s8.8] travels.
+[p102 s9.3] ldl2 chimeras
+[p102 s9.3] 1d6 + 2 tyrannosaurus rexes
+[p102 s9.3] 1 adult gold dragon
+[p102 s9.3] l ancient gold dragon
+[p102 s8.9] HILL ENCOUNTERS (LEVELS 1-4)
+[p102 s8.8] dlOO
+[p102 s8.8] Encounter
+[p102 s8.2] 01
+[p102 s8.2] l eagle
+[p102 s8.2] 02-03
+[p102 s8.2] 2d4 baboons
+[p102 s8.2] 04-06
+[p102 s8.2] 1d6 bandits
+[p102 s8.2] 07
+[p102 s8.2] 1d4 vultures
+[p102 s8.2] 08
+[p102 s8.2] ldlO commoners
+[p102 s8.8] 09
+[p102 s8.8] l raven
+[p102 s8.8] 10
+[p102 s8.8] l poisonous snake
+[p102 s8.0] 11-13
+[p102 s8.0] 2d6 bandits or 2d6 tribal warriors
+[p102 s8.6] 14
+[p102 s8.6] 2d8 goats
+[p102 s8.6] 15
+[p102 s8.6] 1d6 + 4 blood hawks
+[p102 s8.6] 16
+[p102 s8.6] 1d4 + 3 giant weasels
+[p102 s8.4] 17-18
+[p102 s8.4] 1d3 guards with 1d2 mastiffs and l mule
+[p102 s8.8] 19-20
+[p102 s8.8] 1d6 + 5 hyenas
+[p102 s8.8] 21-22
+[p102 s8.8] 2d4 stirges
+[p102 s7.4] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p103 s8.8] dlOO
+[p103 s8.8] Encounter
+[p103 s8.8] HILL ENCOUNTERS (LEVELS 5-10)
+[p103 s8.9] 23-25
+[p103 s8.9] An empty cave littered with bones
+[p103 s8.9] dlOO
+[p103 s8.9] Encounter
+[p103 s8.8] 26
+[p103 s8.8] l pseudodragon or 1d3 giant owls
+[p103 s8.8] 01
+[p103 s8.8] 1d4 pegasi or 1d3 perytons
+[p103 s8.8] 27
+[p103 s8.8] l lion or l panther (cougar)
+[p103 s8.8] 02
+[p103 s8.8] 1d6 + 2 giant goats
+[p103 s9.0] 28-30
+[p103 s9.0] 2d8 kobolds
+[p103 s9.0] 03
+[p103 s9.0] l manticore
+[p103 s8.3] 31
+[p103 s8.3] l hippogriff
+[p103 s8.3] 04
+[p103 s8.3] 1d8 +l gnolls or 1d8 + l hobgoblins
+[p103 s8.9] 32-34
+[p103 s8.9] 2d4 goblins
+[p103 s8.9] 05
+[p103 s8.9] 1d4 lions
+[p103 s8.7] 35
+[p103 s8.7] l worg
+[p103 s8.7] 06
+[p103 s8.7] 1d6 + 2 worgs
+[p103 s8.8] 36
+[p103 s8.8] 1d3 swarms of bats or 1d3 swarms of ravens
+[p103 s8.8] 07
+[p103 s8.8] 1d4 brown bears
+[p103 s8.7] 37
+[p103 s8.7] 1 giant eagle
+[p103 s8.7] 08
+[p103 s8.7] 3d6 axe beaks
+[p103 s8.8] 38-40
+[p103 s8.8] An old dwarf sitting on a stump, whittling a piece
+[p103 s8.8] 09
+[p103 s8.8] 1 half-ogre with 2d6 ores
+[p103 s8.8] of wood
+[p103 s8.8] 10
+[p103 s8.8] 2dl0 winged kobolds
+[p103 s8.8] 41
+[p103 s8.8] 1d4 elk
+[p103 s8.8] 11-12
+[p103 s8.8] l goblin boss with 1d4 dire wolves and 2d6 goblins
+[p103 s8.8] 42
+[p103 s8.8] 1d4 winged kobolds with 1d6 kobolds
+[p103 s8.8] 13
+[p103 s8.8] 1d6 giant elk
+[p103 s8.8] 43
+[p103 s8.8] 1d6 + 2 giant wolf spiders
+[p103 s8.8] 14-15
+[p103 s8.8] 1d8 + l giant eagles
+[p103 s8.8] 44-45
+[p103 s8.8] 2d4 wolves
+[p103 s8.8] 16-17
+[p103 s8.8] 1d4 phase spiders
+[p103 s8.8] 46
+[p103 s8.8] l swarm ofinsects
+[p103 s8.8] 18-19
+[p103 s8.8] l gnoll pack lord with 2d4 giant hyenas
+[p103 s8.8] 47
+[p103 s8.8] 1d8 + l axe beaks
+[p103 s8.8] 20
+[p103 s8.8] 2d4 hippogriffs
+[p103 s8.8] 48-49
+[p103 s8.8] l brown bear or 1d3 boars
+[p103 s8.8] 21-25
+[p103 s8.8] A 15-foot-tall stone statue of a dwarf warrior that
+[p103 s8.8] so
+[p103 s8.8] l scout
+[p103 s8.8] has been tipped over on its side
+[p103 s8.3] 51
+[p103 s8.3] l ogre
+[p103 s8.3] 26-27
+[p103 s8.3] 2d4 orogs
+[p103 s8.8] 52-53
+[p103 s8.8] 2d4 gnolls
+[p103 s8.8] 28-29
+[p103 s8.8] 1d4 + l griffons
+[p103 s8.8] 54
+[p103 s8.8] l giant elk
+[p103 s8.8] 30-31
+[p103 s8.8] 1d6 + 2 harpies
+[p103 s8.7] 55
+[p103 s8.7] 1d3 + l harpies
+[p103 s8.7] 32-33
+[p103 s8.7] l ore Eye ofGruumsh with 2d6 + 3 ores
+[p103 s8.8] 56
+[p103 s8.8] l werewolf
+[p103 s8.8] 34-35
+[p103 s8.8] 1d4 + 3 giant boars
+[p103 s8.8] 57-58
+[p103 s8.8] 2d4 ores
+[p103 s8.8] 36-40
+[p103 s8.8] A stone door set into the side of a steep hill, open-
+[p103 s8.8] 59
+[p103 s8.8] 1d4 half-ogres
+[p103 s8.8] ing onto l 5 feet of descending stairs that end at a
+[p103 s8.8] 60
+[p103 s8.8] l druid or l veteran
+[p103 s8.8] cave-in
+[p103 s8.8] 61-63
+[p103 s8.8] The corpse of an adventurer that ca rries an intact
+[p103 s8.8] 41-42
+[p103 s8.8] 1d3 green hags
+[p103 s8.8] explorer's pack and lies atop a longsword
+[p103 s8.8] 43-44
+[p103 s8.8] 1d4 werewolves
+[p103 s8.8] 64
+[p103 s8.8] l green hag
+[p103 s8.8] 45-46
+[p103 s8.8] 1d6 + 2 ogres
+[p103 s8.6] 65-66
+[p103 s8.6] 1d3 dire wolves
+[p103 s8.6] 47-48
+[p103 s8.6] l hobgoblin captain with 2d8 hobgoblins
+[p103 s8.8] 67-68
+[p103 s8.8] A small cemetery containing 2d6 graves
+[p103 s8.8] 49-50
+[p103 s8.8] l bandit captain with 3d6 bandits
+[p103 s8.8] 69-70
+[p103 s8.8] l hobgoblin captain with 2d4 hobgoblins
+[p103 s8.8] 51-54
+[p103 s8.8] l chimera
+[p103 s8.2] 71
+[p103 s8.2] 2d4 giant goats
+[p103 s8.2] 55-58
+[p103 s8.2] 1d4 ettins
+[p103 s8.0] 72
+[p103 s8.0] l manticore
+[p103 s8.0] 59-62
+[p103 s8.0] 1d6 + 2 veterans with 2d6 berserkers
+[p103 s8.8] 73-74
+[p103 s8.8] 1d6 + 2 hobgoblins
+[p103 s8.8] 63-65
+[p103 s8.8] An abandoned wooden hut
+[p103 s8.6] 75
+[p103 s8.6] 1 phase spider
+[p103 s8.6] 66-69
+[p103 s8.6] 1 galeb duhr
+[p103 s8.8] 76-78
+[p103 s8.8] A pile of droppings from a very large bird
+[p103 s8.8] 70-73
+[p103 s8.8] 1 bulette
+[p103 s8.6] 79
+[p103 s8.6] 1 gnoll fang ofYeenoghu
+[p103 s8.6] 74-77
+[p103 s8.6] 1 wyvern
+[p103 s8.8] 80
+[p103 s8.8] 1d3 giant boars
+[p103 s8.8] 78-80
+[p103 s8.8] 2d6 + 10 goats with 1 herder (tribal warrior)
+[p103 s8.5] 81
+[p103 s8.5] 1 gnoll pack lord with 1d3 giant hyenas
+[p103 s8.5] 81-82
+[p103 s8.5] 1d3 hill giants
+[p103 s8.8] 82
+[p103 s8.8] 1 bandit captain with 2d4 bandits
+[p103 s8.8] 83-84
+[p103 s8.8] 2d4 wereboars
+[p103 s8.8] 83
+[p103 s8.8] 1 ore Eye ofGruumsh with 1d8 + 2 ores
+[p103 s8.8] 85-86
+[p103 s8.8] 1d4 revenants
+[p103 s8.8] 84
+[p103 s8.8] 1d3 orogs or 1d4 berserkers
+[p103 s8.8] 87-88
+[p103 s8.8] 1d2 gorgons
+[p103 s8.8] 85-86
+[p103 s8.8] 1 ettin or 1 wereboar
+[p103 s8.8] 89-90
+[p103 s8.8] 1d8 + 1 gnoll fangs ofYeenoghu
+[p103 s8.8] 87-88
+[p103 s8.8] 1 goblin boss with 2d6 goblins
+[p103 s8.8] 91-93
+[p103 s8.8] 1d4 cyclopes
+[p103 s8.8] 89
+[p103 s8.8] 1d3 griffons
+[p103 s8.8] 94-96
+[p103 s8.8] 1 young red dragon
+[p103 s8.8] 90
+[p103 s8.8] 1d3 perytons or 1d4 pegasi
+[p103 s8.8] 97-98
+[p103 s8.8] 1d4 stone giants
+[p103 s8.8] 91-96
+[p103 s8.8] 1d3 trolls
+[p103 s8.8] 99
+[p103 s8.8] 1d3 young copper dragons
+[p103 s8.8] 97-99
+[p103 s8.8] 1 cyclops
+[p103 s8.8] 00
+[p103 s8.8] 1 roe
+[p103 s8.8] 00
+[p103 s8.8] 1 stone giant
+[p104 s8.7] HILL ENCOUNTERS (LEVELS 11-16)
+[p104 s8.8] dlOO
+[p104 s8.8] 01
+[p104 s8.8] 02-04
+[p104 s8.8] 05-07
+[p104 s8.8] 08-10
+[p104 s8.0] 11-14
+[p104 s8.6] 15-18
+[p104 s8.6] 19-22
+[p104 s8.6] 23-24
+[p104 s8.9] 25-28
+[p104 s8.9] 29-32
+[p104 s8.9] 33-36
+[p104 s8.9] 37-38
+[p104 s9.1] 39-42
+[p104 s9.1] 43-46
+[p104 s8.6] 47-50
+[p104 s8.0] 51-54
+[p104 s8.0] 55-58
+[p104 s8.0] 59-62
+[p104 s8.0] 63-65
+[p104 s9.1] 66-69
+[p104 s9.1] 70-73
+[p104 s8.8] Encounter
+[p104 s8.8] 2d8 manticores or 2d8 phase spiders
+[p104 s8.8] 1d6 green hags with 1d6 wyverns
+[p104 s8.8] l hobgoblin captain with l hill giant and 4dl0
+[p104 s8.8] hobgoblins
+[p104 s8.8] 2d6 + 3 werewolves
+[p104 s8.8] 1d6 + 2 ettins
+[p104 s8.8] l d 3 bu lettes
+[p104 s8.8] 1d4 werebears
+[p104 s8.8] A stream of smoke emerging from a small chimney
+[p104 s8.8] in the hillside
+[p104 s9.3] 1d4 wyverns
+[p104 s9.3] 1d8 + l wereboars
+[p104 s9.3] 1d3 revenants
+[p104 s9.3] A mild earthquake that shakes the region for 1d20
+[p104 s9.3] seconds
+[p104 s9.3] 1d3 chimeras
+[p104 s9.3] 1d4 gorgons
+[p104 s9.3] 1d6 + 2 gnoll fangs ofYeenoghu
+[p104 s9.3] 1d4 hill giants
+[p104 s9.3] l young red dragon
+[p104 s9.3] 1d3 + l galeb duhr
+[p104 s9.3] 2dl0 dwarf miners (commoners), whistling as they
+[p104 s9.3] march toward their mine
+[p104 s9.3] 1d3 young copper dragons
+[p104 s6.5] l
+[p104 s6.5] 1d4 trolls
+[p104 s8.6] 74-77
+[p104 s8.6] 1d3 cyclopes
+[p104 s8.8] dlOO
+[p104 s8.8] 78-80
+[p104 s8.3] 81-85
+[p104 s8.3] 86-90
+[p104 s8.2] 91-96
+[p104 s8.2] 97-99
+[p104 s8.2] 00
+[p104 s8.8] Encounter
+[p104 s8.8] 1d3 nobles with 1d4 scouts prospecting for gold
+[p104 s8.8] l adult copper dragon
+[p104 s8.8] 2d4 stone giants
+[p104 s8.8] 1d4 roes
+[p104 s8.8] l adult red dragon
+[p104 s8.8] l ancient copper dragon
+[p104 s8.7] HILL ENCOUNTERS (LEVELS 17-20)
+[p104 s8.7] dlOO
+[p104 s8.2] 01
+[p104 s8.2] 02-05
+[p104 s8.2] 06-10
+[p104 s7.8] 11-15
+[p104 s7.8] 16-20
+[p104 s8.0] 21-25
+[p104 s9.0] 26-30
+[p104 s9.0] 31-35
+[p104 s9.0] 36-40
+[p104 s8.8] 41-45
+[p104 s8.8] 46-50
+[p104 s7.8] 51-55
+[p104 s7.8] 56-60
+[p104 s8.2] 61-65
+[p104 s8.8] Encounter
+[p104 s8.8] 1d2 roes
+[p104 s8.8] l young red dragon
+[p104 s8.8] 2d6 ettins
+[p104 s8.8] 1d4 bulettes
+[p104 s8.8] l dl 0 revenants
+[p104 s8.8] The white outline of an enormous horse carved
+[p104 s8.8] into the side of a high hill
+[p104 s8.8] 1d6 + l gorgons
+[p104 s8.8] 2d4 + l trolls
+[p104 s8.8] The scorched remains of 2dl0 humanoids littering
+[p104 s8.8] a hillside
+[p104 s8.8] 2d4 hill giants
+[p104 s8.8] 1d6 + 2 werebears
+[p104 s8.8] 2d4 galeb duhr
+[p104 s8.8] 1d4 + 2 wyverns
+[p104 s8.8] A massive boulder partly buried in the earth as if it
+[p104 s8.8] fell or was thrown there

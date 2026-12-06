@@ -1,0 +1,35 @@
+# Poisoner's Kit slice lines 94-128
+[p84 s9.0] POISONER'S KIT
+[p84 s9.0] DC
+[p84 s9.1] 10
+[p84 s9.1] 20
+[p84 s9.4] A poisoner's kit is a favored resource for thieves, assas-
+[p84 s9.4] sins, and others who engage in skulduggery. It allows
+[p84 s9.4] you to apply poisons and create them from various
+[p84 s9.8] materials. Your knowledge of poisons also helps you
+[p84 s9.8] treat them.
+[p84 s10.1] Components. A poisoner's kit includes glass vials, a
+[p84 s10.1] mortar and pestle, chemicals, and a glass stirring rod.
+[p84 s9.9] History. Your training with poisons can help you
+[p84 s9.9] when you try to recall facts about infamous poisonings.
+[p84 s9.9] Investigation, Perception. Your knowledge of poisons
+[p84 s9.9] has taught you to handle those substances carefully,
+[p84 s9.9] giving you an edge when you inspect poisoned objects or
+[p84 s9.5] try to extract clues from events that involve poison.
+[p84 s10.0] Medicine. When you treat the victim of a poison, your
+[p84 s10.0] knowledge grants you added insight into how to provide
+[p84 s10.0] the best care to your patient.
+[p84 s10.0] Nature, Survival. Working with poisons enables
+[p84 s10.0] you to acquire lore about which plants and animals are
+[p84 s9.4] poisonous.
+[p84 s10.1] Handle Poison. Your proficiency allows you to handle
+[p84 s10.1] and apply a poison without risk of exposing yourself to
+[p84 s10.1] its effects.
+[p84 s8.3] POISONER'S TOOLS
+[p84 s8.4] Activity
+[p84 s8.4] Spot a poisoned object
+[p84 s8.6] Determine the effects of a poison
+[p84 s9.1] DC
+[p84 s9.3] 10
+[p84 s9.3] 20
+[p84 s7.4] CHAPTER 2 I DUNGEON MASTER'S TOOLS

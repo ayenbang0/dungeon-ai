@@ -1,0 +1,961 @@
+{
+ "_about": "Own-words condensed text for tools/extract/monsters-toa-tyranny.py. Per monster: summary, traits/actions/reactions/legendary keyed by the printed item name (a repeated name gets ' #2'), legendary_intro, display (output names for items titled only by cost or by head). A null action text means the line is generated from the parsed numbers of a plain attack. '_shared' holds boilerplate trait text used when a monster has no own entry for that trait.",
+ "_shared": {
+  "Amphibious": "Breathes both air and water.",
+  "Pack Tactics": "Has advantage on an attack roll when an ally that isn't incapacitated is within 5 feet of the target.",
+  "Keen Smell": "Advantage on Wisdom (Perception) checks that use smell.",
+  "Magic Resistance": "Advantage on saving throws against spells and other magical effects.",
+  "Sunlight Sensitivity": "In sunlight it has disadvantage on attack rolls and on sight-based Wisdom (Perception) checks.",
+  "Dragon Fanatic": "Advantage on saves against being charmed or frightened; while it can see a dragon or a higher-ranking Cult of the Dragon member friendly to it, it ignores those conditions entirely.",
+  "Plant Camouflage": "Advantage on Dexterity (Stealth) checks in terrain thick with plant life.",
+  "Feline Agility": "When it moves on its turn in combat it can double its speed until the turn ends; it can't do this again until it spends a turn moving 0 feet.",
+  "Limited Flight": "As a bonus action it gains a 30-foot flying speed until the end of its turn."
+ },
+ "Acererak": {
+  "summary": "The ancient lich behind the death curse and the Tomb of the Nine Gods; a 20th-level wizard who commands a sphere of annihilation and rebuilds himself beside his hidden phylactery. This is Acererak in his archlich body as printed in Tomb of Annihilation, not the Monster Manual's demilich variant of the same name.",
+  "traits": {
+   "Special Equipment": "Carries the Staff of the Forgotten One, wears a talisman of the sphere, and controls a sphere of annihilation.",
+   "Legendary Resistance (3/Day)": "Three times a day, turns a failed saving throw into a success.",
+   "Rejuvenation": "At 0 hit points his body crumbles to dust, leaving his gear; 1d10 days later he re-forms at full hit points within 5 feet of his hidden phylactery.",
+   "Spellcasting": "20th-level wizard using Intelligence (save DC 23, +15 to hit with spell attacks). His cantrips and his 1st- to 3rd-level spells can be cast at will; higher levels use slots (three each of 4th-7th, two each of 8th and 9th).",
+   "Turn Resistance": "Advantage on saves against effects that turn undead."
+  },
+  "actions": {
+   "Paralyzing Touch": "Melee spell attack, +8 to hit, reach 5 ft., one creature. Hit: 3d6 cold damage, and the target must pass a DC 20 Constitution save or be paralyzed for 1 minute, repeating the save at the end of each of its turns.",
+   "Staff (+3 Quarterstaff)": "Melee weapon attack, +11 to hit, reach 5 ft. Hit: 1d6+4 bludgeoning (1d8+4 two-handed) plus 3d6 necrotic.",
+   "Invoke Curse": "Spends 1 staff charge to curse a creature within 60 feet unless it passes a DC 23 Constitution save: it can't regain hit points and is vulnerable to necrotic damage until greater restoration, remove curse or similar magic lifts it."
+  },
+  "legendary_intro": "Takes 3 legendary actions per round, one at a time at the end of another creature's turn; spent actions return at the start of his turn.",
+  "legendary": {
+   "At-Will Spell": "Casts one of his at-will spells.",
+   "Melee Attack": "Uses Paralyzing Touch or makes one staff attack.",
+   "Frightening Gaze (Costs 2 Actions)": "One creature within 10 feet must pass a DC 20 Wisdom save or be frightened for 1 minute (repeat save each turn); a creature that succeeds or recovers is immune to the gaze for 24 hours.",
+   "Talisman of the Sphere (Costs 2 Actions)": "Moves his sphere of annihilation up to 90 feet.",
+   "Disrupt Life (Costs 3 Actions)": "Every creature within 20 feet makes a DC 20 Constitution save, taking 12d6 necrotic damage on a failure or half on a success."
+  }
+ },
+ "Albino Dwarf Warrior": {
+  "summary": "A pale, sun-shy dwarf of the Chultan jungle tribes, fighting with thrown or swung handaxes.",
+  "traits": {
+   "Dwarven Resilience": "Advantage on saving throws against poison."
+  },
+  "actions": {
+   "Handaxe": null
+  }
+ },
+ "Aldani (Lobsterfolk)": {
+  "summary": "A shy, shape-changing lobsterfolk that lives in Chult's lakes and rivers and grapples foes with its pincers.",
+  "traits": {},
+  "actions": {
+   "Multiattack": "Two claw attacks.",
+   "Claw": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1d8+1 slashing and the target is grappled (escape DC 11); each of its two claws can hold one target."
+  }
+ },
+ "Almiraj": {
+  "summary": "A timid, rabbit-like beast with a single horn; it flees more often than it fights.",
+  "traits": {
+   "Keen Senses": "Advantage on Wisdom (Perception) checks that use hearing or sight."
+  },
+  "actions": {
+   "Horn": null
+  }
+ },
+ "Ambush Drake": {
+  "summary": "A small, wingless dragon bred by the Cult of the Dragon to hunt in packs and strike from hiding.",
+  "traits": {
+   "Surprise Attack": "If it surprises a creature and hits it in the first round of combat, the attack deals an extra 2d6 damage."
+  },
+  "actions": {
+   "Bite": null
+  }
+ },
+ "Ankylosaurus Zombie": {
+  "summary": "A slow, barely aware undead ankylosaurus that clubs foes with its tail.",
+  "traits": {
+   "Undead Fortitude": "When damage drops it to 0 hit points it makes a Constitution save (DC 5 + the damage) to stay at 1 hit point instead, unless the damage was radiant or from a critical hit."
+  },
+  "actions": {
+   "Tail": "Melee weapon attack, +6 to hit, reach 10 ft. Hit: 4d6+4 bludgeoning, and a creature must pass a DC 14 Strength save or fall prone."
+  }
+ },
+ "Artus Cimber": {
+  "summary": "A century-old adventurer kept young by the Ring of Winter, searching Chult for Alisanda; he fights with the magic dagger Bookmark and wields the ring's icy powers.",
+  "traits": {
+   "Special Equipment": "Wears the Ring of Winter, which hides him and itself from divination and scrying and, while attuned, stops his aging and makes him immune to cold. Wields Bookmark, a +3 dagger; as a bonus action it can light or darken a 20-foot glow, point north like a compass, cast dimension door once per dawn, or cast compulsion once per dawn (DC 15, range 90 feet, beast spiders only)."
+  },
+  "actions": {
+   "Multiattack": "Three attacks with Bookmark or his longbow.",
+   "Bookmark (+3 Dagger)": null,
+   "Longbow": null,
+   "Ring of Winter": "The ring holds 12 charges, refilled at dawn. 1 charge: chill a 120-foot-radius sphere within 300 feet, dropping 20 degrees per minute down to -30 °F until he ends it. Or cast spells from it (save DC 17): Bigby's hand made of ice (2), cone of cold (2), flesh to ice (3), ice storm (2), Otiluke's freezing sphere (3), sleet storm (1), spike growth with ice spikes (1), wall of ice (2). Or create an inanimate ice object (2) or an ice construct modeled on a beast of challenge 2 or less (4), which appears within 60 feet and melts after 24 hours or at 0 hit points."
+  }
+ },
+ "Assassin Vine": {
+  "summary": "A carnivorous vine that lies still among ordinary plants, then strangles and poisons whatever wanders within reach.",
+  "traits": {
+   "False Appearance": "While motionless it looks like an ordinary plant."
+  },
+  "actions": {
+   "Constrict": "Melee weapon attack, +6 to hit, reach 20 ft., one creature. Hit: 2d6+4 bludgeoning and the target is grappled (escape DC 14) and restrained, taking 6d6 poison at the start of each of its turns; only one target at a time.",
+   "Entangling Vines": "Animates plants in a 15-foot square within 30 feet, making it difficult terrain; creatures there must pass a DC 13 Strength save or be restrained (DC 13 Strength (Athletics) check as an action to escape). Lasts 1 minute or until the vine dies or uses this again."
+  }
+ },
+ "Atropal": {
+  "summary": "A stillborn godling of undeath tethered to negative energy; it drains life, summons wraiths and saps the living with its aura.",
+  "traits": {
+   "Negative Energy Aura": "Creatures within 30 feet can't regain hit points and take 3d6 necrotic damage when they start their turn there. A vorpal sword can sever its umbilical cord instead of dealing damage, ending this aura.",
+   "Turn Resistance Aura": "It and other undead within 30 feet have advantage on saves against turning."
+  },
+  "actions": {
+   "Touch": null,
+   "Ray of Cold": null,
+   "Life Drain": "One creature within 120 feet makes a DC 19 Constitution save, taking 8d8 necrotic on a failure or half on a success; the atropal heals half the damage dealt.",
+   "Summon Wraith": "Summons an obedient wraith within 30 feet; it vanishes at 0 hit points or when the atropal dies."
+  },
+  "legendary_intro": "Takes 3 legendary actions per round, one at a time at the end of another creature's turn; spent actions return at the start of its turn.",
+  "legendary": {
+   "Touch": "Makes one touch attack.",
+   "Ray of Cold (Costs 2 Actions)": "Uses Ray of Cold.",
+   "Wail (Costs 3 Actions)": "Every creature within 120 feet that hears it must pass a DC 19 Constitution save or gain 1 level of exhaustion."
+  }
+ },
+ "Azbara Jos": {
+  "summary": "A Red Wizard of Thay and evoker advising the Cult of the Dragon, who shapes his blasts to spare allies.",
+  "traits": {
+   "Special Equipment": "Carries two scrolls of mage armor.",
+   "Potent Cantrips": "When his evocation cantrip misses or the target saves, the target still takes half the cantrip's damage but no other effect.",
+   "Sculpt Spells": "When casting an evocation that affects creatures he can see, he can pick 1 + the spell's level of them to automatically succeed on their saves and take no damage where they would take half.",
+   "Spellcasting": "6th-level wizard using Intelligence (save DC 13, +5 to hit). Cantrips: mage hand, prestidigitation, ray of frost, shocking grasp. 1st (4 slots): fog cloud, magic missile, shield, thunderwave. 2nd (3): invisibility, misty step, scorching ray. 3rd (3): counterspell, dispel magic, fireball."
+  },
+  "actions": {
+   "Dagger": null
+  }
+ },
+ "Blagothkus": {
+  "summary": "The cloud giant lord of the flying castle Skyreach, allied with the Cult of the Dragon; he also studies wizardry.",
+  "traits": {
+   "Innate Spellcasting": "Can cast fog cloud and levitate three times a day each (save DC 15), without material components.",
+   "Spellcasting": "5th-level wizard using Intelligence (save DC 15, +7 to hit). Cantrips: light, mage hand, prestidigitation. 1st (4 slots): detect magic, identify, magic missile, shield. 2nd (3): gust of wind, misty step, shatter. 3rd (2): fly, lightning bolt."
+  },
+  "actions": {
+   "Multiattack": "Two morningstar attacks.",
+   "Morningstar": null
+  }
+ },
+ "Bodak": {
+  "summary": "The undead husk of a worshiper of Orcus whose gaze can kill outright; it hates sunlight.",
+  "traits": {
+   "Aura of Annihilation": "Toggled as a bonus action; while on, creatures ending their turn within 30 feet take 5 necrotic damage (undead and fiends are unaffected).",
+   "Death Gaze": "A creature that starts its turn within 30 feet and can see its eyes must make a DC 13 Constitution save: failing by 5 or more drops it to 0 hit points (unless immune to fear), otherwise a failure deals 3d10 psychic. Averting the eyes skips the save but gives disadvantage on attacks against the bodak until its next turn.",
+   "Sunlight Hypersensitivity": "Takes 5 radiant damage when starting its turn in sunlight, and has disadvantage on attack rolls and ability checks there."
+  },
+  "actions": {
+   "Fist": null,
+   "Withering Gaze": "One creature within 60 feet makes a DC 13 Constitution save, taking 4d10 necrotic on a failure or half on a success."
+  }
+ },
+ "Brontosaurus": {
+  "summary": "A colossal long-necked herbivore that stomps and tail-lashes anything that threatens it.",
+  "traits": {},
+  "actions": {
+   "Stomp": "Melee weapon attack, +8 to hit, reach 20 ft. Hit: 5d8+5 bludgeoning, and the target must pass a DC 14 Strength save or fall prone.",
+   "Tail": null
+  }
+ },
+ "Captain Othelstan": {
+  "summary": "The fanatical commander of the cult's war camp, a fighter blessed by Tiamat to rise again once when struck down.",
+  "traits": {
+   "Action Surge (Recharges when Othelstan Finishes a Short or Long Rest)": "Once per rest he can take one extra action on his turn.",
+   "Tiamat's Blessing of Retribution": "When reduced to 0 hit points he immediately regains 20; if he has 20 hit points or fewer at the end of his next turn, he dies."
+  },
+  "actions": {
+   "Multiattack": "Two flail or spear attacks, or two thrown spears.",
+   "Flail": null,
+   "Spear": null
+  }
+ },
+ "Champion": {
+  "summary": "A veteran warrior at the peak of martial training who hits harder while still fresh. Tomb of Annihilation's printing; unlike Volo's Guide champion it shoots a shortbow rather than a light crossbow.",
+  "traits": {
+   "Indomitable (2/Day)": "Twice a day, rerolls a failed saving throw.",
+   "Second Wind (Recharges after a Short or Long Rest)": "As a bonus action, regains 20 hit points."
+  },
+  "actions": {
+   "Multiattack": "Three greatsword or shortbow attacks.",
+   "Greatsword": "Melee weapon attack, +9 to hit, reach 5 ft. Hit: 2d6+5 slashing, plus 2d6 slashing while it has more than half its hit points.",
+   "Shortbow": "Ranged weapon attack, +6 to hit, range 80/320 ft. Hit: 1d6+2 piercing, plus 2d6 piercing while it has more than half its hit points."
+  }
+ },
+ "Chwinga": {
+  "summary": "A tiny, shy nature spirit of Chult that hides in rocks, plants and water and sometimes grants a lucky visitor a supernatural charm.",
+  "traits": {
+   "Evasion": "On a Dexterity save for half damage it takes none on a success and half on a failure.",
+   "Innate Spellcasting": "Wisdom-based, no material or verbal components; at will: druidcraft, guidance, pass without trace, resistance."
+  },
+  "actions": {
+   "Magical Gift (1/Day)": "Gives a humanoid within 5 feet a supernatural charm of the DM's choice.",
+   "Natural Shelter": "Magically hides inside a rock, living plant or fresh water in its space, where nothing can target it; it emerges as an action or is pushed out unharmed if the shelter is destroyed."
+  }
+ },
+ "Deinonychus": {
+  "summary": "A swift, sickle-clawed pack hunter that leaps onto prey to knock it down.",
+  "traits": {
+   "Pounce": "After moving 20 feet straight at a creature and hitting it with a claw, the target must pass a DC 12 Strength save or fall prone; it can then bite the prone target as a bonus action."
+  },
+  "actions": {
+   "Multiattack": "Three attacks: one bite and two claws.",
+   "Bite": null,
+   "Claw": null
+  }
+ },
+ "Dimetrodon": {
+  "summary": "A sail-backed reptile that basks by rivers and bites whatever comes close.",
+  "traits": {},
+  "actions": {
+   "Bite": null
+  }
+ },
+ "Dragonbait": {
+  "summary": "A saurial paladin and Artus Cimber's loyal companion, armed with a holy avenger; he speaks through scents rather than words.",
+  "traits": {
+   "Divine Health": "Immune to disease.",
+   "Magic Resistance Aura": "While he holds his holy avenger, he and friendly creatures within 10 feet have advantage on saves against spells and magical effects."
+  },
+  "actions": {
+   "Multiattack": "Two melee weapon attacks.",
+   "Holy Avenger (+3 Longsword)": "Melee weapon attack, +8 to hit, reach 5 ft. Hit: 1d8+5 slashing (1d10+5 two-handed); fiends and undead take an extra 2d10 radiant.",
+   "Sense Alignment": "Learns the alignment of one creature within 60 feet unless it is shielded from divination."
+  }
+ },
+ "Dragonclaw": {
+  "summary": "An entry-level Cult of the Dragon fighter, zealous and dangerous in groups.",
+  "traits": {
+   "Fanatical Advantage": "Once per turn, a weapon hit made with advantage deals an extra 2d6 damage.",
+   "Fanatic Advantage": "Once per turn, a weapon hit made with advantage deals an extra 2d6 damage."
+  },
+  "actions": {
+   "Multiattack": "Two scimitar attacks.",
+   "Scimitar": null
+  }
+ },
+ "Dragonfang": {
+  "summary": "A mid-ranking Cult of the Dragon warrior with draconic resistance to one damage type (acid, cold, fire, lightning or poison), which also colors its attacks; it can briefly fly.",
+  "traits": {
+   "Fanatic Advantage": "Once per turn, a weapon hit made with advantage deals an extra 3d6 damage."
+  },
+  "actions": {
+   "Multiattack": "Two shortsword attacks.",
+   "Shortsword": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 piercing plus 2d6 damage of the type it resists.",
+   "Orb of Dragon's Breath": "Ranged spell attack, +5 to hit, range 90 ft. Hit: 5d8 damage of the type it resists; twice a day."
+  }
+ },
+ "Dragonsoul": {
+  "summary": "An elite Cult of the Dragon zealot with draconic resistance to one damage type (acid, cold, fire, lightning or poison), channeling that element through blade and orb.",
+  "traits": {
+   "Fanatic Advantage": "Once per turn, a weapon hit made with advantage deals an extra 3d6 damage."
+  },
+  "actions": {
+   "Multiattack": "Two shortsword attacks.",
+   "Shortsword": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 1d6+3 piercing plus 3d6 damage of the type it resists.",
+   "Orb of Dragon's Breath": "Ranged spell attack, +7 to hit, range 90 ft. Hit: 6d8 damage of the type it resists; three times a day."
+  }
+ },
+ "Dragonwing": {
+  "summary": "A Cult of the Dragon soldier with draconic resistance to one damage type (acid, cold, fire, lightning or poison) and short bursts of flight.",
+  "traits": {
+   "Fanatical Advantage": "Once per turn, a weapon hit made with advantage deals an extra 2d6 damage."
+  },
+  "actions": {
+   "Multiattack": "Two scimitar attacks.",
+   "Scimitar": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 slashing plus 1d6 damage of the type it resists."
+  }
+ },
+ "Dralmorrer Borngray": {
+  "summary": "A high-elf eldritch knight who serves the cult as a dragon-hatchery guardian, mixing swordplay with wizard spells.",
+  "traits": {
+   "Fey Ancestry": "Advantage on saves against being charmed, and magic can't put him to sleep.",
+   "Spellcasting": "7th-level caster using Intelligence (save DC 13, +5 to hit), wizard list. Cantrips: fire bolt, prestidigitation, shocking grasp. 1st (4 slots): longstrider, magic missile, shield, thunderwave. 2nd (2): magic weapon, misty step.",
+   "War Magic": "After using his action to cast a cantrip, he can make one weapon attack as a bonus action.",
+   "Weapon Bond": "As a bonus action, teleports his longsword to his hand if it is on the same plane."
+  },
+  "actions": {
+   "Multiattack": "Two attacks with his longsword or dagger.",
+   "Longsword": null,
+   "Dagger": null
+  }
+ },
+ "Eblis": {
+  "summary": "A cruel, stork-like monstrosity that lures travelers with illusions and pecks them apart.",
+  "traits": {
+   "Innate Spellcasting": "Intelligence-based (save DC 11), no material components; once per day each: blur, hypnotic pattern, minor illusion."
+  },
+  "actions": {
+   "Multiattack": "Two beak attacks.",
+   "Beak": null
+  }
+ },
+ "Firenewt Warlock of Imix": {
+  "summary": "A firenewt spellcaster pledged to the Prince of Evil Fire, wrapped in mage armor and casting fire magic.",
+  "traits": {
+   "Innate Spellcasting": "Charisma-based; casts mage armor on itself at will, without material components.",
+   "Spellcasting": "3rd-level warlock using Charisma (save DC 12, +4 to hit), regaining slots on a short or long rest. Cantrips: fire bolt, guidance, light, mage hand, prestidigitation. Two 2nd-level slots for burning hands, flaming sphere, hellish rebuke, scorching ray.",
+   "Imix's Blessing": "Gains 5 temporary hit points whenever it drops an enemy to 0 hit points."
+  },
+  "actions": {
+   "Morningstar": null
+  }
+ },
+ "Firenewt Warrior": {
+  "summary": "A salamander-like soldier of the fire cult of Imix that spits flame at close range.",
+  "traits": {},
+  "actions": {
+   "Multiattack": "Two scimitar attacks.",
+   "Scimitar": null,
+   "Spit Fire": "One creature within 10 feet makes a DC 11 Dexterity save, taking 2d8 fire on a failure or half on a success."
+  }
+ },
+ "Flail Snail": {
+  "summary": "A huge elemental snail with flail-headed tentacles and a magic-warping shell prized by collectors.",
+  "traits": {
+   "Antimagic Shell": "Advantage on saves against spells, and spell attacks against it have disadvantage. When it saves against a spell or a spell attack misses it, roll a d6: 1-2 an area or multi-target spell fails, and a single-target spell is reflected at the caster; 3-4 nothing more; 5-6 the shell releases force, and creatures within 30 feet make a DC 15 Constitution save, taking 1d6 force per spell level on a failure or half on a success.",
+   "Flail Tentacles": "Has five tentacles; one dies each time it takes 10 or more damage in a turn. Dead ones regrow within 1d4 days if any remain; if all die it retreats into its shell, wails (audible 600 feet) and dies 5d6 minutes later unless limb-restoring magic such as regenerate saves it."
+  },
+  "actions": {
+   "Multiattack": "One flail tentacle attack per living tentacle, all at the same target.",
+   "Flail Tentacle": null,
+   "Scintillating Shell": "Until the end of its next turn the shell sheds bright light 30 feet (dim 30 more) and attacks against the snail have disadvantage; creatures in the bright light that can see it when it flares must pass a DC 15 Wisdom save or be stunned while the light lasts.",
+   "Shell Defense": "Withdraws into its shell for +4 AC until it emerges as a bonus action."
+  }
+ },
+ "Flying Monkey": {
+  "summary": "A small winged monkey that mobs foes in flocks.",
+  "traits": {},
+  "actions": {
+   "Bite": null
+  }
+ },
+ "Froghemoth": {
+  "summary": "An enormous amphibious horror with four tentacles, a grasping tongue and a gullet that swallows prey whole; lightning stuns its nervous system.",
+  "traits": {
+   "Shock Susceptibility": "After taking lightning damage, until the end of its next turn its speed is halved, it takes -2 to AC and Dexterity saves, can't take reactions or Multiattack, and gets only an action or a bonus action on its turn."
+  },
+  "actions": {
+   "Multiattack": "Two tentacle attacks, plus its tongue or bite.",
+   "Tentacle": "Melee weapon attack, +10 to hit, reach 20 ft. Hit: 3d8+6 bludgeoning and a Huge or smaller target is grappled (escape DC 16); it has four tentacles, each holding one target.",
+   "Bite": "Melee weapon attack, +10 to hit, reach 5 ft. Hit: 3d10+6 piercing and a Medium or smaller target is swallowed (blinded, restrained, total cover, 3d6 acid at the start of each of its turns; up to two at once). Taking 20 or more damage in a turn from inside forces a DC 20 Constitution save or it spits everyone out prone within 10 feet.",
+   "Tongue": "Targets a Medium or smaller creature within 20 feet, which must pass a DC 18 Strength save or be pulled to within 5 feet; the froghemoth may then bite it as a bonus action."
+  }
+ },
+ "Frulam Mondath": {
+  "summary": "A Wearer of Purple who commands the cult camp near Greenest; a priestess of Tiamat who fights with a halberd.",
+  "traits": {
+   "Spellcasting": "5th-level cleric using Wisdom (save DC 14, +6 to hit). Cantrips: light, sacred flame, thaumaturgy. 1st (4 slots): command, cure wounds, healing word, sanctuary. 2nd (3): calm emotions, hold person, spiritual weapon. 3rd (2): mass healing word, spirit guardians."
+  },
+  "actions": {
+   "Multiattack": "Two halberd attacks.",
+   "Halberd": null
+  }
+ },
+ "Giant Four-Armed Gargoyle": {
+  "summary": "A towering four-armed gargoyle that poses as a statue until it tears into intruders.",
+  "traits": {
+   "False Appearance": "While motionless it looks like an inanimate statue."
+  },
+  "actions": {
+   "Multiattack": "Five attacks: one bite and four claws.",
+   "Bite": null,
+   "Claw": null
+  }
+ },
+ "Giant Snapping Turtle": {
+  "summary": "A massive river turtle with a crushing bite that is hard to flip, and helpless once it is.",
+  "traits": {
+   "Stable": "When an effect would knock it prone it can make a DC 10 Constitution save to stay upright. A prone turtle lies on its back and must pass a DC 10 Dexterity check and spend all its movement to right itself."
+  },
+  "actions": {
+   "Bite": null
+  }
+ },
+ "Giant Strider": {
+  "summary": "A big, flightless fire-loving bird that the firenewts ride; flames heal rather than hurt it.",
+  "traits": {
+   "Fire Absorption": "Fire damage heals it for half the amount instead of harming it."
+  },
+  "actions": {
+   "Bite": null,
+   "Fire Burst": "Hurls flame at a point within 60 feet: creatures in a 10-foot-radius sphere make a DC 12 Dexterity save, taking 4d6 fire on a failure or half on a success; the fire spreads around corners and lights unattended flammables."
+  }
+ },
+ "Girallon": {
+  "summary": "A four-armed, white-furred ape that charges in and shreds prey with a flurry of claws.",
+  "traits": {
+   "Aggressive": "As a bonus action, moves up to its speed toward a hostile creature it can see."
+  },
+  "actions": {
+   "Multiattack": "Five attacks: one bite and four claws.",
+   "Bite": null,
+   "Claw": null
+  }
+ },
+ "Girallon Zombie": {
+  "summary": "An undead four-armed ape, slower than a living girallon but just as savage.",
+  "traits": {
+   "Aggressive": "As a bonus action, moves up to its speed toward a hostile creature it can see.",
+   "Undead Fortitude": "When damage drops it to 0 hit points it makes a Constitution save (DC 5 + the damage) to stay at 1 hit point instead, unless the damage was radiant or from a critical hit."
+  },
+  "actions": {
+   "Multiattack": "Five attacks: one bite and four claws.",
+   "Bite": null,
+   "Claw": null
+  }
+ },
+ "Grung": {
+  "summary": "A small, brightly colored frog-person of Chult's tribes whose skin is poisonous to touch.",
+  "traits": {
+   "Poisonous Skin": "Anyone who grapples or touches its skin must pass a DC 12 Constitution save or be poisoned for 1 minute, repeating the save each turn once out of contact.",
+   "Standing Leap": "Long jump up to 25 feet and high jump up to 15 feet, with or without a run-up."
+  },
+  "actions": {
+   "Dagger": "Melee or ranged weapon attack, +4 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+2 piercing, and the target must pass a DC 12 Constitution save or take 2d4 poison."
+  }
+ },
+ "Grung Elite Warrior": {
+  "summary": "A higher-caste grung warrior armed with poisoned blades and arrows and a stunning chirr.",
+  "traits": {
+   "Poisonous Skin": "Anyone who grapples or touches its skin must pass a DC 12 Constitution save or be poisoned for 1 minute, repeating the save each turn once out of contact.",
+   "Standing Leap": "Long jump up to 25 feet and high jump up to 15 feet, with or without a run-up."
+  },
+  "actions": {
+   "Dagger": "Melee or ranged weapon attack, +5 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+3 piercing, and the target must pass a DC 12 Constitution save or take 2d4 poison.",
+   "Shortbow": "Ranged weapon attack, +5 to hit, range 80/320 ft. Hit: 1d6+3 piercing, and the target must pass a DC 12 Constitution save or take 2d4 poison.",
+   "Mesmerizing Chirr": "Humanoids and beasts within 15 feet that can hear it (grungs excepted) must pass a DC 12 Wisdom save or be stunned until the end of its next turn."
+  }
+ },
+ "Grung Wildling": {
+  "summary": "A grung outcast who has learned ranger magic, healing allies and growing barriers of plants.",
+  "traits": {
+   "Poisonous Skin": "Anyone who grapples or touches its skin must pass a DC 12 Constitution save or be poisoned for 1 minute, repeating the save each turn once out of contact.",
+   "Standing Leap": "Long jump up to 25 feet and high jump up to 15 feet, with or without a run-up.",
+   "Spellcasting": "9th-level ranger using Wisdom (save DC 12, +4 to hit). 1st level (4 slots): cure wounds, jump. 2nd level (3 slots): barkskin, spike growth. 3rd level (2 slots): plant growth."
+  },
+  "actions": {
+   "Dagger": "Melee or ranged weapon attack, +5 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d4+3 piercing, and the target must pass a DC 12 Constitution save or take 2d4 poison.",
+   "Shortbow": "Ranged weapon attack, +5 to hit, range 80/320 ft. Hit: 1d6+3 piercing, and the target must pass a DC 12 Constitution save or take 2d4 poison."
+  }
+ },
+ "Guard Drake": {
+  "summary": "A loyal, wingless dragon raised by the cult as a watchdog, biting and tail-slapping intruders. The Tyranny of Dragons printing, which gives it resistance to lightning damage; Volo's Guide's basic guard drake has no resistance.",
+  "traits": {},
+  "actions": {
+   "Multiattack": "Two attacks: one bite and one tail.",
+   "Bite": null,
+   "Tail": null
+  }
+ },
+ "Hadrosaurus": {
+  "summary": "A duck-billed plant-eating dinosaur that defends itself with its tail.",
+  "traits": {},
+  "actions": {
+   "Tail": null
+  }
+ },
+ "Ice Toad": {
+  "summary": "A large, intelligent toad of the frozen north whose body radiates freezing cold.",
+  "traits": {
+   "Cold Aura": "Creatures that start their turn within 5 feet of it take 1d6 cold damage.",
+   "Standing Leap": "Long jump up to 20 feet and high jump up to 10 feet, with or without a run-up."
+  },
+  "actions": {
+   "Bite": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1d8+1 piercing plus 1d8 cold, and a Medium or smaller target is grappled (escape DC 11); it can't bite anyone else while grappling."
+  }
+ },
+ "Jaculi": {
+  "summary": "A camouflaged jungle serpent that springs from trees onto passing prey.",
+  "traits": {
+   "Camouflage": "Advantage on Dexterity (Stealth) checks made to hide."
+  },
+  "actions": {
+   "Bite": null,
+   "Spring": "Springs up to 30 feet in a straight line and bites a target in reach, with advantage if it sprang at least 10 feet; a hit adds 2d6 piercing."
+  }
+ },
+ "Jamna Gleamsilver": {
+  "summary": "A gnome rogue and illusionist spy for the Zhentarim who hides in plain sight and strikes with twin shortswords.",
+  "traits": {
+   "Cunning Action": "As a bonus action, takes the Dash, Disengage or Hide action.",
+   "Gnome Cunning": "Advantage on Intelligence, Wisdom and Charisma saves against magic.",
+   "Spellcasting": "4th-level caster using Intelligence (save DC 12, +4 to hit), wizard list. Cantrips: mage hand, minor illusion, prestidigitation, ray of frost. 1st (3 slots): charm person, color spray, disguise self, longstrider."
+  },
+  "actions": {
+   "Multiattack": "Two shortsword attacks.",
+   "Shortsword": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 piercing, or 1d6+3 plus 1d6 piercing against a Medium or larger target."
+  }
+ },
+ "Kamadan": {
+  "summary": "A leopard with six snakes sprouting from its shoulders that knocks prey down, poisons it and can breathe sleeping gas.",
+  "traits": {
+   "Pounce": "After moving 20 feet straight at a creature and hitting it with a claw, the target must pass a DC 13 Strength save or fall prone; it can then make a bite and a snakes attack against it as a bonus action."
+  },
+  "actions": {
+   "Multiattack": "Two attacks: a bite or claw, and its snakes.",
+   "Bite": null,
+   "Claw": null,
+   "Snakes": "Melee weapon attack, +5 to hit, reach 5 ft., one creature. Hit: 1d6+3 piercing, and the target makes a DC 12 Constitution save, taking 6d6 poison on a failure or half on a success.",
+   "Sleep Breath": "Exhales a 30-foot cone of gas; creatures there must pass a DC 12 Constitution save or fall unconscious for 10 minutes, waking if damaged or roused by someone's action."
+  }
+ },
+ "Kobold Inventor": {
+  "summary": "A tinkering kobold that hurls improvised weapons, from acid flasks to caged skunks and bags of wasps.",
+  "traits": {},
+  "actions": {
+   "Dagger": null,
+   "Sling": null,
+   "Weapon Invention": "Uses one of eight gadgets (roll a d8 or pick), each at most once per day. (1) Acid: ranged attack +4, range 5/20 ft., 2d6 acid. (2) Alchemist's fire: ranged attack +4, range 5/20 ft., 1d4 fire at the start of each of the target's turns until it uses an action on a DC 10 Dexterity check to douse it. (3) Basket of centipedes: a centipede swarm of insects with 11 hit points appears within 20 feet, with a 50 percent chance each turn of dispersing. (4) Green slime pot: ranged attack +4, range 5/20 ft.; a hit coats the target in green slime, a miss splashes a nearby 5-foot square. (5) Rot grub pot: a swarm of rot grubs fills a 5-foot square within 20 feet. (6) Scorpion on a stick: melee attack +4, reach 5 ft., 1 piercing plus a DC 9 Constitution save for 1d8 poison (half on a success). (7) Skunk in a cage: a skunk (AC 10, 1 hit point, speed 20 feet) sprays a random adjacent creature, which must pass a DC 9 Constitution save or retch and lose its actions for 1 minute (repeat save each turn; creatures that don't breathe or are immune to poison succeed). (8) Wasp nest in a bag: as the centipedes, but wasps."
+  }
+ },
+ "Kobold Scale Sorcerer": {
+  "summary": "A kobold with a spark of draconic sorcery that lashes out with fire and poison and keeps magic in reserve to escape.",
+  "traits": {
+   "Spellcasting": "3rd-level sorcerer using Charisma (save DC 12, +4 to hit). Cantrips: fire bolt, mage hand, mending, poison spray. 1st level (4 slots): charm person, chromatic orb, expeditious retreat. 2nd level (2 slots): scorching ray.",
+   "Sorcery Points": "Has 3 sorcery points, restored on a long rest. Heightened Spell (3 points): one target of a spell that calls for a save has disadvantage on its first save. Subtle Spell (1 point): casts a spell with no somatic or verbal components."
+  },
+  "actions": {
+   "Dagger": null
+  }
+ },
+ "Langdedrosa Cyanwrath": {
+  "summary": "A blue half-dragon champion of the cult who duels heroes at Greenest and breathes lightning.",
+  "traits": {
+   "Action Surge (Recharges when Langdedrosa Finishes a Short or Long Rest)": "Once per rest he can take one extra action on his turn.",
+   "Improved Critical": "His weapon attacks score a critical hit on a 19 or 20."
+  },
+  "actions": {
+   "Multiattack": "Two attacks with his greatsword or spear.",
+   "Greatsword": null,
+   "Spear": null,
+   "Lightning Breath": "Breathes a 30-foot line 5 feet wide; creatures in it make a DC 13 Dexterity save, taking 4d10 lightning on a failure or half on a success."
+  }
+ },
+ "Liara Portyr": {
+  "summary": "The ambitious Flaming Fist commander of Fort Beluarian, a capable fighter whose blade bursts into flame.",
+  "traits": {
+   "Brave": "Advantage on saves against being frightened.",
+   "Flaming Fury": "Once per turn when she hits with a melee weapon, she can add 3d6 fire damage."
+  },
+  "actions": {
+   "Multiattack": "Three melee attacks.",
+   "Battleaxe": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d8+3 slashing, or 1d10+3 two-handed.",
+   "Heavy Crossbow": null
+  }
+ },
+ "Mantrap": {
+  "summary": "A giant flytrap-like plant that lures creatures with pollen and digests them in its leafy jaws.",
+  "traits": {
+   "Attractive Pollen (1/Day)": "As a reaction when it senses creatures, releases pollen in a 30-foot radius; beasts and humanoids there must pass a DC 11 Wisdom save or spend all their movement approaching it, repeating the save at the end of each of their turns.",
+   "False Appearance": "While motionless it looks like an ordinary tropical plant."
+  },
+  "actions": {
+   "Engulf": "Melee weapon attack, +4 to hit, reach 5 ft., one Medium or smaller creature. Hit: the target is trapped in its jaws, blinded, restrained and behind total cover, taking 4d6 acid at the start of each of its turns until the mantrap dies; it holds one creature at a time."
+  }
+ },
+ "Mwaxanaré": {
+  "summary": "The teenage heir of Omu's royal line, sheltered by the aarakocra; a fledgling warlock of the Wind Dukes with telepathy.",
+  "traits": {
+   "Spellcasting": "2nd-level warlock using Charisma (save DC 13, +5 to hit), regaining slots on a short or long rest. Cantrips: eldritch blast, mage hand. 1st level (2 slots): charm person, protection from evil and good, unseen servant."
+  },
+  "actions": {
+   "Dagger": null
+  }
+ },
+ "Naergoth Bladelord": {
+  "summary": "A death knight-like undead elf warrior serving the cult, whose life-draining blade raises its victims as zombies.",
+  "traits": {},
+  "actions": {
+   "Multiattack": "Three longsword or longbow attacks; one longsword attack can be swapped for Life Drain.",
+   "Life Drain": "Melee weapon attack, +9 to hit, reach 5 ft., one creature. Hit: 5d6+3 necrotic, and the target must pass a DC 15 Constitution save or have its hit point maximum lowered by the damage until a long rest, dying if it reaches 0. A humanoid killed this way rises 24 hours later as one of his zombies (twelve at most) unless restored to life or destroyed.",
+   "Longsword": "Melee weapon attack, +9 to hit, reach 5 ft. Hit: 1d8+5 slashing (1d10+5 two-handed) plus 3d6 necrotic.",
+   "Longbow": "Ranged weapon attack, +5 to hit, range 150/600 ft. Hit: 1d8+1 piercing plus 3d6 necrotic."
+  }
+ },
+ "Neronvain": {
+  "summary": "An elf prince transformed by draconic magic who serves the cult; his blade and eldritch arrows drip poison.",
+  "traits": {
+   "Draconic Majesty": "Adds his Charisma bonus to his AC (already counted).",
+   "Fey Ancestry": "Magic can't put him to sleep."
+  },
+  "actions": {
+   "Multiattack": "Two attacks with his shortsword or Eldritch Arrow.",
+   "Shortsword": "Melee weapon attack, +7 to hit, reach 5 ft. Hit: 1d6+3 piercing plus 3d8 poison.",
+   "Eldritch Arrow": "Ranged spell attack, +7 to hit, range 120 ft. Hit: 2d10 force plus 2d8 poison.",
+   "Poisonous Cloud (2/Day)": "Fills a 20-foot-radius sphere within 50 feet with poison gas that spreads around corners and lasts until his next turn; creatures starting their turn in it must pass a DC 16 Constitution save or be poisoned for 1 minute (repeat the save each turn)."
+  }
+ },
+ "Pharblex Spattergoo": {
+  "summary": "The bullywug shaman who rules a swamp tribe in the Mere of Dead Men, a druid with a poisonous strike.",
+  "traits": {
+   "Poison Strike (3/Day)": "Once per turn, three times a day, a melee hit can deal an extra 2d8 poison damage.",
+   "Spellcasting": "6th-level druid using Wisdom (save DC 13, +5 to hit). Cantrips: druidcraft, guidance, poison cloud. 1st (4 slots): cure wounds, entangle, healing word, thunderwave. 2nd (3): barkskin, beast sense, spike growth. 3rd (3): plant growth, water walk.",
+   "Standing Leap": "Can long jump up to 20 feet and high jump up to 10 feet as part of his movement without a run-up.",
+   "Swamp Camouflage": "Advantage on Dexterity (Stealth) checks to hide in swampy terrain."
+  },
+  "actions": {
+   "Multiattack": "One bite and one spear attack.",
+   "Bite": null,
+   "Spear": null
+  }
+ },
+ "Pterafolk": {
+  "summary": "A winged reptilian raider of Chult that dives from the sky to terrify and snatch prey.",
+  "traits": {
+   "Terror Dive": "If it dives at least 30 feet straight at a target while flying and hits it with a melee weapon attack, the target is frightened until the end of its next turn."
+  },
+  "actions": {
+   "Multiattack": "Three attacks (one bite, two claws), or two melee javelin attacks.",
+   "Bite": null,
+   "Claw": null,
+   "Javelin": null
+  }
+ },
+ "Quetzalcoatlus": {
+  "summary": "A giant pterosaur with a 30-foot wingspan that dive-bombs prey from the air.",
+  "traits": {
+   "Dive Attack": "If it dives at least 30 feet at a target while flying and hits with its bite, the bite deals an extra 3d6 damage.",
+   "Flyby": "Doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+  },
+  "actions": {
+   "Bite": null
+  }
+ },
+ "Ras Nsi": {
+  "summary": "A fallen Chultan paladin turned yuan-ti malison and wizard who leads the yuan-ti of Omu; the Soulmonger's death curse is wasting him, so his hit point maximum starts at 107 instead of 127 and drops by 1 for every day of the adventure.",
+  "traits": {
+   "Special Equipment": "Wears bracers of defense, wields a flame tongue longsword and carries a sending stone paired with one held by the guide Salida.",
+   "Shapechanger": "Uses an action to turn into a Medium snake or back; his statistics stay the same, his gear doesn't change, and he keeps his form if he dies.",
+   "Innate Spellcasting": "Charisma-based (save DC 16), no material components. At will: animal friendship (snakes only). 3/day: suggestion.",
+   "Spellcasting": "11th-level wizard using Intelligence (save DC 15, +7 to hit). Cantrips: chill touch, fire bolt, mage hand, mending, poison spray. 1st (4 slots): expeditious retreat, false life, magic missile, shield. 2nd (3): blindness/deafness, hold person, misty step. 3rd (3): animate dead, counterspell, fireball. 4th (3): blight, polymorph. 5th (2): contact other plane, geas. 6th (1): create undead."
+  },
+  "actions": {
+   "Multiattack": "Three melee attacks, only one of which can be Constrict.",
+   "Bite (Snake Form Only)": null,
+   "Constrict": "Melee weapon attack, +6 to hit, reach 5 ft., one creature. Hit: 2d6+3 bludgeoning, and the target is grappled (escape DC 14) and restrained; he can constrict only one target at a time.",
+   "Flame Tongue Longsword (Yuan-ti Form Only)": "Melee weapon attack, +6 to hit, reach 5 ft. Hit: 1d8+3 slashing (1d10+3 two-handed) plus 2d6 fire."
+  }
+ },
+ "Rath Modar": {
+  "summary": "A Red Wizard of Thay and master illusionist who serves as an adviser to the Cult of the Dragon.",
+  "traits": {
+   "Special Equipment": "Carries a staff of fire and scrolls of dimension door, feather fall and fireball.",
+   "Spellcasting": "11th-level wizard using Intelligence (save DC 15, +7 to hit). Cantrips: fire bolt, minor illusion, prestidigitation, shocking grasp. 1st (4 slots): chromatic orb, color spray, mage armor, magic missile. 2nd (3): detect thoughts, mirror image, phantasmal force. 3rd (3): counterspell, fireball, major image. 4th (3): confusion, greater invisibility. 5th (2): mislead, seeming. 6th (1): globe of invulnerability."
+  },
+  "actions": {
+   "Quarterstaff": null
+  },
+  "reactions": {
+   "Illusory Self (Recharges when Rath Finishes a Short or Long Rest)": "When a creature he can see attacks him, an illusory double makes the attack miss automatically, then vanishes; usable once per short or long rest."
+  }
+ },
+ "Rath Modar (Rise of Tiamat)": {
+  "summary": "The Rise of Tiamat printing of the Red Wizard illusionist Rath Modar; same spells as in Hoard of the Dragon Queen, but his quarterstaff is listed as versatile and his reaction recharges on any rest.",
+  "traits": {
+   "Special Equipment": "Carries a staff of fire and three scrolls: dimension door, feather fall and fireball.",
+   "Spellcasting": "11th-level wizard using Intelligence (save DC 15, +7 to hit). Cantrips: fire bolt, minor illusion, prestidigitation, shocking grasp. 1st (4 slots): chromatic orb, color spray, mage armor, magic missile. 2nd (3): detect thoughts, mirror image, phantasmal force. 3rd (3): counterspell, fireball, major image. 4th (3): confusion, greater invisibility. 5th (2): mislead, seeming. 6th (1): globe of invulnerability."
+  },
+  "actions": {
+   "Quarterstaff": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6 bludgeoning, or 1d8 two-handed."
+  },
+  "reactions": {
+   "Illusory Self (Recharges after a Short or Long Rest)": "When a creature he can see attacks him, an illusory double makes the attack miss automatically, then vanishes."
+  }
+ },
+ "Rezmir": {
+  "summary": "A half-black-dragon Wearer of Purple who guards the cult's hoard and wields the Black Dragon Mask and the sword Hazirawn.",
+  "traits": {
+   "Special Equipment": "Has the Black Dragon Mask, the greatsword Hazirawn and an insignia of claws.",
+   "Dark Advantage": "Once per turn, a weapon hit made with advantage deals an extra 3d6 damage.",
+   "Draconic Majesty": "While unarmored and wearing the Black Dragon Mask she adds her Charisma bonus to AC (already counted).",
+   "Immolation": "At 0 hit points her body crumbles to ash.",
+   "Legendary Resistance (1/Day)": "Once a day, while wearing the mask, turns a failed save into a success."
+  },
+  "actions": {
+   "Greatsword (Hazirawn)": "Melee weapon attack, +9 to hit, reach 5 ft. Hit: 2d6+6 slashing plus 2d6 necrotic, and a creature can't regain hit points for 1 minute (DC 15 Constitution save at the end of each of its turns ends it).",
+   "Caustic Bolt": null,
+   "Acid Breath": "Breathes a 30-foot line 5 feet wide; creatures in it make a DC 14 Dexterity save, taking 5d8 acid on a failure or half on a success."
+  },
+  "legendary_intro": "While wearing the Black Dragon Mask she can take up to two legendary actions between her turns, together or spread out, each at the start or end of a turn.",
+  "display": {
+   "2 Actions": "Darkness",
+   "1 Action": "Melee Attack",
+   "1 Action #2": "Hide"
+  },
+  "legendary": {
+   "2 Actions": "Fills a 15-foot radius around a point within 60 feet with magical darkness that spreads around corners and lasts while she concentrates, up to 1 minute; darkvision can't see through it, no natural light brightens it, and it dispels overlapping light from spells of 2nd level or lower.",
+   "1 Action": "Makes one melee attack.",
+   "1 Action #2": "Takes the Hide action."
+  }
+ },
+ "Severin": {
+  "summary": "The leader of the Cult of the Dragon, a human transformed by the Mask of the Dragon Queen; while wearing the mask he gains darkvision 60 ft., immunity to fire, resistance to acid, cold, lightning, poison and nonmagical weapons, immunity to charm, fear and poison, and legendary actions.",
+  "traits": {
+   "Special Equipment": "Wears the Mask of the Dragon Queen.",
+   "Draconic Majesty": "Adds his Charisma bonus to his AC (already counted).",
+   "Ignite Enemy": "While masked, any creature he deals fire damage to catches fire, taking 1d10 fire at the start of each of its turns until a creature within reach uses an action to put it out.",
+   "Legendary Resistance (5/Day)": "While masked, five times a day he can turn a failed save into a success."
+  },
+  "actions": {
+   "Burning Touch": null,
+   "Flaming Orb": null,
+   "Scorching Burst": "Creatures within 5 feet of a point he can see within 60 feet make a DC 17 Dexterity save, taking 4d8 fire on a failure or half on a success."
+  },
+  "legendary_intro": "While wearing the Mask of the Dragon Queen he takes 3 legendary actions per round, one at a time at the end of another creature's turn; they refresh at the start of his turn.",
+  "legendary": {
+   "Attack": "Makes one attack.",
+   "Fiery Teleport (Costs 2 Actions)": "Teleports with his gear up to 60 feet to a space he can see; creatures within 5 feet of where he was take 1d10 fire.",
+   "Hellish Chains (Costs 3 Actions)": "Binds a creature within 30 feet in fiery chains: it is restrained and takes 6d6 fire at the start of each of its turns, ending the effect with a DC 17 Strength save at the end of each of its turns."
+  }
+ },
+ "Stegosaurus": {
+  "summary": "A plated, spike-tailed herbivore that swings its tail at anything that threatens its herd.",
+  "traits": {},
+  "actions": {
+   "Tail": null
+  }
+ },
+ "Stone Juggernaut": {
+  "summary": "A rolling stone construct that guards the Tomb of the Nine Gods; it moves 50 feet in one direction chosen at the start of its turn, slamming creatures prone and then rolling over them.",
+  "traits": {
+   "Devastating Roll": "Can roll through a prone creature's space; a creature whose space it first enters on a turn makes a DC 17 Dexterity save, taking 10d10 bludgeoning on a failure or half on a success.",
+   "Immutable Form": "Immune to spells and effects that would change its form.",
+   "Regeneration": "If it has at least 1 hit point it regains all its hit points each dawn; at 0 hit points it is destroyed for good.",
+   "Siege Monster": "Deals double damage to objects and structures."
+  },
+  "actions": {
+   "Slam": "Melee weapon attack, +10 to hit, reach 5 ft. Hit: 3d12+6 bludgeoning, and a Large or smaller creature must pass a DC 17 Strength save or fall prone."
+  }
+ },
+ "Su-monster": {
+  "summary": "A vicious, psionic ape that hangs by its tail to rake prey with all four limbs.",
+  "traits": {},
+  "actions": {
+   "Multiattack": "Two attacks: one bite and one claws.",
+   "Bite": null,
+   "Claws": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 2d4+2 slashing, or 4d4+2 if it hangs by its tail with all four limbs free.",
+   "Psychic Crush": "One creature within 30 feet must pass a DC 11 Wisdom save or take 5d6 psychic damage and be stunned for 1 minute, repeating the save at the end of each of its turns."
+  }
+ },
+ "Tabaxi Hunter": {
+  "summary": "A cat-folk wilderness guide and tracker, quick on its feet and handy with sword and bow.",
+  "traits": {},
+  "actions": {
+   "Multiattack": "Two attacks with its claws, shortsword or shortbow.",
+   "Claws": null,
+   "Shortsword": null,
+   "Shortbow": null
+  }
+ },
+ "Tabaxi Minstrel": {
+  "summary": "A wandering cat-folk storyteller and musician whose performances bolster companions.",
+  "traits": {
+   "Inspire (1/Day)": "During a short rest, 1 minute of performance gives up to five creatures of its choice that see and hear it 8 temporary hit points when the rest ends."
+  },
+  "actions": {
+   "Multiattack": "Two claws attacks or two dart attacks.",
+   "Claws": null,
+   "Dart": null
+  }
+ },
+ "Talis the White": {
+  "summary": "A half-elf Wearer of Purple and cleric of Tiamat who carries a wand of winter and hopes to rise in the cult.",
+  "traits": {
+   "Special Equipment": "Wears +1 scale mail and carries a wand of winter.",
+   "Fey Ancestry": "Advantage on saves against being charmed, and magic can't put her to sleep.",
+   "Spellcasting": "9th-level cleric using Wisdom (save DC 14, +6 to hit). Cantrips: guidance, resistance, thaumaturgy. 1st (4 slots): command, cure wounds, healing word, inflict wounds. 2nd (3): blindness/deafness, lesser restoration, spiritual weapon (a spear). 3rd (3): dispel magic, mass healing word, sending. 4th (3): death ward, freedom of movement. 5th (1): insect plague.",
+   "Winter Strike (3/Day)": "Once per turn, three times a day, a melee hit can deal an extra 2d8 cold damage."
+  },
+  "actions": {
+   "Spear": null
+  }
+ },
+ "Thorny": {
+  "summary": "A thorn-covered fungus beast that vegepygmies keep as a watchdog or mount.",
+  "traits": {
+   "Regeneration": "Regains 5 hit points at the start of its turn unless it took cold, fire or necrotic damage since its last turn; it dies only if it starts its turn at 0 hit points and doesn't regenerate.",
+   "Thorny Body": "At the start of its turn, deals 1d4 piercing to each creature grappling it."
+  },
+  "actions": {
+   "Bite": null
+  }
+ },
+ "Tiamat": {
+  "summary": "The five-headed Dragon Queen, queen of evil dragons, whose heads breathe acid, lightning, poison, fire and cold; defeat only drives her back to the Nine Hells.",
+  "traits": {
+   "Discorporation": "At 0 hit points her body is destroyed and her essence returns to her realm in the Nine Hells, unable to take form for a while.",
+   "Innate Spellcasting (3/Day)": "Three times a day casts divine word (save DC 26), using Charisma.",
+   "Legendary Resistance (5/Day)": "Five times a day turns a failed save into a success.",
+   "Limited Magic Immunity": "Unless she chooses otherwise, spells of 6th level or lower don't affect her; she has advantage on saves against other spells and magical effects.",
+   "Magic Weapons": "Her weapon attacks count as magical.",
+   "Multiple Heads": "Gets one reaction per turn instead of per round, has advantage on saves against being knocked unconscious, and spends an unspent legendary action instead of being stunned when she fails a save against stunning.",
+   "Regeneration": "Regains 30 hit points at the start of her turn."
+  },
+  "actions": {
+   "Multiattack": "May use Frightful Presence, then makes three attacks: two claws and one tail.",
+   "Claw": null,
+   "Tail": null,
+   "Frightful Presence": "Creatures of her choice within 240 feet that know she is there must pass a DC 26 Wisdom save or be frightened for 1 minute (repeat the save each turn); a creature that succeeds or recovers is immune for 24 hours."
+  },
+  "legendary_intro": "Takes 5 legendary actions per round, one at a time at the end of another creature's turn; each option belongs to one of her five heads (a bite and a breath for each), and once she uses one head's option she can't use another option of that head until her next turn.",
+  "display": {
+   "Black Dragon Head: Acid Breath (Costs 2 Actions)": "Acid Breath (Black Dragon Head)",
+   "Blue Dragon Head: Lightning Breath (Costs 2 Actions)": "Lightning Breath (Blue Dragon Head)",
+   "Green Dragon Head: Poison Breath (Costs 2 Actions)": "Poison Breath (Green Dragon Head)",
+   "Red Dragon Head: Fire Breath (Costs 2 Actions)": "Fire Breath (Red Dragon Head)",
+   "White Dragon Head: Cold Breath (Costs 2 Actions)": "Cold Breath (White Dragon Head)"
+  },
+  "legendary": {
+   "Bite": "Melee weapon attack, +19 to hit, reach 20 ft. Hit: 4d10+10 slashing plus 4d6 damage whose type depends on the head: acid (black), lightning (blue), poison (green), fire (red) or cold (white).",
+   "Black Dragon Head: Acid Breath (Costs 2 Actions)": "A 120-foot line 10 feet wide; DC 27 Dexterity save, 15d8 acid on a failure or half on a success.",
+   "Blue Dragon Head: Lightning Breath (Costs 2 Actions)": "A 120-foot line 10 feet wide; DC 27 Dexterity save, 16d10 lightning on a failure or half on a success.",
+   "Green Dragon Head: Poison Breath (Costs 2 Actions)": "A 90-foot cone; DC 27 Constitution save, 22d6 poison on a failure or half on a success.",
+   "Red Dragon Head: Fire Breath (Costs 2 Actions)": "A 90-foot cone; DC 27 Dexterity save, 26d6 fire on a failure or half on a success.",
+   "White Dragon Head: Cold Breath (Costs 2 Actions)": "A 90-foot cone; DC 27 Dexterity save, 16d8 cold on a failure or half on a success."
+  }
+ },
+ "Tri-flower Frond": {
+  "summary": "A tall jungle plant with three trumpet-shaped blossoms, each harming in a different way: sleep poison, acid sap and a grasping, poisoning tendril.",
+  "traits": {},
+  "actions": {
+   "Multiattack": "Uses its orange, then yellow, then red blossom.",
+   "Orange Blossom": "One creature within 5 feet must pass a DC 11 Constitution save or be poisoned and unconscious for 1 hour, repeating the save at the end of each minute.",
+   "Yellow Blossom": "One creature within 5 feet must pass a DC 11 Dexterity save or be coated in sap that deals 5 acid at the start of each of its turns; each pint or flask of water poured on it reduces that by 1.",
+   "Red Blossom": "Melee weapon attack, +2 to hit, reach 5 ft., one creature. Hit: 1d4 piercing and the target is grappled (escape DC 11), taking 2d4 poison at the start of each of its turns; one target at a time, and another creature in reach can use an action to free it."
+  }
+ },
+ "Tyrannosaurus Zombie": {
+  "summary": "An undead tyrannosaurus whose gullet is packed with ordinary zombies that it spits out to join the fight.",
+  "traits": {
+   "Disgorge Zombie": "As a bonus action it spits out a normal zombie within 10 feet that acts on its own initiative; then roll a d6, and on a 1 it has no zombies left and loses this trait. If it dies with this trait, 1d4 zombies burst from the corpse at the start of its next turn.",
+   "Undead Fortitude": "When damage drops it to 0 hit points it makes a Constitution save (DC 5 + the damage) to stay at 1 hit point instead, unless the damage was radiant or from a critical hit."
+  },
+  "actions": {
+   "Multiattack": "One bite and one tail attack, not both against the same target.",
+   "Bite": "Melee weapon attack, +10 to hit, reach 10 ft. Hit: 4d12+7 piercing, and a Medium or smaller target is grappled (escape DC 17) and restrained; while grappling it can't bite another target or disgorge zombies.",
+   "Tail": null
+  }
+ },
+ "Vegepygmy": {
+  "summary": "A small, moldy fungus-folk that communicates by hissing and tapping and ambushes prey from undergrowth.",
+  "traits": {
+   "Regeneration": "Regains 3 hit points at the start of its turn unless it took cold, fire or necrotic damage since its last turn; it dies only if it starts its turn at 0 hit points and doesn't regenerate."
+  },
+  "actions": {
+   "Claws": null,
+   "Sling": null
+  }
+ },
+ "Vegepygmy Chief": {
+  "summary": "An older, spore-bearing vegepygmy that leads its tribe and can release a cloud of poisonous spores.",
+  "traits": {
+   "Regeneration": "Regains 5 hit points at the start of its turn unless it took cold, fire or necrotic damage since its last turn; it dies only if it starts its turn at 0 hit points and doesn't regenerate."
+  },
+  "actions": {
+   "Multiattack": "Two claw attacks or two melee spear attacks.",
+   "Claws": null,
+   "Spear": "Melee or ranged weapon attack, +4 to hit, reach 5 ft. or range 20/60 ft. Hit: 1d6+2 piercing, or 1d8+2 when used two-handed in melee.",
+   "Spores (1/Day)": "Releases a 15-foot-radius cloud of spores that spreads around corners; non-plant creatures there must pass a DC 12 Constitution save or be poisoned, taking 2d8 poison at the start of each of their turns and repeating the save at the end of each turn."
+  }
+ },
+ "Velociraptor": {
+  "summary": "A turkey-sized feathered dinosaur that hunts in packs.",
+  "traits": {},
+  "actions": {
+   "Multiattack": "Two attacks: one bite and one claws.",
+   "Bite": null,
+   "Claws": null
+  }
+ },
+ "Volothamp \"Volo\" Geddarm": {
+  "summary": "The boastful traveling author Volo, in Port Nyanzaru to sell his latest book; a talker, not a fighter, with a little wizard magic.",
+  "traits": {
+   "Spellcasting": "1st-level wizard using Intelligence (save DC 12, +4 to hit). Cantrips: friends, mending, prestidigitation. 1st level (2 slots): comprehend languages, detect magic, disguise self."
+  },
+  "actions": {
+   "Dagger": null
+  }
+ },
+ "Xandala": {
+  "summary": "A half-elf sorcerer of draconic blood who poses as Artus Cimber's daughter to steal the Ring of Winter.",
+  "traits": {
+   "Spellcasting": "9th-level sorcerer using Charisma (save DC 15, +7 to hit). Cantrips: acid splash, fire bolt, light, mage hand, ray of frost. 1st (4 slots): chromatic orb, feather fall, shield. 2nd (4): invisibility, misty step. 3rd (3): fireball, fly. 4th (3): ice storm, polymorph. 5th (1): dominate person.",
+   "Quickened Spell (3/Day)": "Three times a day she can cast a 1-action spell as a bonus action instead."
+  },
+  "actions": {
+   "Quarterstaff": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1d6 bludgeoning, or 1d8 two-handed."
+  }
+ },
+ "Yellow Musk Creeper": {
+  "summary": "A parasitic flowering vine that charms humanoids with musk, kills them with a psychic touch and plants a bulb that raises their corpse as a zombie host.",
+  "traits": {
+   "False Appearance": "While motionless it looks like an ordinary flowering vine.",
+   "Regeneration": "Regains 10 hit points at the start of its turn unless it took fire, necrotic or radiant damage since its last turn; it dies only if it starts its turn at 0 hit points and doesn't regenerate."
+  },
+  "actions": {
+   "Touch": "Melee weapon attack, +3 to hit, reach 5 ft., one creature. Hit: 3d8 psychic. A humanoid killed by it is implanted with a bulb and rises as a yellow musk zombie 24 hours later, unless it is raised first or the corpse receives remove curse or similar magic.",
+   "Yellow Musk (3/Day)": "Humanoids within 30 feet must pass a DC 11 Wisdom save or be charmed for 1 minute, spending their turns moving toward the creeper; they repeat the save at the end of each of their turns."
+  }
+ },
+ "Yellow Musk Zombie": {
+  "summary": "A corpse animated by a yellow musk creeper vine growing inside it; it guards the young plant until the creeper bursts free.",
+  "traits": {
+   "Undead Fortitude": "When damage drops it to 0 hit points it makes a Constitution save (DC 5 + the damage) to stay at 1 hit point instead, unless the damage was fire or from a critical hit."
+  },
+  "actions": {
+   "Slam": null
+  }
+ },
+ "Yuan-ti Broodguard": {
+  "summary": "A humanoid warped by the yuan-ti into a scaly, mindlessly obedient guard of their eggs and temples.",
+  "traits": {
+   "Mental Resistance": "Advantage on saves against being charmed, and magic can't paralyze it.",
+   "Reckless": "At the start of its turn it can take advantage on its melee weapon attacks that turn, at the cost of attacks against it having advantage until its next turn."
+  },
+  "actions": {
+   "Multiattack": "Three attacks: one bite and two claws.",
+   "Bite": null,
+   "Claws": null
+  }
+ },
+ "Yuan-ti Nightmare Speaker": {
+  "summary": "A yuan-ti priestess and warlock of Dendar the Night Serpent who feeds her patron on her victims' nightmares.",
+  "traits": {
+   "Shapechanger": "Uses an action to turn into a Medium snake or back; statistics are unchanged, gear isn't transformed, and it keeps its current form when it dies.",
+   "Death Fangs (2/Day)": "Twice a day, the first time it hits with a melee attack on its turn it can add 3d10 necrotic damage.",
+   "Innate Spellcasting (Yuan-ti Form Only)": "Charisma-based (save DC 13), no material components. At will: animal friendship (snakes only). 3/day: suggestion.",
+   "Spellcasting (Yuan-ti Form Only)": "6th-level warlock using Charisma (save DC 13, +5 to hit), slots back on a short or long rest. Cantrips: chill touch, eldritch blast (range 300 ft., +3 to each damage roll), mage hand, message, poison spray, prestidigitation. Two 3rd-level slots for arms of Hadar, darkness, fear, hex, hold person, hunger of Hadar, witch bolt."
+  },
+  "actions": {
+   "Multiattack (Yuan-ti Form Only)": "One constrict attack and one scimitar attack.",
+   "Constrict": "Melee weapon attack, +5 to hit, reach 10 ft. Hit: 2d6+3 bludgeoning, and a Large or smaller target is grappled (escape DC 14) and restrained; one target at a time.",
+   "Scimitar (Yuan-ti Form Only)": null,
+   "Invoke Nightmare": "Conjures an illusion of the deepest fears of one creature within 60 feet, seen only by it: a DC 13 Intelligence save, and on a failure it takes 2d10 psychic and is frightened. The yuan-ti concentrates on it for up to 1 minute; each turn the target repeats the save, ending it on a success or taking 2d10 psychic again on a failure."
+  }
+ },
+ "Zindar": {
+  "summary": "A half-gold-dragon sorcerer who runs Port Nyanzaru's docks for the merchant princes; friendly to adventurers and able to sprout wings and breathe fire.",
+  "traits": {
+   "Spellcasting": "14th-level sorcerer using Charisma (save DC 15, +7 to hit). Cantrips: fire bolt, friends, light, mage hand, mending, message. 1st (6 slots): magic missile, shield, sleep. 2nd (4): detect thoughts, knock. 3rd (3): clairvoyance, tongues. 4th (3): dominate beast, stoneskin. 5th (3): hold monster, telekinesis. 6th (1): true seeing. 7th (1): fire storm.",
+   "Dragon Wings": "As a bonus action he grows dragon wings, gaining a 30-foot flying speed until he dismisses them as a bonus action."
+  },
+  "actions": {
+   "Quarterstaff": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+2 bludgeoning, or 1d8+2 two-handed.",
+   "Breath Weapon": "Either fire breath, a 15-foot cone where creatures make a DC 15 Dexterity save for 4d10 fire (half on a success), or weakening breath, a 15-foot cone where creatures that fail a DC 15 Strength save have disadvantage on Strength attack rolls, checks and saves for 1 minute (repeat the save each turn)."
+  }
+ },
+ "Zorbo": {
+  "summary": "A koala-like omnivore whose hide takes on the toughness of whatever it stands on and whose claws rot armor.",
+  "traits": {
+   "Natural Armor": "Its AC depends on what it stands or climbs on: 15 on wood or bone, 17 on earth or stone, 19 on metal, otherwise 10."
+  },
+  "actions": {
+   "Destructive Claws": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 2d6+1 slashing. If the target wears armor, carries a shield or has a magic item that raises its AC, it makes a DC 11 Dexterity save; on a failure one such item (target's choice) takes a permanent, cumulative -1 to its AC bonus and the zorbo gains +1 AC until its next turn. Armor reduced to AC 10, or a shield or item reduced to 0 bonus, is destroyed."
+  }
+ }
+}

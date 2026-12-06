@@ -1,0 +1,184 @@
+# Eldritch Invocation Options (tasha-s-cauldron-of-everything pp71-72) tables=[]
+[p71 s8.9] \. ! "
+[p71 s8.9] *
+[p71 s8.9] ''r''
+[p71 s8.9] WARLOCK
+[p71 s22.8] JI
+[p71 s9.4] The warlock class receives new features and sub
+[p71 s9.4] classes in this section.
+[p71 s12.9] OPTIONAL CLASS FEATURES
+[p71 s9.4] You gain class features in the Player's Handbook
+[p71 s9.4] when you reach certain levels in your class. This
+[p71 s9.4] section offers additional features that you can gain
+[p71 s9.4] as a warlock. Unlike the features in the Player's
+[p71 s9.4] Handbook, you don't gain the features here automat
+[p71 s9.4] ically. Consulting with your DM, you decide whether
+[p71 s9.4] to gain a feature in this section if you meet the level
+[p71 s9.4] requirement noted in the feature's description.
+[p71 s9.4] These features can be selected separately from one
+[p71 s9.4] another; you can use some, all, or none of them.
+[p71 s9.8] ADDITIONAL WARLOCK SPELLS
+[p71 s9.4] 1st-level warlock feature
+[p71 s9.4] The spells in the following list expand the warlock
+[p71 s9.4] spell list in the Player's Handbook. The list is orga
+[p71 s9.4] nized by spell level, not character level. Each spell is
+[p71 s9.4] in the Player's Handbook, unless it has an asterisk
+[p71 s9.4] (a spell in chapter 3). Xanathar's Guide to Every
+[p71 s9.4] thing also offers more spells.
+[p71 s7.7] CA NTR I P (o LEVE L)
+[p71 s7.7] Booming blade;,
+[p71 s7.7] Greenjlame blade;,
+[p71 s7.7] Lightning lure"'
+[p71 s7.7] Mind sliver;,
+[p71 s7.7] Sword burst;,
+[p71 s7.7] 3 R D LEVEL
+[p71 s7.7] Intellect fortress*
+[p71 s7.7] Spirit shroud*
+[p71 s7.7] Summon fey''
+[p71 s7.7] Summon shadowspawn''
+[p71 s7.7] Summon undead''
+[p71 s7.7] 4TH LEVEL
+[p71 s7.7] Summon aberration''
+[p71 s7.7] STH LEVE L
+[p71 s7.7] Mislead
+[p71 s7.7] Planar binding
+[p71 s7.7] Teleportation circle
+[p71 s7.7] 6TH LEVEL
+[p71 s7.7] Summon fiend*
+[p71 s7.7] Tasha's otherworldly guise*
+[p71 s7.7] ]TH LEVEL
+[p71 s7.7] Dream of the blue veil*
+[p71 s7.7] 9TH LEVEL
+[p71 s7.7] Blade of disaster;,
+[p71 s7.7] Gate
+[p71 s7.7] Weird
+[p71 s7.2] 70
+[p71 s7.2] C H A PT E R 1 / CHARACTER OPTIONS
+[p71 s9.8] PACT BOON OPTION
+[p71 s9.4] 3rd-level warlock feature
+[p71 s9.4] When you choose your Pact Boon feature, the fol
+[p71 s9.4] lowing option is available to you.
+[p71 s11.2] PACT OF THE TALISMAN
+[p71 s11.2] Your patron gives you an amulet, a talisman that
+[p71 s11.2] can aid the wearer when the need is great. When
+[p71 s11.2] the wearer fails an ability check, they can add a d4
+[p71 s11.2] to the roll, potentially turning the roll into a success.
+[p71 s11.2] This benefit can be used a number of times equal to
+[p71 s11.2] your proficiency bonus, and all expended uses are
+[p71 s11.2] restored when you finish a long rest.
+[p71 s9.4] If you lose the talisman, you can perform a 1-hour
+[p71 s9.4] ceremony to receive a replacement from your pa
+[p71 s9.4] tron. This ceremony can be performed during a
+[p71 s9.4] short or long rest, and it destroys the previous amu
+[p71 s9.4] let. The talisman turns to ash when you die.
+[p71 s9.8] ELDRITCH VERSATILITY
+[p71 s9.4] 4th-level warlock feature
+[p71 s9.4] Whenever you reach a level in this class that grants
+[p71 s9.4] the Ability Score Improvement feature, you can do
+[p71 s9.4] one of the following, representing a change of focus
+[p71 s9.4] in your occult studies:
+[p71 s2.8] • Replace one cantrip you learned from this class's
+[p71 s2.8] Pact Magic feature with another cantrip from the
+[p71 s2.8] warlock spell list.
+[p71 s2.8] • Replace the option you chose for the Pact Boon
+[p71 s2.8] feature with one of that feature's other options.
+[p71 s2.8] • If you're 1 2th level or higher, replace one spell
+[p71 s2.8] from your Mystic Arcanum feature with another
+[p71 s2.8] warlock spell of the same level.
+[p71 s9.4] If this change makes you ineligible for any of your
+[p71 s9.4] Eldritch Invocations, you must also replace them
+[p71 s9.4] now, choosing invocations for which you qualify.
+[p71 s12.9] ELDRITCH INVOCATION
+[p71 s12.9] OPTIONS
+[p71 s9.4] When you choose eldritch invocations, you have ac
+[p71 s9.4] cess to these additional options.
+[p71 s11.2] BOND OF THE TALISMAN
+[p71 s11.2] Prerequisite: 12th-level warlock, Pact of the Talis
+[p71 s9.4] man feature
+[p71 s9.4] While someone else is wearing your talisman, you
+[p71 s9.4] can use your action to teleport to the unoccupied
+[p71 s9.4] space closest to them, provided the two of you are
+[p71 s9.4] on the same plane of existence. The wearer of your
+[p71 s9.4] talisman can do the same thing, using their action
+[p71 s9.4] to teleport to you. The teleportation can be used a
+[p71 s9.4] number of times equal to your proficiency bonus,
+[p71 s9.4] and all expended uses are restored when you finish
+[p71 s9.4] a long rest.
+[p72 s11.2] ELDRITCH MIND
+[p72 s11.2] You have advantage on Constitution saving throws
+[p72 s9.4] that you make to maintain your concentration
+[p72 s9.4] on a spell.
+[p72 s11.2] FAR SCRIBE
+[p72 s11.2] Prerequisite: 5th-level warlock, Pact of the Tome
+[p72 s11.2] feature
+[p72 s9.4] A new page appears in your Book of Shadows. With
+[p72 s9.4] your permission, a creature can use its action to
+[p72 s9.4] write its name on that page, which can contain a
+[p72 s9.4] number of names equal to your proficiency bonus.
+[p72 s9.4] You can cast the sending spell, targeting a crea
+[p72 s9.4] ture whose name is on the page, without using a
+[p72 s9.4] spell slot and without using material components.
+[p72 s9.4] To do so, you must write the message on the page.
+[p72 s9.4] The target hears the message in their mind, and
+[p72 s9.4] if the target replies, their message appears on the
+[p72 s9.4] page, rather than in your mind. The writing disap
+[p72 s9.4] pears after 1 minute.
+[p72 s9.4] As an action, you can magically erase a name on
+[p72 s9.4] the page by touching it.
+[p72 s11.2] GIFT OF THE PROTECTORS
+[p72 s11.2] Prerequisite: 9th-level warlock, Pact of the Tome
+[p72 s11.2] feature
+[p72 s9.4] A new page appears in your Book of Shadows. With
+[p72 s9.4] your permission, a creature can use its action to
+[p72 s9.4] write its name on that page, which can contain a
+[p72 s9.4] number of names equal to your proficiency bonus.
+[p72 s9.4] When any creature whose name is on the page
+[p72 s9.4] is reduced to 0 hit points but not killed outright,
+[p72 s9.4] the creature magically drops to 1 hit point instead.
+[p72 s9.4] Once this magic is triggered, no creature can benefit
+[p72 s9.4] from it until you finish a long rest.
+[p72 s9.4] As an action, you can magically erase a name on
+[p72 s9.4] the page by touching it.
+[p72 s11.2] INVESTMENT OF THE CHAIN MASTER
+[p72 s11.2] Prerequisite: Pact of the Chain feature
+[p72 s9.4] When you cast find familiar, you infuse the sum
+[p72 s9.4] moned familiar with a measure of your eldritch
+[p72 s9.4] power, granting the creature the following benefits:
+[p72 s2.8] • The familiar gains either a flying speed or a swim
+[p72 s2.8] ming speed (your choice) of 40 feet.
+[p72 s2.8] • As a bonus action, you can command the familiar
+[p72 s2.8] to take the Attack action.
+[p72 s2.8] • The familiar's weapon attacks are considered
+[p72 s2.8] magical for the purpose of overcoming immunity
+[p72 s2.8] and resistance to nonmagical attacks.
+[p72 s2.8] • If the familiar forces a creature to make a saving
+[p72 s2.8] throw, it uses your spell save DC.
+[p72 s2.8] • When the familiar takes damage, you can use
+[p72 s2.8] your reaction to grant it resistance against
+[p72 s2.8] that damage.
+[p72 s11.2] PROTECTION OF THE TALISMAN
+[p72 s5.5] A T I E FL I NG WARLOCK
+[p72 s5.5] CALLS O N THE POWER
+[p72 s5.5] O F H I S TAL I SMAN.
+[p72 s9.4] Prerequisite: 7th-level warlock, Pact of the Talisman
+[p72 s9.4] feature
+[p72 s9.4] When the wearer of your talisman fails a saving
+[p72 s9.4] throw, they can add a d4 to the roll, potentially turn
+[p72 s9.4] ing the save into a success. This benefit can be used
+[p72 s9.4] a number of times equal to your proficiency bonus,
+[p72 s9.4] and all expended uses are restored when you finish
+[p72 s9.4] a long rest.
+[p72 s11.2] REBUKE OF THE TALISMAN
+[p72 s11.2] Prerequisite: Pact of the Talisman feature
+[p72 s9.4] When the wearer of your talisman is hit by an at
+[p72 s9.4] tacker you can see within 30 feet of you, you can use
+[p72 s9.4] your reaction to deal psychic damage to the attacker
+[p72 s9.4] equal to your proficiency bonus and push it up to 10
+[p72 s9.4] feet away from the talisman's wearer.
+[p72 s11.2] UNDYING SERVITUDE
+[p72 s11.2] Prerequisite: 5th-level warlock
+[p72 s9.4] You can cast animate dead without using a spell
+[p72 s9.4] slot. Once you do so, you can't cast it in this way
+[p72 s9.4] again until you finish a long rest.
+[p72 s7.2] CHAPTER 1 I CHARACTER OPTIONS
+[p72 s7.2] 71

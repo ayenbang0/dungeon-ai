@@ -20,6 +20,8 @@ const NUMBER_WORDS: Record<string, number> = { a: 1, an: 1, one: 1, two: 2, thre
 /** Splits "(a) X, (b) Y, or (c) Z" into option texts; a line without markers is one option. */
 export function splitOptions(line: string): string[] {
   const parts = line.split(/\([a-z]\)/i).map((p) => p.trim().replace(/,?\s*(?:or)?$/i, "").trim()).filter(Boolean);
+  // A line with no (a)/(b) markers can still offer a choice: "Studded leather armor or scale mail".
+  if (parts.length === 1 && !/\([a-z]\)/i.test(line) && /\s+or\s+/i.test(line) && !/,/.test(line)) return line.split(/\s+or\s+/i).map((p) => p.trim()).filter(Boolean);
   return parts.length > 0 ? parts : [line.trim()];
 }
 
@@ -37,29 +39,77 @@ const singularForms = (w: string): string[] => {
   return out;
 };
 
-/** Picks a weapon matching "any simple/martial [melee|ranged] weapon". Deterministic per rng. */
-function anyWeapon(data: GameData, rng: Rng, text: string): Item | undefined {
+/**
+ * Picks a weapon matching "any simple/martial [melee|ranged] weapon": a Player's Handbook weapon (the DMG's firearms and
+ * special weapons such as the lance and net are not starting gear), the one with the best average damage, ties broken by
+ * rng. `oneHanded` leaves out two-handed weapons (used when the same option also grants a shield).
+ */
+function anyWeapon(data: GameData, rng: Rng, text: string, oneHanded = false): Item | undefined {
   const cat = /martial/i.test(text) ? "martial" : /simple/i.test(text) ? "simple" : undefined;
   const melee = /melee/i.test(text) ? true : /ranged/i.test(text) ? false : undefined;
-  const pool = data.items.list().filter((i) => i.weapon && (!cat || i.weapon.category === cat) && (melee === undefined || i.weapon.melee === melee) && !i.rarity);
-  return pool.length > 0 ? rng.pick(pool) : undefined;
+  const pool = data.items.list().filter((i) => i.weapon && !i.rarity && i.source.book === "player-s-handbook"
+    && (!cat || i.weapon.category === cat) && (melee === undefined || i.weapon.melee === melee)
+    && !i.weapon.properties.some((p) => /special/i.test(p)) && !(oneHanded && i.weapon.properties.some((p) => /two-handed/i.test(p))));
+  if (pool.length === 0) return undefined;
+  const avg = (i: Item): number => { const m = /^(\d+)d(\d+)/.exec(i.weapon?.damage?.dice ?? ""); return m ? Number(m[1]) * (Number(m[2]) + 1) / 2 : 0; };
+  // A generic "martial weapon" means the melee weapon the hero fights with; ranged picks only when the line says ranged.
+  const pref = melee === undefined ? pool.filter((i) => i.weapon?.melee) : pool;
+  const best = Math.max(...pref.map(avg));
+  return rng.pick(pref.filter((i) => avg(i) === best));
 }
 
 /** Resolves one phrase to catalog items ("two handaxes" -> Handaxe x2). Returns null when nothing matches. */
-export function resolvePhrase(data: GameData, rng: Rng, phrase: string): { item: Item; qty: number } | null {
+export function resolvePhrase(data: GameData, rng: Rng, phrase: string, oneHanded = false): { item: Item; qty: number } | null {
   let text = phrase.toLowerCase().replace(/^(?:a|an|the)\s+/, "").trim();
   let qty = 1;
   const num = /^(\d+|one|two|three|four|five|six|seven|ten|twenty)\s+(.*)$/.exec(text);
   if (num) { qty = /^\d+$/.test(num[1] as string) ? Number(num[1]) : NUMBER_WORDS[num[1] as string] ?? 1; text = num[2] as string; }
-  if (/^any\b/.test(text) && /weapon/.test(text)) { const w = anyWeapon(data, rng, text); return w ? { item: w, qty } : null; }
+  if (/^any\b/.test(text) && /weapon/.test(text)) {
+    const n = /^any (two|three|four)\b/.exec(text); // "any two simple weapons of your choice"
+    const w = anyWeapon(data, rng, text, oneHanded);
+    return w ? { item: w, qty: n ? NUMBER_WORDS[n[1] as string] ?? qty : qty } : null;
+  }
   if (/^any other musical instrument|^any musical instrument|^any instrument/.test(text)) {
     const pool = data.items.list().filter((i) => i.kind === "instrument");
     return pool.length > 0 ? { item: rng.pick(pool), qty } : null;
   }
-  if (/^(?:a )?martial weapon/.test(text) || /^martial weapon/.test(text)) { const w = anyWeapon(data, rng, "martial"); return w ? { item: w, qty } : null; }
-  if (/^simple weapon/.test(text)) { const w = anyWeapon(data, rng, "simple"); return w ? { item: w, qty } : null; }
+  if (/^(?:a )?martial weapon/.test(text) || /^martial weapon/.test(text)) { const w = anyWeapon(data, rng, "martial", oneHanded); return w ? { item: w, qty } : null; }
+  if (/^simple weapon/.test(text)) { const w = anyWeapon(data, rng, "simple", oneHanded); return w ? { item: w, qty } : null; }
+  // Book phrasing -> catalog naming: "a set of common clothes" -> "Clothes, common", "20 bolts" -> "Crossbow bolts (20)".
+  text = text.replace(/^(?:one\s+)?set of\s+/, "").replace(/\s+(?:including|of your choice|with which|in the style|appropriate to|such as)\b.*$/, "").trim();
+  const bundles = Math.max(1, Math.round(qty / 20)); // ammunition is sold in bundles of 20
+  if (/^(?:a\s+)?quiver of \d+ arrows$|^arrows$/.test(text)) { const a = data.items.find("Arrows (20)"); if (a) return { item: a, qty: /quiver/.test(text) ? 1 : bundles }; }
+  if (/^(?:crossbow )?bolts$/.test(text)) { const b = data.items.find("Crossbow bolts (20)"); if (b) return { item: b, qty: bundles }; }
+  if (/^feet of (silk|hempen) rope$/.test(text)) { const r = data.items.find(/silk/.test(text) ? "Rope, silk (50 feet)" : "Rope, hempen (50 feet)"); if (r) return { item: r, qty: 1 }; }
+  if (/^bottle of (?:\w+ )?ink$/.test(text)) { const i = data.items.find("Ink (1 ounce bottle)"); if (i) return { item: i, qty }; }
+  if (/^(?:pen|quill)$/.test(text)) { const i = data.items.find("Ink pen"); if (i) return { item: i, qty }; }
+  if (/clothes$/.test(text)) {
+    const kind = /fine|noble/.test(text) ? "fine" : /travel/.test(text) ? "traveler's" : /costume/.test(text) ? "costume" : "common";
+    const c = data.items.find(`Clothes, ${kind}`); if (c) return { item: c, qty };
+  }
+  if (text === "costume") { const c = data.items.find("Clothes, costume"); if (c) return { item: c, qty }; }
+  const byKind = (kind: string): Item[] => data.items.list().filter((i) => i.kind === kind && !i.rarity);
+  if (/^(?:any one )?musical instrument/.test(text)) { const pool = byKind("instrument"); if (pool.length) return { item: rng.pick(pool), qty }; }
+  if (/gaming set/.test(text)) { const pool = byKind("gaming-set"); if (pool.length) return { item: rng.pick(pool), qty }; }
+  if (/artisan's tools/.test(text)) { const pool = byKind("tool").filter((i) => /supplies|tools|utensils/i.test(i.name) && !/thieves'|navigator's/i.test(i.name)); if (pool.length) return { item: rng.pick(pool), qty }; }
   const words = text.split(/\s+/);
   const candidates = new Set<string>([text]);
+  // "bullseye lantern" -> "lantern, bullseye"; "miner's pick" -> "pick, miner's"; "two-person tent" -> "tent, two-person".
+  if (words.length >= 2) candidates.add(`${words[words.length - 1]}, ${words.slice(0, -1).join(" ")}`);
+  // "flask of oil" -> "oil (flask)"; "vial of acid" -> "acid (vial)"; "50 feet of silk rope" -> "rope, silk (50 feet)".
+  const of = /^(.+?) of (.+)$/.exec(text);
+  if (of) {
+    const [, holder, stuff] = of as unknown as [string, string, string];
+    const sw = stuff.split(/\s+/);
+    candidates.add(`${stuff} (${holder})`);
+    if (sw.length >= 2) candidates.add(`${sw[sw.length - 1]}, ${sw.slice(0, -1).join(" ")} (${holder})`);
+  }
+  // A few book phrasings name a catalog item by another word.
+  const ALIAS: [RegExp, string][] = [
+    [/^signet(?: ring)?\b/, "Signet ring"], [/^bone dice|^dice\b|deck of cards/, "Dice set"], [/\blantern\b.*\bhooded\b|^hooded lantern/, "Lantern, hooded"],
+    [/length of chain|^chain$/, "Chain (10 feet)"], [/\bblanket$/, "Blanket"], [/^block$/, "Block and tackle"], [/^writing kit$/, "Ink pen"], [/^wooden shield$/, "Shield"],
+  ];
+  for (const [rx, name] of ALIAS) if (rx.test(text)) candidates.add(name.toLowerCase());
   for (const form of singularForms(words[words.length - 1] as string)) candidates.add([...words.slice(0, -1), form].join(" "));
   for (const c of candidates) { const hit = data.items.find(c); if (hit) return { item: hit, qty }; }
   if (/holy symbol/.test(text)) { const h = data.items.list().find((i) => /holy symbol|amulet|emblem|reliquary/i.test(i.name) && i.kind === "focus"); if (h) return { item: h, qty }; }
@@ -82,8 +132,9 @@ function grantLine(data: GameData, rng: Rng, cls: ClassDef, ch: Character, line:
   for (const [idx, option] of options.entries()) {
     const resolved: { item: Item; qty: number }[] = [];
     const failed: string[] = [];
+    const withShield = /\bshield\b/i.test(option);
     for (const phrase of splitPhrases(option)) {
-      const r = resolvePhrase(data, rng, phrase);
+      const r = resolvePhrase(data, rng, phrase, withShield);
       if (r) resolved.push(r); else failed.push(phrase);
     }
     if (idx === 0) firstFailures = failed;
@@ -104,10 +155,12 @@ export function autoEquip(data: GameData, ch: Character): void {
   if (armor) equip(data, ch, armor.name);
   const avg = (i: Item): number => { const m = /^(\d+)d(\d+)/.exec(i.weapon?.damage?.dice ?? ""); return m ? Number(m[1]) * (Number(m[2]) + 1) / 2 : 0; };
   const weapons = owned.filter((i) => i.weapon && proficientWith(cls, i)).sort((a, b) => avg(b) - avg(a));
-  const main = weapons.find((i) => i.weapon?.melee) ?? weapons[0];
-  if (main) equip(data, ch, main.name, "mainHand");
-  const twoHanded = main?.weapon?.properties.some((p) => /two-handed/i.test(p)) ?? false;
   const shield = owned.find((i) => (i.armor?.category === "shield" || i.kind === "shield") && proficientWith(cls, i));
+  const isTwoHanded = (i: Item): boolean => i.weapon?.properties.some((p) => /two-handed/i.test(p)) ?? false;
+  // With a usable shield, +2 AC beats the extra die of a two-handed weapon: take the best one-handed melee weapon.
+  const main = (shield ? weapons.find((i) => i.weapon?.melee && !isTwoHanded(i)) : undefined) ?? weapons.find((i) => i.weapon?.melee) ?? weapons[0];
+  if (main) equip(data, ch, main.name, "mainHand");
+  const twoHanded = main ? isTwoHanded(main) : false;
   if (shield && !twoHanded) equip(data, ch, shield.name);
 }
 
@@ -122,10 +175,15 @@ export function grantStartingEquipment(data: GameData, rng: Rng, ch: Character):
   const bg = data.backgrounds.find(ch.backgroundName);
   for (const line of bg?.equipment ?? []) {
     for (const phrase of splitPhrases(line)) {
-      if (/\d+\s*gp/i.test(phrase)) { ch.cp += Number(/(\d+)\s*gp/i.exec(phrase)?.[1] ?? 0) * 100; continue; }
+      const coin = /(\d+)\s*(pp|gp|sp|cp)\b/i.exec(phrase);
+      if (coin) { ch.cp += Number(coin[1]) * ({ pp: 1000, gp: 100, sp: 10, cp: 1 } as Record<string, number>)[(coin[2] as string).toLowerCase()]!; continue; }
       const r = resolvePhrase(data, rng, phrase);
       if (r) { addItem(data, ch, r.item.name, r.qty); report.granted.push({ name: r.item.name, qty: r.qty }); }
-      else report.unresolved.push(phrase);
+      else {
+        report.unresolved.push(phrase);
+        // Personal items with no game rules (an insignia, a letter, a trophy) are kept as the background lists them.
+        ch.keepsakes = [...(ch.keepsakes ?? []), phrase.replace(/^(?:a|an|the)\s+/i, "").replace(/^./, (c) => c.toUpperCase())];
+      }
     }
   }
   autoEquip(data, ch);
@@ -145,8 +203,10 @@ const spellScore = (s: Spell): number => {
   return n;
 };
 
-function classList(data: GameData, cls: ClassDef, level: number): Spell[] {
-  const named = data.classSpellLists[cls.name]?.[String(level)];
+/** Spells of `level` on the class's list (the book's class spell list when extracted, else each spell's own class tags). */
+export function classList(data: GameData, cls: ClassDef, level: number): Spell[] {
+  const key = Object.keys(data.classSpellLists).find((k) => k.toLowerCase() === cls.name.toLowerCase());
+  const named = key ? data.classSpellLists[key]?.[String(level)] : undefined;
   if (named && named.length > 0) return named.map((n) => data.spells.find(n)).filter((s): s is Spell => s !== undefined);
   return data.spells.list().filter((s) => s.level === level && s.classes.some((c) => c.toLowerCase() === cls.name.toLowerCase()));
 }

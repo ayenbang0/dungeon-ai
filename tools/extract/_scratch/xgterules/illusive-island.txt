@@ -1,0 +1,85 @@
+# Illusive Island (tasha-s-cauldron-of-everything pp181-181) tables=[]
+[p181 s12.9] ILLUSIVE ISLAND
+[p181 s9.4] Difficulty: Medium
+[p181 s9.4] Three numerical dials seal a box, door, or other
+[p181 s9.4] locked object. Figuring out the correct combination
+[p181 s9.4] is the goal of this puzzle, as there are no visible
+[p181 s9.4] locks to pick.
+[p181 s9.8] PUZZLE FEATURES
+[p181 s9.4] The numbers the dials are originally set to don't
+[p181 s9.4] matter. If the players ask, choose any three digits
+[p181 s9.4] you please.
+[p181 s9.4] A corked wooden tube contains two clues: a map
+[p181 s9.4] of an island and a set of directions.
+[p181 s11.2] MAP
+[p181 s11.2] Give the players a copy of puzzle handout 4 (see the
+[p181 s11.2] end of this chapter). This map depicts an unfamiliar
+[p181 s11.2] island with various landmarks but no key.
+[p181 s11.2] DIRECTIONS
+[p181 s11.2] The directions are written on a single sheet of
+[p181 s11.2] parchment and recount the route a group took in
+[p181 s11.2] their search for treasure:
+[p181 s7.9] Day 1. Our search for the lost treasure began at the
+[p181 s8.1] northwest inlet, Windstaff Cove. After unloading our
+[p181 s8.1] necessities, we traveled east to Lone Pine, then south
+[p181 s8.1] west past North ridge to the Palms Oasis. As evening
+[p181 s8.1] approached, we continued southeast to Anchor Point,
+[p181 s8.1] then camped in the G reat Dunes.
+[p181 s7.9] Day 2. In the morning, we arose at the Dunes and
+[p181 s8.1] headed to Deadman's Cave. After finding it empty, our
+[p181 s8.1] party continued to the Golden Ziggurat. Heading due
+[p181 s8.1] east, we made camp at the Swirling Sands.
+[p181 s7.9] Day 3. After a strange night's sleep, we awoke on
+[p181 s8.1] the third day back at Anchor Point with no memory
+[p181 s8.1] or trace of traveling there. The Swirling Sands must
+[p181 s8.1] have taken us in the night! We skirted the Swirling
+[p181 s8.1] Sands to reach the Red Tower but still couldn't find
+[p181 s8.1] the treasure. Thinking that we may have overlooked
+[p181 s8.1] something in the cave, we headed back. From there,
+[p181 s8.1] we headed to the southern coast to see if the treasure
+[p181 s8.1] was at Kraken Point. Finding nothing, we returned to
+[p181 s8.1] Anchor Point. What awaited us there was unlike any
+[p181 s8.1] treasure we'd imagined.
+[p181 s9.8] SOLUTION
+[p181 s9.4] Characters who follow the directions and trace their
+[p181 s9.4] paths on the map reveal three numbers: 3, 4, and 8
+[p181 s9.4] (see diagram 4.3). Turning the dials to these num
+[p181 s9.4] bers in the same order opens the locked object.
+[p181 s7.2] 180
+[p181 s7.2] CHAPT E R 4 I DU NGEON M ASTER'S TOOLS
+[p181 s5.5] D IAGRAM 4.3: ILLU SIVE ISLAND PUULE SOLUTION
+[p181 s9.8] HINT CHECKS
+[p181 s9.4] Any character has the option of making these ability
+[p181 s9.4] checks to receive a hint:
+[p181 s9.1] Intelligence {Investigation) DC 10. The word
+[p181 s9.4] "trace" from the Day 3 entry strikes the character
+[p181 s9.4] as important, suggesting that the map is meant to
+[p181 s9.4] be drawn on.
+[p181 s9.4] Wisdom {Insight) DC 15. The map doesn't have
+[p181 s9.4] labels, which means the names of the landmarks
+[p181 s9.4] aren't significant. What's important are their posi
+[p181 s9.4] tions relative to one another.
+[p181 s9.4] Wisdom (Perception) DC 10. The fact that the ex
+[p181 s9.4] pedition lasted three days is significant, as there
+[p181 s9.4] are three dials.
+[p181 s9.4] Wisdom (Survival) DC 15. The character knows
+[p181 s9.4] the directions don't represent an efficient way to
+[p181 s9.4] search an area and deduces the directions must
+[p181 s9.4] be presenting some sort of message.
+[p181 s9.8] CUSTOMIZING THE PUZZLE
+[p181 s9.4] Consider creating your own map and series of direc
+[p181 s9.4] tions to customize this puzzle. By crafting directions
+[p181 s9.4] that suit locations in your campaign's' setting, you
+[p181 s9.4] can create a puzzle that's integrated into your adven
+[p181 s9.4] ture's plot, using a map the characters might already
+[p181 s9.4] possess. Your version of the puzzle can add as many
+[p181 s9.4] digits and directions as you see fit, or it might reveal
+[p181 s9.4] letters, symbols, or short words, depending on the
+[p181 s9.4] complexity of your design.
+[p181 s11.2] RAISING THE DIFFICULTY
+[p181 s11.2] You can increase this puzzle's challenge by dividing
+[p181 s11.2] the map into pieces that need to be separately dis
+[p181 s11.2] covered, or the characters might need to learn the
+[p181 s11.2] directions from someone who personally explored
+[p181 s11.2] the island. As long as the order of locations doesn't
+[p181 s11.2] change, the code remains correct.

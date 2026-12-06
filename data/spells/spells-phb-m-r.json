@@ -153,12 +153,15 @@
     "Wizard"
    ],
    "summary": "Creates a 10-foot-radius, 20-foot-tall cylinder of energy centred on a visible point. Choose celestials, elementals, fey, fiends, or undead: those creatures cannot willingly enter by nonmagical means, must make a Charisma save to teleport in, have disadvantage on attacks against targets inside, and cannot charm, frighten, or possess targets inside. Can be reversed to keep creatures in.",
-   "mechanics": {},
+   "higherLevels": "The duration increases by 1 hour for each spell slot level above 3rd.",
+   "mechanics": {
+    "save": "cha",
+    "area": "10-foot-radius, 20-foot-tall cylinder"
+   },
    "source": {
     "book": "player-s-handbook",
     "page": 257
-   },
-   "higherLevels": "The duration increases by 1 hour for each spell slot level above 3rd."
+   }
   },
   {
    "name": "Magic Jar",
@@ -178,7 +181,9 @@
     "Wizard"
    ],
    "summary": "Your body becomes catatonic while your soul sits in the container. From it you may project your soul up to 100 feet to possess a humanoid you can see, using its body while keeping your alignment, mental scores, and class features. If the host dies you must make a Charisma save against your DC or die. Destroying the container ends the spell.",
-   "mechanics": {},
+   "mechanics": {
+    "save": "cha"
+   },
    "source": {
     "book": "player-s-handbook",
     "page": 258
@@ -202,6 +207,7 @@
     "Wizard"
    ],
    "summary": "Three darts of magical force strike creatures you can see within range, each automatically hitting and dealing 1d4+1 force damage. The darts strike simultaneously and can be split among one or several targets.",
+   "higherLevels": "The spell creates one more dart for each spell slot level above 1st.",
    "mechanics": {
     "damage": [
      {
@@ -213,8 +219,7 @@
    "source": {
     "book": "player-s-handbook",
     "page": 258
-   },
-   "higherLevels": "The spell creates one more dart for each spell slot level above 1st."
+   }
   },
   {
    "name": "Magic Mouth",
@@ -259,12 +264,12 @@
     "Wizard"
    ],
    "summary": "Touch a nonmagical weapon; it becomes magical with a +1 bonus to attack and damage rolls for the duration.",
+   "higherLevels": "The bonus becomes +2 with a 4th-level spell slot or higher and +3 with a 6th-level spell slot or higher.",
    "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 258
-   },
-   "higherLevels": "The bonus becomes +2 with a 4th-level spell slot or higher and +3 with a 6th-level spell slot or higher."
+   }
   },
   {
    "name": "Major Image",
@@ -287,12 +292,12 @@
     "Wizard"
    ],
    "summary": "Creates an illusion of an object, creature, or phenomenon no larger than a 20-foot cube, including sound, smell, and temperature, but no damaging heat, cold, or thunder. You can move it with your action and change its appearance and sounds. A creature can discern it with an Intelligence (Investigation) check against your spell save DC.",
+   "higherLevels": "At 6th level or higher the spell lasts until dispelled without requiring concentration.",
    "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 259
-   },
-   "higherLevels": "At 6th level or higher the spell lasts until dispelled without requiring concentration."
+   }
   },
   {
    "name": "Mass Cure Wounds",
@@ -313,6 +318,7 @@
     "Druid"
    ],
    "summary": "A wave of healing energy spreads from a point within range. Up to six creatures in a 30-foot-radius sphere around that point each regain hit points equal to 3d8 plus your spellcasting ability modifier. Undead and constructs are unaffected.",
+   "higherLevels": "The healing increases by 1d8 for each spell slot level above 5th.",
    "mechanics": {
     "healing": "3d8",
     "scaling": {
@@ -323,8 +329,7 @@
    "source": {
     "book": "player-s-handbook",
     "page": 259
-   },
-   "higherLevels": "The healing increases by 1d8 for each spell slot level above 5th."
+   }
   },
   {
    "name": "Mass Heal",
@@ -368,6 +373,7 @@
     "Cleric"
    ],
    "summary": "Calling out words of restoration, up to six creatures of your choice that you can see within range each regain hit points equal to 1d4 plus your spellcasting ability modifier. Undead and constructs are unaffected.",
+   "higherLevels": "The healing increases by 1d4 for each spell slot level above 3rd.",
    "mechanics": {
     "healing": "1d4",
     "scaling": {
@@ -377,8 +383,7 @@
    "source": {
     "book": "player-s-handbook",
     "page": 259
-   },
-   "higherLevels": "The healing increases by 1d4 for each spell slot level above 3rd."
+   }
   },
   {
    "name": "Mass Suggestion",
@@ -401,14 +406,15 @@
     "Wizard"
    ],
    "summary": "Suggest a course of activity limited to a sentence or two to up to twelve creatures within range that can hear and understand you. Each must make a Wisdom save or pursue it. Obviously harmful suggestions automatically negate the effect. The effect ends early for a creature that is damaged by you or your companions, or when the suggested task finishes.",
+   "higherLevels": "A 7th-level slot gives a 10-day duration, an 8th-level slot 30 days, and a 9th-level slot a year and a day.",
    "mechanics": {
-    "save": "wis"
+    "save": "wis",
+    "saveEffect": "negates"
    },
    "source": {
     "book": "player-s-handbook",
     "page": 259
-   },
-   "higherLevels": "A 7th-level slot gives a 10-day duration, an 8th-level slot 30 days, and a 9th-level slot a year and a day."
+   }
   },
   {
    "name": "Maze",
@@ -456,6 +462,10 @@
      {
       "dice": "6d6",
       "type": "bludgeoning"
+     },
+     {
+      "dice": "50",
+      "type": "bludgeoning"
      }
     ]
    },
@@ -479,10 +489,10 @@
    "duration": "Instantaneous",
    "concentration": false,
    "classes": [
-    "Sorcerer",
     "Wizard"
    ],
    "summary": "Make a ranged spell attack against a target within range. On a hit the target takes 4d4 acid damage immediately and 2d4 acid damage at the end of its next turn. On a miss it is splashed for half the initial damage and takes no damage later.",
+   "higherLevels": "Both the initial and the later damage increase by 1d4 for each spell slot level above 2nd.",
    "mechanics": {
     "attack": "ranged",
     "damage": [
@@ -502,8 +512,7 @@
    "source": {
     "book": "player-s-handbook",
     "page": 260
-   },
-   "higherLevels": "Both the initial and the later damage increase by 1d4 for each spell slot level above 2nd."
+   }
   },
   {
    "name": "Mending",
@@ -579,7 +588,7 @@
    "summary": "Blazing orbs strike four points you can see within range. Each creature in a 40-foot-radius sphere around each point makes a Dexterity save, taking 20d6 fire and 20d6 bludgeoning damage on a failure or half on a success. A creature in more than one burst is affected only once. Objects in the area are damaged and flammable ones ignite.",
    "mechanics": {
     "save": "dex",
-    "saveEffect": "half damage on success",
+    "saveEffect": "half damage",
     "area": "four 40-foot-radius spheres",
     "damage": [
      {
@@ -767,7 +776,7 @@
    "summary": "A creature you can see makes a Wisdom save, with advantage if you are fighting it. On a failure it is charmed by you and incapacitated, unaware of its surroundings but able to hear you. You alter its memory of an event from the last 24 hours that lasted no more than 10 minutes, and the change takes hold when the spell ends. Damage or another targeting spell ends the spell with no change.",
    "mechanics": {
     "save": "wis",
-    "saveEffect": "advantage if you are fighting the target",
+    "saveEffect": "negates",
     "conditions": [
      "charmed",
      "incapacitated"
@@ -795,10 +804,11 @@
    "classes": [
     "Druid"
    ],
-   "summary": "A 5-foot-radius, 40-foot-high cylinder of pale light appears within range. A creature entering it for the first time on a turn or starting its turn there makes a Constitution save, taking radiant damage on a failure or half on a success. Shapechangers make the save with disadvantage and revert to their true form on a failure. Each of your later turns you can move the beam 60 feet as an action.",
+   "summary": "A 5-foot-radius, 40-foot-high cylinder of pale light appears within range. A creature entering it for the first time on a turn or starting its turn there makes a Constitution save, taking 2d10 radiant damage on a failure or half on a success. Shapechangers make the save with disadvantage and revert to their true form on a failure. Each of your later turns you can move the beam 60 feet as an action.",
+   "higherLevels": "The damage increases by 1d10 for each spell slot level above 2nd.",
    "mechanics": {
     "save": "con",
-    "saveEffect": "half damage on success",
+    "saveEffect": "half damage",
     "area": "5-foot-radius, 40-foot-high cylinder",
     "damage": [
      {
@@ -813,13 +823,12 @@
    "source": {
     "book": "player-s-handbook",
     "page": 262
-   },
-   "higherLevels": "The damage increases by 1d10 for each spell slot level above 2nd."
+   }
   },
   {
    "name": "Mordenkainen's Faithful Hound",
    "level": 4,
-   "school": "abjuration",
+   "school": "conjuration",
    "castingTime": "1 action",
    "ritual": false,
    "range": "30 feet",
@@ -858,7 +867,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "a miniature portal carved from ivory, a small piece of polished marble, and a tiny silver spoon, each worth at least 5 gp"
+    "m": "a miniature portal carved from ivory, a small piece of polished marble, and a tiny silver spoon, each item worth at least 5 gp"
    },
    "duration": "24 hours",
    "concentration": false,
@@ -891,12 +900,12 @@
     "Wizard"
    ],
    "summary": "Makes a cube from 5 to 100 feet on a side magically secure for 24 hours, or until you dismiss it as an action. You choose which protections apply: sound blocked at the barrier, a dark and foggy barrier blocking vision including darkvision, divination sensors barred, creatures inside untargetable by divination, teleportation and planar travel blocked. Casting it on the same spot daily for a year makes it permanent.",
+   "higherLevels": "The cube can be increased by 100 feet per side for each spell slot level above 4th.",
    "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 263
-   },
-   "higherLevels": "The cube can be increased by 100 feet per side for each spell slot level above 4th."
+   }
   },
   {
    "name": "Mordenkainen's Sword",
@@ -941,7 +950,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "an iron blade and a small bag containing a mixture of soils: clay, loam, and sand"
+    "m": "an iron blade and a small bag containing a mixture of soils—clay, loam, and sand"
    },
    "duration": "Concentration, up to 2 hours",
    "concentration": true,
@@ -1022,13 +1031,13 @@
    "duration": "Instantaneous",
    "concentration": false,
    "classes": [
-    "Sorcerer",
     "Wizard"
    ],
-   "summary": "A frigid globe streaks to a point within range and explodes in a 60-foot-radius sphere. Each creature there makes a Constitution save, taking cold damage on a failure or half on a success. Striking water freezes a 30-foot-square area 6 inches deep for 1 minute, trapping swimmers. You may keep the unfired globe, which you or another creature can throw later.",
+   "summary": "A frigid globe streaks to a point within range and explodes in a 60-foot-radius sphere. Each creature there makes a Constitution save, taking 10d6 cold damage on a failure or half on a success. Striking water freezes a 30-foot-square area 6 inches deep for 1 minute, trapping swimmers. You may keep the unfired globe, which you or another creature can throw later.",
+   "higherLevels": "The damage increases by 1d6 for each spell slot level above 6th.",
    "mechanics": {
     "save": "con",
-    "saveEffect": "half damage on success",
+    "saveEffect": "half damage",
     "area": "60-foot-radius sphere",
     "damage": [
      {
@@ -1043,8 +1052,7 @@
    "source": {
     "book": "player-s-handbook",
     "page": 264
-   },
-   "higherLevels": "The damage increases by 1d6 for each spell slot level above 6th."
+   }
   },
   {
    "name": "Otiluke's Resilient Sphere",
@@ -1065,7 +1073,8 @@
    ],
    "summary": "A sphere of shimmering force encloses a creature or object of Large size or smaller within range. An unwilling creature makes a Dexterity save to avoid it. Nothing passes through the sphere, which is immune to all damage, but a creature inside can breathe. An enclosed creature can push the sphere to roll it at up to half its speed. A disintegrate spell destroys the sphere without harming its contents.",
    "mechanics": {
-    "save": "dex"
+    "save": "dex",
+    "saveEffect": "negates"
    },
    "source": {
     "book": "player-s-handbook",
@@ -1091,10 +1100,7 @@
    ],
    "summary": "A visible creature begins a comic dance in place for the duration. It must use all its movement to dance without leaving its space and has disadvantage on Dexterity saves and attack rolls, while other creatures have advantage on attacks against it. Each action it makes a Wisdom save to regain control and end the spell. Creatures that cannot be charmed are immune.",
    "mechanics": {
-    "save": "wis",
-    "conditions": [
-     "charmed"
-    ]
+    "save": "wis"
    },
    "source": {
     "book": "player-s-handbook",
@@ -1141,8 +1147,6 @@
    "duration": "1 hour",
    "concentration": false,
    "classes": [
-    "Sorcerer",
-    "Warlock",
     "Wizard"
    ],
    "summary": "A passage appears on a visible wooden, plaster, or stone surface within range. You choose its size, up to 5 feet wide, 8 feet tall, and 20 feet deep, and it creates no instability in the surrounding structure. When the passage disappears, creatures and objects inside are ejected to the nearest unoccupied space beside the surface.",
@@ -1203,6 +1207,7 @@
     "Wizard"
    ],
    "summary": "Taps the nightmares of a creature you can see within range. It makes a Wisdom save or becomes frightened for the duration. At the start of each of its turns it makes another Wisdom save: on a success the spell ends, on a failure it takes 4d10 psychic damage.",
+   "higherLevels": "The damage increases by 1d10 for each spell slot level above 4th.",
    "mechanics": {
     "save": "wis",
     "conditions": [
@@ -1221,8 +1226,7 @@
    "source": {
     "book": "player-s-handbook",
     "page": 266
-   },
-   "higherLevels": "The damage increases by 1d10 for each spell slot level above 4th."
+   }
   },
   {
    "name": "Phantom Steed",
@@ -1238,7 +1242,6 @@
    "duration": "1 hour",
    "concentration": false,
    "classes": [
-    "Sorcerer",
     "Wizard"
    ],
    "summary": "A Large quasi-real horselike creature with saddle and bridle appears in an unoccupied space within range. You or a creature you choose can ride it. It has a speed of 100 feet and travels 10 miles in an hour, or 13 at a fast pace. Equipment vanishes if carried more than 10 feet from it. It fades when the spell ends, giving the rider 1 minute to dismount; it ends early if you dismiss it or it takes damage.",
@@ -1289,18 +1292,17 @@
     "Bard",
     "Cleric",
     "Druid",
-    "Sorcerer",
     "Wizard"
    ],
    "summary": "Attempts to bind a celestial, elemental, fey, or fiend within range to serve you. The creature must remain within range for the whole casting. At the completion it makes a Charisma save; on a failure it is bound to follow your instructions, which hostile creatures twist. A creature summoned by another spell has that spell's duration extended to match. Completing the task returns it to you if you share a plane.",
+   "higherLevels": "The duration increases to 10 days with a 6th-level slot, 30 days with a 7th, 180 days with an 8th, and a year and a day with a 9th.",
    "mechanics": {
     "save": "cha"
    },
    "source": {
     "book": "player-s-handbook",
     "page": 266
-   },
-   "higherLevels": "The duration increases to 10 days with a 6th-level slot, 30 days with a 7th, 180 days with an 8th, and a year and a day with a 9th."
+   }
   },
   {
    "name": "Plane Shift",
@@ -1324,7 +1326,10 @@
     "Wizard"
    ],
    "summary": "You and up to eight willing creatures holding hands in a circle are transported to another plane of existence. You can name a destination in general terms or use a teleportation circle's sigil sequence. Against an unwilling creature within your reach, make a melee spell attack; on a hit it makes a Charisma save and, on a failure, is transported to a random location on the plane you choose.",
-   "mechanics": {},
+   "mechanics": {
+    "attack": "melee",
+    "save": "cha"
+   },
    "source": {
     "book": "player-s-handbook",
     "page": 267
@@ -1349,7 +1354,9 @@
     "Ranger"
    ],
    "summary": "With a 1-action casting, normal plants in a 100-foot radius become thick and overgrown; creatures spend 4 feet of movement per foot moved in that area, and you can exclude areas of any size. With an 8-hour casting, plants within a half-mile radius are enriched for 1 year and yield twice the normal food when harvested.",
-   "mechanics": {},
+   "mechanics": {
+    "area": "100-foot radius"
+   },
    "source": {
     "book": "player-s-handbook",
     "page": 267
@@ -1374,7 +1381,8 @@
     "Warlock",
     "Wizard"
    ],
-   "summary": "Project a puff of noxious gas at a creature you can see within range. It makes a Constitution save or takes poison damage. The damage increases at 5th, 11th, and 17th level.",
+   "summary": "Project a puff of noxious gas from your palm at a creature you can see within range. It must succeed on a Constitution save or take 1d12 poison damage.",
+   "higherLevels": "Damage rises to 2d12 at 5th level, 3d12 at 11th, and 4d12 at 17th.",
    "mechanics": {
     "save": "con",
     "damage": [
@@ -1385,7 +1393,6 @@
     ],
     "scaling": {
      "cantripTiers": [
-      "1d12",
       "2d12",
       "3d12",
       "4d12"
@@ -1440,9 +1447,7 @@
    "duration": "Instantaneous",
    "concentration": false,
    "classes": [
-    "Bard",
-    "Cleric",
-    "Druid"
+    "Bard"
    ],
    "summary": "A wave of healing energy restores all hit points of the creature you touch. It also ends the charmed, frightened, paralysed, or stunned condition on it, and if it is prone it may use its reaction to stand. It has no effect on undead or constructs.",
    "mechanics": {},
@@ -1525,6 +1530,7 @@
     "Cleric"
    ],
    "summary": "Up to six creatures of your choice that you can see within range each regain hit points equal to 2d8 plus your spellcasting ability modifier. Undead and constructs are unaffected.",
+   "higherLevels": "The healing increases by 1d8 for each spell slot level above 2nd.",
    "mechanics": {
     "healing": "2d8",
     "scaling": {
@@ -1534,8 +1540,7 @@
    "source": {
     "book": "player-s-handbook",
     "page": 268
-   },
-   "higherLevels": "The healing increases by 1d8 for each spell slot level above 2nd."
+   }
   },
   {
    "name": "Prestidigitation",
@@ -1577,41 +1582,19 @@
    "duration": "Instantaneous",
    "concentration": false,
    "classes": [
-    "Bard",
     "Sorcerer",
     "Wizard"
    ],
    "summary": "Eight rays flash from your hand. Each creature in a 60-foot cone makes a Dexterity save, and a d8 picks its ray: red fire, orange acid, yellow lightning, green poison, or blue cold deal 10d6 damage, half on a success. Indigo restrains on a failure, requiring three Constitution save successes or failures to end in petrification. Violet blinds on a failure, with a Wisdom save at the start of your next turn or banishment to another plane. Rolling 8 means two rays.",
    "mechanics": {
     "save": "dex",
-    "saveEffect": "half damage on success",
+    "saveEffect": "half damage (red to blue rays); indigo and violet rays have their own effects, see summary",
     "area": "60-foot cone",
     "damage": [
      {
       "dice": "10d6",
-      "type": "fire"
-     },
-     {
-      "dice": "10d6",
-      "type": "acid"
-     },
-     {
-      "dice": "10d6",
-      "type": "lightning"
-     },
-     {
-      "dice": "10d6",
-      "type": "poison"
-     },
-     {
-      "dice": "10d6",
-      "type": "cold"
+      "type": "fire, acid, lightning, poison, or cold (by ray)"
      }
-    ],
-    "conditions": [
-     "restrained",
-     "petrified",
-     "blinded"
     ]
    },
    "source": {
@@ -1635,8 +1618,17 @@
    "classes": [
     "Wizard"
    ],
-   "summary": "A shimmering opaque wall of seven coloured layers, up to 90 feet long, 30 feet high, and 1 inch thick, or a sphere up to 30 feet across, appears within range. You and designated creatures pass through safely. Creatures passing layers face a Dexterity save or each layer's effect: red fire, orange acid, yellow lightning, green poison, blue cold, indigo restraint with petrification risk, violet blindness and banishment. Creatures within 20 feet must save or be blinded. Placing the wall through a creature wastes the spell slot.",
-   "mechanics": {},
+   "summary": "A shimmering opaque wall of seven coloured layers, up to 90 feet long, 30 feet high, and 1 inch thick, or a sphere up to 30 feet in diameter, appears within range; if it passes through a creature's space the spell fails. It sheds bright light 100 feet and dim light 100 more. You and creatures you designate pass safely; another creature that can see it and comes within 20 feet must succeed on a Constitution save or be blinded for 1 minute. Reaching or passing through calls for a Dexterity save against each layer in turn: red fire, orange acid, yellow lightning, green poison and blue cold (10d6 each, half on a success), indigo restraint that can end in petrification, violet blindness and banishment to another plane. Each layer is destroyed by its own means, red to violet.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage per damaging layer (red to blue); indigo and violet layers have their own effects, see summary",
+    "damage": [
+     {
+      "dice": "10d6",
+      "type": "fire, acid, lightning, poison, or cold (by layer)"
+     }
+    ]
+   },
    "source": {
     "book": "player-s-handbook",
     "page": 268
@@ -1658,7 +1650,8 @@
    "classes": [
     "Druid"
    ],
-   "summary": "A flame appears in your hand for the duration, harming neither you nor your equipment, and sheds bright light in a 10-foot radius plus 10 feet of dim light. You can hurl it at a creature within 30 feet with a ranged spell attack, ending the spell, for fire damage on a hit.",
+   "summary": "A flame appears in your hand for the duration, harming neither you nor your equipment, and sheds bright light in a 10-foot radius plus 10 feet of dim light. When you cast the spell or as a later action you can hurl it at a creature within 30 feet with a ranged spell attack, dealing 1d8 fire damage on a hit and ending the spell. Dismissing it or casting it again also ends it.",
+   "higherLevels": "Damage rises to 2d8 at 5th level, 3d8 at 11th, and 4d8 at 17th.",
    "mechanics": {
     "attack": "ranged",
     "damage": [
@@ -1669,7 +1662,6 @@
     ],
     "scaling": {
      "cantripTiers": [
-      "1d8",
       "2d8",
       "3d8",
       "4d8"
@@ -1778,7 +1770,7 @@
     "Warlock",
     "Wizard"
    ],
-   "summary": "A willing creature you touch is protected from aberrations, celestials, elementals, fey, fiends, and undead. Those creatures have disadvantage on attack rolls against it, and it cannot be charmed, frightened, or possessed by them. If already affected by one, it has advantage on new saves against that effect. Creatures warded by this spell cannot be possessed by Magic Jar.",
+   "summary": "A willing creature you touch is protected from aberrations, celestials, elementals, fey, fiends, and undead. Those creatures have disadvantage on attack rolls against it, and it cannot be charmed, frightened, or possessed by them. If it is already charmed, frightened, or possessed by such a creature, it has advantage on any new saving throw against that effect.",
    "mechanics": {},
    "source": {
     "book": "player-s-handbook",
@@ -1830,7 +1822,9 @@
     "Paladin"
    ],
    "summary": "All nonmagical food and drink within a 5-foot-radius sphere centred on a point you choose within range is purified and rendered free of poison and disease.",
-   "mechanics": {},
+   "mechanics": {
+    "area": "5-foot-radius sphere"
+   },
    "source": {
     "book": "player-s-handbook",
     "page": 271
@@ -1879,7 +1873,7 @@
    "classes": [
     "Wizard"
    ],
-   "summary": "Forge a telepathic link among up to eight willing creatures you touch within range, each linked to all others for the duration. Creatures with Intelligence 2 or less are not affected. Linked creatures can communicate telepathically over any distance, regardless of common language, but not to other planes of existence.",
+   "summary": "Forge a telepathic link among up to eight willing creatures of your choice within range, each linked to all the others for the duration. Creatures with Intelligence 2 or less are not affected. Linked creatures can communicate telepathically over any distance, with or without a shared language, but not across planes of existence.",
    "mechanics": {},
    "source": {
     "book": "player-s-handbook",
@@ -1930,7 +1924,8 @@
     "Sorcerer",
     "Wizard"
    ],
-   "summary": "A frigid beam streaks toward a creature within range. Make a ranged spell attack; on a hit it takes cold damage and its speed is reduced by 10 feet until the start of your next turn. The damage increases at 5th, 11th, and 17th level.",
+   "summary": "A frigid beam streaks toward a creature within range. Make a ranged spell attack; on a hit it takes 1d8 cold damage and its speed is reduced by 10 feet until the start of your next turn.",
+   "higherLevels": "Damage rises to 2d8 at 5th level, 3d8 at 11th, and 4d8 at 17th.",
    "mechanics": {
     "attack": "ranged",
     "damage": [
@@ -1941,7 +1936,6 @@
     ],
     "scaling": {
      "cantripTiers": [
-      "1d8",
       "2d8",
       "3d8",
       "4d8"
@@ -1967,11 +1961,11 @@
    "duration": "Instantaneous",
    "concentration": false,
    "classes": [
-    "Cleric",
     "Sorcerer",
     "Wizard"
    ],
    "summary": "Make a ranged spell attack against a creature within range. On a hit it takes 2d8 poison damage and must make a Constitution save; on a failure it is also poisoned until the end of your next turn.",
+   "higherLevels": "The damage increases by 1d8 for each spell slot level above 1st.",
    "mechanics": {
     "attack": "ranged",
     "save": "con",
@@ -1991,8 +1985,7 @@
    "source": {
     "book": "player-s-handbook",
     "page": 272
-   },
-   "higherLevels": "The damage increases by 1d8 for each spell slot level above 1st."
+   }
   },
   {
    "name": "Regenerate",
@@ -2014,7 +2007,9 @@
     "Druid"
    ],
    "summary": "Touch a creature to stimulate its healing: it regains 4d8 + 15 hit points immediately and regains 1 hit point at the start of each of its turns for the duration. Severed body members regrow after 2 minutes, and a held severed part knits back to the stump instantly.",
-   "mechanics": {},
+   "mechanics": {
+    "healing": "4d8+15"
+   },
    "source": {
     "book": "player-s-handbook",
     "page": 272
@@ -2113,7 +2108,7 @@
     "Bard",
     "Cleric"
    ],
-   "summary": "Touch a dead creature dead no longer than a century, that did not die of old age, and is not undead. If its soul is free and willing it returns with all hit points, poisons neutralised, normal diseases cured, and mortal wounds closed and missing parts restored. Magical diseases and curses remain. It takes a -4 penalty to attack rolls, saves, and ability checks, reduced by 1 per long rest. Casting it on a creature dead a year or longer ages you greatly.",
+   "summary": "Touch a creature that has been dead no more than a century, did not die of old age, and is not undead. If its soul is free and willing it returns with all its hit points; poisons and normal diseases are cured, mortal wounds close and missing body parts are restored, but magical diseases and curses remain. It takes a -4 penalty to attack rolls, saves, and ability checks, reduced by 1 per long rest. Raising a creature dead a year or longer taxes you: until you finish a long rest you can't cast spells and have disadvantage on attack rolls, ability checks, and saving throws.",
    "mechanics": {},
    "source": {
     "book": "player-s-handbook",
@@ -2141,7 +2136,8 @@
    ],
    "summary": "Gravity reverses in a 50-foot-radius, 100-foot-high cylinder centred on a point within range. Unanchored creatures and objects fall upward; a creature may make a Dexterity save to grab a fixed object. Objects that strike a solid object during the fall strike as they would falling downward. Anything reaching the top without impact hangs there until the spell ends, then falls back.",
    "mechanics": {
-    "save": "dex"
+    "save": "dex",
+    "area": "50-foot-radius, 100-foot-high cylinder"
    },
    "source": {
     "book": "player-s-handbook",

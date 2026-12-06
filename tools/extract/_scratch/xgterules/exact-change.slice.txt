@@ -1,0 +1,35 @@
+# Exact Change slice lines 58-92
+[p184 s12.9] EXACT CHANGE
+[p184 s9.4] Difficulty: Hard
+[p184 s9.4] This puzzle provides an elaborate, coin-based lock
+[p184 s9.4] to any sort of door, vault, or other barrier.
+[p184 s8.1] The door here is locked and has no handle. I nstead,
+[p184 s8.1] there is a slot in the door with an engraving above
+[p184 s8.1] it that reads, "Insert exact change here." Nearby, a
+[p184 s8.1] wooden bowl of coins rests atop a wooden table.
+[p184 s8.1] The tabletop is engraved with nine squares in a
+[p184 s8.1] three-by-three grid. Nailed to the table's leg is a piece
+[p184 s8.1] of parchment with the fol lowing instructions:
+[p184 s9.4] Fifteen per column, fifteen per row;
+[p184 s9.4] Diagonally, the same is so.
+[p184 s7.7] A plea of warning to carefully count;
+[p184 s9.4] No two places may hold the same amount.
+[p184 s9.4] What coins in the center be fed through the door;
+[p184 s9.4] Exact change for passage or trouble galore.
+[p184 s9.8] PUZZLE FEATURES
+[p184 s9.4] The bowl on the table contains forty-five gold coins.
+[p184 s9.4] The puzzle requires that an exact number of coins
+[p184 s9.4] be fed into the slot into the door. If the wrong
+[p184 s9.4] amount is deposited, it triggers either an alarm or a
+[p184 s9.4] trap of your choice.
+[p184 s9.8] SOLUTION
+[p184 s9.4] Diagram 4.5 shows how to divide the forty-five coins
+[p184 s9.4] so that every square has a different amount and
+[p184 s9.4] each row and column adds up to fifteen.
+[p184 s39.5] o o e
+[p184 s39.5] 8 0 0
+[p184 s39.5] 8 0 0
+[p184 s5.5] D I AGRAM 4.5: E)(ACT CHANGE PU1.UE SOLUTION
+[p184 s7.2] CHAPT E R 4 I DUNGEON M ASTER'S TOOLS
+[p184 s7.2] 1 8 3
+

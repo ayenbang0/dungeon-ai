@@ -1,0 +1,68 @@
+# Selling a Magic Item slice lines 104-171
+[p134 s9.0] SELLING A MAGIC ITEM
+[p134 s9.0] Selling a magic item is by no means an easy task. Con
+[p134 s9.0] artists and thieves are always looking out for an easy
+[p134 s9.0] score, and there's no guarantee that a character will re-
+[p134 s9.0] ceive a good offer even if a legitimate buyer is found.
+[p134 s9.8] R esources. A character can find a buyer for one
+[p134 s9.8] magic item by spending one workweek and 25 gp, which
+[p134 s9.8] is used to spread word of the desired sale. A character
+[p134 s9.8] mus t pick one item at a time to sell.
+[p134 s10.0] Resolution. A character who wants to sell an item
+[p134 s10.0] must make a Charisma (Persuasion) check to determine
+[p134 s10.0] what kind of offer comes in. The character can always
+[p134 s10.0] opt not to sell, instead forfeiting the workweek of effort
+[p134 s10.0] and trying again later. Use the Magic Item Base Prices
+[p134 s10.0] and Magic Item Offer tables to determine the sale price.
+[p134 s8.5] MAGIC ITEM BASE PRICES
+[p134 s8.4] Rarity
+[p134 s8.4] Base Price"'
+[p134 s8.6] Common
+[p134 s8.6] 100 gp
+[p134 s8.6] Uncommon
+[p134 s8.6] 400 gp
+[p134 s8.4] Rare
+[p134 s8.4] 4,000 gp
+[p134 s8.4] Very rare
+[p134 s8.4] 40,000 gp
+[p134 s8.4] Legendary
+[p134 s8.4] 200,000 gp
+[p134 s8.4] "'Halved for a consumable item like a potion or scroll
+[p134 s8.5] MAGIC ITEM OFFER
+[p134 s8.4] Check
+[p134 s8.4] Tota l
+[p134 s8.7] 1-10
+[p134 s8.7] 11-20
+[p134 s8.4] 21+
+[p134 s8.4] Offer
+[p134 s8.6] 50% of base price
+[p134 s8.6] 100% of base price
+[p134 s8.4] 150% of base price
+[p134 s9.9] Complications. T he main risk in selling a magic item
+[p134 s9.9] lies in attracting thieves and anyone else who wants the
+[p134 s9.9] item but doesn't want to pay for it. Other folk might try to
+[p134 s9.9] undermine a deal in order to bolster their own business
+[p134 s9.9] or seek to discredit the character as a legitimate seller.
+[p134 s9.9] Every workweek spent trying to sell an item brings a 10
+[p134 s9.9] percent chance of a complication, examples of which are
+[p134 s9.9] on the Magic Item Sale Complications table.
+[p134 s7.0] CHAPTER 2 J DUNGEON MASTER'S TOOLS
+[p135 s8.7] MAGIC ITEM SALE COMPLICAT IONS
+[p135 s8.8] d6
+[p135 s8.8] Complication
+[p135 s8.3] Your enemy secretly arranges to buy the item to
+[p135 s8.8] use it against you.*
+[p135 s8.6] 2
+[p135 s8.6] A thieves' guild, alerted to the sale, attempts to
+[p135 s8.6] steal your item.1'
+[p135 s8.6] 3
+[p135 s8.6] A foe circulates rumors that your item is a fake.*
+[p135 s8.6] 4
+[p135 s8.6] A sorcerer claims your item as a birthright and de-
+[p135 s8.8] mands you hand it over.
+[p135 s8.6] 5
+[p135 s8.6] Your item's previous owner, or surviving allies of
+[p135 s8.6] the owner, vow to retake the item by force.
+[p135 s8.6] 6
+[p135 s8.6] The buyer is murdered before the sale is finalized.*
+[p135 s8.6] *Might involve a rival

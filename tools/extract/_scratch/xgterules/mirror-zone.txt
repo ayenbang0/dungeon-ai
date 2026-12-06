@@ -1,0 +1,150 @@
+# Mirror Zone (tasha-s-cauldron-of-everything pp159-160) tables=[{'kind': 'roll100', 'name': 'Mirror Zone Effects'}]
+[p159 s8.1] MIRROR ZONE
+[p159 s8.1] A mirror zone occurs where planar and magical
+[p159 s8.1] energies converge and create a place of reflections.
+[p159 s9.4] Creatures, objects, and energy reflect, refract, dupli
+[p159 s9.4] cate, or are transported elsewhere. Such locations
+[p159 s9.4] arise from the intrusion of a theorized Plane of
+[p159 s9.4] Mirrors upon the Material Plane, or where powerful
+[p159 s9.4] magic governing transition, protection, or divination
+[p159 s9.4] had unexpected results.
+[p159 s9.4] Consider rolling on the Mirror Zone Effects
+[p159 s9.4] table ιhen the following circumstances occur in
+[p159 s9.4] the region:
+[p159 s2.8] • A creature shatters a mirror.
+[p159 s2.8] • A creature uses any teleportation magic.
+[p159 s2.8] • An illusion appears.
+[p159 s2.8] • A creature impersonates another creature.
+[p159 s10.6] M I RROR ZON E EFFECTS
+[p159 s10.6] dlOO
+[p159 s10.6] Effect
+[p159 s10.6] 01-06
+[p159 s10.6] Creatures in the region begin to display fea
+[p159 s8.1] tures other than their own for the next 24
+[p159 s8.1] hours. During that time, affected creatures
+[p159 s8.1] have advantage on Charisma (Deception)
+[p159 s8.1] checks and ability checks made to disguise
+[p159 s8.1] themselves.
+[p159 s8.1] 07-12
+[p159 s8.1] The hallucinatory terrain spell (save DC 15) af
+[p159 s8.1] fects the natural terrain of the region, changing
+[p159 s8.1] it into a different kind of terrain (DM's choice).
+[p159 s8.1] 13-18
+[p159 s8.1] One random creature in the region gains the
+[p159 s8.1] benefits of the blink spell for 1 minute, shim
+[p159 s8.1] mering with overlapping shattered reflections.
+[p159 s8.1] 19-24
+[p159 s8.1] Creatures in the region don't cast reflections.
+[p159 s8.1] Wisdom (Insight) checks made against those
+[p159 s8.1] creatures have disadvantage, and the creatures
+[p159 s8.1] have disadvantage on Charisma (Persuasion)
+[p159 s8.1] checks made against anyone who notices their
+[p159 s8.1] lack of reflection. When they leave the region,
+[p159 s8.1] creatures regain their reflections, and the effect
+[p159 s8.1] ends.
+[p159 s8.1] 25-34
+[p159 s8.1] Reflections of 1d4 creatures in the region
+[p159 s8.1] emerge from mirrors and attack. The reflec
+[p159 s8.1] tions are two-dimensional, shimmering ver
+[p159 s8.1] sions of the creatures that cast them. Treat the
+[p159 s8.1] reflections as shadows that are fey instead of
+[p159 s8.1] undead and vulnerable to bludgeoning damage
+[p159 s8.1] instead of radiant.
+[p159 s8.1] 35-40
+[p159 s8.1] One·character in the region gains the benefit
+[p159 s8.1] of the mirror image spell. The images created
+[p159 s8.1] sometimes move or speak of their own volition.
+[p159 s7.2] 1 58
+[p159 s7.2] CH APTER 4 I DUNG.EON M ASTER'S TOOLS
+[p159 s10.6] dlOO
+[p159 s10.6] Effect
+[p159 s10.6] 41-46
+[p159 s10.6] For the next 24 hours, certain wounds caused
+[p159 s8.1] in the region attract spectral slivers of glass
+[p159 s8.1] that cause extra damage. Any creature, other
+[p159 s8.1] than a construct or an undead, hit by an attack
+[p159 s8.1] that deals piercing or slashing damage begins
+[p159 s8.1] to bleed, losing 1d4 hit points at the start of
+[p159 s8.1] each of its turns. If the bleeding creature is hit
+[p159 s8.1] by another such attack, the bleeding increases
+[p159 s8.1] by 1d4. Any creature can take an action to
+[p159 s8.1] stanch the wound with a successful DC 10 Wis
+[p159 s8.1] dom (Medicine) check. The bleeding also stops
+[p159 s8.1] if the target receives magical healing.
+[p159 s8.1] 47-52
+[p159 s8.1] Mirrors and other highly reflective surfaces
+[p159 s8.1] allow magical transport while in the region.
+[p159 s8.1] Any creature that touches its reflection in an
+[p159 s8.1] object that it isn't wearing or carrying can im
+[p159 s8.1] mediately cast the misty step spell, requiring no
+[p159 s8.1] components.
+[p159 s8.1] 53-58
+[p159 s8.1] One character can cast the scrying spell (save
+[p159 s8.1] DC 17) once within the next 24 hours, requiring
+[p159 s8.1] no components but using a mirror or other
+[p159 s8.1] reflective surface.
+[p159 s8.1] 59-64
+[p159 s8.1] The skin of one random creature in the region
+[p159 s8.1] becomes silvery and reflective for the next 24
+[p159 s8.1] hours. For the duration, that creature has ad
+[p159 s8.1] vantage on saving throws against spells, and
+[p159 s8.1] spell attacks have disadvantage against that
+[p159 s8.1] creature.
+[p159 s8.1] 65-70
+[p159 s8.1] A longsword or shortsword with a blade made
+[p159 s8.1] of a jagged mirror appears in an unoccupied
+[p159 s8.1] space within 60 feet of a random creature in
+[p159 s8.1] the region. The weapon is a sword of wounding
+[p159 s8.1] (see the Dungeon Master's Guide). If the weap
+[p159 s8.1] on's wielder rolls a 1 or 20 on an attack roll
+[p159 s8.1] using the weapon, the weapon shatters and is
+[p159 s8.1] destroyed after that attack.
+[p159 s8.1] 71-76
+[p159 s8.1] For the next 24 hours, when anyone in the
+[p159 s8.1] region hits a creature with an attack roll and
+[p159 s8.1] deals damage to it, the attacker must succeed
+[p159 s8.1] on a DC 13 Charisma saving throw or take force
+[p159 s8.1] damage equal to half the damage dealt.
+[p160 s10.6] dlOO
+[p160 s10.6] Effect
+[p160 s8.1] 77-82
+[p160 s8.1] Two shimmering, vertical, reflective disks of
+[p160 s8.1] energy appear in unoccupied spaces in the
+[p160 s8.1] region for 1 minute. Each is 6 feet in diameter
+[p160 s8.1] and floats l foot above the ground. One ap
+[p160 s8.1] pears in an unoccupied space within 30 feet of
+[p160 s8.1] the party. Any creature that moves through the
+[p160 s8.1] disk instantly appears within 5 feet of the other
+[p160 s8.1] disk or the nearest unoccupied space.
+[p160 s8.1] 83-88
+[p160 s8.1] The next time one character in the party sees
+[p160 s8.1] their reflection in the region, that reflection of
+[p160 s8.1] comes to life and engages its counterpart in
+[p160 s8.1] conversation. It offers to answer one question
+[p160 s8.1] posed to it as if the creature cast the divination
+[p160 s8.1] spell. After answering the question, the reflec
+[p160 s8.1] tion returns to normal.
+[p160 s10.6] dlOO
+[p160 s10.6] Effect
+[p160 s8.1] 89-94
+[p160 s8.1] Floating shards of broken mirrors swirl through
+[p160 s8.1] the region, showing reflections of creatures
+[p160 s8.1] and places that aren't present, for the next
+[p160 s8.1] minute before vanishing. On initiative count
+[p160 s8.1] 20 (losing all ties), the shards make a ranged
+[p160 s8.1] weapon attack (+6 to hit) against one random
+[p160 s8.1] creature in the region. On a hit, the target takes
+[p160 s8.1] 10 (3d6) slashing damage.
+[p160 s8.1] 95-00
+[p160 s8.1] A duplicate of one random creature in the re
+[p160 s8.1] gion appears in an unoccupied space within
+[p160 s8.1] 30 feet of that creature. The duplicate's ap
+[p160 s8.1] pearance, game statistics, and equipment are
+[p160 s8.1] identical to the creature's. The duplicate im
+[p160 s8.1] mediately attacks the creature, seeking to slay
+[p160 s8.1] it. If the duplicate dies, it and all its equipment
+[p160 s8.1] shatter into mirror shards. If the duplicate fails
+[p160 s8.1] to slay the creature within l hour, the duplicate
+[p160 s8.1] vanishes.
+[p160 s7.2] CHAPTER 4 I DU NGEON M ASTER'S TOOLS
+[p160 s7.2] 1 59

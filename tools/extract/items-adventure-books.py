@@ -149,11 +149,14 @@ RECHARGE_ALT_RE = re.compile(
     r"each\s+\w+\s+at\s+(midnight|dawn|dusk)[^.]{0,80}?regains?\s+(\d+d\d+(?:\s*\+\s*\d+)?)", re.I)
 RECHARGE_SIMPLE_RE = re.compile(r"regains?\s+all[^\n.]*?\bdawn\b", re.I)
 BONUS_RE = re.compile(
-    r"\+(\d)\s+bonus\s+to\s+(?:the\s+)?(?:your\s+Armor\s+Class|attack\s+rolls?\s+and\s+damage\s+rolls?|"
+    r"\+(\d)\s+bonus\s+(?:to|on)\s+(?:the\s+)?(?:your\s+Armor\s+Class|attack\s+rolls?\s+and\s+damage\s+rolls?|"
     r"attack\s+and\s+damage\s+rolls?|AC\b)", re.I)
 WEIGHT_RE = re.compile(r"(?:weighs|Each stilt weighs)\s+(\d+)\s+pounds?", re.I)
 THIS_BONUS_RE = re.compile(r"This \+(\d)\b")
-WEIGHT_OVERRIDES = {"Adjustable Stilts": 16.0}  # text gives per-stilt 8 lb; entry is the pair
+WEIGHT_OVERRIDES = {"Adjustable Stilts": 16.0,  # text gives per-stilt 8 lb; entry is the pair
+                    # ToA p.186: "330 pounds" is a guardian tentacle's grapple limit, not the
+                    # Soulmonger's weight; the book prints no weight for it.
+                    "Soulmonger": None}
 
 
 def clean(s):

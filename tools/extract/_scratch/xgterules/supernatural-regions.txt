@@ -1,0 +1,112 @@
+# Supernatural Regions (tasha-s-cauldron-of-everything pp151-151) tables=[]
+[p151 s12.9] ENVIRONMENTAL HAZARDS
+[p151 s4.8] I
+[p151 s4.8] Whe1-1 your eArlie1t MeMorie\ Are of rowil'I up il'I the
+[p151 s9.6] Feywil&, thil'lI like tiMe-wArpil'I Mu\hrooM\1 Mil'llA
+[p151 s9.6] bel'llAiȈ fruit / Al'llA iAl'lt f Abby cAfl \eeM fAr le11
+[p151 s9.6] whiM\icAI Al'llA WAY More, "(oul& Wt: pleA\e ju1t Move
+[p151 s8.9] to the MAteriAI PIAl'le \o I <Al'I hAve \oMe l<YAP of A
+[p151 s8.9] MYMAI chil&hoo&?/"
+[p151 s13.9] TA HA
+[p151 s9.4] This section explores how to add fantastical chal
+[p151 s9.4] lenges to any locale and ways to further bring an
+[p151 s9.4] adventure's setting to life.
+[p151 s9.4] When a creature's name appears in bold in a table
+[p151 s9.4] herein, that indicates that you can find the creature's
+[p151 s9.4] stat block in the Monster Manual.
+[p151 s9.8] SUPERNATURAL REGIONS
+[p151 s9.4] Not all lands thrive as nature intended. Magical
+[p151 s9.4] forces, strange interlopers, or tragic events can alter
+[p151 s9.4] an area's destiny, fundamentally changing the land.
+[p151 s9.4] While the flora, fauna, structures, and inhabitants
+[p151 s9.4] might remain unaffected, the land's innate character
+[p151 s9.4] takes on new qualities.
+[p151 s9.4] A supernatural region is permeated by a preter
+[p151 s9.4] natural force in an area as large or small as you
+[p151 s9.4] wish. In the affected area, certain effects and brief
+[p151 s9.4] encounters reinforce an underlying theme. These
+[p151 s9.4] effects occur as characters traverse an influenced
+[p151 s9.4] region or add interest to a specific affected location.
+[p151 s9.4] The descriptions of the following supernatural
+[p151 s9.4] regions summarize the region, present a table of
+[p151 s9.4] potential effects within the affected area, and note
+[p151 s9.4] triggers for a random effect. Feel free to customize
+[p151 s9.4] the effects of each region to suit any adventure.
+[p151 s9.4] The effects of a region occur whenever you please,
+[p151 s9.4] at the time each description suggests, or under one
+[p151 s9.4] or more of the following circumstances:
+[p151 s9.4] Soon after the party first enters the region
+[p151 s2.8] • When a creature loses more than half its
+[p151 s2.8] hit points
+[p151 s2.8] • When a creature casts a spell of 1st level or higher
+[p151 s2.8] • When a creature activates a magic item
+[p151 s2.8] • When a creature makes an exceptionally loud
+[p151 s2.8] noise or otherwise attracts attention
+[p151 s2.8] When the party spends at least 30 minutes in the
+[p151 s2.8] same region
+[p151 s11.2] BLESSED RADIANCE
+[p151 s11.2] The grace of the Upper Planes touches this region.
+[p151 s9.4] Consider rolling on the Blessed Radiance Effects
+[p151 s9.4] table when the following circumstances occur in
+[p151 s9.4] the region:
+[p151 s7.2] 150
+[p151 s7.2] C H A PTER 4 I DUNGEON MASTER'S TOOLS
+[p151 s2.8] • A creature succeeds on a saving throw compelled
+[p151 s2.8] by the abilities of a fiend or an undead
+[p151 s2.8] • A creature is the target of a cleric or paladin spell
+[p151 s2.8] of 3rd level or higher
+[p151 s2.8] A creature scores a critical hit against a fiend
+[p151 s2.8] or an undead
+[p151 s2.8] • A creature experiences an epiphany or inspiring
+[p151 s2.8] triumph in the service of righteousness or in defi
+[p151 s2.8] ance of wickedness
+[p151 s10.6] BLESSED RADIANCE EFFECTS
+[p151 s10.6] dlOO
+[p151 s10.6] Effect
+[p151 s8.1] 01-06
+[p151 s8.1] Golden light fills a 20-foot-radius, 40-foot-high
+[p151 s8.1] cylinder centered on one character in the re
+[p151 s8.1] gion and then fades. That character and their
+[p151 s8.1] friends in the cylinder gain the benefits of the
+[p151 s8.1] divine favor spell for l hour.
+[p151 s8.1] 07-12
+[p151 s8.1] Radiant energy erupts in a 10-foot-radius
+[p151 s8.1] sphere centered on one random creature in
+[p151 s8.1] the region. Each creature in the sphere that
+[p151 s8.1] isn't undead regains 3d6 hit points. Each un
+[p151 s8.1] dead creature in the sphere takes 3d6 radiant
+[p151 s8.1] damage.
+[p151 s8.1] 1 3-18
+[p151 s8.1] Aberrations, fiends, and undead in the region
+[p151 s8.1] have disadvantage on attack rolls and ability
+[p151 s8.1] checks for the next 24 hours.
+[p151 s8.1] 1 9-24
+[p151 s8.1] Each creature carrying the holy symbol of a
+[p151 s8.1] deity from a non-evil plane while in the region
+[p151 s8.1] gains advantage on saving throws for the next
+[p151 s8.1] 24 hours.
+[p151 s8.1] 25-30
+[p151 s8.1] One character in the region is suffused with
+[p151 s8.1] celestial power. For l minute, the character's
+[p151 s8.1] melee attacks deal an extra 2d6 radiant dam
+[p151 s8.1] age on a hit.
+[p151 s8.1] 31-36
+[p151 s8.1] One simple or martial weapon that is nonmag
+[p151 s8.1] ical and carried by one character in the region
+[p151 s8.1] gains the properties of a mace of disruption for
+[p151 s8.1] 24 hours.
+[p151 s8.1] 37-42
+[p151 s8.1] A flying, gleaming sword (use the flying sword
+[p151 s8.1] stat block in the Monster Manual) appears
+[p151 s8.1] within 60 feet of an aberration, a fiend, or an
+[p151 s8.1] undead, which becomes the sword's target.
+[p151 s8.1] The sword deals radiant damage instead of
+[p151 s8.1] slashing damage and knows the exact location
+[p151 s8.1] of its target while the target is within the re
+[p151 s8.1] gion. The sword vanishes when i.t or its target
+[p151 s8.1] is reduced to 0 hit points.
+[p151 s8.1] 43-48
+[p151 s8.1] One character in the region hears whispers
+[p151 s8.1] from celestial beings or refrains of celestial
+[p151 s8.1] choirs. The character can ask those voices one
+[p151 s8.1] question as if using the commune spell.

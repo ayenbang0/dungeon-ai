@@ -1,0 +1,490 @@
+# Desert Encounters (xanathar-s-guide-to-everything pp96-98) tables=[{'kind': 'tiers', 'name': 'Desert Encounters'}]
+[p96 s8.8] dlOO
+[p96 s8.8] Encounter
+[p96 s8.8] 87-88
+[p96 s8.8] 1 adult bronze dragon
+[p96 s8.8] 89-90
+[p96 s8.8] 1 adult blue dragon
+[p96 s8.2] 91-93
+[p96 s8.2] 1d3 roes
+[p96 s8.2] 94-97
+[p96 s8.2] 1 dragon turtle
+[p96 s8.2] 98-99
+[p96 s8.2] 1 ancient bronze dragon
+[p96 s8.2] 00
+[p96 s8.2] 1 ancient blue dragon
+[p96 s7.5] C O ASTAL ENCOUNTERS (LEVELS l]-20)
+[p96 s8.8] dl OO
+[p96 s8.8] Encounter
+[p96 s8.8] 01-10
+[p96 s8.8] 1 roe
+[p96 s7.8] 11-20
+[p96 s8.0] 21-25
+[p96 s9.1] 26-40
+[p96 s8.2] 41-50
+[p96 s8.2] 51-60
+[p96 s8.2] 61-70
+[p96 s8.2] 71-75
+[p96 s8.6] 76-80
+[p96 s8.8] 81-90
+[p96 s8.8] 91-96
+[p96 s8.8] 97-99
+[p96 s8.8] 00
+[p96 s8.8] 1 storm giant
+[p96 s8.8] An adult bronze dragon fighting an adult blue
+[p96 s8.8] dragon to the death
+[p96 s8.8] 2d6 cyclopes
+[p96 s8.8] 1 adult bronze dragon or 1 adult blue dragon
+[p96 s8.8] 1d3 djinn or 1d3 marids
+[p96 s8.8] 1 dragon turtle
+[p96 s8.8] 1d3 roes
+[p96 s8.8] 1d6 + 2 waterspouts that dance on the water before
+[p96 s8.8] stopping abruptly
+[p96 s8.8] 1d6 young blue dragons
+[p96 s8.8] 1 ancient bronze dragon
+[p96 s8.8] 1 ancient blue dragon
+[p96 s8.8] 1d3 + 1 storm giants
+[p96 s8.1] DESERT ENCOUNTERS (LEVELS 1-4)
+[p96 s8.7] dlOO
+[p96 s8.7] Encounter
+[p96 s8.2] 01
+[p96 s8.2] 3d8 scorpions
+[p96 s8.2] 02
+[p96 s8.2] 2d4 vultures
+[p96 s8.2] 03
+[p96 s8.2] 1 abandoned mule
+[p96 s8.2] 04
+[p96 s8.3] OS
+[p96 s8.3] 06
+[p96 s8.3] 07
+[p96 s8.8] 08
+[p96 s8.8] 09
+[p96 s8.8] 10
+[p96 s8.8] 11-13
+[p96 s8.6] 14-15
+[p96 s8.6] 16-17
+[p96 s8.6] 18-20
+[p96 s8.6] 21-25
+[p96 s8.6] 26-27
+[p96 s8.6] 28-29
+[p96 s8.6] 30-31
+[p96 s8.8] 2d6 commoners with 2d4 camels bound for a dis-
+[p96 s8.8] tant city
+[p96 s8.8] 1d6 flying snakes
+[p96 s8.8] 2d6 hyenas or 2d6 jackals
+[p96 s8.8] 1d6 guards escorting a noble to the edge of the
+[p96 s8.8] desert, all of them astride camels
+[p96 s8.8] 1d6 cats
+[p96 s8.8] 1 pseudodragon
+[p96 s8.8] 1d4 poisonous snakes
+[p96 s8.8] 2d4 stirges
+[p96 s8.8] 1d6 + 2 giant wolf spiders
+[p96 s8.8] 1 scout
+[p96 s8.8] 2d4 giant poisonous snakes
+[p96 s8.8] Single-file tracks marching deeper into the desert
+[p96 s8.8] 4d4 kobolds
+[p96 s8.8] 1 jackalwere
+[p96 s8.8] 3d6 tribal warriors
+[p96 s7.5] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p96 s37.7] (
+[p97 s8.7] dlOO
+[p97 s8.7] Encounter
+[p97 s8.7] dlOO
+[p97 s8.7] Encounter
+[p97 s8.9] 32-33
+[p97 s8.9] 1d6 giant lizards
+[p97 s8.9] 18-20
+[p97 s8.9] 1d8 + 1 giant vultures
+[p97 s8.9] 34-35
+[p97 s8.9] 1 swarm of insects
+[p97 s8.9] 21-25
+[p97 s8.9] A stone obelisk partly buried in the sand
+[p97 s8.9] 36-40
+[p97 s8.9] An oasis surrounded by palm trees and containing
+[p97 s8.9] 26-28
+[p97 s8.9] 1 ogre with 1d3 half-ogres
+[p97 s8.9] the remnants of an old camp
+[p97 s8.9] 29-35
+[p97 s8.9] ldlO giant hyenas
+[p97 s8.9] 41-44
+[p97 s8.9] 3d6 bandits
+[p97 s8.9] 36-40
+[p97 s8.9] 1d6 + 1 empty tents
+[p97 s8.9] 45-46
+[p97 s8.9] 1d4 constrictor snakes
+[p97 s8.9] 41-43
+[p97 s8.9] 1d6 + 2 thri-kreen
+[p97 s8.9] 47-48
+[p97 s8.9] 2d4 winged kobolds
+[p97 s8.9] 44-46
+[p97 s8.9] 2d4 yuan-ti purebloods
+[p97 s8.9] 49-50
+[p97 s8.9] 1 dust mephit
+[p97 s8.9] 47-50
+[p97 s8.9] 1d6 + 3 death dogs
+[p97 s8.9] 51-52
+[p97 s8.9] 1d3 + 1 giant toads
+[p97 s8.9] 51-52
+[p97 s8.9] 1d4 giant scorpions
+[p97 s8.9] 53-54
+[p97 s8.9] 1d4 giant spiders
+[p97 s8.9] 53
+[p97 s8.9] 1 fire elemental
+[p97 s8.9] 55
+[p97 s8.9] 1 druid
+[p97 s8.9] 54-55
+[p97 s8.9] 1 hobgoblin captain with 3d4 hobgoblins
+[p97 s8.9] 56-57
+[p97 s8.9] 2d4 hobgoblins
+[p97 s8.9] 56
+[p97 s8.9] 1d6 + 2 ogres
+[p97 s8.9] 58
+[p97 s8.9] 1 wight
+[p97 s8.9] 57-58
+[p97 s8.9] 1d4 lamias
+[p97 s8.9] 59-60
+[p97 s8.9] 1 ogre
+[p97 s8.9] 59-60
+[p97 s8.9] 1 air elemental
+[p97 s8.9] 61-65
+[p97 s8.9] A brass lamp lying on the ground
+[p97 s8.9] 61-65
+[p97 s8.9] A meteorite resting at the bottom of a glassy crater
+[p97 s8.9] 66-67
+[p97 s8.9] 1d4 giant vultures
+[p97 s8.9] 66
+[p97 s8.9] 1d4 + 1 wights
+[p97 s8.9] 68
+[p97 s8.9] 1 phase spider
+[p97 s8.9] 67-68
+[p97 s8.9] 1 young brass dragon
+[p97 s8.9] 69
+[p97 s8.9] 1 giant constrictor snake
+[p97 s8.9] 69-70
+[p97 s8.9] 1 bandit captain with 1d3 berserkers and 3d6
+[p97 s8.9] 70-71
+[p97 s8.9] 1 gnoll pack lord with 1d3 giant hyenas
+[p97 s8.9] bandits
+[p97 s8.9] 72
+[p97 s8.9] 1d6 + 2 gnolls
+[p97 s8.9] 71-72
+[p97 s8.9] 1 cyclops
+[p97 s8.9] 73-74
+[p97 s8.9] 1 mummy
+[p97 s8.9] 73
+[p97 s8.9] 1d4 couatls
+[p97 s8.9] 75
+[p97 s8.9] 1d3 half-ogres
+[p97 s8.9] 74-75
+[p97 s8.9] 1d4 yuan-ti malisons
+[p97 s8.9] 76-80
+[p97 s8.9] A pile of humanoid bones wrapped in rotting cloth
+[p97 s8.9] 76-80
+[p97 s8.9] Strong winds that kick up dust and reduce visibility
+[p97 s8.9] 81-82
+[p97 s8.9] 1 lamia
+[p97 s8.9] to 1d6 feet for 1d4 hours
+[p97 s8.7] 83
+[p97 s8.7] 1 hobgoblin captain with 2d6 hobgoblins
+[p97 s8.7] 81-83
+[p97 s8.7] 1 revenant with 1d3 wights
+[p97 s8.9] 84
+[p97 s8.9] 2d4 death dogs
+[p97 s8.9] 84-85
+[p97 s8.9] 1d8 + 1 phase spiders
+[p97 s8.9] 85-86
+[p97 s8.9] 1d4 giant scorpions
+[p97 s8.9] 86-87
+[p97 s8.9] 1d6 + 2 weretigers
+[p97 s8.9] 87
+[p97 s8.9] 1 yuan-ti malison with 1d4 + 1 yuan-ti purebloods
+[p97 s8.9] 88-90
+[p97 s8.9] 2d4 gnoll fangs ofYeenoghu
+[p97 s8.9] 88-89
+[p97 s8.9] 1 bandit captain with 1 druid and 3d6 bandits
+[p97 s8.9] 91
+[p97 s8.9] 1 young blue dragon
+[p97 s8.9] 90
+[p97 s8.9] 2d4 thri-kreen
+[p97 s8.9] 92
+[p97 s8.9] 1d4 cyclopes
+[p97 s8.3] 91
+[p97 s8.3] 1 air elemental
+[p97 s8.3] 93
+[p97 s8.3] 1d3 yuan-ti abominations
+[p97 s8.9] 92
+[p97 s8.9] 1d3 couatls
+[p97 s8.9] 94
+[p97 s8.9] 1d4 medusas
+[p97 s8.9] 93
+[p97 s8.9] 1 fire elemental
+[p97 s8.9] 95
+[p97 s8.9] 1 guardian naga
+[p97 s8.9] 94
+[p97 s8.9] 1d4 gnoll fangs ofYeenoghu
+[p97 s8.9] 96
+[p97 s8.9] 1d3 young brass dragons
+[p97 s8.9] 95
+[p97 s8.9] 1 revenant
+[p97 s8.9] 97
+[p97 s8.9] 1 efreeti
+[p97 s8.9] 96
+[p97 s8.9] 1d4 weretigers
+[p97 s8.9] 98
+[p97 s8.9] 1 roe
+[p97 s8.9] 97
+[p97 s8.9] 1 cyclops
+[p97 s8.9] 99
+[p97 s8.9] 1 gynosphinx
+[p97 s8.9] 98
+[p97 s8.9] 1 young brass dragon
+[p97 s8.9] 00
+[p97 s8.9] 1 adult brass dragon
+[p97 s8.9] 99
+[p97 s8.9] 1 medusa
+[p97 s8.9] 00
+[p97 s8.9] 1 yuan-ti abomination
+[p97 s8.9] DESERT ENCOUNTERS (LEVELS 11-16)
+[p97 s8.7] dlOO
+[p97 s8.7] Encounter
+[p97 s8.7] DESERT ENCOUNTERS (LEVELS 5-10)
+[p97 s8.7] 01
+[p97 s8.7] 1 yo_ung brass dragon
+[p97 s8.7] dlOO
+[p97 s8.7] Encounter
+[p97 s8.7] 02-05
+[p97 s8.7] 4d6 gnolls
+[p97 s8.4] 01
+[p97 s8.4] 1d6 scouts
+[p97 s8.4] 06-10
+[p97 s8.4] 3d10 giant hyenas
+[p97 s8.9] 02
+[p97 s8.9] 2d4 jackalweres
+[p97 s8.9] 11-12
+[p97 s8.9] 1d8 + 1 lamias
+[p97 s8.8] 03
+[p97 s8.8] 2d6 hobgoblins
+[p97 s8.8] 13-14
+[p97 s8.8] 2d4 gnoll fangs ofYeenoghu
+[p97 s8.9] 04
+[p97 s8.9] 1d4 + 3 dust mephits
+[p97 s8.9] 15-17
+[p97 s8.9] 1d6 + 2 giant scorpions
+[p97 s8.9] 05
+[p97 s8.9] 1d6 swarms of insects
+[p97 s8.9] 18-20
+[p97 s8.9] 2d4 phase spiders
+[p97 s8.9] 06
+[p97 s8.9] 1 giant constrictor snake
+[p97 s8.9] 21-25
+[p97 s8.9] A desert caravan consisting of 1d6 merchants {no-
+[p97 s8.9] 07-08
+[p97 s8.9] 1 lion
+[p97 s8.9] bles) with 2d6 guards
+[p97 s8.9] 09-10
+[p97 s8.9] 2d4 gnolls
+[p97 s8.9] 26-27
+[p97 s8.9] 1d6 + 1 couatls
+[p97 s7.8] 11-12
+[p97 s7.8] 2d6 giant toads
+[p97 s7.8] 28-30
+[p97 s7.8] 1d4 fire elementals
+[p97 s8.7] 13-17
+[p97 s8.7] 1 mummy
+[p97 s8.7] 31-32
+[p97 s8.7] 1 hobgoblin captain with 3d10 + 10 hobgoblins
+[p97 s8.7] 33-35
+[p97 s8.7] 2d4 wights
+[p97 s7.1] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p98 s8.8] dlOO
+[p98 s8.8] Encounter
+[p98 s9.1] 36-40
+[p98 s9.1] 1d6 square miles of desert glass
+[p98 s8.2] 41-42
+[p98 s8.2] l young blue dragon
+[p98 s8.2] 43-45
+[p98 s8.2] 1d6 + 2 weretigers
+[p98 s8.2] 46-48
+[p98 s8.2] 1d4 air elementals
+[p98 s8.2] FOREST ENCOUNTERS (LEVELS 1-4)
+[p98 s9.0] 49-50
+[p98 s9.0] 1d6 + l yuan-ti malisons
+[p98 s9.0] dlOO
+[p98 s9.0] Encounter
+[p98 s8.8] 51-55
+[p98 s8.8] 1d4 medusas
+[p98 s8.8] 01
+[p98 s8.8] 1 giant owl
+[p98 s9.1] 56-60
+[p98 s9.1] 1d4 revenants with 3dl2 skeletons
+[p98 s9.1] 02
+[p98 s9.1] 1d4 cats
+[p98 s8.8] 61-65
+[p98 s8.8] A plundered pyramid
+[p98 s8.8] 03
+[p98 s8.8] 2d4 woodcutters (commoners)
+[p98 s8.9] 66-70
+[p98 s8.9] 1d4 young brass dragons
+[p98 s8.9] 04
+[p98 s8.9] 1 badger or 1d4 poisonous snakes
+[p98 s8.8] 71-75
+[p98 s8.8] 1d3 yuan-ti abominations
+[p98 s8.8] 05
+[p98 s8.8] 2d8 baboons
+[p98 s8.8] 76-78
+[p98 s8.8] 1d6 + 2 cyclopes
+[p98 s8.8] 06
+[p98 s8.8] 1d6 + 3 hyenas
+[p98 s8.9] 79-82
+[p98 s8.9] l adult brass dragon
+[p98 s8.9] 07
+[p98 s8.9] 1 owl
+[p98 s8.9] 83-85
+[p98 s8.9] 1 purple worm
+[p98 s8.9] 08
+[p98 s8.9] 1 pseudodragon
+[p98 s8.8] 86
+[p98 s8.8] 1d2 young blue dragons
+[p98 s8.8] 09
+[p98 s8.8] 1 panther
+[p98 s8.9] 87-88
+[p98 s8.9] 1 mummy lord
+[p98 s8.9] 10
+[p98 s8.9] 1 giant poisonous snake
+[p98 s8.8] 89
+[p98 s8.8] 1d3 guardian nagas
+[p98 s8.8] 11
+[p98 s8.8] 1d6 + 2 boars
+[p98 s8.8] 90
+[p98 s8.8] 1 adult blue dragon
+[p98 s8.8] 12
+[p98 s8.8] 1d4 + 1 giant lizards
+[p98 s8.2] 91
+[p98 s8.2] 1d2 gynosphinxes
+[p98 s8.2] 13
+[p98 s8.2] l ape or l tiger
+[p98 s8.8] 92-93
+[p98 s8.8] 1d3 efreet
+[p98 s8.8] 14
+[p98 s8.8] 2d6 tribal warriors with 1d6 mastiffs
+[p98 s8.8] 94
+[p98 s8.8] 1 androsphinx
+[p98 s8.8] 15
+[p98 s8.8] 1d6 + 2 giant bats or 3d6 flying snakes
+[p98 s8.8] 95
+[p98 s8.8] 1d4 roes
+[p98 s8.8] 16
+[p98 s8.8] l scout or 2d4 guards with 1d8 mastiffs
+[p98 s8.8] 96-97
+[p98 s8.8] 1 adult blue dracolich
+[p98 s8.8] 17
+[p98 s8.8] 1d8 + l winged kobolds
+[p98 s8.8] 98-99
+[p98 s8.8] l ancient brass dragon
+[p98 s8.8] 18
+[p98 s8.8] 1d3 constrictor snakes
+[p98 s8.9] 00
+[p98 s8.9] 1 ancient blue dragon
+[p98 s8.9] 19
+[p98 s8.9] ldlO + 5 giant rats or 2d6 + 3 giant weasels
+[p98 s8.9] 20
+[p98 s8.9] 1d4 + 1 needle blights with 1d6 + 3 twig blights
+[p98 s9.0] DESERT ENCOUNTERS (LEVELS 17-20)
+[p98 s9.0] 21-25
+[p98 s9.0] A lost, weeping child. If the characters take the
+[p98 s8.8] dlOO
+[p98 s8.8] Encounter
+[p98 s8.8] child home, the parents reward them with 1d3 po·
+[p98 s8.9] 01-05
+[p98 s8.9] 1 adult brass dragon
+[p98 s8.9] tions of healing.
+[p98 s9.0] 06-10
+[p98 s9.0] 1d2 yuan-ti abominations with 2d10 + 5 yuan-ti
+[p98 s9.0] 26
+[p98 s9.0] 1d8 + 1 giant frogs
+[p98 s8.8] malisons and 4d6 + 6 yuan-ti purebloods
+[p98 s8.8] 27
+[p98 s8.8] 4d4 kobolds
+[p98 s8.8] 11-14
+[p98 s8.8] 1d6 + 2 medusas
+[p98 s8.8] 28
+[p98 s8.8] 1d3 black bears
+[p98 s8.6] 15-18
+[p98 s8.6] 1d2 purple worms
+[p98 s8.6] 29
+[p98 s8.6] 3d6 stirges
+[p98 s8.9] 19-22
+[p98 s8.9] 2d4 cyclopes
+[p98 s8.9] 30
+[p98 s8.9] 1 satyr
+[p98 s8.9] 23-25
+[p98 s8.9] An abandoned city made from white marble, empty
+[p98 s8.9] 31
+[p98 s8.9] 2d4 kenku
+[p98 s8.8] during the day. At night, harmless apparitions
+[p98 s8.8] 32
+[p98 s8.8] 1d3 vine blights with 1d12 awakened shrubs
+[p98 s8.8] roam the streets, replaying the final moments of
+[p98 s8.8] 33
+[p98 s8.8] 1d4 swarms of ravens
+[p98 s8.8] their lives.
+[p98 s8.8] 34
+[p98 s8.8] l faerie dragon (yellow or younger)
+[p98 s8.8] 26-30
+[p98 s8.8] 1d3 young blue dragons
+[p98 s8.8] 35
+[p98 s8.8] 1d4 + 2 giant badgers
+[p98 s8.8] 31-35
+[p98 s8.8] 1 mummy lord
+[p98 s8.8] 36-40
+[p98 s8.8] A young woodcutter (scout) racing through the for-
+[p98 s8.8] 36-40
+[p98 s8.8] 1d4 hours of extreme heat (see chapter 5 of the
+[p98 s8.8] est to rescue a lost friend
+[p98 s8.5] Dungeon Master's Guide)
+[p98 s8.5] 41
+[p98 s8.5] 2d4 blink dogs
+[p98 s8.8] 41-50
+[p98 s8.8] 1d3 guardian nagas
+[p98 s8.8] 42
+[p98 s8.8] 1d8 + 1 sprites
+[p98 s8.9] 51-60
+[p98 s8.9] 1d4 efreet
+[p98 s8.9] 43
+[p98 s8.9] lcf6 + 2 elk
+[p98 s8.8] 61-63
+[p98 s8.8] An old signpost identifying a single destination,
+[p98 s8.8] 44
+[p98 s8.8] 1d4 lizardfolk or 3d6 bandits
+[p98 s8.8] called Pazar
+[p98 s8.8] 45
+[p98 s8.8] 1d4 + 4 wolves
+[p98 s8.8] 64-72
+[p98 s8.8] 1d4 roes
+[p98 s8.8] 46
+[p98 s8.8] 2d4 giant wolf spiders
+[p98 s9.1] 73-80
+[p98 s9.1] 1d3 gynosphinxes
+[p98 s9.1] 47
+[p98 s9.1] 1 swarm of insects or 2d8 blood hawks
+[p98 s8.3] 81-85
+[p98 s8.3] 1 adult blue dracolich
+[p98 s8.3] 48
+[p98 s8.3] 1d6 + 2 pixies
+[p98 s8.8] 86-90
+[p98 s8.8] 1 androsphinx
+[p98 s8.8] 49
+[p98 s8.8] l brown bear
+[p98 s8.2] 91-96
+[p98 s8.2] 1 ancient brass dragon
+[p98 s8.2] so
+[p98 s8.2] 1d4 + 3 goblins
+[p98 s8.8] 97-99
+[p98 s8.8] 1 ancient blue dragon
+[p98 s8.8] 51
+[p98 s8.8] 1d3 dryads
+[p98 s8.8] 00
+[p98 s8.8] 1d4 adult brass dragons
+[p98 s8.8] 52
+[p98 s8.8] 1 awakened tree
+[p98 s7.0] CHAPTER 2 I DUNGEON MASTER'S TOOLS

@@ -1,0 +1,56 @@
+# Guild Contact slice lines 0-55
+[p96 s10.6] G U I LD CONTACT
+[p96 s10.6] d6 Contact
+[p96 s10.6] The Perfectionist. Your contact is a skilled but ob
+[p96 s8.1] sessive creator consumed with the quest to create
+[p96 s8.1] something perfect that will define their life's work
+[p96 s8.1] and secure their legacy. They lose sight of right and
+[p96 s8.1] wrong in pursuit of the finest materials and exciting
+[p96 s8.1] opportunities.
+[p96 s8.1] 2 .Attentive Overseer. A guild representative takes
+[p96 s8.1] personal interest in your group's tasks. They follow
+[p96 s8.1] your exploits and know of your adventures before
+[p96 s8.1] you return to report. Despite the unsettling depth
+[p96 s8.1] of their knowledge, they seem genuinely eager to
+[p96 s8.1] shepherd your work.
+[p96 s8.1] 3
+[p96 s8.1] Hidden Benefactor. Whoever your contact is, they
+[p96 s8.1] don't communicate directly. They send messages
+[p96 s8.1] via couriers or letters. No one in the guild knows
+[p96 s8.1] who the contact is, or if they do, they aren't telling
+[p96 s8.1] you. Regardless, the contact's information is good,
+[p96 s8.1] and they pay on time.
+[p96 s8.1] 4
+[p96 s8.1] Discerning Mentor. No matter how well you per
+[p96 s8.1] form, or how perfect your creations, nothing is ever
+[p96 s8.1] good enough for this contact. They point out every
+[p96 s8.1] flaw and missed opportunity. Are they bitter, lashing
+[p96 s8.1] out at anyone around them, or do they recognize
+[p96 s8.1] your potential and try to push you to greatness?
+[p96 s8.1] 5
+[p96 s8.1] Golem Guide. Your guild contact is the soul of a
+[p96 s8.1] long-dead artisan preserved in a construct body.
+[p96 s8.1] This golem is wise and knowledgeable, but it has
+[p96 s8.1] difficulty grasping the passage of time and the state
+[p96 s8.1] of the world compared to its original era.
+[p96 s8.1] 6
+[p96 s8.1] Fallen Muse. Your contact is a fallen celestial.
+[p96 s8.1] Whether they regret their transgressions or hunger
+[p96 s8.1] for vengeance, they provide divine inspiration and
+[p96 s8.1] guidance to you and to the guild. Somehow your
+[p96 s8.1] group and the guild inspire their hope for ascension.
+[p96 s11.2] GUILD REPRESENTATIVES
+[p96 s11.2] As a guild member, you might be a professional
+[p96 s11.2] who works directly toward the guild's specialty or
+[p96 s11.2] whose fortunes align with the guild's interests. Al
+[p96 s11.2] ternatively, you could provide the guild with services
+[p96 s11.2] to which their members aren't suited. For example,
+[p96 s11.2] guards, explorers, negotiators, and spies can be
+[p96 s11.2] useful to a guild, whether its interests lie in trade
+[p96 s11.2] goods, entertainment, or more questionable ven
+[p96 s11.2] tures. Whether a guild operates entirely within the
+[p96 s11.2] law and how public its interests are also influences
+[p96 s11.2] which of your skills it deems most valuable.
+[p96 s9.4] The Guild Representative Roles table suggests po
+[p96 s9.4] sitions you might fill in a guild and the backgrounds
+[p96 s9.4] frequently associated with each role.

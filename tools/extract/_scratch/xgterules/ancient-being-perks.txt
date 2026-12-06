@@ -1,0 +1,73 @@
+# Ancient Being Perks (tasha-s-cauldron-of-everything pp88-88) tables=[]
+[p88 s10.6] d6 Ancient Being
+[p88 s8.1] 5
+[p88 s8.1] The Endless. This person has lived many lifetimes
+[p88 s8.1] because they can't die-at least not permanently.
+[p88 s8.1] No matter the cause of their demise, they return. To
+[p88 s8.1] all appearances, they are alive and mortal, but they
+[p88 s8.1] control the amassed resources of an immortal.
+[p88 s8.1] 6
+[p88 s8.1] Primal Manifestation. Its existence defies mortal
+[p88 s8.1] understanding; the being simply is. It could be a pri
+[p88 s8.1] . mordial force of nature awakened to self-awareness
+[p88 s8.1] that now inhabits the landscape or an alien intellect
+[p88 s8.1] that whispers through proxies, omens, and idols.
+[p88 s11.2] ANCIENT BEING PERKS
+[p88 s11.2] With the ancient being as your group's patron, you
+[p88 s11.2] gain the following perks.
+[p88 s8.4] Equipment. Your patron's network has access
+[p88 s8.4] to certain magic items. You can purchase common
+[p88 s8.4] magic items from your patron contact. The DM de
+[p88 s8.4] termines the available stock or can call for a group
+[p88 s8.4] Intelligence (Investigation) check to ascertain if the
+[p88 s8.4] ancient being's network can successfully locate a
+[p88 s8.4] desired item. The DC for this check is 10 in a city,
+[p88 s9.4] 15 in a town, and 20 in a village. If the check fails,
+[p88 s9.4] 1d8 days must pass before the same item can be
+[p88 s9.4] searched for again in that community.
+[p88 s9.4] The DM sets the price of a common magic item
+[p88 s9.4] or determines it randomly: 2d4 x 10 gp, or half
+[p88 s9.4] as much for a consumable item such as a potion
+[p88 s9.4] or scroll.
+[p88 s8.4] Research. Relying on an ancient being's network
+[p88 s8.4] of contacts, the being's vast collection of lore, or per
+[p88 s8.4] haps the being's direct teaching helps you unearth
+[p88 s8.4] hidden secrets. If you can contact your patron or
+[p88 s8.4] their agents, your group makes ability checks made
+[p88 s8.4] to research lore related to your patron's interests
+[p88 s8.4] and influence with advantage.
+[p88 s8.4] Sanctuary. Your patron's agents have safe houses
+[p88 s8.4] or other secure gatherings spread across a wide re
+[p88 s8.4] gion. Your group knows how to locate these friendly
+[p88 s8.4] enclaves and can maintain a modest lifestyle in one
+[p88 s8.4] for no cost. In return, you must defend the sanctu
+[p88 s8.4] ary or protect the secret of its existence.
+[p88 s8.4] Strange Gifts. Your patron grants your group a
+[p88 s8.4] small measure of esoteric power. At 5th level, and
+[p88 s8.4] again at 13th, you gain one supernatural gift as de
+[p88 s8.4] scribed in the treasure chapter of the Dungeon Mas
+[p88 s8.4] ter's Guide. The DM determines which supernatural
+[p88 s8.4] gifts are available.
+[p88 s5.5] A1.AL I N , T H E LICH,
+[p88 s5.5] SPIES O N CASTLE
+[p88 s5.5] RAVEN LOFT.
+[p88 s11.2] ANCIENT BEING CONTACT
+[p88 s11.2] The organizational contact who dispenses assign
+[p88 s11.2] ments or delivers the word of your patron runs the
+[p88 s11.2] gamut from prosaic to otherworldly. Roll or pick
+[p88 s11.2] from the Ancient Being Contact table to determine
+[p88 s11.2] who or what conveys your patron's will.
+[p88 s10.6] ANCIENT BEING CONTACT
+[p88 s10.6] d6 Contact
+[p88 s10.6] Employer. An established member of local society
+[p88 s8.1] acts as the interface between you and the patron
+[p88 s8.1] and provides the cover of legitimate employment.
+[p88 s8.1] They could be a bartender, shopkeeper, local offi
+[p88 s8.1] cial, or noble.
+[p88 s8.1] 2
+[p88 s8.1] Back-Room Dealers. An exclusive area in an other
+[p88 s8.1] wise-ordinary establishment requires a password or
+[p88 s8.1] token to gain entry. There you meet and communi
+[p88 s8.1] cate with shadowy agents of your patron.
+[p88 s7.2] C H A PTER 2 I GROUP PATRONS
+[p88 s7.2] 87

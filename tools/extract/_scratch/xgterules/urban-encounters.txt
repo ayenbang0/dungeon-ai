@@ -1,0 +1,363 @@
+# Urban Encounters (xanathar-s-guide-to-everything pp110-111) tables=[{'kind': 'tiers', 'name': 'Urban Encounters'}]
+[p110 s8.8] dlOO
+[p110 s8.8] Encounter
+[p110 s8.8] 83
+[p110 s8.8] 1d8 + l cyclopes
+[p110 s8.8] 84
+[p110 s8.8] 1d6 + 2 trolls
+[p110 s8.8] 85
+[p110 s8.8] 86
+[p110 s8.8] 87
+[p110 s8.8] 88
+[p110 s8.8] 89
+[p110 s8.8] 90
+[p110 s8.8] 91
+[p110 s8.8] 92
+[p110 s8.6] 93
+[p110 s8.6] 94
+[p110 s8.6] 95
+[p110 s8.6] 96
+[p110 s8.6] 97
+[p110 s8.6] 98
+[p110 s8.6] 99
+[p110 s8.6] 00
+[p110 s8.8] 2d4 stone giants
+[p110 s8.8] 2d4 wraiths
+[p110 s8.8] 1d4 fomorians
+[p110 s8.8] 1d3 drow mages with 1d4 drow elite warriors
+[p110 s8.8] ldlO vampire spawn
+[p110 s8.8] 1d3 cloakers
+[p110 s8.8] 1d4 fire giants
+[p110 s8.8] 1 mind flayer arcanist with 1d6 + 1 mind flayers
+[p110 s8.8] 1d4 dao
+[p110 s8.8] 1d8 + 1 driders
+[p110 s8.8] 1d3 behirs
+[p110 s8.8] 1d4 aboleths
+[p110 s8.8] 1 beholder
+[p110 s8.8] 1 young red shadow dragon
+[p110 s8.8] 1 death tyrant
+[p110 s8.8] 1 purple worm
+[p110 s8.3] UNOERDARK ENCOUNTERS (LEVELS l]-20)
+[p110 s9.2] dl 00
+[p110 s9.2] Encounter
+[p110 s8.4] 01
+[p110 s8.4] 1d4 grick alphas
+[p110 s8.8] 02
+[p110 s8.8] 03-04
+[p110 s8.8] 05-06
+[p110 s8.8] 07-08
+[p110 s8.8] 09-10
+[p110 s8.8] 11-12
+[p110 s8.8] 13-14
+[p110 s8.8] 15-16
+[p110 s8.8] 17-18
+[p110 s8.8] 19-20
+[p110 s8.0] 21
+[p110 s8.0] 22-23
+[p110 s8.0] 24-25
+[p110 s8.0] 26-27
+[p110 s8.0] 28-30
+[p110 s8.8] 31-32
+[p110 s8.8] 33-34
+[p110 s8.8] 35-36
+[p110 s8.8] 37-38
+[p110 s8.8] 39-40
+[p110 s8.2] 41-43
+[p110 s8.8] 44-45
+[p110 s8.8] 46-47
+[p110 s8.8] 48-49
+[p110 s8.8] 50-51
+[p110 s8.8] 52-53
+[p110 s8.8] 2d8 spectators
+[p110 s8.8] 3d6 minotaurs or 2d8 kuo-toa monitors
+[p110 s8.8] 2d8 grells
+[p110 s8.8] 2d10 phase spiders
+[p110 s8.8] 4d4 hell hounds
+[p110 s8.8] 1d6 + 2 ropers
+[p110 s8.8] 2d10 wights
+[p110 s8.8] 3d6 doppelgangers
+[p110 s8.8] 1d8 + 1 chimeras
+[p110 s8.8] 1d4 cloakers
+[p110 s8.8] 1d4 hobgoblin captains with SdlO hobgoblins
+[p110 s8.8] 1d8 + 1 earth elementals
+[p110 s8.8] 2d4 vampire spawn
+[p110 s8.8] 3d6 minotaurs
+[p110 s8.8] A 30-foot-tall inverted black pyramid floating 1 inch
+[p110 s8.8] above the floor in a large cave
+[p110 s9.0] 1dl0 beholder zombies
+[p110 s9.0] 1d4 mind flayer arcanists
+[p110 s9.0] 1d6 + 2 otyughs
+[p110 s9.0] 1d12 trolls
+[p110 s9.0] 1dl0 wraiths
+[p110 s9.0] A beautiful obsidian sculpture of a panther lying on
+[p110 s9.0] the floor
+[p110 s9.0] 1d4 drow mages with 1d6 drow elite warriors
+[p110 s9.0] 1d4 spirit nagas
+[p110 s9.0] 1d8 + 1 salamanders
+[p110 s9.0] 2d4 umber hulks
+[p110 s9.0] ldlO xorn
+[p110 s9.0] 54-56
+[p110 s9.0] 1 young red shadow dragon
+[p110 s9.0] 57-59
+[p110 s9.0] 2d4 fomorians
+[p110 s9.0] 60-62
+[p110 s9.0] 1d8 + l driders
+[p110 s8.7] dlOO
+[p110 s8.8] 63-65
+[p110 s8.8] 66-68
+[p110 s8.8] 69-70
+[p110 s8.0] 71-73
+[p110 s8.6] 74-76
+[p110 s8.6] 77-80
+[p110 s8.3] 81-85
+[p110 s8.3] 86-90
+[p110 s8.0] 91-93
+[p110 s8.0] 94-96
+[p110 s8.0] 97-99
+[p110 s8.0] 00
+[p110 s8.8] Encounter
+[p110 s8.8] 1d20 + 20 spiders crawling on the walls of a web-
+[p110 s8.8] filled cave
+[p110 s8.8] 1d4 fire giants
+[p110 s8.8] ldlO mind flayers
+[p110 s8.8] 2d4 stone giants
+[p110 s8.8] ldl2 cyclopes
+[p110 s8.8] A large cave in which stands a SO-foot-tall idol of
+[p110 s8.8] Blibdoolpoolp
+[p110 s8.8] 1d3 dao
+[p110 s8.8] 1d4 beholders
+[p110 s8.8] 1d4 behirs
+[p110 s8.8] 1 death tyrant
+[p110 s8.8] 1d3 purple worms
+[p110 s8.8] 2d4 aboleths
+[p110 s8.2] UNDERWATER ENCOUNTERS (LEVELS 1-4)
+[p110 s8.8] dlOO
+[p110 s8.2] 01-10
+[p110 s8.0] 11-14
+[p110 s8.0] 15-18
+[p110 s8.0] 19-22
+[p110 s8.0] 23-25
+[p110 s8.0] 26-29
+[p110 s8.0] 30-33
+[p110 s8.0] 34-37
+[p110 s8.0] 38-40
+[p110 s8.0] 41-45
+[p110 s8.0] 46-50
+[p110 s8.0] 51-55
+[p110 s8.0] 56-60
+[p110 s8.2] 61-65
+[p110 s9.0] 66-70
+[p110 s8.2] 71-75
+[p110 s8.6] 76-80
+[p110 s8.3] 81-85
+[p110 s8.3] 86-90
+[p110 s8.3] 91-96
+[p110 s8.3] 97-98
+[p110 s8.3] 99
+[p110 s8.3] 00
+[p110 s8.8] Encounter
+[p110 s8.8] 3d6 quippers
+[p110 s8.8] 2d4 steam mephits
+[p110 s8.8] 1d4 sahuagin
+[p110 s8.8] 2d6 merfolk
+[p110 s8.8] 2d4 corpses of drowned sailors tangled in kelp
+[p110 s8.8] 2d4 constrictor snakes
+[p110 s8.8] 1d4 reef sharks
+[p110 s8.8] 1 swarm of quippers
+[p110 s8.6] A bed of enormous clams
+[p110 s8.8] ldlO merfolk with 1d3 giant sea horses
+[p110 s8.8] 1 giant octopus
+[p110 s8.8] 1 merrow
+[p110 s8.8] 1 plesiosaurus
+[p110 s8.8] 2d10 pieces of co rroded brass dinnerware littering
+[p110 s8.8] the bottom
+[p110 s8.8] 1 giant constrictor snake
+[p110 s8.8] 1 sea hag
+[p110 s8.8] A school of silvery fish darting through the water
+[p110 s8.8] 1d4 hunter sharks
+[p110 s8.8] 1 sahuagin priestess with 2d4 sahuagin
+[p110 s8.8] 1d4 killer whales
+[p110 s8.8] 1 giant shark
+[p110 s8.8] 1 water elemental
+[p110 s8.8] 1 sahuagin baron
+[p110 s7.0] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p111 s8.3] UNDERWATER ENCOUNTERS (LEVELS 5-10)
+[p111 s8.8] dlOO
+[p111 s8.8] 01-02
+[p111 s8.8] 03-04
+[p111 s8.8] 05-06
+[p111 s8.8] 07-08
+[p111 s8.8] 09-10
+[p111 s8.0] 11-15
+[p111 s8.0] 16-20
+[p111 s8.0] 21-25
+[p111 s9.0] 26-30
+[p111 s9.0] 31-35
+[p111 s9.0] 36-40
+[p111 s8.2] 41-50
+[p111 s8.2] 51-55
+[p111 s8.9] Encounter
+[p111 s8.9] 3d6 steam mephits
+[p111 s8.9] ldlO sahuagin
+[p111 s8.9] 1 giant octopus
+[p111 s8.9] 3d6 constrictor snakes
+[p111 s8.9] 2dl 0 merfolk with 1d4 giant sea horses
+[p111 s8.9] 1d4 sea hags
+[p111 s8.9] 2d4 swarms of quippers
+[p111 s8.9] A sunken galleon with a 50% chance of a random
+[p111 s8.9] treasure hoard inside (roll on the Treasure Hoard:
+[p111 s8.9] Challenge 5-10 table in chapter 7 of the Dungeon
+[p111 s8.9] Master's Guide)
+[p111 s8.9] 1d4 plesiosauruses
+[p111 s8.9] 3d6 reef sharks
+[p111 s8.9] An abandoned bathysphere
+[p111 s9.2] 1d4 giant constrictor snakes
+[p111 s9.2] 2d4 hunter sharks
+[p111 s9.2] 56-60
+[p111 s9.2] 1d3 sahuagin priestesses with 2dl0 sahuagin
+[p111 s8.3] 61-65
+[p111 s8.3] 66-70
+[p111 s8.3] 71-75
+[p111 s8.3] 76-80
+[p111 s8.9] 81-85
+[p111 s8.9] 86-90
+[p111 s8.3] 91-96
+[p111 s8.3] 97-99
+[p111 s8.3] 00
+[p111 s8.7] An empty castle made from coral
+[p111 s8.9] 1d4 killer whales
+[p111 s8.9] ldlO merrow
+[p111 s8.9] An eerie statue of a squatting humanoid, with bat
+[p111 s8.9] wings on its back and tentacles sprouting from its
+[p111 s8.9] face
+[p111 s8.9] 1d4 water elementals
+[p111 s8.9] l sahuagin baron with 2d8 sahuagin
+[p111 s8.9] 1d4 giant sharks
+[p111 s8.9] l marid
+[p111 s8.9] l storm giant
+[p111 s8.3] UNDERWATER ENCOUNTERS (LEVELS 11-20)
+[p111 s8.8] dlOO
+[p111 s8.8] Encounter
+[p111 s8.4] 01-10
+[p111 s8.4] l sahuagin baron with 1d4 sahuagin priestesses
+[p111 s8.4] and 2d10 sahuagin
+[p111 s8.0] 11-35
+[p111 s8.0] ldlO killer whales
+[p111 s8.0] 36-40
+[p111 s8.2] 41-60
+[p111 s8.2] 61-65
+[p111 s9.0] 66-75
+[p111 s9.0] 76-80
+[p111 s8.9] 81-90
+[p111 s8.3] 91-96
+[p111 s8.3] 97-99
+[p111 s8.3] 00
+[p111 s8.9] A ghost ship passing overhead, containing 2d6 +
+[p111 s8.9] 10 ghosts
+[p111 s8.9] 1d6 giant sharks
+[p111 s8.9] A 1-mile-radius sphere of effervescent water that
+[p111 s8.9] allows air-breathing creatures to breathe water
+[p111 s8.9] while in the sphere
+[p111 s9.0] ldlO water elementals
+[p111 s9.0] A shimmering, blue-green portal to the Elemental
+[p111 s8.9] Plane of Water
+[p111 s8.9] 1d4 marids
+[p111 s8.9] 1d3 storm giants
+[p111 s8.9] l dragon turtle
+[p111 s8.9] 1 kraken
+[p111 s7.0] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p111 s8.3] URBAN ENCOUNTERS (LEVELS 1-4)
+[p111 s8.8] dlOO
+[p111 s8.8] Encounter
+[p111 s8.2] 01
+[p111 s8.2] 02-03
+[p111 s8.2] 04-05
+[p111 s8.2] 06
+[p111 s8.2] 07
+[p111 s8.2] 08
+[p111 s8.2] 09
+[p111 s8.2] 10
+[p111 s7.7] 11
+[p111 s7.7] 12-13
+[p111 s7.7] 14
+[p111 s7.7] 15
+[p111 s7.7] 16
+[p111 s7.7] 17
+[p111 s7.7] 18-19
+[p111 s7.7] 20
+[p111 s8.2] 21-25
+[p111 s8.9] 26
+[p111 s8.9] 27-28
+[p111 s8.9] 29
+[p111 s8.9] 30-31
+[p111 s8.9] 32
+[p111 s8.9] 33
+[p111 s8.9] 34
+[p111 s8.9] 35
+[p111 s8.9] 36-40
+[p111 s8.4] 41
+[p111 s9.2] 1d6 cats
+[p111 s9.2] 1 commoner with 1d6 goats
+[p111 s9.2] 2dl0 rats
+[p111 s9.2] l raven perched on a signpost
+[p111 s9.2] 1 commoner on a draft: horse
+[p111 s9.2] 2d4 mastiffs
+[p111 s9.2] 1d2 commoners leading 1d4 mules or 1d4 ponies
+[p111 s9.2] 1 pseudodragon
+[p111 s9.2] 1 spy
+[p111 s9.2] 1d8 + 1 acolytes
+[p111 s9.2] 1d6 + 6 flying snakes
+[p111 s9.2] 3d6 kobolds
+[p111 s9.2] 2d4 giant centipedes
+[p111 s9.2] 1d8 + 1 skeletons
+[p111 s9.2] 1d6 + 2 swarms of rats
+[p111 s9.2] 1d12 zombies
+[p111 s9.2] A peddler weighed down with a load of pots, pans,
+[p111 s8.9] and other basic supplies
+[p111 s8.9] 1 giant wasp
+[p111 s8.9] l warhorse
+[p111 s8.9] 2d8 cultists
+[p111 s8.9] 3d4 giant rats
+[p111 s8.9] 2d8 stirges
+[p111 s8.9] 1d3 + 2 giant poisonous snakes
+[p111 s8.9] 1d4 + 2 swarms of bats
+[p111 s8.9] 2d4 winged kobolds
+[p111 s8.9] A wagon loaded with apples that has a broken
+[p111 s8.9] wheel and holds up traffic
+[p111 s8.9] l crocodile
+[p111 s8.9] 42-43
+[p111 s8.9] l swarm of insects
+[p111 s8.9] 44-45
+[p111 s8.9] 3d6 bandits
+[p111 s8.9] 46-47
+[p111 s8.9] 1d3 + 2 nobles on riding horses with an escort of
+[p111 s8.9] ldlO guards
+[p111 s8.9] 48
+[p111 s8.9] 2d4 kenku
+[p111 s8.9] 49
+[p111 s8.9] 1d6 + 2 smoke mephits
+[p111 s8.9] so
+[p111 s8.1] 51-52
+[p111 s8.1] 53-54
+[p111 s8.1] 55-56
+[p111 s8.1] 57-58
+[p111 s8.1] 59-60
+[p111 s8.3] 61-62
+[p111 s8.3] 63-65
+[p111 s9.2] 66-67
+[p111 s9.2] 68-69
+[p111 s9.2] 70-71
+[p111 s9.2] 72-73
+[p111 s9.2] 1d8 + 1 swarms of ravens
+[p111 s9.2] 1 wererat
+[p111 s9.2] 1d3 half.ogres
+[p111 s9.2] 1 mimic
+[p111 s9.2] 1d4 ghouls
+[p111 s9.2] 1d4 specters
+[p111 s9.2] ldlO shadows
+[p111 s9.2] Someone empties a chamber pot onto the street
+[p111 s9.2] from a second-floor window
+[p111 s9.2] l ghast
+[p111 s9.2] l priest
+[p111 s9.2] l will-o'-wisp
+[p111 s9.2] 1d3 giant spiders

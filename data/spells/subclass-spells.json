@@ -1,1 +1,1168 @@
-{}
+{
+ "Artificer: Alchemist": {
+  "class 3": [
+   "Healing Word",
+   "Ray of Sickness"
+  ],
+  "class 5": [
+   "Flaming Sphere",
+   "Melf's Acid Arrow"
+  ],
+  "class 9": [
+   "Gaseous Form",
+   "Mass Healing Word"
+  ],
+  "class 13": [
+   "Blight",
+   "Death Ward"
+  ],
+  "class 17": [
+   "Cloudkill",
+   "Raise Dead"
+  ]
+ },
+ "Artificer: Armorer": {
+  "class 3": [
+   "Magic Missile",
+   "Thunderwave"
+  ],
+  "class 5": [
+   "Mirror Image",
+   "Shatter"
+  ],
+  "class 9": [
+   "Hypnotic Pattern",
+   "Lightning Bolt"
+  ],
+  "class 13": [
+   "Fire Shield",
+   "Greater Invisibility"
+  ],
+  "class 17": [
+   "Passwall",
+   "Wall of Force"
+  ]
+ },
+ "Artificer: Artillerist": {
+  "class 3": [
+   "Shield",
+   "Thunderwave"
+  ],
+  "class 5": [
+   "Scorching Ray",
+   "Shatter"
+  ],
+  "class 9": [
+   "Fireball",
+   "Wind Wall"
+  ],
+  "class 13": [
+   "Ice Storm",
+   "Wall of Fire"
+  ],
+  "class 17": [
+   "Cone of Cold",
+   "Wall of Force"
+  ]
+ },
+ "Artificer: Battle Smith": {
+  "class 3": [
+   "Heroism",
+   "Shield"
+  ],
+  "class 5": [
+   "Branding Smite",
+   "Warding Bond"
+  ],
+  "class 9": [
+   "Aura of Vitality",
+   "Conjure Barrage"
+  ],
+  "class 13": [
+   "Aura of Purity",
+   "Fire Shield"
+  ],
+  "class 17": [
+   "Banishing Smite",
+   "Mass Cure Wounds"
+  ]
+ },
+ "Cleric: Arcana Domain": {
+  "class 1": [
+   "Detect Magic",
+   "Magic Missile"
+  ],
+  "class 3": [
+   "Magic Weapon",
+   "Nystul's Magic Aura"
+  ],
+  "class 5": [
+   "Dispel Magic",
+   "Magic Circle"
+  ],
+  "class 7": [
+   "Arcane Eye",
+   "Leomund's Secret Chest"
+  ],
+  "class 9": [
+   "Planar Binding",
+   "Teleportation Circle"
+  ]
+ },
+ "Cleric: Death Domain": {
+  "class 1": [
+   "False Life",
+   "Ray of Sickness"
+  ],
+  "class 3": [
+   "Blindness/Deafness",
+   "Ray of Enfeeblement"
+  ],
+  "class 5": [
+   "Animate Dead",
+   "Vampiric Touch"
+  ],
+  "class 7": [
+   "Blight",
+   "Death Ward"
+  ],
+  "class 9": [
+   "Antilife Shell",
+   "Cloudkill"
+  ]
+ },
+ "Cleric: Forge Domain": {
+  "class 1": [
+   "Identify",
+   "Searing Smite"
+  ],
+  "class 3": [
+   "Heat Metal",
+   "Magic Weapon"
+  ],
+  "class 5": [
+   "Elemental Weapon",
+   "Protection from Energy"
+  ],
+  "class 7": [
+   "Fabricate",
+   "Wall of Fire"
+  ],
+  "class 9": [
+   "Animate Objects",
+   "Creation"
+  ]
+ },
+ "Cleric: Grave Domain": {
+  "class 1": [
+   "Bane",
+   "False Life"
+  ],
+  "class 3": [
+   "Gentle Repose",
+   "Ray of Enfeeblement"
+  ],
+  "class 5": [
+   "Revivify",
+   "Vampiric Touch"
+  ],
+  "class 7": [
+   "Blight",
+   "Death Ward"
+  ],
+  "class 9": [
+   "Antilife Shell",
+   "Raise Dead"
+  ]
+ },
+ "Cleric: Knowledge Domain": {
+  "class 1": [
+   "Command",
+   "Identify"
+  ],
+  "class 3": [
+   "Augury",
+   "Suggestion"
+  ],
+  "class 5": [
+   "Nondetection",
+   "Speak with Dead"
+  ],
+  "class 7": [
+   "Arcane Eye",
+   "Confusion"
+  ],
+  "class 9": [
+   "Legend Lore",
+   "Scrying"
+  ]
+ },
+ "Cleric: Life Domain": {
+  "class 1": [
+   "Bless",
+   "Cure Wounds"
+  ],
+  "class 3": [
+   "Lesser Restoration",
+   "Spiritual Weapon"
+  ],
+  "class 5": [
+   "Beacon of Hope",
+   "Revivify"
+  ],
+  "class 7": [
+   "Death Ward",
+   "Guardian of Faith"
+  ],
+  "class 9": [
+   "Mass Cure Wounds",
+   "Raise Dead"
+  ]
+ },
+ "Cleric: Light Domain": {
+  "class 1": [
+   "Burning Hands",
+   "Faerie Fire"
+  ],
+  "class 3": [
+   "Flaming Sphere",
+   "Scorching Ray"
+  ],
+  "class 5": [
+   "Daylight",
+   "Fireball"
+  ],
+  "class 7": [
+   "Guardian of Faith",
+   "Wall of Fire"
+  ],
+  "class 9": [
+   "Flame Strike",
+   "Scrying"
+  ]
+ },
+ "Cleric: Nature Domain": {
+  "class 1": [
+   "Animal Friendship",
+   "Speak with Animals"
+  ],
+  "class 3": [
+   "Barkskin",
+   "Spike Growth"
+  ],
+  "class 5": [
+   "Plant Growth",
+   "Wind Wall"
+  ],
+  "class 7": [
+   "Dominate Beast",
+   "Grasping Vine"
+  ],
+  "class 9": [
+   "Insect Plague",
+   "Tree Stride"
+  ]
+ },
+ "Cleric: Order Domain": {
+  "class 1": [
+   "Command",
+   "Heroism"
+  ],
+  "class 3": [
+   "Hold Person",
+   "Zone of Truth"
+  ],
+  "class 5": [
+   "Mass Healing Word",
+   "Slow"
+  ],
+  "class 7": [
+   "Compulsion",
+   "Locate Creature"
+  ],
+  "class 9": [
+   "Commune",
+   "Dominate Person"
+  ]
+ },
+ "Cleric: Peace Domain": {
+  "class 1": [
+   "Heroism",
+   "Sanctuary"
+  ],
+  "class 3": [
+   "Aid",
+   "Warding Bond"
+  ],
+  "class 5": [
+   "Beacon of Hope",
+   "Sending"
+  ],
+  "class 7": [
+   "Aura of Purity",
+   "Otiluke's Resilient Sphere"
+  ],
+  "class 9": [
+   "Greater Restoration",
+   "Rary's Telepathic Bond"
+  ]
+ },
+ "Cleric: Tempest Domain": {
+  "class 1": [
+   "Fog Cloud",
+   "Thunderwave"
+  ],
+  "class 3": [
+   "Gust of Wind",
+   "Shatter"
+  ],
+  "class 5": [
+   "Call Lightning",
+   "Sleet Storm"
+  ],
+  "class 7": [
+   "Control Water",
+   "Ice Storm"
+  ],
+  "class 9": [
+   "Destructive Wave",
+   "Insect Plague"
+  ]
+ },
+ "Cleric: Trickery Domain": {
+  "class 1": [
+   "Charm Person",
+   "Disguise Self"
+  ],
+  "class 3": [
+   "Mirror Image",
+   "Pass without Trace"
+  ],
+  "class 5": [
+   "Blink",
+   "Dispel Magic"
+  ],
+  "class 7": [
+   "Dimension Door",
+   "Polymorph"
+  ],
+  "class 9": [
+   "Dominate Person",
+   "Modify Memory"
+  ]
+ },
+ "Cleric: Twilight Domain": {
+  "class 1": [
+   "Faerie Fire",
+   "Sleep"
+  ],
+  "class 3": [
+   "Moonbeam",
+   "See Invisibility"
+  ],
+  "class 5": [
+   "Aura of Vitality",
+   "Leomund's Tiny Hut"
+  ],
+  "class 7": [
+   "Aura of Life",
+   "Greater Invisibility"
+  ],
+  "class 9": [
+   "Circle of Power",
+   "Mislead"
+  ]
+ },
+ "Cleric: War Domain": {
+  "class 1": [
+   "Divine Favor",
+   "Shield of Faith"
+  ],
+  "class 3": [
+   "Magic Weapon",
+   "Spiritual Weapon"
+  ],
+  "class 5": [
+   "Crusader's Mantle",
+   "Spirit Guardians"
+  ],
+  "class 7": [
+   "Freedom of Movement",
+   "Stoneskin"
+  ],
+  "class 9": [
+   "Flame Strike",
+   "Hold Monster"
+  ]
+ },
+ "Druid: Circle of Spores": {
+  "class 2": [
+   "Chill Touch"
+  ],
+  "class 3": [
+   "Blindness/Deafness",
+   "Gentle Repose"
+  ],
+  "class 5": [
+   "Animate Dead",
+   "Gaseous Form"
+  ],
+  "class 7": [
+   "Blight",
+   "Confusion"
+  ],
+  "class 9": [
+   "Cloudkill",
+   "Contagion"
+  ]
+ },
+ "Druid: Circle of Wildfire": {
+  "class 2": [
+   "Burning Hands",
+   "Cure Wounds"
+  ],
+  "class 3": [
+   "Flaming Sphere",
+   "Scorching Ray"
+  ],
+  "class 5": [
+   "Plant Growth",
+   "Revivify"
+  ],
+  "class 7": [
+   "Aura of Life",
+   "Fire Shield"
+  ],
+  "class 9": [
+   "Flame Strike",
+   "Mass Cure Wounds"
+  ]
+ },
+ "Druid: Circle of the Land (Arctic)": {
+  "class 3": [
+   "Hold Person",
+   "Spike Growth"
+  ],
+  "class 5": [
+   "Sleet Storm",
+   "Slow"
+  ],
+  "class 7": [
+   "Freedom of Movement",
+   "Ice Storm"
+  ],
+  "class 9": [
+   "Commune with Nature",
+   "Cone of Cold"
+  ]
+ },
+ "Druid: Circle of the Land (Coast)": {
+  "class 3": [
+   "Mirror Image",
+   "Misty Step"
+  ],
+  "class 5": [
+   "Water Breathing",
+   "Water Walk"
+  ],
+  "class 7": [
+   "Control Water",
+   "Freedom of Movement"
+  ],
+  "class 9": [
+   "Conjure Elemental",
+   "Scrying"
+  ]
+ },
+ "Druid: Circle of the Land (Desert)": {
+  "class 3": [
+   "Blur",
+   "Silence"
+  ],
+  "class 5": [
+   "Create Food and Water",
+   "Protection from Energy"
+  ],
+  "class 7": [
+   "Blight",
+   "Hallucinatory Terrain"
+  ],
+  "class 9": [
+   "Insect Plague",
+   "Wall of Stone"
+  ]
+ },
+ "Druid: Circle of the Land (Forest)": {
+  "class 3": [
+   "Barkskin",
+   "Spider Climb"
+  ],
+  "class 5": [
+   "Call Lightning",
+   "Plant Growth"
+  ],
+  "class 7": [
+   "Divination",
+   "Freedom of Movement"
+  ],
+  "class 9": [
+   "Commune with Nature",
+   "Tree Stride"
+  ]
+ },
+ "Druid: Circle of the Land (Grassland)": {
+  "class 3": [
+   "Invisibility",
+   "Pass without Trace"
+  ],
+  "class 5": [
+   "Daylight",
+   "Haste"
+  ],
+  "class 7": [
+   "Divination",
+   "Freedom of Movement"
+  ],
+  "class 9": [
+   "Dream",
+   "Insect Plague"
+  ]
+ },
+ "Druid: Circle of the Land (Mountain)": {
+  "class 3": [
+   "Spider Climb",
+   "Spike Growth"
+  ],
+  "class 5": [
+   "Lightning Bolt",
+   "Meld into Stone"
+  ],
+  "class 7": [
+   "Stone Shape",
+   "Stoneskin"
+  ],
+  "class 9": [
+   "Passwall",
+   "Wall of Stone"
+  ]
+ },
+ "Druid: Circle of the Land (Swamp)": {
+  "class 3": [
+   "Darkness",
+   "Melf's Acid Arrow"
+  ],
+  "class 5": [
+   "Water Walk",
+   "Stinking Cloud"
+  ],
+  "class 7": [
+   "Freedom of Movement",
+   "Locate Creature"
+  ],
+  "class 9": [
+   "Insect Plague",
+   "Scrying"
+  ]
+ },
+ "Druid: Circle of the Land (Underdark)": {
+  "class 3": [
+   "Spider Climb",
+   "Web"
+  ],
+  "class 5": [
+   "Gaseous Form",
+   "Stinking Cloud"
+  ],
+  "class 7": [
+   "Greater Invisibility",
+   "Stone Shape"
+  ],
+  "class 9": [
+   "Cloudkill",
+   "Insect Plague"
+  ]
+ },
+ "Paladin: Oath of Conquest": {
+  "class 3": [
+   "Armor of Agathys",
+   "Command"
+  ],
+  "class 5": [
+   "Hold Person",
+   "Spiritual Weapon"
+  ],
+  "class 9": [
+   "Bestow Curse",
+   "Fear"
+  ],
+  "class 13": [
+   "Dominate Beast",
+   "Stoneskin"
+  ],
+  "class 17": [
+   "Cloudkill",
+   "Dominate Person"
+  ]
+ },
+ "Paladin: Oath of Devotion": {
+  "class 3": [
+   "Protection from Evil and Good",
+   "Sanctuary"
+  ],
+  "class 5": [
+   "Lesser Restoration",
+   "Zone of Truth"
+  ],
+  "class 9": [
+   "Beacon of Hope",
+   "Dispel Magic"
+  ],
+  "class 13": [
+   "Freedom of Movement",
+   "Guardian of Faith"
+  ],
+  "class 17": [
+   "Commune",
+   "Flame Strike"
+  ]
+ },
+ "Paladin: Oath of Glory": {
+  "class 3": [
+   "Guiding Bolt",
+   "Heroism"
+  ],
+  "class 5": [
+   "Enhance Ability",
+   "Magic Weapon"
+  ],
+  "class 9": [
+   "Haste",
+   "Protection from Energy"
+  ],
+  "class 13": [
+   "Compulsion",
+   "Freedom of Movement"
+  ],
+  "class 17": [
+   "Commune",
+   "Flame Strike"
+  ]
+ },
+ "Paladin: Oath of Redemption": {
+  "class 3": [
+   "Sanctuary",
+   "Sleep"
+  ],
+  "class 5": [
+   "Calm Emotions",
+   "Hold Person"
+  ],
+  "class 9": [
+   "Counterspell",
+   "Hypnotic Pattern"
+  ],
+  "class 13": [
+   "Otiluke's Resilient Sphere",
+   "Stoneskin"
+  ],
+  "class 17": [
+   "Hold Monster",
+   "Wall of Force"
+  ]
+ },
+ "Paladin: Oath of Vengeance": {
+  "class 3": [
+   "Bane",
+   "Hunter's Mark"
+  ],
+  "class 5": [
+   "Hold Person",
+   "Misty Step"
+  ],
+  "class 9": [
+   "Haste",
+   "Protection from Energy"
+  ],
+  "class 13": [
+   "Banishment",
+   "Dimension Door"
+  ],
+  "class 17": [
+   "Hold Monster",
+   "Scrying"
+  ]
+ },
+ "Paladin: Oath of the Ancients": {
+  "class 3": [
+   "Ensnaring Strike",
+   "Speak with Animals"
+  ],
+  "class 5": [
+   "Moonbeam",
+   "Misty Step"
+  ],
+  "class 9": [
+   "Plant Growth",
+   "Protection from Energy"
+  ],
+  "class 13": [
+   "Ice Storm",
+   "Stoneskin"
+  ],
+  "class 17": [
+   "Commune with Nature",
+   "Tree Stride"
+  ]
+ },
+ "Paladin: Oath of the Crown": {
+  "class 3": [
+   "Command",
+   "Compelled Duel"
+  ],
+  "class 5": [
+   "Warding Bond",
+   "Zone of Truth"
+  ],
+  "class 9": [
+   "Aura of Vitality",
+   "Spirit Guardians"
+  ],
+  "class 13": [
+   "Banishment",
+   "Guardian of Faith"
+  ],
+  "class 17": [
+   "Circle of Power",
+   "Geas"
+  ]
+ },
+ "Paladin: Oath of the Watchers": {
+  "class 3": [
+   "Alarm",
+   "Detect Magic"
+  ],
+  "class 5": [
+   "Moonbeam",
+   "See Invisibility"
+  ],
+  "class 9": [
+   "Counterspell",
+   "Nondetection"
+  ],
+  "class 13": [
+   "Aura of Purity",
+   "Banishment"
+  ],
+  "class 17": [
+   "Hold Monster",
+   "Scrying"
+  ]
+ },
+ "Paladin: Oathbreaker": {
+  "class 3": [
+   "Hellish Rebuke",
+   "Inflict Wounds"
+  ],
+  "class 5": [
+   "Crown of Madness",
+   "Darkness"
+  ],
+  "class 9": [
+   "Animate Dead",
+   "Bestow Curse"
+  ],
+  "class 13": [
+   "Blight",
+   "Confusion"
+  ],
+  "class 17": [
+   "Contagion",
+   "Dominate Person"
+  ]
+ },
+ "Ranger: Fey Wanderer": {
+  "class 3": [
+   "Charm Person"
+  ],
+  "class 5": [
+   "Misty Step"
+  ],
+  "class 9": [
+   "Dispel Magic"
+  ],
+  "class 13": [
+   "Dimension Door"
+  ],
+  "class 17": [
+   "Mislead"
+  ]
+ },
+ "Ranger: Gloom Stalker": {
+  "class 3": [
+   "Disguise Self"
+  ],
+  "class 5": [
+   "Rope Trick"
+  ],
+  "class 9": [
+   "Fear"
+  ],
+  "class 13": [
+   "Greater Invisibility"
+  ],
+  "class 17": [
+   "Seeming"
+  ]
+ },
+ "Ranger: Horizon Walker": {
+  "class 3": [
+   "Protection from Evil and Good"
+  ],
+  "class 5": [
+   "Misty Step"
+  ],
+  "class 9": [
+   "Haste"
+  ],
+  "class 13": [
+   "Banishment"
+  ],
+  "class 17": [
+   "Teleportation Circle"
+  ]
+ },
+ "Ranger: Monster Slayer": {
+  "class 3": [
+   "Protection from Evil and Good"
+  ],
+  "class 5": [
+   "Zone of Truth"
+  ],
+  "class 9": [
+   "Magic Circle"
+  ],
+  "class 13": [
+   "Banishment"
+  ],
+  "class 17": [
+   "Hold Monster"
+  ]
+ },
+ "Ranger: Swarmkeeper": {
+  "class 3": [
+   "Faerie Fire",
+   "Mage Hand"
+  ],
+  "class 5": [
+   "Web"
+  ],
+  "class 9": [
+   "Gaseous Form"
+  ],
+  "class 13": [
+   "Arcane Eye"
+  ],
+  "class 17": [
+   "Insect Plague"
+  ]
+ },
+ "Sorcerer: Aberrant Mind": {
+  "class 1": [
+   "Arms of Hadar",
+   "Dissonant Whispers",
+   "Mind Sliver"
+  ],
+  "class 3": [
+   "Calm Emotions",
+   "Detect Thoughts"
+  ],
+  "class 5": [
+   "Hunger of Hadar",
+   "Sending"
+  ],
+  "class 7": [
+   "Evard's Black Tentacles",
+   "Summon Aberration"
+  ],
+  "class 9": [
+   "Rary's Telepathic Bond",
+   "Telekinesis"
+  ]
+ },
+ "Sorcerer: Clockwork Soul": {
+  "class 1": [
+   "Alarm",
+   "Protection from Evil and Good"
+  ],
+  "class 3": [
+   "Aid",
+   "Lesser Restoration"
+  ],
+  "class 5": [
+   "Dispel Magic",
+   "Protection from Energy"
+  ],
+  "class 7": [
+   "Freedom of Movement",
+   "Summon Construct"
+  ],
+  "class 9": [
+   "Greater Restoration",
+   "Wall of Force"
+  ]
+ },
+ "Warlock: The Archfey": {
+  "spell 1": [
+   "Faerie Fire",
+   "Sleep"
+  ],
+  "spell 2": [
+   "Calm Emotions",
+   "Phantasmal Force"
+  ],
+  "spell 3": [
+   "Blink",
+   "Plant Growth"
+  ],
+  "spell 4": [
+   "Dominate Beast",
+   "Greater Invisibility"
+  ],
+  "spell 5": [
+   "Dominate Person",
+   "Seeming"
+  ]
+ },
+ "Warlock: The Celestial": {
+  "spell 1": [
+   "Cure Wounds",
+   "Guiding Bolt"
+  ],
+  "spell 2": [
+   "Flaming Sphere",
+   "Lesser Restoration"
+  ],
+  "spell 3": [
+   "Daylight",
+   "Revivify"
+  ],
+  "spell 4": [
+   "Guardian of Faith",
+   "Wall of Fire"
+  ],
+  "spell 5": [
+   "Flame Strike",
+   "Greater Restoration"
+  ]
+ },
+ "Warlock: The Fathomless": {
+  "spell 1": [
+   "Create or Destroy Water",
+   "Thunderwave"
+  ],
+  "spell 2": [
+   "Gust of Wind",
+   "Silence"
+  ],
+  "spell 3": [
+   "Lightning Bolt",
+   "Sleet Storm"
+  ],
+  "spell 4": [
+   "Control Water",
+   "Summon Elemental"
+  ],
+  "spell 5": [
+   "Bigby's Hand",
+   "Cone of Cold"
+  ]
+ },
+ "Warlock: The Fiend": {
+  "spell 1": [
+   "Burning Hands",
+   "Command"
+  ],
+  "spell 2": [
+   "Blindness/Deafness",
+   "Scorching Ray"
+  ],
+  "spell 3": [
+   "Fireball",
+   "Stinking Cloud"
+  ],
+  "spell 4": [
+   "Fire Shield",
+   "Wall of Fire"
+  ],
+  "spell 5": [
+   "Flame Strike",
+   "Hallow"
+  ]
+ },
+ "Warlock: The Genie (Dao)": {
+  "spell 1": [
+   "Detect Evil and Good",
+   "Sanctuary"
+  ],
+  "spell 2": [
+   "Phantasmal Force",
+   "Spike Growth"
+  ],
+  "spell 3": [
+   "Create Food and Water",
+   "Meld into Stone"
+  ],
+  "spell 4": [
+   "Phantasmal Killer",
+   "Stone Shape"
+  ],
+  "spell 5": [
+   "Creation",
+   "Wall of Stone"
+  ],
+  "spell 9": [
+   "Wish"
+  ]
+ },
+ "Warlock: The Genie (Djinni)": {
+  "spell 1": [
+   "Detect Evil and Good",
+   "Thunderwave"
+  ],
+  "spell 2": [
+   "Phantasmal Force",
+   "Gust of Wind"
+  ],
+  "spell 3": [
+   "Create Food and Water",
+   "Wind Wall"
+  ],
+  "spell 4": [
+   "Phantasmal Killer",
+   "Greater Invisibility"
+  ],
+  "spell 5": [
+   "Creation",
+   "Seeming"
+  ],
+  "spell 9": [
+   "Wish"
+  ]
+ },
+ "Warlock: The Genie (Efreeti)": {
+  "spell 1": [
+   "Detect Evil and Good",
+   "Burning Hands"
+  ],
+  "spell 2": [
+   "Phantasmal Force",
+   "Scorching Ray"
+  ],
+  "spell 3": [
+   "Create Food and Water",
+   "Fireball"
+  ],
+  "spell 4": [
+   "Phantasmal Killer",
+   "Fire Shield"
+  ],
+  "spell 5": [
+   "Creation",
+   "Flame Strike"
+  ],
+  "spell 9": [
+   "Wish"
+  ]
+ },
+ "Warlock: The Genie (Marid)": {
+  "spell 1": [
+   "Detect Evil and Good",
+   "Fog Cloud"
+  ],
+  "spell 2": [
+   "Phantasmal Force",
+   "Blur"
+  ],
+  "spell 3": [
+   "Create Food and Water",
+   "Sleet Storm"
+  ],
+  "spell 4": [
+   "Phantasmal Killer",
+   "Control Water"
+  ],
+  "spell 5": [
+   "Creation",
+   "Cone of Cold"
+  ],
+  "spell 9": [
+   "Wish"
+  ]
+ },
+ "Warlock: The Great Old One": {
+  "spell 1": [
+   "Dissonant Whispers",
+   "Tasha's Hideous Laughter"
+  ],
+  "spell 2": [
+   "Detect Thoughts",
+   "Phantasmal Force"
+  ],
+  "spell 3": [
+   "Clairvoyance",
+   "Sending"
+  ],
+  "spell 4": [
+   "Dominate Beast",
+   "Evard's Black Tentacles"
+  ],
+  "spell 5": [
+   "Dominate Person",
+   "Telekinesis"
+  ]
+ },
+ "Warlock: The Hexblade": {
+  "spell 1": [
+   "Shield",
+   "Wrathful Smite"
+  ],
+  "spell 2": [
+   "Blur",
+   "Branding Smite"
+  ],
+  "spell 3": [
+   "Blink",
+   "Elemental Weapon"
+  ],
+  "spell 4": [
+   "Phantasmal Killer",
+   "Staggering Smite"
+  ],
+  "spell 5": [
+   "Banishing Smite",
+   "Cone of Cold"
+  ]
+ },
+ "Warlock: The Undying": {
+  "spell 1": [
+   "False Life",
+   "Ray of Sickness"
+  ],
+  "spell 2": [
+   "Blindness/Deafness",
+   "Silence"
+  ],
+  "spell 3": [
+   "Feign Death",
+   "Speak with Dead"
+  ],
+  "spell 4": [
+   "Aura of Life",
+   "Death Ward"
+  ],
+  "spell 5": [
+   "Contagion",
+   "Legend Lore"
+  ]
+ }
+}

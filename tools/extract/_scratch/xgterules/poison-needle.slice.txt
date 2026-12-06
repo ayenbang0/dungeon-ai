@@ -1,0 +1,20 @@
+# Poison Needle slice lines 36-55
+[p116 s8.4] P OISON NEEDLE
+[p116 s8.4] Simple trap (level 1-4, deadly threat)
+[p116 s9.4] A tiny, poisoned needle hidden in a lock is a good way
+[p116 s9.4] to discourage thieves from plundering a hoard. S uch
+[p116 s9.4] a trap is us ua lly put in a chest or in the door to a trea-
+[p116 s9.4] sure chamber.
+[p116 s9.9] Trigger. Anyone attempting to pick or open the lock
+[p116 s9.9] triggers the trap.
+[p116 s10.2] Effect. T he triggering creature must make a DC 20
+[p116 s10.2] Constitution saving throw. On a failed save, the creature
+[p116 s10.2] takes 14 (4d6) pois on damage and is poisoned for 10
+[p116 s10.2] minutes. While poisoned in this way, the creature is pa r-
+[p116 s10.2] alyzed. On a s uccessful save, the creature takes ha lf as
+[p116 s10.2] much da mage and isn't poisoned.
+[p116 s10.1] Countermeasures. A successful DC 20 Wis dom (Per-
+[p116 s10.1] ception) check reveals the needle, but only if a character
+[p116 s10.1] ins pects the lock. A successful DC 20 Dexterity check
+[p116 s10.1] us ing thieves' tools disables the needle, and a check
+[p116 s10.1] with a total of 10 or lower triggers the trap.

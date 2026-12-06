@@ -1,0 +1,518 @@
+# Optional Class Features (Druid) (tasha-s-cauldron-of-everything pp36-41) tables=[]
+[p36 s9.4] VIGILANT BLESSING
+[p36 s9.4] 1st-level Twilight Domain feature
+[p36 s9.4] The night has taught you to be vigilant. As an action,
+[p36 s9.4] you give one creature you touch (including possibly
+[p36 s9.4] yourself) advantage on the next initiative roll the
+[p36 s9.4] creature makes. This benefit ends immediately after
+[p36 s9.4] the roll or if you use this feature again.
+[p36 s9.4] CHANNEL DIVINITY: TWILIGHT SANCTUARY
+[p36 s9.4] 2nd-level Twilight Domain feature
+[p36 s9.4] You can use your Channel Divinity to refresh your
+[p36 s9.4] allies with soothing twilight.
+[p36 s9.4] As an action, you present your holy symbol, and a
+[p36 s9.4] sphere of twilight emanates from you. The sphere
+[p36 s9.4] is centered on you, has a 30-foot radius, and is filled
+[p36 s9.4] with dim light. The sphere moves with you, and it
+[p36 s9.4] lasts for 1 minute or until you are incapacitated or
+[p36 s9.4] die. Whenever a creature (including you) ends its
+[p36 s9.4] turn in the sphere, you can grant that creature one
+[p36 s9.4] of these benefits:
+[p36 s2.8] • You grant it temporary hit points equal to 1d6 plus
+[p36 s2.8] your cleric level.
+[p36 s2.8] • You end one effect on it causing it to be charmed
+[p36 s2.8] or frightened.
+[p36 s9.4] STEPS OF NIGHT
+[p36 s9.4] 6th-level Twilight Domain feature
+[p36 s9.4] You can draw on the mystical power of night to rise
+[p36 s9.4] into the air. As a bonus action when you are in dim
+[p36 s9.4] light or darkness, you can magically give yourself
+[p36 s9.4] a flying speed equal to your walking speed for 1
+[p36 s9.4] minute. You can use this bonus action a number of
+[p36 s9.4] times equal to your proficiency bonus, and you re
+[p36 s9.4] gain all expended uses when you finish a long rest.
+[p36 s9.4] DIVINE STRIKE
+[p36 s9.4] 8th-level Twilight Domain feature
+[p36 s9.4] You gain the ability to infuse your weapon strikes
+[p36 s9.4] with divine energy. Once on each of your turns
+[p36 s9.4] when you hit a creature with a weapon attack, you
+[p36 s9.4] can cause the attack to deal an extra 1d8 radiant
+[p36 s9.4] damage. When you reach 14th level, the extra dam
+[p36 s9.4] age increases to 2d8.
+[p36 s9.4] TWILIGHT SHROUD
+[p36 s9.4] 17th-level Twilight Domain feature
+[p36 s9.4] The twilight that you summon offers a protective
+[p36 s9.4] embrace: you and your allies have half cover while
+[p36 s9.4] in the sphere created by your Twilight Sanctuary.
+[p36 s17.8] DRUID
+[p36 s9.4] The druid class receives new features and sub
+[p36 s9.4] classes in this section.
+[p36 s10.6] I
+[p36 s12.9] OPTIONAL CLASS FEATURES
+[p36 s9.4] You gain class features in the Player's Handbook
+[p36 s9.4] when you reach certain levels in your class. This
+[p36 s9.4] section offers additional features that you can gain
+[p36 s9.4] as a druid. Unlike the features in the Player's Hand
+[p36 s9.4] book, you don't gain the features here automatically.
+[p36 s9.4] Consulting with your DM, you decide whether to
+[p36 s9.4] gain a feature in this section if you meet the level re
+[p36 s9.4] quirement noted in the feature's description. These
+[p36 s9.4] features can be selected separately from one an
+[p36 s9.4] other; you can use some, all, or none of them.
+[p36 s9.8] ADDITIONAL DRUID SPELLS
+[p36 s9.4] 1st-level druid feature
+[p36 s9.4] The spells in the following list expand the druid
+[p36 s9.4] spell list in the Player's Handbook. The list is orga
+[p36 s9.4] nized by spell level, not character level. If a spell can
+[p36 s9.4] be cast as a ritual, the ritual tag appears after the
+[p36 s9.4] spell's name. Each spell is in the Player's Handbook,
+[p36 s9.4] unless it has an asterisk (a spell in chapter 3). Xana
+[p36 s9.4] thar's Guide to Everything also offers more spells.
+[p36 s7.7] l ST LEVEL
+[p36 s7.7] Protection from evil and good
+[p36 s7.7] 2 N D LEV EL
+[p36 s7.7] Augury (ritual)
+[p36 s7.7] Continual flame
+[p36 s7.7] Enlarge/reduce
+[p36 s7.7] Summon beast"'
+[p36 s7.7] 3RD LEVEL
+[p36 s7.7] Aura of vitality
+[p36 s7.7] Elemental weapon
+[p36 s7.7] Revivify
+[p36 s7.7] Summon fey"'
+[p36 s9.8] WILD COMPANION
+[p36 s9.4] 2nd-level druid feature
+[p36 s7.7] 4TH LEVEL
+[p36 s7.7] Divination (ritual)
+[p36 s7.7] Fire shield
+[p36 s7.7] Summon elemental"'
+[p36 s7.7] STH LEVEL
+[p36 s7.7] Cone of cold
+[p36 s7.7] 6TH LEVEL
+[p36 s7.7] Flesh to stone
+[p36 s7.7] ]TH LEVEL
+[p36 s7.7] Symbol
+[p36 s7.7] 8TH LEVEL
+[p36 s7.7] Incendiary cloud
+[p36 s9.4] You gain the ability to summon a spirit that assumes
+[p36 s9.4] an animal form: as an action, you can expend a use
+[p36 s9.4] of your Wild Shape feature to cast the find familiar
+[p36 s9.4] spell, without material components.
+[p36 s7.2] C HA PTER 1 I C HARACT E R O PTIONS
+[p36 s7.2] 35
+[p37 s5.5] DRU I D W I T H W 1 c o COMPA N I O N
+[p37 s9.4] When you cast the spell in this way, the familiar
+[p37 s9.4] is a fey instead of a beast, and the familiar disap
+[p37 s9.4] pears after a number of hours equal to half your
+[p37 s9.4] druid level.
+[p37 s9.8] CANTRIP VERSATILITY
+[p37 s9.4] 4th-level druid feature
+[p37 s9.4] Whenever you reach a level in this class that grants
+[p37 s9.4] the Ability Score Improvement feature, you can
+[p37 s9.4] replace one cantrip you learned from this class's
+[p37 s9.4] Spellcasting feature with another cantrip from the
+[p37 s9.4] druid spell list.
+[p37 s12.9] DRUID CIRCLES
+[p37 s9.4] At 2nd level, a druid gains the Druid Circle feature,
+[p37 s9.4] which offers you the choice of a subclass. The fol
+[p37 s9.4] lowing options are available to you when making
+[p37 s9.4] that choice: Circle of Spores, Circle of Stars, and
+[p37 s9.4] Circle of Wildfire.
+[p37 s9.8] CIRCLE OF SPORES
+[p37 s9.6] I'm tU\ /;\viJ. collector of 1pore1, molJ.11 /;\V\J. f1.tV11i-m+
+[p37 s9.6] mo1t prized fiV1iA beiVl1 /;\ \/;\pieV1\ w11tm/;\t/;\ from the
+[p37 s9.6] J.epth1 of Mo1.tV1t Zo10V1. I 11101.tlJ.V1't W/;\Vlt it 1teeriV11 /;\
+[p37 s9.6] corple /;\r01.tV1J. /;\V\J. to1.tchiV11 m+ 1t1.tH1 tho1.t1h.
+[p37 s7.2] 36
+[p37 s7.2] CHAPTER I I C HARACTER OPTIONS
+[p37 s13.9] TA HA
+[p37 s9.4] Druids of the Circle of Spores find beauty in decay.
+[p37 s9.4] They see within mold and other fungi the ability
+[p37 s9.4] to transform lifeless material into abundant, albeit
+[p37 s9.4] somewhat strange, life. These druids believe that
+[p37 s9.4] life and death are parts of a grand cycle, with one
+[p37 s9.4] leading to the other and then back again. Death isn't
+[p37 s9.4] the end of life, but instead a change of state that
+[p37 s9.4] sees life shift into a new form.
+[p37 s9.4] Druids of this circle have a complex relationship
+[p37 s9.4] with the undead. They see nothing inherently wrong
+[p37 s9.4] with undeath, which they consider to be a compan
+[p37 s9.4] ion to life and death. But these druids believe that
+[p37 s9.4] the natural cycle is healthiest when each segment
+[p37 s9.4] of it is vibrant and changing. Undead that seek to
+[p37 s9.4] replace all life with undeath, or that try to avoid
+[p37 s9.4] passing to a final rest, violate the cycle and must
+[p37 s9.4] be thwarted.
+[p37 s9.4] CIRCLE SPELLS
+[p37 s9.4] 2nd-level Circle of Spores feature
+[p37 s9.4] Your symbiotic link to fungi and your ability to tap
+[p37 s9.4] into the cycle of life and death grants you access
+[p37 s9.4] to certain spells. At 2nd level, you learn the chill
+[p37 s9.4] touch cantrip.
+[p37 s9.4] At 3rd, 5th, 7th, and 9th level you gain access to
+[p37 s9.4] the spells listed for that level in the Circle of Spores
+[p37 s9.4] Spells table. Once you gain access to one of these
+[p37 s9.4] spells, you always have it prepared, and it doesn't
+[p37 s9.4] count against the number of spells you can prepare
+[p37 s9.4] each day. If you gain access to a spell that doesn't
+[p37 s9.4] appear on the druid spell list, the spell is nonethe
+[p37 s9.4] less a druid spell for you.
+[p37 s10.6] CIRCLE OF SPORES SPELLS
+[p37 s10.6] Druid Level
+[p37 s10.6] Spells
+[p37 s8.1] 2nd
+[p37 s8.1] chill touch
+[p37 s8.1] 3rd
+[p37 s8.1] blindness/deafness, gentle repose
+[p37 s8.1] 5th
+[p37 s8.1] animate dead, gaseous form
+[p37 s8.1] 7th
+[p37 s8.1] blight, confusion
+[p37 s8.1] 9th
+[p37 s8.1] cloudki//, contagion
+[p37 s9.4] HALO OF SPORES
+[p37 s9.4] 2nd-level Circle of Spores feature
+[p37 s9.4] You are surrounded by invisible, necrotic spores
+[p37 s9.4] that are harmless until you unleash them on a crea
+[p37 s9.4] ture nearby. When a creature you can see moves
+[p37 s9.4] into a space within 10 feet of you or starts its turn
+[p37 s9.4] there, you can use your reaction to deal 1d4 necrotic
+[p37 s9.4] damage to that creature unless it succeeds on a
+[p37 s9.4] Constitution saving throw against your spell save
+[p37 s9.4] DC. The necrotic damage increases to 1d6 at 6th
+[p37 s9.4] level, 1d8 at 10th level, and ldlO at 14th level.
+[p38 s9.4] SYMBIOTIC ENTITY
+[p38 s9.4] 2nd-level Circle of Spores feature
+[p38 s9.4] You gain the ability to channel magic into your
+[p38 s9.4] spores. As an action, you can expend a use of your
+[p38 s9.4] Wild Shape feature to awaken those spores, rather
+[p38 s9.4] than transforming into a beast form, and you gain 4
+[p38 s9.4] temporary hit points for each level you have in this
+[p38 s9.4] class. While this feature is active, you gain the fol
+[p38 s9.4] lowing benefits:
+[p38 s2.8] • When you deal your Halo of Spores damage,
+[p38 s2.8] roll the damage die a second time and add it to
+[p38 s2.8] the total.
+[p38 s2.8] • Your melee weapon attacks deal an extra 1d6 ne-
+[p38 s2.8] crotic damage to any target they hit.
+[p38 s9.4] These benefits last for 10 minutes, until you lose
+[p38 s9.4] all these temporary hit points, or until you use your
+[p38 s9.4] Wild Shape again.
+[p38 s9.4] FUNGAL INFESTATION
+[p38 s9.4] 6th-level Circle of Spores feature
+[p38 s9.4] Your spores gain the ability to infest a corpse and
+[p38 s9.4] animate it. If a beast or a humanoid that is Small
+[p38 s9.4] or Medium dies within 10 feet of you, you can use
+[p38 s9.4] your reaction to animate it, causing it to stand up
+[p38 s9.4] immediately with 1 hit point. The creature uses
+[p38 s9.4] the Zombie stat block in the Monster Manual. It
+[p38 s9.4] remains animate for 1 hour, after which time it col
+[p38 s9.4] lapses and dies.
+[p38 s9.4] In combat, the zombie's turn comes immediately
+[p38 s9.4] after yours. It obeys your mental commands, and
+[p38 s9.4] the only action it can take is the Attack action, mak
+[p38 s9.4] ing one melee attack.
+[p38 s9.4] You can use this feature a number of times equal
+[p38 s9.4] to your Wisdom modifier (minimum of once), and
+[p38 s9.4] you regain all expended uses of it when you finish a
+[p38 s9.4] long rest.
+[p38 s9.4] SPREADING SPORES
+[p38 s9.4] 10th-level Circle of Spores feature
+[p38 s9.4] You gain the ability to seed an area with deadly
+[p38 s9.4] spores. As a bonus action while your Symbiotic
+[p38 s9.4] Entity feature is active, you can hurl spores up to
+[p38 s9.4] 30 feet away, where they swirl in a 10-foot cube for
+[p38 s9.4] 1 minute. The spores disappear early if you use
+[p38 s9.4] this feature again, if you dismiss them as a bonus
+[p38 s9.4] action, or if your Symbiotic Entity feature is no lon
+[p38 s9.4] ger active.
+[p38 s9.4] Whenever a creature moves into the cube or
+[p38 s9.4] starts its turn there, that creature takes your Halo
+[p38 s9.4] of Spores damage, unless the creature succeeds on
+[p38 s9.4] a Constitution saving throw against your spell save
+[p38 s9.4] DC. A creature can take this damage no more than
+[p38 s9.4] once per turn.
+[p38 s9.4] While the cube of spores persists, you can't use
+[p38 s9.4] your Halo of Spores reaction.
+[p38 s7.2] CHAPTER 1 I CHARACTER OPTIONS
+[p38 s7.2] 37
+[p39 s9.4] FUNGAL BODY
+[p39 s9.4] 14th-level Circle of Spores feature
+[p39 s5.5] TI EFLING DRUID
+[p39 s5.5] OF STARS
+[p39 s9.4] The fungal spores in your body alter you: you can't
+[p39 s9.4] be blinded, deafened, frightened, or poisoned, and
+[p39 s9.4] any critical hit against you counts as a normal hit
+[p39 s9.4] instead, unless you're incapacitated.
+[p39 s9.8] CIRCLE OF STARS
+[p39 s9.6] WhtAt 1Abo1At the IAtArk pltAce\ betweet1 the 1t1Arl? PoǶ't
+[p39 s9.6] +o!A retAlize th1At'1 where the ootA 1ht{f ii?
+[p39 s2.8] ·
+[p39 s2.8] ,
+[p39 s6.9] J
+[p39 s6.9] TA!l/A
+[p39 s9.4] The Circle of Stars allows druids to draw on the
+[p39 s9.4] power of starlight. These druids have tracked heav
+[p39 s9.4] enly patterns since time immemorial, discovering
+[p39 s9.4] secrets hidden amid the constellations. By revealing
+[p39 s9.4] and understanding these secrets, the Circle of the
+[p39 s9.4] Stars seeks to harness the powers of the cosmos.
+[p39 s9.4] Many druids of this circle keep records of the con
+[p39 s9.4] stellations and the stars' effects on the world. Some
+[p39 s9.4] groups document these observations at megalithic
+[p39 s9.4] sites, which serve as enigmatic libraries of lore.
+[p39 s9.4] These repositories might take the form of stone cir
+[p39 s9.4] cles, pyramids, petroglyphs, and underground tem
+[p39 s9.4] ples-any construction durable enough to protect
+[p39 s9.4] the circle's sacred knowledge even against a great
+[p39 s9.4] cataclysm.
+[p39 s7.2] 38
+[p39 s7.2] CHAPTER 1 I C H ARACTER OPTIONS
+[p39 s9.4] STAR MAP
+[p39 s9.4] 2nd-level Circle of the Stars feature
+[p39 s9.4] You've created a star chart as part of your heavenly
+[p39 s9.4] studies. It is a Tiny object and can serve as a spell
+[p39 s9.4] casting focus for your druid spells. You determine
+[p39 s9.4] its form by rolling on the Star Map table or by
+[p39 s9.4] choosing one.
+[p39 s9.4] While holding this map, you have these benefits:
+[p39 s2.8] • You know the guidance cantrip.
+[p39 s2.8] • You have the guiding bolt spell prepared. It
+[p39 s2.8] counts as a druid spell for you, and it doesn't
+[p39 s2.8] count against the number of spells you can
+[p39 s2.8] have prepared .
+[p39 s2.8] • You can cast guiding bolt without expending a
+[p39 s2.8] spell slot. You can do so a number of times equal
+[p39 s2.8] to your proficiency bonus, and you regain all ex
+[p39 s2.8] pended uses when you finish a long rest.
+[p39 s9.4] If you lose the map, you can perform a 1-hour cer
+[p39 s9.4] emony to magically create a replacement. This cere
+[p39 s9.4] mony can be performed during a short or Jong rest,
+[p39 s9.4] and it destroys the previous map.
+[p39 s10.6] STAR MAP
+[p39 s10.6] d6
+[p39 s10.6] Map Form
+[p39 s8.1] A scroll covered with depictions of constellations
+[p39 s8.1] 2
+[p39 s8.1] A stone tablet with fine holes drilled through it
+[p39 s8.1] 3
+[p39 s8.1] A speckled owlbear hide, tooled with raised marks
+[p39 s8.1] 4
+[p39 s8.1] A collection of maps bound in an ebony cover
+[p39 s8.1] S
+[p39 s8.1] A crystal that projects starry patterns when placed
+[p39 s8.1] before a light
+[p39 s8.1] 6
+[p39 s8.1] Glass disks that depict constellations
+[p39 s9.4] STARRY FORM
+[p39 s9.4] 2nd-level Circle of the Stars feature
+[p39 s9.4] As a bonus action, you can expend a use of your
+[p39 s9.4] Wild Shape feature to take on a starry form, rather
+[p39 s9.4] than transforming into a beast.
+[p39 s9.4] While in your starry form, you retain your game
+[p39 s9.4] statistics, but your body becomes luminous; your
+[p39 s9.4] joints glimmer like stars, and glowing lines connect
+[p39 s9.4] them as on a star chart. This form sheds bright light
+[p39 s9.4] in a 10-foot radius and dim light for an additional
+[p39 s9.4] 10 feet. The form lasts for 10 minutes. It ends early
+[p39 s9.4] if you dismiss it (no action required), are incapaci
+[p39 s9.4] tated, die, or use this feature again.
+[p39 s9.4] · Whenever you assume your starry form, choose
+[p39 s9.4] which of the following constellations glimmers on
+[p39 s9.4] your body; your choice gives you certain benefits
+[p39 s9.4] while in the form:
+[p39 s9.1] Archer. A constellation of an archer appears on
+[p39 s9.4] you. When you activate this form, and as a bonus
+[p39 s9.4] action on your subsequent turns while it lasts, you
+[p39 s9.4] can make a ranged spell attack, hurling a lumi-
+[p40 s9.4] nous arrow that targets one creature within 60
+[p40 s9.4] feet of you. On a hit, the attack deals radiant dam
+[p40 s9.4] age equal to 1d8 + your Wisdom modifier.
+[p40 s9.4] Chalice. A constellation of a life-giving goblet ap
+[p40 s9.4] pears on you. Whenever you cast a spell using
+[p40 s9.4] a spell slot that restores hit points to a creature,
+[p40 s9.4] you or another creature within 30 feet of you
+[p40 s9.4] can regain hit points equal to 1d8 + your Wis
+[p40 s9.4] dom modifier.
+[p40 s9.4] Dragon. A constellation of a wise dragon appears
+[p40 s9.4] on you. When you make an Intelligence or a Wis
+[p40 s9.4] dom check or a Constitution saving throw to main
+[p40 s9.4] tain concentration on a spell, you can treat a roll
+[p40 s9.4] of 9 or lower on the d20 as a 10.
+[p40 s9.4] COSMIC OMEN
+[p40 s9.4] 6th-level Circle of the Stars feature
+[p40 s9.4] Whenever you finish a long rest, you can consult
+[p40 s9.4] your Star Map for omens. When you do so, roll a
+[p40 s9.4] die. Until you finish your next long rest, you gain
+[p40 s9.4] access to a special reaction based on whether you
+[p40 s9.4] rolled an even or an odd number on the die:
+[p40 s9.1] Weal (even). Whenever a creature you can see
+[p40 s9.4] within 30 feet of you is about to make an attack
+[p40 s9.4] roll, a saving throw, or an ability check, you can
+[p40 s9.4] use your reaction to roll a d6 and add the number
+[p40 s9.4] rolled to the total.
+[p40 s9.4] Woe (odd). Whenever a creature you can see within
+[p40 s9.4] 30 feet of you is about to make an attack roll, a
+[p40 s9.4] saving throw, or an ability check, you can use
+[p40 s9.4] your reaction to roll a d6 and subtract the number
+[p40 s9.4] rolled from the total.
+[p40 s9.4] You can use this reaction a number of times equal
+[p40 s9.4] to your proficiency bonus, and you regain all ex
+[p40 s9.4] pended uses when you finish a long rest.
+[p40 s9.4] TWINKLING CONSTELLATIONS
+[p40 s9.4] 10th-level Circle of the Stars feature
+[p40 s9.4] The constellations of your Starry Form improve.
+[p40 s9.4] The 1d8 of the Archer and the Chalice becomes
+[p40 s9.4] 2d8, and while the Dragon is active, you have a fly
+[p40 s9.4] ing speed of 20 feet and can hover.
+[p40 s9.4] Moreover, at the start of each of your turns while
+[p40 s9.4] in your Starry Form, you can change which constel
+[p40 s9.4] lation glimmers on your body.
+[p40 s9.4] FULL OF STARS
+[p40 s9.4] 14th-level Circle of the Stars feature
+[p40 s9.4] While in your Starry Form, you become partially
+[p40 s9.4] incorporeal, giving you resistance to bludgeoning,
+[p40 s9.4] piercing, and slashing damage.
+[p40 s9.8] CIRCLE OF WILDFIRE
+[p40 s9.6] I CA '+ tell you how MA Y· tiMe\ I've bur e& every!hi μ
+[p40 s8.9] to the μrou & A & 1tArtd over.
+[p40 s13.9] TASHA
+[p40 s9.4] Druids within the Circle of Wildfire understand that
+[p40 s9.4] destruction is sometimes the precursor of creation,
+[p40 s9.4] such as when a forest fire promotes later growth.
+[p40 s9.4] These druids bond with a primal spirit that harbors
+[p40 s9.4] both destructive and creative power, allowing the
+[p40 s9.4] druids to create controlled flames that burn away
+[p40 s9.4] one thing but give life to another.
+[p40 s9.4] CIRCLE SPELLS
+[p40 s9.4] 2nd-level Circle of Wildfire feature
+[p40 s9.4] You have formed a bond with a wildfire spirit, a
+[p40 s9.4] primal being of creation and destruction. Your link
+[p40 s9.4] with this spirit grants you access to some spells
+[p40 s9.4] when you reach certain levels in this class, as
+[p40 s9.4] shown on the Circle of Wildfire Spells table.
+[p40 s9.4] Once you gain access to one of these spells, you
+[p40 s9.4] always have it prepared, and it doesn't count against
+[p40 s9.4] the number of spells you can prepare each day. If
+[p40 s9.4] you gain access to a spell that doesn't appear on
+[p40 s9.4] the druid spell list, the spell is nonetheless a druid
+[p40 s9.4] spell for you.
+[p40 s5.5] DWARF D R U I D
+[p40 s5.5] OF WILDF IRE
+[p40 s7.2] C HA PTER 1 I C HA RACTER OPTIONS
+[p40 s7.2] 39
+[p41 s10.6] CI RCLE OF WI LDFIRE SPELLS
+[p41 s10.6] Druid Level
+[p41 s10.6] Spells
+[p41 s8.1] 2nd
+[p41 s8.1] burning hands, cure wounds
+[p41 s8.1] 3rd
+[p41 s8.1] flaming sphere, scorching ray
+[p41 s8.1] 5th
+[p41 s8.1] plant.growth, revivify
+[p41 s8.1] 7th
+[p41 s8.1] aura of life, fire shield
+[p41 s8.1] 9th
+[p41 s8.1] flame strike, mass cure wounds
+[p41 s9.4] SUMMON WILDFIRE SPIRIT
+[p41 s9.4] 2nd-level Circle of Wildfire feature
+[p41 s9.4] You can summon the primal spirit bound to your
+[p41 s9.4] soul. As an action, you can expend one use of your
+[p41 s9.4] Wild Shape feature to summon your wildfire spirit,
+[p41 s9.4] rather than assuming a beast form.
+[p41 s9.4] The spirit appears in an unoccupied space of your
+[p41 s9.4] choice that you can see within 30 feet of you. Each
+[p41 s9.4] creature within 10 feet of the spirit (other than you)
+[p41 s9.4] when it appears must succeed on a Dexterity sav
+[p41 s9.4] ing throw against your spell save DC or take 2d6
+[p41 s9.4] fire damage.
+[p41 s9.4] The spirit is friendly to you and your companions
+[p41 s9.4] and obeys your commands. See this creature's
+[p41 s9.4] game statistics in the Wildfire Spirit stat block,
+[p41 s9.4] which uses your proficiency bonus (PB) in several
+[p41 s9.4] places. You determine the spirit's appearance. Some
+[p41 s9.4] spirits take the form of a humanoid figure made of
+[p41 s9.4] gnarled branches covered in flame, while others
+[p41 s9.4] look like beasts wreathed in fire.
+[p41 s11.0] WILDFIRE SPIRIT
+[p41 s6.2] Small elemental
+[p41 s10.6] Armor Class 13 (natural armor)
+[p41 s10.6] Hit Points 5 + five times your druid level
+[p41 s10.6] Speed 30 ft., fly 30 ft. (hover)
+[p41 s10.6] STR
+[p41 s10.6] 10 (+O)
+[p41 s10.6] DEX
+[p41 s10.6] 14 (+2)
+[p41 s10.6] CON
+[p41 s10.6] 14 (+2)
+[p41 s10.6] Damage Immunities fire
+[p41 s10.6] INT
+[p41 s10.6] 13 (+l)
+[p41 s10.6] WIS
+[p41 s10.6] 15 (+2)
+[p41 s10.6] CHA
+[p41 s10.6] 11 (+0)
+[p41 s10.6] Condition Immunities charmed, frightened, grappled, prone,
+[p41 s8.1] restrained
+[p41 s8.1] Senses darkvision 60 ft., passive Perception 12
+[p41 s8.1] Languages understands the languages you speak
+[p41 s8.1] Challenge -
+[p41 s8.1] Proficiency Bonus (PB) equals your bonus
+[p41 s9.4] ACTIONS
+[p41 s7.9] Flame Seed. Ranged Weapon Attack: your spell attack modi
+[p41 s7.9] fier to hit, range 60 ft., one target you can see. Hit: 1d6 + PB
+[p41 s7.9] fire damage.
+[p41 s7.9] Fiery Teleportation. The spirit and each willing creature of your
+[p41 s7.9] choice within 5 feet of it teleport up to 15 feet to unoccupied
+[p41 s7.9] spaces you can see. Then each creature within 5 feet of the
+[p41 s7.9] space that the spirit left must succeed on a Dexterity saving
+[p41 s7.9] throw against your spell save DC or take 1d6 + PB fire damage.
+[p41 s7.2] 40
+[p41 s7.2] CHAPTER 1 I C H A RACTER OPTIONS
+[p41 s9.4] In combat, the spirit shares your initiative count,
+[p41 s9.4] but it takes its turn immediately after yours. The
+[p41 s9.4] only action it takes on its turn is the Dodge action,
+[p41 s9.4] unless you take a bonus action on your turn to com
+[p41 s9.4] mand it to take another action. That action can be
+[p41 s9.4] one in its stat block or some other action. If you are
+[p41 s9.4] incapacitated, the spirit can take any action of its
+[p41 s9.4] choice, not just Dodge.
+[p41 s9.4] The spirit manifests for 1 hour, until it is reduced
+[p41 s9.4] to 0 hit points, until you use this feature to summon
+[p41 s9.4] the spirit again, or until you die.
+[p41 s9.4] ENHANCED BOND
+[p41 s9.4] 6th-level Circle of Wildfire feature
+[p41 s9.4] The bond with your wildfire spirit enhances your de
+[p41 s9.4] structive and restorative spells. Whenever you cast
+[p41 s9.4] a spell that deals fire damage or restores hit points
+[p41 s9.4] while your wildfire spirit is summoned, roll a d8,
+[p41 s9.4] and you gain a bonus equal to the number rolled to
+[p41 s9.4] one damage or healing roll of the spell.
+[p41 s9.4] In addition, when you cast a spell with a range
+[p41 s9.4] other than self, the spell can originate from you or
+[p41 s9.4] your wildfire spirit.
+[p41 s9.4] CAUTERIZING FLAMES
+[p41 s9.4] 10th-level Circle of Wildfire feature
+[p41 s9.4] You gain the ability to turn death into magical
+[p41 s9.4] flames that can heal or incinerate. When a Small
+[p41 s9.4] or larger creature dies withiff 30 feet of you or your
+[p41 s9.4] wildfire spirit, a harmless spectral flame springs
+[p41 s9.4] forth in the dead creature's space and flickers there
+[p41 s9.4] for 1 minute. When a creature you can see enters
+[p41 s9.4] that space, you can use your reaction to extinguish
+[p41 s9.4] the spectral flame there and either heal the creature
+[p41 s9.4] or deal fire damage to it. The healing or damage
+[p41 s9.4] equals 2d10 + your Wisdom modifier.
+[p41 s9.4] You can use this reaction a number of times equal
+[p41 s9.4] to your proficiency bonus, and you regain all ex
+[p41 s9.4] pended uses when you finish a long rest.
+[p41 s9.4] BLAZING REVIVAL
+[p41 s9.4] 14th-level Circle of Wildfire feature
+[p41 s9.4] The bond with your wildfire spirit can save you from
+[p41 s9.4] death. If the spirit is within 120 feet of you when
+[p41 s9.4] you are reduced to 0 hit points and thereby fall un
+[p41 s9.4] conscious, you can cause the spirit to drop to 0 hit
+[p41 s9.4] points. You then regain half your hit points and im
+[p41 s9.4] mediately rise to your feet.
+[p41 s2.8] · Once you use this feature, you can't use it again
+[p41 s2.8] until you finish a long rest.

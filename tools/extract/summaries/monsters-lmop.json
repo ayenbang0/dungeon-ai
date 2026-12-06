@@ -1,1 +1,215 @@
-{"Evil Mage": {"actions": {"Quarterstaff": "Feeble fallback swing (+1 to hit, reach 5 ft.); 3 (1d8 - 1) bludgeoning damage. Only used when cornered."}, "summary": "Human spellcaster serving a villain as lieutenant or bodyguard; hangs back behind allies, locking foes down with hold person and finishing them with magic missile.", "traits": {"Spellcasting": "Casts as a 4th-level wizard (Intelligence, save DC 13, +5 to hit). Cantrips: light, mage hand, shocking grasp. 1st level (4 slots): charm person, magic missile. 2nd level (3 slots): hold person, misty step."}}, "Mormesk the Wraith": {"actions": {"Life Drain": "Spectral touch (+5 to hit, reach 5 ft.); 16 (3d8 + 3) necrotic damage, and the target's hit point maximum shrinks by the damage taken unless it makes a DC 13 Constitution save. A target reduced to 0 maximum hit points dies; the loss lasts until a long rest."}, "summary": "Wraith haunting Wave Echo Cave; drifts through walls to ambush intruders and wears them down with life drain.", "traits": {"Incorporeal Movement": "Can move through objects and other creatures, but cannot end its movement inside one.", "Sunlight Sensitivity": "In sunlight, has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."}}, "Nezznar the Black Spider": {"actions": {"Spider Staff": "Staff jab (+1 to hit, reach 5 ft.); 2 (1d6 - 1) bludgeoning damage plus 3 (1d6) poison damage."}, "summary": "Drow wizard behind the mine scheme; opens with invisibility or suggestion from safety, warded by mage armor and shield, and stings with his venomous spider staff.", "traits": {"Fey Ancestry": "Has advantage on saves against being charmed, and magic cannot put him to sleep.", "Innate Spellcasting": "Innately casts dancing lights at will, plus darkness and faerie fire (save DC 12) once per day each, requiring no material components.", "Special Equipment": "Carries a spider staff that he fights with.", "Spellcasting": "Casts as a 4th-level wizard (Intelligence, save DC 13, +5 to hit). Cantrips: mage hand, ray of frost, shocking grasp. 1st level (4 slots): mage armor, magic missile, shield. 2nd level (3 slots): invisibility, suggestion.", "Sunlight Sensitivity": "Has disadvantage on attack rolls while he or his target stands in sunlight."}}, "Redbrand Ruffian": {"actions": {"Multiattack": "Strikes twice with its shortsword.", "Shortsword": "Quick slash (+4 to hit, reach 5 ft.); 5 (1d6 + 2) piercing damage."}, "summary": "Low-ranking human thug of the Redbrand gang; menaces in numbers, cutting twice with a shortsword."}, "Sildar Hallwinter": {"actions": {"Heavy Crossbow": "Ranged shot (+2 to hit, 100/400 ft.); 5 (1d10) piercing damage.", "Longsword": "Knightly cut (+3 to hit, reach 5 ft.); 5 (1d8 + 1) slashing damage.", "Multiattack": "Swings his longsword twice."}, "reactions": {"Parry": "When a visible attacker hits him with a melee attack, rolls 1d6 and adds it to his AC against that attack, provided he is wielding a melee weapon."}, "summary": "Wounded but capable human knight the party rescues; fights beside them with sword and crossbow, turning aside blows with his parry."}}
+{
+ "monsters": {
+  "Bugbear": {
+   "summary": "A cruel, unruly goblinoid that bullies the weak, resents being bossed around and, despite its bulk, moves stealthily and loves an ambush.",
+   "text": {
+    "Brute": "Its melee weapon hits deal one extra die of the weapon's damage (already included below).",
+    "Surprise Attack": "If it surprises a creature and hits it during the first round of combat, the target takes an extra 2d6 damage from that attack."
+   },
+   "extra": {
+    "Javelin": "2d6+2 piercing instead when used in melee"
+   }
+  },
+  "Commoner": {
+   "summary": "An ordinary person: a peasant, serf, servant, pilgrim, merchant, artisan or hermit.",
+   "text": {}
+  },
+  "Cultist": {
+   "summary": "A sworn servant of dark powers who hides its activities to avoid being shunned, jailed or executed for its beliefs.",
+   "text": {
+    "Devotion": "Advantage on saving throws against being charmed or frightened."
+   }
+  },
+  "Doppelganger": {
+   "summary": "A shapechanger that takes the appearance of other humanoids to throw off pursuit or lure victims to their doom through misdirection and disguise.",
+   "text": {
+    "Shapechanger": "As an action it can polymorph into a Small or Medium humanoid it has seen, or back to its true form; its statistics other than size stay the same, its equipment doesn't change, and it reverts to its true form if it dies.",
+    "Ambusher": "Advantage on attack rolls against any creature it has surprised.",
+    "Surprise Attack": "If it surprises a creature and hits it during the first round of combat, the target takes an extra 3d6 damage from that attack.",
+    "Multiattack": "Two melee attacks.",
+    "Read Thoughts": "It magically reads the surface thoughts of one creature within 60 feet, through barriers except 3 feet of wood or dirt, 2 feet of stone, 2 inches of metal or a thin sheet of lead, for as long as the target stays in range and its concentration holds. While doing so it has advantage on Wisdom (Insight) and Charisma (Deception, Intimidation and Persuasion) checks against the target."
+   }
+  },
+  "Evil Mage": {
+   "summary": "A wizard hungry for arcane power who lives somewhere isolated to carry out terrible magical experiments undisturbed.",
+   "text": {
+    "Spellcasting": "It is a 4th-level wizard whose spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks), with these spells known. Cantrips (at will): light, mage hand, shocking grasp. 1st level (4 slots): charm person, magic missile. 2nd level (3 slots): hold person, misty step."
+   }
+  },
+  "Flameskull": {
+   "summary": "The skull of a dead wizard, wreathed in green flame by a spellcaster's ritual, that keeps casting spells and reforms after destruction unless its remains are sanctified.",
+   "text": {
+    "Illumination": "It sheds dim light in a 15-foot radius, or bright light in a 15-foot radius plus dim light for another 15 feet, switching between them as an action.",
+    "Magic Resistance": "Advantage on saving throws against spells and other magical effects.",
+    "Rejuvenation": "If destroyed, it regains all its hit points in 1 hour unless holy water is sprinkled on its remains or dispel magic or remove curse is cast on them.",
+    "Spellcasting": "It is a 5th-level wizard whose spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks) and needs only verbal components, with these spells known. Cantrip (at will): mage hand. 1st level (3 slots): magic missile, shield. 2nd level (2 slots): blur, flaming sphere. 3rd level (1 slot): fireball.",
+    "Multiattack": "Two Fire Ray attacks."
+   }
+  },
+  "Ghoul": {
+   "summary": "A ravenous undead that roams by night in packs, craving humanoid flesh and thriving wherever decay and death gather. This is the adventure's printing; unlike the Monster Manual ghoul it lists no immunity to exhaustion.",
+   "text": {},
+   "extra": {
+    "Claws": "a creature other than an elf or undead must succeed on a DC 10 Constitution saving throw or be paralyzed for 1 minute, repeating the save at the end of each of its turns"
+   },
+   "saveEffect": {
+    "Claws": "paralyzed for 1 minute; elves and undead are immune"
+   }
+  },
+  "Giant Spider": {
+   "summary": "A huge spider, usually found underground, whose lair is draped with webs holding helpless victims.",
+   "text": {
+    "Spider Climb": "It can climb difficult surfaces, even upside down on ceilings, without an ability check.",
+    "Web Sense": "While touching a web, it knows the exact location of every other creature touching the same web.",
+    "Web Walker": "It ignores movement restrictions caused by webbing.",
+    "Web (Recharge 5-6)": "Ranged weapon attack, +5 to hit, range 30/60 ft., one creature. A hit restrains the target in webbing, which it can burst as an action with a DC 12 Strength check. The webbing can also be attacked and destroyed (AC 10; 5 hit points; vulnerable to fire damage; immune to bludgeoning, poison and psychic damage)."
+   },
+   "extra": {
+    "Bite": "the target makes a DC 11 Constitution saving throw, taking 2d8 poison damage on a failure or half as much on a success; if the poison drops it to 0 hit points it is stable but poisoned for 1 hour, and paralyzed while poisoned this way"
+   }
+  },
+  "Goblin": {
+   "summary": "A small, black-hearted goblinoid that gathers in overwhelming numbers and abuses whatever power it gains.",
+   "text": {
+    "Nimble Escape": "It can take the Disengage or Hide action as a bonus action on each of its turns."
+   }
+  },
+  "Grick": {
+   "summary": "A wormlike predator that blends into the stonework of its lair until prey comes near, then rears up and unfurls four tentacles around a snapping beak.",
+   "text": {
+    "Stone Camouflage": "Advantage on Dexterity (Stealth) checks made to hide in rocky terrain.",
+    "Multiattack": "One tentacles attack; if it hits, the grick can make one beak attack against the same target."
+   }
+  },
+  "Hobgoblin": {
+   "summary": "A cunning, disciplined goblinoid warrior bent on conquest, organised in a strict military hierarchy and often found leading goblins and bugbears.",
+   "text": {
+    "Martial Advantage": "Once per turn it deals an extra 2d6 damage to a creature it hits with a weapon attack if an ally of the hobgoblin that isn't incapacitated is within 5 feet of that creature."
+   }
+  },
+  "Mormesk the Wraith": {
+   "summary": "A wraith, the incorporeal remnant of a hateful being; unlike most wraiths, Mormesk chooses not to raise its victims as spectral servants.",
+   "text": {
+    "Incorporeal Movement": "It can move through other creatures and objects but can't end its move inside one.",
+    "Sunlight Sensitivity": "In sunlight it has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+   },
+   "extra": {
+    "Life Drain": "the target must succeed on a DC 13 Constitution saving throw or have its hit point maximum reduced by the damage taken until it finishes a long rest; a target whose maximum drops to 0 dies"
+   },
+   "saveEffect": {
+    "Life Drain": "hit point maximum reduced by the damage taken until a long rest"
+   }
+  },
+  "Nezznar the Black Spider": {
+   "summary": "A male drow wizard, the Black Spider, who seeks Wave Echo Cave; drow are scheming, matriarchal worshippers of Lolth in which males are mostly warriors, and only a few, like Nezznar, become wizards.",
+   "text": {
+    "Special Equipment": "He carries a spider staff.",
+    "Fey Ancestry": "Advantage on saving throws against being charmed, and magic can't put him to sleep.",
+    "Sunlight Sensitivity": "He has disadvantage on attack rolls when he or his target is in sunlight.",
+    "Innate Spellcasting": "Without material components he can cast dancing lights at will and darkness and faerie fire (save DC 12) once per day each.",
+    "Spellcasting": "He is a 4th-level wizard whose spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks), with these spells prepared. Cantrips (at will): mage hand, ray of frost, shocking grasp. 1st level (4 slots): mage armor, magic missile, shield. 2nd level (3 slots): invisibility, suggestion."
+   }
+  },
+  "Nothic": {
+   "summary": "A former wizard ruined by delving into secrets beyond its grasp, left with no memory of its old life but with an uncanny insight that lets it pry knowledge from other creatures.",
+   "text": {
+    "Keen Sight": "Advantage on Wisdom (Perception) checks that rely on sight.",
+    "Multiattack": "Two claw attacks.",
+    "Rotting Gaze": "It targets one creature it can see within 30 feet, which must succeed on a DC 12 Constitution saving throw against this magic or take 3d6 necrotic damage.",
+    "Weird Insight": "It targets one creature it can see within 30 feet; the target's Charisma (Deception) check is contested by the nothic's Wisdom (Insight) check, and if the nothic wins it magically learns one fact or secret about the target."
+   }
+  },
+  "Ochre Jelly": {
+   "summary": "An amoeba-like ooze that hunts and digests organic creatures, cunning enough to avoid large groups. This is the adventure's printing; unlike the Monster Manual ochre jelly it lists no immunity to exhaustion.",
+   "text": {
+    "Amorphous": "It can squeeze through a space as narrow as 1 inch without penalty.",
+    "Spider Climb": "It can climb difficult surfaces, even upside down on ceilings, without an ability check.",
+    "Split": "When a jelly of Medium size or larger with at least 10 hit points takes lightning or slashing damage, it splits into two new jellies one size smaller, each with half the original's hit points (rounded down)."
+   }
+  },
+  "Ogre": {
+   "summary": "A lazy, bad-tempered ten-foot-tall giant that lives by raiding and scavenging.",
+   "text": {}
+  },
+  "Orc": {
+   "summary": "A brutal, savage raider with a stooped frame, low brow and tusked, piglike face.",
+   "text": {
+    "Aggressive": "As a bonus action it moves up to its speed toward a hostile creature it can see."
+   }
+  },
+  "Owlbear": {
+   "summary": "A ferocious, stubborn and ill-tempered predator, one of the most feared in the wild, that fears almost nothing when hungry.",
+   "text": {
+    "Keen Sight and Smell": "Advantage on Wisdom (Perception) checks that rely on sight or smell.",
+    "Multiattack": "Two attacks: one with its beak and one with its claws."
+   }
+  },
+  "Redbrand Ruffian": {
+   "summary": "A petty thug and enforcer of the Redbrands, skilled at intimidation and violence and working for coin without scruples.",
+   "text": {
+    "Multiattack": "Two melee attacks."
+   }
+  },
+  "Sildar Hallwinter": {
+   "summary": "A retired soldier and sellsword from Neverwinter and a loyal member of the Lords' Alliance, the political league of the North's free cities and towns.",
+   "text": {
+    "Multiattack": "Two melee attacks.",
+    "Parry": "When an attacker he can see hits him with a melee attack while he wields a melee weapon, he rolls 1d6 and adds the result to his AC against that attack."
+   }
+  },
+  "Skeleton": {
+   "summary": "Animated bones that obey whoever raised them, or rise on their own in places steeped in deathly magic. This is the adventure's printing; unlike the Monster Manual skeleton it lists no immunity to exhaustion.",
+   "text": {}
+  },
+  "Spectator": {
+   "summary": "A floating spherical eye-monster bound to guard a treasure for up to 101 years; if the treasure is stolen or destroyed it returns to its home plane, otherwise it never leaves its post. This is the adventure's printing, which differs from the Monster Manual spectator: a shorter telepathy range, a smaller bite die and hovering given as a trait.",
+   "text": {
+    "Hover": "It hovers as long as it is alive.",
+    "Telepathy": "It can communicate telepathically with any creature within 100 feet that understands a language.",
+    "Eye Rays": "It uses two different eye rays (each at most once per turn), each at a creature it can see within 90 feet. Confusion Ray: DC 13 Wisdom save or the target can't take reactions until the end of its next turn, and on its turn it doesn't move and uses its action to attack a random creature in range (doing nothing if it can't). Paralyzing Ray: DC 13 Constitution save or paralyzed for 1 minute, repeating the save at the end of each of its turns. Fear Ray: DC 13 Wisdom save or frightened for 1 minute, repeating the save at the end of each of its turns (with disadvantage while the spectator is visible). Wounding Ray: DC 13 Constitution save, taking 3d10 necrotic damage on a failure or half as much on a success.",
+    "Create Food and Water": "It creates enough food and water to sustain itself for 24 hours.",
+    "Spell Reflection": "If it succeeds on a saving throw against a spell or a spell misses it, it can redirect the spell to another creature it can see within 30 feet."
+   }
+  },
+  "Stirge": {
+   "summary": "A winged bloodsucking pest that clutches its victim with hooked claws and drinks through a piercing proboscis.",
+   "text": {},
+   "extra": {
+    "Blood Drain": "the stirge attaches to the target and stops attacking; at the start of each of the stirge's turns the target loses 1d4+3 hit points to blood loss. It detaches by spending 5 feet of movement, which it does after draining 10 hit points or when the target dies, and any creature can use its action to detach it"
+   }
+  },
+  "Twig Blight": {
+   "summary": "A small, leafless walking plant that roots itself among ordinary vegetation to lie in wait.",
+   "text": {
+    "False Appearance": "It looks like a dead shrub; while it stays motionless among vegetation it can hide even when it isn't out of sight."
+   }
+  },
+  "Wolf": {
+   "summary": "A pack hunter of subarctic and temperate lands that roams hills and forests with its packmates.",
+   "text": {
+    "Keen Hearing and Smell": "Advantage on Wisdom (Perception) checks that rely on hearing or smell.",
+    "Pack Tactics": "Advantage on an attack roll against a creature if at least one of the wolf's allies that isn't incapacitated is within 5 feet of that creature."
+   },
+   "extra": {
+    "Bite": "a creature must succeed on a DC 11 Strength saving throw or be knocked prone"
+   },
+   "saveEffect": {
+    "Bite": "knocked prone"
+   }
+  },
+  "Young Green Dragon": {
+   "summary": "Venomfang, the young green dragon that has claimed the ruined tower in Thundertree: a thoroughly evil wyrm that delights in corrupting the good-hearted and lairs in ancient forests. This adventure's printing gives it a slower flying speed and a harder poison-breath save than the Monster Manual's young green dragon.",
+   "text": {
+    "Amphibious": "It can breathe air and water.",
+    "Multiattack": "Three attacks: one with its bite and two with its claws.",
+    "Poison Breath (Recharge 5-6)": "It exhales poison gas in a 30-foot cone; each creature in it makes a DC 16 Constitution saving throw, taking 12d6 poison damage on a failure or half as much on a success."
+   }
+  },
+  "Zombie": {
+   "summary": "A corpse given a mockery of life that keeps nothing of the person it once was.",
+   "text": {
+    "Undead Fortitude": "When damage would drop it to 0 hit points, it makes a Constitution saving throw with a DC of 5 + the damage taken, dropping to 1 hit point instead on a success; this doesn't work against radiant damage or a critical hit."
+   }
+  }
+ }
+}

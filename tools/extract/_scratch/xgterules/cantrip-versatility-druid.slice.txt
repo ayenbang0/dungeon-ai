@@ -1,0 +1,78 @@
+# Cantrip Versatility slice lines 5-82
+[p37 s9.8] CANTRIP VERSATILITY
+[p37 s9.4] 4th-level druid feature
+[p37 s9.4] Whenever you reach a level in this class that grants
+[p37 s9.4] the Ability Score Improvement feature, you can
+[p37 s9.4] replace one cantrip you learned from this class's
+[p37 s9.4] Spellcasting feature with another cantrip from the
+[p37 s9.4] druid spell list.
+[p37 s12.9] DRUID CIRCLES
+[p37 s9.4] At 2nd level, a druid gains the Druid Circle feature,
+[p37 s9.4] which offers you the choice of a subclass. The fol
+[p37 s9.4] lowing options are available to you when making
+[p37 s9.4] that choice: Circle of Spores, Circle of Stars, and
+[p37 s9.4] Circle of Wildfire.
+[p37 s9.8] CIRCLE OF SPORES
+[p37 s9.6] I'm tU\ /;\viJ. collector of 1pore1, molJ.11 /;\V\J. f1.tV11i-m+
+[p37 s9.6] mo1t prized fiV1iA beiVl1 /;\ \/;\pieV1\ w11tm/;\t/;\ from the
+[p37 s9.6] J.epth1 of Mo1.tV1t Zo10V1. I 11101.tlJ.V1't W/;\Vlt it 1teeriV11 /;\
+[p37 s9.6] corple /;\r01.tV1J. /;\V\J. to1.tchiV11 m+ 1t1.tH1 tho1.t1h.
+[p37 s7.2] 36
+[p37 s7.2] CHAPTER I I C HARACTER OPTIONS
+[p37 s13.9] TA HA
+[p37 s9.4] Druids of the Circle of Spores find beauty in decay.
+[p37 s9.4] They see within mold and other fungi the ability
+[p37 s9.4] to transform lifeless material into abundant, albeit
+[p37 s9.4] somewhat strange, life. These druids believe that
+[p37 s9.4] life and death are parts of a grand cycle, with one
+[p37 s9.4] leading to the other and then back again. Death isn't
+[p37 s9.4] the end of life, but instead a change of state that
+[p37 s9.4] sees life shift into a new form.
+[p37 s9.4] Druids of this circle have a complex relationship
+[p37 s9.4] with the undead. They see nothing inherently wrong
+[p37 s9.4] with undeath, which they consider to be a compan
+[p37 s9.4] ion to life and death. But these druids believe that
+[p37 s9.4] the natural cycle is healthiest when each segment
+[p37 s9.4] of it is vibrant and changing. Undead that seek to
+[p37 s9.4] replace all life with undeath, or that try to avoid
+[p37 s9.4] passing to a final rest, violate the cycle and must
+[p37 s9.4] be thwarted.
+[p37 s9.4] CIRCLE SPELLS
+[p37 s9.4] 2nd-level Circle of Spores feature
+[p37 s9.4] Your symbiotic link to fungi and your ability to tap
+[p37 s9.4] into the cycle of life and death grants you access
+[p37 s9.4] to certain spells. At 2nd level, you learn the chill
+[p37 s9.4] touch cantrip.
+[p37 s9.4] At 3rd, 5th, 7th, and 9th level you gain access to
+[p37 s9.4] the spells listed for that level in the Circle of Spores
+[p37 s9.4] Spells table. Once you gain access to one of these
+[p37 s9.4] spells, you always have it prepared, and it doesn't
+[p37 s9.4] count against the number of spells you can prepare
+[p37 s9.4] each day. If you gain access to a spell that doesn't
+[p37 s9.4] appear on the druid spell list, the spell is nonethe
+[p37 s9.4] less a druid spell for you.
+[p37 s10.6] CIRCLE OF SPORES SPELLS
+[p37 s10.6] Druid Level
+[p37 s10.6] Spells
+[p37 s8.1] 2nd
+[p37 s8.1] chill touch
+[p37 s8.1] 3rd
+[p37 s8.1] blindness/deafness, gentle repose
+[p37 s8.1] 5th
+[p37 s8.1] animate dead, gaseous form
+[p37 s8.1] 7th
+[p37 s8.1] blight, confusion
+[p37 s8.1] 9th
+[p37 s8.1] cloudki//, contagion
+[p37 s9.4] HALO OF SPORES
+[p37 s9.4] 2nd-level Circle of Spores feature
+[p37 s9.4] You are surrounded by invisible, necrotic spores
+[p37 s9.4] that are harmless until you unleash them on a crea
+[p37 s9.4] ture nearby. When a creature you can see moves
+[p37 s9.4] into a space within 10 feet of you or starts its turn
+[p37 s9.4] there, you can use your reaction to deal 1d4 necrotic
+[p37 s9.4] damage to that creature unless it succeeds on a
+[p37 s9.4] Constitution saving throw against your spell save
+[p37 s9.4] DC. The necrotic damage increases to 1d6 at 6th
+[p37 s9.4] level, 1d8 at 10th level, and ldlO at 14th level.
+

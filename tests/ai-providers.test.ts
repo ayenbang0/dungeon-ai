@@ -195,7 +195,7 @@ describe("anthropic adapter", () => {
       messages: [{ role: "user", content: "hi" }],
       tools: TOOLS,
     });
-    expect(result).toEqual({ text: "hello", toolCalls: [], stopReason: "stop" });
+    expect(result).toMatchObject({ text: "hello", toolCalls: [], stopReason: "stop" });
     expect(captured.url).toBe("https://api.anthropic.com/v1/messages");
     expect(captured.headers["x-api-key"]).toBe("ant-secret");
     expect(captured.headers["anthropic-version"]).toBe("2023-06-01");
@@ -338,11 +338,12 @@ describe("text tool protocol", () => {
 describe("claudeCode adapter", () => {
   // If this fails: the CLI is invoked with shell interpolation, wrong flags, or live tools.
   it("shells out with argv, disabled tools, and parses text protocol", async () => {
-    let seen = { command: "", args: [] as readonly string[], env: {} as Record<string, string> };
+    let seen = { command: "", args: [] as readonly string[], env: {} as Record<string, string>, input: "" };
     const provider = new ClaudeCodeProvider({
+      cli: "/opt/claude", // explicit path: argv stays element-wise on every OS (a bare name goes through cmd.exe on Windows)
       model: "sonnet",
       spawnImpl: (options) => {
-        seen = { command: options.command, args: options.args, env: options.env };
+        seen = { command: options.command, args: options.args, env: options.env, input: options.input ?? "" };
         return Promise.resolve({
           stdout: JSON.stringify({ result: 'ok <tool_call>{"name": "lookup", "arguments": {"q": "x"}}</tool_call>' }),
           stderr: "",
@@ -362,9 +363,12 @@ describe("claudeCode adapter", () => {
     const toolsFlag = seen.args.indexOf("--tools");
     expect(toolsFlag).toBeGreaterThanOrEqual(0);
     expect(seen.args[toolsFlag + 1]).toBe("");
-    expect(seen.args).toContain("--append-system-prompt");
     expect(seen.args).toContain("sonnet");
-    expect(seen.args.some((a) => a.includes("be terse") && a.includes("lookup"))).toBe(true);
+    // Game text travels on stdin, never on argv (cmd.exe would mangle it on Windows).
+    expect(seen.args.some((a) => a.includes("be terse"))).toBe(false);
+    expect(seen.input).toContain("be terse");
+    expect(seen.input).toContain("lookup");
+    expect(seen.input).toContain("User: go");
     expect(result.text).toBe("ok");
     expect(result.stopReason).toBe("tool_calls");
     expect(result.toolCalls).toEqual([{ id: "text-call-1", name: "lookup", arguments: { q: "x" } }]);

@@ -1,0 +1,387 @@
+# Swamp Encounters (xanathar-s-guide-to-everything pp105-106) tables=[{'kind': 'tiers', 'name': 'Swamp Encounters'}]
+[p105 s8.8] dlOO
+[p105 s8.8] 66-70
+[p105 s8.8] 71-75
+[p105 s8.8] 76-80
+[p105 s8.9] 81-85
+[p105 s8.9] 86-90
+[p105 s8.9] 91-96
+[p105 s8.9] 97-99
+[p105 s8.9] 00
+[p105 s8.8] Encounter
+[p105 s8.8] 1 adult copper dragon
+[p105 s8.8] 1d6 + 3 cyclopes
+[p105 s8.8] The stub of an old stone tower jutting from the top
+[p105 s8.8] ofa hill
+[p105 s8.8] 2d4 stone giants
+[p105 s8.8] 1 adult red dragon
+[p105 s8.8] 1 ancient copper dragon
+[p105 s8.8] 1 ancient red dragon
+[p105 s8.8] 1d2 adult red dragons with 1d3 young red dragons
+[p105 s8.7] MOUNTAIN ENCOUNTERS (LEVELS 1-4)
+[p105 s9.2] dl 00
+[p105 s9.2] Encounter
+[p105 s9.0] 01-02
+[p105 s9.0] 03-05
+[p105 s9.0] 06-08
+[p105 s9.0] 09-11
+[p105 s9.0] 12-14
+[p105 s9.0] 15-17
+[p105 s8.6] 18-20
+[p105 s8.6] 21-24
+[p105 s8.8] 25-27
+[p105 s8.8] 28-30
+[p105 s8.8] 31-33
+[p105 s8.8] 34-36
+[p105 s8.8] 37-38
+[p105 s9.2] 39-41
+[p105 s9.2] 42-44
+[p105 s9.2] 45-47
+[p105 s9.2] 48-50
+[p105 s8.0] 51-53
+[p105 s8.0] 54-55
+[p105 s8.0] 56
+[p105 s8.0] 57
+[p105 s8.0] 58-59
+[p105 s8.0] 60-61
+[p105 s8.6] 62
+[p105 s8.6] 63-64
+[p105 s8.6] 65-67
+[p105 s8.9] 68-73
+[p105 s8.9] 74-75
+[p105 s8.9] 76-77
+[p105 s8.9] 78-79
+[p105 s8.9] 80
+[p105 s8.3] 81
+[p105 s8.3] 82
+[p105 s8.3] 83
+[p105 s8.8] 1 eagle
+[p105 s8.8] 1d3 swarms of bats
+[p105 s8.8] 1d6 goats
+[p105 s8.8] ldlO + 5 tribal warriors
+[p105 s8.8] 1d6 + 3 pteranodons
+[p105 s8.8] 1d8 + 1 winged kobolds
+[p105 s8.8] 1 lion
+[p105 s8.8] Stairs chiseled into the side of the mountain that
+[p105 s8.8] climb 3d20 + 40 feet before ending abruptly
+[p105 s8.8] 2dl0 stirges
+[p105 s8.8] 2d4 aarakocra
+[p105 s8.8] 2d6 dwarf soldiers (guards) with 1d6 mules laden
+[p105 s8.8] with iron ore
+[p105 s8.8] 1 giant eagle
+[p105 s7.5] A small shrine dedicated to a lawful neutral god,
+[p105 s8.8] perched on a stone outcropping
+[p105 s8.8] 2d8 + 1 blood hawks
+[p105 s8.8] 1 giant goat
+[p105 s8.8] 3d4 kobolds
+[p105 s8.8] 1 half-ogre
+[p105 s8.8] 1 berserker
+[p105 s8.8] 1 orog
+[p105 s8.8] 1 hell hound
+[p105 s8.8] 1 druid
+[p105 s8.1] 1 peryton
+[p105 s8.1] 1d2 hippogriffs
+[p105 s8.1] 1 manticore
+[p105 s8.1] 1d6 + 2 scouts
+[p105 s8.1] Enormous footprints left by a giant, which head
+[p105 s8.1] into the mountain peaks
+[p105 s8.1] 2d4 ores
+[p105 s8.1] 1 giant elk
+[p105 s8.1] 1 veteran
+[p105 s8.1] 1 ore Eye ofGruumsh
+[p105 s8.1] 1d4 harpies
+[p105 s8.1] 1 ogre
+[p105 s8.1] 1 griffon
+[p105 s8.1] 1 basilisk
+[p105 s7.2] CHAPTER 2 I DUNGEON MASTER'S TOOLS
+[p105 s8.8] dlOO
+[p105 s8.8] 84-85
+[p105 s8.8] 86-90
+[p105 s8.2] 91
+[p105 s8.2] 92
+[p105 s8.2] 93
+[p105 s8.2] 94
+[p105 s8.2] 95
+[p105 s8.2] 96
+[p105 s8.2] 97
+[p105 s8.2] 98
+[p105 s8.2] 99
+[p105 s8.2] 00
+[p105 s8.8] Encounter
+[p105 s8.8] 1 saber-toothed tiger
+[p105 s8.8] A sparkling stream of water spilling from a crevice
+[p105 s8.8] 1d2 ettins
+[p105 s8.8] 1 cyclops
+[p105 s8.8] 1 troll
+[p105 s8.1] 1 galeb duhr
+[p105 s8.1] 1 air elemental
+[p105 s8.1] 1 bulette
+[p105 s8.1] 1 chimera
+[p105 s8.1] 1 wyvern
+[p105 s8.1] 1 stone giant
+[p105 s8.1] 1 frost giant
+[p105 s8.7] MOUNTAIN ENCOUNTERS (LEVELS 5-10)
+[p105 s8.7] dlOO
+[p105 s8.7] Encounter
+[p105 s8.7] 01-02
+[p105 s8.7] 2d8 + 1 aarakocra
+[p105 s8.7] 03-04
+[p105 s8.7] 05-06
+[p105 s8.7] 07-08
+[p105 s8.7] 09-10
+[p105 s7.8] 11-15
+[p105 s7.8] 16-20
+[p105 s7.8] 21-25
+[p105 s9.0] 26-30
+[p105 s9.0] 31-35
+[p105 s9.0] 36-40
+[p105 s8.8] 41-45
+[p105 s8.8] 46-50
+[p105 s7.8] 51-52
+[p105 s7.8] 53-54
+[p105 s7.8] 55-56
+[p105 s7.8] 57-58
+[p105 s7.8] 59-60
+[p105 s8.0] 61-65
+[p105 s8.0] 66-69
+[p105 s8.0] 70-73
+[p105 s8.0] 74-75
+[p105 s9.0] 76-80
+[p105 s8.3] 81-83
+[p105 s8.3] 84-85
+[p105 s8.3] 86-87
+[p105 s8.3] 88-90
+[p105 s8.3] 91-92
+[p105 s8.3] 93-94
+[p105 s8.3] 95-96
+[p105 s8.6] 97
+[p105 s8.6] 98
+[p105 s8.6] 99
+[p105 s8.6] 00
+[p105 s8.8] 1 lion or 1 saber-toothed tiger
+[p105 s8.8] 1d8 + 1 giant goats
+[p105 s8.8] 1d4 + 3 dwarf trailblazers (scouts)
+[p105 s8.8] 1d6 + 2 ores
+[p105 s8.8] ldlO giant eagles
+[p105 s8.8] 1d8 + 1 hippogriffs
+[p105 s8.8] 1d8 fissures venting steam that partially obscures a
+[p105 s8.8] 20-foot cube above each fissure
+[p105 s8.8] 1 basilisk
+[p105 s8.8] 1dl2 half-ogres
+[p105 s8.8] A ravine blocked by a 100-foot-high wall, which has
+[p105 s8.8] an opening in the center where a gate used to be
+[p105 s8.8] 1 manticore
+[p105 s8.8] 2d4 harpies
+[p105 s8.8] 1 galeb duhr
+[p105 s8.1] 1 bulette
+[p105 s8.1] 1dl0 berserkers
+[p105 s8.1] 1d3 hell hounds
+[p105 s8.1] 1d8 + 1 veterans
+[p105 s8.1] A distant mountain whose peak resembles a tooth
+[p105 s9.2] 1d4 ettins
+[p105 s9.2] 1 wyvern
+[p105 s9.2] 1 ore Eye ofGruumsh with 1d6 orogs and 3d6 + 10
+[p105 s9.2] ores
+[p105 s8.6] A row of ldlO + 40 stakes upon which the bodies of
+[p105 s8.6] kobolds, dwarves, or ores are impaled
+[p105 s8.6] 1 fire giant
+[p105 s8.6] 1 young silver dragon
+[p105 s8.6] 1d4 air elementals
+[p105 s8.6] 1d4 trolls
+[p105 s8.6] 1d3 + 1 cyclopes
+[p105 s8.6] 1d4 chimeras
+[p105 s8.6] 1 cloud giant
+[p105 s8.6] 1 roe
+[p105 s8.6] 1d4 stone giants
+[p105 s8.6] 1 young red dragon
+[p105 s8.6] 1d4 frost giants
+[p106 s8.5] MOUNTAIN ENCOUNTERS (LEVELS 11-16)
+[p106 s8.8] dlOO
+[p106 s8.8] 01-02
+[p106 s8.8] 03-04
+[p106 s8.8] 05-06
+[p106 s8.8] 07-08
+[p106 s8.8] 09-10
+[p106 s7.8] 11-15
+[p106 s7.8] 16-20
+[p106 s7.8] 21-25
+[p106 s8.8] 26-30
+[p106 s7.8] 31-35
+[p106 s7.8] 36-40
+[p106 s8.2] 41-45
+[p106 s8.2] 46-50
+[p106 s7.8] 51-55
+[p106 s7.8] 56-60
+[p106 s8.2] 61-65
+[p106 s8.8] 66-70
+[p106 s8.8] 71-75
+[p106 s8.8] 76-80
+[p106 s8.8] 81-85
+[p106 s8.8] 86-90
+[p106 s8.0] 91-96
+[p106 s8.0] 97-98
+[p106 s8.0] 99
+[p106 s8.0] 00
+[p106 s8.8] Encounter
+[p106 s8.8] 1d8 + l basilisks
+[p106 s8.8] 2d4 hell hounds
+[p106 s8.8] 1d3 chimeras
+[p106 s8.8] l galeb duhr
+[p106 s8.8] 2d6 veterans
+[p106 s8.8] l young silver dragon
+[p106 s8.8] 2d4 trolls
+[p106 s8.8] l red dragon gliding through the sky above the
+[p106 s8.8] highest mountaintops
+[p106 s8.8] 1d8 + l manticores
+[p106 s8.8] 1d4 cyclopes
+[p106 s8.8] Heavy snowfall that lasts for 1d6 hours
+[p106 s8.8] ldlO air elementals
+[p106 s8.8] 1d6 + 2 bulettes
+[p106 s8.8] 1d4 stone giants
+[p106 s8.8] l fire giant
+[p106 s8.8] 2 stone giants playing catch with a boulder a few
+[p106 s8.8] hundred feet away
+[p106 s8.8] 1d8 + l ettins
+[p106 s8.8] 1d3 frost giants
+[p106 s8.8] A wide crevasse, its depths shrouded in mist
+[p106 s8.8] 1d4 cloud giants
+[p106 s8.8] l adult silver dragon
+[p106 s8.8] l adult red dragon
+[p106 s8.8] 1d4 roes
+[p106 s8.8] l ancient silver dragon
+[p106 s8.8] l ancient red dragon
+[p106 s8.5] MOUNTAIN ENCOUNTERS (LEVELS 17-20)
+[p106 s8.8] dlOO
+[p106 s8.8] Encounter
+[p106 s8.8] 01-05
+[p106 s8.8] ldlO bulettes
+[p106 s8.8] 06-10
+[p106 s8.8] 1d8 + l chimeras
+[p106 s7.8] 11-15
+[p106 s7.8] l adult silver dragon
+[p106 s7.8] 16-20
+[p106 s7.8] 1d8 + l wyverns
+[p106 s7.8] 21-25
+[p106 s7.8] A massive boat perched atop a mountain
+[p106 s7.8] 26-30
+[p106 s7.8] 2d4 galeb duhr
+[p106 s7.8] 31-35
+[p106 s7.8] 1d4 frost giants
+[p106 s7.8] 36-40
+[p106 s7.8] A wooded valley haunted by secretive and reclusive
+[p106 s7.8] elves who tell warily of their master: a mad wizard
+[p106 s7.8] who lives in the heart of the valley
+[p106 s8.0] 41-45
+[p106 s8.0] ldlO air elementals
+[p106 s8.0] 46-50
+[p106 s8.0] 1d6 + 3 trolls
+[p106 s8.0] 51-55
+[p106 s8.0] l adult red dragon
+[p106 s8.0] 56-60
+[p106 s8.0] 1d4 cloud giants
+[p106 s8.0] 61-65
+[p106 s8.0] A waterfall hundreds offeet high that drops into a
+[p106 s8.0] clear pool
+[p106 s8.0] 66-70
+[p106 s8.0] 71-75
+[p106 s8.0] 76-80
+[p106 s8.8] 1d3 fire giants
+[p106 s8.8] 2d4 stone giants
+[p106 s8.8] A force of l 00 dwarves (veterans) standing guard
+[p106 s8.8] at a mountain pass, permitting no passage until
+[p106 s8.8] a traveler pays 100 gp (if on foot) or 200 gp (if
+[p106 s8.8] mounted)
+[p106 s8.7] dlOO
+[p106 s8.7] Encounter
+[p106 s8.8] 81-85
+[p106 s8.8] 86-90
+[p106 s8.8] 91-96
+[p106 s8.8] 97-00
+[p106 s9.3] 1d4 roes
+[p106 s9.3] 1d4 young red dragons
+[p106 s9.3] l ancient silver dragon
+[p106 s9.3] l ancient red dragon
+[p106 s8.2] SWAMP ENCOUNTERS (LEVELS 1-4)
+[p106 s8.8] dlOO
+[p106 s8.2] 01
+[p106 s8.2] 02-05
+[p106 s8.2] 06-10
+[p106 s8.2] 11-12
+[p106 s8.3] 13
+[p106 s8.3] 14-15
+[p106 s8.3] 16-17
+[p106 s8.3] 18-19
+[p106 s8.3] 20
+[p106 s8.3] 21-22
+[p106 s8.3] 23-25
+[p106 s8.3] 26
+[p106 s8.3] 27-29
+[p106 s8.3] 30
+[p106 s8.3] 31-32
+[p106 s8.3] 33-34
+[p106 s8.7] 35-38
+[p106 s8.7] 39-41
+[p106 s8.7] 42-44
+[p106 s8.7] 45
+[p106 s8.7] 46-48
+[p106 s8.7] 49-52
+[p106 s8.7] 53-54
+[p106 s8.7] 55-56
+[p106 s8.7] 57
+[p106 s8.7] 58-59
+[p106 s8.7] 60-62
+[p106 s8.6] 63-64
+[p106 s8.6] 65-67
+[p106 s8.6] 68-69
+[p106 s8.6] 70-71
+[p106 s7.7] 72
+[p106 s7.7] 73
+[p106 s8.6] 74-75
+[p106 s8.6] 76-77
+[p106 s8.6] 78-80
+[p106 s8.8] Encounter
+[p106 s8.8] 1d4 poisonous snakes
+[p106 s8.8] 3d6 rats
+[p106 s8.8] 2d8 ravens
+[p106 s8.8] 3d6 giant rats
+[p106 s8.8] ldlO + 5 tribal warriors
+[p106 s8.8] 1d8 + l giant lizards
+[p106 s8.8] l crocodile
+[p106 s8.8] l swarm of insects
+[p106 s8.8] l giant spider
+[p106 s8.8] 1d4 + l mud huts partially sunken in murky water
+[p106 s8.8] 2d8 + l kobolds
+[p106 s8.8] 2d4 mud mephits
+[p106 s8.8] 1d6 + 2 giant poisonous snakes
+[p106 s8.8] 2d4 winged kobolds
+[p106 s8.8] l scout
+[p106 s8.8] The corpse of an adventurer tangled in the weeds.
+[p106 s8.8] Looting the body turns up an explorer's pack and
+[p106 s8.8] perhaps (50% chance) a random common magic
+[p106 s8.8] item.
+[p106 s8.8] l giant toad
+[p106 s8.8] 1d6 + 2 constrictor snakes
+[p106 s8.8] 2d4 giant frogs
+[p106 s8.8] 1d8 + l swarms of rats or 1d6 + 2 swarms of ravens
+[p106 s8.8] 2dl0 stirges
+[p106 s8.8] 2d6 + 3 bullywugs
+[p106 s8.8] 1d8 + l ores
+[p106 s8.8] 1d4 yuan-ti purebloods
+[p106 s8.8] l druid
+[p106 s8.8] l yuan-ti malison
+[p106 s8.8] l giant constrictor snake
+[p106 s8.8] A high-pitched shriek that lasts for 1d4 minutes
+[p106 s8.8] 2d4 lizardfolk
+[p106 s8.8] 1d4 ghouls
+[p106 s8.8] l will-o'-wisp
+[p106 s8.8] l wight
+[p106 s8.8] l ghast
+[p106 s8.8] l swarm of poisonous snakes
+[p106 s7.5] A foul stench bubbling up from brackish waters
+[p106 s9.2] 1d4 + 2 ogres
+[p106 s9.2] 81-83
+[p106 s9.2] l shambling mound
+[p106 s9.2] 84-86
+[p106 s9.2] l fizardfolk shaman with 1d6 giant lizards and 2dl0
+[p106 s9.2] lizardfolk
+[p106 s7.0] CHAPTER 2 I DUNGEON MASTER'S TOOLS

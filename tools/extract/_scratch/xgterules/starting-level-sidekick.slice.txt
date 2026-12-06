@@ -1,0 +1,32 @@
+# Starting Level slice lines 54-85
+[p143 s11.2] STARTING LEVEL
+[p143 s11.2] The starting level of a sidekick is the same as the
+[p143 s11.2] average level of the group. For example, if a 1st-level
+[p143 s11.2] group starts out with a sidekick, that sidekick is also
+[p143 s9.4] 1st level, but if a 10th-level group invites a sidekick
+[p143 s9.4] to join them, that sidekick starts at 10th level.
+[p143 s11.2] LEVELING UP A SIDEKICK
+[p143 s11.2] Whenever a group's average level goes up, the side
+[p143 s11.2] kick gains a level. It doesn't matter how much of the
+[p143 s11.2] group's recent adventures the sidekick experienced;
+[p143 s11.2] the sidekick levels up because of a combination
+[p143 s11.2] of the adventures it shared with the group and its
+[p143 s11.2] own training.
+[p143 s11.2] HIT POINTS
+[p143 s11.2] Whenever the sidekick gains a level, it gains one Hit
+[p143 s11.2] Die, and its hit point maximum increases. To deter
+[p143 s11.2] mine the amount of the increase, roll the Hit Die
+[p143 s11.2] (the type of die appears in the sidekick's stat block),
+[p143 s11.2] and add its Constitution modifier. It gains a mini
+[p143 s11.2] mum of 1 hit point per level.
+[p143 s9.4] If the sidekick drops to 0 hit points and isn't killed
+[p143 s9.4] outright, it falls unconscious and subsequently
+[p143 s9.4] makes death saving throws, just like a player
+[p143 s9.4] character.
+[p143 s11.2] PROFICIENCY BONUS
+[p143 s11.2] The sidekick's proficiency bonus is determined by
+[p143 s11.2] its level in its class, as shown in the class's table.
+[p143 s9.4] Whenever the sidekick's proficiency bonus in
+[p143 s9.4] creases by 1 , add 1 to the to-hit modifier of all the
+[p143 s9.4] attacks in its stat block, and increase the DCs in its
+[p143 s9.4] stat block by 1 .

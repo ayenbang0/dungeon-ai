@@ -1,0 +1,161 @@
+# Far Realm slice lines 0-160
+[p153 s11.2] FAR REALM
+[p153 s11.2] As souls travel away from the Material Plane after
+[p153 s11.2] death, they either dwell in the Astral Plane as spir
+[p153 s11.2] its or are pulled toward one of the Outer Planes to
+[p153 s11.2] continue their journey. But some entities find ways
+[p153 s11.2] to travel beyond the Outer Planes to dwell in the
+[p153 s11.2] Far Realm. There they transform over eons into
+[p153 s11.2] abominations or elder evils, seething in a reality
+[p153 s11.2] with its own laws. All who stay in the Far Realm are
+[p153 s11.2] eventually twisted into alien shapes by the realm's
+[p153 s11.2] eldritch forces.
+[p153 s9.4] The Far Realm's pernicious influence is often
+[p153 s9.4] subtle, leaking into the Material Plane through thin
+[p153 s9.4] places in reality or as invasive thoughts that inspire
+[p153 s9.4] life to propagate along alien paths.
+[p153 s9.4] Consider rolling on the Far Realm Effects table
+[p153 s9.4] when the following circumstances occur in a region
+[p153 s9.4] touched by the Far Realm:
+[p153 s2.8] • A warlock whose Otherworldly Patron is a Great
+[p153 s2.8] Old One rolls a 1 or 20 on the d20 for an ability
+[p153 s2.8] check, an attack roll, or a saving throw.
+[p153 s2.8] • The characters take a short or long rest in
+[p153 s2.8] the region.
+[p153 s2.8] • A creature spends more than an hour reading an
+[p153 s2.8] eldritch tome written by those who have seen or
+[p153 s2.8] otherwise interacted with the Far Realm.
+[p153 s10.6] FAR REALM EFFECTS
+[p153 s10.6] dlOO
+[p153 s10.6] Effect
+[p153 s8.1] 01-09
+[p153 s8.1] A structure in the region whispers faintly. Any
+[p153 s8.1] creature within 60 feet of the structure that
+[p153 s8.1] can hear it m ust succeed on a DC 12 Wisdom
+[p153 s8.1] saving throw or be charmed. While charmed
+[p153 s8.1] in this way, the creature must move toward
+[p153 s8.1] the source of the whispering, avoiding obvious
+[p153 s8.1] hazards. When it reaches the source, it is inca
+[p153 s8.1] pacitated. The creature can repeat the saving
+[p153 s8.1] throw when it takes damage and at the end
+[p153 s8.1] of every hour, ending the effect on itself on a
+[p153 s8.1] success.
+[p153 s8.1] 1 0-1 8
+[p153 s8.1] An elder evil turns its attention to the region,
+[p153 s8.1] imposing the pressure of its unfathomable
+[p153 s8.1] presence upon the place. Any creature that
+[p153 s8.1] finishes a rest in the region must succeed on
+[p153 s8.1] a DC 12 Charisma saving throw, or it gains no
+[p153 s8.1] benefit from finishing the rest. It instead finds
+[p153 s8.1] strange scrawls, stacked stones, or its belong
+[p153 s8.1] ings arranged in intricate, abstruse patterns
+[p153 s8.1] nearby.
+[p153 s7.2] 152
+[p153 s7.2] CHAPTER 4 I DUNGEON MASTER'S TOOLS
+[p153 s10.6] dlOO
+[p153 s10.6] Effect
+[p153 s8.1] 1 9-27
+[p153 s8.1] Local plants and animals share a malevolent in
+[p153 s8.1] telligence. Roll a d6. On a l-2, an insect plague
+[p153 s8.1] spell is centered on one random creature in the
+[p153 s8.1] region. On a 3-4, 1d4 swarms of ravens and
+[p153 s8.1] 1d4 swarms ofrats gather and attack any other
+[p153 s8.1] creatures in the region. On a 5-6, a treant (in
+[p153 s8.1] forested terrain) or a galeb duhr (in rockier ter
+[p153 s8.1] rain) attacks.
+[p153 s8.1] 28-36
+[p153 s8.1] Distance no longer functions in a comprehen
+[p153 s8.1] sible manner within the region. Creatures make
+[p153 s8.1] ranged attack rolls with disadvantage, and the
+[p153 s8.1] range of those attacks is halved.
+[p153 s8.1] 37-45
+[p153 s8.1] The landscape melts into a mass of writhing
+[p153 s8.1] flesh, eyes, and fanged mouths. From an unoc
+[p153 s8.1] cupied space i n the fleshy ground arise 1d4 + 5
+[p153 s8.1] gibbering mouthers that attack anyone in sight.
+[p153 s8.1] 46-54
+[p153 s8.1] Unintelligible murmurings threaten to over
+[p153 s8.1] come the mind of one random creature within
+[p153 s8.1] the region. At the start of the creature's turn,
+[p153 s8.1] it must succeed on a DC l3 I ntelligence saving
+[p153 s8.1] throw or use its action to make one melee at
+[p153 s8.1] tack against the nearest creature it can see. If
+[p153 s8.1] there are no other creatures within reach, the
+[p153 s8.1] target spends its action babbling.
+[p153 s8.1] 55-63
+[p153 s8.1] Bizarre appendages squirm beneath the
+[p153 s8.1] ground and around trees or other structures
+[p153 s8.1] within this region. Dozens of limbs burst forth,
+[p153 s8.1] entangling anyone within a 30-foot sphere
+[p153 s8.1] surrounding one random creature. Each crea
+[p153 s8.1] ture in the sphere must succeed on a DC 14
+[p153 s8.1] Dexterity saving throw or take 3d6 bludgeoning
+[p153 s8.1] damage and be restrained. Any creature that
+[p153 s8.1] ends its turn in the area takes 3d6 bludgeoning
+[p153 s8.1] damage. A creature can free itself or someone
+[p153 s8.1] else within reach from being restrained in this
+[p153 s8.1] way by using an action to make a successful DC
+[p153 s8.1] 14 Strength or Dexterity check (its choice).
+[p153 s8.1] 64-72
+[p153 s8.1] Creatures in the region can't leave it and find
+[p153 s8.1] themselves covering the same ground over and
+[p153 s8.1] over. By the time they realize this, 2dl0 hours
+[p153 s8.1] have passed, during which they have made no
+[p153 s8.1] progress in their effort to leave. The effect then
+[p153 s8.1] ends, and each creature must succeed on a DC
+[p153 s8.1] 10 Constitution saving throw or gain l level of
+[p153 s8.1] exhaustion.
+[p154 s10.6] dlOO
+[p154 s10.6] Effect
+[p154 s8.1] 73-79
+[p154 s8.1] One random creature in the region hears
+[p154 s8.1] strange whispers and must succeed on a DC
+[p154 s8.1] 14 Wisdom saving throw or become charmed.
+[p154 s8.1] While charmed in this way, the creature focuses
+[p154 s8.1] on copying the blasphemous designs that ap
+[p154 s8.1] pear in its mind using whatever medium it has
+[p154 s8.1] available (ink, charcoal, mud, or its own blood).
+[p154 s8.1] Unless restrained, the creature completes the
+[p154 s8.1] designs in l hour of work. When the creature
+[p154 s8.1] finishes its work, it is no longer charmed, and
+[p154 s8.1] a death slaad appears within 30 feet of it and
+[p154 s8.1] attacks anyone in sight.
+[p154 s8.1] 80-85
+[p154 s8.1] Natural features and structures in this region
+[p154 s8.1] writhe to spell out words and form strange
+[p154 s8.1] symbols. Any creature that tries to read the
+[p154 s8.1] messa_ges must make a DC 20 Intelligence (Ar
+[p154 s8.1] cana) check. On a success, the creature gains
+[p154 s8.1] insight as if it had cast the contact other plane
+[p154 s8.1] spell. On a failure, the creature is affected as
+[p154 s8.1] if it failed a saving throw against the confusion
+[p154 s8.1] spell. This effect ends at the end of the crea
+[p154 s8.1] ture's next turn.
+[p154 s10.6] dlOO
+[p154 s10.6] Effect
+[p154 s8.1] 86-90
+[p154 s8.1] In this region, circular things (such as buttons,
+[p154 s8.1] crystal balls, the sun, and so on) seem appall
+[p154 s8.1] ingly wrong. One random creature that starts
+[p154 s8.1] its turn in this region must succeed on a DC 14
+[p154 s8.1] Intelligence saving throw or spend their turn
+[p154 s8.1] loudly trying to destroy these objects.
+[p154 s8.1] 91-95
+[p154 s8.1] Glaring eyes, which weep viscid tears, appear
+[p154 s8.1] on inanimate objects throughout the region.
+[p154 s8.1] These eyes watch the characters, and creatures
+[p154 s8.1] within the region can't be surprised by the
+[p154 s8.1] characters for as long as the eyes exist. An eye
+[p154 s8.1] closes and disappears if it takes any damage.
+[p154 s8.1] Re roll if you've already rolled this effect.
+[p154 s8.1] 96-00
+[p154 s8.1] A tear in reality creates a rift in the region, simi
+[p154 s8.1] lar to the spell gate, that passes through the Far
+[p154 s8.1] Realm and connects with a random plane. Any
+[p154 s8.1] creature that enters the rift takes lOdlO psychic
+[p154 s8.1] damage from the horrors of the Far Realm and
+[p154 s8.1] appears in an empty space closest to the rift's
+[p154 s8.1] opening on another random plane. The rift
+[p154 s8.1] vanishes after 2dl0 + 2 hours.
+[p154 s7.2] C HAPTER 4 I DUNGEON MASTER'S TOOLS
+[p154 s7.2] 153
