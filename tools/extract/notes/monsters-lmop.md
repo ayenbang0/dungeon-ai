@@ -1,6 +1,7 @@
 # monsters-lmop — Lost Mine of Phandelver, appendix B "Monster Descriptions"
 
-Source: `lost-mine-of-phandelver`, PDF pp 56-63 (book pages 56-63). 27 stat blocks, all extracted.
+Source: `lost-mine-of-phandelver`, PDF pp 56-63 (book pages 56-63). 27 stat blocks, all parsed. 10 are written as
+entries; 17 identical Monster Manual reprints are dropped (see "Catalog collisions" below).
 
 ## Method
 - The text layer of pp 56-63 is OCR with broken columns and noise ("ld6", "2lj2", "Armor" and "Class" on
@@ -16,7 +17,8 @@ Source: `lost-mine-of-phandelver`, PDF pp 56-63 (book pages 56-63). 27 stat bloc
     no reach. Kept as printed (`kind: "melee-or-ranged"`, range only) — a misprint for a ranged attack; the
     engine may offer it as a melee option.
   - Spectator: Bite printed "2 (1d4 − 1)"; the dice average 1. Dice kept.
-  - Young Green Dragon: Poison Breath DC 16 at CON +3 / PB 3 (as in the Monster Manual).
+  - Young Green Dragon: Poison Breath DC 16 at CON +3 / PB 3, as printed on p63. (An earlier version of this note said
+    the Monster Manual prints the same. That is wrong: MM p95 prints DC 14. See "Catalog collisions" below.)
 - Own-words text is in `tools/extract/summaries/monsters-lmop.json` (summary per monster, condensed text per
   trait/action/reaction, attack "extra" riders). The parser rejects condensed text containing numbers that are
   not in the printed item. Plain attacks get generated text ("Melee weapon attack, +4 to hit, reach 5 ft. Hit:
@@ -70,3 +72,27 @@ shrub"). It was added and the condensed text re-authored; no numbers were affect
 ## Not done / uncertain
 - Nothing left out: 27 of 27 blocks extracted.
 - The hobgoblin longbow misprint (above) is kept as printed.
+
+## Catalog collisions (fix pass, 2026-12-06)
+The game's catalog indexes every monster file by normalized name. When two entries share a name, it keeps the first
+file loaded (monsters-lmop sorts before monsters-mm-*) and drops the second entry with all of its aliases. Before this
+pass, 22 LMoP blocks shadowed the Monster Manual blocks of the same name. Each one was compared field by field against
+the MM block (MM page images, below).
+- **Identical to the MM block, dropped from entries and from `expected` (`MM_SAME`, 17):** Bugbear, Commoner, Cultist,
+  Doppelganger, Flameskull, Giant Spider, Goblin, Grick, Hobgoblin, Nothic, Ogre, Orc, Owlbear, Stirge, Twig Blight,
+  Wolf, Zombie. Each name now resolves to the Monster Manual entry. The parser still parses and checks these blocks;
+  they are only left out before `write_unit`.
+- **Different from the MM block, kept under a new name (`RENAME`, 5):**
+  - Ghoul -> "Ghoul (Lost Mine of Phandelver)" (LMoP p58 vs MM p149).
+  - Ochre Jelly -> "Ochre Jelly (Lost Mine of Phandelver)" (LMoP p60 vs MM p244).
+  - Skeleton -> "Skeleton (Lost Mine of Phandelver)" (LMoP p62 vs MM p273).
+  - Spectator -> "Spectator (Lost Mine of Phandelver)" (LMoP p62 vs MM p31).
+  - Young Green Dragon -> "Venomfang", the name the adventure gives this dragon (LMoP p33: "A young green dragon named
+    Venomfang"). Alias "Young Green Dragon (Lost Mine of Phandelver)". It differs from MM p95 in fly speed (60 ft.
+    vs 80 ft.) and Poison Breath DC (16 vs 14).
+  - The "(Lost Mine of Phandelver)" qualifier is not a name the book prints. Its only job is to keep the variant
+    reachable in the catalog. The summaries for these five now state how they differ from the MM printing.
+- Pages checked: LMoP PDF pp 33, 56, 58, 60, 62, 63; MM PDF pp 31, 34, 50, 95, 149, 237, 244, 273, 329.
+- The names used by tests (Goblin, Wolf, Ogre, Skeleton, Zombie, Orc, Ghoul, Bugbear) still resolve. They now resolve
+  to the MM blocks.
+- Counts after the pass: 10 entries, 10 expected, 0 missing.

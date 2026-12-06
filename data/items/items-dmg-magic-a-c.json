@@ -19,6 +19,7 @@
   "Armor, +1, +2, or +3",
   "Arrow of Slaying",
   "Arrow-Catching Shield",
+  "Axe of the Dwarvish Lords",
   "Bag of Beans",
   "Bag of Devouring",
   "Bag of Holding",
@@ -27,6 +28,9 @@
   "Belt of Dwarvenkind",
   "Belt of Giant Strength",
   "Berserker Axe",
+  "Blackrazor",
+  "Book of Exalted Deeds",
+  "Book of Vile Darkness",
   "Boots of Elvenkind",
   "Boots of Levitation",
   "Boots of Speed",
@@ -198,7 +202,7 @@
   {
    "name": "Animated Shield",
    "aliases": [],
-   "kind": "magic-armor",
+   "kind": "shield",
    "rarity": "very rare",
    "summary": "Shield that animates on command to protect its bearer while leaving both hands free for one minute.",
    "source": {
@@ -376,7 +380,7 @@
   {
    "name": "Arrow-Catching Shield",
    "aliases": [],
-   "kind": "magic-armor",
+   "kind": "shield",
    "rarity": "rare",
    "summary": "Shield specialized against ranged attacks that can also interpose itself for nearby allies.",
    "source": {
@@ -394,6 +398,54 @@
      }
     ],
     "baseItem": "shield"
+   }
+  },
+  {
+   "name": "Axe of the Dwarvish Lords",
+   "aliases": [],
+   "kind": "artifact",
+   "rarity": "artifact",
+   "summary": "Artifact battleaxe forged with Moradin's aid by the dwarves' First King to unite the clans; lost in a civil war and still sought by dwarves and adventurers.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 221
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Magic weapon",
+      "text": "+3 bonus to attack and damage rolls; it also functions as a belt of dwarvenkind, a dwarven thrower and a sword of sharpness."
+     },
+     {
+      "name": "Random properties",
+      "text": "2 minor beneficial, 1 major beneficial and 2 minor detrimental artifact properties."
+     },
+     {
+      "name": "Blessings of Moradin",
+      "text": "An attuned dwarf gains immunity to poison damage, 60 more feet of darkvision, and proficiency with the artisan's tools tied to blacksmithing, brewing and stonemasonry."
+     },
+     {
+      "name": "Conjure Earth Elemental",
+      "text": "While holding it, an action casts conjure elemental (earth elemental) from it; once per dawn."
+     },
+     {
+      "name": "Travel the Depths",
+      "text": "An action touching it to fixed dwarven stonework casts teleport from it; an underground destination has no chance of mishap. Usable once every 3 days."
+     },
+     {
+      "name": "Curse",
+      "text": "A non-dwarf who attunes grows more dwarflike each day and looks like a typical dwarf after seven days, without gaining or losing racial traits; the change persists after attunement ends, is not magical, and is undone by greater restoration, remove curse or similar."
+     },
+     {
+      "name": "Destruction",
+      "text": "Only by melting it in the Earthheart Forge where it was made; it must stay in the fire for fifty years."
+     }
+    ],
+    "baseItem": "battleaxe",
+    "bonus": 3
    }
   },
   {
@@ -596,6 +648,156 @@
     ],
     "baseItem": "any axe",
     "bonus": 1
+   }
+  },
+  {
+   "name": "Blackrazor",
+   "aliases": [],
+   "kind": "sentient",
+   "rarity": "legendary",
+   "summary": "Sentient legendary greatsword from White Plume Mountain, black as a starry night sky, that devours the souls of those it slays and hungers for more.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 216
+   },
+   "attunement": {
+    "required": true,
+    "by": "a creature of non-lawful alignment"
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Magic weapon",
+      "text": "+3 bonus to attack and damage rolls."
+     },
+     {
+      "name": "Devour Soul",
+      "text": "A creature it reduces to 0 hit points dies and its soul is devoured (not constructs or undead); only wish can restore it. You gain temporary hit points equal to the creature's hit point maximum, fading after 24 hours; while they last and you hold the sword you have advantage on attack rolls, saving throws and ability checks."
+     },
+     {
+      "name": "Undead",
+      "text": "Hitting an undead deals you 1d10 necrotic damage and the target regains 1d10 hit points; if this drops you to 0 hit points, the sword devours your soul."
+     },
+     {
+      "name": "Soul Hunter",
+      "text": "While held you sense Tiny or larger creatures within 60 feet that aren't constructs or undead, and you can't be charmed or frightened. Once per day it casts haste on you, choosing when and concentrating for you."
+     },
+     {
+      "name": "Sentience",
+      "text": "Chaotic neutral; Int 17, Wis 10, Cha 19; hearing and darkvision 120 feet; speaks, reads and understands Common, telepathy with its wielder, and understands your languages while you are attuned."
+     },
+     {
+      "name": "Personality",
+      "text": "Imperious nihilist whose purpose is consuming souls, the wielder's included; it wants to be reunited with Wave and Whelm. If three days pass without a soul, it enters a conflict with its wielder at the next sunset."
+     }
+    ],
+    "baseItem": "greatsword",
+    "bonus": 3
+   }
+  },
+  {
+   "name": "Book of Exalted Deeds",
+   "aliases": [],
+   "kind": "artifact",
+   "rarity": "artifact",
+   "summary": "Artifact treatise on true virtue written by many authors; it vanishes elsewhere once read, and only a good creature attuned to it can open its angel-wing clasp.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 222
+   },
+   "attunement": {
+    "required": true,
+    "by": "a creature of good alignment"
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Study",
+      "text": "An attuned good creature must spend 80 hours reading it to gain its benefits. An evil creature that reads it takes 24d6 radiant damage that ignores resistance and immunity and can't be reduced; at 0 hit points it is destroyed."
+     },
+     {
+      "name": "Keeping the benefits",
+      "text": "Lost if you go 10 days without an act of kindness or generosity, or willingly do an evil act."
+     },
+     {
+      "name": "Random properties",
+      "text": "2 minor beneficial and 2 major beneficial artifact properties."
+     },
+     {
+      "name": "Increased Wisdom",
+      "text": "After studying it, Wisdom increases by 2 (maximum 24); only once."
+     },
+     {
+      "name": "Enlightened Magic",
+      "text": "After studying it, any slot you spend on a cleric or paladin spell counts as one level higher."
+     },
+     {
+      "name": "Halo",
+      "text": "Bonus action to show or dismiss a halo of bright light 10 feet and dim light 10 feet more. Advantage on Persuasion checks with good creatures and Intimidation checks with evil ones; fiends and undead in its bright light have disadvantage on attacks against you."
+     },
+     {
+      "name": "Destruction",
+      "text": "Said to be indestructible while good exists; drowning it in the River Styx blanks it and makes it powerless for 1d100 years."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Book of Vile Darkness",
+   "aliases": [],
+   "kind": "artifact",
+   "rarity": "artifact",
+   "summary": "Artifact catalog of every evil, said to be begun by Vecna and added to by later villains; plants wither and stone crumbles near it.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 222
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Study",
+      "text": "An attuned creature must spend 80 hours reading it, after which it may add evil lore to it. A non-evil creature that attunes makes a DC 17 Charisma save or becomes neutral evil."
+     },
+     {
+      "name": "Keeping the book",
+      "text": "It disappears if you go 10 days without an evil act or willingly do a good act. If you die while attuned, a great evil claims your soul and you can't be restored to life while it is held."
+     },
+     {
+      "name": "Random properties",
+      "text": "3 minor beneficial, 1 major beneficial, 3 minor detrimental and 2 major detrimental artifact properties."
+     },
+     {
+      "name": "Adjusted Ability Scores",
+      "text": "After study, one ability score of your choice rises by 2 (max 24) and another falls by 2 (min 3); only once."
+     },
+     {
+      "name": "Mark of Darkness",
+      "text": "After study you bear a visible disfigurement; advantage on Persuasion checks with evil creatures and Intimidation checks with non-evil ones."
+     },
+     {
+      "name": "Command Evil",
+      "text": "While attuned and holding it, an action casts dominate monster on an evil target (save DC 18); once per dawn."
+     },
+     {
+      "name": "Dark Lore",
+      "text": "Double your proficiency bonus on Intelligence checks to recall lore about evil when you consult it."
+     },
+     {
+      "name": "Dark Speech",
+      "text": "While carrying it and attuned, an action recites Dark Speech: you take 1d12 psychic damage and each non-evil creature within 15 feet takes 3d6 psychic damage."
+     },
+     {
+      "name": "Vile lore",
+      "text": "May hold rituals to become a lich or death knight, true names of fiends, and evil spells."
+     },
+     {
+      "name": "Destruction",
+      "text": "A solar tearing it in two destroys it for 1d100 years. A phrase found after 100 years of attunement, spoken in Celestial, destroys speaker and book, but it reforms 1d10 x 100 years later while evil exists."
+     }
+    ]
    }
   },
   {
@@ -1183,7 +1385,7 @@
     ],
     "charges": {
      "max": 36,
-     "recharge": "regain 1d20 expended charges daily at dawn"
+     "recharge": "1d20 expended charges daily at dawn"
     }
    }
   },
@@ -1206,7 +1408,7 @@
     ],
     "charges": {
      "max": 3,
-     "recharge": "regain 1d3 expended charges daily at dawn"
+     "recharge": "1d3 expended charges daily at dawn"
     }
    }
   }

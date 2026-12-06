@@ -33,3 +33,10 @@ no extra subclass headings exist in the ranges.
   heading check tolerates leading-letter OCR drops.
 - GGR headers are letterspaced ("ORDER D O M AIN SPELLS"); anchors match
   whitespace-insensitively.
+
+## Fix pass
+- The Undying expanded spells (SCAG PDF p.140) are printed by spell level; grantedSpells now uses
+  warlock class levels 1/3/5/7/9 (parser converts at return of check_spells), like the other units.
+- Granted spells compared with page images: Arcana Domain (SCAG), Death Domain and Oathbreaker (DMG),
+  Oath of the Crown (SCAG), Order Domain (GGR), The Undying; all match. Death Domain feature levels
+  (Inescapable Destruction 6, Divine Strike 8, Improved Reaper 17) checked on the DMG p.97 image.

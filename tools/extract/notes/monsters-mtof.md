@@ -182,3 +182,17 @@ the per-page image checks of every stat block from p117 to p253 made while fixin
 - Raw slices used by the number check can include stray lore text where the OCR placed it inside a block; this only
   widens the set of numbers the check accepts, it does not change any parsed value.
 - `notes/_scratch_mtof_raw.txt` is a tracked scratch file from an earlier pass; left in place.
+
+## Fix pass (2026-12-06)
+- **Sacred statue (p195).** The block prints no challenge rating, only "the same as the ... it represents".
+  It is stored under the existing NO_CHALLENGE convention: CR "0", XP 0, with a note.
+- **Fire elemental myrmidon, Water Susceptibility (p204).**
+  - The trait was missing. It is set in a different font size, so the block was classed wrong;
+    KIND_OVERRIDE now marks it as a trait.
+  - An OCR fix restores "5 feet ... in 1 foot", read on the image.
+  - Summary added: 1d4 cold per 5 feet moved through water 1 foot deep or deeper.
+- **Per-day uses with lowercase "day".** The recharge pattern now accepts "1/day".
+  - Giff Fragmentation Grenade (p205) gains "1/day".
+  - Zuggtmoy Infestation Spores (p158) gains "3/day".
+- **Spot checks against the page image:** Duergar hammerer p189, Venom troll p246, Sibriex p138, Merrenoloth
+  p251, Elder oblex p220. Each field matches.

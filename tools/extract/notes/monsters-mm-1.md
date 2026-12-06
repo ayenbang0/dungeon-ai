@@ -123,3 +123,18 @@ languages, CR/XP, item names, to-hit, reach/range, damage dice/types, save DCs a
 - Acererak's source page is 49 (the demilich block he reuses); his extra numbers are on p50.
 - Item names with a parenthetical form note are kept as printed: "Sting (Bite in Beast Form)" (Imp),
   "Claws (Bite in Beast Form)" (Quasit), "Slam (Bite in Spider Form)" (Yochlol).
+
+## Fix pass (2026-12-06)
+Parser rules added in `monsters-mm-1.py`. The same rules are in mm-2, mm-3 and mm-4, and every unit was re-run.
+- **Text after the AC parenthesis.** Printed text after the closing parenthesis now joins the AC note after "; ".
+  Ankheg (p22): note "natural armor; 11 while prone". Stray OCR marks are filtered out (Rug of Smothering).
+- **Split saving-throw abbreviations.** The text layer splits some abbreviations ("I nt"), so they are rejoined
+  before parsing. Demilich (p49) gains Int +11, read on the image. Acererak, the variant in the Demilich sidebar,
+  gains it too. The book gives Acererak PB 7 with the demilich's numbers, so "save int +11 vs mod +5 pb 7" is in
+  the accept list.
+- **Save-only damage.** A hit's damage clause now stops at the save clause ("the target must make ...", "saving
+  throw"). Dice that apply only on a failed save stay in `extra` and are no longer applied on every hit.
+  - Imp Sting (p77): 3d6 poison removed from `damage`.
+  - Quasit Claws (p64): 2d4 poison removed from `damage`.
+- **Spot checks against the page image:** Couatl p44, Demilich p49, Twig Blight p33, Ankheg p22. Each field
+  matches after the fixes.

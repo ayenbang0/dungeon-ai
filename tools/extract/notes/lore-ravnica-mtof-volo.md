@@ -25,3 +25,24 @@ all present.
   page numbers above come from the Contents table, verified against
   chapter-start pages found by keyword search.
 - Volo "Giants" essay start p. 19 confirmed ("GIANTS:" heading found p. 19).
+
+## 2026-12 audit pass (fix brief)
+- Yan-C-Bin removed: no book in `raw/` names it (grep of every text.txt), and
+  no src/ or tests/ reference. Olhydra, Imix and Ogremoch re-sourced to the
+  pages that actually describe them (MM p197; Volo p143 + ToA pp63, 220;
+  MM p141 + EEPC p4 + MToF p112). The "thin spots" note above about EEPC p2
+  sourcing is superseded.
+- Sigil source page 67 -> 68; Dangwaru 8 -> 10 (also 2, 11).
+- Rewritten for unsupported claims: Beneath the Streets, Dwarven Religion,
+  Elemental Evil, Glasya, Kobolds, Orcs, Planeswalkers on Ravnica,
+  The Shadowfell, The Snout of Omgar (Tortle pp2, 5), Tortle Customs and
+  Beliefs (p3), Tortle Guides (pp4-5), Krenko's Way (GGR pp161-162; removed an
+  invented "hires then betrays" claim).
+- Tortle text is +8-shifted; decoded before reading.
+- Added: Ahoyhoy (Tortle pp8-9), Diabolical Cults (MToF pp19-22), Princes of
+  the Abyss (MToF pp25-27), Fiendish Cults (MToF p35), The Elven Outlook (MToF
+  pp40-41). `write_unit` books now include every book an entry cites.
+- Not done: Volo per-monster lore tables; GGR ch. 3/4 beyond existing entries;
+  MToF race-lore tables (duergar clan names p85, gith p98, halfling p106,
+  gnome p115). MToF Diaspora / Reverie / Seldarine headings appear on PDF
+  37/37/44 vs META 36/36/43 (possible off-by-one, unchanged, needs a check).

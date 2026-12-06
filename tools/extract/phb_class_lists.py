@@ -230,3 +230,16 @@ def verify(pages_by_num):
 def classes_of(name):
     """PHB classes whose list contains `name` (exact printed name), sorted."""
     return sorted(c for c, lv in PHB_LISTS.items() if any(name in names for names in lv.values()))
+
+
+# PHB list names printed differently from the spell's own heading (see notes/spell-lists.md): p.209 (PDF 210)
+# Paladin 5th prints "Destructive Smite"; the only matching spell is Destructive Wave (PHB p.232).
+PRINTED_AS = {"destructive wave": "destructive smite"}
+
+
+def phb_classes(name):
+    """Like classes_of, but case-insensitive ("Flesh To Stone") and aware of PRINTED_AS. Used by the PHB spell units
+    to set each spell's `classes` from the printed PHB class lists (PDF pp.208-212) and nothing else."""
+    key = name.lower()
+    key = PRINTED_AS.get(key, key)
+    return sorted(c for c, lv in PHB_LISTS.items() if any(key in (n.lower() for n in names) for names in lv.values()))

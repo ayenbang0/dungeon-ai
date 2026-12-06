@@ -863,7 +863,6 @@
    ],
    "scaling": {
     "cantripTiers": [
-     "1d12",
      "2d12",
      "3d12",
      "4d12"
@@ -988,34 +987,13 @@
   "summary": "Eight rays flash from your hand. Each creature in a 60-foot cone makes a Dexterity save, and a d8 picks its ray: red fire, orange acid, yellow lightning, green poison, or blue cold deal 10d6 damage, half on a success. Indigo restrains on a failure, requiring three Constitution save successes or failures to end in petrification. Violet blinds on a failure, with a Wisdom save at the start of your next turn or banishment to another plane. Rolling 8 means two rays.",
   "mechanics": {
    "save": "dex",
-   "saveEffect": "half damage",
+   "saveEffect": "half damage (red to blue rays); indigo and violet rays have their own effects, see summary",
    "area": "60-foot cone",
    "damage": [
     {
      "dice": "10d6",
-     "type": "fire"
-    },
-    {
-     "dice": "10d6",
-     "type": "acid"
-    },
-    {
-     "dice": "10d6",
-     "type": "lightning"
-    },
-    {
-     "dice": "10d6",
-     "type": "poison"
-    },
-    {
-     "dice": "10d6",
-     "type": "cold"
+     "type": "fire, acid, lightning, poison, or cold (by ray)"
     }
-   ],
-   "conditions": [
-    "restrained",
-    "petrified",
-    "blinded"
    ]
   }
  },
@@ -1034,33 +1012,12 @@
   "summary": "A shimmering opaque wall of seven coloured layers, up to 90 feet long, 30 feet high, and 1 inch thick, or a sphere up to 30 feet in diameter, appears within range; if it passes through a creature's space the spell fails. It sheds bright light 100 feet and dim light 100 more. You and creatures you designate pass safely; another creature that can see it and comes within 20 feet must succeed on a Constitution save or be blinded for 1 minute. Reaching or passing through calls for a Dexterity save against each layer in turn: red fire, orange acid, yellow lightning, green poison and blue cold (10d6 each, half on a success), indigo restraint that can end in petrification, violet blindness and banishment to another plane. Each layer is destroyed by its own means, red to violet.",
   "mechanics": {
    "save": "dex",
-   "saveEffect": "half damage",
+   "saveEffect": "half damage per damaging layer (red to blue); indigo and violet layers have their own effects, see summary",
    "damage": [
     {
      "dice": "10d6",
-     "type": "fire"
-    },
-    {
-     "dice": "10d6",
-     "type": "acid"
-    },
-    {
-     "dice": "10d6",
-     "type": "lightning"
-    },
-    {
-     "dice": "10d6",
-     "type": "poison"
-    },
-    {
-     "dice": "10d6",
-     "type": "cold"
+     "type": "fire, acid, lightning, poison, or cold (by layer)"
     }
-   ],
-   "conditions": [
-    "blinded",
-    "restrained",
-    "petrified"
    ]
   }
  },
@@ -1087,7 +1044,6 @@
    ],
    "scaling": {
     "cantripTiers": [
-     "1d8",
      "2d8",
      "3d8",
      "4d8"
@@ -1257,7 +1213,6 @@
    ],
    "scaling": {
     "cantripTiers": [
-     "1d8",
      "2d8",
      "3d8",
      "4d8"

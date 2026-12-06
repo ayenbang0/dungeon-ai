@@ -2332,7 +2332,18 @@
     ],
     [
      "Spit Poison",
-     "Ranged weapon attack, +8 to hit, range 15/30 ft., one creature. Hit: the target makes a DC 15 Constitution save, taking 10d8 poison damage on a failure or half as much on a success."
+     "Ranged weapon attack, +8 to hit, range 15/30 ft., one creature. Hit: the target makes a DC 15 Constitution save, taking 10d8 poison damage on a failure or half as much on a success.",
+     {
+      "attack": {
+       "damage": [
+        {
+         "dice": "10d8",
+         "type": "poison"
+        }
+       ]
+      },
+      "extra": "the target must make a DC 15 Constitution saving throw, taking 10d8 poison damage on a failure or half as much on a success"
+     }
     ]
    ],
    "spellcasting": {

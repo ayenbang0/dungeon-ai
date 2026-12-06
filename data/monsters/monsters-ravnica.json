@@ -8065,9 +8065,7 @@
     "darkvision 120 ft."
    ],
    "passivePerception": 17,
-   "languages": [
-    "-"
-   ],
+   "languages": [],
    "cr": "9",
    "xp": 5000,
    "traits": [
@@ -9346,9 +9344,7 @@
     "tremorsense 60 ft."
    ],
    "passivePerception": 11,
-   "languages": [
-    "-"
-   ],
+   "languages": [],
    "cr": "14",
    "xp": 11500,
    "traits": [

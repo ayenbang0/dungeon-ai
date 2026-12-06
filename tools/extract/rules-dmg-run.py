@@ -49,24 +49,27 @@ EXPECTED = [
     "Combat", "Chases", "Siege Equipment", "Diseases", "Poisons", "Madness", "Experience Points",
     "Ability Options", "Adventuring Options", "Combat Options", "Creating a Monster", "Creating a Spell",
     "Creating a Magic Item", "Creating New Character Options",
-    "Appendix A: Random Dungeons", "Starting Area", "Doors", "Chambers", "Stairs", "Connecting Areas",
-    "Stocking a Dungeon", "Appendix B: Monster Lists", "Appendix C: Maps", "Appendix D: Dungeon Master Inspiration",
+    "Appendix B: Monster Lists", "Appendix C: Maps", "Appendix D: Dungeon Master Inspiration",
+    # Combat Options subsections (DMG PDF p270-273) and Creating a Monster subsections (p274-281).
+    "Initiative Variants", "Action Options", "Hitting Cover", "Cleaving through Creatures", "Injuries",
+    "Massive Damage", "Morale", "Creating Quick Monster Stats", "Creating a Monster Stat Block", "Monster Features",
 ]
+# Appendix A (Random Dungeons) lives only in rules-dmg-world; it was duplicated here before (see notes).
 
 
 def build():
     summaries = load_summaries(UNIT)
     entries = []
     for key, s in summaries.items():
-        title = TITLES[key]
+        title = s.get("title") or TITLES[key]
         entries.append({
             "id": key,
             "title": title,
-            "tags": ["running-the-game"],
+            "tags": s.get("tags", ["running-the-game"]),
             "text": s["text"],
             "tables": s.get("tables", []),
             "source": {"book": BOOK, "page": s["page"]},
-            "also": [],
+            "also": [{"book": BOOK, "page": p} for p in s.get("also", [])],
         })
     return entries
 

@@ -148,3 +148,11 @@ Also image-checked:
   Djinni scimitar), exist only in the text and extra.
 - **Summaries are own words,** written from the stat blocks and lore pages. Lore flavour was condensed, not checked
   sentence by sentence against the book.
+
+## Fix pass (2026-12-06)
+- Added the same parser rules as mm-1: trailing AC text, rejoined save abbreviations, and the hit clause cut at
+  the save clause. The output is byte-identical to before. No mm-2 block was affected.
+- **Spot checks against the page image:** Fire Giant p155, Frost Giant p156, Drow Elite Warrior p129, Adult
+  Bronze Dragon p109, Flumph p136.
+  - The Flumph's acid damage is printed as "plus" damage on a hit, so it rightly stays in `damage`.
+  - Every field matches.

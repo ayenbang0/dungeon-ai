@@ -324,3 +324,23 @@ Every other change is listed with its page:
 - **Yuan-ti Pureblood** p311: skills {} → {"Deception": 6, "Perception": 3, "Stealth": 3}; traits + Innate Spellcasting; Shortbow attack {"kind": "ranged", "toHit": 3, "damage": [{"dice": "1d6+1", "type": "piercing"}, {"dice": "2d6", "type": "poison"}], "range": "range80/320ft"} → {"kind": "ranged", "toHit": 3, "range": "80/320ft", "damage": [{"dice": "1d6+1", "type": "piercing"}, {"dice": "2d6", "type": "poison"}]}
 - **Zombie** p317: saves {} → {"wis": 0}; conditionImmunities [] → ["poisoned"]; languages ["understands the languages it knew in life but\ncan't speak"] → ["understands the languages it knew in life but can't speak"]
 
+
+## Fix pass (2026-12-06)
+- **AC regex.** The AC regex now accepts a stray "." between the number and "(". Xorn (p305) gains its
+  "natural armor" note. Trailing text after the parenthesis joins the note, as in mm-1.
+- **Save-only damage.** The hit's damage clause stops at the save clause, so poison dice that apply only on a
+  failed save left `damage` and remain in `extra`. Affected attacks:
+  - Assassin (Shortsword and Light Crossbow);
+  - Giant Centipede;
+  - Giant Poisonous Snake;
+  - Giant Scorpion (Sting);
+  - Giant Spider (p329, image-checked);
+  - Giant Wasp;
+  - Giant Wolf Spider;
+  - Phase Spider;
+  - Poisonous Snake;
+  - Scorpion and Spider (p338, image-checked).
+  The Poisonous Snake, Scorpion and Spider print a flat "1 piercing damage" on a hit. Those now store damage
+  dice "1" piercing; before, the save dice had been taken as their hit damage.
+- **Spot checks against the page image:** Satyr p268, Skeleton p273, Wight p301, Killer Whale p332, Warhorse
+  Skeleton p274. Each field matches.

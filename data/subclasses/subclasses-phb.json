@@ -345,7 +345,7 @@
     {
      "level": 3,
      "name": "Circle Spells",
-     "text": "Your homeland (arctic, coast, desert, forest, grassland, mountain, swamp, or Underdark) grants bonus prepared spells at 3rd, 5th, 7th, and 9th level that do not count against your prepared total; off-list spells count as druid spells for you."
+     "text": "Pick the land where you became a druid; its spells become always prepared at druid levels 3/5/7/9 (two each), don't count against your prepared total, and count as druid spells. Arctic: hold person, spike growth; sleet storm, slow; freedom of movement, ice storm; commune with nature, cone of cold. Coast: mirror image, misty step; water breathing, water walk; control water, freedom of movement; conjure elemental, scrying. Desert: blur, silence; create food and water, protection from energy; blight, hallucinatory terrain; insect plague, wall of stone. Forest: barkskin, spider climb; call lightning, plant growth; divination, freedom of movement; commune with nature, tree stride. Grassland: invisibility, pass without trace; daylight, haste; divination, freedom of movement; dream, insect plague. Mountain: spider climb, spike growth; lightning bolt, meld into stone; stone shape, stoneskin; passwall, wall of stone. Swamp: darkness, Melf's acid arrow; water walk, stinking cloud; freedom of movement, locate creature; insect plague, scrying. Underdark: spider climb, web; gaseous form, stinking cloud; greater invisibility, stone shape; cloudkill, insect plague."
     },
     {
      "level": 6,
@@ -363,75 +363,7 @@
      "text": "When a beast or plant attacks you, it must pass a Wisdom save against your spell save DC or pick another target or miss automatically; success grants 24-hour immunity, and the attacker senses the effect first."
     }
    ],
-   "grantedSpells": [
-    {
-     "level": 3,
-     "spells": [
-      "hold person",
-      "spike growth",
-      "mirror image",
-      "misty step",
-      "blur",
-      "silence",
-      "barkskin",
-      "spider climb",
-      "invisibility",
-      "pass without trace",
-      "darkness",
-      "Melf's acid arrow",
-      "web"
-     ]
-    },
-    {
-     "level": 5,
-     "spells": [
-      "sleet storm",
-      "slow",
-      "water breathing",
-      "water walk",
-      "create food and water",
-      "protection from energy",
-      "call lightning",
-      "plant growth",
-      "daylight",
-      "haste",
-      "lightning bolt",
-      "meld into stone",
-      "stinking cloud",
-      "gaseous form"
-     ]
-    },
-    {
-     "level": 7,
-     "spells": [
-      "freedom of movement",
-      "ice storm",
-      "control water",
-      "blight",
-      "hallucinatory terrain",
-      "divination",
-      "stone shape",
-      "stoneskin",
-      "locate creature",
-      "greater invisibility"
-     ]
-    },
-    {
-     "level": 9,
-     "spells": [
-      "commune with nature",
-      "cone of cold",
-      "conjure elemental",
-      "scrying",
-      "insect plague",
-      "wall of stone",
-      "dream",
-      "tree stride",
-      "passwall",
-      "cloudkill"
-     ]
-    }
-   ],
+   "grantedSpells": [],
    "summary": "Mystic keepers of sacred groves and the Old Faith whose magic mirrors their homeland's terrain. They recover spells in meditation, stride unhindered, and turn beasts aside.",
    "source": {
     "book": "player-s-handbook",
@@ -1753,28 +1685,28 @@
      ]
     },
     {
-     "level": 2,
+     "level": 3,
      "spells": [
       "calm emotions",
       "phantasmal force"
      ]
     },
     {
-     "level": 3,
+     "level": 5,
      "spells": [
       "blink",
       "plant growth"
      ]
     },
     {
-     "level": 4,
+     "level": 7,
      "spells": [
       "dominate beast",
       "greater invisibility"
      ]
     },
     {
-     "level": 5,
+     "level": 9,
      "spells": [
       "dominate person",
       "seeming"
@@ -1827,28 +1759,28 @@
      ]
     },
     {
-     "level": 2,
+     "level": 3,
      "spells": [
       "blindness/deafness",
       "scorching ray"
      ]
     },
     {
-     "level": 3,
+     "level": 5,
      "spells": [
       "fireball",
       "stinking cloud"
      ]
     },
     {
-     "level": 4,
+     "level": 7,
      "spells": [
       "fire shield",
       "wall of fire"
      ]
     },
     {
-     "level": 5,
+     "level": 9,
      "spells": [
       "flame strike",
       "hallow"
@@ -1896,28 +1828,28 @@
      ]
     },
     {
-     "level": 2,
+     "level": 3,
      "spells": [
       "detect thoughts",
       "phantasmal force"
      ]
     },
     {
-     "level": 3,
+     "level": 5,
      "spells": [
       "clairvoyance",
       "sending"
      ]
     },
     {
-     "level": 4,
+     "level": 7,
      "spells": [
       "dominate beast",
       "Evard's black tentacles"
      ]
     },
     {
-     "level": 5,
+     "level": 9,
      "spells": [
       "dominate person",
       "telekinesis"

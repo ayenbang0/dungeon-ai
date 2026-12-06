@@ -2549,5 +2549,100 @@
    "intrigue"
   ],
   "text": "Difficulty: hard. A popular tavern (for example the Cloak & Dagger) fronts a secret organization the characters want to join or infiltrate; the puzzle is how they get a foot in the door. Solution and hint checks are in the book."
+ },
+ "tce-puzzle-handouts": {
+  "title": "Puzzle Handouts",
+  "book": "t",
+  "page": 190,
+  "tags": [
+   "puzzles",
+   "dm-tools",
+   "handouts"
+  ],
+  "text": "Six player handouts for the puzzles earlier in the chapter, printed on pages the book allows to be photocopied for personal use. Each shows the players what their characters see; the solutions stay with the puzzle entries.",
+  "tables": [
+   {
+    "name": "Puzzle Handouts",
+    "columns": [
+     "Handout",
+     "Puzzle",
+     "What it shows",
+     "Page"
+    ],
+    "rows": [
+     [
+      "1",
+      "Reckless Steps",
+      "A grid of lettered floor tiles, 12 columns by 14 rows, for the word search",
+      "190"
+     ],
+     [
+      "2",
+      "Skeleton Keys",
+      "Four skull-headed keys with differently notched bits",
+      "191"
+     ],
+     [
+      "3",
+      "Four by Four",
+      "A four-by-four block of floor tiles marked with Roman numerals",
+      "191"
+     ],
+     [
+      "4",
+      "Illusive Island",
+      "An island map with a ship, compass rose and landmark symbols",
+      "192"
+     ],
+     [
+      "5",
+      "Material Components",
+      "A sheet linking spell names to material components, with scattered letters between the two lists",
+      "193"
+     ],
+     [
+      "6",
+      "Four Elements",
+      "A row of elemental triangle tiles with gaps to fill, plus four loose tiles",
+      "193"
+     ]
+    ]
+   }
+  ]
+ },
+ "xgte-magic-item-tables": {
+  "title": "Magic Item Tables",
+  "book": "x",
+  "page": 141,
+  "tags": [
+   "magic-items",
+   "treasure",
+   "minor-items",
+   "major-items",
+   "table"
+  ],
+  "text": "XGtE sorts the DMG magic items and its own common items into minor items and major items, each split by rarity; every row gives the item's type and whether it needs attunement (with any class or creature restriction). Artifacts are left out. Use these lists with the Magic Items Awarded by Tier and by Rarity tables (Awarding Magic Items) to pick items by hand instead of rolling. Recharging without a dawn: on a plane with no dawn the DM picks a time every 24 hours when dawn-recharging items regain their uses, and on any world the DM may pick another time such as noon, sunset or midnight."
+ },
+ "xgte-creating-additional-common-items": {
+  "title": "Creating Additional Common Items",
+  "book": "x",
+  "page": 141,
+  "tags": [
+   "magic-items",
+   "common-items",
+   "design"
+  ],
+  "text": "Sidebar: the DMG's chapter 7 Special Features tables can inspire new common items. For example, the minor property table could give an item that lets its user speak and understand Goblin (Language), one that glows near fiends (Sentinel), or one that carries the user's voice over a long distance (War Leader)."
+ },
+ "xgte-character-names": {
+  "title": "Character Names",
+  "book": "x",
+  "page": 176,
+  "tags": [
+   "character-creation",
+   "names",
+   "random-tables"
+  ],
+  "text": "Name tables for when a name is needed on the spot, whether for a player character, an NPC, a monster or a place: pick one or roll d100. Nonhuman tables cover the Player's Handbook races (given names by sex or age, plus clan or family names, and tiefling virtue names); human tables cover real-world ethnic or language groups, mostly from antiquity and the Middle Ages, split into female and male. A character's name need not come from their own race's table: someone raised among another people may carry that people's name, and a DM may decide that a race in the campaign follows a human culture's naming."
  }
 }

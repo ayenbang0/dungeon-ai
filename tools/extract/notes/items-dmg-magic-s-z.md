@@ -35,3 +35,6 @@ Eye and Hand of Vecna, Orb of Dragonkind, Moonblade + its properties table).
 - Scarab of Protection (12 charges, crumbles — never regains).
 - Talisman of Pure Good / Ultimate Evil (no regain sentence on p207).
 - Sword of Kas has no charges entry (1/day-style abilities, no charge pool).
+
+## Fixes 2026-12-06 (data worker)
+- Artifact property tables (Minor/Major Beneficial/Detrimental, pp.219-220): row texts were OCR-damaged verbatim book text ("OM" for DM, "ld6", "yo ur", a prose paragraph glued to Minor Beneficial 91-00). Row texts now come from `rows` in the summaries file, condensed in own words with every number checked on the page; the parser still finds the row ranges in the page text and asserts they equal the summary's keys.

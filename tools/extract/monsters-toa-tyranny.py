@@ -1612,6 +1612,28 @@ VARIES = "varies (the creature's chosen resistance type)"
 RENAME = {(ROT, "Rath Modar"): "Rath Modar (Rise of Tiamat)"}
 MERGE = {(ROT, "Dragonclaw"), (ROT, "Guard Drake")}
 
+# Catalog collisions (2026-12-06). src/engine/data.ts indexes every monster file by normalized name (+ aliases) and
+# the first file in sorted order wins; this file sorts before monsters-volo and monsters-wdh-wsc, after monsters-mm-*.
+# - SAME_AS_VOLO: printed with the same statistics in Volo's Guide to Monsters (structured fields compared with the
+#   monsters-volo entries; Quetzalcoatlus checked on ToA p231 and Volo p141 images). Not stored here: the Volo entry
+#   (the bestiary) serves the name. Their names leave `expected`.
+# - COLLISION_RENAME: different statistics from a same-named block in another unit; stored under a distinct
+#   primary name (used in `expected` in place of the printed title). The books name no individual for these, so
+#   the printed title is qualified with the book:
+#   Acererak: ToA p210 archlich block (CR 23) vs the Monster Manual demilich variant "Acererak" (p50, monsters-mm-1);
+#   Champion: ToA p217 has a shortbow (1d6 + 2) where Volo p213 has a light crossbow (1d8 + 2);
+#   Guard Drake: HotDQ p92 (= RoT) has lightning resistance, Volo p159 has none.
+# - COLLISION_ALIASES: aliases another unit used to carry for a block stored only here (Volo in monsters-wdh-wsc,
+#   the same statistics as WDH p219; that copy is no longer stored).
+SAME_AS_VOLO = {"Bodak", "Brontosaurus", "Deinonychus", "Dimetrodon", "Firenewt Warlock of Imix", "Firenewt Warrior",
+                "Flail Snail", "Froghemoth", "Giant Strider", "Girallon", "Grung", "Grung Elite Warrior",
+                "Grung Wildling", "Hadrosaurus", "Kobold Inventor", "Kobold Scale Sorcerer", "Quetzalcoatlus",
+                "Stegosaurus", "Thorny", "Vegepygmy", "Vegepygmy Chief", "Velociraptor", "Yuan-ti Broodguard",
+                "Yuan-ti Nightmare Speaker"}
+COLLISION_RENAME = {"Acererak": "Acererak (Tomb of Annihilation)", "Champion": "Champion (Tomb of Annihilation)",
+                    "Guard Drake": "Guard Drake (Tyranny of Dragons)"}
+COLLISION_ALIASES = {'Volothamp "Volo" Geddarm': ["Volothamp Geddarm", "Volo"]}
+
 # Per-item parsing overrides: (monster, item) -> options.
 #   noAttack / noSave: the item text holds several alternative attacks or saves (option lists).
 OVERRIDES = {
@@ -1620,6 +1642,8 @@ OVERRIDES = {
     # The bite's DC 20 Constitution save is the froghemoth's own save to keep swallowed creatures down.
     ("Froghemoth", "Bite"): {"noSave": True},
     # extra: rider text stored on the parsed attack.
+    ("Champion", "Greatsword"): {"extra": "plus 2d6 slashing damage while the champion has more than half its hit points"},
+    ("Champion", "Shortbow"): {"extra": "plus 2d6 piercing damage while the champion has more than half its hit points"},
     ("Tiamat", "Bite"): {"extra": "the 4d6 rider is acid (black head), lightning (blue), poison (green), fire (red) "
                                   "or cold (white); the first printed type is stored"},
 }
@@ -1652,7 +1676,9 @@ ACCEPT = {
 
 # ToA contents-page OCR repairs (PDF p4 'Stat Blocks' list).
 TOA_CONTENTS_FIX = {"Firenewt Warlock of !mix": "Firenewt Warlock of Imix", "Tri·flower Frond": "Tri-flower Frond",
-                    "Veloclraptor": "Velociraptor"}
+                    "Veloclraptor": "Velociraptor",
+                    # the text layer drops the accent; the contents page image (PDF p4) prints "Mwaxanaré"
+                    "Mwaxanare": "Mwaxanaré"}
 # HotDQ / RoT heading repairs after de-spacing ('T a l is t h e W h it e', 'D r a g On w in g').
 HEADING_FIX = {"Talisthe White": "Talis the White", "Drag Onwing": "Dragonwing"}
 
@@ -1863,6 +1889,9 @@ def parse_attack(text):
         return None, False
     head, _, hit = text[m.start():].partition("Hit: ")
     seg = re.split(r" or |, and |\. ", hit)[0] if hit else ""
+    # a conditional rider (', plus 7 (2d6) slashing damage if the champion has more than half ...') stays in the
+    # text only, like the other conditional riders
+    seg = re.split(r",? plus (?=\d+ \([^)]*\) \w+ damage (?:if|when|while|against) )", seg)[0]
     dmg = parse_damage(seg)
     # 'X slashing, or Y slashing [when|if] used with two hands, plus Z fire damage': the rider applies to both grips
     rider = re.search(r"with two hands, plus (\d+ \([^)]*\) \w+ damage)", hit.split(". ")[0]) if hit else None
@@ -2260,6 +2289,16 @@ def main():
         raise SystemExit(f"expected names without an entry: {missing}")
     extra = sorted(e["name"] for e in entries if common_norm(e["name"]) not in {common_norm(n) for n in all_expected})
     print(f"entries {len(entries)}; expected names {len(set(all_expected))}; entries not in expected: {extra}")
+    # catalog collisions (see SAME_AS_VOLO / COLLISION_RENAME above)
+    for n in SAME_AS_VOLO | set(COLLISION_RENAME) | set(COLLISION_ALIASES):
+        if n not in by_name:
+            raise SystemExit(f"collision list names {n}, which has no entry")
+    entries = [e for e in entries if e["name"] not in SAME_AS_VOLO]
+    for e in entries:
+        e["aliases"] += [a for a in COLLISION_ALIASES.get(e["name"], []) if a not in e["aliases"]]
+        e["name"] = COLLISION_RENAME.get(e["name"], e["name"])
+    all_expected = [COLLISION_RENAME.get(n, n) for n in all_expected if n not in SAME_AS_VOLO]
+    print(f"dropped {len(SAME_AS_VOLO)} blocks equal to Volo's Guide; renamed {len(COLLISION_RENAME)}")
     common.write_unit(CATEGORY, UNIT, BOOKS, all_expected, entries)
 
 

@@ -81,7 +81,9 @@ def main():
             for sp in spells:
                 if nospace(sp) not in raw_nospace:
                     raise SystemExit(f"spell not found in raw text: {name}/{sp}")
-            gspells.append({"level": lvl, "spells": spells})
+            # Warlock expanded-spell tables (XGtE PDF p.55-56) are printed by spell level; store the warlock
+            # class level at which that spell level opens (2n-1), as every other subclass unit does.
+            gspells.append({"level": 2 * lvl - 1 if cls == "Warlock" else lvl, "spells": spells})
         if len(s["summary"].split()) > 75:
             raise SystemExit(f"summary too long: {name}")
         entries.append({

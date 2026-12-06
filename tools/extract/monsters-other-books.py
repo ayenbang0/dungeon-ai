@@ -11,8 +11,12 @@ or action; spell lists continue on lines indented by two spaces. '@' lines are e
 text:
   @base spell=N [ac=..] [hp=..]   summon-spell spirit (Tasha's ch. 3): store AC/HP at the spell's base level N;
                                   hp= picks one printed form value where the block prints several
-  @class <class>=<lvl> pb=<n> hp=<n> [ac=<n>]   class companion: store AC/HP at the class level where the
-                                  feature is gained (checked against the printed formula)
+  @class <class>=<lvl> pb=<n> hp=<n> [ac=<n>] [intmod=0]   class companion: store AC/HP at the class level where
+                                  the feature is gained (checked against the printed formula); intmod=0 marks a
+                                  block whose hit points add "your Intelligence modifier": the stored number
+                                  leaves that term out (adds 0), and the Scaling Statistics trait says so.
+                                  Saves/skills printed "+N plus PB" / "+N plus PB x 2" and passive Perception
+                                  "10 + (PB x 2)" are stored with the @class pb.
   @speed k=v; ...                 speeds of blocks whose Speed line has form-only modes ('fly (Air only)')
   @pb N                           printed proficiency bonus of a block without a challenge rating
   @nochallenge                    the block prints no Challenge line
@@ -55,6 +59,14 @@ CENSUS = {
 }
 # PHB appendix D blocks whose printed numbers, traits and actions match the Monster Manual block (checked
 # against the MM page images; see the notes for the list of extraction defects found in the MM units)
+# Catalog collisions (2026-12-06): src/engine/data.ts indexes every monster file by normalized name (+ aliases);
+# the first file in sorted order wins and a later entry with a taken primary name is dropped as a duplicate.
+# - SAME_AS_MTOF: the Tortle Package blocks reprinted with the same statistics in Mordenkainen's Tome of Foes
+#   (monsters-mtof, p243; compared field by field incl. spell lists). Not stored; their names leave `expected`.
+# - PHB blocks that differ from the Monster Manual are stored under the primary name "<name> (Player's Handbook)"
+#   (the book names no individual), which replaces the printed title in `expected`, so the plain name stays the
+#   Monster Manual's (monsters-mm-* sort first) and the PHB variant is reachable.
+SAME_AS_MTOF = {"Tortle", "Tortle Druid"}
 PHB_SAME_AS_MM = {"Bat", "Black Bear", "Brown Bear", "Cat", "Dire Wolf", "Frog", "Giant Spider", "Hawk (Falcon)",
                   "Imp", "Lion", "Mastiff", "Panther", "Poisonous Snake", "Quasit", "Rat", "Raven", "Reef Shark",
                   "Riding Horse", "Skeleton", "Sprite", "Warhorse", "Wolf", "Zombie"}
@@ -292,7 +304,7 @@ Force-Empowered Rend. Melee Weapon Attack: your spell attack modifier to hit, re
 Repair (3/Day). The magical mechanisms inside the defender restore 2d8 + PB hit points to itself or to one construct or object within 5 feet of it.
 REACTIONS
 Deflect Attack. The defender imposes disadvantage on the attack roll of one creature it can see that is within 5 feet of it, provided the attack roll is against a creature other than the defender.
-@skip Hit points depend on the artificer's Intelligence modifier, which the book leaves to the player, so no base hit-point number can be stored without inventing one.
+@class artificer=3 pb=2 hp=17 intmod=0
 === Homunculus Servant | tasha-s-cauldron-of-everything | 23
 Tiny construct
 Armor Class 13 (natural armor)
@@ -312,7 +324,7 @@ ACTIONS
 Force Strike. Ranged Weapon Attack: your spell attack modifier to hit, range 30 ft., one target you can see. Hit: 1d4 + PB force damage.
 REACTIONS
 Channel Magic. The homunculus delivers a spell you cast that has a range of touch. The homunculus must be within 120 feet of you.
-@skip Hit points depend on the artificer's Intelligence modifier, which the book leaves to the player, so no base hit-point number can be stored without inventing one.
+@class artificer=2 pb=2 hp=3 intmod=0
 === Dancing Item | tasha-s-cauldron-of-everything | 30
 Large or smaller construct
 Armor Class 16 (natural armor)
@@ -1163,6 +1175,17 @@ def parse_hp(s, name, d):
         else:
             raise SystemExit(f"{name}: several printed hit-point values {cands}; give @base hp=")
         return {"average": value, "dice": str(value)}, s
+    # 'N + your Intelligence modifier + [five times] your artificer level': stored without the Intelligence term
+    m = re.match(r"(\d+) \+ your Intelligence modifier \+ (?:(four|five) times )?your (\w+) level", s)
+    if m and "class" in d:
+        if d.get("intmod") != 0:
+            problem(f"{name}: hit points add the Intelligence modifier; mark the block @class ... intmod=0")
+        if m.group(3) != d["class"][0]:
+            problem(f"{name}: hit points scale with {m.group(3)} level but @class names {d['class'][0]}")
+        value = int(m.group(1)) + TIMES.get(m.group(2), 1) * d["class"][1]
+        if d.get("hp") != value:
+            problem(f"{name}: @class hp={d.get('hp')} but the printed formula (Intelligence term left out) gives {value}")
+        return {"average": value, "dice": str(value)}, s
     m = re.match(r"(\d+) \+ (four|five) times your (\w+) level", s)
     if m and "class" in d:
         if m.group(3) != d["class"][0]:
@@ -1212,26 +1235,36 @@ def parse_abilities(s, name, accept):
     return out
 
 
-def parse_mod_list(s, name):
+def plus_pb(m, name, pb, part):
+    """value of '+N', '+N plus PB' or '+N plus PB x 2' (group 2 = N, group 3 = ' plus PB...' or None)."""
+    v = int(m.group(2))
+    if m.group(3):
+        if pb is None:
+            raise SystemExit(f"{name}: {part!r} needs a proficiency bonus (@class pb=)")
+        v += pb * (2 if m.group(3).endswith("x 2") else 1)
+    return v
+
+
+def parse_mod_list(s, name, pb=None):
     out = {}
     for part in s.split(", "):
-        m = re.fullmatch(r"([A-Za-z]+) ([+-]\d+)", part)
+        m = re.fullmatch(r"([A-Za-z]+) ([+-]\d+)( plus PB(?: x 2)?)?", part)
         if not m:
             raise SystemExit(f"{name}: unparsed modifier {part!r}")
-        out[m.group(1)[:3].lower()] = int(m.group(2))
+        out[m.group(1)[:3].lower()] = plus_pb(m, name, pb, part)
     return out
 
 
-def parse_skills(s, name):
+def parse_skills(s, name, pb=None):
     out, note = {}, None
     pm = re.fullmatch(r"(.*?) \(([^)]*)\)", s)
     if pm:  # PHB sprite: 'Stealth +8 (the check is made with disadvantage if the sprite is flying)'
         s, note = pm.group(1), pm.group(2)
     for part in s.split(", "):
-        m = re.fullmatch(r"([A-Za-z ]+) ([+-]\d+)", part)
+        m = re.fullmatch(r"([A-Za-z ]+?) ([+-]\d+)( plus PB(?: x 2)?)?", part)
         if not m:
             raise SystemExit(f"{name}: unparsed skill {part!r}")
-        out[m.group(1)] = int(m.group(2))
+        out[m.group(1)] = plus_pb(m, name, pb, part)
     return out, note
 
 
@@ -1250,12 +1283,17 @@ def split_items(s):
     return out
 
 
-def parse_senses(s, name):
-    m = re.search(r"(?:^|, )passive Perception (\d+)$", s)
+def parse_senses(s, name, pb=None):
+    m = re.search(r"(?:^|, )passive Perception (\d+)( \+ \(PB x 2\))?$", s)
     if not m:
         raise SystemExit(f"{name}: no passive Perception in {s!r}")
     rest = s[: m.start()]
-    return ([p.strip() for p in rest.split(", ")] if rest else []), int(m.group(1))
+    pp = int(m.group(1))
+    if m.group(2):
+        if pb is None:
+            raise SystemExit(f"{name}: passive Perception formula needs @class pb=")
+        pp += 2 * pb
+    return ([p.strip() for p in rest.split(", ")] if rest else []), pp
 
 
 def parse_languages(s):
@@ -1430,9 +1468,9 @@ def parse_block(block, summ, accept, aliases):
         d.update(parse_directive_kv(dirs["base"]))
     if "class" in dirs:
         kv = parse_directive_kv(dirs["class"])
-        cls = [k for k in kv if k not in ("pb", "hp", "ac")][0]
+        cls = [k for k in kv if k not in ("pb", "hp", "ac", "intmod")][0]
         d["class"] = (cls, kv[cls])
-        d.update({k: v for k, v in kv.items() if k in ("pb", "hp", "ac")})
+        d.update({k: v for k, v in kv.items() if k in ("pb", "hp", "ac", "intmod")})
     size, typ, tags, align = parse_kind(lines[0], name)
     stat, items = {}, []
     section = "traits"
@@ -1473,14 +1511,14 @@ def parse_block(block, summ, accept, aliases):
             problem(f"{name}: printed proficiency bonus {d['pb']} vs CR {cr}")
         d["pb"] = prof_for_cr(cr)
     pb = d.get("pb")  # None for the spell-scaled spirits ('equals your bonus')
-    senses, pp = parse_senses(stat["Senses"], name)
+    senses, pp = parse_senses(stat["Senses"], name, pb)
     ac, ac_formula = parse_ac(stat["Armor Class"], name, d)
     hp, hp_formula = parse_hp(stat["Hit Points"], name, d)
     speed, speed_note = parse_speed(stat["Speed"], name, dirs.get("speed"))
-    skills, skill_note = parse_skills(stat["Skills"], name) if "Skills" in stat else ({}, None)
+    skills, skill_note = parse_skills(stat["Skills"], name, pb) if "Skills" in stat else ({}, None)
     e = {"name": name, "aliases": list(aliases), "size": size, "type": typ, "tags": tags, "alignment": align,
          "ac": ac, "hp": hp, "speed": speed, "abilities": parse_abilities("STR " + stat["STR"], name, accept),
-         "saves": parse_mod_list(stat["Saving Throws"], name) if "Saving Throws" in stat else {},
+         "saves": parse_mod_list(stat["Saving Throws"], name, pb) if "Saving Throws" in stat else {},
          "skills": skills,
          "vulnerabilities": split_items(stat.get("Damage Vulnerabilities", "")),
          "resistances": split_items(stat.get("Damage Resistances", "")),
@@ -1727,6 +1765,10 @@ def mm_differences(e, mm):
     return x, diffs
 
 
+def phb_name(n):
+    return f"{n} ({BOOK_LABEL[PHB]})"
+
+
 def main():
     summaries = common.load_summaries(UNIT).get("monsters", {})
     blocks = []
@@ -1745,12 +1787,17 @@ def main():
             e, _ = parse_block(b, dummy_summary(b), ACCEPT.get(b["name"], set()), [])
             phb_same.append(b["name"])
             continue
-        aliases = [f"{b['name']} ({BOOK_LABEL[PHB]})"] if b["book"] == PHB else []
-        e, extra = parse_block(b, summaries.get(b["name"]), ACCEPT.get(b["name"], set()), aliases)
+        if b["book"] == TORTLE and b["name"] in SAME_AS_MTOF:
+            skipped.append(b["name"] + " (same as MToF)")
+            continue
+        e, extra = parse_block(b, summaries.get(b["name"]), ACCEPT.get(b["name"], set()), [])
+        if b["book"] == PHB:
+            e["name"] = phb_name(b["name"])
         if extra["speed_note"] or extra["skill_note"]:
             problem(f"{b['name']}: printed {extra} cannot be stored in the entry fields")
         entries.append(e)
-    extra_summ = set(summaries) - {e["name"] for e in entries}
+    extra_summ = set(summaries) - {e["name"] for e in entries} - {n for n in names if phb_name(n) in
+                                                                  {e["name"] for e in entries}} - SAME_AS_MTOF
     if extra_summ:
         problem(f"summaries for monsters not stored: {sorted(extra_summ)}")
     expected = []
@@ -1768,7 +1815,8 @@ def main():
             problem(f"{book}: census {ac} AC lines / {kinds} type lines / {len(in_raw)} RAW blocks, "
                     f"expected {n_ac}/{n_kind}/{n_img}")
         print(f"{book}: {len(listed)} listed, {len(in_raw)} RAW blocks, census {ac} AC lines / {kinds} type lines")
-        expected += [n for n in listed if n not in PHB_SAME_AS_MM or book != PHB]
+        expected += [phb_name(n) if book == PHB else n for n in listed
+                     if not (book == PHB and n in PHB_SAME_AS_MM) and not (book == TORTLE and n in SAME_AS_MTOF)]
     if os.environ.get("MMDIFF") == "1":
         for b in blocks:
             if b["book"] != PHB:

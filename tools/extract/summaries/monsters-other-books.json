@@ -296,6 +296,25 @@
     "Keen Smell": "Advantage on Wisdom (Perception) checks that rely on smell.",
     "Pounce": "After moving at least 20 feet straight at a creature right before hitting it with a claw, the target must pass a DC 13 Strength save or be knocked prone; it can then make one bite attack against the prone target as a bonus action."
    }
+  },
+  "Steel Defender": {
+   "summary": "Construct companion built by a Battle Smith artificer (3rd level). It shares the artificer's initiative and acts right after the artificer, takes the Dodge action unless the artificer spends a bonus action to command it, uses the artificer's spell attack modifier and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Vigilant": "It can't be surprised.",
+    "Force-Empowered Rend": "Melee weapon attack using the artificer's spell attack modifier, reach 5 ft., one target the artificer can see. Hit: 1d8 + PB force damage.",
+    "Repair (3/Day)": "Restores 2d8 + PB hit points to itself or to one construct or object within 5 feet.",
+    "Deflect Attack": "Imposes disadvantage on the attack roll of a creature it can see within 5 feet when that attack targets someone other than the defender."
+   },
+   "scaling": "Hit points are 2 + the artificer's Intelligence modifier + five times the artificer's level (d8 Hit Dice equal to that level); proficiency bonus equals the artificer's. Stored values are for a 3rd-level artificer (proficiency bonus +2) and leave out the Intelligence modifier, which must be added: 17 hit points. Saving throws, skills and passive Perception are stored with that proficiency bonus applied."
+  },
+  "Homunculus Servant": {
+   "summary": "Tiny construct an artificer makes with the Homunculus Servant infusion (available once Infuse Item is gained at 2nd level); its body forms around an infused gem or crystal. It shares the artificer's initiative and acts right after the artificer, takes the Dodge action unless the artificer spends a bonus action to command it, uses the artificer's spell attack modifier and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "text": {
+    "Evasion": "On a Dexterity save for half damage it takes none on a success and half on a failure; not while incapacitated.",
+    "Force Strike": "Ranged weapon attack using the artificer's spell attack modifier, range 30 ft., one target the artificer can see. Hit: 1d4 + PB force damage.",
+    "Channel Magic": "Delivers a touch-range spell the artificer casts, as long as it is within 120 feet of the artificer."
+   },
+   "scaling": "Hit points are 1 + the artificer's Intelligence modifier + the artificer's level (d4 Hit Dice equal to that level); proficiency bonus equals the artificer's. Stored values are for a 2nd-level artificer (proficiency bonus +2) and leave out the Intelligence modifier, which must be added: 3 hit points. Saving throws, skills and passive Perception are stored with that proficiency bonus applied."
   }
  }
 }

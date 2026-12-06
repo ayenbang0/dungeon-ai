@@ -2610,7 +2610,7 @@
        "title": "Theater: Spring",
        "location": "Pink Flumph, Castle Ward",
        "monsters": [],
-       "summary": "Plays Meet the Goodberrys and Kiss of the Lamia. A secret trapdoor in a dressing room (DC 20 Wisdom (Perception)) is a stone door with arcane lock (DC 30 Strength (Athletics) or knock) over a 30-foot shaft and a 100-foot passage to the Vault of Dragons. Wishes the faerie dragon casts mirror image and interferes if the party won't share the treasure.",
+       "summary": "Plays Meet the Goodberrys and Kiss of the Lamia. A secret trapdoor in a dressing room (DC 20 Wisdom (Perception)) is a stone door with arcane lock (DC 30 Strength (Athletics) or knock) over a 30-foot shaft and a 100-foot passage to the Vault of Dragons. Wishes, the theater's invisible violet faerie dragon, follows the party; once it learns of the gold it casts mirror image, demands a share of at least 5,000 gp and tips off the City Watch if refused.",
        "treasure": [
         "10d10 sp per lockbox during a show"
        ],

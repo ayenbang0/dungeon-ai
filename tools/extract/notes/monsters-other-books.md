@@ -1,9 +1,9 @@
 # monsters-other-books
 
-Status: DONE except 3 blocks that cannot be stored without inventing a number (listed in `expected`, so the
+Status: DONE except 1 block (Avatar of Death) that cannot be stored without inventing a number (listed in `expected`, so the
 validator reports them as missing — see "Not stored").
 
-Unit file: `data/monsters/monsters-other-books.json`, 33 entries, 36 expected names.
+Unit file: `data/monsters/monsters-other-books.json`, 33 entries, 34 expected names (see "Fix pass").
 Extractor: `tools/extract/monsters-other-books.py` (re-runnable, deterministic; run with `python3 -I`).
 Own-words text: `tools/extract/summaries/monsters-other-books.json`.
 The earlier anchor-grep parser of this unit (it also covered Ravnica) is gone; Guildmasters' Guide to Ravnica
@@ -184,3 +184,24 @@ express formula HP.
 - MM comparison: some MM blocks were compared on the MM text layer rather than on images, after a fuzzy-match
   screen. A wording difference that changes a rule could in principle hide in a trait the screen scored as
   similar. Every trait scored below 0.8 was read.
+
+## Fix pass (2026-12-06)
+This updates the Status line and the "Not stored" section above.
+- **Steel Defender (Tasha's p20) and Homunculus Servant (Tasha's p23) are now stored.**
+  - Their HP formula leaves the artificer's Intelligence modifier open. They are stored at the lowest level
+    that grants them, with the Int term left out (`@class` lines in RAW):
+    - Steel Defender: artificer 3, PB 2, HP 17 (= 2 + 5 x 3);
+    - Homunculus Servant: artificer 2, PB 2, HP 3 (= 1 + 2).
+  - The "+N plus PB" saves, skills and passive Perception are computed with that PB.
+  - This is a convention. The open Int term means the true HP is higher for any artificer with positive Int.
+- **Avatar of Death (DMG p164)** is still not stored. Its HP is half its summoner's maximum, so there is no
+  number to store. It stays in `expected`, and the validator reports it as the 1 missing name. Storing it needs
+  a schema field for formula HP.
+- **Catalog collisions.**
+  - The 8 PHB blocks that differ from the MM now have the primary name "<name> (Player's Handbook)" (PHB
+    pp 305-312), so the plain name stays the MM's.
+  - Tortle and Tortle Druid (Tortle Package p23) are no longer stored (`SAME_AS_MTOF`). Mordenkainen's Tome of
+    Foes p243 prints them with the same statistics, compared field by field including the spell lists.
+- **Counts:** 33 entries, 34 expected.
+- **Spot checks against the page image:** Topi (Tortle Package p22), Beast of the Land (Tasha's p62), Fey
+  Spirit (p113), Dancing Item (p30). Each field matches.

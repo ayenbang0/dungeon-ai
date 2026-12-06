@@ -130,8 +130,15 @@ PRINTED_ODDITIES = {
     "Oinoloth": ["hp bonus 60 vs 12 x con mod", "hit die d10 vs size medium"],
 }
 # Stat blocks the book prints without a value the schema requires; left out of the entries (name kept in expected).
-WITHHELD = {
-    "Sacred statue": "p195 prints no Challenge line (the statue is a vessel for an eidolon); cr/xp would be invented",
+WITHHELD = {}
+# Blocks printed without a Challenge line. Stored as cr "0" / xp 0, the convention of monsters-other-books for
+# blocks with no challenge rating (the schema has no "none"; xp 0 keeps them out of random encounters); the
+# summary must say so. The header is read up to the Languages line. "pb" is the proficiency bonus the printed
+# numbers use, for the formula checks only (it is not stored).
+NO_CHALLENGE = {
+    # p195: the statue is an object until an eidolon (CR 12, PB +4) inhabits it; Wis +8 and the +8 attacks
+    # are WIS/STR +4 plus PB 4
+    "Sacred statue": {"pb": 4},
 }
 
 
@@ -237,6 +244,7 @@ RE_SUBS = [
     (r"Cha\s+risma", "Charisma"),  # Demogorgon p145 "Cha-/risma" across a line break
     (r"\+l to hit", "+1 to hit"),  # Derro savant quarterstaff p160
     (r"within S feet", "within 5 feet"),  # White abishai Vicious Reprisal p164
+    (r"For every S feet the myrmidon moves in l\s", "For every 5 feet the myrmidon moves in 1 "),  # fire elemental myrmidon p204 (image)
     (r"sleep\s+Jl'l\s", "sleep\n"),  # Derro savant p160: scan speck after the 1st-level list
     (r"\+\s?S\)", "+5)"), (r"reach\s+1 (\d) ft", r"reach 1\1 ft"), (r"\+1 (\d) to hit", r"+1\1 to hit"), (r"reach S ft \.", "reach 5 ft."),
     (r"\+\s?l\s?(\d) to hit", r"+1\1 to hit"), (r"\bl 0 \((\d)", r"10 (\1"), (r"\blS \((\d)", r"15 (\1"), (r"\bMe lee Weapon", "Melee Weapon"),  # Hutijin p176, Zariel p181 (page images)
@@ -303,7 +311,8 @@ SPLITS = {
 # Stat-block lines the OCR gave a body-text font size (a stray glyph enlarged the line): (page, first 16 chars) -> kind.
 KIND_OVERRIDE = {(136, "Languages Abyssa"): "S", (168, "Terrifying Comma"): "S",
                  (174, "Regional Effects"): "B", (186, "Each drow noble "): "B",
-                 (214, "Word Is Law. Ine"): "B"}  # p174 Geryon's lair text, p186 drow house captain lore, p214 marut lore paragraph set in a heading-sized italic: not stat block
+                 (214, "Word Is Law. Ine"): "B",
+                 (204, "Water Susceptibi"): "S"}  # p204 fire elemental myrmidon's last trait is OCR-sized 10.0 (image: same size as its other traits); p174 Geryon's lair text, p186 drow house captain lore, p214 marut lore paragraph set in a heading-sized italic: not stat block
 # Pages where the stat block's italic trait/action paragraphs are set at up to this size (lore italics are larger).
 ITALIC_S_MAX = {140: 9.75, 170: 9.65, 180: 9.65}
 
@@ -584,12 +593,13 @@ def parse_header(name, span, typeline):
     return e, errs
 
 
-def check_header(e):
-    """Internal-consistency checks; returns a list of problems (empty = consistent)."""
+def check_header(e, no_cr=None):
+    """Internal-consistency checks; returns a list of problems (empty = consistent). no_cr: the NO_CHALLENGE spec
+    of a block printed without a Challenge line (its xp 0 is not checked; its printed PB is used)."""
     errs = [("missing " + k) for k in ("ac", "hp", "cr", "xp", "passivePerception") if e.get(k) is None]
     if errs:
         return errs
-    if e["xp"] not in (CR_XP.get(e["cr"]), MM_XP.get(e["cr"])):
+    if not no_cr and e["xp"] not in (CR_XP.get(e["cr"]), MM_XP.get(e["cr"])):
         errs.append("CR %s vs XP %s" % (e["cr"], e["xp"]))
     hm = re.match(r"^(\d+)d(\d+)([+-]\d+)?$", e["hp"]["dice"])
     if not hm:
@@ -604,7 +614,7 @@ def check_header(e):
         if d != hd:
             errs.append("hit die d%d vs size %s" % (d, e["size"]))
     if len(e["abilities"]) == 6:
-        pb = prof_for_cr(e["cr"])
+        pb = no_cr["pb"] if no_cr else prof_for_cr(e["cr"])
         for a, val in e["saves"].items():
             if val not in (mod(e["abilities"][a]) + pb, mod(e["abilities"][a]) + 2 * pb):
                 errs.append("save %s %+d vs mod %+d pb %d" % (a, val, mod(e["abilities"][a]), pb))
@@ -662,11 +672,11 @@ def parse_save(raw):
 
 
 def parse_name_paren(paren):
-    m = re.search(r"(Recharge[s]? [^)]*|\d/Day[^)]*)", paren)
+    m = re.search(r"(Recharge[s]? [^)]*|\d\s?/\s?[Dd]ay[^)]*)", paren)  # giff p205 prints "(1/day)" in lower case
     if not m:
         return None
     r = m.group(1)
-    dm = re.match(r"(\d)/Day", r)
+    dm = re.match(r"(\d)\s?/\s?[Dd]ay", r)
     if dm:
         return "%s/day" % dm.group(1)
     rm = re.match(r"Recharge (\d(?:\s*-\s*\d)?)$", r.strip())
@@ -903,10 +913,21 @@ def main():
         cm = re.search(r"Challenge\s*[\d/]+\s*\([\d,]+\s*XP\)", seg)
         if os.environ.get("HDR") and name in os.environ["HDR"].split(","):
             print("HDR", name, repr(seg[:(cm.end() if cm else 900)]))
-        if not cm:
+        hdr_end = cm.end() if cm else None
+        hdr = seg[:hdr_end] if cm else None
+        if not cm and name in NO_CHALLENGE:
+            lm = re.search(r"Languages[^\n]*\n", seg)
+            if lm:
+                hdr_end = lm.end()
+                hdr = seg[:hdr_end] + "Challenge 0 (0 XP)\n"
+        if hdr is None:
             problems.append("%s: no Challenge line" % name)
             continue
-        h, errs = parse_header(name, seg[:cm.end()], starts[i][1])
+        if cm and name in NO_CHALLENGE:
+            problems.append("%s: listed in NO_CHALLENGE but prints a Challenge line" % name)
+        h, errs = parse_header(name, hdr, starts[i][1])
+        if name in NO_CHALLENGE:
+            h["xp"] = 0
         fx = fixes_for(name, fixes)
         for k, val in fx.items():
             if k.startswith("_"):
@@ -916,9 +937,9 @@ def main():
             else:
                 h[k] = dict(h[k], **val) if k in ("abilities", "saves", "skills", "speed") else val
         errs = [x for x in errs if not (x.startswith("ability ") and x.split()[1] in fx.get("abilities", {}))]
-        errs += check_header(h)
+        errs += check_header(h, NO_CHALLENGE.get(name))
         problems += ["%s: %s" % (name, x) for x in errs if x not in fx.get("_accept", [])]
-        body = seg[cm.end():]
+        body = seg[hdr_end:]
         e = {"name": name, "aliases": ALIASES.get(name, [])}
         e.update(h)
         e["source"] = {"book": BOOK, "page": page}
@@ -979,7 +1000,7 @@ def main():
                 if opts.get("extra"):
                     atk["extra"] = opts["extra"]
                 a["attack"] = atk
-                pb = prof_for_cr(e["cr"])
+                pb = NO_CHALLENGE[name]["pb"] if name in NO_CHALLENGE else prof_for_cr(e["cr"])
                 ok_hit = {pb + mod(v) for k, v in e["abilities"].items() if spell_atk or k in ("str", "dex")}
                 if atk["toHit"] not in ok_hit and "_hit %s %+d" % (nm, atk["toHit"]) not in fx.get("_accept", []):
                     problems.append("%s %s: to-hit %+d not PB+STR/DEX (%s); accept as '_hit %s %+d'" % (name, nm, atk["toHit"], sorted(ok_hit), nm, atk["toHit"]))

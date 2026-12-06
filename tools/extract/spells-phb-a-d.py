@@ -13,6 +13,7 @@ import json, os, re, sys
 CT_RE = re.compile(r"(?i)c?as[lt]ing time")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import pages, page_blocks_reading_order, write_unit, load_summaries
+import phb_class_lists as PL
 
 BOOK = "player-s-handbook"
 UNIT = "spells-phb-a-d"
@@ -313,7 +314,7 @@ def fix_body(s):
     s = s.replace("coai", "coal").replace("heIm", "helm")
     s = s.replace("thraw", "throw").replace("lhrow", "throw")
     s = s.replace("aviaI", "a vial").replace("I cubic inch", "1 cubic inch")
-    s = s.replace("Leveis", "Levels").replace("LeveIs", "Levels").replace("lntelligence", "Intelligence")
+    s = s.replace("Leveis", "Levels").replace("LeveIs", "Levels").replace("Leve/s", "Levels").replace("lntelligence", "Intelligence")
     s = s.replace("Dexlerily", "Dexterity").replace("Dexlerity", "Dexterity")
     s = re.sub(r"\bar\b", "or", s)
     s = re.sub(r"d1[oO0](?!\[0-9])", "d10", s)
@@ -447,22 +448,36 @@ def extract_mech(base, higher, level):
             if inner:
                 mech["area"] = collapse(inner.group(0))
     if level and level > 0 and higher:
-        mi = re.search(r"increases\s+by\s+(\d+\s*d\s*\d+)", higher, re.I)
+        mi = re.search(r"increases\s+by\s+([\dIl]+\s*d\s*[\dIlO]+)\s+for\s+each", higher, re.I)
         if mi:
-            mech["scaling"] = {"perSlotLevelDice": norm_dice(mi.group(1))}
+            d = re.sub(r"[Il]", "1", norm_dice(mi.group(1)))
+            mech["scaling"] = {"perSlotLevelDice": re.sub(r"(?<=\d)O", "0", d)}
     if level == 0:
         mi = re.search(r"increases\s+by\s+(\d+\s*d\s*\d+)", base + " " + (higher or ""), re.I)
         if mi and dmg:
             b = re.fullmatch(r"(\d+)d(\d+)", norm_dice(dmg[0]["dice"]))
             inc = re.fullmatch(r"(\d+)d(\d+)", norm_dice(mi.group(1)))
             if b and inc and b.group(2) == inc.group(2):
+                # Tiers are the totals at caster levels 5, 11 and 17 (src/engine/spellcast.ts reads index 0 at 5th).
                 mech["scaling"] = {"cantripTiers": [
-                    f"{int(b.group(1)) + int(inc.group(1)) * i}d{b.group(2)}" for i in range(4)]}
+                    f"{int(b.group(1)) + int(inc.group(1)) * i}d{b.group(2)}" for i in range(1, 4)]}
     lowc = low.replace("blindsight", " ")
     conds = sorted({c for c in CONDITIONS if re.search(r"\b" + c + r"\b", lowc)})
     if conds:
         mech["conditions"] = conds
     return mech
+
+
+def apply_stats(e, stats):
+    """Verified corrections to stat-line fields the OCR text layer garbles (summaries <unit>.json "stats";
+    each value was read off the page image or text layer, page noted in notes/spells-phb-a-d.md).
+    Keys: castingTime, range, duration, concentration, m (material component text)."""
+    for k, v in (stats or {}).items():
+        if k == "m":
+            e["components"]["m"] = v
+        else:
+            e[k] = v
+    e["concentration"] = e["duration"].lower().startswith("concentration")
 
 
 def main():
@@ -498,11 +513,12 @@ def main():
         e = {"name": name, "level": level, "school": school,
              "castingTime": st["castingTime"], "ritual": ritual, "range": st["range"],
              "components": comp, "duration": st["duration"],
-             "concentration": st["concentration"], "classes": s["classes"],
+             "concentration": st["concentration"], "classes": PL.phb_classes(name),
              "summary": s["summary"], "mechanics": mech,
              "source": {"book": BOOK, "page": stream[h][0]}}
         if s.get("higherLevels"):
             e["higherLevels"] = s["higherLevels"]
+        apply_stats(e, s.get("stats"))
         entries.append(e)
     write_unit(category=CATEGORY, unit=UNIT, books=[BOOK], expected=EXPECTED, entries=entries)
 

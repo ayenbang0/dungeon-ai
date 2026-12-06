@@ -16,34 +16,32 @@
   "Beast of the Sea",
   "Beast of the Sky",
   "Bestial Spirit",
-  "Boar",
+  "Boar (Player's Handbook)",
   "Celestial Spirit",
   "Clawfoot Raptor",
-  "Constrictor Snake",
+  "Constrictor Snake (Player's Handbook)",
   "Construct Spirit",
-  "Crocodile",
+  "Crocodile (Player's Handbook)",
   "Dancing Item",
   "Decapus",
   "Elemental Spirit",
   "Fey Spirit",
   "Fiendish Spirit",
   "Geonid",
-  "Giant Eagle",
+  "Giant Eagle (Player's Handbook)",
   "Giant Fly",
   "Homunculus Servant",
   "Juvenile Mimic",
   "Larva",
   "Mighty Servant of Leuk-o",
-  "Mule",
-  "Owl",
-  "Pseudodragon",
+  "Mule (Player's Handbook)",
+  "Owl (Player's Handbook)",
+  "Pseudodragon (Player's Handbook)",
   "Shadow Spirit",
   "Steel Defender",
-  "Tiger",
+  "Tiger (Player's Handbook)",
   "Tiny Servant",
   "Topi",
-  "Tortle",
-  "Tortle Druid",
   "Undead Spirit",
   "Wildfire Spirit"
  ],
@@ -435,10 +433,8 @@
    "also": []
   },
   {
-   "name": "Boar",
-   "aliases": [
-    "Boar (Player's Handbook)"
-   ],
+   "name": "Boar (Player's Handbook)",
+   "aliases": [],
    "size": "medium",
    "type": "beast",
    "tags": [],
@@ -683,10 +679,8 @@
    "also": []
   },
   {
-   "name": "Constrictor Snake",
-   "aliases": [
-    "Constrictor Snake (Player's Handbook)"
-   ],
+   "name": "Constrictor Snake (Player's Handbook)",
+   "aliases": [],
    "size": "large",
    "type": "beast",
    "tags": [],
@@ -857,10 +851,8 @@
    "also": []
   },
   {
-   "name": "Crocodile",
-   "aliases": [
-    "Crocodile (Player's Handbook)"
-   ],
+   "name": "Crocodile (Player's Handbook)",
+   "aliases": [],
    "size": "large",
    "type": "beast",
    "tags": [],
@@ -1447,10 +1439,8 @@
    "also": []
   },
   {
-   "name": "Giant Eagle",
-   "aliases": [
-    "Giant Eagle (Player's Handbook)"
-   ],
+   "name": "Giant Eagle (Player's Handbook)",
+   "aliases": [],
    "size": "large",
    "type": "beast",
    "tags": [],
@@ -1590,6 +1580,89 @@
    "source": {
     "book": "dungeon-master-s-guide",
     "page": 169
+   },
+   "also": []
+  },
+  {
+   "name": "Homunculus Servant",
+   "aliases": [],
+   "size": "tiny",
+   "type": "construct",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 13,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 3,
+    "dice": "3"
+   },
+   "speed": {
+    "walk": 20,
+    "fly": 30
+   },
+   "abilities": {
+    "str": 4,
+    "dex": 15,
+    "con": 12,
+    "int": 10,
+    "wis": 10,
+    "cha": 7
+   },
+   "saves": {
+    "dex": 4
+   },
+   "skills": {
+    "Perception": 4,
+    "Stealth": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "exhaustion",
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "Hit points are 1 + the artificer's Intelligence modifier + the artificer's level (d4 Hit Dice equal to that level); proficiency bonus equals the artificer's. Stored values are for a 2nd-level artificer (proficiency bonus +2) and leave out the Intelligence modifier, which must be added: 3 hit points. Saving throws, skills and passive Perception are stored with that proficiency bonus applied."
+    },
+    {
+     "name": "Evasion",
+     "text": "On a Dexterity save for half damage it takes none on a success and half on a failure; not while incapacitated."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Force Strike",
+     "text": "Ranged weapon attack using the artificer's spell attack modifier, range 30 ft., one target the artificer can see. Hit: 1d4 + PB force damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [
+    {
+     "name": "Channel Magic",
+     "text": "Delivers a touch-range spell the artificer casts, as long as it is within 120 feet of the artificer."
+    }
+   ],
+   "summary": "Tiny construct an artificer makes with the Homunculus Servant infusion (available once Infuse Item is gained at 2nd level); its body forms around an infused gem or crystal. It shares the artificer's initiative and acts right after the artificer, takes the Dodge action unless the artificer spends a bonus action to command it, uses the artificer's spell attack modifier and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 23
    },
    "also": []
   },
@@ -1877,10 +1950,8 @@
    "also": []
   },
   {
-   "name": "Mule",
-   "aliases": [
-    "Mule (Player's Handbook)"
-   ],
+   "name": "Mule (Player's Handbook)",
+   "aliases": [],
    "size": "medium",
    "type": "beast",
    "tags": [],
@@ -1952,10 +2023,8 @@
    "also": []
   },
   {
-   "name": "Owl",
-   "aliases": [
-    "Owl (Player's Handbook)"
-   ],
+   "name": "Owl (Player's Handbook)",
+   "aliases": [],
    "size": "tiny",
    "type": "beast",
    "tags": [],
@@ -2033,10 +2102,8 @@
    "also": []
   },
   {
-   "name": "Pseudodragon",
-   "aliases": [
-    "Pseudodragon (Player's Handbook)"
-   ],
+   "name": "Pseudodragon (Player's Handbook)",
+   "aliases": [],
    "size": "tiny",
    "type": "dragon",
    "tags": [],
@@ -2230,10 +2297,97 @@
    "also": []
   },
   {
-   "name": "Tiger",
-   "aliases": [
-    "Tiger (Player's Handbook)"
+   "name": "Steel Defender",
+   "aliases": [],
+   "size": "medium",
+   "type": "construct",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 15,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 17,
+    "dice": "17"
+   },
+   "speed": {
+    "walk": 40
+   },
+   "abilities": {
+    "str": 14,
+    "dex": 12,
+    "con": 14,
+    "int": 4,
+    "wis": 10,
+    "cha": 6
+   },
+   "saves": {
+    "dex": 3,
+    "con": 4
+   },
+   "skills": {
+    "Athletics": 4,
+    "Perception": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison"
    ],
+   "conditionImmunities": [
+    "charmed",
+    "exhaustion",
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "Hit points are 2 + the artificer's Intelligence modifier + five times the artificer's level (d8 Hit Dice equal to that level); proficiency bonus equals the artificer's. Stored values are for a 3rd-level artificer (proficiency bonus +2) and leave out the Intelligence modifier, which must be added: 17 hit points. Saving throws, skills and passive Perception are stored with that proficiency bonus applied."
+    },
+    {
+     "name": "Vigilant",
+     "text": "It can't be surprised."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Force-Empowered Rend",
+     "text": "Melee weapon attack using the artificer's spell attack modifier, reach 5 ft., one target the artificer can see. Hit: 1d8 + PB force damage."
+    },
+    {
+     "name": "Repair",
+     "recharge": "3/day",
+     "text": "Restores 2d8 + PB hit points to itself or to one construct or object within 5 feet."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [
+    {
+     "name": "Deflect Attack",
+     "text": "Imposes disadvantage on the attack roll of a creature it can see within 5 feet when that attack targets someone other than the defender."
+    }
+   ],
+   "summary": "Construct companion built by a Battle Smith artificer (3rd level). It shares the artificer's initiative and acts right after the artificer, takes the Dodge action unless the artificer spends a bonus action to command it, uses the artificer's spell attack modifier and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 20
+   },
+   "also": []
+  },
+  {
+   "name": "Tiger (Player's Handbook)",
+   "aliases": [],
    "size": "large",
    "type": "beast",
    "tags": [],
@@ -2491,250 +2645,6 @@
    "source": {
     "book": "the-tortle-package",
     "page": 22
-   },
-   "also": []
-  },
-  {
-   "name": "Tortle",
-   "aliases": [],
-   "size": "medium",
-   "type": "humanoid",
-   "tags": [
-    "tortle"
-   ],
-   "alignment": "lawful good",
-   "ac": {
-    "value": 17,
-    "note": "natural"
-   },
-   "hp": {
-    "average": 22,
-    "dice": "4d8+4"
-   },
-   "speed": {
-    "walk": 30
-   },
-   "abilities": {
-    "str": 15,
-    "dex": 10,
-    "con": 12,
-    "int": 11,
-    "wis": 13,
-    "cha": 12
-   },
-   "saves": {},
-   "skills": {
-    "Athletics": 4,
-    "Survival": 3
-   },
-   "vulnerabilities": [],
-   "resistances": [],
-   "immunities": [],
-   "conditionImmunities": [],
-   "senses": [],
-   "passivePerception": 11,
-   "languages": [
-    "Aquan",
-    "Common"
-   ],
-   "cr": "1/4",
-   "xp": 50,
-   "traits": [
-    {
-     "name": "Hold Breath",
-     "text": "Can hold its breath for 1 hour."
-    }
-   ],
-   "actions": [
-    {
-     "name": "Claws",
-     "attack": {
-      "kind": "melee",
-      "toHit": 4,
-      "reach": "5 ft.",
-      "damage": [
-       {
-        "dice": "1d4+2",
-        "type": "slashing"
-       }
-      ]
-     },
-     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d4+2 slashing damage."
-    },
-    {
-     "name": "Quarterstaff",
-     "attack": {
-      "kind": "melee",
-      "toHit": 4,
-      "reach": "5 ft.",
-      "damage": [
-       {
-        "dice": "1d6+2",
-        "type": "bludgeoning"
-       }
-      ]
-     },
-     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+2 bludgeoning damage, or 1d8+2 when wielded two-handed."
-    },
-    {
-     "name": "Light Crossbow",
-     "attack": {
-      "kind": "ranged",
-      "toHit": 2,
-      "range": "80/320 ft.",
-      "damage": [
-       {
-        "dice": "1d8",
-        "type": "piercing"
-       }
-      ]
-     },
-     "text": "Ranged weapon attack, +2 to hit, range 80/320 ft. Hit: 1d8 piercing damage."
-    },
-    {
-     "name": "Shell Defense",
-     "text": "Pulls into its shell: +4 bonus to AC and advantage on Strength and Constitution saves, but it is prone, has speed 0, has disadvantage on Dexterity saves, can't take reactions and can only use a bonus action to come out."
-    }
-   ],
-   "bonusActions": [],
-   "reactions": [],
-   "summary": "Turtle-like humanoid wanderer who carries its home on its back; a sturdy fighter with claws, staff or crossbow that can retreat into its shell.",
-   "environments": [],
-   "source": {
-    "book": "the-tortle-package",
-    "page": 23
-   },
-   "also": []
-  },
-  {
-   "name": "Tortle Druid",
-   "aliases": [],
-   "size": "medium",
-   "type": "humanoid",
-   "tags": [
-    "tortle"
-   ],
-   "alignment": "lawful neutral",
-   "ac": {
-    "value": 17,
-    "note": "natural"
-   },
-   "hp": {
-    "average": 33,
-    "dice": "6d8+6"
-   },
-   "speed": {
-    "walk": 30
-   },
-   "abilities": {
-    "str": 14,
-    "dex": 10,
-    "con": 12,
-    "int": 11,
-    "wis": 15,
-    "cha": 12
-   },
-   "saves": {},
-   "skills": {
-    "Animal Handling": 4,
-    "Nature": 2,
-    "Survival": 4
-   },
-   "vulnerabilities": [],
-   "resistances": [],
-   "immunities": [],
-   "conditionImmunities": [],
-   "senses": [],
-   "passivePerception": 12,
-   "languages": [
-    "Aquan",
-    "Common"
-   ],
-   "cr": "2",
-   "xp": 450,
-   "traits": [
-    {
-     "name": "Hold Breath",
-     "text": "Can hold its breath for 1 hour."
-    },
-    {
-     "name": "Spellcasting",
-     "text": "4th-level druid spellcaster using Wisdom (spell save DC 12, +4 to hit with spell attacks). Cantrips at will: druidcraft, guidance, produce flame. 1st level (4 slots): animal friendship, cure wounds, speak with animals, thunderwave. 2nd level (3 slots): darkvision, hold person."
-    }
-   ],
-   "actions": [
-    {
-     "name": "Claws",
-     "attack": {
-      "kind": "melee",
-      "toHit": 4,
-      "reach": "5 ft.",
-      "damage": [
-       {
-        "dice": "1d4+2",
-        "type": "slashing"
-       }
-      ]
-     },
-     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d4+2 slashing damage."
-    },
-    {
-     "name": "Quarterstaff",
-     "attack": {
-      "kind": "melee",
-      "toHit": 4,
-      "reach": "5 ft.",
-      "damage": [
-       {
-        "dice": "1d6+2",
-        "type": "bludgeoning"
-       }
-      ]
-     },
-     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+2 bludgeoning damage, or 1d8+2 when wielded two-handed."
-    },
-    {
-     "name": "Shell Defense",
-     "text": "Pulls into its shell: +4 bonus to AC and advantage on Strength and Constitution saves, but it is prone, has speed 0, has disadvantage on Dexterity saves, can't take reactions and can only use a bonus action to come out."
-    }
-   ],
-   "bonusActions": [],
-   "reactions": [],
-   "spellcasting": {
-    "atWill": [
-     "druidcraft",
-     "guidance",
-     "produce flame"
-    ],
-    "perDay": {},
-    "bySlotLevel": {
-     "1": {
-      "slots": 4,
-      "spells": [
-       "animal friendship",
-       "cure wounds",
-       "speak with animals",
-       "thunderwave"
-      ]
-     },
-     "2": {
-      "slots": 3,
-      "spells": [
-       "darkvision",
-       "hold person"
-      ]
-     }
-    },
-    "ability": "wis",
-    "dc": 12,
-    "attackBonus": 4,
-    "casterLevel": 4
-   },
-   "summary": "Tortle nature priest who casts druid spells such as thunderwave and hold person alongside claws, staff and shell defense.",
-   "environments": [],
-   "source": {
-    "book": "the-tortle-package",
-    "page": 23
    },
    "also": []
   },

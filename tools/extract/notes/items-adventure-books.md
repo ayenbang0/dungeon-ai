@@ -38,3 +38,7 @@ pp 190-193 + Detector/Stilts/Parachute/Box p 48 + Nullifier p 111), Sheep 2.
   rarity unset, facts in summary.
 - ToA appendix C flora/fauna and Hoard/Rise stat-block gear that only
   reference DMG items are out of slice (description not printed).
+
+## Fixes 2026-12-06 (data worker)
+- Soulmonger (ToA p.186) had weight 330: that number is a tentacle's grapple limit in a nearby stat block. The book gives no weight; WEIGHT_OVERRIDES sets None.
+- Bonus regex accepts "+N bonus on attack rolls" (Hazirawn, HotDQ p.95: +1 for anyone, +2 while attuned; bonus 1 recorded, the attuned increase is in the summary).

@@ -1648,7 +1648,7 @@ def parse_header(name, typeline, stat, problems):
     e["senses"] = [s.strip() for s in sm.group(1).split(", ")] if sm.group(1) else []
     e["passivePerception"] = int(sm.group(2))
     lang = stat["Languages"]
-    e["languages"] = [] if lang == "—" else [x.strip() for x in re.split(r", (?![^(]*\))", lang)]
+    e["languages"] = [] if lang.strip() in ("—", "-", "–") else [x.strip() for x in re.split(r", (?![^(]*\))", lang)]  # "-" too: Shadow Horror (p206 image prints a dash) and Wurm
     cm = re.fullmatch(r"(\d+|1/[248]) \(([\d,]+) XP\)", stat["Challenge"])
     if not cm:
         raise SystemExit(f"{name}: challenge {stat['Challenge']!r}")

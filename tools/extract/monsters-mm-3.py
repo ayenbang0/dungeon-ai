@@ -506,7 +506,8 @@ def parse_header_block(head: str, name: str):
     saves = {}
     msv = re.search(r"Saving Throws\s+(.*?)(?=Skills|Senses|Damage|Languag|Challenge|$)", h, re.S)
     if msv:
-        for sm in re.finditer(r"(Str|Dex|Con|Int|Wis|Cha|lnt)\s*\+\s*(\d+)", msv.group(1)):
+        # rejoin an abbreviation the text layer split ("I nt"), as in mm-1/mm-2
+        for sm in re.finditer(r"(Str|Dex|Con|Int|Wis|Cha|lnt)\s*\+\s*(\d+)", re.sub(r"\b([A-Zl]) ([a-z]{2})\b", r"\1\2", msv.group(1))):
             k = {"str": "str", "dex": "dex", "con": "con", "int": "int",
                  "wis": "wis", "cha": "cha", "lnt": "int"}[sm.group(1).lower()]
             saves[k] = int(sm.group(2))
@@ -844,6 +845,9 @@ def parse_attack_raw(raw):
         atk["range"] = "%s/%s ft." % (gm.group(1), gm.group(2)) if gm.group(2) else "%s ft." % gm.group(1)
     first = re.split(r"\.\s+(?=[A-Z])", hit, maxsplit=1)[0]
     first = re.split(r",\s*or\s", first, maxsplit=1)[0]  # "..., or 8 (1d10 + 3) slashing damage if used with two hands"
+    # damage dealt only through a saving throw ("..., and the target must make a DC 11 Constitution saving throw, taking
+    # 10 (3d6) poison damage on a failed save") is not hit damage: it stays in the rider (same rule as mm-4; Imp p77)
+    first = re.split(r",?\s*(?:and\s+)?(?:the\s+target|each\s+creature|that\s+creature)\s+(?:must|makes)\b|\bsaving\s+throw\b", first, maxsplit=1)[0]
     dmg = []
     for dm in re.finditer(r"(\d+)\s*\(\s*(\d+d\d+(?:\s*[+-]\s*\d+)?)\s*\)\s*([a-z]+)\s+damage", first):
         dmg.append({"dice": re.sub(r"\s+", "", dm.group(2)), "type": dm.group(3), "avg": int(dm.group(1))})

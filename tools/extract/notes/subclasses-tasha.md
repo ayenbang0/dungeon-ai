@@ -23,15 +23,18 @@ data/subclasses/subclasses-tasha.json` -> 30 entries, 30 expected, 0 missing.
 - Peace Domain spells (PDF p.33-34): row labels print only as "3rd/5th/9th";
   levels corrected to cleric 3/5/7/9 from spell levels (aid 2nd, beacon 3rd,
   aura of purity 4th, greater restoration 5th).
-- Fathomless expanded spells (PDF p.73): rows are labeled by WARLOCK level
-  (1st/2nd/3rd/4th/10th), not spell level (create or destroy water is 1st,
-  gust of wind 2nd, lightning bolt 3rd, control water 4th, Evard's 4th);
-  grantedSpells uses those warlock levels (incl. 10 for Evard's).
-- Genie expanded spells (PDF p.74-76): the 5 kind columns (genie/dao/djinni/
-  efreeti/marid) are unioned per warlock level (common + kind spells);
-  9th-level "wish" is common to all kinds. Genie kind<->element mapping
-  (dao/bludgeoning, djinni/thunder, efreeti/fire, marid/cold) folded into
-  Genie's Vessel / Elemental Gift prose.
+- Fathomless expanded spells (PDF p.73): the table is printed by spell level (1st-5th); grantedSpells
+  stores the warlock class level at which each spell level opens (1/3/5/7/9), like every subclass unit,
+  plus Evard's black tentacles at warlock level 10 (Grasping Tentacles, always prepared).
+- Genie expanded spells (PDF p.74, image-checked): grantedSpells holds ONLY the common column (detect evil
+  and good, phantasmal force, create food and water, phantasmal killer, creation; wish at warlock level 17).
+  The per-kind spells (Dao, Djinni, Efreeti, Marid) are a choice, which grantedSpells ({level, spells})
+  cannot express, so they are written out in the "Expanded Spell List" feature text and kept in the
+  parser's GENIE_KIND_SPELLS (each spell asserted present in the page text). Schema change wanted: an
+  optional `option` string on grantedSpells items (e.g. {"level":1,"option":"Dao","spells":["sanctuary"]})
+  for Genie kinds and Circle of the Land terrains. (data/spells/subclass-spells.json, another unit,
+  already splits them per kind.) Genie kind<->element mapping (dao/bludgeoning, djinni/thunder,
+  efreeti/fire, marid/cold) is in the same text and in Genie's Vessel / Elemental Gift prose.
 - Spores table (PDF p.37): "cloudki//" and Fathomless "passwa/I" are glyph
   damage for cloudkill / passwall; aliased in the parser.
 
@@ -60,3 +63,13 @@ Sorcerous Versatility (4th), Magical Guidance (5th). Warlock: Additional
 Warlock Spells, Pact Boon Option - Pact of the Talisman (3rd), Eldritch
 Versatility (4th), Eldritch Invocation Options. Wizard: Additional Wizard
 Spells, Cantrip Formulas (3rd).
+
+## Fix pass
+- Granted spells of every Tasha subclass with a spell table were compared with page images: Aberrant
+  Mind, Armorer, Clockwork Soul, Oath of Glory, Order Domain, Fathomless, Peace Domain, Genie (all match);
+  Circle of Stars (guidance, guiding bolt) and Spores/Wildfire checked against the page text.
+- Feature levels of all Tasha subclasses were checked against the "Nth-level <Subclass> feature" lines;
+  no mismatch.
+- Circle of Spores and Order Domain also appear in subclasses-setting-books (GGR originals) and
+  Bladesinging there too (SCAG): reprints in two books, both units keep their own entry; the
+  catalog keeps the first and lists the other as a duplicate. Not changed (pre-existing).

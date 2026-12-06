@@ -153,3 +153,19 @@ All other changes, each with its page:
 - **Wereboar** p210: traits + Charge (Boar or Hybrid Form Only); traits + Relentless (Recharges after a Short or Long Rest)
 - **Winged Kobold** p196: Dropped Rock attack {"kind": "ranged", "toHit": 5, "damage": [{"dice": "1d6+3", "type": "bludgeoning"}]} → {"kind": "ranged", "toHit": 5, "damage": [{"dice": "1d6+3", "type": "bludgeoning"}], "range": "directlybelow"}
 
+
+## Fix pass (2026-12-06)
+- **Rejoined save abbreviations** (as in mm-1). No mm-3 value changed.
+- **Save-only damage.** The hit's damage clause stops at the save clause. Poison dice that apply only on a
+  failed save were removed from `damage` (they remain in `extra`):
+  - Guardian Naga Bite (p235);
+  - Spirit Naga Bite (p235);
+  - Purple Worm Tail Stinger (p256).
+- **Guardian Naga Spit Poison (p235).** This is a ranged attack whose hit only forces the DC 15 Con save
+  (10d8 poison, half on a success). The schema requires at least one damage entry, so the summaries spec keeps
+  10d8 poison in `attack.damage` and the save text in `extra`.
+  - The engine therefore deals 10d8 on every hit and ignores the save. The full damage is a known
+    overstatement.
+  - Fixing it needs a hit-then-save attack shape (schema/engine).
+- **Spot checks against the page image:** Oni p240, Smoke Mephit p218, Medusa p215, Grimlock p176. Each field
+  matches.

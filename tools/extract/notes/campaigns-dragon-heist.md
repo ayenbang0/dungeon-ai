@@ -98,13 +98,33 @@ Raw-text re-checks in the final pass:
   - The Major Temples table lists the Tower of Luck in the Castle Ward and Selune's temple as the "Tower of the Moon".
     Volo's prose describes the Tower of Luck under the Sea Ward and calls Selune's temple the "House of the Moon".
   - The Code Legal lists "using magic to influence an official without consent" under both sections I and II.
-- Season encounters NOT re-checked against text or image in the final pass. They were written from the raw text, but
-  since two errors turned up elsewhere, small errors may remain:
-  - Street Chase (all)
-  - Mausoleum spring and summer
-  - Theater spring and autumn
-  - Courthouse summer and autumn
-  - Cellar Complex summer
-  - Converted Windmill spring
+- (Resolved in the fix pass, see below.) The season encounters that had not been re-checked are now checked.
 - Chapter 1-3 and 5-8 location and NPC details were written from the raw text. They were image-checked only at the pages
   listed above.
+
+## Fix pass: remaining season encounters re-checked against the raw text
+Every field (creatures and counts, DCs, treasure, page, location, summary facts) was compared with the book:
+- Street Chase spring and summer (p69), winter (p70)
+- Mausoleum spring (p70-71), summer (p71)
+- Theater spring (p75-76), autumn (p76-77)
+- Courthouse summer (p82-83), autumn (p83-84)
+- Cellar Complex summer (p86-87)
+- Converted Windmill spring (p89)
+
+All counts, DCs, treasure and pages matched. One summary was incomplete and was fixed in the summaries file (not by a
+manual JSON edit): Theater spring now states that Wishes the faerie dragon demands a share of at least 5,000 gp and
+tips off the City Watch if refused.
+
+Conditional creatures stay out of the counts and appear only in summaries:
+- the second kenku (Street Chase spring)
+- the imp in raven form (Street Chase summer)
+- Wishes the faerie dragon (Theater spring)
+- Fenerus Stormcastle (Courthouse autumn)
+
+Mausoleum summer, Theater spring and Courthouse autumn have no monsters because the book gives no fight there.
+
+status.py lists this unit as TODO with "missing=25". That flag is false:
+- status.py matches the expected names only against top-level entry titles.
+- Campaign units list chapter titles as expected names.
+- validate_unit.ts checks the chapter titles too, and reports 0 missing.
+

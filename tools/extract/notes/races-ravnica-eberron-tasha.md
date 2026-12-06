@@ -46,3 +46,14 @@ subraces (p65-66), Warforged + subraces incl. Integrated Protection table (p68-7
   encoded as `{"choice2": 1}` (the engine currently ignores it). Needs an engine/schema convention.
 - Simic Hybrid climb/swim speeds depend on the chosen enhancement, so `speedOther` is empty and the
   options are traits.
+
+## 2026-12 audit pass (fix brief)
+Verified with no changes needed. WGtE (rendered images, PDF pages): 61, 63,
+65, 66, 68, 69, 70, 96-106, 108. GGR text pp16-22. Tasha p9 (image).
+Known engine limits (need code change): mark subraces that replace the parent
+ASI (Mark of Storm, Mark of Detection for Half-Elf; Mark of Passage dex 2 vs
+Human; Mark of Finding for Half-Orc) are added to the parent ASI, and parent
+languages/traits are not removed. Changeling (Dex or Int) and Mark of Making
+(Int or Dex) restricted choices can't be expressed; Custom Lineage "choice2"
+is ignored by the engine. Duplicate names across units (Aasimar, Deep Gnome,
+Duergar, Eladrin, Goliath) resolve to the first loaded entry.

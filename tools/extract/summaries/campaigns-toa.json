@@ -1,728 +1,905 @@
 {
  "chapters": {
-  "appendix-b-random-encounters": {
+  "introduction": {
+   "summary": "The death curse has been spreading for days. The retired adventurer and archmage Syndra Silvane, herself withering from it, hires the party in Baldur's Gate to travel to Chult and destroy the Soulmonger.",
    "plotBeats": [
-    "Roll a d20 three times each game day, morning, afternoon, and night; an encounter happens on a 16 or higher.",
-    "Roll percentile dice on the table matching the terrain and undead density, then run the detailed entry.",
-    "Roll once on the Treasure Drops table when an entry says so, and track rations spent fleeing or fighting.",
-    "Keep to one or two random encounters per session so the story keeps moving."
-   ],
-   "summary": "The system for random meetings in Port Nyanzaru, the wilds, and Omu. The city and Omu use small tables, while the wilderness uses a large percentile table keyed by terrain and by lesser or greater undead presence, with full write-ups for every result."
-  },
-  "appendix-c-discoveries": {
-   "plotBeats": [
-    "Let Nature-proficient characters recognize flora on sight and recall uses with a DC 15 Intelligence check, with advantage for Chult natives.",
-    "Sell or buy flora in Port Nyanzaru at the listed prices, from 1 gp wukka nuts to 50 gp ryath root.",
-    "Seed the six magic items through the adventure: the amulet and lantern in the tomb, the ring with Artus, the mask, armor, and staff as hidden rewards.",
-    "Apply the black skull transformation table whenever the amulet teleports a living wearer."
-   ],
-   "summary": "Eight useful or dangerous Chultan plants and fungi plus six magic items found across the adventure, from dancing monkey fruit that forces a comic dance to the artifact Ring of Winter and the teleporting Amulet of the Black Skull."
+    "The party hears talk of the wasting death curse and meets Syndra Silvane in her home.",
+    "Syndra explains that the Harpers traced the curse to an artifact called the Soulmonger somewhere in Chult.",
+    "She offers her map of Chult, a rare or uncommon magic item for each hero on success, and 50 gp each if pressed.",
+    "Syndra teleports everyone to Port Nyanzaru, where she stays with the merchant prince Wakanga O'tamu."
+   ]
   },
   "ch1-port-nyanzaru": {
+   "summary": "The party arrives in Port Nyanzaru, the only major city in Chult, ruled by seven merchant princes. They gather supplies, pick up side quests, learn rumors, and hire a wilderness guide before setting out.",
    "plotBeats": [
-    "Arrive by Syndra's teleport in the Harbor Ward and take rooms at the Thundering Lizard or Kaya's House of Repose.",
-    "Gather rumors from hunters, guides, and sailors, and sift truth from the Chult Rumors table.",
-    "Buy canoes, rain catchers, insect repellent, and yklwas from the merchant princes' monopolies.",
-    "Hire a licensed guide for 5 gp per day with 30 days paid up front, bargaining down with Persuasion.",
-    "Take side quests from city patrons, then leave by river, gate, or dinosaur-back expedition."
-   ],
-   "summary": "Port Nyanzaru, Chult's only true city, ruled by seven merchant princes behind walls within walls. The party explores its wards, temples, bazaars, and dinosaur races, runs ten side quests, and hires one of twelve guides before heading inland."
+    "Arrive with Syndra Silvane and explore the city's markets, temples, arena, and dinosaur races.",
+    "Take on side quests from townsfolk met anywhere in the city.",
+    "Visit the merchant princes, who control the trade in gear, beasts, guides, and magic.",
+    "Collect rumors about Chult and hire a guide for the expedition into the jungle."
+   ]
   },
   "ch2-land-of-chult": {
+   "summary": "The party travels the jungles, rivers, and ruins of Chult by hex crawl, searching for clues to the source of the death curse and the location of the lost city of Omu while facing dinosaurs, undead, pirates, and stranger powers.",
    "plotBeats": [
-    "Appoint a navigator each day and test Wisdom Survival against DC 10 on coasts and lakes or DC 15 in jungle.",
-    "Advance one 10-mile hex per day on foot, more by canoe, and reroll direction with a d6 whenever lost.",
-    "Drink 2 gallons of water daily or test DC 15 Constitution against dehydration, and watch for mad monkey mist, shivering sickness, and throat leeches.",
-    "Check random encounters three times daily and apply undead-territory columns near ruins and old battlefields.",
-    "Follow rumors and guides toward Omu, gathering the history of Mezro, Ubtao, and Ras Nsi along the way."
-   ],
-   "summary": "A full hexcrawl across the peninsula: rivers, gorges, undead-haunted ruins, pirate anchorages, a crashed airship, dwarf mines, and hidden holy sites. Travel, navigation, weather, disease, and foraging rules carry the party from 1st toward 6th level."
+    "Set out from Port Nyanzaru with a guide, using Syndra's map and filling in hexes as they explore.",
+    "Visit outposts such as Camp Vengeance and Fort Beluarian and take on jobs for the Order of the Gauntlet or the Flaming Fist.",
+    "Explore landmarks and lairs, from Firefinger and Hrakhamar to Nangalore and Wyrmheart Mine.",
+    "Learn from Valindra, Saja N'baza, the aarakocra, Zalkore, or other sources that the curse lies in Omu and where the city is."
+   ]
   },
   "ch3-forbidden-city": {
+   "summary": "The party reaches Omu, a ruined city in a cliff-ringed basin. To open the Tomb of the Nine Gods they must collect nine puzzle cubes from the shrines of Omu's dead trickster gods while racing Red Wizards and yuan-ti and dealing with the city's grungs, kobolds, vegepygmies, and the King of Feathers.",
    "plotBeats": [
-    "Reach cliff-ringed Omu through jungle, river gorge, or waterfall routes while dodging gargoyles and undead patrols.",
-    "Explore the ruined streets and find the nine trickster-god shrines scattered across the basin.",
-    "Solve each shrine's trial to win its puzzle cube, racing Red Wizards and yuan-ti doing the same.",
-    "Brave the amphitheater, bazaar, and palace ruins where the King of Feathers hunts.",
-    "Carry the cubes to the tomb mouth or follow the palace tunnels toward the stolen cube."
-   ],
-   "summary": "Omu, the forbidden city, hides in a cliff basin of lava rifts, flooded swamps, and shattered palaces. Nine shrines each guard a puzzle cube that unlocks the Tomb of the Nine Gods, while gargoyles, Red Wizards, yuan-ti agents, and a tyrannosaurus stalk the ruins."
+    "Enter the basin past gargoyle-lined cliffs and yuan-ti scouts.",
+    "Piece together the legend of the nine trickster gods from shrine carvings and use it to solve each shrine's trial.",
+    "Race the surviving Red Wizards for the cubes; after five cubes are taken, Ras Nsi's yuan-ti start setting ambushes.",
+    "Once eight cubes are claimed, Ras Nsi steals the ninth and leaves a trail to his temple beneath the royal palace."
+   ]
   },
   "ch4-fane-night-serpent": {
+   "summary": "Beneath Omu's royal palace lies the Fane of the Night Serpent, the yuan-ti temple of Dendar. The party enters as infiltrators or captives to take back the puzzle cube Ras Nsi stole, amid a temple riven by Fenthaza's plotting against the dying Ras Nsi.",
    "plotBeats": [
-    "Enter the temple beneath Omu's royal palace through the main gate or the hidden underground river.",
-    "Sneak or fight past_columned halls, barracks, and priest quarters while Ras Nsi's roster hunts intruders.",
-    "Decide what to do about Fenthaza, who schemes to overthrow the weakening Ras Nsi.",
-    "Confront Ras Nsi in the Fane and reclaim the stolen puzzle cube.",
-    "Free the slaves and escape by rowboat along the underground river past the hydra's pool."
-   ],
-   "summary": "The yuan-ti temple under Omu's palace, where Ras Nsi plots to loose Dendar the Night Serpent and end the world. Warped priests, broodguards, and a pet hydra protect the stolen puzzle cube, while the dying warlord and his ambitious high priest circle each other."
+    "Follow Ras Nsi's trail to the main gate, slip in through the secret entrance, or arrive as captives in the prisoner pits.",
+    "Exploit the temple's rivalries: Fenthaza plots a coup, Ras Nsi has begun ceding power to his champion Sekelok, and the Red Wizards' doppelganger spy hides in the harem.",
+    "Avoid or answer the gong alarm that brings yuan-ti from across the temple.",
+    "Take the cube from Ras Nsi's lair by force, or persuade him that Acererak is a common enemy and that the party will destroy the Soulmonger."
+   ]
   },
   "ch5-tomb-nine-gods": {
+   "summary": "Acererak forced the enslaved Omuans to carve a death-trap tomb for the nine trickster gods he murdered, then hid an atropal and the Soulmonger in its depths. Six levels of riddles, traps, and guardians lie between the obelisk outside Omu and the cradle of the death god.",
    "plotBeats": [
-    "Study the entrance obelisk, whose clues point at the true entrance, the devil faces, and three named tombs.",
-    "Probe the false entrance, then commit to the true entrance past the three watching gargoyles.",
-    "Survive the gallery of the nine dead gods and submit to or resist their possessing spirits.",
-    "Descend the grand staircase as tomb dwarves reset traps behind the party.",
-    "Collect five wandering skeleton keys and learn the wards that block most escape magic."
-   ],
-   "summary": "Acererak's death trap beneath Omu: a lying entrance, a gallery honoring nine murdered gods, bound trickster spirits that possess humanoids touching their vessels, and magic warped so teleportation and divination mostly fail."
-  },
-  "introduction": {
-   "plotBeats": [
-    "Hear street talk in Baldur's Gate of victims wasting away, then accept Syndra Silvane's summons.",
-    "Learn from the death-cursed archmage that her hit point maximum falls by 1 every midnight.",
-    "Take 50 gp each for expenses, a promise of a magic item each, and an incomplete map of Chult.",
-    "Teleport with Syndra to Port Nyanzaru and begin the expedition from chapter 1."
-   ],
-   "summary": "A worldwide death curse traps every dead soul in the Soulmonger and withers anyone ever raised from death. The dying archmage Syndra Silvane hires the party, briefs them on Chult and its rumors, and teleports them to Port Nyanzaru."
+    "Find the hidden entrance by the obelisk and open the puzzle doors with the nine cubes from Omu's shrines.",
+    "Let the spirits of the nine trickster gods, bound in items in their tombs, inhabit party members for powers and flaws (DC 16 Charisma save to resist).",
+    "Capture or break the five skeleton keys that roam levels 1 to 5 (triangle, square, pentagon, hexagon, octagon) to unlock the skeleton gate on level 6.",
+    "Avoid or confront Withers and his tomb dwarves, who maintain the traps and repair the tomb guardians.",
+    "Remember that teleportation, divination, and passing through stone are twisted in the tomb, and that magical escapes deliver creatures to area 57."
+   ]
   },
   "tomb-level-1-rotten-halls": {
+   "summary": "Moss-choked halls with a sluggish underground river and fissures of daylight. The obelisk outside warns of what lies within, and the tombs of Obo'laka, Moa, and Wongo hide behind riddles.",
    "plotBeats": [
-    "Work the magic fountain and read the obelisk clues for Obo'laka, Moa, and Wongo.",
-    "Open Obo'laka's sarcophagus while masked tomb dwarves stir at any disturbance.",
-    "Risk the gas pocket and trapped chest for supplies and tools.",
-    "Ride out the wind tunnel's adamantine propeller with Acrobatics or timing.",
-    "Claim Wongo's mace of terror from its mummified guardian and test the gravity ring and devil pit."
-   ],
-   "summary": "The Rotten Halls hold flooded tombs of three trickster gods, wight tomb dwarves in paper masks, a crushing propeller corridor, and Wongo's mummified su-monster clutching a mace of terror."
+    "Read Acererak's warning on the obelisk, whose lines hint at the entrance, the devil face, and three tombs on this level.",
+    "Solve the two puzzle doors of the true entrance using the nine puzzle cubes.",
+    "Pass the poison-dart corridor and the devil face that hides a shadow demon.",
+    "Glimpse a tomb dwarf at the grand staircase, which links the first four levels.",
+    "Wear a mask to walk among Obo'laka's dormant wights, speak no truth in Moa's tomb, and turn the keys from the inside in Wongo's tomb."
+   ]
   },
   "tomb-level-2-dungeon-deception": {
+   "summary": "Halls of mocking devil faces and the stench of rot. The tombs of Papazotl and Nangnang lie here along with a bottled genie and the hidden workshop of Withers and his tomb dwarves.",
    "plotBeats": [
-    "Circle the mirrored corridor and realize the planar gate duplicates the tomb as it stood a year ago.",
-    "Lift the zombie door with combined Strength 33 or turn its chained dead.",
-    "Face Papazotl's shrine and bargain with or battle the captive dao in the bottled genie.",
-    "Dodge Nangnang's traps and scry from her pool, then climb the spiral stair.",
-    "Storm Withers's forge-office, where five wight tomb dwarves build traps and reset the dungeon's dead."
-   ],
-   "summary": "The Dungeon of Deception centers on a mirror demiplane that copies the tomb, plus chained-zombie doors, a bound dao, Nangnang's scrying pool, and the wight majordomo Withers directing five tomb-dwarf artificers."
+    "Survive the devil pit and the illusory false tomb.",
+    "Get the three chained zombies to pull the zombie door open.",
+    "Bow to no one in Papazotl's tomb, and bargain with or free the dao Keshma.",
+    "Keep the salt pentagram intact around Nangnang's invisible gray slaad.",
+    "Find Withers's scrying pool, forge, and office, and the spiral staircase down to levels 3 to 5."
+   ]
   },
   "tomb-level-3-vault-reflection": {
+   "summary": "The invisible beholder Belchorzh claims this level and has filled it with purple mold and tiny eyes. Mirror halls, rotating crawlways, and the tombs of I'jin and Kubazan surround the beholder's vault, which opens only with ten crystal eyes.",
    "plotBeats": [
-    "Don the jackal mask to scry, then pass the iron barrier into mirrored halls.",
-    "Crawl rotating passages that reorient the party without warning.",
-    "Solve I'jin's hieroglyphic floor tile by tile while sphinx statues summon devouring locusts.",
-    "Rest in the respite chamber, then ride the revolving rooms to the golem pit.",
-    "Survive the golden skull's curse, Kubazan's froghemoths, fear veils, and the beholder vault."
-   ],
-   "summary": "The Vault of Reflection is a maze of mirrors, rotating crawlways, a lethal hieroglyphic floor, and revolving rooms, ending in flesh and clay golems, froghemoth pools, fear veils, and a beholder's vault."
+    "Gather the ten crystal eyes from the dead members of the Yellow Banner and the level's puzzles.",
+    "Defeat or bypass the shadow duplicate, the revolving room, and the golem pit.",
+    "Perform the ritual at Kubazan's shrine to open his sarcophagus.",
+    "Tear down the veils of fear and open the vault of the beholder."
+   ]
   },
   "tomb-level-4-chambers-horror": {
+   "summary": "Dusty halls strewn with Omuan bones hold the gargoyle shaft, the elemental cells before Shagambi's tomb, the maze of death with the Black Opal Crown, the crypt of Queen Napaka, and Unkh's tomb.",
    "plotBeats": [
-    "Brave elemental cells of fire, water, earth, and air for hidden rewards.",
-    "Map the maze of death past devil faces to the black opal crown's alcove.",
-    "Resist the mirror of life trapping that swaps prisoners with viewers.",
-    "Parley or fight through the ghast-guarded throne room and the sun queen's tyrannosaur crypt.",
-    "Outrun the rolling granite doom and open Unkh's tomb for its skeleton key."
-   ],
-   "summary": "The Chambers of Horror mix elemental cells, a death maze, a prisoner-swapping mirror, a ghast throne room, a tyrannosaurus zombie crypt, and a rolling boulder deathtrap."
+    "Feed coins to the four-armed gargoyles at the shaft from the grand staircase.",
+    "Cross the antimagic elemental cells to reach Shagambi's tomb.",
+    "Take the Black Opal Crown and survive the bodaks that pour from the sphere of annihilation.",
+    "Answer the riddle of the ghastly door and pass the throne room's tyrannosaurus zombie.",
+    "Take Queen Napaka's scepter for use against the stone juggernaut, and find the Navel of the Moon in the grandfather clock."
+   ]
   },
   "tomb-level-5-gears-hate": {
+   "summary": "Machinery that powers the Soulmonger rumbles through this level, and the aboleth G'lyh'rul fouls it with psychic slime. Three great stone gears can be rotated from a control room, and fiends and modrons guard the way down.",
    "plotBeats": [
-    "Read the grandfather clock whose hands manipulate time and age in the room.",
-    "Drain or dodge the rot, acid, and blood cogs while tomb dwarves dangle from the ceiling.",
-    "Operate the control room to rotate the dungeon's machinery.",
-    "Face the stone juggernaut guarding the Eye of Zaltec on a sloped, crumbling floor.",
-    "Cross the underground lake and golden mastodon hall to the Mechanus chain that feeds the Soulmonger."
-   ],
-   "summary": "The Gears of Hate are Acererak's engine room: clockwork deathtraps, flesh-dissolving cogs, a control room rotating whole chambers, a stone juggernaut, and the great Mechanus chain driving the Soulmonger above."
+    "Rotate the cogs of rot, acid, and blood from the control room to open new paths.",
+    "Use Napaka's scepter or the jade key against the stone juggernaut guarding the Eye of Zaltec.",
+    "Cross the underground lake under the aboleth's gaze.",
+    "Win the Skull Chalice in the hall of the golden mastodon and ride the Mechanus chain past the modrons."
+   ]
   },
   "tomb-level-6-cradle-death-god": {
+   "summary": "The Sewn Sisters guard the skeleton gate that seals the nursery where the Soulmonger feeds the atropal. Five trials each roll back one seal of the gate, and beyond the nursery lies a mist gate to Acererak's final chambers.",
    "plotBeats": [
-    "Bargain with or battle the three night hags of the Sewn Sisters for the nursery gate.",
-    "Clear the five elemental trials to open the skeleton gate's keyholes.",
-    "Spend the five wandering skeleton keys to unseal the death god's nursery.",
-    "Destroy the Soulmonger while the atropal fights back, then face Acererak himself.",
-    "Escape through the ebon pool's black obelisk or die in the collapsing cradle."
-   ],
-   "summary": "The Cradle of the Death God holds the Soulmonger and its nursing atropal behind five trials and five skeleton keys. The Sewn Sisters bargain or betray, an arcanaloth librarian knows too much, and Acererak arrives to punish thieves."
+    "Meet the hag dolls and learn of the Sewn Sisters, who spy from the Border Ethereal.",
+    "Complete the trials of the triangle, square, pentagon, hexagon, and octagon to expose the gate's five keyholes, then turn the skeleton keys.",
+    "Destroy the Soulmonger (AC 15, 200 hit points, vulnerable to radiant) or break one of its three adamantine struts to drop it into the lava.",
+    "Kill the atropal to bring Acererak himself, who flees by teleport once below 100 hit points.",
+    "Explore the chapel of hate, the hall of finality, and the red library beyond the mist gate."
+   ]
+  },
+  "appendix-b-random-encounters": {
+   "summary": "Random encounter rules for Port Nyanzaru, the wilderness, and Omu. Check three times a day (morning, afternoon, and evening or night) with a d20, and an encounter happens on 16 or higher; separate wilderness columns cover lesser and greater undead territory. Only encounters with a fixed number of creatures are listed as encounters here; dice-sized groups such as yuan-ti patrols (1d6 + 1 purebloods, or 1d4 type 1 malisons within 25 miles of Omu) are described in text only.",
+   "plotBeats": [
+    "Use no more than one or two random encounters a session, during lulls.",
+    "Make encounters rarer (18 or higher, or only 20) if the players tire of them.",
+    "Let monsters flee or trigger a second encounter to shorten or sharpen a fight."
+   ]
+  },
+  "appendix-c-discoveries": {
+   "summary": "Unusual plants and creatures of Chult, recognized with a DC 15 Intelligence (Nature) check (advantage for natives) and sold in Port Nyanzaru, followed by the magic items and artifacts found in the adventure.",
+   "plotBeats": [
+    "Buy or forage Chultan flora: dancing monkey fruit, menga leaves, ryath root, sinda berries, wildroot, wukka nuts, yahcha beetles, and zabou mushrooms.",
+    "Find the adventure's magic items, from the amulet of the black skull to the Staff of the Forgotten One."
+   ]
   }
  },
  "locations": {
-  "ch1-port-nyanzaru::Beggar's Palaces": "Roofless tenements in the Old City where the poor sleep rough. K'lahu the bookie works debtors here and hires muscle for collections.",
-  "ch1-port-nyanzaru::Dinosaur Pens": "Holding pens for racing stock near the harbor. Beasts for sale range from 100 gp flying monkeys to 500 gp triceratops, all painted for race day.",
-  "ch1-port-nyanzaru::Executioner's Run": "A flooded pit arena where criminals fight velociraptors for the crowd. Taban owes 500 gp here, and Draza faces the raptors on a false theft charge.",
-  "ch1-port-nyanzaru::Fish Market": "Bustling dockside market of seafood, fruit, and gossip. Sailors here know pirate movements and river conditions up the Soshenstar.",
-  "ch1-port-nyanzaru::Goldenthrone": "Audience hall of the merchant princes atop Throne Hill. Omala begs Kwayothe's forgiveness here while assassins watch from the crowd.",
-  "ch1-port-nyanzaru::Grand Coliseum": "Dinosaur racecourse winding around the harbor and hills. Three races run weekly, and bookies take bets from 1 copper to 500 gp.",
-  "ch1-port-nyanzaru::Grand Souk": "Covered market of the Merchants' Ward selling gear, tej, canoes, and charms. Rokah the Zhent spy recruits escorts among its stalls.",
-  "ch1-port-nyanzaru::Hall of Gold": "Gilded temple-mint atop Mount Sibasa where coin is weighed and blessed. Moneychangers fund expeditions for a share of returns.",
-  "ch1-port-nyanzaru::Harbor Ward": "Waterfront district of docks, warehouses, and taverns where Syndra's teleport arrives. Zindar's office and the dry dock sit here.",
-  "ch1-port-nyanzaru::Harbormaster's Office": "Zindar's half-dragon-run office by the royal docks. Guides pin their hiring boards here, and pirate bounties of 2,000 gp per ship are posted.",
-  "ch1-port-nyanzaru::Malar's Throat": "Ravine slum of rope bridges and thieves outside the walls. The Zhentarim meet contacts here, and Tymora's blockhouse shelters flood victims.",
-  "ch1-port-nyanzaru::Merchant Prince's Villa": "Wakanga O'tamu's walled villa with sitting rooms, grand hall, and garden. He sells lore, potions, and scrolls, and quietly shelters Harpers.",
-  "ch1-port-nyanzaru::Old City": "Original pyramid ruins outside the main wall, now crowded slums. Its refuse pit breeds ghouls that hunt the garbage at night.",
-  "ch1-port-nyanzaru::Red Bazaar": "Open-air market of the harbor district for cloth, dye, and black-market dancing monkey fruit. Omala bought his fateful fruit here.",
-  "ch1-port-nyanzaru::Temple of Gond": "Boxy stone temple of craft behind the markets. Gondsmen repair expedition gear and buy strange mechanisms from returning delvers.",
-  "ch1-port-nyanzaru::Temple of Savras": "Walled temple of divination on Temple Hill. Grandfather Zitembe and his acolytes dream true visions of Red Wizards in the Aldani Basin.",
-  "ch1-port-nyanzaru::Tiryki Anchorage": "River-folk shanties southeast of the walls where explorers gather. River Mist and Flask of Wine meet clients only here or in Malar's Throat.",
-  "ch2-land-of-chult::Aldani Basin": "Marshy headwaters of the Soshenstar and Tath, feeding ground of dinosaurs and biting swarms. Lobsterfolk watch from hidden lakes, and Red Wizards hide nearby.",
-  "ch2-land-of-chult::Ataaz Muhahah": "The laughing gorge spanned by the vine-hung Monkey Bridge. A stone golem guards its gem-eyed statue, and a 20-foot gap must be jumped or swung.",
-  "ch2-land-of-chult::Bay of Chult": "Bottleneck strait all shipping must cross. Aremag the dragon turtle surfaces to demand tribute, taking 100 gp or more before waving ships through.",
-  "ch2-land-of-chult::Camp Righteous": "Burned riverside camp with two intact rowboats. Artus Cimber sometimes searches its ruins for leftover expedition gear.",
-  "ch2-land-of-chult::Camp Vengeance": "Order of the Gauntlet stockade on the Soshenstar, besieged by undead. Breakbone's flogging discipline and Undril's dispatches arrive here.",
-  "ch2-land-of-chult::Dungrunglung": "Grung village of hovel domes around a spirit shrine. Its frogfolk ambush intruders with poisoned weapons and froghemoth allies.",
-  "ch2-land-of-chult::Firefinger": "A 200-foot stone spire crawling with pterafolk. Its ledges hold eggs and loot, but the terror folk spot climbers from a mile away.",
-  "ch2-land-of-chult::Fort Beluarian": "Flaming Fist fort on the bay demanding 50 gp exploration charters. Liara Portyr commands here, and Qawasha waits for hire.",
-  "ch2-land-of-chult::Heart of Ubtao": "A floating earthmote of ancient ruins above the jungle, visible for 50 miles on clear days. Valindra's Red Wizards spy on it for a secret entrance.",
-  "ch2-land-of-chult::Hrakhamar": "Abandoned dwarf forge in the mountains. Albino dwarf warriors defend its smelters, treasury, and smoke-filled caverns.",
-  "ch2-land-of-chult::Jahaka Anchorage": "Pirate haven in Jahaka Bay ruled by three captains. Prisoners wait in shore cages, and the navy of Port Nyanzaru wants the captains alive.",
-  "ch2-land-of-chult::Kir Sabal": "Aarakocra monastery on a cliff above the Olung. Asharra shelters the orphaned prince and princess Mwaxanare and Na.",
-  "ch2-land-of-chult::Mbala": "Village of empty huts whose people were eaten by Nanny Pu'pu. The green hag poses as a wise woman and offers deadly bargains.",
-  "ch2-land-of-chult::Mezro": "Ruined capital of Chult, possibly illusion, possibly returned. Paladins of a fallen order and dinosaur-riding hunters cross its empty plazas.",
-  "ch2-land-of-chult::Nangalore": "Overgrown garden palace of the medusa queen Zalkore. Terraces, spirit domes, and a flooded garden hide her petrified court.",
-  "ch2-land-of-chult::Orolunga": "Ziggurat ruin in the deep jungle holding Saja N'baza, an ancient guardian naga whose oracle answers one question per seeker.",
-  "ch2-land-of-chult::Valley of Lost Honor": "Ash-choked rift of the firenewt legions beyond the Gorge of Blades. Tzindelor the young red dragon hunts its charred floor.",
-  "ch2-land-of-chult::Wyrmheart Mine": "Dwarf-claimed mine now nested by Tzindelor. Kobold crews haul ore under the dragon while the Hrakhamar dwarves plot reclamation.",
-  "ch2-land-of-chult::Yellyark": "Batiri goblin village built to launch from bent trees. Queen Grabstab rules from her guarded hut with Vorn's control amulet.",
-  "introduction::Baldur's Gate": "Sword Coast city where Syndra Silvane recruits the party. Her villa briefing and teleport launch the expedition.",
-  "introduction::Syndra Silvane's Villa": "Grand townhouse of the dying archmage. She briefs the party, pays 50 gp each, and casts the teleport that starts the expedition.",
-  "appendix-b-random-encounters::Jungle Wilds": "Deep rainforest hexes between landmarks. Roll on the jungle column, using the undead-territory columns near old battlefields and ruins.",
-  "appendix-b-random-encounters::Omu Palace Ruins": "Flooded palace district around the royal ruin and Fane entrances. Gargoyles, wolf spiders, and kobold scavengers hunt here.",
-  "appendix-b-random-encounters::Omu Ruins": "Broken streets and swamps of the forbidden city. Crocodiles, apes, and yuan-ti patrols stalk the plazas between shrines.",
-  "appendix-b-random-encounters::Port Nyanzaru Streets": "Markets, bridges, and racetrack crowds. Pickpockets, debt collectors, and escaped dinosaurs enliven city days.",
-  "appendix-c-discoveries::Dancing Monkey Grove": "Hidden clearings where the grinning fruit grows. Eating it raw forces a DC 14 Constitution save or a minute of helpless dancing.",
-  "appendix-c-discoveries::Menga Thicket": "Humid hollows of broad-leaf bushes. An ounce of dried leaves, brewed and drunk, restores 1 hit point.",
-  "appendix-c-discoveries::Ryath Root Hollow": "Shaded ravines where the bitter root hides. Chewed with care, it steadies nerves against fear, but too much poisons.",
-  "appendix-c-discoveries::Sinda Berry Bushes": "Thorny riverside bushes bearing clusters of ten berries. Eating them sates hunger and steadies the stomach for a day.",
-  "appendix-c-discoveries::Wild Root Patch": "Tough jungle tubers that must be boiled twice. Properly cooked, they feed a family; raw, they poison.",
-  "appendix-c-discoveries::Wukka Nut Trees": "Tall canopy trees dropping hard-shelled nuts at 1 gp each. Their oil burns bright and their meat travels well.",
-  "appendix-c-discoveries::Yahcha Stand": "Palm-like groves whose fronds weave watertight baskets. Its sap ferments into a mild seasonal drink.",
-  "appendix-c-discoveries::Zabou Garden": "Terraced clearings of the sweet zabou melon, prized at 10 gp. Its rind poultices draw venom from bites.",
-  "ch3-forbidden-city::Adventurers' Camp": "Ransacked camp of the Company of the Yellow Banner. Ghasts pick its tents, and its dead hold a map to the Eye of Zaltec.",
-  "ch3-forbidden-city::Amphitheater": "Cracked performance ring where Omuans once cheered sacrifices. Kobold scavengers and lurking predators use its tunnels now.",
-  "ch3-forbidden-city::City Entrance": "River gorge mouth into the basin, watched by gargoyle perches. Guides lose the trail here without a DC 15 Survival check.",
-  "ch3-forbidden-city::Great Rift": "Lava-filled chasm splitting Omu, crossed by a single narrow bridge. Heat and sulfur test Constitution every hour.",
-  "ch3-forbidden-city::Kubazan's Shrine": "Frog-hemmed shrine of the wild god. Its trial rewards the fearless with a puzzle cube and a froghemoth's attention.",
-  "ch3-forbidden-city::Nangnang's Shrine": "Grung-patrolled shrine of the cruel child-goddess. Her wraiths guard the cube, and her traps punish the greedy.",
-  "ch3-forbidden-city::Obo'laka's Shrine": "Zorbo-haunted shrine of the cautious goddess, including the chamber of sacraments where Voj stands petrified.",
-  "ch3-forbidden-city::Papazotl's Shrine": "Eblis-flocked shrine of the conniving god. Its riddle trial trades insults for the cube.",
-  "ch3-forbidden-city::Royal Palace": "Bat-clouded ruin above the Fane. Two descents lead down: a muddy cart tunnel and a hidden stair.",
-  "ch3-forbidden-city::Ruined Bazaar": "Toppled market stalls where the King of Feathers hunts. Kobold gangs strip corpses between the tyrannosaurus's visits.",
-  "ch3-forbidden-city::Walled Compound": "Red Wizard dig house behind thorn walls. Guards, scouts, and mages catalogue cubes while Orvex copies glyphs.",
-  "ch3-forbidden-city::Wongo's Shrine": "Deranged shrine of the violent god. Su-monsters nest in its rafters and drop onto cube-seekers.",
-  "ch4-fane-night-serpent::Fenthaza's Quarters": "High priest's chambers of maps and poisons. Fenthaza plots Ras Nsi's fall here and tests visitors with flattery and threats.",
-  "ch4-fane-night-serpent::Harem": "Guarded chambers of Ras Nsi's consorts and prisoners. Chained doppelgangers and charmed guards hide escape routes.",
-  "ch4-fane-night-serpent::Hall of Serpents": "Columned gallery of carved coils where purebloods drill. Its pits hide constrictors trained to grapple intruders.",
-  "ch4-fane-night-serpent::Hall of War": "Drill hall of abominations and malisons planning the apocalypse. Battle maps mark Omu, Port Nyanzaru, and Mezro.",
-  "ch4-fane-night-serpent::Hydra's Lair": "Flooded grotto west of the river bank. Ras Nsi's pet hydra surfaces when the rowboat bell rings, within 1d6 rounds.",
-  "ch4-fane-night-serpent::Main Gate": "Northern tunnel mouth with cart tracks. Yuan-ti broodguards challenge arrivals and demand passwords in Draconic.",
-  "ch4-fane-night-serpent::Ras Nsi's Lair": "Warlord's sanctum behind the throne room. The dying malison studies the death curse beside his froghemoth pool.",
-  "ch4-fane-night-serpent::Snake Pit": "Breeding pit of giant constrictors. Keepers drop hog-tied prisoners in as live training meals.",
-  "ch4-fane-night-serpent::The Fane": "Sunken cathedral to Dendar with a blood altar and oracle pool. Ras Nsi preaches the Night Serpent's coming here.",
-  "ch4-fane-night-serpent::Underground River": "Dark water linking the temple's sections, 5 to 30 feet deep. Two rowboats shuttle guards, slaves, and sacrifices.",
-  "ch4-fane-night-serpent::Venom Distillery": "Alchemy lab of yuan-ti poison crafters. Vats of serpent venom and antidotes line the walls beside caged test beasts.",
-  "ch4-fane-night-serpent::Yuan-ti Nests": "Crowded barracks pits of pureblood families. Off-duty yuan-ti gamble with shell dice and gossip about Fenthaza.",
-  "ch5-tomb-nine-gods::Devil Face": "Carved devil mouth in a side passage. Reaching inside triggers a shadow demon's grapple, dispelled only by DC 16 magic.",
-  "ch5-tomb-nine-gods::False Entrance": "Trapped hallway of acid and falling blocks that punishes the impatient. Its obelisk clues secretly describe the real way.",
-  "ch5-tomb-nine-gods::Gallery of Tricksters": "Hall of nine god-statues with a warning from Acererak. Touching vessels here invites possession on a failed DC 16 Charisma save.",
-  "ch5-tomb-nine-gods::Grand Staircase": "Vast descent past the bronze and stone plaques that clue levels two and three. Tomb dwarves patrol its landings.",
-  "ch5-tomb-nine-gods::Tomb Entrance": "Obelisk clearing before the tomb mouth. Three stone gargoyles watch from ledges and dive at vandals.",
-  "tomb-level-1-rotten-halls::Devil Pit": "Smoke-filled shaft where the plaque's clues point. Winged shapes circle below, and the walls weep hot tar.",
-  "tomb-level-1-rotten-halls::Gas Pocket": "Methane-filled cave behind a tight squeeze. Open flame sets off a 4d10 fireball that reseals within a day.",
-  "tomb-level-1-rotten-halls::Gravity Ring": "Spinning stone torus that reverses down without warning. Falling explorers strike the far wall for heavy bludgeoning.",
-  "tomb-level-1-rotten-halls::Magic Fountain": "Glowing font whose waters randomly bless or poison drinkers. The obelisk names it as the tomb's first test.",
-  "tomb-level-1-rotten-halls::Moa's Tomb": "Staff-vault of the truthful god. Touching the staff invites Moa's spirit, which forces blunt honesty on its host.",
-  "tomb-level-1-rotten-halls::Obo'laka's Tomb": "Sarcophagus hall of masked wight guards. Donning a mask lets intruders lift the 13-DC lid unmolested.",
-  "tomb-level-1-rotten-halls::Stone Skull": "Carved skull chamber whose niches pour mummified spider swarms onto attackers.",
-  "tomb-level-1-rotten-halls::Trapped Chest": "Band-bound coffer of supplies and thieves' tools. Its needle and gas traps punish lockpickers.",
-  "tomb-level-1-rotten-halls::Underground Waterfall": "Roaring falls linking the upper halls to the lake below. Anything slipping over drops to the base of the falls.",
-  "tomb-level-1-rotten-halls::Wind Tunnel": "Corridor of carved birds blocked by an adamantine propeller. The floor is a pressure plate, crossed only by DC 20 Acrobatics.",
-  "tomb-level-1-rotten-halls::Wongo's Tomb": "Crystal sarcophagus of the deranged god's mummified su-monster. It rises with a mace of terror that dusts outside the tomb.",
-  "tomb-level-2-dungeon-deception::Bottled Genie": "Sealed den of a captive dao. Breaking its circle frees a resentful genie wearing 1,250 gp sapphire cords and dueling-dragon armbands.",
-  "tomb-level-2-dungeon-deception::False Tomb": "Mirror-tomb corridor identical to the real dungeon a year ago. Objects taken here fade, and death here still traps the soul.",
-  "tomb-level-2-dungeon-deception::Forge of the Tomb Dwarves": "Workshop of five masked wight artificers tending pistons and blood vats. Raided tool benches yield full sets of artisan's gear.",
-  "tomb-level-2-dungeon-deception::Nangnang's Tomb": "Flooded tomb of the child-goddess with a scrying pool font. Her spirit possesses the curious through her jeweled relics.",
-  "tomb-level-2-dungeon-deception::Papazotl's Tomb": "Shrine-tomb of the conniving god with a partitioned sarcophagus. Three buttons rust metal, freeze flesh for 10d8 cold, or reveal the mummy.",
-  "tomb-level-2-dungeon-deception::Spiral Staircase": "Corkscrew descent guarded by a plate-clad flesh golem. Its landings connect the mirror tomb to the forge level.",
-  "tomb-level-2-dungeon-deception::Withers's Office": "The wight majordomo's ledger room. Withers, Intelligence 16, tracks every trap and replaces destroyed zombies within a day.",
-  "tomb-level-2-dungeon-deception::Zombie Door": "Nine-foot door worked by three chained zombies. Turn them and they flee inward, heaving the 1,000-pound slab open.",
-  "tomb-level-3-vault-reflection::Chamber of Opposition": "Dueling hall that duplicates each intruder as a hostile opposite. The copies fight until destroyed and drop nothing.",
-  "tomb-level-3-vault-reflection::Chamber of Respite": "Safe rest room hidden behind the crawlways. Its magic bars scrying and lets one long rest pass undisturbed.",
-  "tomb-level-3-vault-reflection::Golem Pit": "Sunken foundry of a flesh golem and clay golem pair. They rise together when the pit's pressure seal breaks.",
-  "tomb-level-3-vault-reflection::I'jin's Tomb": "Hieroglyphic floor of the fickle goddess. Wrong tiles summon devouring locusts for 8d10 piercing per round.",
-  "tomb-level-3-vault-reflection::Iron Barrier": "Portcullis of rusted bars blocking the mirrored halls. Its winch needs combined Strength or rusted hinges.",
-  "tomb-level-3-vault-reflection::Jackal Mask": "Scrying alcove wearing a golden jackal visage. Speaking through it reveals distant tomb chambers once per day.",
-  "tomb-level-3-vault-reflection::Kubazan's Tomb": "Flooded vault of the wild god. Froghemoths surge from its pools when the sarcophagus seal cracks.",
-  "tomb-level-3-vault-reflection::Reflected Hall": "Mirror corridor that inverts left and right. Its alcoves hide ambushers behind curtains of falling water.",
-  "tomb-level-3-vault-reflection::Revolving Room Trap": "Chamber that spins explorers into new orientations. Its control room resets the drum within a day via tomb dwarves.",
-  "tomb-level-3-vault-reflection::Rotating Crawlways": "Tight tubes that rotate the party between levels. Each turn risks dumping crawlers into the golem pit.",
-  "tomb-level-3-vault-reflection::Tomb Guardians": "Barracks of plate-armored flesh golems and giant crocodile pools. They guard the approach to the golden skull.",
-  "tomb-level-3-vault-reflection::Vault of the Beholder": "Octagonal vault of a beholder tyrant's remains. Its eyestalk mosaic still fires stolen rays at the greedy.",
-  "tomb-level-3-vault-reflection::Veils of Fear": "Curtained passage of phantasmal terrors. Failing saves leaves explorers frightened and aged by wraith touch.",
-  "tomb-level-4-chambers-horror::Crypt of the Sun Queen": "Gilded burial hall of Omu's last queen. Her tyrannosaurus zombie pet rises from the floor to defend the sarcophagus.",
-  "tomb-level-4-chambers-horror::Elemental Cells": "Four cells of fire, water, earth, and air. Each holds a bound elemental reward for whoever masters its hazard.",
-  "tomb-level-4-chambers-horror::Gargoyle Guardians": "Perch hall of four-armed sentries. The gargoyles animate when intruders touch the central plinth.",
-  "tomb-level-4-chambers-horror::Ghastly Door": "Gnashing portal flanked by ghast sentries. Its knock riddle must be answered before the throne room opens.",
-  "tomb-level-4-chambers-horror::Maze of Death": "Green devil-face maze hiding the black opal crown. Kamadans and animated armor patrol its shifting slabs.",
-  "tomb-level-4-chambers-horror::Mirror of Life Trapping": "Tall mirror that swaps a viewer with one of twelve trapped prisoners. Only destroying the glass frees them all.",
-  "tomb-level-4-chambers-horror::Rolling Doom": "Sloped hall of a granite ball, acid pit, and treasure chest lure. The ball resets by tomb-dwarf winch.",
-  "tomb-level-4-chambers-horror::Shagambi's Tomb": "Verdant tomb of the virtuous goddess. Her spirit rewards merciful hosts and punishes cruelty to captives.",
-  "tomb-level-4-chambers-horror::Throne Room": "Collapsed court of ghast ushers and a champion's shade. Its dais hides the passage to the sun queen.",
-  "tomb-level-4-chambers-horror::Unkh's Tomb": "Indecisive goddess's vault of skeletons and indecision gas. Her key waits for whoever chooses while others dither.",
-  "tomb-level-5-gears-hate::Armillary Sphere": "Brass orrery room granting one wish through its chair. The mechanism demands a terrible price in return.",
-  "tomb-level-5-gears-hate::Cog of Acid": "Riveted iron chamber of acidic spray. Its cog turns with the control room and dissolves the careless.",
-  "tomb-level-5-gears-hate::Cog of Blood": "Flesh-caked chamber that drinks from the wounded. Blood on its gears summons guardians from below.",
-  "tomb-level-5-gears-hate::Cog of Rot": "Compost garden chamber drawing lake water. Aligning its doors with the gas room raises three shambling mounds.",
-  "tomb-level-5-gears-hate::Control Room": "Gear-house of levers that rotate tomb chambers. Tomb dwarves in harnesses dangle from the ceiling on maintenance.",
-  "tomb-level-5-gears-hate::Gas-Filled Room": "Explosive vapor chamber feeding the garden's mounds. A single spark turns it into a fireball.",
-  "tomb-level-5-gears-hate::Grandfather Clock": "Clockwork room whose hands age or youth whoever lingers. Each hour chimes with necromantic backlash.",
-  "tomb-level-5-gears-hate::Hall of Decay": "Rotting chapel where erinyes parley. Its altar trades healing for service to the Nine Gods' murderer.",
-  "tomb-level-5-gears-hate::Hall of the Golden Mastodon": "Gilded hall of a life-sized mastodon statue. Its tusks frame the descent to the chain cavern.",
-  "tomb-level-5-gears-hate::Mechanus Chain": "Vast cavern of the Soulmonger's drive chain. Wight mechanics swing in harnesses, ignoring all but attackers.",
-  "tomb-level-5-gears-hate::Oubliette": "Forgotten shaft prison dropping the unwary. Its walls resist climbing without gear or magic.",
-  "tomb-level-5-gears-hate::Stone Juggernaut": "Sloped hall of the rolling stone colossus guarding the Eye of Zaltec. Broken statues mark past victims.",
-  "tomb-level-5-gears-hate::Underground Lake": "Black water cavern of giant crabs beneath the falls. The current is mild but the depths hide drowned guardians.",
-  "tomb-level-6-cradle-death-god::Chapel of Hate": "Blood-red chapel of the atropal's cult. Nightmare speakers chant here to hasten the death god's birth.",
-  "tomb-level-6-cradle-death-god::Death God's Nursery": "Womb-chamber of the Soulmonger and its atropal. Destroying the engine here ends the curse and enrages Acererak.",
-  "tomb-level-6-cradle-death-god::Ebon Pool": "Black ooze pool that destroys submerged objects. A black marble raises an obelisk that teleports users to the tomb mouth.",
-  "tomb-level-6-cradle-death-god::Hall of Finality": "Purple-trailed hall of secret doors and glyphs. The red trail's arch hides a lethal warding trap.",
-  "tomb-level-6-cradle-death-god::Lair of the Sewn Sisters": "Smoke-filled hag coven hall with cauldron, cages, and galleries. The three hags parley from the Border Ethereal.",
-  "tomb-level-6-cradle-death-god::Red Library": "Dust-drowned archive guarded by an arcanaloth under alter self. Its shelves hold 200 histories and three spell scrolls.",
-  "tomb-level-6-cradle-death-god::Trial of the Hexagon": "Trial chamber whose keyhole opens on success. Wereboar zealots defend its puzzleworks.",
-  "tomb-level-6-cradle-death-god::Trial of the Octagon": "Final trial vault of clockwork and shadow. Passing it earns the last keyhole for the skeleton gate.",
-  "tomb-level-6-cradle-death-god::Trial of the Pentagon": "Trial vault of poison and stone where Mister Threadneedle waits. Its solution opens the gate's third keyhole.",
-  "tomb-level-6-cradle-death-god::Trial of the Square": "Trial vault of weight and measure. Its mechanisms test cooperation under crushing force.",
-  "tomb-level-6-cradle-death-god::Trial of the Triangle": "First trial vault of reflected light. Solving its prisms opens the gate's first keyhole.",
-  "ch1-port-nyanzaru::Royal Docks": "Quays where cargo ships and pirate catches unload under the harbormaster's watch. Dockhands here know which crews are smuggling.",
-  "ch5-tomb-nine-gods::True Entrance": "The real tomb mouth, reached only by passing the false entrance's traps. Gallery and devil-face guardians lie beyond."
+  "introduction::Syndra Silvane's Residence": "Syndra's home in Baldur's Gate, where a wood-panelled study full of maps and sea charts hosts the meeting that starts the quest.",
+  "ch1-port-nyanzaru::Beggars' Palaces": "The two biggest ziggurats of the Old City, their terraces crammed with bamboo shops and tenements and linked high up by a narrow bridge.",
+  "ch1-port-nyanzaru::Executioner's Run": "A stone-lined pit 15 feet deep, 50 feet wide, and 200 feet long in the Old City. Beasts such as velociraptors are let loose in it and convicts are dropped in to run for their lives.",
+  "ch1-port-nyanzaru::Refuse Pit": "A huge sinkhole used as the city dump, bodies included. Ghouls are sometimes seen hunting in it, and an unknown number of otyughs live at the bottom.",
+  "ch1-port-nyanzaru::Goldenthrone": "Palace where the merchant princes meet, guarded by eight Chultan gladiators. Each prince has a 1-in-6 chance to be there on a given day, and visitors wait 1d3 hours for an audience.",
+  "ch1-port-nyanzaru::Grand Souk": "The largest of the city's three markets, where traders from the Sword Coast buy timber, spices, jungle medicines, dinosaur parts, iron, and pelts.",
+  "ch1-port-nyanzaru::Temple of Savras": "One of the oldest and grandest buildings in the city, its dome shaped like an unblinking eye. Grandfather Zitembe leads the temple.",
+  "ch1-port-nyanzaru::Temple of Gond": "Boxy stone temple behind the royal docks, built around a vast fountain whose jets form shifting shapes; popular with artisans and engineers.",
+  "ch1-port-nyanzaru::Royal Docks": "Docks reserved for the merchant princes and the dignitaries and foreign traders they want to impress.",
+  "ch1-port-nyanzaru::Harbormaster's Office": "Office of the half-gold dragon Zindar, with a bulletin board outside listing wilderness guides and where to find them.",
+  "ch1-port-nyanzaru::Red Bazaar": "Everyday market of the city, known for slabs of dinosaur meat; residents buy their daily needs here.",
+  "ch1-port-nyanzaru::Grand Coliseum": "Arena of mostly nonlethal gladiator games, animal fights, and circuses; statues of past champions line its walls.",
+  "ch1-port-nyanzaru::Hall of Gold": "Golden-roofed temple of Waukeen on Mount Sibasa, the highest point of the city.",
+  "ch1-port-nyanzaru::Temple of Tymora": "Sturdy stone blockhouse in Malar's Throat that serves as a refuge from floods and undead raids.",
+  "ch1-port-nyanzaru::Dinosaur Pens": "Pens outside the city where beasts of burden and racing dinosaurs are trained and stabled.",
+  "ch2-land-of-chult::Aldani Basin": "Marshy upland basin where the Soshenstar and Tath rivers begin; a feeding ground for dinosaurs and biting insects, named for the lobsterfolk believed to live there.",
+  "ch2-land-of-chult::Ataaz Muhahah": "The Laughing Gorge, crossed by the ancient Monkey Bridge whose midpoint shrine is a stone golem. A 20-foot gap breaks the span.",
+  "ch2-land-of-chult::Ataaz Yklwazi": "The Gorge of Blades, a volcanic canyon of razor-sharp basalt spires patrolled by firenewts and hunted by the young red dragon Tzindelor.",
+  "ch2-land-of-chult::Bay of Chult": "Bay all shipping to Port Nyanzaru must cross, guarded by the dragon turtle Aremag, who demands tribute.",
+  "ch2-land-of-chult::Camp Righteous": "Abandoned, burned riverside camp of the Order of the Gauntlet below an 80-foot statue of a man carrying a crocodile, with a puzzle-trapped shrine inside the ridge.",
+  "ch2-land-of-chult::Camp Vengeance": "Timber stockade of the Order of the Gauntlet on the Soshenstar, ringed by a stake-filled ditch and charred corpses of attackers; its sick, exhausted garrison is led by Commander Niles Breakbone.",
+  "ch2-land-of-chult::Dungrunglung": "Grung village behind a 20-foot magical thorn maze, ruled by King Groak, who has built a 60-foot mud shrine to woo the goddess Nangnang.",
+  "ch2-land-of-chult::Firefinger": "A 300-foot rock spire topped by a magical beacon, once a Chultan signal tower and now home to a pterafolk flock.",
+  "ch2-land-of-chult::Fort Beluarian": "Flaming Fist stockade of Baldur's Gate on a 10-foot hillock, commanded by Liara Portyr, who secretly profits from the pirates of Jahaka Anchorage.",
+  "ch2-land-of-chult::Heart of Ubtao": "A heart-shaped earthmote crowned by a petrified tree, floating 200 feet up and turning once an hour; Valindra Shadowmantle uses it as her base.",
+  "ch2-land-of-chult::Hrakhamar": "Dwarven forge abandoned because of eruptions and now run by firenewts making arms and armor; a few albino dwarves watch it from the jungle.",
+  "ch2-land-of-chult::Hvalspyd": "A 250-foot frost giant longship with sails of white dragon wing, anchored off Chult's northeast coast while its crew hunts the Ring of Winter.",
+  "ch2-land-of-chult::Jahaka Anchorage": "Haven of three pirate ships, the Dragonfang, the Emerald Eye, and the Stirge, with a warehouse of loot and a cage for prisoners.",
+  "ch2-land-of-chult::Kir Sabal": "Aarakocra monastery on a plateau cliff, a sanctuary led by the elder Asharra and home of the Chultan princess Mwaxanare and her brother Na.",
+  "ch2-land-of-chult::Mbala": "Village atop an 1,800-foot plateau reached by a 3-mile cliff path, whose people were eaten by the green hag Nanny Pu'pu.",
+  "ch2-land-of-chult::Mezro": "Ruins that seem destroyed by the Spellplague, though its immortal defenders actually moved the city to a demiplane.",
+  "ch2-land-of-chult::Nangalore": "Tiered garden palace built for Queen Zalkore, who bargained with an erinyes and became a medusa; now overgrown and full of dangerous plants.",
+  "ch2-land-of-chult::Orolunga": "Crumbling ziggurat whose magical shell forces visitors to climb its stairs, watched over by the ancient guardian naga Saja N'baza.",
+  "ch2-land-of-chult::Valley of Lost Honor": "Valley swallowed by lava and claimed by the firenewts of Hrakhamar, whose giant-strider riders make it deadly.",
+  "ch2-land-of-chult::Wreck of the Narwhal": "A galleon magically stranded upside down in the jungle, shared by a reclusive weretiger and a small vegepygmy tribe.",
+  "ch2-land-of-chult::Wreck of the Star Goddess": "A Halruaan skyship broken into three pieces high in the trees after a pterafolk attack, with survivors calling for help.",
+  "ch2-land-of-chult::Wyrmheart Mine": "Dwarven iron mine taken forty years ago by the young red dragon Tzindelor, called Tinder by her kobold followers.",
+  "ch2-land-of-chult::Yellyark": "Village of the Biting Ant tribe of Batiri goblins, built on a net of branches that can be catapulted into the treetops.",
+  "ch2-land-of-chult::Snapping Turtle Bay": "White-sand bay under the smoke of the Peaks of Flame, home to giant snapping turtles and wary cyclopes who can become guides or guards for the right gifts.",
+  "ch3-forbidden-city::City Entrance": "A guardhouse with a lopsided portcullis at the way into the city, its walls covered in graffiti left by earlier explorers; five yuan-ti malisons watch it from a cliff cave.",
+  "ch3-forbidden-city::Walled Compound": "The Red Wizards' burned base, strewn with thirty corpses from a yuan-ti night raid; the scribe Orvex lies trapped under rubble.",
+  "ch3-forbidden-city::Kubazan's Shrine": "Shrine of the froghemoth god behind a murky pool where a froghemoth lurks; its trial chamber has a spiked pit crossed by retracting wall beams.",
+  "ch3-forbidden-city::Shagambi's Shrine": "Walled shrine of the kamadan god, where two mated kamadans guard their three cubs.",
+  "ch3-forbidden-city::Great Rift": "A rift over a lake of bubbling lava created by a fallen meteorite; vegepygmies revere it.",
+  "ch3-forbidden-city::Moa's Shrine": "Shrine of the jaculi god on a rock pinnacle 200 feet above the rift; jaculis hide in its courtyard.",
+  "ch3-forbidden-city::Fallen Tree": "A huge fallen trunk bridging the river above a waterfall, where the tabaxi hunter Bag of Nails ambushes travelers.",
+  "ch3-forbidden-city::Unkh's Shrine": "Shrine of the flail snail god, where ghasts hide behind a snail statue and six keys hint at the one that opens the pedestal.",
+  "ch3-forbidden-city::Adventurers' Camp": "The abandoned camp of the Company of the Yellow Banner, where a letter from Lord Brixton can be found.",
+  "ch3-forbidden-city::I'jin's Shrine": "Shrine of the almiraj god, with a harmless almiraj living under its courtyard.",
+  "ch3-forbidden-city::Chwinga Wagon": "An overturned wagon hung with fresh flowers, home to a chwinga.",
+  "ch3-forbidden-city::Wongo's Shrine": "Shrine of the su-monster god, with a test of friendship involving steam mephits.",
+  "ch3-forbidden-city::Amphitheater": "Ruined open-air theater that is the lair of the King of Feathers, with five deinonychuses in the maze beneath its stands.",
+  "ch3-forbidden-city::Tomb of the Nine Gods": "A vine-draped obelisk marks the way into Acererak's tomb (chapter 5).",
+  "ch3-forbidden-city::Ruined Bazaar": "Derelict market hall laced with kobold traps, above the hidden cellars of Kakarol's kobolds.",
+  "ch3-forbidden-city::Papazotl's Shrine": "Walled ruin of the eblis god rising from a muddy lake where four crocodiles and their giant mother live.",
+  "ch3-forbidden-city::Nangnang's Shrine": "Arrowhead-shaped ruin in the swamp, the stronghold of the grung chief Yorb.",
+  "ch3-forbidden-city::Obo'laka's Shrine": "Shrine of the zorbo god, prowled by zorbos; inside stands the petrified Red Wizard Voj.",
+  "ch3-forbidden-city::Royal Palace": "Great bat-swarmed ruin inside a 15-foot circular wall, hiding the entrances to the yuan-ti temple below.",
+  "ch4-fane-night-serpent::Main Gate": "Sloping passage to bronze serpent doors guarded by the greedy malison Nahth and four broodguards; beyond lie three grated pits, each holding a swarm of poisonous snakes.",
+  "ch4-fane-night-serpent::Hall of War": "Pillared hall with a coiled cobra statue, wagons, a penned triceratops, and two chained basilisks under the pureblood Soakosh.",
+  "ch4-fane-night-serpent::Hall of Serpents": "Corridor of reliefs telling the legend of Dendar and the rise of Ras Nsi; the black opal in the carved crown is a button that releases soporific gas (DC 15 Perception to spot; DC 13 Constitution or unconscious for 1 hour).",
+  "ch4-fane-night-serpent::Armory": "Weapon vault under an arcane lock spell (command phrase white feather, or DC 25 Strength (Athletics)), guarded by the bone naga Ukurlahmu, who demands the passphrase black mask.",
+  "ch4-fane-night-serpent::Fenthaza's Quarters": "Incense-filled chamber of the nightmare speaker Fenthaza, with a stone urn holding an air elemental.",
+  "ch4-fane-night-serpent::Sacrificial Chamber": "Bloodstained altar with shackles and skull niches, guarded by four broodguards; its lever opens the prisoner pits.",
+  "ch4-fane-night-serpent::Evil Oracle": "A steaming pool of black and purple sludge that carries Dendar's dreams (1d10 psychic damage to anyone in it; gazing in forces a DC 15 Wisdom save against psychic damage and long-term madness), tended by three malison priests.",
+  "ch4-fane-night-serpent::Prisoner Pits": "Four grated, partly flooded pits behind a portcullis where captives, including the party if caught, are chained.",
+  "ch4-fane-night-serpent::The Fane": "Underground cathedral with a blood pool, a cauldron of flesh stew, balconies, and a gong heard throughout the temple: one strike calls a ritual, two or more raise the alarm.",
+  "ch4-fane-night-serpent::Harem": "Fountain room of eleven purebloods and the doppelganger spy Ishmakahl, watched by two broodguards.",
+  "ch4-fane-night-serpent::Throne Room": "Hall with an iron hydra throne where Ras Nsi holds court by day, guarded by Sekelok, broodguards, and hidden ghouls.",
+  "ch4-fane-night-serpent::Ras Nsi's Lair": "Opulent bedchamber where the weakened Ras Nsi rests at night; magic shields fly from the walls to protect him, and his hoard holds any stolen puzzle cubes.",
+  "ch4-fane-night-serpent::Venom Distillery": "Locked workshop (DC 15 to pick; hidden poison needle) where Xopal blends venoms; explosive force on the workbenches releases poison vapor (DC 15 Constitution, 4d8 poison).",
+  "ch4-fane-night-serpent::Yuan-ti Nests": "Catacombs of eighteen sleeping alcoves, twelve of them occupied.",
+  "ch4-fane-night-serpent::Slave Grotto": "Muddy cavern where enslaved commoners live under Slavemaster Issar.",
+  "ch4-fane-night-serpent::Hydra's Lair": "Flooded grotto of the underground river where Ras Nsi's pet hydra is fed bound victims from rowboats.",
+  "ch4-fane-night-serpent::Secret Entrance": "Winding 100-foot tunnel from the surface down to the underground river.",
+  "ch4-fane-night-serpent::Storeroom": "Locked supply room (DC 15 to pick) of crates, cloth, and amphorae kept by the awakened snake Azi Mas, where captives' gear is stored.",
+  "ch4-fane-night-serpent::Blood Baths": "Row of gore-filled pools heated by thermal vents where yuan-ti bathe in sacrificial blood each morning, tended by five slaves.",
+  "ch4-fane-night-serpent::Sauna": "Room built over a volcanic vent with a great porous heat stone, where yuan-ti shed their skins.",
+  "tomb-level-1-rotten-halls::Acererak's Warning": "A 15-foot obelisk carved with Acererak's riddle, watched by three gargoyles on ledges 30 feet up that attack anyone damaging it.",
+  "tomb-level-1-rotten-halls::Gallery of Tricksters": "Tunnel of alcoves with statues of the nine trickster gods in their animal forms, opposing pairs facing each other; the Unkh statue wears a golden eye pendant.",
+  "tomb-level-1-rotten-halls::False Entrance": "Puzzle door with eight cube cavities in a star pattern that leads only to a trap.",
+  "tomb-level-1-rotten-halls::True Entrance": "Archway hidden by foliage (DC 10 Perception to find) leading to two puzzle doors that need all nine cubes in the right arrangement.",
+  "tomb-level-1-rotten-halls::Trapped Corridor": "Moss-covered corridor with pressure plates that fire poisoned darts, ending at a bearded devil face with a mouth of magical darkness.",
+  "tomb-level-1-rotten-halls::Crystal Window": "Sealed crystal window (AC 5, 10 hit points) that looks into Obo'laka's tomb.",
+  "tomb-level-1-rotten-halls::Grand Staircase": "Fifty-foot-wide shaft with balconies linking the first four levels, each 25 feet below the last.",
+  "tomb-level-1-rotten-halls::Magic Fountain": "Mossy fountain of three marble maidens whose water has a random magical effect.",
+  "tomb-level-1-rotten-halls::Obo'laka's Tomb": "Vaulted tomb of six seated wights in papier-mache masks around a sarcophagus.",
+  "tomb-level-1-rotten-halls::Moa's Tomb": "Tomb of skull niches and a serpent-carved sarcophagus, reached through a giant stone skull whose jaws snap shut on the third creature to climb through.",
+  "tomb-level-1-rotten-halls::Wind Tunnel": "Corridor whose whole floor is a pressure plate that spins an adamantine propeller (AC 20, 30 hit points, harmed only by force).",
+  "tomb-level-1-rotten-halls::Wongo's Tomb": "Twenty-foot pit holding a sarcophagus, opened by turning keys inside three immovable chests of onyx, iron, and frosted silver.",
+  "tomb-level-1-rotten-halls::Underground Waterfall": "Cavern where the river spills down toward level 5, with a treasure chest that is really a mimic.",
+  "tomb-level-2-dungeon-deception::Devil Pit": "Room with a green bearded devil face in the floor whose dark shaft drops into I'jin's tomb on level 3.",
+  "tomb-level-2-dungeon-deception::Gravity Ring": "Circular corridor with magical gravity where the corpse of Devlin Bashir of the Yellow Banner lies with his staff.",
+  "tomb-level-2-dungeon-deception::False Tomb": "Checkerboard room with a gilded coffin and four gargoyle heads that flood it with wine; a hidden ceiling block seals it.",
+  "tomb-level-2-dungeon-deception::Zombie Door": "Nine-foot stone door with three zombie heads poking through holes; the zombies are chained to a pulley that opens it.",
+  "tomb-level-2-dungeon-deception::Papazotl's Tomb": "Tomb with six glass cauldrons of bones and a chariot bearing a bronze sarcophagus, under a shield inscribed bow before no one.",
+  "tomb-level-2-dungeon-deception::Bottled Genie": "Alcove in a cobwebbed corridor where a stoppered bottle on a table holds the dao Keshma al-Wazir.",
+  "tomb-level-2-dungeon-deception::Nangnang's Tomb": "Sulfurous chamber with a salt pentagram around a sarcophagus covered in grung figurines.",
+  "tomb-level-2-dungeon-deception::Scrying Pool": "Secret font Withers uses to see through his tomb guardians and to speak beyond the tomb.",
+  "tomb-level-2-dungeon-deception::Spiral Staircase": "Bone-lined stairs from level 2 down to levels 3, 4, and 5, used by Withers's crew.",
+  "tomb-level-2-dungeon-deception::Forge of the Tomb Dwarves": "Workshop where tomb dwarves build traps and assemble tomb guardians in a blood-fed iron maiden.",
+  "tomb-level-2-dungeon-deception::Withers's Office": "Cluttered office with a caged skeletal songbird where Withers sits among crawling claws.",
+  "tomb-level-3-vault-reflection::Jackal Mask": "Carved jackal head whose teeth give a view into I'jin's tomb.",
+  "tomb-level-3-vault-reflection::Reflected Hall": "Two mirror-image halls split by a curtain of water, with weapons on the murals and hidden alcoves.",
+  "tomb-level-3-vault-reflection::Rotating Crawlways": "Crawlway that pivots when weight is put on its midpoint (DC 15 Perception to spot the seam).",
+  "tomb-level-3-vault-reflection::Chamber of Opposition": "Room with a font of illusory soup and a shadowy figure that copies whoever approaches.",
+  "tomb-level-3-vault-reflection::I'jin's Tomb": "Torch-lit tomb of sphinx statues and a funeral barge bearing a small golden sarcophagus, sealed by a movable stone block.",
+  "tomb-level-3-vault-reflection::Chamber of Respite": "Forgotten room between two crawlways where the party can rest undisturbed.",
+  "tomb-level-3-vault-reflection::Winds of Pandemonium": "Pit crossed by five floating platforms, with a fiend statue and a lever on opposite balconies.",
+  "tomb-level-3-vault-reflection::Revolving Room Trap": "Control room, access corridor, and a revolving drum death trap worked by a tomb guardian at a lever.",
+  "tomb-level-3-vault-reflection::Golem Pit": "Fifteen-foot pit where a clay golem stands by a chest, flanked by two statues and an empty plinth.",
+  "tomb-level-3-vault-reflection::Curse of the Golden Skull": "Room with the gold-plated skull of the jester Yaka, which follows whoever touches it.",
+  "tomb-level-3-vault-reflection::Kubazan's Tomb": "Portico tomb with four frog masks and a froghemoth shrine where a ritual opens the sarcophagus.",
+  "tomb-level-3-vault-reflection::Veils of Fear": "Room of three feast-scene tapestries hiding the Lord of the Feast, which terrifies intruders (DC 16 Wisdom); destroying its boar's head (AC 5, 22 hit points) reveals gold spectacles (25 gp), a bloodstone eye patch (50 gp), and a platinum hair pin (75 gp).",
+  "tomb-level-3-vault-reflection::Vault of the Beholder": "Round vault behind a mirrored door with ten sockets for crystal eyes, home of the invisible beholder Belchorzh.",
+  "tomb-level-4-chambers-horror::Gargoyle Guardians": "Chamber at the foot of the grand staircase with a rumbling shaft and four coin-slotted pedestals topped by four-armed gargoyles.",
+  "tomb-level-4-chambers-horror::Lizard Den": "Hall with a green devil face where an awakened lizard hides.",
+  "tomb-level-4-chambers-horror::Elemental Cells": "Four antimagic cells of fire, water, air, and earth on the way to Shagambi's tomb.",
+  "tomb-level-4-chambers-horror::Shagambi's Tomb": "Tomb of terracotta warriors around a painted coffin, reached by teleportation runes or a secret door.",
+  "tomb-level-4-chambers-horror::Maze of Death": "Maze sealed by stone slabs, with a green devil face holding a sphere of annihilation and the Black Opal Crown at its heart.",
+  "tomb-level-4-chambers-horror::Mirror of Life Trapping": "Small room with a mirror of life trapping glued to the wall (DC 15 Charisma to avoid capture).",
+  "tomb-level-4-chambers-horror::Ghastly Door": "False door flanked by bronze serpent heads under a riddle about warm, cold, still, and gruel.",
+  "tomb-level-4-chambers-horror::Throne Room": "Sunken hall with a throne of bone and skin where three blind undead artists paint the tomb's deaths.",
+  "tomb-level-4-chambers-horror::Crypt of the Sun Queen": "Mosaic crypt of Queen Napaka with a gold cockroach jewelry box (1,500 gp) on a basalt sarcophagus beneath a hanging golden sun; touching the sun brings heat (3d6 fire), and taking the queen's treasures makes it fire rays (DC 14 Dexterity, 12d6 fire).",
+  "tomb-level-4-chambers-horror::Rolling Doom": "Staircase where lifting a chest sends a granite ball rolling toward an acid pit.",
+  "tomb-level-4-chambers-horror::Unkh's Tomb": "Grand tomb with a color-shifting crystal sarcophagus and ten secret chambers of minotaur bones.",
+  "tomb-level-4-chambers-horror::Grandfather Clock": "Secret room with a magical long-case clock whose pendulum bears the Navel of the Moon.",
+  "tomb-level-4-chambers-horror::Oubliette": "Room half full of corpses where anyone magically escaping the tomb arrives, with a green devil face holding two nostril levers.",
+  "tomb-level-5-gears-hate::Cog of Rot": "Iron-clad garden room inside a stone gear, whose compost becomes shambling mounds when gas from area 63 drifts in.",
+  "tomb-level-5-gears-hate::Cog of Acid": "Gear room with black dragon friezes meant to rain acid when the room turns.",
+  "tomb-level-5-gears-hate::Cog of Blood": "Gear room with five carved teak wardrobes and an adamantine portcullis under five red crystals.",
+  "tomb-level-5-gears-hate::Control Room": "Iron room with a control panel of levers, dials, and buttons that rotates the three gear rooms.",
+  "tomb-level-5-gears-hate::Stone Juggernaut": "Dead-end hall where a stone juggernaut guards the Eye of Zaltec; bloody words read Awaken Napaka.",
+  "tomb-level-5-gears-hate::Gas-Filled Room": "Sealed room of poison gas holding the corpse of Lord Brixton.",
+  "tomb-level-5-gears-hate::Underground Lake": "Slimy lake under chains and gears with dwarves dangling from them, lair of the aboleth G'lyh'rul.",
+  "tomb-level-5-gears-hate::Hall of the Golden Mastodon": "Room with a gold-leafed mastodon statue on a cog, which holds the Skull Chalice of Ch'gakare.",
+  "tomb-level-5-gears-hate::Hall of Decay": "Corridor where nonmagical cloth, leather, wood, and metal instantly rot.",
+  "tomb-level-5-gears-hate::Mechanus Chain": "Vertical shaft where one giant chain rises into a vortex and another wraps a floating gear, driving the tomb's machinery.",
+  "tomb-level-5-gears-hate::Armillary Sphere": "Chamber with a rotating bronze orrery of Realmspace whose hollow globe holds a control chair.",
+  "tomb-level-6-cradle-death-god::Lair of the Sewn Sisters": "Smoky vaulted hall with rocking chairs, a caged prisoner, galleries with five trial doors, and the green skeleton gate.",
+  "tomb-level-6-cradle-death-god::Trial of the Triangle": "Room with a lit glass cylinder holding a lever, reached only through a tiny triangular hole.",
+  "tomb-level-6-cradle-death-god::Trial of the Square": "Room of flying spellbook pages and a ghostly lever.",
+  "tomb-level-6-cradle-death-god::Trial of the Pentagon": "Magical feast laid out by the hags' disguised scarecrow servant, Mister Threadneedle.",
+  "tomb-level-6-cradle-death-god::Trial of the Hexagon": "Room with a cracked six-sided mirror, five sigil candles in view and a sixth hidden, and the words piggy piggy piggy.",
+  "tomb-level-6-cradle-death-god::Trial of the Octagon": "Plaster room with an open tome on a lectern and eight skeletons set in the walls.",
+  "tomb-level-6-cradle-death-god::Death God's Nursery": "Lava-floored vault where the Soulmonger hangs on three adamantine struts with the atropal tethered to it, beside balconies of lich phylacteries and a mist gate.",
+  "tomb-level-6-cradle-death-god::Chapel of Hate": "Obsidian chapel with a sewn body bag on the altar and eight shackled one-eyed creatures.",
+  "tomb-level-6-cradle-death-god::Hall of Finality": "Hall of four archways reached by red, gold, and purple tile trails.",
+  "tomb-level-6-cradle-death-god::Red Library": "Blood-red library of dusty shelves where an arcanaloth studies.",
+  "tomb-level-6-cradle-death-god::Ebon Pool": "Pool of black ooze that permanently whisks away any unattended object dropped in it.",
+  "tomb-level-3-vault-reflection::Hall of Tomb Guardians": "Long hall where two tomb guardians stand in facing alcoves, joined by a spiked chain across the corridor."
  },
  "npcs": {
-  "Artus Cimber": {
-   "location": "Land of Chult",
-   "role": "Human explorer wearing the Ring of Winter",
-   "summary": "Centenarian hero hiding from frost giants and Red Wizards. He aids parties fighting the Soulmonger but never reveals the ring unless fully trusted."
-  },
-  "Asharra": {
-   "location": "Kir Sabal",
-   "role": "Aarakocra elder sheltering royalty",
-   "summary": "Leader of the cliff monastery who guards Mwaxanare and Na. She trades shelter for help against pterafolk and gargoyles."
-  },
-  "Azaka Stormfang": {
-   "location": "Port Nyanzaru",
-   "role": "Weretiger guide",
-   "summary": "Secret lycanthrope tracker who conceals her nature. She knows jungle trails and the way to Firefinger, charging standard rates."
-  },
-  "Bag of Nails": {
-   "location": "Omu",
-   "role": "Tabaxi hunter seeking the Navel of the Moon",
-   "summary": "Unhinged ruin-stalker hunting a legendary relic. He knows Omu's dangers and trades warnings for food and company."
-  },
-  "Dragonbait": {
-   "location": "Land of Chult",
-   "role": "Saurial paladin aiding Artus Cimber",
-   "summary": "Honorable reptilian knight who smells of honeysuckle. He never speaks but fights beside Artus and judges the party's honor."
-  },
-  "Ekene-Afa": {
-   "location": "Port Nyanzaru",
-   "role": "Merchant prince dealing in weapons and gear",
-   "summary": "Monopolist of canoes, shields, rain catchers, and yklwas. Blunt and practical, she outfits expeditions at fixed prices."
-  },
-  "Eku": {
-   "location": "Port Nyanzaru",
-   "role": "Disguised couatl guide",
-   "summary": "Celestial serpent posing as a middle-aged woman. She serves only good parties, knows Omu's location, and burns to destroy Nanny Pu'pu."
-  },
-  "Faroul": {
-   "location": "Port Nyanzaru",
-   "role": "Incompetent human fortune hunter",
-   "summary": "Spoiled dandy down on his luck, traveling with Gondolo. He hires out as a guide but flees real danger."
-  },
-  "Fenthaza": {
-   "location": "Fane of the Night Serpent",
-   "role": "Yuan-ti high priest scheming for power",
-   "summary": "Cruel nightmare speaker second only to Ras Nsi. She feeds the party truths about his weakness to recruit them for a coup."
-  },
-  "Flask of Wine": {
-   "location": "Port Nyanzaru",
-   "role": "Tabaxi guide in league with the Zhentarim",
-   "summary": "Laconic sibling of River Mist who echoes her last words. He keeps clients quiet and reports to Zhent handlers."
-  },
-  "Gondolo": {
-   "location": "Port Nyanzaru",
-   "role": "Halfling fortune hunter",
-   "summary": "Faroul's carousing companion with 13 hit points. Cheerful and useless in a fight, but he knows tavern gossip."
-  },
-  "Grandfather Zitembe": {
-   "location": "Port Nyanzaru",
-   "role": "Priest of Savras",
-   "summary": "Aging seer of Temple Hill whose acolyte Inete dreams of Red Wizards in the Aldani Basin. He loans visions, not soldiers."
-  },
-  "Hew Hackinstone": {
-   "location": "Port Nyanzaru",
-   "role": "Shield dwarf guide",
-   "summary": "Gruff prospector who speaks to dwarves first and others later. He swings the maul Skullbash and knows every mine."
-  },
-  "Ifan Talro'a": {
-   "location": "Port Nyanzaru",
-   "role": "Merchant prince dealing in beasts",
-   "summary": "Sole seller of dinosaurs and trained mounts. His pens supply racers, pack beasts, and war stock at negotiable prices."
-  },
-  "Jessamine": {
-   "location": "Port Nyanzaru",
-   "role": "Merchant prince dealing in poison",
-   "summary": "Bandaged assassin-broker dying of the curse with 58 hit points left. She sells sanctioned murders and backs curse-breakers."
-  },
-  "Jobal": {
-   "location": "Port Nyanzaru",
-   "role": "Merchant prince dealing in guides",
-   "summary": "Ex-guide monopolist who takes a cut of every hire. Unregistered guides face his beatings, blinding, or beheading."
-  },
-  "Kupalue": {
-   "location": "Fort Beluarian",
-   "role": "Vegepygmy companion called Weed",
-   "summary": "Qawasha's three-foot fungal follower who speaks in sign. He sniffs out chwinga camps and undead spoor."
-  },
-  "Kwayothe": {
-   "location": "Port Nyanzaru",
-   "role": "Merchant prince dealing in fruit and wine",
-   "summary": "Trader in tej, perfume, and insect repellent who also runs the Ytepka. She trades Omala's life for Shago's murder."
-  },
-  "Liara Portyr": {
-   "location": "Fort Beluarian",
-   "role": "Commander of the Flaming Fist fort",
-   "summary": "Hard-nosed half-dragon officer who sells 50 gp charters. She blackmails charterless explorers and hunts pirates."
-  },
-  "Musharib": {
-   "location": "Port Nyanzaru",
-   "role": "Albino dwarf guide",
-   "summary": "Four-foot scout in dinosaur-bone armor with the maul Skullbash. He seeks his lost Hrakhamar kin and hates goblinoids."
-  },
-  "Mwaxanare": {
-   "location": "Kir Sabal",
-   "role": "Chultan princess in hiding",
-   "summary": "Young royal heir guarded by aarakocra after Mezro's fall. Red Wizards and yuan-ti both hunt her bloodline."
-  },
-  "Nanny Pu'pu": {
-   "location": "Mbala",
-   "role": "Green hag posing as wise woman",
-   "summary": "Child-eater who tricked Mbala into the grave. She offers resurrection bargains that damn whoever accepts."
-  },
-  "Niles Breakbone": {
-   "location": "Camp Vengeance",
-   "role": "Gauntlet commander under siege",
-   "summary": "Flail-wielding zealot losing his camp to undead and doubt. He flogs deserters and begs supplies from every arrival."
-  },
-  "Orvex Ocrammas": {
-   "location": "Omu",
-   "role": "Scribe working for the Red Wizards",
-   "summary": "Timid Thayan clerk abandoned at the walled compound. He trades copied glyphs and passwords for rescue."
-  },
-  "Qawasha": {
-   "location": "Fort Beluarian",
-   "role": "Chultan druid guide",
-   "summary": "Emerald Enclave tracker who leads parties through undead lands on purpose. He travels with Weed and demands charter papers."
-  },
-  "Queen Grabstab": {
-   "location": "Yellyark",
-   "role": "Goblin boss ruling the Batiri",
-   "summary": "Cunning queen of the launching village. Her bronze-and-adamantine medallion controls the shield guardian Vorn."
-  },
-  "Ras Nsi": {
-   "location": "Fane of the Night Serpent",
-   "role": "Yuan-ti warlord and fallen paladin",
-   "stat": "Ras Nsi",
-   "summary": "Once Chult's protector, now a malison plotting Dendar's return. The death curse withers him daily, and Acererak has already betrayed him."
-  },
-  "River Mist": {
-   "location": "Port Nyanzaru",
-   "role": "Tabaxi guide in league with the Zhentarim",
-   "summary": "One-eyed huntress most at home in deep jungle. She meets clients only in Malar's Throat and keeps Zhent secrets."
-  },
-  "Saja N'baza": {
-   "location": "Orolunga",
-   "role": "Guardian naga oracle",
-   "summary": "Ancient seer of the ruined ziggurat who answers one true question per seeker, then demands a worthy quest."
-  },
-  "Salida": {
-   "location": "Port Nyanzaru",
-   "role": "Yuan-ti guide secretly serving Ras Nsi",
-   "summary": "Charming pureblood who sells expeditions into yuan-ti ambushes. She reports every party's strength to Omu."
-  },
-  "Shago": {
-   "location": "Fort Beluarian",
-   "role": "Human gladiator guide",
-   "summary": "Kwayothe's marked man working the fort. He guides well and knows nothing of the death warrant on his head."
-  },
   "Syndra Silvane": {
+   "role": "Patron stricken by the death curse",
    "location": "Baldur's Gate",
-   "role": "Archmage patron dying of the curse",
-   "stat": "Syndra Silvane",
-   "summary": "Retired adventurer whose raised life is draining away. She pays 50 gp each up front and a magic item each on success."
-  },
-  "Undril Silvertusk": {
-   "location": "Camp Vengeance",
-   "role": "Half-orc priest of Torm",
-   "summary": "Gauntlet courier carrying dispatches to Breakbone. She intercedes for parties that earn her respect on the trail."
-  },
-  "Valindra Shadowmantle": {
-   "location": "Heart of Ubtao",
-   "role": "Elven lich serving Szass Tam",
-   "stat": "Valindra Shadowmantle",
-   "summary": "Thayan necromancer hunting the Soulmonger to steal or destroy it. She commands Red Wizard patrols across the jungle."
-  },
-  "Volothamp Geddarm": {
-   "location": "Port Nyanzaru",
-   "role": "Famous traveling author",
-   "summary": "Boastful Volo sells his 50 gp monster guide in inns and villas. His facts are shaky but his stories open doors."
+   "summary": "Tethyrian human archmage, once raised from the dead. Her hit point maximum has fallen to 79 and drops by 1 every midnight until the Soulmonger is destroyed.",
+   "stat": "Archmage"
   },
   "Wakanga O'tamu": {
+   "role": "Merchant prince of magic and lore",
    "location": "Port Nyanzaru",
-   "role": "Merchant prince dealing in magic",
-   "summary": "Dandy mage and Syndra's old friend who monopolizes potions and scrolls. He quietly shelters Harpers in his villa."
+   "summary": "The only spellcaster among the merchant princes and Syndra's old friend; he secretly lets the Harpers use his villa as a safe house.",
+   "stat": "Mage"
   },
-  "Withers": {
-   "location": "Tomb of the Nine Gods",
-   "role": "Wight majordomo of the tomb",
-   "stat": "Withers",
-   "summary": "Acererak's record-keeper with Intelligence 16. He directs tomb dwarves, resets traps, and replaces destroyed zombies within a day."
-  },
-  "Xandala": {
+  "Ekene-Afa": {
+   "role": "Merchant prince of weapons and gear",
    "location": "Port Nyanzaru",
-   "role": "Half-elf sorcerer hunting the Ring",
-   "stat": "Xandala",
-   "summary": "False daughter of Artus Cimber with the pseudodragon Summerwise. She wants the Ring of Winter and lies to get it."
+   "summary": "Former arena champion who sells weapons, shields, traveling gear, rain catchers, saddles, wagons, and canoes.",
+   "stat": "Gladiator"
   },
-  "Yorb": {
-   "location": "Omu",
-   "role": "Grung chief in the ruins",
-   "summary": "Ambitious frogfolk leader squatting near the bazaar. He trades safe passage for tribute and hates the Red Wizards."
+  "Ifan Talro'a": {
+   "role": "Merchant prince of beasts",
+   "location": "Port Nyanzaru",
+   "summary": "Greedy trader of mounts and pets with Zhentarim friends; the yuan-ti secretly pay him to report treasure hunters heading south.",
+   "stat": "Noble"
   },
-  "Zagmira": {
-   "location": "Omu",
-   "role": "Red Wizard leader in Omu",
-   "summary": "Ruthless Thayan in charge of the cube hunt. Voj and Orvex answer to her, and she tortures captives for shrine lore."
+  "Jessamine": {
+   "role": "Merchant prince of plants, poisons, and assassination",
+   "location": "Port Nyanzaru",
+   "summary": "Silent, bandaged assassin whose hit point maximum has been cut to 58 by the death curse; she often casts the council's deciding vote.",
+   "stat": "Assassin"
   },
-  "Zalkore": {
-   "location": "Nangalore",
-   "role": "Medusa queen of the garden palace",
-   "summary": "Vain exile who petrified her own court. She parleys through mirrors and murders visitors who meet her gaze."
+  "Jobal": {
+   "role": "Merchant prince of guides and mercenaries",
+   "location": "Port Nyanzaru",
+   "summary": "Scarred former guide who grew rich as the lone survivor of a treasure-hunting expedition.",
+   "stat": "Scout"
+  },
+  "Kwayothe": {
+   "role": "Merchant prince of fruit, drink, oil, and insect repellent",
+   "location": "Port Nyanzaru",
+   "summary": "Menacing priest of Kossuth who enjoys torture by fire; she controls the legal sale of fruit.",
+   "stat": "Priest"
   },
   "Zhanthi": {
+   "role": "Merchant prince of gems, jewelry, cloth, and armor",
    "location": "Port Nyanzaru",
-   "role": "Merchant prince dealing in gems",
-   "summary": "Jewel and cloth monopolist of miserly habit. Her vaults fund expeditions that promise gemstone returns."
+   "summary": "Wise old trader of royal blood, secretly a member of the Ytepka Society and mother of the guide Shago.",
+   "stat": "Noble"
   },
   "Zindar": {
+   "role": "Harbormaster of Port Nyanzaru",
+   "location": "Harbormaster's Office",
+   "summary": "Half-gold dragon and secret Ytepka Society member who offers bounties on the three pirate ships of Jahaka Anchorage.",
+   "stat": "Zindar"
+  },
+  "Grandfather Zitembe": {
+   "role": "Head priest of the Temple of Savras",
+   "location": "Temple of Savras",
+   "summary": "Knows that the cause of the death curse lies in Omu and is inclined to help the party after they interrupt Zhentarim assassins pressuring him.",
+   "stat": "Priest"
+  },
+  "Volothamp Geddarm": {
+   "role": "Famous explorer on a book tour",
    "location": "Port Nyanzaru",
-   "role": "Half-dragon harbormaster",
-   "stat": "Zindar",
-   "summary": "Lawful harbormaster secretly of the Ytepka. He posts 2,000 gp bounties per pirate ship plus 500 gp per captain."
+   "summary": "Volo can turn up anywhere in the city and is a ready source of local information.",
+   "stat": "Volothamp Geddarm"
+  },
+  "Azaka Stormfang": {
+   "role": "Guide (Port Nyanzaru)",
+   "location": "Port Nyanzaru",
+   "summary": "Weretiger who hides her lycanthropy and guides for free if the party helps recover a tiger mask stolen by the pterafolk of Firefinger.",
+   "stat": "Weretiger"
+  },
+  "Eku": {
+   "role": "Guide (Port Nyanzaru)",
+   "location": "Port Nyanzaru",
+   "summary": "Couatl disguised as a middle-aged Chultan woman; one of the few who know where Omu is, she works only with good adventurers.",
+   "stat": "Couatl"
+  },
+  "Faroul": {
+   "role": "Guide (Port Nyanzaru)",
+   "location": "Port Nyanzaru",
+   "summary": "Pompous, inept fortune hunter who partners with Gondolo.",
+   "stat": "Scout"
+  },
+  "Gondolo": {
+   "role": "Guide (Port Nyanzaru)",
+   "location": "Port Nyanzaru",
+   "summary": "Lightfoot halfling dandy with 13 hit points and Faroul's partner in failure.",
+   "stat": "Scout"
+  },
+  "Hew Hackinstone": {
+   "role": "Guide (Port Nyanzaru)",
+   "location": "Port Nyanzaru",
+   "summary": "One-armed shield dwarf who survived the red dragon of Wyrmheart Mine and wants to go back and slay it.",
+   "stat": "Berserker"
+  },
+  "Musharib": {
+   "role": "Guide (Port Nyanzaru)",
+   "location": "Port Nyanzaru",
+   "summary": "Albino dwarf spirit warrior seeking help to retake Hrakhamar, or at least recover Moradin's Gauntlet from its treasury."
+  },
+  "Qawasha": {
+   "role": "Guide (Fort Beluarian)",
+   "location": "Fort Beluarian",
+   "summary": "Chultan druid of the Emerald Enclave who travels with the vegepygmy Kupalue.",
+   "stat": "Druid"
+  },
+  "Kupalue": {
+   "role": "Qawasha's companion",
+   "location": "Fort Beluarian",
+   "summary": "Vegepygmy whose name means walking weed; Qawasha calls him Weed.",
+   "stat": "Vegepygmy"
+  },
+  "River Mist": {
+   "role": "Guide (Port Nyanzaru)",
+   "location": "Port Nyanzaru",
+   "summary": "Tabaxi hunter working with her brother Flask of Wine; both secretly serve the Zhentarim.",
+   "stat": "Tabaxi Hunter"
+  },
+  "Flask of Wine": {
+   "role": "Guide (Port Nyanzaru)",
+   "location": "Port Nyanzaru",
+   "summary": "Tabaxi hunter and River Mist's brother, in league with the Zhentarim.",
+   "stat": "Tabaxi Hunter"
+  },
+  "Salida": {
+   "role": "Guide (Port Nyanzaru)",
+   "location": "Port Nyanzaru",
+   "summary": "Yuan-ti pureblood posing as a human guide who reports to Ras Nsi through a sending stone.",
+   "stat": "Yuan-ti Pureblood"
+  },
+  "Shago": {
+   "role": "Guide (Fort Beluarian)",
+   "location": "Fort Beluarian",
+   "summary": "Chultan gladiator, only son of Zhanthi, secretly working with the Flaming Fist.",
+   "stat": "Gladiator"
+  },
+  "K'lahu": {
+   "role": "Bookie at Executioner's Run",
+   "location": "Executioner's Run",
+   "summary": "Asks the party to help collect a 500 gp debt for a 10 percent cut.",
+   "stat": "Thug"
+  },
+  "Taban": {
+   "role": "Debtor",
+   "location": "Port Nyanzaru",
+   "summary": "Gladiator who refuses to pay until beaten; afterward he offers to follow the party for free.",
+   "stat": "Gladiator"
+  },
+  "Xandala": {
+   "role": "False daughter of Artus Cimber",
+   "location": "Port Nyanzaru",
+   "summary": "Half-elf who wants the Ring of Winter and asks for help finding Artus; her pseudodragon Summerwise disapproves.",
+   "stat": "Xandala"
+  },
+  "Niles Breakbone": {
+   "role": "Commander of Camp Vengeance",
+   "location": "Camp Vengeance",
+   "summary": "Devout but inept noble of the Order of the Gauntlet who arrests anyone refusing his orders; his captains Ord Firebeard and Perne Salhana keep the camp running.",
+   "stat": "Noble"
+  },
+  "Liara Portyr": {
+   "role": "Commander of Fort Beluarian",
+   "location": "Fort Beluarian",
+   "summary": "Lawful evil Flaming Fist officer, 47, who answers to Baldur's Gate and is secretly allied with the Jahaka pirates.",
+   "stat": "Liara Portyr"
+  },
+  "Valindra Shadowmantle": {
+   "role": "Red Wizard leader",
+   "location": "Heart of Ubtao",
+   "summary": "Elf lich who poses as a living scholar; she believes the Soulmonger is in Omu and shares that to use the party.",
+   "stat": "Lich"
+  },
+  "Asharra": {
+   "role": "Aarakocra elder of Kir Sabal",
+   "location": "Kir Sabal",
+   "summary": "Ancient leader of the flock who can perform the Dance of the Seven Winds with a black orchid.",
+   "stat": "Aarakocra"
+  },
+  "Mwaxanare": {
+   "role": "Chultan princess",
+   "location": "Kir Sabal",
+   "summary": "Willful royal heir sheltering at Kir Sabal who has secretly become a warlock of the Wind Dukes of Aaqa."
+  },
+  "Nanny Pu'pu": {
+   "role": "Green hag of Mbala",
+   "location": "Mbala",
+   "summary": "Plays a harmless crone, worships Myrkul, and alone can perform the Rite of Stolen Life, for a steep price.",
+   "stat": "Green Hag"
+  },
+  "Saja N'baza": {
+   "role": "Guardian naga of Orolunga",
+   "location": "Orolunga",
+   "summary": "Thousands of years old and perhaps the best source of knowledge in Chult; she knows the death curse comes from Omu.",
+   "stat": "Guardian Naga"
+  },
+  "Zalkore": {
+   "role": "Medusa queen of Nangalore",
+   "location": "Nangalore",
+   "summary": "Exiled Omuan queen kept young by an erinyes's bargain; drugged by her plant extracts, she imagines her dead consort beside her.",
+   "stat": "Medusa"
+  },
+  "Artus Cimber": {
+   "role": "Explorer bearing the Ring of Winter",
+   "location": "Chult",
+   "summary": "Ageless human explorer, travelling with Dragonbait, who waits for his beloved Alisanda and Mezro to return and seeks the naga of Orolunga.",
+   "stat": "Artus Cimber"
+  },
+  "Dragonbait": {
+   "role": "Saurial paladin",
+   "location": "Chult",
+   "summary": "Artus Cimber's silent companion.",
+   "stat": "Dragonbait"
+  },
+  "Queen Grabstab": {
+   "role": "Goblin queen of Yellyark",
+   "location": "Yellyark",
+   "summary": "Goblin boss who unknowingly wears Vorn's shield guardian control amulet.",
+   "stat": "Goblin Boss"
+  },
+  "Drufi": {
+   "role": "Frost giant captain of the Hvalspyd",
+   "location": "Hvalspyd",
+   "summary": "Leads the search for the Ring of Winter for Jarl Storvald; she is clumsy at hiding her interest.",
+   "stat": "Frost Giant"
+  },
+  "Groak": {
+   "role": "Grung king of Dungrunglung",
+   "location": "Dungrunglung",
+   "summary": "Moody gold-skinned grung elite warrior with a circlet of blasting who wants to woo the goddess Nangnang.",
+   "stat": "Grung Elite Warrior"
+  },
+  "Tzindelor": {
+   "role": "Young red dragon of Wyrmheart Mine",
+   "location": "Wyrmheart Mine",
+   "summary": "Called Tinder by her kobolds; she sleeps on her hoard and knows where Omu lies.",
+   "stat": "Young Red Dragon"
+  },
+  "Zagmira": {
+   "role": "Leader of the surviving Red Wizards",
+   "location": "Omu",
+   "summary": "Highest-ranking Red Wizard, who took over her own granddaughter's body by ritual; she may ally with the party against Ras Nsi but turns on them once the ninth cube is recovered.",
+   "stat": "Mage"
+  },
+  "Orvex Ocrammas": {
+   "role": "Red Wizards' scribe and translator",
+   "location": "Walled Compound",
+   "summary": "Trapped under rubble with 3 hit points and three levels of exhaustion; if freed he translates Old Omuan, tells the legend of the nine gods, and can broker a truce with the Red Wizards.",
+   "stat": "Spy"
+  },
+  "Bag of Nails": {
+   "role": "Unhinged tabaxi hunter",
+   "location": "Fallen Tree",
+   "summary": "Elderly tabaxi assassin who ambushes those who ford the river by the fallen tree.",
+   "stat": "Assassin"
+  },
+  "Yorb": {
+   "role": "Grung chief of Nangnang's shrine",
+   "location": "Nangnang's Shrine",
+   "summary": "Mad gold-skinned grung elite warrior who craves revenge on Ras Nsi; his beloved son Imbok is a vegepygmy captive.",
+   "stat": "Grung Elite Warrior"
+  },
+  "Kakarol": {
+   "role": "Kobold sorcerer",
+   "location": "Ruined Bazaar",
+   "summary": "Kobold scale sorcerer whose tribe maintains the shrines' traps because Acererak promised to make him a dragon.",
+   "stat": "Kobold Scale Sorcerer"
+  },
+  "Voj": {
+   "role": "Petrified Red Wizard",
+   "location": "Obo'laka's Shrine",
+   "summary": "Turned to stone by the cube trap; restored, he carries an immovable rod and his spellbook.",
+   "stat": "Mage"
+  },
+  "Ras Nsi": {
+   "role": "Yuan-ti warlord",
+   "location": "Ras Nsi's Lair",
+   "summary": "Malison ruler of the temple, slowly rotting from the death curse. If the party convinces him Acererak is a common enemy and vows to destroy the Soulmonger, he will not stand in their way; beaten, he reveals his pact with Acererak, that nine cubes open the tomb, and that an obelisk marks its entrance.",
+   "stat": "Ras Nsi"
+  },
+  "Fenthaza": {
+   "role": "High priest and nightmare speaker",
+   "location": "Fenthaza's Quarters",
+   "summary": "High priest second only to Ras Nsi, who resents his lingering humanity; she performed the ritual that made him a malison, her visions now make her doubt him, and she sees captives as pawns in her plot to overthrow him.",
+   "stat": "Yuan-ti Nightmare Speaker"
+  },
+  "Sekelok": {
+   "role": "Ras Nsi's champion",
+   "location": "Throne Room",
+   "summary": "Muscular pureblood with a champion's statistics (AC 18, spell save DC 13), loyal to Ras Nsi and the duelist for his grudges, yet carrying on a secret affair with the concubine Neema.",
+   "stat": "Champion"
+  },
+  "Ishmakahl": {
+   "role": "Red Wizards' spy",
+   "location": "Harem",
+   "summary": "A doppelganger posing as a pureblood for the Red Wizard Zagmira; it knows the temple layout and that a secret door in the throne room leads to Ras Nsi's lair, but secretly considers defecting.",
+   "stat": "Doppelganger"
+  },
+  "Azi Mas": {
+   "role": "Custodian of the storeroom",
+   "location": "Storeroom",
+   "summary": "Awakened giant constrictor snake with Intelligence 10 who suspects Fenthaza is planning a coup.",
+   "stat": "Giant Constrictor Snake"
+  },
+  "Xopal": {
+   "role": "Venom maker",
+   "location": "Venom Distillery",
+   "summary": "Pureblood who carries a syringe of poison (DC 14 Constitution, 3d6 poison damage and poisoned for 1 hour).",
+   "stat": "Yuan-ti Pureblood"
+  },
+  "Withers": {
+   "role": "Acererak's undead custodian",
+   "summary": "Once the Omuan engineer Gorra, whose traps worked best when Acererak tested the tomb on its builders; made a wight with Intelligence 16, he supervises the tomb dwarves, scries through the pool in area 25, and avoids the party while trusting the traps to kill them.",
+   "location": "Withers's Office",
+   "stat": "Wight"
+  },
+  "Tomb Dwarves": {
+   "role": "Undead maintenance crew",
+   "summary": "Abducted dwarf miners turned into wights that wield battleaxes and light crossbows, keep the traps working, and stitch fallen adventurers into tomb guardians.",
+   "location": "Forge of the Tomb Dwarves",
+   "stat": "Wight"
+  },
+  "Mister Threadneedle": {
+   "role": "Sewn Sisters' manservant",
+   "summary": "A scarecrow magically disguised as a gaunt man in a black suit; he cannot speak, carries the hags' hag eye, and fights only if attacked or ordered.",
+   "location": "Trial of the Pentagon"
+  },
+  "Strawbundle": {
+   "role": "Hag doll",
+   "summary": "Straw doll holding a child's soul who speaks for the hags' dolls, warns the party, and knows five skeleton keys open the gate.",
+   "location": "Lair of the Sewn Sisters"
   }
  },
  "villains": {
   "Acererak": {
-   "role": "Archlich creator of the Soulmonger",
-   "summary": "Planar lich feeding an atropal toward godhood inside his trapped tomb. He appears in person only if the Soulmonger is threatened."
+   "role": "Archlich who built the tomb and the Soulmonger",
+   "summary": "A planes-wandering lich who builds deadly tombs to kill adventurers. He found an atropal and made the Soulmonger to feed it souls until it becomes a god of death. He appears only when the atropal is slain.",
+   "stat": "Acererak"
   },
   "Ras Nsi": {
-   "role": "Yuan-ti warlord of the Fane",
-   "summary": "Fallen paladin turned malison, dying of the curse while preaching Dendar's apocalypse. His stolen cube and temple guard the tomb's doorstep."
+   "role": "Yuan-ti warlord of Omu",
+   "summary": "A fallen paladin of Mezro turned yuan-ti malison who rules the Fane of the Night Serpent. The death curse is slowly killing him, he guards the tomb on Acererak's false promise, and he values his own life above all.",
+   "stat": "Ras Nsi"
+  },
+  "Valindra Shadowmantle": {
+   "role": "Elf lich serving Szass Tam of Thay",
+   "summary": "Leads the Red Wizards hunting the Soulmonger from the floating Heart of Ubtao. She poses as a living scholar and wants the device imprisoned and studied rather than destroyed.",
+   "stat": "Lich"
   },
   "The Sewn Sisters": {
-   "role": "Night hag coven guarding the atropal",
-   "summary": "Three hags nursing the death god in the cradle. They bargain from the Border Ethereal, steal skeleton keys, and devour trespassers."
+   "role": "Night hag coven nursing the atropal",
+   "summary": "Three night hags who stitched the Soulmonger for Acererak and guard the death god's nursery from the Border Ethereal.",
+   "stat": "Night Hag"
   }
  },
  "encounters": {
-  "e10-cog-rot": "Green slime drips from the ceiling onto the first intruder, and yellow mold on a skeleton corpse bursts into deadly spores when touched.",
-  "e10-gear-crew": "Leather-harnessed tomb dwarves dangle from the cavern ceiling servicing the great chain. They ignore visitors unless attacked, then answer with crossbows.",
-  "e10-juggernaut": "A rolling stone colossus crushes everything on the sloped floor before the Eye of Zaltec. Broken statues mark where past thieves died.",
-  "e10-lake-crabs": "Giant crabs swarm from the black water the moment torches near the shore. They drag the wounded under while the current stays mild.",
-  "e10-mechanus-devil": "A horned devil oversees the chain's infernal engine from the cavern gallery. It offers a bargain first and impales refusers.",
-  "e11-acererak": "If the Soulmonger falls, the archlich himself steps through flame to punish the thieves. His sphere and staff end the unprepared in rounds.",
-  "e11-atropal": "The undead godling floats above its cradle, wailing and hurling necrotic death. Every soul it devours brings its apotheosis closer.",
-  "e11-library": "A spectacled old scholar in the stacks is an arcanaloth in alter self. Speak its true name Ygga Raxyg and it freezes for a minute.",
-  "e11-sewn-sisters": "Three hags rock around a cauldron behind the skeleton gate. They surface from the Ethereal to steal keys, and bargain for one survivor's life if two fall.",
-  "e11-trial-hexagon": "Wereboar zealots of the death god defend the hexagon trial's gears. They fight to the death and sound bone horns for the hags.",
-  "e1-bookie-thugs": "Unpaid gambling debts bring Jobal's collectors with legbreaker thugs. They demand coin, break knees, and never forget a face.",
-  "e1-debt-showdown": "K'lahu corners Taban over his 500 gp debt. The gladiator fights until beaten to 20 hit points, then surrenders a gem pouch and offers to join.",
-  "e1-execution-run": "Falsely accused Draza is thrown to the arena raptors while gamblers jeer. Interference turns the whole crowd hostile within rounds.",
-  "e1-refuse-ghouls": "Ghouls prowl the sinkhole pit after dark, hunting garbage and the occasional beggar. They drag fresh corpses into the rancid water.",
-  "e2-aremag-toll": "The blind-eyed dragon turtle rises before the harbor mouth and demands tribute. A DC 15 Persuasion check haggles, but shortchanging brings steam and tail slaps.",
-  "e2-camp-siege": "Undead waves crash against Camp Vengeance's palisade nightly. Breakbone's exhausted gauntlets hold the line with boiling oil and flails.",
-  "e2-dungrunglung-grungs": "Poisoned arrows fall from the hovel domes as grung hunters encircle the party. Survivors are dragged to the spirit shrine for judgment.",
-  "e2-firefinger-rookery": "Pterafolk dive from the spire's ledges the moment climbers show. They snatch the isolated and drop them onto the rocks below.",
-  "e2-heart-spies": "Red Wizard mages and guards camp under the floating island, mapping a secret entrance. They charm or kill witnesses to protect Szass Tam's prize.",
-  "e2-jahaka-raid": "Pirate crews swarm from beached cutters at dusk. Captains call for surrender first, then take prisoners for the shore cages.",
-  "e2-mbala-hag": "The kindly wise woman drops her mask once the party sleeps, calling pterafolk allies to pin escape routes while she claws the strongest.",
-  "e2-monkey-golem": "The bridge statue animates when anyone pries its eye gems or defiles the shrine. It shoves victims off the span with advantage.",
-  "e2-nangalore-queen": "Zalkore receives visitors through mirrors in her ruined palace. One direct glance at her face turns flesh to stone.",
-  "e2-wyrmheart-dragon": "Tzindelor drops from the caldera onto the mine camp, strafing with fire while kobold crews hurl ore and javelins from cover.",
-  "e2-yellyark-launch": "Batiri warriors cut the anchor vine and launch their whole village onto the party. Ant swarms burst from smashed hills to finish the stunned.",
-  "e3-adventurers-ghasts": "The Yellow Banner's last camp crawls with the ghasts its members became. Their tents still hold a map toward the Eye of Zaltec.",
-  "e3-amphitheater-pack": "Su-monsters drop from the amphitheater rafters onto the arena floor. They single out torchbearers and crush them against the stone.",
-  "e3-bazaar-tyrant": "The feathered tyrannosaurus crashes through the market stalls with a roar. Kobold scavengers trail it, looting whatever it tramples.",
-  "e3-compound-wizards": "Red Wizard mages direct guard patrols and scout spies from the thorn-walled dig house. Orvex hides among them, waiting for rescue.",
-  "e3-entrance-gargoyles": "Stone shapes on the gorge cliffs unfold into shrieking gargoyles. Two carry a net to snatch spellcasters first.",
-  "e3-kobold-scavengers": "Kobold gangs led by an inventor sweep the bazaar with fire pots and slings. Their traps pin the slow for the tyrannosaurus.",
-  "e3-kubazan-froghemoth": "The shrine pool erupts as the froghemoth guardian surfaces. Its tentacles grab the cube-bearer while grung acolytes chant.",
-  "e3-nangnang-wraiths": "The child-goddess's wraiths rise from her shrine floor when the cube is touched. They age whatever they strike and retreat through stone.",
-  "e3-obolaka-chamber": "Voj the petrified Red Wizard stands mid-gesture in the mosaic chamber. Touching his puzzle cube forces a DC 15 Constitution save against petrification.",
-  "e4-fane-conclave": "Ras Nsi preaches Dendar's coming from the blood altar, flanked by malisons and broodguards. Fenthaza watches for a moment to betray him.",
-  "e4-gate-guards": "Broodguards at the muddy tunnel mouth halt arrivals in Draconic. Wrong answers bring the whole gatehouse down on the party.",
-  "e4-hydra-feeding": "The rowboat bell rings and the water churns. Within 1d6 rounds the warlord's pet hydra surfaces to take its hog-tied offering.",
-  "e4-nests-swarm": "Thousands of nesting purebloods pour from the breeding pits at an alarm. They transform into snakes and vanish if clearly beaten.",
-  "e4-snake-pit": "Keepers goad three constrictors into a frenzy and drive the party toward the pit edge with prods and nets.",
-  "e4-war-council": "Malisons and purebloods drill around battle maps of the peninsula. Champions flog stragglers while priests chant Dendar's name.",
-  "e5-gargoyle-obelisk": "Three stone gargoyles unfold from the entrance ledges when anyone strikes the obelisk or attacks first. They fight until one side breaks.",
-  "e5-shadow-devil": "Reaching into the devil face wakes its shadow demon with advantage. Dispel its darkness with DC 16 magic or it flees to hunt later.",
-  "e6-mummy-wongo": "The crystal sarcophagus shatters to reveal Wongo's mummified su-monster. It triggers its mace of terror first, then tears survivors apart.",
-  "e6-skull-spiders": "Disturbing the stone skull's niches releases mummified spider swarms. They pour out the next round and strip flesh from bone.",
-  "e6-wight-crypt": "The masked wights rise from Obo'laka's sarcophagus when the disk-eyes spot humanoids. Masks and a DC 13 Strength check open the lid safely.",
-  "e7-dao-bottle": "Breaking the salt circle frees the furious dao. It bargains with gems and slaves, or crushes whoever disturbed its prison.",
-  "e7-forge-dwarves": "Five masked wight smiths work the blood-vatted forge. If driven off, 1d4 of their kin prowl back within a day to reset the traps.",
-  "e7-plate-guardian": "A plate-armored flesh golem blocks the spiral stair landing. It pounds intruders silently and never leaves its post.",
-  "e7-zombie-door": "Three chained zombies gnash behind the peepholes. Turn them and they bolt inward, dragging the 1,000-pound slab up with them.",
-  "e8-beholder-vault": "The vault's eyestalk mosaic wakes when treasure is touched. Stolen beholder rays sweep the chamber until the thieves drop.",
-  "e8-clay-pit": "The golem pit's seal cracks and a clay golem lumbers out beside its flesh twin. Both crush intruders without pausing.",
-  "e8-froghemoth-pools": "Sarcophagus runoff floods the vault floor and froghemoths surge up. Their tentacles drag victims underwater to drown.",
-  "e8-golden-skull": "Lifting the golden skull lays its curse on the thief. The victim's head turns to gold and screams until the curse is lifted.",
-  "e8-veil-wraiths": "Phantasmal veils part to reveal waiting wraiths. Their touch drains life and ages survivors while fear scatters the party.",
-  "e9-crypt-tyrant": "The sun queen's floor splits and her tyrannosaurus zombie claws free. It tramples the living while skeletal courtiers swarm.",
-  "e9-death-maze": "Kamadan ambushers and animated armor patrol the devil-face maze around the black opal crown. The slabs shift behind the party.",
-  "e9-gargoyle-sentries": "Four-armed gargoyles unfold from the perch hall when the plinth is touched. They hurl intruders into the elemental cells.",
-  "e9-throne-ghasts": "Ghast ushers rise from the collapsed court's benches as the champion's shade demands obeisance. Refusal means a feeding rush.",
-  "e9-unkh-skeletons": "Skeletons indecisively guard the indecisive goddess's vault. They attack, halt, and attack again as Unkh's spirit dithers.",
-  "eb-batiri-goblins": "Goblin warriors burst from Batiri huts with the launch vine cut. Ant swarms join them from smashed hills.",
-  "eb-cannibal-feast": "Tribal warriors feed on zombie remains by day, or creep into camp at night past a DC 10 Perception watch. They paint blue triangles to Ras Nsi.",
-  "eb-chwinga-prank": "A curious chwinga steals from packs and leaves shells, nuts, or a 10 gp gem. Only DC 17 Perception spots the trade.",
-  "eb-cyclops-wanderer": "A lonely cyclops lumbers home past Snapping Turtle Bay. It trades landmarks for food but swings at sudden moves.",
-  "eb-dwarf-ambush": "Albino dwarf warriors burst from hidden burrows, clubbing victims unconscious to rob them. Dwarvish words or peace signs stop them.",
-  "eb-frost-giant-party": "Frost giants hunting the Ring of Winter stride through camp with winter wolves. They interrogate, then crush, anyone evasive.",
-  "eb-gargoyle-omu": "Cliff gargoyles over Omu dive in pairs with a net between them. They carry off the lightest victim first.",
-  "eb-grung-warband": "Grung hunters coat arrows with poison and whistle signals through the trees. They withdraw if their leader falls.",
-  "eb-king-feathers": "The crested tyrannosaurus bursts from the swamp with a feathered roar. Everything smaller flees before its charge.",
-  "eb-kobold-gang": "Kobolds led by an inventor toss fire pots from the ruins. Their scale sorcerer covers retreats with fog and grease.",
-  "eb-pterafolk-flock": "Winged pterafolk circle screaming, then fold wings and dive. They snatch the isolated and drop them onto rocks.",
-  "eb-red-wizard-patrol": "A Red Wizard with guards and porters maps the wilds for Valindra. They offer work, then charm objectors into manacles.",
-  "eb-shambling-mound": "The mound rises from storm mulch across the trail. Lightning heals it, so torches and steel must do the work.",
-  "eb-vine-assassins": "Vines tighten around ankles before the assassin plants strike. Hacking free takes a full round while constriction crushes.",
-  "eb-yuan-ti-patrol": "Purebloods shadow the party at distance, gathering intelligence for Ras Nsi. Near Omu, malisons replace them and test the party.",
-  "eb-zombie-horde": "The dead shamble from the treeline in tens, herded by a wight commander. Turning breaks the herd into fleeing knots."
+  "e1-debt-collection": "K'lahu brings the party to collect from Taban, who fights rather than pay. Once he is down to 20 hit points or fewer he yields a pouch of ten 50 gp gems; the party's fee is 10 percent of whatever is collected.",
+  "e1-save-draza": "Draza is about to be thrown into Executioner's Run with two velociraptors on a theft charge his husband Belym says is mistaken identity. The party must help him survive from the sidelines; the authorities and gamblers frown on interference.",
+  "e2-aremag": "Aremag surfaces around any ship entering or leaving the bay and demands tribute until a secret minimum of 2d4 x 50 gp is reached. Stingy offerings bring a steam blast and tail slap (DC 15 Strength or Dexterity save or go overboard among reef sharks). With at least 50 gp in the sack, one DC 15 Persuasion check can end the demand.",
+  "e2-monkey-bridge": "The warrior statue at the bridge's midpoint is a stone golem that attacks anyone who desecrates it, damages the bridge, or passes without the proper homage to Ubtao. Its gem eyes are worthless.",
+  "e2-firenewt-patrol": "A typical firenewt patrol of four warriors on giant striders guards the Gorge of Blades and ambushes intruders it thinks it can beat.",
+  "e2-axe-beaks": "A fledgling axe beak is trapped in the camp's old animal pen. Harassing it brings five adult axe beaks crashing out of the jungle 2 rounds later.",
+  "e2-grung-gate": "Four green grung warriors confront strangers who approach the shrine without an escort; if fighting starts, twelve more grungs arrive in 2 rounds.",
+  "e2-groaks-isle": "Eight orange-skinned grung elite warriors patrol Groak's Isle and attack strangers who arrive without a grung escort.",
+  "e2-groaks-shrine": "King Groak wallows in his pool with his elite guard Roark at hand, while the wildling Krr'ook and six blue grungs tend the pool for the Great Ritual. Groak uses his circlet of blasting on anyone who insults him.",
+  "e2-wolf-spiders": "The first character to enter the pit in Firefinger's lowest cave disturbs four giant wolf spiders; only a passive Perception of 17 or higher avoids surprise.",
+  "e2-stirges": "Nine stirges cling to the ceiling of the northeast chamber, above a dead explorer carrying coins and valuables.",
+  "e2-elder-pterafolk": "Four elder pterafolk with 13 hit points each tend a smoky fire and carve bone totems; their prisoner is the aarakocra Nephyr of Kir Sabal.",
+  "e2-firefinger-top": "Six pterafolk, led by the scarred Nrak with 40 hit points, defend the summit beside the beacon, whose flame burns anyone who comes close. More circle overhead.",
+  "e2-heart-undead": "Six Chultan zombies and two girallon zombies stand inert in a closet of Valindra's lair until attacked or called out by her.",
+  "e2-smelter": "Eight firenewt warriors work the smelter of the captured forge.",
+  "e2-forge": "Four firenewt warriors work the northern forge chamber and six more the southern one under a firenewt warlock of Imix.",
+  "e2-stores": "Three firenewt warriors play knucklebones in one storeroom while four more sleep in a heap in another.",
+  "e2-imix-shrine": "Two firenewt warlocks of Imix and two warriors worship a crude metal statue of Imix and fight to the death.",
+  "e2-hvalspyd": "Three frost giants stay aboard the longship, two on guard and one resting, while two more watch the sea from the beach.",
+  "e2-drufi": "Captain Drufi, two frost giants, and two winter wolves search the jungle for Artus Cimber and the Ring of Winter. They may help informants but attack anyone who withholds information or threatens to tell the Flaming Fist.",
+  "e2-flying-swords": "Ten flying swords pull free of the warehouse walls when its treasure is disturbed, but ignore anyone wearing an eye patch.",
+  "e2-kir-sabal-gargoyles": "Gargoyles from Omu sometimes follow aarakocra patrols home and attack the monastery. The ten gargoyles fly back to Omu once six of them are slain.",
+  "e2-nanny-pupu": "Nanny Pu'pu plays a kindly crone but is a green hag with a flesh golem buried outside her hut; a whistle calls 2d6 flying monkeys from the trees.",
+  "e2-musk-terraces": "Six yellow musk zombies lurk among the trees of the western terrace, where a yellow musk creeper releases its musk at anyone within 30 feet.",
+  "e2-eblis-pagoda": "Six eblis guard and serve Zalkore. When intruders come, three go to her lair while the rest take positions in trees, walls, and rooftops.",
+  "e2-zalkore": "Zalkore receives visitors on a divan, addressing an imagined consort, and has an eblis bring fruit and wine. Her dreaming tincture causes hallucinations on a failed DC 15 Constitution save.",
+  "e2-narwhal-vegepygmies": "A vegepygmy chief, twelve vegepygmies, and three thornies live in and under the overturned galleon alongside a weretiger.",
+  "e2-star-goddess-ghouls": "Eight ghouls lurk in the foliage below the wrecked skyship when the party arrives.",
+  "e2-star-goddess-girallons": "A few minutes after the party climbs into the wreck, three girallon zombies attack and try to hurl people off the ship.",
+  "e2-haunted-forge": "Six specters, the mine's dead dwarf defenders, haunt the forge, three in each chamber; the second group arrives 2 rounds after the first attacks. They cannot leave the forge.",
+  "e2-egg-nursery": "Seven kobolds guard the moss-lined niches where the tribe keeps its eggs.",
+  "e2-tinder": "Tzindelor dozes on her hoard at the bottom of the mine. She attacks strangers but may talk to visitors who interest her. Kobold-style masks and flattery can fool her for a while.",
+  "e2-queen-grabstab": "Two goblins guard the queen's hut while Queen Grabstab and four goblins, her adult children and attendants, bicker inside; one of them wears the key to the prisoner cage.",
+  "e2-king-toba": "King Toba, a giant snapping turtle with 120 hit points and a crystal-studded shell that gives it advantage on saves against magic, suns itself on the beach.",
+  "e3-ras-nsi-scouts": "Two type 1, two type 2, and one type 3 yuan-ti malisons watch the city entrance, shadow the party, and attack when they try to rest, aiming to capture at least one of them.",
+  "e3-froghemoth": "A froghemoth lurks in the pool before Kubazan's shrine; a DC 14 Wisdom (Perception) check spots its eyestalk.",
+  "e3-kamadans": "Two mated kamadans lair in a cart behind Shagambi's shrine and ambush intruders, fighting hard to protect their three cubs.",
+  "e3-vegepygmy-sacrifice": "A vegepygmy tribe dances around the bound grung Imbok, son of Chief Yorb, preparing to roll him into the lava rift. Freed, he promises riches he does not have.",
+  "e3-jaculis": "Four camouflaged jaculis coil around the courtyard trees of Moa's shrine and spring on anyone who enters.",
+  "e3-bag-of-nails": "Bag of Nails ambushes characters fording the river; anyone swept away needs a DC 14 Strength (Athletics) check to reach the bank. His lair holds five doses of midnight tears.",
+  "e3-unkh-ghasts": "Three ghasts tattooed with Ras Nsi's blue triangle leap from behind the snail statue as soon as the party enters.",
+  "e3-red-wizard-patrol": "If the party stays an hour at the old camp, a Red Wizard and two mercenaries searching for shrines arrive; they fight unless the party has allied with Zagmira.",
+  "e3-king-of-feathers": "The King of Feathers is a magical feathered tyrannosaurus rex with 200 hit points that can exhale a swarm of wasps. It can turn up anywhere in Omu.",
+  "e3-deinonychus-maze": "Five deinonychuses lair in the passages under the stands and roam the amphitheater while the tyrannosaurus is out hunting.",
+  "e3-kobold-cellars": "Kakarol rests on his treasure pile with two kobold inventors and ten kobolds. The kobolds shield him while he and the inventors attack from the rear; if beaten, he begs for mercy.",
+  "e3-papazotl-crocodiles": "Four hungry crocodiles lurk in the flooded courtyard; if they are attacked, their giant crocodile mother joins 2 rounds later.",
+  "e3-yorb": "Chief Yorb, four elite warriors, and his hadrosaurus mount wallow in the courtyard while a wildling and seven grungs shoot from the roof. More grungs arrive each round if the fight goes on, and Yorb retreats inside if it turns against him.",
+  "e3-zorbos": "Four zorbos prowl around Obo'laka's shrine. They investigate the squealing doors but pick off loners rather than fight large groups.",
+  "e4-main-gate": "Nahth, a type 1 malison who demands a bribe of food or at least 10 gp, and four broodguards hold the main gate; when enemies attack, the broodguards uncover three pits, each holding a swarm of poisonous snakes.",
+  "e4-hall-of-war": "Soakosh and four broodguards are stationed in the hall; two basilisks are chained in the alcoves and a triceratops is penned in a corner.",
+  "e4-armory": "The bone naga Ukurlahmu gives intruders three chances to speak the passphrase black mask; before attacking it uses a command word to raise two minotaur skeletons from the bones on the floor.",
+  "e4-fenthaza": "Two type 2 malisons guard the corridor; Fenthaza lets them fight while she frees the air elemental from her urn, trying to capture intruders for the pits or the altar.",
+  "e4-sacrificial-chamber": "Four broodguards stand in the corners of the sacrificial chamber and come to area 5 if they hear fighting there.",
+  "e4-evil-oracle": "Three malison priests loyal to Fenthaza, able to cast eldritch blast, minor illusion, and poison spray at will, tend the oracle pool, which deals psychic damage to anyone in it.",
+  "e4-throne-room": "By day Ras Nsi sits on his throne with two type 1 malison advisors, Sekelok, and three broodguards, while four ghouls marked with blue triangles hide behind the throne.",
+  "e4-distillery": "Xopal works with five human zombie laborers. The door's lock hides a poison needle (DC 20 Perception to find, DC 12 Dexterity to disable, otherwise DC 16 Dexterity save or 1d10 poison and permanent blindness).",
+  "e4-blood-baths": "Four purebloods and two type 2 malisons bathe in the warm blood pools.",
+  "e4-sauna": "Two enslaved gladiators watch the type 1 malison Yahru shed his skin; questioned, he knows of Ras Nsi's pact with Acererak.",
+  "e4-nests": "Twelve of the eighteen alcoves hold sleeping yuan-ti: two malisons of each type and six purebloods.",
+  "e4-slave-grotto": "Three broodguards keep the slaves for Slavemaster Issar, a type 3 malison in a red headdress.",
+  "e4-rowboat-guards": "Four broodguards watch the rowboats and the secret entrance; one runs to warn the yuan-ti in area 19 while the rest fight.",
+  "e4-hydra": "Ras Nsi's pet hydra surfaces within 1d6 rounds when a rowboat bell rings and attacks the boat unless fed.",
+  "e4-ras-nsi-lair": "At night Ras Nsi rests in his lair, weakened by the death curse; cornered, he speaks the command word Ssilum to make five shields fly from the walls (+10 AC, losing 2 for each attack they block). A secret door in the throne room (DC 16 Perception) or the teleporters lead here.",
+  "e5-obelisk-gargoyles": "Three gargoyles perched on ledges above the obelisk swoop down on anyone who tries to topple or damage it, or who attacks them.",
+  "e5-devil-face": "A shadow demon lurks in the darkness and silence behind the devil face, attacking with advantage anything that reaches into the mouth; dispel magic (DC 16) ends the darkness.",
+  "e5-we-are-not-alone": "From the grand staircase the party glimpses a tomb dwarf (a wight with a battleaxe and light crossbow) on the level below before it slips away.",
+  "e5-obolaka-wights": "Six dormant wights sit on thrones; creatures wearing their papier-mache masks can move among them and push open the sarcophagus (DC 13 Strength (Athletics)).",
+  "e5-spider-warrens": "Six swarms of undead spiders boil out of the warrens in the walls of Moa's tomb.",
+  "e5-waterfall-mimic": "The treasure chest near the underground waterfall is a mimic in disguise.",
+  "e5-devil-pit-bats": "If the magical darkness in the devil pit is dispelled, its essence becomes a swarm of bats that flies up and attacks.",
+  "e5-zombie-door": "Three zombies chained behind the door gnash at the party; when all three move away from the door, the pulley heaves it open.",
+  "e5-papazotl-skeletons": "Disturbing the chariot, sarcophagus, or treasure makes twelve skeletons crawl from the six cauldrons, and each cauldron adds one more every round until destroyed.",
+  "e5-bottled-genie": "Keshma, trapped by Acererak and speaking only Terran, first orders the party to free her, then bargains, starting with the jewelry she wears; freed, she keeps her promise and tries to plane shift home, only to end up in area 57.",
+  "e5-nangnang-slaad": "An invisible gray slaad is warded inside the salt pentagram and attacks only if attacked or if the circle is entered or broken.",
+  "e5-forge": "Five tomb dwarves (wights with battleaxes and light crossbows) work the forge as their newest tomb guardian, built from the remains of Seward of the Yellow Banner, steps out of the iron contraption and attacks.",
+  "e5-withers": "Withers, a wight with Intelligence 16, sits at his desk with seven crawling claws that obey him.",
+  "e5-revolving-room": "A tomb guardian (a flesh golem in plate, AC 17) waits at the control room lever, ordered to pull it when intruders enter the revolving drum; it fights only in self-defense unless it goes berserk.",
+  "e5-golem-pit": "The clay golem at the bottom of the pit guards a stone chest and wears a silver key.",
+  "e5-tomb-guardians": "Two tomb guardians chained together in facing alcoves attack anyone who attacks them or tries to pass; they are flesh golems in plate (AC 17, challenge 6) whose spiked gauntlets add 2d6 piercing damage to each slam.",
+  "e5-kubazan-wraiths": "Botching the ritual at Kubazan's shrine releases three wraiths.",
+  "e5-belchorzh": "The invisible beholder Belchorzh the Unseen guards nine alcoves of treasure.",
+  "e5-gargoyle-guardians": "Four giant four-armed gargoyles sit on the pedestals; every humanoid must pay 1 cp, 1 sp, 1 gp, and 1 pp (or more valuable coins) into the slots before leaving, and a cheated gargoyle attacks, as does one whose pedestal is damaged.",
+  "e5-bodaks": "Lifting the Black Opal Crown seals the maze and releases two bodaks from the sphere of annihilation.",
+  "e5-ghastly-door": "Six ghasts are confined in secret rooms beside the door; pouring fresh blood into both serpent mouths makes them hoist it open, but lifting it by force (combined Strength 33) releases them.",
+  "e5-throne-room": "A tyrannosaurus zombie guards the throne room, where three blind artists (zombies worth 0 XP) keep painting.",
+  "e5-unkh-minotaurs": "The first time someone touches the maze carving and vanishes into its demiplane, the secret doors open and ten minotaur skeletons rise from the bones and attack.",
+  "e5-oubliette": "An otyugh buried in the corpses (DC 14 Perception to spot) attacks a lone character but avoids groups.",
+  "e5-cog-of-rot": "Gas from area 63 turns compost into three shambling mounds, which collapse back into compost after 1 hour.",
+  "e5-cog-of-blood": "To raise the portcullis, the monsters behind all five planar wardrobes must be summoned one wardrobe at a time and slain: an orc war chief and seven orcs, two mezzoloths, a harmless lost monodrone, a bone devil, and four invisible will-o'-wisps.",
+  "e5-juggernaut": "A stone juggernaut guards the Eye of Zaltec; Queen Napaka's scepter can destroy it.",
+  "e5-aboleth": "The split-minded aboleth G'lyh'rul obeys Withers and fights anyone opposing the atropal, unless its harmless childlike side is dominant (even roll); 1d4 + 1 tomb dwarves maintain the gears overhead and fight only if attacked.",
+  "e5-golden-mastodon": "Setting the star-handled lever from area 61 into the statue seals the room, sets the floor ablaze (3d6 fire), and calls devils from the murals: four spined devils in round 2, three bearded devils in round 3, two barbed devils in round 4, a horned devil in round 5, and an erinyes in round 6.",
+  "e5-mechanus-chain": "The first time anyone steps onto a balcony, a corrupt pentadrone in a flying crystal decahedron and nine quadrones come through the vortex and fight to destruction.",
+  "e5-armillary-sphere": "A nycaloth crammed inside the sphere's moon bursts out the first time someone in the globe spins the rings, and its greataxe can behead on a natural 20.",
+  "e5-sewn-sisters": "The three night hags of the coven spy on intruders from the Border Ethereal while they mother the atropal and guard the Soulmonger.",
+  "e5-trial-hexagon": "Pulling the false south lever after lighting all six candles and saying piggy three times summons three wereboars, once only; any survivors later join the hags.",
+  "e5-atropal": "The atropal, tethered to the Soulmonger by an umbilical cord, attacks anything that threatens it or its food.",
+  "e5-acererak": "If the atropal dies, Acererak appears with the Staff of the Forgotten One and a sphere of annihilation; spirit-inhabited characters gain 50 temporary hit points each turn and 3d6 psychic damage on hits against him, and he teleports away below 100 hit points.",
+  "e5-red-library": "An arcanaloth reads in the red library.",
+  "eb-chwinga": "A chwinga tries to steal something valuable (noticed with passive Perception 17 or higher) and always leaves a small gift in exchange.",
+  "eb-cyclops": "A cyclops heading home toward Snapping Turtle Bay avoids a fight unless provoked.",
+  "eb-explorers": "A rival expedition of a mage, a priest, and a scout with 1d6 tribal warriors, who may be lost, hunted, heading for a landmark, or returning to port.",
+  "eb-frost-giants": "Three frost giants with 1d2 winter wolves search for the Ring of Winter; there is a 20 percent chance it is Drufi's party.",
+  "eb-girallons": "Two girallons can be avoided with a DC 13 group Dexterity (Stealth) check; a cache lies hidden nearby.",
+  "eb-sea-hags": "A coven of three sea hags poses as stranded explorers beside a damaged canoe.",
+  "eb-shambling-mound": "A shambling mound either trudges audibly toward the party or lurks in vegetation (passive Perception 15 to notice).",
+  "eb-troll": "A hungry troll crashes out of the jungle.",
+  "eb-king-of-feathers": "The tyrannosaurus rex known as the King of Feathers crosses the party's path."
  },
  "quests": {
+  "introduction::Destroy the Soulmonger": {
+   "giver": "Syndra Silvane",
+   "summary": "Travel to Chult, find the Soulmonger, and destroy it to end the death curse.",
+   "reward": "A rare or uncommon magic item for each character on success; 50 gp each up front if asked"
+  },
   "ch1-port-nyanzaru::Collect a Debt": {
+   "summary": "Help a bookie collect a 500 gp debt from the gladiator Taban.",
    "giver": "K'lahu",
-   "reward": "10 percent of 500 gp plus Taban as a follower",
-   "summary": "Back bookie K'lahu against gladiator Taban, who pays only after being beaten to 20 hit points."
+   "reward": "10 percent of the amount collected"
   },
   "ch1-port-nyanzaru::Create a Distraction at Fort Beluarian": {
+   "summary": "Escort a Zhentarim spy to Fort Beluarian and distract the garrison while he searches the commander's quarters for proof she works with pirates.",
    "giver": "Rokah",
-   "reward": "50 gp charter fee plus guide fees",
-   "summary": "Escort a Zhent spy to the fort, stage a distraction while he ransacks the commander's quarters, and meet the tabaxi guides."
+   "reward": "Cost of a charter of exploration (50 gp), plus introductions to and fees for two tabaxi guides"
   },
   "ch1-port-nyanzaru::Escort a Priest to Camp Vengeance": {
-   "giver": "Undril Silvertusk",
-   "reward": "Undril's influence with Breakbone",
-   "summary": "Deliver the half-orc priest and her dispatches up the Soshenstar to the besieged Gauntlet camp."
+   "summary": "Take a half-orc priest of Torm and her dispatches to Commander Niles Breakbone at Camp Vengeance.",
+   "giver": "Undril Silvertusk"
   },
   "ch1-port-nyanzaru::Explore the Aldani Basin": {
+   "summary": "Escort an acolyte of Savras who has had visions of red-robed wizards with a hidden base in the Aldani Basin.",
    "giver": "Inete",
-   "reward": "Temple of Savras favor",
-   "summary": "Guard the acolyte while she checks her visions of a Red Wizard base in the lobsterfolk marshes."
+   "reward": "She donates 100 gp to the expedition"
   },
   "ch1-port-nyanzaru::Find Artus Cimber": {
-   "giver": "Xandala",
-   "reward": "Xandala's false gratitude",
-   "summary": "Track the explorer and his quiet reptilian friend into the jungle, while Xandala conceals her hunt for his ring."
+   "summary": "Help a half-elf posing as Artus Cimber's daughter find him; she secretly wants his Ring of Winter.",
+   "giver": "Xandala"
   },
   "ch1-port-nyanzaru::Help a Dyeing Man": {
-   "giver": "Omala",
-   "reward": "None, only Kwayothe's terms",
-   "summary": "Escort the black-market dyer to Goldenthrone and choose whether to murder Shago for his pardon."
+   "summary": "Escort a dye maker who used black-market dancing monkey fruit to Goldenthrone to beg Kwayothe's forgiveness; she demands the guide Shago be killed within 10 days.",
+   "giver": "Omala"
   },
   "ch1-port-nyanzaru::Help the Lords' Alliance": {
+   "summary": "Provide an accurate map showing Nangalore and Orolunga.",
    "giver": "Lerek Dashlynd",
-   "reward": "A sailing ship in 10 days",
-   "summary": "Map Nangalore and Orolunga exactly, pass an augury authenticity test, and trade the chart for a vessel."
+   "reward": "A sailing ship, delivered 10 days after the map is verified"
   },
   "ch1-port-nyanzaru::Hunt Pirates": {
+   "summary": "Capture the pirate ships Dragonfang, Emerald Eye, and Stirge.",
    "giver": "Zindar",
-   "reward": "2,000 gp per ship plus 500 gp per captain",
-   "summary": "Capture the Dragonfang, Emerald Eye, and Stirge and bring ships and captains alive into port."
+   "reward": "2,000 gp per ship brought to port and 500 gp per captured captain"
   },
   "ch1-port-nyanzaru::Save an Innocent Man": {
+   "summary": "Keep Draza alive in Executioner's Run.",
    "giver": "Belym",
-   "reward": "25 silver pieces",
-   "summary": "Help Draza survive the velociraptor run from the sidelines without turning the crowd."
+   "reward": "25 sp"
   },
   "ch1-port-nyanzaru::Seek Wisdom at Orolunga": {
-   "giver": "Eshek",
-   "reward": "Direction to the guardian naga",
-   "summary": "Follow the entranced acolyte's whisper east of Mbala to the oracle who can point at the Soulmonger."
+   "summary": "A dazed acolyte of Savras urges the party to consult the guardian of Orolunga, east of Mbala.",
+   "giver": "Eshek"
   },
-  "ch2-land-of-chult::Defend Camp Vengeance": {
-   "giver": "Niles Breakbone",
-   "reward": "Gauntlet alliance and supplies",
-   "summary": "Hold the stockade's palisade against nightly undead waves and restore the commander's crumbling authority."
+  "ch2-land-of-chult::Ghoul Hunters": {
+   "summary": "Bring the Flaming Fist severed ghoul heads.",
+   "giver": "Liara Portyr",
+   "reward": "A free charter of exploration and 20 gp per head, up to eleven heads"
   },
-  "ch2-land-of-chult::End the Death Curse": {
-   "giver": "Syndra Silvane",
-   "reward": "A rare or uncommon magic item each",
-   "summary": "Cross Chult, find Omu, destroy the Soulmonger, and return before Syndra's hit point maximum reaches zero."
+  "ch2-land-of-chult::Shilku Reconnaissance": {
+   "summary": "Spend a week scouting the buried village of Shilku and report back.",
+   "giver": "Liara Portyr",
+   "reward": "Free charter of exploration, free meals and guest rooms at the fort, and one potion or scroll each"
   },
-  "ch2-land-of-chult::Expose the Red Wizards": {
-   "giver": "Grandfather Zitembe",
-   "reward": "Savras blessings and intelligence",
-   "summary": "Confirm Inete's visions of the Thayan base near the Aldani Basin and report to Valindra's hunters."
+  "ch2-land-of-chult::Strangers in a Strange Land": {
+   "summary": "Find out who is leaving giant footprints south of the fort, locating the frost giants and their longship, with proof.",
+   "giver": "Liara Portyr",
+   "reward": "Free charter of exploration and five magic arrows"
   },
-  "ch3-forbidden-city::Open the Tomb of the Nine Gods": {
-   "giver": "Syndra Silvane",
-   "reward": "The way to the Soulmonger",
-   "summary": "Set all nine recovered cubes into the tomb mouth and descend past the gallery of dead gods."
+  "ch2-land-of-chult::Camp Vengeance Orders": {
+   "summary": "Carry seven sick soldiers and messages downriver to Port Nyanzaru if the party came by boat, or lead a two-week undead-hunting patrol if they came on foot. Refusal means arrest.",
+   "giver": "Niles Breakbone"
+  },
+  "ch2-land-of-chult::Retrieve Azaka's Mask": {
+   "summary": "Recover the tiger mask stolen by the pterafolk of Firefinger.",
+   "giver": "Azaka Stormfang",
+   "reward": "Azaka guides the party for free"
+  },
+  "ch2-land-of-chult::Reclaim Hrakhamar": {
+   "summary": "Help the albino dwarves retake Hrakhamar, or at least steal Moradin's Gauntlet from its treasury.",
+   "giver": "Musharib"
+  },
+  "ch2-land-of-chult::Slay Tinder": {
+   "summary": "Help Hew kill the red dragon of Wyrmheart Mine so the dwarves can reopen it.",
+   "giver": "Hew Hackinstone"
   },
   "ch3-forbidden-city::Recover the Nine Puzzle Cubes": {
-   "giver": "Eku",
-   "reward": "Eku's guidance and blessing",
-   "summary": "Solve all nine shrine trials across Omu while beating Red Wizards and yuan-ti to each cube."
+   "summary": "Collect the nine puzzle cubes from the trickster gods' shrines to open the Tomb of the Nine Gods."
   },
-  "ch4-fane-night-serpent::End Ras Nsi": {
-   "giver": "The people of Chult",
-   "reward": "Omu freed from the serpent cult",
-   "summary": "Slay the warlord in his Fane or turn Fenthaza's coup into his downfall."
+  "ch3-forbidden-city::Rescue Imbok": {
+   "summary": "Save Chief Yorb's son from the vegepygmies and return him to Nangnang's shrine to win Yorb's trust."
   },
-  "ch4-fane-night-serpent::Recover the Stolen Cube": {
-   "giver": "Eku",
-   "reward": "A complete set of nine cubes",
-   "summary": "Steal back Kubazan's cube from the temple vault and escape down the underground river."
+  "ch3-forbidden-city::Ally with the Red Wizards": {
+   "summary": "Work with the Red Wizards to recover the cube Ras Nsi takes, with help from their spy in the yuan-ti temple.",
+   "giver": "Zagmira"
   },
-  "ch5-tomb-nine-gods::Destroy the Soulmonger": {
-   "giver": "Syndra Silvane",
-   "reward": "The death curse ended",
-   "summary": "Descend all six levels, gather five skeleton keys, and smash Acererak's engine in the cradle."
+  "ch4-fane-night-serpent::Recover the Stolen Puzzle Cubes": {
+   "summary": "Take back any puzzle cubes Ras Nsi has taken from Omu's shrines; they lie in his hoard in area 12."
   },
-  "tomb-level-6-cradle-death-god::Destroy the Soulmonger": {
-   "giver": "The souls of the dead",
-   "reward": "The curse ends; Acererak's wrath",
-   "summary": "Break the nursery engine while the atropal defends itself, then survive the archlich's arrival."
+  "ch4-fane-night-serpent::Contact the Spy": {
+   "summary": "Find Ishmakahl in the harem to help steal any puzzle cubes from Ras Nsi's lair.",
+   "giver": "Zagmira"
   }
  },
  "keyItems": {
-  "appendix-c-discoveries::Amulet of the Black Skull": "Obsidian skull with 6 charges for 100-foot teleports that ignore tomb wards. Living users test DC 16 Constitution or roll a random transformation.",
-  "appendix-c-discoveries::Ghost Lantern": "Lantern that reveals and commands lingering spirits. Its light steadies seances inside the tomb's dead-magic zones.",
-  "appendix-c-discoveries::Mask of the Beast": "Wooden beast mask with 3 charges of animal friendship, renewed at dawn. It calms dinosaurs, jaculis, and eblis.",
-  "appendix-c-discoveries::Scorpion Armor": "Cursed chitin plate granting +5 initiative and heat resistance. Donning or doffing deals 10d10+45 poison unless only a wish cleanses it.",
-  "appendix-c-discoveries::Staff of the Forgotten One": "Bone staff of a destroyed archmage, attuned by sorcerers, warlocks, and wizards. Its buried spells anchor the tomb's wards.",
-  "ch1-port-nyanzaru::Charter of Exploration": "50 gp Flaming Fist license required for jungle expeditions. Charterless parties face fines, seizure, and forced labor at Fort Beluarian.",
-  "ch1-port-nyanzaru::Insect Repellent": "Incense blocks (1 sp, 8 hours) or salve gourds (1 gp, 20 applications) that repel normal insects in a 20-foot radius.",
-  "ch1-port-nyanzaru::Rain Catcher": "1 gp folding tarp-and-frame that catches 2 gallons per inch of rain and holds 8. Every expedition needs several.",
-  "ch1-port-nyanzaru::Yklwa": "1 gp Chultan shaft weapon dealing 1d8 piercing, thrown at range 10/30. Ekene-Afa controls all legal sales.",
-  "ch2-land-of-chult::Ring of Winter": "Sentient chaotic evil artifact ring on Artus Cimber's hand. It defies divination, craves destruction, and melts only on the Summer Queen's finger.",
-  "ch3-forbidden-city::Omu Puzzle Cube": "One of nine spirit-bound cubes won from shrine trials. All nine unlock the tomb; Ras Nsi stole Kubazan's.",
-  "ch5-tomb-nine-gods::Skeleton Key": "One of five animated skeleton keys wandering the upper tomb. All five open the skeleton gate to the cradle.",
-  "ch5-tomb-nine-gods::Trickster Vessel": "Magic item binding one of nine dead gods. Touching it invites possession on a failed DC 16 Charisma save.",
-  "introduction::Syndra's Map of Chult": "Incomplete player map of the peninsula marking Port Nyanzaru, Omu's region, and known rivers. Blank hexes hide the real journey.",
-  "tomb-level-1-rotten-halls::Mace of Terror": "Wongo's mace that unleashes waves of terror. It crumbles to dust if carried from the tomb.",
-  "tomb-level-2-dungeon-deception::Devlin's Journal": "Ink-stained log of the Yellow Banner's last delve. Its hints decode the mirror tomb and the forge's reset cycle.",
-  "tomb-level-5-gears-hate::Eye of Zaltec": "Fabled relic behind the stone juggernaut in area 62. One of four lure-treasures Acererak planted.",
-  "tomb-level-6-cradle-death-god::Black Marble": "Smooth stones carried by the hags' prisoners. Tossed into the ebon pool, one raises a teleport obelisk to the tomb mouth.",
-  "tomb-level-6-cradle-death-god::Soulmonger": "Acererak's soul-trapping engine nursing the atropal. Its destruction ends the death curse worldwide."
+  "introduction::Players' Map of Chult": "Syndra's map, pieced together from sea charts and explorers' journals; it shows little beyond a few miles of the coast.",
+  "ch2-land-of-chult::Charter of Exploration": "Flaming Fist permit, normally 50 gp, that keeps explorers on good terms with Flaming Fist patrols; Liara Portyr grants one free for jobs.",
+  "ch2-land-of-chult::Ring of Winter": "Sentient chaotic evil artifact worn by Artus Cimber that keeps him from aging; frost giants and Xandala both hunt it.",
+  "ch2-land-of-chult::Moradin's Gauntlet": "Gold gauntlet sized for a dwarf, worn by Hrakhamar's overseers, resting in the forge treasury.",
+  "ch2-land-of-chult::Vorn's Control Amulet": "Bronze and adamantine medallion engraved Vorn, worn unknowingly by Queen Grabstab; it controls a shield guardian.",
+  "ch3-forbidden-city::Puzzle Cube": "A 3-inch stone cube engraved with one trickster god, weighing half a pound and impossible to destroy; it returns to its shrine if taken more than a mile from Omu.",
+  "ch3-forbidden-city::Handout 13 (Brixton's Letter)": "Letter left at the Yellow Banner camp by Lord Brixton for a missing comrade.",
+  "ch4-fane-night-serpent::Ras Nsi's Teleporters": "Five glowing stone disks in areas 8 to 12; Ras Nsi alone may use them to step from one disk to any other.",
+  "ch4-fane-night-serpent::Black Opal Crown": "Crown once worn by the Netherese archmage Sadamor; Fenthaza dreamed of it, and the yuan-ti believe it can bring forth Dendar. It rests in the tomb's maze of death (area 49).",
+  "ch5-tomb-nine-gods::Skeleton Keys": "Five animated skeletons with key-shaped skulls, one per upper level, that climb walls, wield two daggers, never trigger traps, and flee capture; each fits one keyhole of the skeleton gate in area 71.",
+  "ch5-tomb-nine-gods::Trickster God Spirits": "The spirits of I'jin, Kubazan, Moa, Nangnang, Obo'laka, Papazotl, Shagambi, Unkh, and Wongo, each bound to an item in its tomb; a host gains a power and a flaw until the spirit is forced out.",
+  "ch5-tomb-nine-gods::Tomb Guardians": "Flesh golems built from dead adventurers and bolted into plate armor (AC 17), sent out to hunt intruders.",
+  "ch5-tomb-nine-gods::Fabled Treasures": "Four lures placed by Acererak: the Black Opal Crown (area 49), the Eye of Zaltec (area 62), the Navel of the Moon (area 56), and the Skull Chalice of Ch'gakare (area 67); DC 20 History recalls their lore.",
+  "tomb-level-1-rotten-halls::Puzzle Cubes": "The nine cubes from Omu's shrines, which must be set in the true entrance's doors in the correct arrangement.",
+  "tomb-level-1-rotten-halls::Golden Eye Pendant": "Divination pendant (25 gp) from the Unkh statue that tugs its wearer toward the hidden entrance and helps in area 79.",
+  "tomb-level-2-dungeon-deception::Gray Slaad Control Gem": "Fist-sized gray stone in Withers's desk that controls the slaad in Nangnang's tomb.",
+  "tomb-level-2-dungeon-deception::Ghost Lantern": "Lantern from the forge holding the spirit of the Starfallen, a moon elf warlock.",
+  "tomb-level-2-dungeon-deception::Khomara Blackfire": "Name inside Withers's spellbook that is really the command words for the mirror of life trapping in area 50.",
+  "tomb-level-3-vault-reflection::Crystal Eyes": "Ten 1-inch crystal eyeballs, all needed to open the beholder's vault, found in areas 31A, 32, 33, 35B, 37, and 39.",
+  "tomb-level-3-vault-reflection::Golden Skull of Yaka": "Cursed gold-plated jester's skull that follows whoever touches it.",
+  "tomb-level-4-chambers-horror::Black Opal Crown": "Fabled crown of Sadamor of Netheril, worth 5,000 gp or up to four times that at auction.",
+  "tomb-level-4-chambers-horror::Queen Napaka's Scepter": "Iron scepter with an adamantine head whose only purpose is to destroy the stone juggernaut in area 62.",
+  "tomb-level-4-chambers-horror::Jade Crocodile Key": "Key from Napaka's jewelry box that fits the keyhole in area 62B.",
+  "tomb-level-4-chambers-horror::Navel of the Moon": "Egg-shaped stone in the clock's pendulum, worth 2,500 gp or up to three times that at auction.",
+  "tomb-level-5-gears-hate::Eye of Zaltec": "Fist-sized ruby relic of Zaltec from the Great Pyramid of Nexal, worth 5,000 gp, guarded by the stone juggernaut.",
+  "tomb-level-5-gears-hate::Skull Chalice of Ch'gakare": "Jeweled goblet made from an Omuan king's skull, worth 2,500 gp or up to four times that; Princess Mwaxanare will reward its return.",
+  "tomb-level-6-cradle-death-god::Soulmonger": "Twenty-foot crystal cylinder over a lava pit that traps the souls of the dead; destroying it ends the death curse and frees the souls.",
+  "tomb-level-6-cradle-death-god::Hag Dolls": "Strawbundle, Clay No-Face, and Joho, toys animated with children's souls; destroying one sends its soul into the Soulmonger.",
+  "appendix-c-discoveries::Dancing Monkey Fruit": "5 gp; eating it forces a DC 14 Constitution save or a comic dance for 1 minute.",
+  "appendix-c-discoveries::Menga Leaves": "2 gp per ounce; each ounce restores 1 hit point, but eating more than 5 ounces risks unconsciousness (DC 11 Constitution).",
+  "appendix-c-discoveries::Ryath Root": "50 gp; grants 2d4 temporary hit points, and eating more than one calls for a DC 13 Constitution save against being poisoned.",
+  "appendix-c-discoveries::Sinda Berries": "5 gp for ten; eating ten gives advantage on saves against disease and poison for 24 hours.",
+  "appendix-c-discoveries::Wildroot": "25 gp; eating it ends the poisoned condition.",
+  "appendix-c-discoveries::Wukka Nut": "1 gp; shaken, it gives off light.",
+  "appendix-c-discoveries::Yahcha": "1 gp; a beetle whose eater saves with advantage against mad monkey fever.",
+  "appendix-c-discoveries::Zabou": "10 gp; a mushroom whose spores poison a creature that fails a DC 10 Constitution save.",
+  "appendix-c-discoveries::Amulet of the Black Skull": "Amulet with 6 charges (regaining 1d6) that teleports its wearer up to 100 feet, at the risk of a DC 16 Constitution save against transformation.",
+  "appendix-c-discoveries::Bookmark": "A +3 dagger.",
+  "appendix-c-discoveries::Ghost Lantern": "Lantern that holds a spirit.",
+  "appendix-c-discoveries::Mask of the Beast": "Mask with 3 charges for casting animal friendship.",
+  "appendix-c-discoveries::Ring of Winter": "Sentient chaotic evil artifact of cold.",
+  "appendix-c-discoveries::Scorpion Armor": "Armor that adds 5 to initiative but is cursed: removing it calls for a DC 15 Constitution save against 10d10 + 45 poison damage, and only a wish ends the curse.",
+  "appendix-c-discoveries::Staff of the Forgotten One": "Acererak's artifact staff."
  },
- "premise": "Every soul of the dead is trapped in Acererak's Soulmonger beneath Omu, and everyone ever raised from death is withering away. The dying archmage Syndra Silvane teleports the party to Chult to find the hidden city, brave the yuan-ti and the tomb, and smash the engine before the atropal becomes a god.",
+ "premise": "A death curse is withering everyone ever raised from the dead and trapping the souls of the newly dead in a necromantic engine called the Soulmonger, hidden in Chult. The dying archmage Syndra Silvane sends the party to the jungle peninsula to find the lost city of Omu, get past Ras Nsi's yuan-ti, and destroy the Soulmonger inside Acererak's Tomb of the Nine Gods before its atropal grows into a god.",
  "endings": [
-  "Smashing the Soulmonger frees every trapped soul and ends the curse. Grateful powers grant the party land, titles, and favors across Faerun.",
-  "If the atropal survives, nihilistic cultists feed it dark souls until it ascends. Chult becomes the birthplace of an evil god.",
-  "If the party slays the atropal, Acererak marks them for death. His wrath follows them across planes and adventures."
+  "Destroying the Soulmonger frees the trapped souls and ends the death curse; grateful patrons may reward the heroes with gifts, land, or favors.",
+  "Syndra Silvane, if still alive, is restored to health and pays each survivor the promised magic item; if she died but her soul was saved, she is raised within a tenday and still honors the deal.",
+  "If the atropal is left alive in the tomb, it eventually draws nihilistic followers of Acererak who feed it their own souls.",
+  "Killing the atropal brings Acererak himself to the cradle; driven below 100 hit points he teleports away, vowing to return."
  ]
 }

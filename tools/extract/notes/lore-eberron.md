@@ -28,3 +28,11 @@
   and Appendix B/C glossary/crests (reference, not lore topics).
 - The Sharn symbol-font blocks (pp. 131-140) are partly garbled in the text
   layer; quarter/tower summaries use TOC glosses plus readable passages.
+
+## 2026-12 audit pass (fix brief)
+Text layer is garbled; pages read via the dedup reader and rendered images.
+Rewritten to remove claims not on the page (PDF pages): Aberrant Dragonmarks
+(p111, also 112), Aundair details (p23), Daughters of Sora Kell and Sora Kell
+(p28, also 41, 84), House Deneith (p104), House Tarkanan (p146), Lamannia
+(p57, also 56), Lord of Blades (p25, also 18), Silver Flame (p49, also 36, 58),
+Thrane (p36).

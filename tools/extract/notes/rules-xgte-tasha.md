@@ -2,13 +2,13 @@
 
 Written: `data/rules/rules-xgte-tasha.json`, plus `tools/extract/rules-xgte-tasha.py` (re-runnable: `python3 tools/extract/rules-xgte-tasha.py`) and `tools/extract/summaries/rules-xgte-tasha.json` (own-words text, tags and hand tables keyed by entry id).
 
-Validator: `data/rules/rules-xgte-tasha.json: 157 entries, 166 expected, 9 missing`. The 9 missing names are the NOT DONE list below. They stay in `expected` on purpose.
+Validator: `data/rules/rules-xgte-tasha.json: 161 entries, 167 expected, 6 missing`. The 6 missing names are the NOT DONE list below. They stay in `expected` on purpose.
 
 ## Counts
 
-- 157 entries: 88 from XGtE and 69 from Tasha.
-- 225 tables, 2,780 rows.
-- `expected` holds every entry title plus 9 in-scope contents names that have no entry.
+- 161 entries: 104 from XGtE and 57 from Tasha.
+- 290 tables, 5,914 rows.
+- `expected` holds every entry title plus 6 in-scope contents names that have no entry.
 
 ## Cross-checks (independent counts)
 
@@ -56,11 +56,22 @@ Each item below was read on the page image and compared with the data.
 
 Tempest Effects (d6) was checked only by check_numbers, not against an image.
 
+## Added in the coverage-fix pass
+
+- **Magic Item Tables** (`xgte-magic-item-tables`, XGtE PDF pp.141-146). Nine tables, columns Item / Type / Attune?: Minor Items Common 52, Uncommon 39, Rare 25, Very Rare 16, Legendary 4; Major Items Uncommon 56, Rare 86, Very Rare 58, Legendary 42. Pages 141-145 are parsed from the text layer and repaired by MIT_NAMEFIX (split words, "+l" for "+1", "loun" for "Ioun" and similar). The p146 text layer is unreadable, so the end of Major Very Rare (14 rows) and all 42 rows of Major Legendary are typed from the page image (MIT_P146_VERY_RARE, MIT_P146_LEGENDARY in the parser).
+- **Creating Additional Common Items** (`xgte-creating-additional-common-items`, p141). Own-words summary of the sidebar, no table.
+- **Puzzle Handouts** (`tce-puzzle-handouts`, Tasha PDF p190). A 6-row hand table typed from the page image. It is in IMAGE_VERIFIED because its numbers are not in the text layer.
+- **Character Names** (`xgte-character-names`, XGtE App B, PDF pp.176-193). 55 d100 tables of 50 rows each (01-02 to 99-00), from Dragonborn, Female to Spanish, Male. They are parsed from word positions. The run fails unless there are 55 tables, every table runs 01-02..99-00, every name passes a name-shape check, and every NAME_FIX entry is used. NAME_FIX holds 26 names whose OCR is wrong, each read on a zoomed page image (for example Balasar, Naïlo, Klytië, Cuauhtémoc, Hû'eu, Tenpenny).
+- **tce-unraveling-magic.** One OCR slip ("sueceed") in its table is now fixed by WORDFIX ("succeed").
+
+### Uncertain readings (page images, kept as read)
+- Polynesian, Male 61-62 is printed "Kana'I" (p191). The last glyph could be a capital I or a lowercase l; the data keeps "Kana'I".
+- Norse, Female 79-80 (p190) prints a glitched small-capital R: read as "Sigrunn".
+- Halfling, Family 79-80 (p180) has a stray glyph between n and p: read as "Tenpenny".
+
 ## NOT DONE (kept in `expected`, no entry)
 
-- **Optional Class Features** for every Tasha class, plus Artificer Infusions, Maneuver Options, Battle Master Builds, Beast Master Companions and Eldritch Invocation Options. data/classes has only the artificer's infusion list, inside classes-b. Not attempted for lack of time.
-- **Magic Item Tables** (XGtE p140+) and the sidebar **Creating Additional Common Items**. Not extracted. The common magic items themselves are in items-xgte-tasha-scag-eepc.json.
-- **Puzzle Handouts** (Tasha p190+, mostly images).
+- **Optional Class Features, Artificer Infusions, Maneuver Options, Battle Master Builds, Beast Master Companions, Eldritch Invocation Options** (Tasha chapter 1). The individual options now live in another worker's unit, data/rules/rules-class-options.json (131 entries, for example Primal Companion, Replicate Magic Item, Superior Technique and the Tasha invocations). That unit does not use these 6 section titles. Whether to drop these names from this unit's `expected` or add 6 overview entries here is a lead decision; nothing was removed.
 
 ## Partial, simplified or uncertain
 

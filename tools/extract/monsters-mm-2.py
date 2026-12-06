@@ -298,6 +298,10 @@ def parse_header(name, span, typeline):
     e["ac"] = {"value": int(am.group(1))} if am else None
     if am and am.group(2):
         e["ac"]["note"] = " ".join(am.group(2).split())
+    # printed text after the AC's parenthesis (e.g. Ankheg ", 11 while prone", MM p22) joins the note after "; "
+    ac_rest = " ".join(v.get("Armor Class", "")[am.end():].split()).strip(" ,;") if am else ""
+    if re.search(r"[a-z]{3}", ac_rest):  # stray OCR marks (Rug of Smothering) are not text
+        e["ac"]["note"] = (e["ac"]["note"] + "; " if e["ac"].get("note") else "") + ac_rest
     hm = re.match(r"(\d+)\s*\(([^)]*)\)", v.get("Hit Points", ""))
     e["hp"] = {"average": int(hm.group(1)), "dice": re.sub(r"\s+", "", hm.group(2))} if hm else None
     sp = {}
@@ -322,7 +326,8 @@ def parse_header(name, span, typeline):
             errs.append("ability %s unreadable: %r" % (a, v.get(a.upper(), "")[:20]))
     e["abilities"] = ab
     sv = {}
-    for pm in re.finditer(r"([A-Za-z]{3})\s*([+-])\s*(\d+)", v.get("Saving Throws", "")):
+    # the text layer can split an abbreviation ("I nt"), so rejoin "X yz" first (same rule as mm-1)
+    for pm in re.finditer(r"([A-Za-z]{3})\s*([+-])\s*(\d+)", re.sub(r"\b([A-Z]) ([a-z]{2})\b", r"\1\2", v.get("Saving Throws", ""))):
         if pm.group(1).lower() in ABILS:
             sv[pm.group(1).lower()] = int(pm.group(3)) * (-1 if pm.group(2) == "-" else 1)
     e["saves"] = sv
@@ -407,6 +412,9 @@ def parse_attack(raw):
         atk["range"] = "%s/%s ft." % (gm.group(1), gm.group(2)) if gm.group(2) else "%s ft." % gm.group(1)
     first = re.split(r"\.\s+(?=[A-Z])", hit, maxsplit=1)[0]
     first = re.split(r",\s*or\s", first, maxsplit=1)[0]  # "..., or 8 (1d10 + 3) slashing damage if used with two hands" is an alternative
+    # damage dealt only through a saving throw ("..., and the target must make a DC 11 Constitution saving throw, taking
+    # 10 (3d6) poison damage on a failed save") is not hit damage: it stays in the rider (same rule as mm-4; Imp p77)
+    first = re.split(r",?\s*(?:and\s+)?(?:the\s+target|each\s+creature|that\s+creature)\s+(?:must|makes)\b|\bsaving\s+throw\b", first, maxsplit=1)[0]
     dmg = []
     for dm in re.finditer(r"(\d+)\s*\(\s*(\d+d\d+(?:\s*[+-]\s*\d+)?)\s*\)\s*([a-z]+)\s+damage", first):
         dmg.append({"dice": re.sub(r"\s+", "", dm.group(2)), "type": dm.group(3), "avg": int(dm.group(1))})

@@ -978,10 +978,6 @@
        {
         "dice": "1d8+4",
         "type": "piercing"
-       },
-       {
-        "dice": "10d8",
-        "type": "poison"
        }
       ],
       "extra": "the target must make a DC 15 Constitution saving throw, taking 10d8 poison damage on a failure or half as much on a success"
@@ -990,7 +986,7 @@
       "ability": "con",
       "dc": 15
      },
-     "text": "Melee weapon attack, +8 to hit, reach 10 ft. Hit: 1d8+4 piercing plus 10d8 poison damage. The target must make a DC 15 Constitution saving throw, taking 10d8 poison damage on a failure or half as much on a success."
+     "text": "Melee weapon attack, +8 to hit, reach 10 ft. Hit: 1d8+4 piercing damage. The target must make a DC 15 Constitution saving throw, taking 10d8 poison damage on a failure or half as much on a success."
     },
     {
      "name": "Spit Poison",
@@ -1003,7 +999,8 @@
         "dice": "10d8",
         "type": "poison"
        }
-      ]
+      ],
+      "extra": "the target must make a DC 15 Constitution saving throw, taking 10d8 poison damage on a failure or half as much on a success"
      },
      "save": {
       "ability": "con",
@@ -8120,10 +8117,6 @@
        {
         "dice": "3d6+9",
         "type": "piercing"
-       },
-       {
-        "dice": "12d6",
-        "type": "poison"
        }
       ],
       "extra": "the target must make a DC 19 Constitution saving throw, taking 12d6 poison damage on a failure or half as much on a success"
@@ -8132,7 +8125,7 @@
       "ability": "con",
       "dc": 19
      },
-     "text": "Melee weapon attack, +9 to hit, reach 10 ft. Hit: 3d6+9 piercing plus 12d6 poison damage. The target must make a DC 19 Constitution saving throw, taking 12d6 poison damage on a failure or half as much on a success."
+     "text": "Melee weapon attack, +9 to hit, reach 10 ft. Hit: 3d6+9 piercing damage. The target must make a DC 19 Constitution saving throw, taking 12d6 poison damage on a failure or half as much on a success."
     }
    ],
    "bonusActions": [],
@@ -9093,10 +9086,6 @@
        {
         "dice": "1d6+4",
         "type": "piercing"
-       },
-       {
-        "dice": "7d8",
-        "type": "poison"
        }
       ],
       "extra": "the target must make a DC 13 Constitution saving throw, taking 7d8 poison damage on a failure or half as much on a success"
@@ -9105,7 +9094,7 @@
       "ability": "con",
       "dc": 13
      },
-     "text": "Melee weapon attack, +7 to hit, reach 10 ft. Hit: 1d6+4 piercing plus 7d8 poison damage. The target must make a DC 13 Constitution saving throw, taking 7d8 poison damage on a failure or half as much on a success."
+     "text": "Melee weapon attack, +7 to hit, reach 10 ft. Hit: 1d6+4 piercing damage. The target must make a DC 13 Constitution saving throw, taking 7d8 poison damage on a failure or half as much on a success."
     }
    ],
    "bonusActions": [],

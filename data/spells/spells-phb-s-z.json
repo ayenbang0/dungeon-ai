@@ -133,7 +133,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a small silver mirror)"
+    "m": "a small silver mirror"
    },
    "duration": "1 minute",
    "concentration": false,
@@ -192,7 +192,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a focus worth at least 1.000 gp. such as a crystal ball, a silver mirror, or a font filled with holy water)"
+    "m": "a focus worth at least 1,000 gp, such as a crystal ball, a silver mirror, or a font filled with holy water"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
@@ -257,14 +257,13 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a pinch of talc and a small sprinkling of powdered silver)"
+    "m": "a pinch of talc and a small sprinkling of powdered silver"
    },
    "duration": "1 hour",
    "concentration": false,
    "classes": [
     "Bard",
     "Sorcerer",
-    "Warlock",
     "Wizard"
    ],
    "summary": "For the duration you see invisible creatures and objects as if they were visible, and you can see into the Ethereal Plane. Ethereal creatures appear ghostly and translucent.",
@@ -289,6 +288,7 @@
    "concentration": false,
    "classes": [
     "Bard",
+    "Sorcerer",
     "Wizard"
    ],
    "summary": "You change the appearance of any number of creatures you can see in range. Unwilling targets make a Charisma save and are unaffected on success. Each target can appear up to 1 foot shorter or taller and thin, fat or in between, but must keep the same body arrangement.",
@@ -311,7 +311,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a short piece of fine copper wire)"
+    "m": "a short piece of fine copper wire"
    },
    "duration": "1 round",
    "concentration": false,
@@ -337,7 +337,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a powder composed of diamond, emerald, ruby, and sapphire dust worth at least 5,000 gp, which the spell consumes)"
+    "m": "a powder composed of diamond, emerald, ruby, and sapphire dust worth at least 5,000 gp, which the spell consumes"
    },
    "duration": "Until dispelled",
    "concentration": false,
@@ -361,7 +361,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a jade circlet worth at least 1,500 gp, which you must place on your head before you cast the spell)"
+    "m": "a jade circlet worth at least 1,500 gp, which you must place on your head before you cast the spell"
    },
    "duration": "Concentration, up to 1 hour",
    "concentration": true,
@@ -370,11 +370,7 @@
     "Wizard"
    ],
    "summary": "You become a creature whose challenge rating is no higher than your level, keeping your alignment, Intelligence, Wisdom and Charisma. You gain its hit points and Hit Dice, and you can change into another allowed form with an action while the spell lasts.",
-   "mechanics": {
-    "conditions": [
-     "unconscious"
-    ]
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 275
@@ -390,13 +386,14 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a chip of mica)"
+    "m": "a chip of mica"
    },
    "duration": "Instantaneous",
    "concentration": false,
    "classes": [
     "Bard",
     "Sorcerer",
+    "Warlock",
     "Wizard"
    ],
    "summary": "A painfully loud ringing noise erupts from a point you choose. Each creature in a 10-foot-radius sphere makes a Constitution save; creatures made of inorganic material have disadvantage. Unattended nonmagical objects in the area also take damage.",
@@ -453,7 +450,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a small parchment with a bit of holy text written on it)"
+    "m": "a small parchment with a bit of holy text written on it"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
@@ -478,7 +475,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (mistletoe, a shamrock leaf, and a club or quarterstaff)"
+    "m": "mistletoe, a shamrock leaf, and a club or quarterstaff"
    },
    "duration": "1 minute",
    "concentration": false,
@@ -517,9 +514,6 @@
       "dice": "1d8",
       "type": "lightning"
      }
-    ],
-    "conditions": [
-     "no reactions until the start of its next turn"
     ],
     "scaling": {
      "cantripTiers": [
@@ -574,7 +568,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a bit of fleece)"
+    "m": "a bit of fleece"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
@@ -584,9 +578,7 @@
     "Wizard"
    ],
    "summary": "You create a visual-only illusion of an object, creature or phenomenon no larger than a 15-foot cube. You can move it with your action while concentrating. An examiner that makes a successful Intelligence (Investigation) check against your spell save DC sees it is an illusion.",
-   "mechanics": {
-    "area": "image no larger than a 15-foot cube"
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 277
@@ -602,7 +594,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (snow or ice in quantities sufficient to make a life-size copy of the duplicated creature; some hair, fingernail clippings, or other piece of that creature's body placed inside the snow or ice; and powdered ruby worth 1,500 gp, sprinkled over the duplicate and consumed by the spell)"
+    "m": "snow or ice in quantities sufficient to make a life-size copy of the duplicated creature; some hair, fingernail clippings, or other piece of that creature's body placed inside the snow or ice; and powdered ruby worth 1,500 gp, sprinkled over the duplicate and consumed by the spell"
    },
    "duration": "Until dispelled",
    "concentration": false,
@@ -626,7 +618,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a pinch of fine sand, rose petals, or a cricket)"
+    "m": "a pinch of fine sand, rose petals, or a cricket"
    },
    "duration": "1 minute",
    "concentration": false,
@@ -660,7 +652,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a pinch of dust and a few drops of water)"
+    "m": "a pinch of dust and a few drops of water"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -693,7 +685,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a drop of molasses)"
+    "m": "a drop of molasses"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -705,10 +697,7 @@
    "mechanics": {
     "save": "wis",
     "saveEffect": "on success, unaffected; affected creatures repeat the save at the end of each turn",
-    "area": "40-foot cube",
-    "conditions": [
-     "slowed"
-    ]
+    "area": "40-foot cube"
    },
    "source": {
     "book": "player-s-handbook",
@@ -773,7 +762,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (burning incense)"
+    "m": "burning incense"
    },
    "duration": "10 minutes",
    "concentration": false,
@@ -791,7 +780,7 @@
   {
    "name": "Speak with Plants",
    "level": 3,
-   "school": "divination",
+   "school": "transmutation",
    "castingTime": "1 action",
    "ritual": false,
    "range": "Self (30-foot radius)",
@@ -807,11 +796,7 @@
     "Ranger"
    ],
    "summary": "Plants within a 30-foot radius of you gain limited sentience and can answer questions about events in the area over the past day. You can turn plant-caused difficult terrain into ordinary terrain, or ordinary terrain into difficult terrain, and plants can free a creature restrained by entangle.",
-   "mechanics": {
-    "conditions": [
-     "restrained"
-    ]
-   },
+   "mechanics": {},
    "source": {
     "book": "player-s-handbook",
     "page": 278
@@ -827,7 +812,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a drop of bitumen and a spider)"
+    "m": "a drop of bitumen and a spider"
    },
    "duration": "Concentration, up to 1 hour",
    "concentration": true,
@@ -853,7 +838,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (seven sharp thorns or seven small twigs, each sharpened to a point)"
+    "m": "seven sharp thorns or seven small twigs, each sharpened to a point"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
@@ -886,14 +871,14 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a holy symbol)"
+    "m": "a holy symbol"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
    "classes": [
     "Cleric"
    ],
-   "summary": "Spirits surround you in a 15-foot radius for the duration, and your speed within the area is halved for enemies. Enemies that enter the area or start their turn there make a Wisdom save, taking radiant damage if you are good or neutral, or necrotic damage if you are evil; half on success. You can choose creatures to be unaffected.",
+   "summary": "Spirits flit around you to a distance of 15 feet for the duration. An affected creature's speed is halved in the area, and when it enters the area for the first time on a turn or starts its turn there it makes a Wisdom save, taking radiant damage (necrotic if you are evil) on failure or half on success. When you cast it you can choose any number of creatures you can see to be unaffected.",
    "mechanics": {
     "area": "15-foot radius",
     "save": "wis",
@@ -937,10 +922,7 @@
       "dice": "1d8",
       "type": "force"
      }
-    ],
-    "scaling": {
-     "perSlotLevelDice": "1d8"
-    }
+    ]
    },
    "source": {
     "book": "player-s-handbook",
@@ -972,10 +954,6 @@
       "dice": "4d6",
       "type": "psychic"
      }
-    ],
-    "conditions": [
-     "disadvantage on attack rolls and ability checks",
-     "no reactions"
     ]
    },
    "source": {
@@ -993,7 +971,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a rotten egg or several skunk cabbage leaves)"
+    "m": "a rotten egg or several skunk cabbage leaves"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -1023,7 +1001,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (soft clay,which must be worked into roughly the desired shape of the stone object)"
+    "m": "soft clay, which must be worked into roughly the desired shape of the stone object"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -1049,13 +1027,12 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (diamond dust worth 100 gp, which the spell consumes)"
+    "m": "diamond dust worth 100 gp, which the spell consumes"
    },
    "duration": "Concentration, up to 1 hour",
    "concentration": true,
    "classes": [
     "Druid",
-    "Paladin",
     "Ranger",
     "Sorcerer",
     "Wizard"
@@ -1083,36 +1060,19 @@
    "classes": [
     "Druid"
    ],
-   "summary": "A storm cloud spreads to a 360-foot radius. When it appears each creature beneath it makes a Constitution save or takes 2d6 thunder damage and is deafened for 5 minutes. Each round you concentrate, the storm produces further effects: acid rain, six lightning bolts (Dexterity save), hail, then gusts and freezing rain that make the area difficult terrain.",
+   "summary": "A storm cloud spreads to a 360-foot radius. When it appears each creature beneath it makes a Constitution save or takes 2d6 thunder damage and is deafened for 5 minutes. Each round you concentrate, the storm produces further effects: round 2 acid rain (1d6 acid to each creature under the cloud), round 3 six lightning bolts (Dexterity save, 10d6 lightning, half on success), round 4 hail (2d6 bludgeoning), and rounds 5-10 gusts and freezing rain that make the area difficult terrain and heavily obscured and deal 1d6 cold damage.",
    "mechanics": {
     "save": "con",
-    "saveEffect": "on failure, deafened for 5 minutes; lightning bolts require a Dexterity save for half damage",
+    "saveEffect": "on success, no damage and not deafened",
     "area": "360-foot radius",
     "damage": [
      {
       "dice": "2d6",
       "type": "thunder"
-     },
-     {
-      "dice": "1d6",
-      "type": "acid"
-     },
-     {
-      "dice": "10d6",
-      "type": "lightning"
-     },
-     {
-      "dice": "2d6",
-      "type": "bludgeoning"
-     },
-     {
-      "dice": "1d6",
-      "type": "cold"
      }
     ],
     "conditions": [
-     "deafened",
-     "difficult terrain"
+     "deafened"
     ]
    },
    "source": {
@@ -1130,7 +1090,7 @@
    "components": {
     "v": true,
     "s": false,
-    "m": "M (a snake's tongue and either a bit of honeycomb or a drop of sweet oil)"
+    "m": "a snake's tongue and either a bit of honeycomb or a drop of sweet oil"
    },
    "duration": "Concentration, up to 8 hours",
    "concentration": true,
@@ -1160,7 +1120,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a magnifying glass)"
+    "m": "a magnifying glass"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -1199,7 +1159,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (fire and a piece of sunstone)"
+    "m": "fire and a piece of sunstone"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -1238,7 +1198,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a quiver containing at least one piece of ammunition)"
+    "m": "a quiver containing at least one piece of ammunition"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -1262,7 +1222,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (mercury, phosphorus, and powdered diamond and opal with a total value of at least 1,000 gp, which the spell consumes)"
+    "m": "mercury, phosphorus, and powdered diamond and opal with a total value of at least 1,000 gp, which the spell consumes"
    },
    "duration": "Until dispelled or triggered",
    "concentration": false,
@@ -1304,7 +1264,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (tiny tarts and a feather that is waved in the air)"
+    "m": "tiny tarts and a feather that is waved in the air"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -1345,8 +1305,6 @@
    ],
    "summary": "Each round as your action you exert your will on a creature or object you can see in range. For a creature, make a spellcasting-ability check contested by its Strength check: if you win you move it up to 30 feet and it is restrained until the end of your next turn. Objects up to 1,000 pounds move 30 feet, or contest a creature holding them.",
    "mechanics": {
-    "save": "str",
-    "saveEffect": "contested check: your spellcasting ability check against the creature's Strength check",
     "conditions": [
      "restrained"
     ]
@@ -1366,14 +1324,14 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a pair of linked silver rings)"
+    "m": "a pair of linked silver rings"
    },
    "duration": "24 hours",
    "concentration": false,
    "classes": [
     "Wizard"
    ],
-   "summary": "You form a telepathic link with a willing creature you know that is on the same plane. Until the spell ends you share words, images, sounds and other sensory messages instantly. The spell consumes a pair of linked silver rings and ends if either of you leaves the plane.",
+   "summary": "You form a telepathic link with a willing creature you are familiar with that is anywhere on the same plane. Until the spell ends you can share words, images, sounds and other sensory messages instantly, and it knows it is you. The spell ends if either of you leaves that plane.",
    "mechanics": {},
    "source": {
     "book": "player-s-handbook",
@@ -1422,7 +1380,7 @@
    "components": {
     "v": true,
     "s": false,
-    "m": "M (rare chalks and inks infused with precious gems with 50 gp, which the spell consumes)"
+    "m": "rare chalks and inks infused with precious gems with 50 gp, which the spell consumes"
    },
    "duration": "1 round",
    "concentration": false,
@@ -1448,7 +1406,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a drop of mercury)"
+    "m": "a drop of mercury"
    },
    "duration": "1 hour",
    "concentration": false,
@@ -1495,7 +1453,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (the stem of a plant with thorns)"
+    "m": "the stem of a plant with thorns"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -1632,7 +1590,7 @@
    "components": {
     "v": true,
     "s": false,
-    "m": "M (a small clay model of a ziggurat)"
+    "m": "a small clay model of a ziggurat"
    },
    "duration": "1 hour",
    "concentration": false,
@@ -1640,9 +1598,10 @@
     "Bard",
     "Cleric",
     "Sorcerer",
+    "Warlock",
     "Wizard"
    ],
-   "summary": "The creature you touch understands any spoken language it hears, and any creature that knows at least one language and can hear the target understands what it says. The spell consumes a small clay model of a ziggurat.",
+   "summary": "The creature you touch understands any spoken language it hears, and when it speaks, any creature that knows at least one language and can hear it understands what it says.",
    "mechanics": {},
    "source": {
     "book": "player-s-handbook",
@@ -1706,13 +1665,13 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a drop of mercury, a dollop of gum arabic, and a wisp of smoke)"
+    "m": "a drop of mercury, a dollop of gum arabic, and a wisp of smoke"
    },
    "duration": "Concentration, up to 1 hour",
    "concentration": true,
    "classes": [
     "Bard",
-    "Sorcerer",
+    "Warlock",
     "Wizard"
    ],
    "summary": "You transform a creature into another creature, a creature into an object, or a nonmagical object into a creature. An unwilling creature makes a Wisdom save and is unaffected on success; shapechangers are unaffected. If you concentrate for the full hour the change becomes permanent. Creature forms use challenge rating equal to or below the target's.",
@@ -1735,7 +1694,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a sprinkle of holy water and diamonds worth at least 25,000 gp, which the spellconsumes)"
+    "m": "a sprinkle of holy water and diamonds worth at least 25,000 gp, which the spell consumes"
    },
    "duration": "Instantaneous",
    "concentration": false,
@@ -1760,9 +1719,9 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (an ointment for the eyes that costs 25 gp; is made from mushroom powder, saffron, and fat; and is consumed by the spell)"
+    "m": "an ointment for the eyes that costs 25 gp; is made from mushroom powder, saffron, and fat; and is consumed by the spell"
    },
-   "duration": "1 hou r",
+   "duration": "1 hour",
    "concentration": false,
    "classes": [
     "Bard",
@@ -1820,7 +1779,7 @@
    "classes": [
     "Druid"
    ],
-   "summary": "A wall of water 300 feet long, 300 feet high and 50 feet thick forms within range. Each creature in its area makes a Strength save, taking bludgeoning damage on failure or half on success. Each of your turns after it appears the wall moves 50 feet away from you, and creatures it enters make a Strength save for damage once per round; the wall's height drops 50 feet each turn, reducing subsequent damage by 1d10.",
+   "summary": "A wall of water 300 feet long, 300 feet high and 50 feet thick forms within range. Each creature in its area makes a Strength save, taking bludgeoning damage on failure or half on success. Each of your turns after it appears the wall moves 50 feet away from you, and any Huge or smaller creature inside it or whose space it enters makes a Strength save or takes 5d10 bludgeoning damage (at most once per round); the wall's height drops 50 feet each turn, reducing subsequent damage by 1d10.",
    "mechanics": {
     "area": "300 feet long, 300 feet high, 50 feet thick wall",
     "save": "str",
@@ -1828,10 +1787,6 @@
     "damage": [
      {
       "dice": "6d10",
-      "type": "bludgeoning"
-     },
-     {
-      "dice": "5d10",
       "type": "bludgeoning"
      }
     ]
@@ -1851,7 +1806,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a piece of string and a bit of wood)"
+    "m": "a piece of string and a bit of wood"
    },
    "duration": "1 hour",
    "concentration": false,
@@ -1881,7 +1836,7 @@
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
    "classes": [
-    "Sorcerer",
+    "Warlock",
     "Wizard"
    ],
    "summary": "Make a melee spell attack; on a hit the target takes necrotic damage and you regain hit points equal to half the damage dealt. Until the spell ends you can repeat the attack as an action on each of your turns.",
@@ -1928,9 +1883,6 @@
       "type": "psychic"
      }
     ],
-    "conditions": [
-     "disadvantage on next attack roll"
-    ],
     "scaling": {
      "cantripTiers": [
       "2d4",
@@ -1954,7 +1906,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a small piece of phosphorus)"
+    "m": "a small piece of phosphorus"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -1993,7 +1945,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a pinch of powder made by crushing a clear gemstone)"
+    "m": "a pinch of powder made by crushing a clear gemstone"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
@@ -2017,24 +1969,20 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a small piece of quartz)"
+    "m": "a small piece of quartz"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
    "classes": [
     "Wizard"
    ],
-   "summary": "A wall of ice, 1 foot thick, forms on a solid surface in range as a 10-foot-radius dome or sphere, or ten 10-foot panels. Creatures caught in its space make a Dexterity save, taking cold damage on failure or half on success. Each 10-foot section has AC 12 and 30 hit points and is vulnerable to fire. A creature entering the sheet of frigid air left by a destroyed section makes a Constitution save.",
+   "summary": "A wall of ice, 1 foot thick, forms on a solid surface in range as a 10-foot-radius dome or sphere, or ten 10-foot panels. Creatures caught in its space make a Dexterity save, taking cold damage on failure or half on success. Each 10-foot section has AC 12 and 30 hit points and is vulnerable to fire. A creature entering the sheet of frigid air left by a destroyed section makes a Constitution save, taking 5d6 cold damage on failure or half on success.",
    "mechanics": {
     "save": "dex",
     "saveEffect": "half damage on success",
     "damage": [
      {
       "dice": "10d6",
-      "type": "cold"
-     },
-     {
-      "dice": "5d6",
       "type": "cold"
      }
     ],
@@ -2050,14 +1998,14 @@
   {
    "name": "Wall of Stone",
    "level": 5,
-   "school": "conjuration",
+   "school": "evocation",
    "castingTime": "1 action",
    "ritual": false,
    "range": "120 feet",
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a small block of granite)"
+    "m": "a small block of granite"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
@@ -2087,14 +2035,14 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a handful of thorns)"
+    "m": "a handful of thorns"
    },
    "duration": "Concentration, up to 10 minutes",
    "concentration": true,
    "classes": [
     "Druid"
    ],
-   "summary": "A wall of thorny vines, 60 feet long, 10 feet high and 5 feet thick, or a 20-foot-diameter circle up to 20 feet high, appears on a solid surface in range and blocks line of sight. Creatures in its area make a Dexterity save, taking piercing damage on failure or half on success. Moving through costs 4 feet per foot, and entering or ending a turn in it causes a further Dexterity save for slashing damage.",
+   "summary": "A wall of thorny vines, 60 feet long, 10 feet high and 5 feet thick, or a 20-foot-diameter circle up to 20 feet high, appears on a solid surface in range and blocks line of sight. Creatures in its area make a Dexterity save, taking piercing damage on failure or half on success. Moving through costs 4 feet per foot, and entering or ending a turn in it causes a further Dexterity save: 7d8 slashing damage on failure, half on success.",
    "mechanics": {
     "area": "60 feet long, 10 feet high, 5 feet thick wall or 20-foot-diameter circle up to 20 feet high",
     "save": "dex",
@@ -2103,10 +2051,6 @@
      {
       "dice": "7d8",
       "type": "piercing"
-     },
-     {
-      "dice": "7d8",
-      "type": "slashing"
      }
     ],
     "scaling": {
@@ -2128,14 +2072,14 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a pair of platinum rings worth aI leasl 50 gp each, which you and the target must wear for the duration)"
+    "m": "a pair of platinum rings worth at least 50 gp each, which you and the target must wear for the duration"
    },
    "duration": "1 hour",
    "concentration": false,
    "classes": [
     "Cleric"
    ],
-   "summary": "You ward a willing creature you touch and link yourself to it for the duration. While within 60 feet it gains a +1 bonus to AC and saving throws and resistance to all damage, and each time it takes damage you take the same amount. The spell ends if you drop to 0 hit points or are separated by more than 60 feet. It consumes two platinum rings worth at least 50 gp each.",
+   "summary": "You ward a willing creature you touch and link yourself to it. While it is within 60 feet of you it gains a +1 bonus to AC and saving throws and resistance to all damage, but each time it takes damage you take the same amount. You and the target each wear one of the platinum rings for the duration. The spell ends if you drop to 0 hit points, if you are more than 60 feet apart, or if it is cast again on either of you.",
    "mechanics": {},
    "source": {
     "book": "player-s-handbook",
@@ -2152,12 +2096,13 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a short reed or piece of straw)"
+    "m": "a short reed or piece of straw"
    },
    "duration": "24 hours",
    "concentration": false,
    "classes": [
     "Druid",
+    "Ranger",
     "Sorcerer",
     "Wizard"
    ],
@@ -2178,7 +2123,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a piece of cork)"
+    "m": "a piece of cork"
    },
    "duration": "1 hour",
    "concentration": false,
@@ -2205,7 +2150,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a bit of spiderweb)"
+    "m": "a bit of spiderweb"
    },
    "duration": "Concentration, up to 1 hour",
    "concentration": true,
@@ -2218,12 +2163,6 @@
     "area": "20-foot cube",
     "save": "dex",
     "saveEffect": "on failure, restrained",
-    "damage": [
-     {
-      "dice": "2d4",
-      "type": "fire"
-     }
-    ],
     "conditions": [
      "restrained"
     ]
@@ -2279,7 +2218,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (/ire and holy water)"
+    "m": "fire and holy water"
    },
    "duration": "8 hours",
    "concentration": false,
@@ -2303,7 +2242,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a tiny fan and a feather of exotic origin)"
+    "m": "a tiny fan and a feather of exotic origin"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -2362,7 +2301,7 @@
    "components": {
     "v": true,
     "s": true,
-    "m": "M (a twig from a tree that has been struck by lightning)"
+    "m": "a twig from a tree that has been struck by lightning"
    },
    "duration": "Concentration, up to 1 minute",
    "concentration": true,
@@ -2415,7 +2354,7 @@
   {
    "name": "Wrathful Smite",
    "level": 1,
-   "school": "enchantment",
+   "school": "evocation",
    "castingTime": "1 bonus action",
    "ritual": false,
    "range": "Self",

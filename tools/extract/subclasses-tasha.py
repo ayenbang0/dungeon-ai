@@ -167,12 +167,11 @@ SUBS = [
     ("The Genie", "Warlock", 73, (74, 76), "genie",
      [(1, "Expanded Spell List"), (1, "Genie's Vessel"), (6, "Elemental Gift"),
       (10, "Sanctuary Vessel"), (14, "Limited Wish")],
-     {1: ["detect evil and good", "sanctuary", "thunderwave", "burning hands", "fog cloud"],
-      3: ["phantasmal force", "spike growth", "blur", "scorching ray", "gust of wind"],
-      5: ["create food and water", "meld into stone", "wind wall", "fireball", "sleet storm"],
-      7: ["phantasmal killer", "stone shape", "greater invisibility", "fire shield", "control water"],
-      9: ["creation", "wall of stone", "seeming", "flame strike", "cone of cold"],
-      17: ["wish"]}),
+     # Only the "Genie Spells" column applies to every genie warlock (PDF p.74 table, image-checked).
+     # The per-kind columns (dao/djinni/efreeti/marid) cannot be stored in grantedSpells (no kind field);
+     # they are listed in the Expanded Spell List feature text and checked against GENIE_KIND_SPELLS below.
+     {1: ["detect evil and good"], 3: ["phantasmal force"], 5: ["create food and water"],
+      7: ["phantasmal killer"], 9: ["creation"], 17: ["wish"]}),
     ("Bladesinging", "Wizard", 76, (77, 78), "bladesing",
      [(2, "Training in War and Song"), (2, "Bladesong"), (6, "Extra Attack"),
       (10, "Song of Defense"), (14, "Song of Victory")], {}),
@@ -180,6 +179,15 @@ SUBS = [
      [(2, "Wizardly Quill"), (2, "Awakened Spellbook"), (6, "Manifest Mind"),
       (10, "Master Scrivener"), (14, "One with the Word")], {}),
 ]
+
+# Genie Expanded Spells table (Tasha PDF p.74, image-checked), per genie kind, keyed by warlock level
+# (spell level 1st-5th = warlock level 1/3/5/7/9). Each kind also gets the common column (grantedSpells).
+GENIE_KIND_SPELLS = {
+    "Dao": ["sanctuary", "spike growth", "meld into stone", "stone shape", "wall of stone"],
+    "Djinni": ["thunderwave", "gust of wind", "wind wall", "greater invisibility", "seeming"],
+    "Efreeti": ["burning hands", "scorching ray", "fireball", "fire shield", "flame strike"],
+    "Marid": ["fog cloud", "blur", "sleet storm", "control water", "cone of cold"],
+}
 
 # Spell probes: compact(raw) must contain the probe; aliases for PDF artifacts.
 SPELL_PROBES = {
@@ -267,6 +275,14 @@ def main():
                 if probe not in ctext:
                     raise SystemExit("spell not in raw %d-%d: %s / %s" % (ra, rb, name, sp))
             granted.append({"level": lvl, "spells": spells[lvl]})
+        if name == "The Genie":
+            esl = [f for f in feat_entries if f["name"] == "Expanded Spell List"][0]["text"]
+            for kind, sps in GENIE_KIND_SPELLS.items():
+                for sp in sps:
+                    if compact(SPELL_PROBES.get(sp, sp)) not in ctext:
+                        raise SystemExit("genie kind spell not in raw: %s / %s" % (kind, sp))
+                    if sp.lower() not in esl.lower():
+                        raise SystemExit("genie kind spell missing from Expanded Spell List text: %s / %s" % (kind, sp))
         entries.append({
             "name": name,
             "className": class_name,

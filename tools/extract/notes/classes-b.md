@@ -26,12 +26,34 @@ the Artificer entry's `source` points at Tasha's.
 single level. Schema type (array of int arrays) still holds.
 
 ## Word-count overflow
-Eldritch Invocations feature text (~78 words) exceeds the ~60-word cap to
-preserve the complete 21-invocation PHB list. Infuse Item (~55 words) lists
-all 14 Tasha's infusions for the same reason.
+Eldritch Invocations feature text exceeds the ~60-word cap to keep the complete list of the 32 PHB
+invocations (PDF pp.111-112, checked against the headings). Infuse Item lists all 16 Tasha's
+infusions (PDF pp.21-24; the old text said "fourteen" and missed Arcane Propulsion Armor and Helm of
+Awareness). Each invocation, Metamagic option and infusion is also its own entry in
+data/rules/rules-class-options.json.
 
 ## expected derivation
 `expected` = the 7 slice names filtered by presence of the book's own
 chapter-opening big heading (size>=12 block): PHB pp.83/90/95/100/106/113,
 TCE p.10. All 7 found. Independent count check: 7 "Hit Dice" lines across
 PHB pp.83-120 + TCE pp.10-16 (after OCR fixes dS->d8, Diee->Dice, Hil->Hit).
+
+## Fix pass (class tables re-checked against page images)
+- Tables compared with rendered images: PHB PDF pp.84 Paladin, 91 Ranger, 96 Rogue, 101 Sorcerer,
+  107 Warlock, 114 Wizard, and Tasha p.11 Artificer. All slot, cantrip, spells-known, sorcery-point,
+  invocation and infusion numbers matched.
+- Sorcerer: the table rows for 5th and 6th level were swapped in the parser (5th had "Sorcerous
+  Origin feature"); now 5th is empty and 6th is "Sorcerous Origin feature" (PHB p.101 image).
+- Added the feature entries the tables list but the data lacked: Paladin Sacred Oath feature 7/15/20
+  and Aura improvements 18; Ranger Favored Enemy and Natural Explorer improvements 6, Ranger Archetype
+  feature 7/11/15, Natural Explorer improvement 10, Favored Enemy improvement 14; Rogue Roguish
+  Archetype feature 9/13/17; Sorcerer Sorcerous Origin feature 6/14/18, Metamagic 10/17; Warlock
+  Otherworldly Patron feature 6/10/14, Mystic Arcanum (7th/8th/9th level) at 13/15/17; Wizard Arcane
+  Tradition feature 6/10/14; Artificer Artificer Specialist feature 5/9/15.
+- Wizard 20th-level table cell reads "Signature Spell" as printed (the feature heading is "Signature
+  Spells"). Ranger 1st-level Spells Known cell is "—".
+- Empty table cells ("" / "0") are written as "—"; the parser asserts (check_table_features) that every
+  name in a table's Features cell has a feature entry at that level.
+- Artificer features and infusions re-read on Tasha PDF pp.12-15 and 21-24 (task 2): Infuse Item text
+  rewritten (16 infusions, infusing rules); infusion mechanics are in rules-class-options, checked
+  against the page text and, for the Homunculus stat block and Replicable Items tables, page images.

@@ -106,3 +106,21 @@ Everything matches the output.
 
 ## Not done / uncertain
 - Nothing left out: 34 of 34 blocks extracted.
+
+## Fix pass (2026-12-06): catalog collisions
+This replaces the "Name collisions" section above, which describes the state before this pass.
+- **Six blocks are no longer stored** (`SAME_ELSEWHERE` in the parser; their titles left `expected`). Each was
+  compared field by field with another unit's block: stat line, every attack's to-hit, reach/range and damage,
+  save DCs, spellcasting, and trait and action names. They are printed with the same statistics there.
+  - Served by monsters-volo:
+    - Apprentice Wizard (WDH p195 / Volo p210);
+    - Bard (p196 / p212);
+    - Gazer (p204 / p127; both images read);
+    - Martial Arts Adept (p210 / p217);
+    - Swashbuckler (p217 / p218).
+  - Served by monsters-toa-tyranny: Volothamp Geddarm (WDH p219 / ToA p236). That unit now carries the aliases
+    "Volothamp Geddarm" and "Volo".
+- The unit now has 28 entries and 28 expected; all 34 blocks are still transcribed. `ALIASES` still lists
+  Volothamp's aliases, but the entry is no longer stored, so they have no effect.
+- **Spot checks against the page image:** Davil Starsong p200, Ziraj the Hunter p202, Griffon Cavalry Rider p198.
+  Each field matches.

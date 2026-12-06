@@ -41,8 +41,22 @@ MM_DIFFERS = {
                 "'understands languages it knew in life' (MM: 'all languages')",
     "Spectator": "speed without (hover) but a Hover trait; telepathy is a 100-foot trait (MM: telepathy 120 ft. "
                  "in languages); bite 2 (1d4 - 1) (MM: 2 (1d6 - 1))",
-    "Young Green Dragon": "fly 60 ft. (MM: fly 80 ft.)",
+    "Young Green Dragon": "fly 60 ft. (MM: fly 80 ft.); Poison Breath DC 16 (MM p95: DC 14)",
 }
+# Catalog collisions (src/engine/data.ts indexes all monster files by normalized name; this file sorts before
+# monsters-mm-*, so a same-named block here would shadow the Monster Manual entry). Resolution (2026-12-06):
+# - MM_SAME blocks are not stored (the Monster Manual entry serves the name) and leave `expected`;
+# - MM_DIFFERS blocks are stored under a distinct primary name, used in `expected` in place of the printed
+#   title: the dragon's name from the adventure text (p33: "A young green dragon named Venomfang"), otherwise
+#   the printed title qualified with the book (the book names no individual for these).
+RENAME = {
+    "Ghoul": "Ghoul (Lost Mine of Phandelver)",
+    "Ochre Jelly": "Ochre Jelly (Lost Mine of Phandelver)",
+    "Skeleton": "Skeleton (Lost Mine of Phandelver)",
+    "Spectator": "Spectator (Lost Mine of Phandelver)",
+    "Young Green Dragon": "Venomfang",
+}
+RENAME_ALIASES = {"Young Green Dragon": ["Young Green Dragon (Lost Mine of Phandelver)"]}
 # same statistics as the Monster Manual (wording differences only: Commoner/Cultist languages 'any one (usually
 # Common)', Cultist trait 'Devotion' for 'Dark Devotion' and 'nongood', Twig Blight "doesn't speak")
 MM_SAME = {"Bugbear", "Commoner", "Cultist", "Doppelganger", "Flameskull", "Giant Spider", "Goblin", "Grick",
@@ -54,7 +68,7 @@ ACCEPT = {
     "Hobgoblin": {"reach/range Longbow"},
     # bite printed "2 (1d4 - 1)"; the dice average to 1
     "Spectator": {"damage avg 2 1d4-1"},
-    # DC 16 breath at CON +3 / PB 3 (as in the Monster Manual young green dragon)
+    # DC 16 breath at CON +3 / PB 3 (the Monster Manual young green dragon prints DC 14, MM p95)
     "Young Green Dragon": {"dc Poison Breath (Recharge 5-6) 16"},
 }
 
@@ -1105,10 +1119,6 @@ def main():
     # Monster Manual print gets a distinguishing alias (MM_DIFFERS, checked against the MM page text/images)
     mm_names = mm_differences(entries)
     for e in entries:
-        if e["name"] in MM_DIFFERS:
-            alias = f"{e['name']} ({BOOK_LABEL[e['source']['book']]})"
-            if alias not in e["aliases"]:
-                e["aliases"].append(alias)
         if e["name"] in mm_names and e["name"] not in MM_DIFFERS and e["name"] not in MM_SAME:
             problem(f"{e['name']}: also a Monster Manual entry; list it in MM_DIFFERS or MM_SAME")
     for n in set(MM_DIFFERS) | set(MM_SAME):
@@ -1145,6 +1155,16 @@ def main():
             print(f"== {n} (MM p{pg})", "IDENTICAL" if not diffs else "")
             for d in diffs:
                 print("   ", d)
+    # catalog collisions with the Monster Manual units (see RENAME above)
+    if set(RENAME) != set(MM_DIFFERS):
+        raise SystemExit("RENAME must cover exactly MM_DIFFERS")
+    entries = [e for e in entries if e["name"] not in MM_SAME]
+    for e in entries:
+        if e["name"] in RENAME:
+            e["aliases"] = [a for a in RENAME_ALIASES.get(e["name"], []) if a not in e["aliases"]] + e["aliases"]
+            e["name"] = RENAME[e["name"]]
+    expected = [RENAME.get(t, t) for t in expected if t not in MM_SAME]
+    print(f"dropped {len(MM_SAME)} blocks equal to the Monster Manual; renamed {len(RENAME)}")
     common.write_unit(CATEGORY, UNIT, list(BOOKS.values()), expected, entries)
 
 

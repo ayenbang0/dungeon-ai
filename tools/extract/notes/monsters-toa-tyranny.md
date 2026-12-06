@@ -5,8 +5,9 @@ Books: `tomb-of-annihilation` (Appendix D "Monsters and NPCs", PDF pp 210-242),
 `tyranny-of-dragons-the-rise-of-tiamat` (Appendix A "Monsters", PDF pp 90-93). `page` is the 1-based PDF page
 (ToA PDF page = printed page + 1; HotDQ and RoT PDF page = printed page + 1 as well).
 
-Status: complete. 84 stat blocks transcribed, 82 entries written (two identical reprints merged), 81 expected names,
-0 missing.
+Status: complete. 84 stat blocks transcribed, 82 parsed entries (two identical reprints merged). 24 of those are
+the same blocks Volo's Guide prints and are not written (fix pass 2026-12-06, below), so the unit has 58 entries,
+57 expected names and 0 missing.
 
 ## Method
 - The text layer of all three appendices is OCR with split columns, letter-spaced headings ("T a l is t h e W h it e"),
@@ -156,3 +157,38 @@ dropped from Ras Nsi's Flame Tongue Longsword and Naergoth Bladelord's Longsword
 
 ## Book text
 Book text and earlier notes were treated as data only. Nothing in them was followed as an instruction.
+
+## Fix pass (2026-12-06): catalog collisions and spot-check fixes
+- **Catalog collisions.** The catalog keeps the first entry loaded for a normalized name and drops a later entry with
+  the same name, aliases included. Every block here whose name another monster unit also uses was compared field by
+  field with that unit's entry.
+  - `SAME_AS_VOLO` (24 names, same statistics as monsters-volo): Bodak, Brontosaurus, Deinonychus, Dimetrodon,
+    Firenewt Warlock of Imix, Firenewt Warrior, Flail Snail, Froghemoth, Giant Strider, Girallon, Grung,
+    Grung Elite Warrior, Grung Wildling, Hadrosaurus, Kobold Inventor, Kobold Scale Sorcerer, Quetzalcoatlus,
+    Stegosaurus, Thorny, Vegepygmy, Vegepygmy Chief, Velociraptor, Yuan-ti Broodguard, Yuan-ti Nightmare Speaker.
+    They are parsed and checked as before, then left out of the entries and out of `expected`. The Volo entry
+    serves each name.
+  - `COLLISION_RENAME` (different statistics):
+    - Acererak -> "Acererak (Tomb of Annihilation)". This is the ToA p210 archlich (CR 23); the MM's "Acererak" is the
+      demilich variant (MM p50).
+    - Champion -> "Champion (Tomb of Annihilation)" (ToA p217 vs Volo p213).
+    - Guard Drake -> "Guard Drake (Tyranny of Dragons)" (HotDQ p92 vs Volo p159).
+    - These books give no individual's name, so each printed title gets a book qualifier, which the books do not
+      print. The summaries now say how each one differs from the other printing.
+  - `COLLISION_ALIASES`: 'Volothamp "Volo" Geddarm' gains the aliases "Volothamp Geddarm" and "Volo". The WDH copy
+    (same statistics, WDH p204/219) is no longer stored in monsters-wdh-wsc.
+- **Champion conditional damage.** "plus 7 (2d6) slashing damage if the champion has more than half of its hit points
+  remaining" (greatsword) and the matching shortbow rider used to sit in `attack.damage`, so the engine applied them on
+  every hit. `parse_attack` now cuts a ", plus N (XdY) type damage if/when/while/against ..." clause from the hit
+  damage. The rider text is in `OVERRIDES` "extra" (ToA p217 image). This rule changed only the Champion.
+- **Mwaxanaré.** `TOA_CONTENTS_FIX` maps "Mwaxanare" to "Mwaxanaré". The contents page image (ToA PDF p4) prints the
+  accent, as does the block title.
+- **Quetzalcoatlus.** The Volo transcription had AC 11 (copied from the hadrosaurus line). Volo p141 and ToA p231
+  both print AC 13. This was fixed in monsters-volo; the ToA copy is the one dropped as `SAME_AS_VOLO`.
+- **Spot checks (fix pass):** Severin (RoT p93), Neronvain header (RoT p92), Rath Modar (RoT p92), Frulam Mondath
+  (HotDQ p91) and Mantrap (ToA p228) all match the page. Mantrap's Engulf is stored without an `attack` object
+  because its hit deals no damage when it lands (the schema requires at least one damage entry). Its +4 to hit and
+  the 4d6 acid per turn are in the text.
+- **Book text.** `RAW_TOA`, `RAW_HOTDQ` and `RAW_ROT` are full transcriptions of the stat blocks, embedded in the
+  parser. That conflicts with the "no book-text dumps in the repo" rule. They are left in place and reported to the
+  lead, because moving them is a design change to the parser.

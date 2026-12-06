@@ -262,5 +262,85 @@
    "Elf Weapon Training": "You have proficiency with the longsword, shortsword, shortbow, and longbow.",
    "Fey Step": "You can cast misty step once with this trait, regaining the use when you finish a short or long rest."
   }
+ },
+ "Half-Elf (Keen Senses)": {
+  "summary": "Faerunian half-elf variant who trades Skill Versatility for the elves' keen senses.",
+  "traits": {
+   "Replaces": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow.",
+   "Keen Senses": "You have proficiency in the Perception skill."
+  }
+ },
+ "Half-Elf (Wood Elf Descent, Elf Weapon Training)": {
+  "summary": "Half-elf of wood elf descent who takes the wood elf's weapon training instead of Skill Versatility.",
+  "traits": {
+   "Replaces": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow.",
+   "Elf Weapon Training": "You have proficiency with the longsword, shortsword, shortbow, and longbow."
+  }
+ },
+ "Half-Elf (Wood Elf Descent, Fleet of Foot)": {
+  "summary": "Half-elf of wood elf descent who takes the wood elf's swift stride instead of Skill Versatility.",
+  "traits": {
+   "Replaces": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow.",
+   "Fleet of Foot": "Your base walking speed increases to 35 feet."
+  }
+ },
+ "Half-Elf (Wood Elf Descent, Mask of the Wild)": {
+  "summary": "Half-elf of wood elf descent who takes the wood elf's natural concealment instead of Skill Versatility.",
+  "traits": {
+   "Replaces": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow.",
+   "Mask of the Wild": "You can try to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena."
+  }
+ },
+ "Half-Elf (Moon or Sun Elf Descent, Elf Weapon Training)": {
+  "summary": "Half-elf of moon or sun elf descent who takes the high elf's weapon training instead of Skill Versatility.",
+  "traits": {
+   "Replaces": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow.",
+   "Elf Weapon Training": "You have proficiency with the longsword, shortsword, shortbow, and longbow."
+  }
+ },
+ "Half-Elf (Moon or Sun Elf Descent, Cantrip)": {
+  "summary": "Half-elf of moon or sun elf descent who takes the high elf's cantrip instead of Skill Versatility.",
+  "traits": {
+   "Replaces": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow.",
+   "Cantrip": "You know one cantrip of your choice from the wizard spell list; Intelligence is your spellcasting ability for it."
+  }
+ },
+ "Half-Elf (Drow Descent, Drow Magic)": {
+  "summary": "Half-elf of drow descent who takes the drow's innate magic instead of Skill Versatility.",
+  "traits": {
+   "Replaces": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow.",
+   "Drow Magic": "You know dancing lights. At 3rd level you can cast faerie fire once per long rest, and at 5th level darkness once per long rest, using Charisma."
+  }
+ },
+ "Half-Elf (Aquatic Descent, Swim Speed)": {
+  "summary": "Half-elf of aquatic elf heritage who gains a swimming speed instead of Skill Versatility.",
+  "traits": {
+   "Replaces": "This replaces the half-elf's Skill Versatility trait; all other half-elf traits are kept. It is an optional Faerun variant your DM must allow.",
+   "Swim Speed": "You have a swimming speed of 30 feet."
+  }
+ },
+ "Feral Tiefling": {
+  "summary": "Tiefling variant not of Asmodeus's blood whose quickness replaces the usual intellect. Optional Faerun variant your DM must allow; Devil's Tongue, Hellfire, and Winged are mutually exclusive, but Feral can be combined with any of them.",
+  "traits": {
+   "Feral": "Your Dexterity score increases by 2 and your Intelligence score by 1. This replaces the tiefling's Ability Score Increase trait."
+  }
+ },
+ "Devil's Tongue Tiefling": {
+  "summary": "Tiefling variant with a gift for cutting words and charm. Optional Faerun variant your DM must allow; Devil's Tongue, Hellfire, and Winged are mutually exclusive, but Feral can be combined with any of them.",
+  "traits": {
+   "Devil's Tongue": "You know vicious mockery. At 3rd level you can cast charm person as a 2nd-level spell, and at 5th level enthrall, each once per long rest, using Charisma. This replaces Infernal Legacy."
+  }
+ },
+ "Hellfire Tiefling": {
+  "summary": "Tiefling variant whose infernal fire bursts out as a spray of flame. Optional Faerun variant your DM must allow; Devil's Tongue, Hellfire, and Winged are mutually exclusive, but Feral can be combined with any of them.",
+  "traits": {
+   "Hellfire": "From 3rd level you can cast burning hands as a 2nd-level spell once per day. This replaces the hellish rebuke part of Infernal Legacy; you still know thaumaturgy and gain darkness at 5th level."
+  }
+ },
+ "Winged Tiefling": {
+  "summary": "Tiefling variant with bat-like wings. Optional Faerun variant your DM must allow; Devil's Tongue, Hellfire, and Winged are mutually exclusive, but Feral can be combined with any of them.",
+  "traits": {
+   "Winged": "Bat-like wings sprout from your shoulder blades, giving you a flying speed of 30 feet. This replaces Infernal Legacy."
+  }
  }
 }

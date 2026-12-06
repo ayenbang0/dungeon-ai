@@ -21,5 +21,17 @@ Expected (31) taken from the chapter's own SUBCLASSES table on p. 8.
   option name (e.g. "Conquering Presence").
 - Arcane Archer: 8 shot options stored as level-3 features; 18th-level
   improvement noted in "Arcane Shot" text.
-- Divine Soul affinity spell stored as level-1 list of the 5 affinity options.
+- Divine Soul affinity spell (XGtE PDF p.51): it is ONE spell picked by affinity (good cure wounds, evil
+  inflict wounds, law bless, chaos bane, neutrality protection from evil and good), so grantedSpells is
+  [] and the mapping is written in the Divine Magic feature text (it used to list all five as granted).
 - Circle of Dreams "Walker in Dreams" spells stored as level-14 grantedSpells.
+
+## Fix pass
+- Celestial and Hexblade expanded spells (XGtE PDF pp.55-56) are printed by spell level; grantedSpells
+  now uses warlock class levels 1/3/5/7/9 (parser: 2n-1 for Warlock), like the other subclass units.
+- Granted spells compared with page images: Gloom Stalker, Monster Slayer, Horizon Walker, Conquest,
+  Redemption, Forge, Grave, Celestial, Hexblade; all match. Shadow Magic (darkness at 3rd, p.52) and
+  Circle of Dreams (dream, scrying, teleportation circle at 14th) checked against the page text.
+- Feature levels of all XGtE subclasses checked against the feature tables and headings; no mismatch.
+- Mastermind, Storm Sorcery, Swashbuckler and Way of the Sun Soul are also entries of
+  subclasses-setting-books (SCAG originals): reprints, pre-existing, not changed.

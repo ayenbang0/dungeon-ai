@@ -384,6 +384,7 @@
    },
    "saves": {
     "con": 6,
+    "int": 11,
     "wis": 9,
     "cha": 11
    },
@@ -1316,7 +1317,7 @@
    "alignment": "unaligned",
    "ac": {
     "value": 14,
-    "note": "natural armor"
+    "note": "natural armor; 11 while prone"
    },
    "hp": {
     "average": 39,
@@ -5000,6 +5001,7 @@
    },
    "saves": {
     "con": 6,
+    "int": 11,
     "wis": 9,
     "cha": 11
    },
@@ -6532,10 +6534,6 @@
        {
         "dice": "1d4+3",
         "type": "piercing"
-       },
-       {
-        "dice": "3d6",
-        "type": "poison"
        }
       ],
       "extra": "the target makes a DC 11 Constitution save, taking 3d6 poison damage on a failure or half as much on a success"
@@ -6545,7 +6543,7 @@
       "dc": 11,
       "effect": "half damage"
      },
-     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d4+3 piercing plus 3d6 poison damage. The target makes a DC 11 Constitution save, taking 3d6 poison damage on a failure or half as much on a success."
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d4+3 piercing damage. The target makes a DC 11 Constitution save, taking 3d6 poison damage on a failure or half as much on a success."
     },
     {
      "name": "Invisibility",
@@ -7583,10 +7581,6 @@
        {
         "dice": "1d4+3",
         "type": "piercing"
-       },
-       {
-        "dice": "2d4",
-        "type": "poison"
        }
       ],
       "extra": "the target must succeed on a DC 10 Constitution save or take 2d4 poison damage and be poisoned for 1 minute, repeating the save at the end of each of its turns"
@@ -7596,7 +7590,7 @@
       "dc": 10,
       "effect": "2d4 poison damage and poisoned for 1 minute"
      },
-     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d4+3 piercing plus 2d4 poison damage. The target must succeed on a DC 10 Constitution save or take 2d4 poison damage and be poisoned for 1 minute, repeating the save at the end of each of its turns."
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d4+3 piercing damage. The target must succeed on a DC 10 Constitution save or take 2d4 poison damage and be poisoned for 1 minute, repeating the save at the end of each of its turns."
     },
     {
      "name": "Scare",

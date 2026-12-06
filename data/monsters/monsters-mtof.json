@@ -7130,6 +7130,10 @@
     {
      "name": "Magic Weapons",
      "text": "Its weapon attacks are magical."
+    },
+    {
+     "name": "Water Susceptibility",
+     "text": "For every 5 feet it moves through water 1 foot deep or deeper, it takes 1d4 cold damage."
     }
    ],
    "actions": [
@@ -7829,6 +7833,7 @@
     },
     {
      "name": "Fragmentation Grenade",
+     "recharge": "1/day",
      "save": {
       "ability": "dex",
       "dc": 15,
@@ -13776,6 +13781,123 @@
    "summary": "Rutterkins are twisted, mob-forming demons whose massed presence paralyses foes with fear and whose diseased bites turn victims into abyssal wretches."
   },
   {
+   "name": "Sacred statue",
+   "aliases": [],
+   "size": "large",
+   "type": "construct",
+   "tags": [],
+   "alignment": "as the eidolon's alignment",
+   "ac": {
+    "value": 19,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 95,
+    "dice": "10d10+40"
+   },
+   "speed": {
+    "walk": 25
+   },
+   "abilities": {
+    "str": 19,
+    "dex": 8,
+    "con": 19,
+    "int": 14,
+    "wis": 19,
+    "cha": 16
+   },
+   "saves": {
+    "wis": 8
+   },
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [
+    "acid",
+    "fire",
+    "lightning",
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+   ],
+   "immunities": [
+    "cold",
+    "necrotic",
+    "poison"
+   ],
+   "conditionImmunities": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+   ],
+   "passivePerception": 14,
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "languages": [
+    "the languages the eidolon knew in life"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 195
+   },
+   "traits": [
+    {
+     "name": "False Appearance",
+     "text": "While motionless it can't be told apart from an ordinary statue."
+    },
+    {
+     "name": "Ghostly Inhabitant",
+     "text": "The eidolon inside stays until the statue drops to 0 hit points, the eidolon leaves as a bonus action, or it is turned or forced out (as by dispel evil and good); it then appears in an unoccupied space within 5 feet of the statue."
+    },
+    {
+     "name": "Inert",
+     "text": "Without an eidolon inside, the statue is an object."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Two slam attacks."
+    },
+    {
+     "name": "Slam",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "reach": "10 ft.",
+      "damage": [
+       {
+        "dice": "6d12+4",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +8 to hit, reach 10 ft. Hit: 6d12+4 bludgeoning damage."
+    },
+    {
+     "name": "Rock",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 8,
+      "range": "60/240 ft.",
+      "damage": [
+       {
+        "dice": "6d10+4",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "text": "Ranged weapon attack, +8 to hit, range 60/240 ft. Hit: 6d10+4 bludgeoning damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A large statue built to house an eidolon. It is a mere object until an eidolon enters it; it then moves and fights as a creature under the eidolon's control, until it is destroyed or the eidolon leaves or is driven out. The block prints no challenge rating (stored as CR 0, 0 XP); the eidolon that animates it is challenge 12."
+  },
+  {
    "name": "Shadow dancer",
    "aliases": [],
    "size": "medium",
@@ -18537,6 +18659,7 @@
     },
     {
      "name": "Infestation Spores",
+     "recharge": "3/day",
      "save": {
       "ability": "con",
       "dc": 19,

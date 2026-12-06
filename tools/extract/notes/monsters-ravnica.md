@@ -97,3 +97,12 @@
   - Zegana
   - Biomancer
 - Zoom crops were used for the digits on PDF pp 208, 214, 234, 253 and 254.
+
+## Fix pass (2026-12-06)
+- **Dash languages.** A languages line printed as a hyphen-dash now stores [] like the em dash. On the image the
+  line is a dash. Affected: Shadow Horror (p206) and Wurm (p226). Before, these stored ["-"].
+- **Spot checks against the page image:** Winged Thrull p222, Skyswimmer p221, Horncaller p254. Each field
+  matches.
+- **Open concern:** the parser carries a transcription of the book's stat blocks. That may conflict with the
+  "no book-text dumps" rule, so a repo-level decision is needed. The same applies to the volo, lmop and
+  toa-tyranny parsers.

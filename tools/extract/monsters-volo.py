@@ -1048,7 +1048,7 @@ ACTIONS
 Tail. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (1d10 + 2) bludgeoning damage.
 === Quetzalcoatlus | 141
 Huge beast, unaligned
-Armor Class 11 (natural armor)
+Armor Class 13 (natural armor)
 Hit Points 30 (4d12 + 4)
 Speed 10 ft., fly 80 ft.
 STR 15 (+2) DEX 13 (+1) CON 13 (+1) INT 2 (-4) WIS 10 (+0) CHA 5 (-3)

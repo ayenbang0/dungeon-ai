@@ -110,7 +110,7 @@ WORDFIX = [
 WORDFIX += [
     (r"(\d|\))\s?x\s?(\(?\d)", "\\1 \u00d7 \\2"), (r"\bLdG\b", "1d6"), (r"\bEa rnings\b", "Earnings"), (r"week\+ (\d)", r"week + \1"),
     (r"\bSO gp\b", "50 gp"), (r"\bSo gp\b", "50 gp"), (r"^1 S$", "15"), (r"^2S$", "25"), (r"^so$", "50"), (r"^Lst$", "1st"), (r"^l$", "1"),
-    (r"Price\"'$", "Price*"), (r"(\d|\))\s?x\s?(\(?\d)", "\\1 \u00d7 \\2"), (r"[\u2022~']+$(?<=Workweeks \u2022~)", "*"),
+    (r"\bsue-?ceed", "succeed"), (r"Price\"'$", "Price*"), (r"(\d|\))\s?x\s?(\(?\d)", "\\1 \u00d7 \\2"), (r"[\u2022~']+$(?<=Workweeks \u2022~)", "*"),
 ]
 def clean(s, extra=()):
     s = s.replace("\xad ", "").replace("\xad", "")
@@ -422,6 +422,147 @@ def build(spec):
     if len(cols) != width: raise SystemExit(f"{name}: {len(cols)} columns {cols} but rows have {width}")
     return dict(name=name, columns=cols, rows=rows)
 
+# ---------------------------------------------------------------- magic item tables (XGtE p141-146)
+MIT_TYPES = r"(Armor|Wondrous item|Weapon|Potion|Scroll|Staff|Wand|Rod|Ring)"
+MIT_NAMEFIX = [(r"\s+,", ","), (r"\+\s?[lI]\b", "+1"), (r"\+ (\d)", r"+\1"), (r"Peria pt", "Periapt"), (r"\bloun\b", "Ioun"),
+               (r"\bof(?=[a-z])", "of "), (r"Pot ion", "Potion"), (r"Wou nd", "Wound"), (r"wou nd", "wound"), (r"Mant le", "Mantle"),
+               (r"flyi ng", "flying"), (r"ai r\b", "air"), (r"Demon arm or", "Demon armor"), (r"\bOath bow\b", "Oathbow"),
+               (r"ofValhalla", "of Valhalla"), (r"Cast-of f\b", "Cast-off")]
+# Major Items, Very Rare (end) and Major Items, Legendary on XGtE PDF p146: the OCR text layer is unreadable there,
+# so these rows are transcribed from the page image (raw/_img/xgte-146.png).
+MIT_P146_VERY_RARE = [("Shield, +3", "Armor", "No"), ("Spellguard shield", "Armor", "Yes"), ("Staff of fire", "Staff", "Yes (druid, sorcerer, warlock, or wizard)"),
+    ("Staff of frost", "Staff", "Yes (druid, sorcerer, warlock, or wizard)"), ("Staff of power", "Staff", "Yes (sorcerer, warlock, or wizard)"),
+    ("Staff of striking", "Staff", "Yes"), ("Staff of thunder and lightning", "Staff", "Yes"), ("Sword of sharpness", "Weapon", "Yes"),
+    ("Tome of clear thought", "Wondrous item", "No"), ("Tome of leadership and influence", "Wondrous item", "No"),
+    ("Tome of understanding", "Wondrous item", "No"), ("Wand of polymorph", "Wand", "Yes (spellcaster)"),
+    ("Wand of the war mage, +3", "Wand", "Yes (spellcaster)"), ("Weapon, +3", "Weapon", "No")]
+MIT_P146_LEGENDARY = [("Apparatus of Kwalish", "Wondrous item", "No"), ("Armor of invulnerability", "Armor", "Yes"), ("Armor, +3", "Armor", "No"),
+    ("Belt of cloud giant strength", "Wondrous item", "Yes"), ("Belt of storm giant strength", "Wondrous item", "Yes"),
+    ("Cloak of invisibility", "Wondrous item", "Yes"), ("Crystal ball (legendary)", "Wondrous item", "Yes"), ("Cubic gate", "Wondrous item", "No"),
+    ("Deck of many things", "Wondrous item", "No"), ("Defender", "Weapon", "Yes"), ("Efreeti chain", "Armor", "Yes"),
+    ("Hammer of thunderbolts", "Weapon", "Yes (Giant's Bane)"), ("Holy avenger", "Weapon", "Yes (paladin)"), ("Horn of Valhalla (iron)", "Wondrous item", "No"),
+    ("Instrument of the bards (Ollamh harp)", "Wondrous item", "Yes (bard)"), ("Ioun stone (greater absorption)", "Wondrous item", "Yes"),
+    ("Ioun stone (mastery)", "Wondrous item", "Yes"), ("Ioun stone (regeneration)", "Wondrous item", "Yes"), ("Iron flask", "Wondrous item", "No"),
+    ("Luck blade", "Weapon", "Yes"), ("Plate armor of etherealness", "Armor", "Yes"), ("Ring of air elemental command", "Ring", "Yes"),
+    ("Ring of djinni summoning", "Ring", "Yes"), ("Ring of earth elemental command", "Ring", "Yes"), ("Ring of fire elemental command", "Ring", "Yes"),
+    ("Ring of invisibility", "Ring", "Yes"), ("Ring of spell turning", "Ring", "Yes"), ("Ring of three wishes", "Ring", "No"),
+    ("Ring of water elemental command", "Ring", "Yes"), ("Robe of the archmagi", "Wondrous item", "Yes (sorcerer, warlock, or wizard)"),
+    ("Rod of lordly might", "Rod", "Yes"), ("Rod of resurrection", "Rod", "Yes (cleric, druid, or paladin)"), ("Scarab of protection", "Wondrous item", "Yes"),
+    ("Sphere of annihilation", "Wondrous item", "No"), ("Staff of the magi", "Staff", "Yes (sorcerer, warlock, or wizard)"),
+    ("Sword of answering", "Weapon", "Yes (creature of same alignment as sword)"), ("Talisman of pure good", "Wondrous item", "Yes (creature of good alignment)"),
+    ("Talisman of the sphere", "Wondrous item", "Yes"), ("Talisman of ultimate evil", "Wondrous item", "Yes (creature of evil alignment)"),
+    ("Tome of the stilled tongue", "Wondrous item", "Yes (wizard)"), ("Vorpal sword", "Weapon", "Yes"), ("Well of many worlds", "Wondrous item", "No")]
+MIT_GROUPS = [("Minor Items, Common", 141), ("Minor Items, Uncommon", 142), ("Minor Items, Rare", 142), ("Minor Items, Very Rare", 142),
+              ("Minor Items, Legendary", 143), ("Major Items, Uncommon", 143), ("Major Items, Rare", 143), ("Major Items, Very Rare", 145),
+              ("Major Items, Legendary", 146)]
+
+# ---------------------------------------------------------------- character names (XGtE App B, p176-193)
+NAME_TABLES = ["Dragonborn, Female", "Dragonborn, Male", "Dragonborn, Clan", "Dwarf, Female", "Dwarf, Male", "Dwarf, Clan",
+    "Elf, Child", "Elf, Female Adult", "Elf, Male Adult", "Elf, Family", "Gnome, Female", "Gnome, Male", "Gnome, Clan",
+    "Halfling, Female", "Halfling, Male", "Halfling, Family", "Half-Orc, Female", "Half-Orc, Male",
+    "Tiefling, Female", "Tiefling, Male", "Tiefling, Virtue",
+    "Arabic, Female", "Arabic, Male", "Celtic, Female", "Celtic, Male", "Chinese, Female", "Chinese, Male",
+    "Egyptian, Female", "Egyptian, Male", "English, Female", "English, Male", "French, Female", "French, Male",
+    "German, Female", "German, Male", "Greek, Female", "Greek, Male", "Indian, Female", "Indian, Male",
+    "Japanese, Female", "Japanese, Male", "Mesoamerican, Female", "Mesoamerican, Male",
+    "Niger-Congo, Female", "Niger-Congo, Male", "Norse, Female", "Norse, Male", "Polynesian, Female", "Polynesian, Male",
+    "Roman, Female", "Roman, Male", "Slavic, Female", "Slavic, Male", "Spanish, Female", "Spanish, Male"]
+# Names the text layer misreads, each checked on a zoomed page image (table, roll -> printed name).
+NAME_FIX = {("Dragonborn, Male", "07-08"): "Balasar", ("Elf, Female Adult", "97-98"): "Valna",
+    ("Elf, Male Adult", "23-24"): "Carric", ("Elf, Family", "63-64"): "Naïlo", ("Gnome, Male", "13-14"): "Brocc",
+    ("Gnome, Male", "33-34"): "Fablen", ("Gnome, Male", "51-52"): "Jabble", ("Halfling, Female", "77-78"): "Saral",
+    ("Halfling, Male", "59-60"): "Merric", ("Halfling, Family", "79-80"): "Tenpenny", ("Half-Orc, Male", "13-14"): "Dren",
+    ("Tiefling, Male", "19-20"): "Caim", ("Arabic, Female", "25-26"): "Gamila", ("French, Female", "11-12"): "Amée",
+    ("German, Male", "49-50"): "Karll", ("Greek, Female", "73-74"): "Klytië", ("Japanese, Female", "13-14"): "Bunko",
+    ("Mesoamerican, Female", "85-86"): "Tlaco", ("Mesoamerican, Female", "91-92"): "Tlalli",
+    ("Mesoamerican, Male", "17-18"): "Cuauhtémoc", ("Mesoamerican, Male", "49-50"): "Mazatl",
+    ("Mesoamerican, Male", "99-00"): "Yaotl", ("Norse, Male", "45-46"): "Frode", ("Polynesian, Male", "43-44"): "Hû'eu",
+    ("Spanish, Male", "35-36"): "Ettor", ("Spanish, Male", "79-80"): "Porico"}
+
+def _name_clean(s):
+    """Repair the text layer's habits in name cells: split words, l/) for I/J, I for l inside a word, 1 for l."""
+    s = re.sub(r"\s*[)/]$", "", s.strip()).replace(" ", "").replace(".", "").replace("1", "l")
+    if s[:1] == "l": s = "I" + s[1:]
+    if s[:1] in ")j": s = "J" + s[1:]
+    s = re.sub(r"Iii$", "lli", s)
+    return re.sub(r"(?<=[a-z])I", "l", s)
+
+def character_name_tables():
+    """XGtE App B: 55 d100 name tables in four narrow columns per page (p176-193). Rows are read from the word layer
+    (range token at the column's left edge, name to its right); a table starts at '01-02' and must cover 01..00 in
+    50 two-number rows. Tables come in reading order and are named by NAME_TABLES (headings checked by hand)."""
+    rng = re.compile(r"^([0-9lIO](?:\s?[0-9lIO])?)\s?-\s?([0-9lIO]{1,2})\s*(.*)$")
+    num = lambda s: int(s.replace(" ", "").replace("l", "1").replace("I", "1").replace("O", "0"))
+    items = []
+    for pno in range(176, 194):
+        ws = [w for w in doc("x")[pno - 1].get_text("words") if 60 < w[1] < 745]
+        xs = sorted(w[0] for w in ws if re.match(r"^[0-9l]{1,2}-", w[4]) or w[4] in ("dlOO", "dl"))
+        cols = []
+        for x in xs:
+            if cols and x - cols[-1][-1] <= 40: cols[-1].append(x)
+            else: cols.append([x])
+        starts = [min(c) for c in cols if len(c) >= 3]
+        def colof(x): return max([i for i, s in enumerate(starts) if x >= s - 8] or [0])
+        bycol = collections.defaultdict(list)
+        for w in ws: bycol[colof(w[0])].append(w)
+        for c, cw in sorted(bycol.items()):
+            cw.sort(key=lambda w: (w[1], w[0])); lines = []
+            for w in cw:
+                if lines and abs(w[1] - lines[-1][0]) < 5: lines[-1][1].append(w)
+                else: lines.append([w[1], [w]])
+            for y, lw in lines:
+                m = rng.match(" ".join(w[4] for w in sorted(lw, key=lambda w: w[0])))
+                if m: items.append((pno, c, y, num(m.group(1)), num(m.group(2)), m.group(3)))
+    items.sort(key=lambda i: (i[0], i[1], i[2])); tabs = []
+    for pno, c, y, lo, hi, name in items:
+        if lo == 1: tabs.append([])
+        tabs[-1].append([f"{lo:02d}-{hi % 100:02d}", _name_clean(name)])
+    if len(tabs) != len(NAME_TABLES): raise SystemExit(f"character names: {len(tabs)} tables, expected {len(NAME_TABLES)}")
+    out, used = [], set()
+    for tn, rows in zip(NAME_TABLES, tabs):
+        if [r[0] for r in rows] != [f"{i:02d}-{(i + 1) % 100:02d}" for i in range(1, 100, 2)]:
+            raise SystemExit(f"character names: {tn} rolls do not run 01-02..99-00")
+        for r in rows:
+            if (tn, r[0]) in NAME_FIX: r[1] = NAME_FIX[(tn, r[0])]; used.add((tn, r[0]))
+            if not re.fullmatch(r"[A-Z][a-zïëéû]*([-'][A-Za-z][a-z]*)*|Kana'I", r[1]):
+                raise SystemExit(f"character names: odd name {r[1]!r} in {tn} {r[0]}")
+        out.append(dict(name=tn, columns=["d100", "Name"], rows=rows))
+    if used != set(NAME_FIX): raise SystemExit(f"character names: unused fixes {set(NAME_FIX) - used}")
+    return out
+
+def magic_item_tables():
+    """XGtE p141-146 'Minor/Major Items, <rarity>' lists (Item, Type, Attune?). p141-145 are read from the text layer
+    (a row is 'name || type || attune'; a line without a type continues the name, or the Attune? cell when it sits in
+    that column); p146 is hand-transcribed above."""
+    heads = {key(n): n for n, _ in MIT_GROUPS}
+    out = collections.OrderedDict((n, []) for n, _ in MIT_GROUPS)
+    cur = None
+    for p in range(141, 146):
+        for r in page_lines("x", p):
+            k = key(r["t"])
+            if k in heads: cur = heads[k]; col_x = None; continue
+            if cur is None or is_footer(r["t"]) or k == key("Item || Type || Attune?"): continue
+            if k.startswith("recharging") or r["sz"] < 7.5: continue
+            if p == 145 and r["c"] == 0: continue  # sidebar column
+            if p == 141 and r["c"] == 0: continue  # item descriptions
+            flat = re.sub(r"\s*\|\|\s*", " ", r["t"]).strip()
+            m = re.match(r"^(.*?)\s+" + MIT_TYPES + r"\s+(Yes.*|No)$", flat.replace("Wond rous", "Wondrous").replace("Wo ndrous", "Wondrous"))
+            if m:
+                out[cur].append([m.group(1), m.group(2), m.group(3)]); col_x = r["x"]; continue
+            if not out[cur]: raise SystemExit(f"magic item tables: stray line {r['t']!r} p{p}")
+            if r["x"] - (col_x or r["x"]) > 120: out[cur][-1][2] += " " + flat
+            else: out[cur][-1][0] += " " + flat
+    out["Major Items, Very Rare"] += [list(t) for t in MIT_P146_VERY_RARE]
+    out["Major Items, Legendary"] += [list(t) for t in MIT_P146_LEGENDARY]
+    tabs = []
+    for n, rows in out.items():
+        for row in rows:
+            for a, b in MIT_NAMEFIX: row[0] = re.sub(a, b, row[0])
+            row[0] = re.sub(r"(\w)- (\w)", r"\1\2", row[0]).strip()
+            row[2] = re.sub(r"(\w)- (\w)", r"\1\2", row[2]).strip()
+        tabs.append(dict(name=n, columns=["Item", "Type", "Attune?"], rows=rows))
+    return tabs
+
 TABLE_TEXT_FIX = [  # exact OCR slips inside auto tables, each confirmed on the page image
     ("Loot Value", r"^S0$|^So$|^so$", "50"), ("Loot Value", r"^1 ?S$|^lS$", "15"),
 ]
@@ -439,6 +580,8 @@ def main():
             miss = check_numbers(e["book"], [e["page"], e["page"] + 1, e["page"] + 2], t)
             if miss and (eid, t["name"]) not in IMAGE_VERIFIED: problems.append(f"{eid}: hand table {t['name']!r} numbers not in OCR text: {sorted(set(miss))}")
         for spec in SPECS.get(eid, []): tables.append(build(spec))
+        if eid == "xgte-magic-item-tables": tables += magic_item_tables()
+        if eid == "xgte-character-names": tables += character_name_tables()
         if eid in tool_ids:
             t = tools[tool_ids.index(eid)]
             if abs(t["page"] - e["page"]) > 1: problems.append(f"{eid}: DC table on p{t['page']} far from entry p{e['page']}")
@@ -469,13 +612,13 @@ def main():
     return entries, problems
 
 # Hand tables whose numbers the OCR text lacks but which were read off the page image.
-IMAGE_VERIFIED = {("xgte-designing-simple-traps", "Damage Severity by Level")}
+IMAGE_VERIFIED = {("xgte-designing-simple-traps", "Damage Severity by Level"), ("tce-puzzle-handouts", "Puzzle Handouts")}
 # Headings the OCR garbles; the check looks for the garbled form instead.
 HEADING_OCR = {"xgte-this-is-your-life": "THrs Is YouR LIFE"}
 
 # Names from the two tables of contents (and section headings) that belong to this unit but have no entry; see the notes.
-NOT_DONE = ["Magic Item Tables", "Creating Additional Common Items", "Optional Class Features", "Artificer Infusions", "Maneuver Options",
-            "Battle Master Builds", "Beast Master Companions", "Eldritch Invocation Options", "Puzzle Handouts"]
+NOT_DONE = ["Optional Class Features", "Artificer Infusions", "Maneuver Options",
+            "Battle Master Builds", "Beast Master Companions", "Eldritch Invocation Options"]
 
 if __name__ == "__main__":
     main()

@@ -41,6 +41,17 @@ TITLE_FIX = {
 # titles whose text-layer block is too garbled to pair with its type line ('BARD' sits apart from its block,
 # '!STRID HORN' / 'Mediu{n humanoid', Manshoon's title is missing); read on the page images 196, 200, 210
 MANUAL_TITLES = {"wdh": ["Bard", "Istrid Horn", "Manshoon"]}
+# Catalog collisions (2026-12-06). src/engine/data.ts indexes every monster file by normalized name (+ aliases) and
+# the first file in sorted order wins. These blocks are printed with the same statistics in another book and are not
+# stored here (their titles leave `expected`); the other unit's entry serves the name. Compared field by field
+# (stat line, every attack's to-hit/reach/range/damage, save DCs, spellcasting, trait and action names):
+# - Volo's Guide to Monsters (monsters-volo): Apprentice Wizard (WDH p195 / Volo p210), Bard (p196 / p212),
+#   Gazer (p204 / p127, both images read), Martial Arts Adept (p210 / p217), Swashbuckler (p217 / p218);
+# - Tomb of Annihilation (monsters-toa-tyranny, which now carries the aliases "Volothamp Geddarm" and "Volo"):
+#   Volothamp Geddarm (WDH p219 / ToA p236).
+SAME_ELSEWHERE = {"Apprentice Wizard": "monsters-volo", "Bard": "monsters-volo", "Gazer": "monsters-volo",
+                  "Martial Arts Adept": "monsters-volo", "Swashbuckler": "monsters-volo",
+                  "Volothamp Geddarm": "monsters-toa-tyranny"}
 # printed values that fail a formula check; each was re-read on the page image and is kept as printed
 # no block of these two books shares its name with a Monster Manual entry
 MM_DIFFERS = {}
@@ -1447,7 +1458,7 @@ def main():
         if count != n_census or len(in_raw) != n_census:
             problem(f"{book}: census {count} Armor Class lines, {len(in_raw)} RAW blocks, expected {n_census}")
         print(f"{book}: {len(in_raw)} blocks, {count} 'Armor Class' lines, {len(titles)} titles")
-        expected += titles
+        expected += [t for t in titles if known.get(t.lower()) not in SAME_ELSEWHERE]
     if PROBLEMS:
         for p in PROBLEMS:
             print("PROBLEM", p)
@@ -1457,6 +1468,11 @@ def main():
             print(f"== {n} (MM p{pg})", "IDENTICAL" if not diffs else "")
             for d in diffs:
                 print("   ", d)
+    missing = set(SAME_ELSEWHERE) - set(names)
+    if missing:
+        raise SystemExit(f"SAME_ELSEWHERE names with no block: {sorted(missing)}")
+    entries = [e for e in entries if e["name"] not in SAME_ELSEWHERE]
+    print(f"not stored (same statistics in another unit): {len(SAME_ELSEWHERE)}")
     common.write_unit(CATEGORY, UNIT, list(BOOKS.values()), expected, entries)
 
 

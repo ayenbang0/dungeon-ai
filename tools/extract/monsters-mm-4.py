@@ -308,10 +308,14 @@ def parse_stat(seg_blocks, name, page):
         tags += [p.strip(" ()").lower() for p in re.split(r",|\band\b", tm.group(5)) if p.strip(" ()")]
     e["tags"] = tags
     e["alignment"] = re.sub(r"\s+", " ", tm.group(6).replace("\u00b7", "-")).strip(" .,()\"'").lower()
-    acm = re.search(r"Armor Class\s*([\dlI](?: ?[\dlI])?)(?![\d])\s*(?:\((.+?)\))?", full)
+    acm = re.search(r"Armor Class\s*([\dlI](?: ?[\dlI])?)(?![\d])[\s.]*(?:\((.+?)\))?", full)
     e["ac"] = {"value": grab_int(acm.group(1))}
     if acm.group(2):
         e["ac"]["note"] = clean_ac_note(acm.group(2))
+    # printed text after the AC's parenthesis, up to "Hit Points", joins the note after "; " (same rule as mm-1/mm-2)
+    ac_rest = clean_ac_note(full[acm.end():full.find("Hit Points", acm.end())]).strip(" ,;")
+    if re.search(r"[a-z]{3}", ac_rest):  # stray OCR marks (Baboon, Water Weird, Wyvern) are not text
+        e["ac"]["note"] = (e["ac"]["note"] + "; " if e["ac"].get("note") else "") + ac_rest
     hpm = re.search(r"Hit Points\s*([\d lI|]+)\s*\((.+?)\)", full)
     dice = clean_dice(hpm.group(2))
     if dice is None:
@@ -860,6 +864,9 @@ def parse_attack_raw(raw):
         atk["range"] = "%s/%s ft." % (gm.group(1), gm.group(2)) if gm.group(2) else "%s ft." % gm.group(1)
     first = re.split(r"\.\s+(?=[A-Z])", hit, maxsplit=1)[0]
     first = re.split(r",\s*or\s", first, maxsplit=1)[0]  # "..., or 8 (1d10 + 3) slashing damage if used with two hands"
+    # damage dealt only through a saving throw ("..., and the target must make a DC 11 Constitution saving throw, taking
+    # 9 (2d8) poison damage on a failed save") is not hit damage: it stays in the rider (Giant Spider p328, Scorpion p337)
+    first = re.split(r",?\s*(?:and\s+)?(?:the\s+target|each\s+creature|that\s+creature)\s+(?:must|makes)\b|\bsaving\s+throw\b", first, maxsplit=1)[0]
     dmg = []
     for dm in re.finditer(r"(\d+)\s*\(\s*(\d+d\d+(?:\s*[+-]\s*\d+)?)\s*\)\s*([a-z]+)\s+damage", first):
         dmg.append({"dice": re.sub(r"\s+", "", dm.group(2)), "type": dm.group(3), "avg": int(dm.group(1))})

@@ -33,3 +33,10 @@ zero "gp"/"magic item" hits) so it contributes no entries/expected.
   `TEETH OF DAH LVER-NAR`, rarity/coverage-table column interleave on p.119
   (step-back over rarity words to the name).
 - SCAG spiked armor: Cost 75gp / AC14 / Dex max 2 / 45lb parsed from sidebar.
+
+## Fixes 2026-12-06 (data worker)
+- Recharge dice were dropped for ~26 items: `recharge_of()` now reads "regains (all | NdM [+ K] | N) expended charges daily at dawn" with a loose OCR regex (handles "r egains", "cha rges da ily", "ld6"). Checked on the page for every charged item: Wand of Pyrotechnics 7 / 1d6 + 1 and rarity common ("comm on" OCR) p.141 XGE; Spice Pouch, Staff of Birdcalls, Staff of Flowers 10 / 1d6 + 4; Horn of Silent Alarm 4 / 1d4; Wands of Conducting/Scowls/Smiles, Instrument of Scribing 3 / all (XGE pp.136-141); Tasha spellbooks (Alchemical Compendium, Astromancy Archive, Atlas of Endless Horizons, Bell Branch, Crystalline Chronicle, Duplicitous Manuscript, Fulminating Treatise, Heart Weaver's Primer, Libram of Souls and Flesh, Planecaller's Codex, Protective Verses) 3 / 1d3; Demonomicon 8 / 1d8 (p.126); Crook of Rao 6 / 1d6 (p.125, charges text on next page: page footer no longer resets the item); Baba Yaga's Mortar and Pestle 12 / all, bonus 3 (p.122); Blood Fury, Ghost Step, Guardian Emblem, Hat of Vermin charges/all.
+- Teeth of Dahlver-Nar (p.137): charges belong to each tooth, so no item-level charges (PER_PART_CHARGES).
+- Attunement "by a" with the class on the next line is now merged (`full_typeline`): ~30 items now say wizard / sorcerer / warlock / cleric or paladin / druid or ranger etc.; Tasha tattoos now `required: true`.
+- Bonus regex also accepts "grants a +N bonus to attack".
+- Shield of Expression: kind "shield" (any item whose baseItem is shield), so the game equips it to the off hand.

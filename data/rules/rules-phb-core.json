@@ -8,28 +8,53 @@
   "Ability Checks",
   "Ability Scores and Modifiers",
   "Advantage and Disadvantage",
+  "Adventuring Gear Rules",
+  "Alignment",
+  "Armor Rules",
   "Beyond 1st Level",
   "Character Details",
   "Charisma",
   "Constitution",
+  "Container Capacity",
   "Contests",
+  "Determine Ability Scores",
   "Dexterity",
+  "Equipment Packs",
   "Expenses",
   "Feats",
   "Group Checks",
+  "Height and Weight",
+  "Hit Points and Hit Dice",
+  "Improvised Weapons",
   "Inspiration",
   "Intelligence",
+  "Languages",
+  "Multiclass Spellcasting",
   "Multiclassing",
+  "Multiclassing Class Features",
+  "Multiclassing Hit Points and Hit Dice",
+  "Multiclassing Prerequisites",
+  "Multiclassing Proficiencies",
   "Passive Checks",
   "Proficiency Bonus",
+  "Proficiency Bonus (Character Creation)",
   "Saving Throws",
   "Selling Treasure",
+  "Services",
+  "Silvered Weapons",
   "Skills",
+  "Special Weapons",
   "Starting Equipment",
+  "Starting Wealth by Class",
   "Step-by-Step Characters",
   "Strength",
+  "Trade Goods",
+  "Trinkets",
   "Using Ability Scores",
+  "Variant: Equipment Sizes",
   "Wealth",
+  "Weapon Proficiency",
+  "Weapon Properties",
   "Wisdom",
   "Working Together"
  ],
@@ -150,6 +175,164 @@
    "source": {
     "book": "player-s-handbook",
     "page": 174
+   },
+   "also": []
+  },
+  {
+   "id": "adventuring-gear-rules",
+   "title": "Adventuring Gear Rules",
+   "tags": [
+    "equipment",
+    "gear",
+    "combat"
+   ],
+   "text": "Items with special rules. Acid (vial): as an action, splash a creature within 5 feet or throw the vial up to 20 feet, shattering it; ranged attack against a creature or object, treating the acid as an improvised weapon; on a hit 2d6 acid damage. Alchemist's fire (flask): as an action, throw it up to 20 feet, shattering it; ranged attack treating it as an improvised weapon; on a hit the target takes 1d4 fire damage at the start of each of its turns until a creature uses its action on a DC 10 Dexterity check to put out the flames. Antitoxin (vial): drinking it gives advantage on saving throws against poison for 1 hour; no benefit to undead or constructs. Ball bearings (bag of 1,000): as an action, spill them to cover a level 10-foot-square area; a creature moving across it must succeed on a DC 10 Dexterity saving throw or fall prone; moving through at half speed needs no save. Block and tackle: lets you hoist up to four times the weight you can normally lift. Caltrops (bag of 20): as an action, cover a 5-foot-square area; a creature entering it must succeed on a DC 15 Dexterity saving throw or stop moving and take 1 piercing damage, and its walking speed is reduced by 10 feet until it regains at least 1 hit point; moving through at half speed needs no save. Candle: bright light in a 5-foot radius and dim light for another 5 feet for 1 hour. Chain (10 feet): 10 hit points; burst with a DC 20 Strength check. Climber's kit: as an action, anchor yourself; you can't fall more than 25 feet from the anchor point and can't climb more than 25 feet away from it without undoing the anchor. Crowbar: advantage on Strength checks where its leverage applies. Healer's kit: ten uses; as an action, spend one use to stabilize a creature at 0 hit points without a Wisdom (Medicine) check. Holy water (flask): as an action, splash a creature within 5 feet or throw it up to 20 feet, shattering it; ranged attack treating it as an improvised weapon; a fiend or undead target takes 2d6 radiant damage. A cleric or paladin can make it with a 1-hour ritual using 25 gp of powdered silver and a 1st-level spell slot. Hunting trap: set with your action; a creature stepping on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 piercing damage and stop moving; until freed, its movement is limited by the chain (typically 3 feet). A creature can use its action on a DC 13 Strength check to free itself or another creature within reach; each failed check deals 1 piercing damage to the trapped creature. Lamp: bright light 15-foot radius, dim light 30 feet beyond, 6 hours per flask (1 pint) of oil. Lantern, bullseye: bright light in a 60-foot cone, dim light 60 feet beyond, 6 hours per flask of oil. Lantern, hooded: bright light 30-foot radius, dim light 30 feet beyond, 6 hours per flask of oil; as an action, lower the hood to reduce it to dim light in a 5-foot radius. Lock: picked without its key by a creature proficient with thieves' tools with a DC 15 Dexterity check. Magnifying glass: can start a fire in bright sunlight (about 5 minutes); advantage on ability checks to appraise or inspect a small or highly detailed item. Manacles: bind a Small or Medium creature; escape DC 20 Dexterity check, break DC 20 Strength check, pick the lock without the key DC 15 Dexterity check with thieves' tools proficiency; 15 hit points. Oil (flask): as an action, splash a creature within 5 feet or throw it up to 20 feet, shattering it; ranged attack treating it as an improvised weapon; on a hit the target is covered in oil and, if it takes fire damage before the oil dries (1 minute), it takes an extra 5 fire damage. Poured on level ground, a flask covers a 5-foot square; lit, it burns for 2 rounds and deals 5 fire damage to a creature that enters the area or ends its turn there (once per turn). Poison, basic (vial): coat one slashing or piercing weapon or up to three pieces of ammunition (an action); a creature hit must succeed on a DC 10 Constitution saving throw or take 1d4 poison damage; it stays potent for 1 minute once applied before drying. Potion of healing: drinking it restores 2d4 + 2 hit points; drinking or giving a potion takes an action. Ram, portable: +4 bonus on the Strength check to break down a door; a second character helping gives advantage. Rope (hempen or silk): 2 hit points; burst with a DC 17 Strength check. Spyglass: magnifies objects to twice their size. Tent: sleeps two. Tinderbox: lighting a torch or other abundant exposed fuel takes an action; any other fire takes 1 minute. Torch: burns 1 hour, bright light 20-foot radius and dim light 20 feet beyond; a melee hit with a burning torch deals 1 fire damage. Pouch holds up to 20 sling bullets or 50 blowgun needles; a quiver holds up to 20 arrows; a crossbow bolt case up to twenty bolts; a map or scroll case up to ten rolled sheets of paper or five of parchment.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 149
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 152
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 153
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 154
+    }
+   ]
+  },
+  {
+   "id": "alignment",
+   "title": "Alignment",
+   "tags": [
+    "character-creation",
+    "alignment",
+    "table"
+   ],
+   "text": "Alignment combines morality (good, evil, neutral) with attitude to order (lawful, chaotic, neutral), giving nine alignments. It describes typical behavior; individuals can stray from it. Most humanoid races choose their path freely, but races made by evil gods lean toward their creators' nature (most orcs toward evil, after Gruumsh). Celestials and fiends are their alignment in essence: a devil that stopped being lawful evil would stop being a devil. Creatures without rational thought are unaligned.",
+   "tables": [
+    {
+     "name": "Alignments",
+     "columns": [
+      "Alignment",
+      "Abbreviation",
+      "Typical behavior",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Lawful good",
+       "LG",
+       "Does the right thing as society expects",
+       "Gold dragons, paladins, most dwarves"
+      ],
+      [
+       "Neutral good",
+       "NG",
+       "Helps others as best they can, according to need",
+       "Many celestials, some cloud giants, most gnomes"
+      ],
+      [
+       "Chaotic good",
+       "CG",
+       "Follows conscience with little regard for others' expectations",
+       "Copper dragons, many elves, unicorns"
+      ],
+      [
+       "Lawful neutral",
+       "LN",
+       "Acts by law, tradition or personal codes",
+       "Many monks, some wizards"
+      ],
+      [
+       "Neutral",
+       "N",
+       "Avoids moral questions and sides; does what seems best at the time",
+       "Lizardfolk, most druids, many humans"
+      ],
+      [
+       "Chaotic neutral",
+       "CN",
+       "Follows whims; values personal freedom above all",
+       "Many barbarians and rogues, some bards"
+      ],
+      [
+       "Lawful evil",
+       "LE",
+       "Takes what it wants methodically, within tradition, loyalty or order",
+       "Devils, blue dragons, hobgoblins"
+      ],
+      [
+       "Neutral evil",
+       "NE",
+       "Does whatever it can get away with, without compassion or qualms",
+       "Many drow, some cloud giants, yugoloths"
+      ],
+      [
+       "Chaotic evil",
+       "CE",
+       "Arbitrary violence driven by greed, hatred or bloodlust",
+       "Demons, red dragons, orcs"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 123
+   },
+   "also": []
+  },
+  {
+   "id": "armor-rules",
+   "title": "Armor Rules",
+   "tags": [
+    "equipment",
+    "armor",
+    "combat"
+   ],
+   "text": "Anyone can don armor or strap on a shield, but wearing armor you are not proficient with gives disadvantage on any ability check, saving throw or attack roll that involves Strength or Dexterity, and you can't cast spells. Your armor (and shield) sets your base AC. Heavy armor: if the Armor table lists \"Str 13\" or \"Str 15\", the armor reduces the wearer's speed by 10 feet unless the wearer's Strength score is at least that number. Stealth: armor marked Disadvantage gives disadvantage on Dexterity (Stealth) checks. A shield is carried in one hand and adds +2 AC; only one shield's benefit applies at a time. Light armor adds the full Dexterity modifier to its base AC, medium armor adds the Dexterity modifier to a maximum of +2, and heavy armor adds none (but a negative Dexterity modifier doesn't reduce it). Donning: you get the armor's AC only if you take the full don time. Doffing time is halved if someone helps you.",
+   "tables": [
+    {
+     "name": "Donning and Doffing Armor",
+     "columns": [
+      "Category",
+      "Don",
+      "Doff"
+     ],
+     "rows": [
+      [
+       "Light Armor",
+       "1 minute",
+       "1 minute"
+      ],
+      [
+       "Medium Armor",
+       "5 minutes",
+       "1 minute"
+      ],
+      [
+       "Heavy Armor",
+       "10 minutes",
+       "5 minutes"
+      ],
+      [
+       "Shield",
+       "1 action",
+       "1 action"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 145
    },
    "also": []
   },
@@ -275,7 +458,7 @@
    ],
    "source": {
     "book": "player-s-handbook",
-    "page": 15
+    "page": 16
    },
    "also": []
   },
@@ -305,7 +488,7 @@
    "tables": [],
    "source": {
     "book": "player-s-handbook",
-    "page": 180
+    "page": 179
    },
    "also": []
   },
@@ -325,6 +508,85 @@
    "also": []
   },
   {
+   "id": "container-capacity",
+   "title": "Container Capacity",
+   "tags": [
+    "equipment",
+    "gear",
+    "containers",
+    "table"
+   ],
+   "text": "How much each container holds. Items such as a bedroll or a coil of rope can also be strapped to the outside of a backpack.",
+   "tables": [
+    {
+     "name": "Container Capacity",
+     "columns": [
+      "Container",
+      "Capacity"
+     ],
+     "rows": [
+      [
+       "Backpack*",
+       "1 cubic foot/30 pounds of gear"
+      ],
+      [
+       "Barrel",
+       "40 gallons liquid, 4 cubic feet solid"
+      ],
+      [
+       "Basket",
+       "2 cubic feet/40 pounds of gear"
+      ],
+      [
+       "Bottle",
+       "1 1/2 pints liquid"
+      ],
+      [
+       "Bucket",
+       "3 gallons liquid, 1/2 cubic foot solid"
+      ],
+      [
+       "Chest",
+       "12 cubic feet/300 pounds of gear"
+      ],
+      [
+       "Flask or tankard",
+       "1 pint liquid"
+      ],
+      [
+       "Jug or pitcher",
+       "1 gallon liquid"
+      ],
+      [
+       "Pot, iron",
+       "1 gallon liquid"
+      ],
+      [
+       "Pouch",
+       "1/5 cubic foot/6 pounds of gear"
+      ],
+      [
+       "Sack",
+       "1 cubic foot/30 pounds of gear"
+      ],
+      [
+       "Vial",
+       "4 ounces liquid"
+      ],
+      [
+       "Waterskin",
+       "4 pints liquid"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 154
+   },
+   "also": []
+  },
+  {
    "id": "contests",
    "title": "Contests",
    "tags": [
@@ -336,6 +598,121 @@
    "source": {
     "book": "player-s-handbook",
     "page": 175
+   },
+   "also": []
+  },
+  {
+   "id": "determine-ability-scores",
+   "title": "Determine Ability Scores",
+   "tags": [
+    "character-creation",
+    "ability-scores"
+   ],
+   "text": "Step 3 of character creation. Roll 4d6 and keep the total of the highest three dice; do this six times to get six numbers. Instead of rolling you may use the standard set 15, 14, 13, 12, 10, 8. Assign the six numbers to Strength, Dexterity, Constitution, Intelligence, Wisdom and Charisma, then apply racial increases. A modifier is (score - 10) / 2 rounded down (see the Ability Scores and Modifiers table). Variant, Customizing Ability Scores (point buy, DM's option): you have 27 points to spend; every score starts from 8 and costs points per the Ability Score Point Cost table (for example 14 costs 7). Before racial increases no score may be above 15 or below 8. Typical spreads are 15, 15, 15, 8, 8, 8 or 13, 13, 13, 12, 12, 12.",
+   "tables": [
+    {
+     "name": "Ability Score Point Cost",
+     "columns": [
+      "Score",
+      "Cost"
+     ],
+     "rows": [
+      [
+       "8",
+       "0"
+      ],
+      [
+       "9",
+       "1"
+      ],
+      [
+       "10",
+       "2"
+      ],
+      [
+       "11",
+       "3"
+      ],
+      [
+       "12",
+       "4"
+      ],
+      [
+       "13",
+       "5"
+      ],
+      [
+       "14",
+       "7"
+      ],
+      [
+       "15",
+       "9"
+      ]
+     ]
+    },
+    {
+     "name": "Standard Array",
+     "columns": [
+      "Scores"
+     ],
+     "rows": [
+      [
+       "15, 14, 13, 12, 10, 8"
+      ]
+     ]
+    },
+    {
+     "name": "Ability Score Summary",
+     "columns": [
+      "Ability",
+      "Measures",
+      "Important for",
+      "Racial increases"
+     ],
+     "rows": [
+      [
+       "Strength",
+       "Natural athleticism, bodily power",
+       "Barbarian, fighter, paladin",
+       "Mountain dwarf (+2), half-orc (+2), dragonborn (+2), human (+1)"
+      ],
+      [
+       "Dexterity",
+       "Physical agility, reflexes, balance, poise",
+       "Monk, ranger, rogue",
+       "Elf (+2), forest gnome (+1), halfling (+2), human (+1)"
+      ],
+      [
+       "Constitution",
+       "Health, stamina, vital force",
+       "Everyone",
+       "Dwarf (+2), half-orc (+1), stout halfling (+1), human (+1), rock gnome (+1)"
+      ],
+      [
+       "Intelligence",
+       "Mental acuity, information recall, analytical skill",
+       "Wizard",
+       "High elf (+1), tiefling (+1), gnome (+2), human (+1)"
+      ],
+      [
+       "Wisdom",
+       "Awareness, intuition, insight",
+       "Cleric, druid",
+       "Hill dwarf (+1), human (+1), wood elf (+1)"
+      ],
+      [
+       "Charisma",
+       "Confidence, eloquence, leadership",
+       "Bard, sorcerer, warlock",
+       "Half-elf (+2), dragonborn (+1), drow (+1), human (+1), lightfoot halfling (+1), tiefling (+2)"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 14
    },
    "also": []
   },
@@ -355,19 +732,214 @@
    "also": []
   },
   {
+   "id": "equipment-packs",
+   "title": "Equipment Packs",
+   "tags": [
+    "equipment",
+    "gear",
+    "packs",
+    "table"
+   ],
+   "text": "Class starting equipment includes a pack of gear. When buying starting equipment you can buy a pack for the listed price, which may be cheaper than buying the items one by one.",
+   "tables": [
+    {
+     "name": "Equipment Packs",
+     "columns": [
+      "Pack",
+      "Cost",
+      "Contents"
+     ],
+     "rows": [
+      [
+       "Burglar's Pack",
+       "16 gp",
+       "Backpack, bag of 1,000 ball bearings, 10 feet of string, bell, 5 candles, crowbar, hammer, 10 pitons, hooded lantern, 2 flasks of oil, 5 days rations, tinderbox, waterskin, 50 feet of hempen rope strapped to the side"
+      ],
+      [
+       "Diplomat's Pack",
+       "39 gp",
+       "Chest, 2 cases for maps and scrolls, set of fine clothes, bottle of ink, ink pen, lamp, 2 flasks of oil, 5 sheets of paper, vial of perfume, sealing wax, soap"
+      ],
+      [
+       "Dungeoneer's Pack",
+       "12 gp",
+       "Backpack, crowbar, hammer, 10 pitons, 10 torches, tinderbox, 10 days of rations, waterskin, 50 feet of hempen rope strapped to the side"
+      ],
+      [
+       "Entertainer's Pack",
+       "40 gp",
+       "Backpack, bedroll, 2 costumes, 5 candles, 5 days of rations, waterskin, disguise kit"
+      ],
+      [
+       "Explorer's Pack",
+       "10 gp",
+       "Backpack, bedroll, mess kit, tinderbox, 10 torches, 10 days of rations, waterskin, 50 feet of hempen rope strapped to the side"
+      ],
+      [
+       "Priest's Pack",
+       "19 gp",
+       "Backpack, blanket, 10 candles, tinderbox, alms box, 2 blocks of incense, censer, vestments, 2 days of rations, waterskin"
+      ],
+      [
+       "Scholar's Pack",
+       "40 gp",
+       "Backpack, book of lore, bottle of ink, ink pen, 10 sheets of parchment, little bag of sand, small knife"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 152
+   },
+   "also": []
+  },
+  {
    "id": "expenses",
    "title": "Expenses",
    "tags": [
     "equipment",
     "lifestyle"
    ],
-   "text": "Lifestyle expenses cover housing, food, drink, necessities and equipment upkeep. At the start of each week or month, choose a lifestyle and pay its per-day price (multiply by 30 for a thirty-day month). Animal feed is priced per day as well.",
-   "tables": [],
+   "text": "Lifestyle expenses cover lodging, food and drink, other necessities and equipment upkeep. At the start of each week or month, choose a lifestyle from the table and pay its per-day price (multiply by 30 for a thirty-day period); the lifestyle can change from one period to the next. Wretched: no home, constant danger, other wretches covet your gear. Squalid: leaky shelter amid disease and violence, few legal protections. Poor: flophouse rooms, simple food, some legal protection. Modest: a room in a boarding house, inn or temple; you keep your equipment up. Comfortable: a small cottage or private room at a fine inn, among merchants and officers. Wealthy: a spacious home or suite and a small staff of servants. Aristocratic: the finest lodgings and the company of the powerful, with the intrigue that comes with it. A richer lifestyle helps make contacts with the powerful but draws thieves; a frugal one avoids criminals but makes few connections. Food, drink and lodging prices are included in lifestyle expenses.",
+   "tables": [
+    {
+     "name": "Lifestyle Expenses",
+     "columns": [
+      "Lifestyle",
+      "Price/Day"
+     ],
+     "rows": [
+      [
+       "Wretched",
+       "-"
+      ],
+      [
+       "Squalid",
+       "1 sp"
+      ],
+      [
+       "Poor",
+       "2 sp"
+      ],
+      [
+       "Modest",
+       "1 gp"
+      ],
+      [
+       "Comfortable",
+       "2 gp"
+      ],
+      [
+       "Wealthy",
+       "4 gp"
+      ],
+      [
+       "Aristocratic",
+       "10 gp minimum"
+      ]
+     ]
+    },
+    {
+     "name": "Food, Drink, and Lodging",
+     "columns": [
+      "Item",
+      "Cost"
+     ],
+     "rows": [
+      [
+       "Ale, gallon",
+       "2 sp"
+      ],
+      [
+       "Ale, mug",
+       "4 cp"
+      ],
+      [
+       "Banquet (per person)",
+       "10 gp"
+      ],
+      [
+       "Bread, loaf",
+       "2 cp"
+      ],
+      [
+       "Cheese, hunk",
+       "1 sp"
+      ],
+      [
+       "Inn stay (per day), squalid",
+       "7 cp"
+      ],
+      [
+       "Inn stay (per day), poor",
+       "1 sp"
+      ],
+      [
+       "Inn stay (per day), modest",
+       "5 sp"
+      ],
+      [
+       "Inn stay (per day), comfortable",
+       "8 sp"
+      ],
+      [
+       "Inn stay (per day), wealthy",
+       "2 gp"
+      ],
+      [
+       "Inn stay (per day), aristocratic",
+       "4 gp"
+      ],
+      [
+       "Meals (per day), squalid",
+       "3 cp"
+      ],
+      [
+       "Meals (per day), poor",
+       "6 cp"
+      ],
+      [
+       "Meals (per day), modest",
+       "3 sp"
+      ],
+      [
+       "Meals (per day), comfortable",
+       "5 sp"
+      ],
+      [
+       "Meals (per day), wealthy",
+       "8 sp"
+      ],
+      [
+       "Meals (per day), aristocratic",
+       "2 gp"
+      ],
+      [
+       "Meat, chunk",
+       "3 sp"
+      ],
+      [
+       "Wine, common (pitcher)",
+       "2 sp"
+      ],
+      [
+       "Wine, fine (bottle)",
+       "10 gp"
+      ]
+     ]
+    }
+   ],
    "source": {
     "book": "player-s-handbook",
-    "page": 157
+    "page": 158
    },
-   "also": []
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 159
+    }
+   ]
   },
   {
    "id": "feats",
@@ -379,7 +951,7 @@
    "tables": [],
    "source": {
     "book": "player-s-handbook",
-    "page": 165
+    "page": 166
    },
    "also": []
   },
@@ -397,6 +969,156 @@
     "page": 176
    },
    "also": []
+  },
+  {
+   "id": "height-and-weight",
+   "title": "Height and Weight",
+   "tags": [
+    "character-creation",
+    "height",
+    "weight",
+    "table"
+   ],
+   "text": "Pick height and weight, or roll them. Roll the Height Modifier dice and add that many inches to the base height. Multiply the same roll by the Weight Modifier (dice or fixed number) and add that many pounds to the base weight. Example: a human rolls 12 on 2d10 (4 ft 8 in + 12 in = 5 ft 8 in) and 3 on 2d4, so weighs 110 + 12 x 3 = 146 lb.",
+   "tables": [
+    {
+     "name": "Random Height and Weight",
+     "columns": [
+      "Race",
+      "Base Height",
+      "Height Modifier",
+      "Base Weight",
+      "Weight Modifier"
+     ],
+     "rows": [
+      [
+       "Human",
+       "4'8\"",
+       "+2d10",
+       "110 lb.",
+       "x (2d4) lb."
+      ],
+      [
+       "Dwarf, hill",
+       "3'8\"",
+       "+2d4",
+       "115 lb.",
+       "x (2d6) lb."
+      ],
+      [
+       "Dwarf, mountain",
+       "4'",
+       "+2d4",
+       "130 lb.",
+       "x (2d6) lb."
+      ],
+      [
+       "Elf, high",
+       "4'6\"",
+       "+2d10",
+       "90 lb.",
+       "x (1d4) lb."
+      ],
+      [
+       "Elf, wood",
+       "4'6\"",
+       "+2d10",
+       "100 lb.",
+       "x (1d4) lb."
+      ],
+      [
+       "Elf, drow",
+       "4'5\"",
+       "+2d6",
+       "75 lb.",
+       "x (1d6) lb."
+      ],
+      [
+       "Halfling",
+       "2'7\"",
+       "+2d4",
+       "35 lb.",
+       "x 1 lb."
+      ],
+      [
+       "Dragonborn",
+       "5'6\"",
+       "+2d8",
+       "175 lb.",
+       "x (2d6) lb."
+      ],
+      [
+       "Gnome",
+       "2'11\"",
+       "+2d4",
+       "35 lb.",
+       "x 1 lb."
+      ],
+      [
+       "Half-elf",
+       "4'9\"",
+       "+2d8",
+       "110 lb.",
+       "x (2d4) lb."
+      ],
+      [
+       "Half-orc",
+       "4'10\"",
+       "+2d10",
+       "140 lb.",
+       "x (2d6) lb."
+      ],
+      [
+       "Tiefling",
+       "4'9\"",
+       "+2d8",
+       "110 lb.",
+       "x (2d4) lb."
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 122
+   },
+   "also": []
+  },
+  {
+   "id": "hit-points-and-hit-dice",
+   "title": "Hit Points and Hit Dice",
+   "tags": [
+    "character-creation",
+    "hit-points"
+   ],
+   "text": "A 1st-level character has 1 Hit Die of the type its class gives. Starting hit points (and the hit point maximum) equal the highest roll of that die plus the Constitution modifier. Record the Hit Die type and how many Hit Dice you have; Hit Dice are spent during rests to regain hit points. A 1st-level character has 0 XP; one who starts higher usually has the minimum XP for that level.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 13
+   },
+   "also": []
+  },
+  {
+   "id": "improvised-weapons",
+   "title": "Improvised Weapons",
+   "tags": [
+    "equipment",
+    "weapons",
+    "combat"
+   ],
+   "text": "Any object wielded in one or two hands (broken glass, a table leg, a frying pan, a dead goblin) is an improvised weapon. If it resembles a real weapon it can be treated as that weapon (a table leg as a club), and at the DM's option proficiency with that weapon applies. An object that resembles no weapon deals 1d4 damage of a type the DM picks. A ranged weapon used in melee, or a melee weapon without the thrown property that is thrown, also deals 1d4 damage. An improvised thrown weapon has a normal range of 20 feet and a long range of 60 feet.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 148
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 149
+    }
+   ]
   },
   {
    "id": "inspiration",
@@ -428,6 +1150,403 @@
    "also": []
   },
   {
+   "id": "languages",
+   "title": "Languages",
+   "tags": [
+    "character-creation",
+    "languages",
+    "table"
+   ],
+   "text": "Your race sets your default languages and your background may add more of your choice. Choose from the Standard Languages table or a language common in the campaign; with the DM's permission you may take an exotic language or a secret one such as thieves' cant or Druidic. Some languages are families of dialects: Primordial includes Auran, Aquan, Ignan and Terran, and speakers of different dialects of one language can understand each other.",
+   "tables": [
+    {
+     "name": "Standard Languages",
+     "columns": [
+      "Language",
+      "Typical Speakers",
+      "Script"
+     ],
+     "rows": [
+      [
+       "Common",
+       "Humans",
+       "Common"
+      ],
+      [
+       "Dwarvish",
+       "Dwarves",
+       "Dwarvish"
+      ],
+      [
+       "Elvish",
+       "Elves",
+       "Elvish"
+      ],
+      [
+       "Giant",
+       "Ogres, giants",
+       "Dwarvish"
+      ],
+      [
+       "Gnomish",
+       "Gnomes",
+       "Dwarvish"
+      ],
+      [
+       "Goblin",
+       "Goblinoids",
+       "Dwarvish"
+      ],
+      [
+       "Halfling",
+       "Halflings",
+       "Common"
+      ],
+      [
+       "Orc",
+       "Orcs",
+       "Dwarvish"
+      ]
+     ]
+    },
+    {
+     "name": "Exotic Languages",
+     "columns": [
+      "Language",
+      "Typical Speakers",
+      "Script"
+     ],
+     "rows": [
+      [
+       "Abyssal",
+       "Demons",
+       "Infernal"
+      ],
+      [
+       "Celestial",
+       "Celestials",
+       "Celestial"
+      ],
+      [
+       "Draconic",
+       "Dragons, dragonborn",
+       "Draconic"
+      ],
+      [
+       "Deep Speech",
+       "Mind flayers, beholders",
+       "-"
+      ],
+      [
+       "Infernal",
+       "Devils",
+       "Infernal"
+      ],
+      [
+       "Primordial",
+       "Elementals",
+       "Dwarvish"
+      ],
+      [
+       "Sylvan",
+       "Fey creatures",
+       "Elvish"
+      ],
+      [
+       "Undercommon",
+       "Underdark traders",
+       "Elvish"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 124
+   },
+   "also": []
+  },
+  {
+   "id": "multiclass-spellcasting",
+   "title": "Multiclass Spellcasting",
+   "tags": [
+    "multiclass",
+    "spellcasting",
+    "spell-slots",
+    "table"
+   ],
+   "text": "With the Spellcasting feature from more than one class: spells known and prepared are worked out for each class separately as if single-classed, and each spell uses the spellcasting ability (and focus) of its class. Spell slots: add all bard, cleric, druid, sorcerer and wizard levels, half your paladin and ranger levels (rounded down), and a third of your fighter or rogue levels (rounded down) if you have Eldritch Knight or Arcane Trickster; look up the total on the Multiclass Spellcaster table. Slots above the level of spells you know can still be used to cast lower-level spells, with any higher-level enhancement (a ranger 4/wizard 3 counts as 5th level: four 1st, three 2nd and two 3rd-level slots). Pact Magic: warlock slots and Spellcasting slots stay separate, but Pact Magic slots can cast spells from Spellcasting classes and Spellcasting slots can cast warlock spells you know. If you have Spellcasting from only one class, use that class's rules.",
+   "tables": [
+    {
+     "name": "Multiclass Spellcaster: Spell Slots per Spell Level",
+     "columns": [
+      "Lvl.",
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "7th",
+      "8th",
+      "9th"
+     ],
+     "rows": [
+      [
+       "1st",
+       "2",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "2nd",
+       "3",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "3rd",
+       "4",
+       "2",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "4th",
+       "4",
+       "3",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "5th",
+       "4",
+       "3",
+       "2",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "6th",
+       "4",
+       "3",
+       "3",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "7th",
+       "4",
+       "3",
+       "3",
+       "1",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "8th",
+       "4",
+       "3",
+       "3",
+       "2",
+       "-",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "9th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "1",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "10th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "2",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "11th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "2",
+       "1",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "12th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "2",
+       "1",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "13th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "2",
+       "1",
+       "1",
+       "-",
+       "-"
+      ],
+      [
+       "14th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "2",
+       "1",
+       "1",
+       "-",
+       "-"
+      ],
+      [
+       "15th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "2",
+       "1",
+       "1",
+       "1",
+       "-"
+      ],
+      [
+       "16th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "2",
+       "1",
+       "1",
+       "1",
+       "-"
+      ],
+      [
+       "17th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "2",
+       "1",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "18th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "3",
+       "1",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "19th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "3",
+       "2",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "20th",
+       "4",
+       "3",
+       "3",
+       "3",
+       "3",
+       "2",
+       "2",
+       "1",
+       "1"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 165
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 166
+    }
+   ]
+  },
+  {
    "id": "multiclassing",
    "title": "Multiclassing",
    "tags": [
@@ -437,7 +1556,185 @@
    "tables": [],
    "source": {
     "book": "player-s-handbook",
-    "page": 163
+    "page": 164
+   },
+   "also": []
+  },
+  {
+   "id": "multiclassing-class-features",
+   "title": "Multiclassing Class Features",
+   "tags": [
+    "multiclass",
+    "class-features"
+   ],
+   "text": "You get a class's features for each level you gain in it, with these exceptions. Channel Divinity: a second class with the feature adds its effects but no extra uses; extra uses come only from reaching a level that grants them (cleric 6/paladin 4 can use it twice between rests), and you may pick any effect from either class. Extra Attack: does not stack across classes; you can't make more than two attacks with it unless a feature says so (as the fighter's does), and the warlock invocation Thirsting Blade gives no extra attack if you already have Extra Attack. Unarmored Defense: can't be gained again from a second class.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 165
+   },
+   "also": []
+  },
+  {
+   "id": "multiclassing-hit-points-and-hit-dice",
+   "title": "Multiclassing Hit Points and Hit Dice",
+   "tags": [
+    "multiclass",
+    "hit-points"
+   ],
+   "text": "A new class gives the hit points it lists for levels after 1st; the 1st-level hit points of a class apply only when you are a 1st-level character. Hit Dice from all classes form one pool; dice of the same type are pooled (paladin 5/fighter 5 has ten d10), different types are tracked separately (paladin 5/cleric 5 has five d10 and five d8).",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 164
+   },
+   "also": []
+  },
+  {
+   "id": "multiclassing-prerequisites",
+   "title": "Multiclassing Prerequisites",
+   "tags": [
+    "multiclass",
+    "character-creation",
+    "table"
+   ],
+   "text": "To take a level in a new class you must meet the ability score minimums of both your current class and the new one (a barbarian multiclassing into druid needs Strength 13 and Wisdom 13). Your character level is the sum of your class levels. XP to gain a level always uses total character level (a cleric 6/fighter 1 needs the XP for 8th level). The proficiency bonus also uses total character level (fighter 3/rogue 2 has +3).",
+   "tables": [
+    {
+     "name": "Multiclassing Prerequisites",
+     "columns": [
+      "Class",
+      "Ability Score Minimum"
+     ],
+     "rows": [
+      [
+       "Barbarian",
+       "Strength 13"
+      ],
+      [
+       "Bard",
+       "Charisma 13"
+      ],
+      [
+       "Cleric",
+       "Wisdom 13"
+      ],
+      [
+       "Druid",
+       "Wisdom 13"
+      ],
+      [
+       "Fighter",
+       "Strength 13 or Dexterity 13"
+      ],
+      [
+       "Monk",
+       "Dexterity 13 and Wisdom 13"
+      ],
+      [
+       "Paladin",
+       "Strength 13 and Charisma 13"
+      ],
+      [
+       "Ranger",
+       "Dexterity 13 and Wisdom 13"
+      ],
+      [
+       "Rogue",
+       "Dexterity 13"
+      ],
+      [
+       "Sorcerer",
+       "Charisma 13"
+      ],
+      [
+       "Warlock",
+       "Charisma 13"
+      ],
+      [
+       "Wizard",
+       "Intelligence 13"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 164
+   },
+   "also": []
+  },
+  {
+   "id": "multiclassing-proficiencies",
+   "title": "Multiclassing Proficiencies",
+   "tags": [
+    "multiclass",
+    "proficiency",
+    "table"
+   ],
+   "text": "When you gain a level in a class other than your first, you gain only some of that class's starting proficiencies, as listed.",
+   "tables": [
+    {
+     "name": "Multiclassing Proficiencies",
+     "columns": [
+      "Class",
+      "Proficiencies Gained"
+     ],
+     "rows": [
+      [
+       "Barbarian",
+       "Shields, simple weapons, martial weapons"
+      ],
+      [
+       "Bard",
+       "Light armor, one skill of your choice, one musical instrument of your choice"
+      ],
+      [
+       "Cleric",
+       "Light armor, medium armor, shields"
+      ],
+      [
+       "Druid",
+       "Light armor, medium armor, shields (druids will not wear armor or use shields made of metal)"
+      ],
+      [
+       "Fighter",
+       "Light armor, medium armor, shields, simple weapons, martial weapons"
+      ],
+      [
+       "Monk",
+       "Simple weapons, shortswords"
+      ],
+      [
+       "Paladin",
+       "Light armor, medium armor, shields, simple weapons, martial weapons"
+      ],
+      [
+       "Ranger",
+       "Light armor, medium armor, shields, simple weapons, martial weapons, one skill from the class's skill list"
+      ],
+      [
+       "Rogue",
+       "Light armor, one skill from the class's skill list, thieves' tools"
+      ],
+      [
+       "Sorcerer",
+       "-"
+      ],
+      [
+       "Warlock",
+       "Light armor, simple weapons"
+      ],
+      [
+       "Wizard",
+       "-"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 165
    },
    "also": []
   },
@@ -471,6 +1768,21 @@
    "also": []
   },
   {
+   "id": "proficiency-bonus-character-creation",
+   "title": "Proficiency Bonus (Character Creation)",
+   "tags": [
+    "character-creation",
+    "proficiency"
+   ],
+   "text": "The proficiency bonus is +2 at 1st level. It applies to attack rolls with proficient weapons, attack rolls with spells you cast, ability checks with proficient skills and tools, proficient saving throws, and the save DCs of your spells. Class, background and race supply proficiencies. The bonus is never added more than once to the same roll or number; if it would be doubled or halved more than once, it is still doubled once and halved once.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 13
+   },
+   "also": []
+  },
+  {
    "id": "saving-throws",
    "title": "Saving Throws",
    "tags": [
@@ -496,6 +1808,77 @@
    "source": {
     "book": "player-s-handbook",
     "page": 145
+   },
+   "also": []
+  },
+  {
+   "id": "services",
+   "title": "Services",
+   "tags": [
+    "equipment",
+    "services",
+    "hirelings",
+    "table"
+   ],
+   "text": "Adventurers can hire NPCs. Skilled hirelings (any work using a weapon, tool or skill proficiency: mercenaries, artisans, scribes) earn at least the listed pay; untrained hirelings do menial work. Spellcasting is not a normal service: a common 1st- or 2nd-level spell such as cure wounds or identify might cost 10 to 50 gp plus expensive components in a city or town; higher-level spells may need travel to a large city and the caster may ask for a service instead of coin. Self-sufficiency: living off the land between adventures costs no coin but takes time; practicing a profession gives the equivalent of a poor lifestyle, and proficiency in Survival lets you live at the equivalent of a comfortable lifestyle.",
+   "tables": [
+    {
+     "name": "Services",
+     "columns": [
+      "Service",
+      "Pay"
+     ],
+     "rows": [
+      [
+       "Coach cab, between towns",
+       "3 cp per mile"
+      ],
+      [
+       "Coach cab, within a city",
+       "1 cp"
+      ],
+      [
+       "Hireling, skilled",
+       "2 gp per day"
+      ],
+      [
+       "Hireling, untrained",
+       "2 sp per day"
+      ],
+      [
+       "Messenger",
+       "2 cp per mile"
+      ],
+      [
+       "Road or gate toll",
+       "1 cp"
+      ],
+      [
+       "Ship's passage",
+       "1 sp per mile"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 160
+   },
+   "also": []
+  },
+  {
+   "id": "silvered-weapons",
+   "title": "Silvered Weapons",
+   "tags": [
+    "equipment",
+    "weapons",
+    "silver"
+   ],
+   "text": "Some monsters immune or resistant to nonmagical weapons are vulnerable to silvered ones. Silvering a single weapon or ten pieces of ammunition costs 100 gp; the cost covers the silver and the skill to apply it without weakening the weapon.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 149
    },
    "also": []
   },
@@ -548,6 +1931,23 @@
    "also": []
   },
   {
+   "id": "special-weapons",
+   "title": "Special Weapons",
+   "tags": [
+    "equipment",
+    "weapons",
+    "lance",
+    "net"
+   ],
+   "text": "Lance: disadvantage when you attack a target within 5 feet of you; needs two hands to wield when you are not mounted. Net: a Large or smaller creature hit by a net is restrained until freed. It has no effect on formless creatures or on Huge or larger creatures. A creature can use its action to make a DC 10 Strength check, freeing itself or another creature within its reach on a success. Dealing 5 slashing damage to the net (AC 10) also frees the creature without harming it, ending the effect and destroying the net. When you use an action, bonus action or reaction to attack with a net, you make only one attack regardless of how many attacks you normally get.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 149
+   },
+   "also": []
+  },
+  {
    "id": "starting-equipment",
    "title": "Starting Equipment",
    "tags": [
@@ -555,6 +1955,81 @@
    ],
    "text": "Your starting gear comes from your class and background. Alternatively, spend the starting gold listed for your class, from the Starting Wealth by Class table, on items in this chapter.",
    "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 144
+   },
+   "also": []
+  },
+  {
+   "id": "starting-wealth-by-class",
+   "title": "Starting Wealth by Class",
+   "tags": [
+    "character-creation",
+    "equipment",
+    "wealth",
+    "table"
+   ],
+   "text": "At creation you get equipment from your class and background, or instead you take a number of gold pieces based on your class and buy gear from the equipment lists.",
+   "tables": [
+    {
+     "name": "Starting Wealth by Class",
+     "columns": [
+      "Class",
+      "Funds"
+     ],
+     "rows": [
+      [
+       "Barbarian",
+       "2d4 x 10 gp"
+      ],
+      [
+       "Bard",
+       "5d4 x 10 gp"
+      ],
+      [
+       "Cleric",
+       "5d4 x 10 gp"
+      ],
+      [
+       "Druid",
+       "2d4 x 10 gp"
+      ],
+      [
+       "Fighter",
+       "5d4 x 10 gp"
+      ],
+      [
+       "Monk",
+       "5d4 gp"
+      ],
+      [
+       "Paladin",
+       "5d4 x 10 gp"
+      ],
+      [
+       "Ranger",
+       "5d4 x 10 gp"
+      ],
+      [
+       "Rogue",
+       "4d4 x 10 gp"
+      ],
+      [
+       "Sorcerer",
+       "3d4 x 10 gp"
+      ],
+      [
+       "Warlock",
+       "4d4 x 10 gp"
+      ],
+      [
+       "Wizard",
+       "4d4 x 10 gp"
+      ]
+     ]
+    }
+   ],
    "source": {
     "book": "player-s-handbook",
     "page": 144
@@ -592,6 +2067,521 @@
    "also": []
   },
   {
+   "id": "trade-goods",
+   "title": "Trade Goods",
+   "tags": [
+    "equipment",
+    "trade",
+    "barter",
+    "table"
+   ],
+   "text": "Much wealth is held as livestock, grain, land or rights to taxes or resources rather than coin. Guilds, nobles and royalty regulate trade and set prices for what they control, and merchants often barter goods directly. Trade goods keep their full value when sold.",
+   "tables": [
+    {
+     "name": "Trade Goods",
+     "columns": [
+      "Cost",
+      "Goods"
+     ],
+     "rows": [
+      [
+       "1 cp",
+       "1 lb. of wheat"
+      ],
+      [
+       "2 cp",
+       "1 lb. of flour or one chicken"
+      ],
+      [
+       "5 cp",
+       "1 lb. of salt"
+      ],
+      [
+       "1 sp",
+       "1 lb. of iron or 1 sq. yd. of canvas"
+      ],
+      [
+       "5 sp",
+       "1 lb. of copper or 1 sq. yd. of cotton cloth"
+      ],
+      [
+       "1 gp",
+       "1 lb. of ginger or one goat"
+      ],
+      [
+       "2 gp",
+       "1 lb. of cinnamon or pepper, or one sheep"
+      ],
+      [
+       "3 gp",
+       "1 lb. of cloves or one pig"
+      ],
+      [
+       "5 gp",
+       "1 lb. of silver or 1 sq. yd. of linen"
+      ],
+      [
+       "10 gp",
+       "1 sq. yd. of silk or one cow"
+      ],
+      [
+       "15 gp",
+       "1 lb. of saffron or one ox"
+      ],
+      [
+       "50 gp",
+       "1 lb. of gold"
+      ],
+      [
+       "500 gp",
+       "1 lb. of platinum"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "also": []
+  },
+  {
+   "id": "trinkets",
+   "title": "Trinkets",
+   "tags": [
+    "equipment",
+    "character-creation",
+    "trinkets",
+    "table"
+   ],
+   "text": "At character creation you can roll once on the Trinkets table for a small item touched by mystery. The DM can also use it to stock a dungeon room or a creature's pockets.",
+   "tables": [
+    {
+     "name": "Trinkets",
+     "columns": [
+      "d100",
+      "Trinket"
+     ],
+     "rows": [
+      [
+       "01",
+       "A mummified goblin hand"
+      ],
+      [
+       "02",
+       "A piece of crystal that faintly glows in the moonlight"
+      ],
+      [
+       "03",
+       "A gold coin minted in an unknown land"
+      ],
+      [
+       "04",
+       "A diary written in a language you don't know"
+      ],
+      [
+       "05",
+       "A brass ring that never tarnishes"
+      ],
+      [
+       "06",
+       "An old chess piece made from glass"
+      ],
+      [
+       "07",
+       "A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips"
+      ],
+      [
+       "08",
+       "A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it"
+      ],
+      [
+       "09",
+       "A rope necklace from which dangles four mummified elf fingers"
+      ],
+      [
+       "10",
+       "The deed for a parcel of land in a realm unknown to you"
+      ],
+      [
+       "11",
+       "A 1-ounce block made from an unknown material"
+      ],
+      [
+       "12",
+       "A small cloth doll skewered with needles"
+      ],
+      [
+       "13",
+       "A tooth from an unknown beast"
+      ],
+      [
+       "14",
+       "An enormous scale, perhaps from a dragon"
+      ],
+      [
+       "15",
+       "A bright green feather"
+      ],
+      [
+       "16",
+       "An old divination card bearing your likeness"
+      ],
+      [
+       "17",
+       "A glass orb filled with moving smoke"
+      ],
+      [
+       "18",
+       "A 1-pound egg with a bright red shell"
+      ],
+      [
+       "19",
+       "A pipe that blows bubbles"
+      ],
+      [
+       "20",
+       "A glass jar containing a weird bit of flesh floating in pickling fluid"
+      ],
+      [
+       "21",
+       "A tiny gnome-crafted music box that plays a song you dimly remember from your childhood"
+      ],
+      [
+       "22",
+       "A small wooden statuette of a smug halfling"
+      ],
+      [
+       "23",
+       "A brass orb etched with strange runes"
+      ],
+      [
+       "24",
+       "A multicolored stone disk"
+      ],
+      [
+       "25",
+       "A tiny silver icon of a raven"
+      ],
+      [
+       "26",
+       "A bag containing forty-seven humanoid teeth, one of which is rotten"
+      ],
+      [
+       "27",
+       "A shard of obsidian that always feels warm to the touch"
+      ],
+      [
+       "28",
+       "A dragon's bony talon hanging from a plain leather necklace"
+      ],
+      [
+       "29",
+       "A pair of old socks"
+      ],
+      [
+       "30",
+       "A blank book whose pages refuse to hold ink, chalk, graphite, or any other substance or marking"
+      ],
+      [
+       "31",
+       "A silver badge in the shape of a five-pointed star"
+      ],
+      [
+       "32",
+       "A knife that belonged to a relative"
+      ],
+      [
+       "33",
+       "A glass vial filled with nail clippings"
+      ],
+      [
+       "34",
+       "A rectangular metal device with two tiny metal cups on one end that throws sparks when wet"
+      ],
+      [
+       "35",
+       "A white, sequined glove sized for a human"
+      ],
+      [
+       "36",
+       "A vest with one hundred tiny pockets"
+      ],
+      [
+       "37",
+       "A small, weightless stone block"
+      ],
+      [
+       "38",
+       "A tiny sketch portrait of a goblin"
+      ],
+      [
+       "39",
+       "An empty glass vial that smells of perfume when opened"
+      ],
+      [
+       "40",
+       "A gemstone that looks like a lump of coal when examined by anyone but you"
+      ],
+      [
+       "41",
+       "A scrap of cloth from an old banner"
+      ],
+      [
+       "42",
+       "A rank insignia from a lost legionnaire"
+      ],
+      [
+       "43",
+       "A tiny silver bell without a clapper"
+      ],
+      [
+       "44",
+       "A mechanical canary inside a gnomish lamp"
+      ],
+      [
+       "45",
+       "A tiny chest carved to look like it has numerous feet on the bottom"
+      ],
+      [
+       "46",
+       "A dead sprite inside a clear glass bottle"
+      ],
+      [
+       "47",
+       "A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)"
+      ],
+      [
+       "48",
+       "A glass orb filled with water, in which swims a clockwork goldfish"
+      ],
+      [
+       "49",
+       "A silver spoon with an M engraved on the handle"
+      ],
+      [
+       "50",
+       "A whistle made from gold-colored wood"
+      ],
+      [
+       "51",
+       "A dead scarab beetle the size of your hand"
+      ],
+      [
+       "52",
+       "Two toy soldiers, one with a missing head"
+      ],
+      [
+       "53",
+       "A small box filled with different-sized buttons"
+      ],
+      [
+       "54",
+       "A candle that can't be lit"
+      ],
+      [
+       "55",
+       "A tiny cage with no door"
+      ],
+      [
+       "56",
+       "An old key"
+      ],
+      [
+       "57",
+       "An indecipherable treasure map"
+      ],
+      [
+       "58",
+       "A hilt from a broken sword"
+      ],
+      [
+       "59",
+       "A rabbit's foot"
+      ],
+      [
+       "60",
+       "A glass eye"
+      ],
+      [
+       "61",
+       "A cameo carved in the likeness of a hideous person"
+      ],
+      [
+       "62",
+       "A silver skull the size of a coin"
+      ],
+      [
+       "63",
+       "An alabaster mask"
+      ],
+      [
+       "64",
+       "A pyramid of sticky black incense that smells very bad"
+      ],
+      [
+       "65",
+       "A nightcap that, when worn, gives you pleasant dreams"
+      ],
+      [
+       "66",
+       "A single caltrop made from bone"
+      ],
+      [
+       "67",
+       "A gold monocle frame without the lens"
+      ],
+      [
+       "68",
+       "A 1-inch cube, each side painted a different color"
+      ],
+      [
+       "69",
+       "A crystal knob from a door"
+      ],
+      [
+       "70",
+       "A small packet filled with pink dust"
+      ],
+      [
+       "71",
+       "A fragment of a beautiful song, written as musical notes on two pieces of parchment"
+      ],
+      [
+       "72",
+       "A silver teardrop earring made from a real teardrop"
+      ],
+      [
+       "73",
+       "The shell of an egg painted with scenes of human misery in disturbing detail"
+      ],
+      [
+       "74",
+       "A fan that, when unfolded, shows a sleeping cat"
+      ],
+      [
+       "75",
+       "A set of bone pipes"
+      ],
+      [
+       "76",
+       "A four-leaf clover pressed inside a book discussing manners and etiquette"
+      ],
+      [
+       "77",
+       "A sheet of parchment upon which is drawn a complex mechanical contraption"
+      ],
+      [
+       "78",
+       "An ornate scabbard that fits no blade you have found so far"
+      ],
+      [
+       "79",
+       "An invitation to a party where a murder happened"
+      ],
+      [
+       "80",
+       "A bronze pentacle with an etching of a rat's head in its center"
+      ],
+      [
+       "81",
+       "A purple handkerchief embroidered with the name of a powerful archmage"
+      ],
+      [
+       "82",
+       "Half of a floorplan for a temple, castle, or some other structure"
+      ],
+      [
+       "83",
+       "A bit of folded cloth that, when unfolded, turns into a stylish cap"
+      ],
+      [
+       "84",
+       "A receipt of deposit at a bank in a far-flung city"
+      ],
+      [
+       "85",
+       "A diary with seven missing pages"
+      ],
+      [
+       "86",
+       "An empty silver snuffbox bearing an inscription on the surface that says \"dreams\""
+      ],
+      [
+       "87",
+       "An iron holy symbol devoted to an unknown god"
+      ],
+      [
+       "88",
+       "A book that tells the story of a legendary hero's rise and fall, with the last chapter missing"
+      ],
+      [
+       "89",
+       "A vial of dragon blood"
+      ],
+      [
+       "90",
+       "An ancient arrow of elven design"
+      ],
+      [
+       "91",
+       "A needle that never bends"
+      ],
+      [
+       "92",
+       "An ornate brooch of dwarven design"
+      ],
+      [
+       "93",
+       "An empty wine bottle bearing a pretty label that says, \"The Wizard of Wines Winery, Red Dragon Crush, 331422-W\""
+      ],
+      [
+       "94",
+       "A mosaic tile with a multicolored, glazed surface"
+      ],
+      [
+       "95",
+       "A petrified mouse"
+      ],
+      [
+       "96",
+       "A black pirate flag adorned with a dragon's skull and crossbones"
+      ],
+      [
+       "97",
+       "A tiny mechanical crab or spider that moves about when it's not being observed"
+      ],
+      [
+       "98",
+       "A glass jar containing lard with a label that reads, \"Griffon Grease\""
+      ],
+      [
+       "99",
+       "A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body"
+      ],
+      [
+       "100",
+       "A metal urn containing the ashes of a hero"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 160
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 161
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 162
+    }
+   ]
+  },
+  {
    "id": "using-ability-scores",
    "title": "Using Ability Scores",
    "tags": [
@@ -602,6 +2592,21 @@
    "source": {
     "book": "player-s-handbook",
     "page": 174
+   },
+   "also": []
+  },
+  {
+   "id": "variant-equipment-sizes",
+   "title": "Variant: Equipment Sizes",
+   "tags": [
+    "equipment",
+    "variant"
+   ],
+   "text": "Optional: worn gear found on adventures may not fit. Having armor, clothing and the like altered by a suitable expert costs 10 to 40 percent of the item's market price; the DM rolls 1d4 x 10 percent or sets it by how much work is needed.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 145
    },
    "also": []
   },
@@ -670,9 +2675,101 @@
    ],
    "source": {
     "book": "player-s-handbook",
-    "page": 143
+    "page": 144
    },
    "also": []
+  },
+  {
+   "id": "weapon-proficiency",
+   "title": "Weapon Proficiency",
+   "tags": [
+    "equipment",
+    "weapons",
+    "combat"
+   ],
+   "text": "Weapons are simple or martial, and melee (used against a target within 5 feet) or ranged. Race, class and feats grant proficiency with weapons or weapon categories. Proficiency adds your proficiency bonus to the attack roll; without it you do not add the bonus.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 147
+   },
+   "also": []
+  },
+  {
+   "id": "weapon-properties",
+   "title": "Weapon Properties",
+   "tags": [
+    "equipment",
+    "weapons",
+    "combat",
+    "properties"
+   ],
+   "text": "Ammunition: you need ammunition to make a ranged attack with the weapon; each attack spends one piece, and drawing it is part of the attack. After the battle, a minute of searching recovers half the spent ammunition. Used for a melee attack, the weapon counts as an improvised weapon, and a sling must be loaded to deal damage this way. Finesse: use Strength or Dexterity for the attack and damage rolls, the same modifier for both. Heavy: Small creatures have disadvantage on attack rolls with it. Light: small and easy to handle, suited to two-weapon fighting. Loading: you can fire only one piece of ammunition from it when you use an action, bonus action or reaction to fire, no matter how many attacks you normally get. Range: two numbers in parentheses after ammunition or thrown, normal range and long range in feet; beyond normal range the attack has disadvantage, and you can't attack beyond long range. Reach: adds 5 feet to your reach when you attack with it. Special: has its own rules (see Special Weapons). Thrown: can be thrown for a ranged attack; a thrown melee weapon uses the same ability modifier as for a melee attack with it (a handaxe uses Strength, a dagger Strength or Dexterity because it is finesse). Two-Handed: needs two hands to attack with. Versatile: one or two hands; the damage in parentheses applies when used two-handed for a melee attack.",
+   "tables": [
+    {
+     "name": "Weapon Properties",
+     "columns": [
+      "Property",
+      "Rule"
+     ],
+     "rows": [
+      [
+       "Ammunition",
+       "Needs ammunition to make a ranged attack; one piece spent per attack; recover half after a 1-minute search; melee use = improvised weapon"
+      ],
+      [
+       "Finesse",
+       "Choose Strength or Dexterity for attack and damage (same for both)"
+      ],
+      [
+       "Heavy",
+       "Small creatures have disadvantage on attack rolls"
+      ],
+      [
+       "Light",
+       "Usable for two-weapon fighting"
+      ],
+      [
+       "Loading",
+       "Only one piece of ammunition per action, bonus action or reaction used to fire"
+      ],
+      [
+       "Range",
+       "(normal/long) in feet; disadvantage beyond normal range; no attack beyond long range"
+      ],
+      [
+       "Reach",
+       "+5 feet of reach when attacking with it"
+      ],
+      [
+       "Special",
+       "See the weapon's own rule (lance, net)"
+      ],
+      [
+       "Thrown",
+       "Ranged attack by throwing; uses the melee ability modifier"
+      ],
+      [
+       "Two-Handed",
+       "Requires two hands to use"
+      ],
+      [
+       "Versatile",
+       "One or two hands; parenthesized damage when two-handed"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 147
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 148
+    }
+   ]
   },
   {
    "id": "wisdom",

@@ -368,6 +368,7 @@
     "required": true
    },
    "magic": {
+    "bonus": 1,
     "baseItem": "greatsword",
     "charges": {
      "max": 4,
@@ -623,8 +624,7 @@
     "book": "tomb-of-annihilation",
     "page": 186
    },
-   "rarity": "artifact",
-   "weight": 330.0
+   "rarity": "artifact"
   },
   {
    "name": "Spell Scroll",

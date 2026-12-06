@@ -5,118 +5,117 @@
   "dungeon-master-s-guide"
  ],
  "expected": [
-  "Lantern of revealing",
   "Lantern of Revealing",
-  "Luck blade",
+  "Lantern of revealing",
   "Luck Blade",
-  "Mace of disruption",
+  "Luck blade",
   "Mace of Disruption",
+  "Mace of disruption",
   "Mace of Smiting",
   "Mace of smiting",
   "Mace of Terror",
   "Mace of terror",
-  "Mantle of spell resistance",
   "Mantle of Spell Resistance",
-  "Manual of bodily health",
+  "Mantle of spell resistance",
   "Manual of Bodily Health",
+  "Manual of bodily health",
   "Manual of Gainful Exercise",
   "Manual of gainful exercise",
   "Manual of golems",
   "Manual of Golems",
-  "Manual of quickness of action",
   "Manual of Quickness of Action",
-  "Mariner's armor",
+  "Manual of quickness of action",
   "Mariner's Armor",
-  "Medallion of Thoughts",
+  "Mariner's armor",
   "Medallion of thoughts",
-  "Mirror of life trapping",
+  "Medallion of Thoughts",
   "Mirror of Life Trapping",
-  "Mithral armor",
+  "Mirror of life trapping",
   "Mithral Armor",
+  "Mithral armor",
   "Moonblade",
   "Necklace of adaptation",
   "Necklace of Adaptation",
-  "Necklace of fireballs",
   "Necklace of Fireballs",
-  "Necklace of prayer beads",
+  "Necklace of fireballs",
   "Necklace of Prayer Beads",
+  "Necklace of prayer beads",
   "Nine lives stealer",
   "Nine Lives Stealer",
   "Nolzur's Marvelous Pigments",
   "Nolzur's marvelous pigments",
-  "Oath bow",
   "Oathbow",
   "Oil of etherealness",
   "Oil of Etherealness",
-  "Oil of Sharpness",
   "Oil of sharpness",
-  "Oil of slipperiness",
+  "Oil of Sharpness",
   "Oil of Slipperiness",
+  "Oil of slipperiness",
   "Orb of Dragonkind",
   "Pearl of Power",
   "Pearl of power",
-  "Periapt of health",
   "Periapt of Health",
-  "Periapt of Proof Against Poison",
+  "Periapt of health",
   "Periapt of proof against poison",
-  "Periapt of Wound Closure",
+  "Periapt of Proof Against Poison",
   "Periapt of wound closure",
+  "Periapt of Wound Closure",
   "Philter of love",
   "Philter of Love",
-  "Pipes of haunting",
   "Pipes of Haunting",
+  "Pipes of haunting",
   "Pipes of the Sewers",
   "Pipes of the sewers",
   "Plate armor of etherealness",
   "Plate Armor of Etherealness",
-  "Portable hole",
   "Portable Hole",
-  "Potion of Animal Friendship",
+  "Portable hole",
   "Potion of animal friendship",
-  "Potion of clairvoyance",
+  "Potion of Animal Friendship",
   "Potion of Clairvoyance",
-  "Potion of climbing",
+  "Potion of clairvoyance",
   "Potion of Climbing",
+  "Potion of climbing",
   "Potion of cloud giant strength",
-  "Potion of Diminution",
   "Potion of diminution",
-  "Potion of Fire Breath",
+  "Potion of Diminution",
   "Potion of fire breath",
+  "Potion of Fire Breath",
   "Potion of fire giant strength",
   "Potion of Flying",
   "Potion of frost giant strength",
-  "Potion of gaseous form",
   "Potion of Gaseous Form",
+  "Potion of gaseous form",
   "Potion of Giant Strength",
   "Potion of greater healing",
   "Potion of growth",
   "Potion of Growth",
   "Potion of Healing",
   "Potion of healing",
-  "Potion of heroism",
   "Potion of Heroism",
+  "Potion of heroism",
   "Potion of hill giant strength",
-  "Potion of Invisibility",
   "Potion of invisibility",
+  "Potion of Invisibility",
   "Potion of Invulnerability",
-  "Potion of longevity",
   "Potion of Longevity",
-  "Potion of Mind Reading",
+  "Potion of longevity",
   "Potion of mind reading",
-  "Potion of Poison",
+  "Potion of Mind Reading",
   "Potion of poison",
-  "Potion of Resistance",
+  "Potion of Poison",
   "Potion of resistance",
-  "Potion of speed",
+  "Potion of Resistance",
   "Potion of Speed",
+  "Potion of speed",
   "Potion of stone giant strength",
   "Potion of storm giant strength",
   "Potion of superior healing",
   "Potion of supreme healing",
   "Potion of Vitality",
   "Potion of vitality",
-  "Potion of water breathing",
   "Potion of Water Breathing",
+  "Potion of water breathing",
   "Quaal's Feather Token",
   "Quaal's feather token",
   "Quiver of Ehlonna",
@@ -127,8 +126,8 @@
   "Ring of Djinni Summoning",
   "Ring of earth elemental command",
   "Ring of Elemental Command",
-  "Ring of Evasion",
   "Ring of evasion",
+  "Ring of Evasion",
   "Ring of feather falling",
   "Ring of Feather Falling",
   "Ring of fire elemental command",
@@ -136,41 +135,41 @@
   "Ring of Free Action",
   "Ring of Invisibility",
   "Ring of invisibility",
-  "Ring of Jumping",
   "Ring of jumping",
-  "Ring of Mind Shielding",
+  "Ring of Jumping",
   "Ring of mind shielding",
-  "Ring of protection",
+  "Ring of Mind Shielding",
   "Ring of Protection",
+  "Ring of protection",
   "Ring of regeneration",
   "Ring of Regeneration",
-  "Ring of Resistance",
   "Ring of resistance",
-  "Ring of shooting stars",
+  "Ring of Resistance",
   "Ring of Shooting Stars",
+  "Ring of shooting stars",
   "Ring of spell storing",
   "Ring of Spell Storing",
   "Ring of spell turning",
   "Ring of Spell Turning",
-  "Ring of swimming",
   "Ring of Swimming",
+  "Ring of swimming",
   "Ring of Telekinesis",
   "Ring of telekinesis",
   "Ring of the ram",
   "Ring of the Ram",
   "Ring of Three Wishes",
   "Ring of three wishes",
-  "Ring of Warmth",
   "Ring of warmth",
+  "Ring of Warmth",
   "Ring of water elemental command",
-  "Ring of water walking",
   "Ring of Water Walking",
+  "Ring of water walking",
   "Ring of X-ray vision",
   "Ring of X-ray Vision",
   "Robe of eyes",
   "Robe of Eyes",
-  "Robe of scintillating colors",
   "Robe of Scintillating Colors",
+  "Robe of scintillating colors",
   "Robe of Stars",
   "Robe of stars",
   "Robe of the archmagi",
@@ -190,7 +189,7 @@
   "Rod of security",
   "Rod of Security",
   "Rod of the Pact Keeper",
-  "Rod of the pact keeper, + 1",
+  "Rod of the pact keeper, +1",
   "Rod of the pact keeper, +2",
   "Rod of the pact keeper, +3",
   "Rope of climbing",
@@ -870,6 +869,16 @@
    }
   },
   {
+   "name": "Potion of Cloud Giant Strength",
+   "kind": "potion",
+   "rarity": "very rare",
+   "summary": "Drinking it makes your Strength score 27 for 1 hour; it does nothing if your Strength is already 27 or higher. A sliver of a cloud giant's fingernail floats in the clear liquid.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
    "name": "Potion of Diminution",
    "kind": "potion",
    "rarity": "rare",
@@ -898,10 +907,30 @@
    }
   },
   {
+   "name": "Potion of Fire Giant Strength",
+   "kind": "potion",
+   "rarity": "rare",
+   "summary": "Drinking it makes your Strength score 25 for 1 hour; it does nothing if your Strength is already 25 or higher. A sliver of a fire giant's fingernail floats in the clear liquid.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
    "name": "Potion of Flying",
    "kind": "potion",
    "rarity": "very rare",
    "summary": "Potion granting a hovering fly speed equal to walking speed for an hour.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Frost Giant Strength",
+   "kind": "potion",
+   "rarity": "rare",
+   "summary": "Drinking it makes your Strength score 23 for 1 hour; it does nothing if your Strength is already 23 or higher. A sliver of a frost giant's fingernail floats in the clear liquid.",
    "source": {
     "book": "dungeon-master-s-guide",
     "page": 187
@@ -920,14 +949,6 @@
   {
    "name": "Potion of Giant Strength",
    "kind": "potion",
-   "aliases": [
-    "Potion of hill giant strength",
-    "Potion of frost giant strength",
-    "Potion of stone giant strength",
-    "Potion of fire giant strength",
-    "Potion of cloud giant strength",
-    "Potion of storm giant strength"
-   ],
    "rarity": "varies",
    "magic": {
     "properties": [
@@ -938,6 +959,16 @@
     ]
    },
    "summary": "Variable potion setting Strength for an hour; stronger giants grant higher scores, useless if you already match it.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Greater Healing",
+   "kind": "potion",
+   "rarity": "uncommon",
+   "summary": "Stronger potion of healing; drinking it restores 4d4 + 4 hit points.",
    "source": {
     "book": "dungeon-master-s-guide",
     "page": 187
@@ -956,12 +987,7 @@
   {
    "name": "Potion of Healing",
    "kind": "potion",
-   "aliases": [
-    "Potion of greater healing",
-    "Potion of superior healing",
-    "Potion of supreme healing"
-   ],
-   "rarity": "varies",
+   "rarity": "common",
    "magic": {
     "properties": [
      {
@@ -970,7 +996,7 @@
      }
     ]
    },
-   "summary": "Red glimmering potion restoring hit points by rarity from 2d4+2 up to 10d4+20.",
+   "summary": "Red potion whose liquid glimmers when shaken; drinking it restores 2d4 + 2 hit points. Stronger potions (greater, superior, supreme) are separate entries.",
    "source": {
     "book": "dungeon-master-s-guide",
     "page": 187
@@ -984,6 +1010,16 @@
    "source": {
     "book": "dungeon-master-s-guide",
     "page": 188
+   }
+  },
+  {
+   "name": "Potion of Hill Giant Strength",
+   "kind": "potion",
+   "rarity": "uncommon",
+   "summary": "Drinking it makes your Strength score 21 for 1 hour; it does nothing if your Strength is already 21 or higher. A sliver of a hill giant's fingernail floats in the clear liquid.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
    }
   },
   {
@@ -1081,6 +1117,46 @@
    }
   },
   {
+   "name": "Potion of Stone Giant Strength",
+   "kind": "potion",
+   "rarity": "rare",
+   "summary": "Drinking it makes your Strength score 23 for 1 hour; it does nothing if your Strength is already 23 or higher. A sliver of a stone giant's fingernail floats in the clear liquid.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Storm Giant Strength",
+   "kind": "potion",
+   "rarity": "legendary",
+   "summary": "Drinking it makes your Strength score 29 for 1 hour; it does nothing if your Strength is already 29 or higher. A sliver of a storm giant's fingernail floats in the clear liquid.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Superior Healing",
+   "kind": "potion",
+   "rarity": "rare",
+   "summary": "Potent potion of healing; drinking it restores 8d4 + 8 hit points.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Supreme Healing",
+   "kind": "potion",
+   "rarity": "very rare",
+   "summary": "Most potent potion of healing; drinking it restores 10d4 + 20 hit points.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
    "name": "Potion of Vitality",
    "kind": "potion",
    "rarity": "very rare",
@@ -1129,6 +1205,43 @@
    }
   },
   {
+   "name": "Ring of Air Elemental Command",
+   "kind": "ring",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 5,
+     "recharge": "1d4 + 1 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Linked plane",
+      "text": "Advantage on attack rolls against elementals of the linked plane, and they have disadvantage on attack rolls against you."
+     },
+     {
+      "name": "Charges",
+      "text": "5 charges, regains 1d4 + 1 daily at dawn. Spells cast from the ring have save DC 17."
+     },
+     {
+      "name": "Command",
+      "text": "Spend 2 charges to cast dominate monster on a air elemental. Also: when you fall you descend 60 feet per round and take no falling damage; you can speak and understand Auran."
+     },
+     {
+      "name": "After slaying",
+      "text": "Once you help slay a air elemental while attuned: resistance to lightning damage; a flying speed equal to your walking speed and you can hover; cast chain lightning (3 charges), gust of wind (2 charges) or wind wall (1 charge)."
+     }
+    ]
+   },
+   "summary": "Ring of elemental command linked to the Elemental Plane of Air: commands air elementals and grows stronger once you help slay one.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 190
+   }
+  },
+  {
    "name": "Ring of Animal Influence",
    "kind": "ring",
    "rarity": "rare",
@@ -1172,14 +1285,45 @@
    }
   },
   {
+   "name": "Ring of Earth Elemental Command",
+   "kind": "ring",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 5,
+     "recharge": "1d4 + 1 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Linked plane",
+      "text": "Advantage on attack rolls against elementals of the linked plane, and they have disadvantage on attack rolls against you."
+     },
+     {
+      "name": "Charges",
+      "text": "5 charges, regains 1d4 + 1 daily at dawn. Spells cast from the ring have save DC 17."
+     },
+     {
+      "name": "Command",
+      "text": "Spend 2 charges to cast dominate monster on a earth elemental. Also: difficult terrain made of rubble, rocks or dirt costs you no extra movement; you can speak and understand Terran."
+     },
+     {
+      "name": "After slaying",
+      "text": "Once you help slay a earth elemental while attuned: resistance to acid damage; move through solid earth or rock as difficult terrain (ending a turn inside shunts you to the last unoccupied space); cast stone shape (2 charges), stoneskin (3 charges) or wall of stone (3 charges)."
+     }
+    ]
+   },
+   "summary": "Ring of elemental command linked to the Elemental Plane of Earth: commands earth elementals and grows stronger once you help slay one.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 190
+   }
+  },
+  {
    "name": "Ring of Elemental Command",
    "kind": "ring",
-   "aliases": [
-    "Ring of air elemental command",
-    "Ring of earth elemental command",
-    "Ring of fire elemental command",
-    "Ring of water elemental command"
-   ],
    "rarity": "legendary",
    "attunement": {
     "required": true
@@ -1254,6 +1398,43 @@
    "source": {
     "book": "dungeon-master-s-guide",
     "page": 191
+   }
+  },
+  {
+   "name": "Ring of Fire Elemental Command",
+   "kind": "ring",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 5,
+     "recharge": "1d4 + 1 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Linked plane",
+      "text": "Advantage on attack rolls against elementals of the linked plane, and they have disadvantage on attack rolls against you."
+     },
+     {
+      "name": "Charges",
+      "text": "5 charges, regains 1d4 + 1 daily at dawn. Spells cast from the ring have save DC 17."
+     },
+     {
+      "name": "Command",
+      "text": "Spend 2 charges to cast dominate monster on a fire elemental. Also: resistance to fire damage; you can speak and understand Ignan."
+     },
+     {
+      "name": "After slaying",
+      "text": "Once you help slay a fire elemental while attuned: immunity to fire damage; cast burning hands (1 charge), fireball (2 charges) or wall of fire (3 charges)."
+     }
+    ]
+   },
+   "summary": "Ring of elemental command linked to the Elemental Plane of Fire: commands fire elementals and grows stronger once you help slay one.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 190
    }
   },
   {
@@ -1537,6 +1718,43 @@
    "source": {
     "book": "dungeon-master-s-guide",
     "page": 193
+   }
+  },
+  {
+   "name": "Ring of Water Elemental Command",
+   "kind": "ring",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 5,
+     "recharge": "1d4 + 1 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Linked plane",
+      "text": "Advantage on attack rolls against elementals of the linked plane, and they have disadvantage on attack rolls against you."
+     },
+     {
+      "name": "Charges",
+      "text": "5 charges, regains 1d4 + 1 daily at dawn. Spells cast from the ring have save DC 17."
+     },
+     {
+      "name": "Command",
+      "text": "Spend 2 charges to cast dominate monster on a water elemental. Also: you can stand on and walk across liquid surfaces as if they were solid ground; you can speak and understand Aquan."
+     },
+     {
+      "name": "After slaying",
+      "text": "Once you help slay a water elemental while attuned: breathe underwater and a swimming speed equal to your walking speed; cast create or destroy water (1 charge), control water (3 charges), ice storm (2 charges) or wall of ice (3 charges)."
+     }
+    ]
+   },
+   "summary": "Ring of elemental command linked to the Elemental Plane of Water: commands water elementals and grows stronger once you help slay one.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 190
    }
   },
   {
@@ -1830,12 +2048,11 @@
   {
    "name": "Rod of the Pact Keeper",
    "kind": "rod",
-   "aliases": [
-    "Rod of the pact keeper, +1",
-    "Rod of the pact keeper, +2",
-    "Rod of the pact keeper, +3"
-   ],
    "rarity": "varies",
+   "attunement": {
+    "required": true,
+    "by": "a warlock"
+   },
    "magic": {
     "properties": [
      {
@@ -1845,6 +2062,57 @@
     ]
    },
    "summary": "Warlock-only rod adding +1 to +3 to spell attacks and DCs by rarity, plus one slot recovery per rest.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 197
+   }
+  },
+  {
+   "name": "Rod of the Pact Keeper, +1",
+   "kind": "rod",
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true,
+    "by": "a warlock"
+   },
+   "magic": {
+    "bonus": 1
+   },
+   "summary": "Warlock rod (uncommon) giving a +1 bonus to spell attack rolls and to the save DCs of your warlock spells while held; once per long rest, an action regains one warlock spell slot.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 197
+   }
+  },
+  {
+   "name": "Rod of the Pact Keeper, +2",
+   "kind": "rod",
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a warlock"
+   },
+   "magic": {
+    "bonus": 2
+   },
+   "summary": "Warlock rod (rare) giving a +2 bonus to spell attack rolls and to the save DCs of your warlock spells while held; once per long rest, an action regains one warlock spell slot.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 197
+   }
+  },
+  {
+   "name": "Rod of the Pact Keeper, +3",
+   "kind": "rod",
+   "rarity": "very rare",
+   "attunement": {
+    "required": true,
+    "by": "a warlock"
+   },
+   "magic": {
+    "bonus": 3
+   },
+   "summary": "Warlock rod (very rare) giving a +3 bonus to spell attack rolls and to the save DCs of your warlock spells while held; once per long rest, an action regains one warlock spell slot.",
    "source": {
     "book": "dungeon-master-s-guide",
     "page": 197

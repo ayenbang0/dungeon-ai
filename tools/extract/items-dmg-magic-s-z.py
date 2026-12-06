@@ -406,6 +406,12 @@ def main():
             txt = txt.replace("l-5", "1-5").replace("l d4", "1d4")
             props.append({"name": val, "text": txt})
         s = summaries[name]
+        # The printed rows are OCR-damaged book text ("OM" for DM, "ld6", split words), so each
+        # row's text comes from the summaries file in condensed own words (numbers checked
+        # against pp.219-220); the parsed row ranges must match the summary's row keys exactly.
+        rows = s.get("rows")
+        assert rows is not None and list(rows) == [p["name"] for p in props], name
+        props = [{"name": p["name"], "text": rows[p["name"]]} for p in props]
         entries.append({"name": name, "aliases": [], "kind": "other",
                         "summary": s["summary"],
                         "source": {"book": BOOK, "page": pg},

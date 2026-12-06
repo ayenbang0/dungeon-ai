@@ -37,3 +37,25 @@ compared programmatically on every run.
 - Faithful Hound `mechanics.attack = "melee"` describes the hound's bite (4d8 piercing), not the caster's attack.
 - Magic Missile `scaling` is empty: it adds darts per slot level, not dice.
 - Meteor Swarm area is recorded as "four 40-foot-radius spheres" (each sphere's radius).
+
+## Data-fix pass (classes, stats and mechanics audit)
+- Classes: all 74 entries compared with `phb_class_lists.PHB_LISTS`, which was checked line by line against the
+  rendered PHB class-list pages (raw/_img/sf-phb-208..212-L/R.png). 0 mismatches; levels also agree with the list runs.
+- Stats: level, school, casting time, range, components, duration, concentration and ritual of all 74 compared with
+  each heading and stat block (pp.257-273): 0 mismatches beyond OCR noise.
+- Mechanics fixed (5), in summaries/spells-phb-m-r.json "mechanics":
+  - Poison Spray p267, Produce Flame p270, Ray of Frost p272: `cantripTiers` held four values including the base die.
+    The engine reads the list as the totals at character levels 5/11/17, so it is now exactly three:
+    [2d12, 3d12, 4d12] / [2d8, 3d8, 4d8] / [2d8, 3d8, 4d8] (each page: "5th level (2dX), 11th level (3dX), 17th level (4dX)").
+  - Prismatic Spray p268: a creature is hit by ONE ray picked by a d8, not all five. damage is now a single
+    10d6 of type "fire, acid, lightning, poison, or cold (by ray)" (the engine rolled 50d6 before). The indigo
+    (restrained, then petrified) and violet (blinded, then banished) rays are random alternatives with their own
+    saves, so `conditions` was dropped (the engine would have imposed "restrained" on every failed save); both stay in
+    the summary.
+  - Prismatic Wall p268: same treatment, 10d6 "fire, acid, lightning, poison, or cold (by layer)"; the
+    approach-blindness Con save and the indigo/violet layers are in the summary, `conditions` dropped.
+- Mechanics convention (same in all four spell units of this pass): `damage` = parts dealt together by the cast's own
+  attack or listed save; mutually exclusive alternatives collapse to one part with a descriptive type; damage on a later
+  trigger or a different save goes to the summary; `conditions` only real conditions the spell imposes.
+- Reviewed and left as is: Meld into Stone (no save/attack, values as printed), Melf's Acid Arrow, Phantasmal Killer,
+  Power Word Stun, Magic Circle.

@@ -9,7 +9,8 @@
   "guildmasters-guide-to-ravnica",
   "wayfinders-guide-to-eberron",
   "the-tortle-package",
-  "ancestral-weapons-final-v1-2"
+  "ancestral-weapons-final-v1-2",
+  "tomb-of-annihilation"
  ],
  "expected": [
   "Aasimar (Sword Coast)",
@@ -80,6 +81,7 @@
   "Darkvision",
   "Deathward",
   "Debts Table",
+  "Dehydration (Chult)",
   "Demon Customization Tables",
   "Demonic Boons",
   "Demonic Cambions",
@@ -180,6 +182,7 @@
   "Limited Upgrades",
   "Lizardfolk Personality",
   "Losing Renown",
+  "Mad Monkey Fever",
   "Magewright Spellcasting",
   "Magical Core (level 1)",
   "Magical Core (level 2)",
@@ -196,6 +199,7 @@
   "Mobile (level 2)",
   "Monstrous Adventurers",
   "Mud Pit Effect",
+  "Navigation (Chult)",
   "Nemesis",
   "Option: Human Languages",
   "Optional Rule: Common Languages",
@@ -262,6 +266,7 @@
   "Selesnya Rank and Renown",
   "Shadowed",
   "Shimmering",
+  "Shivering Sickness",
   "Simic Combine Adventures",
   "Simic Guild Spells",
   "Simic Rank and Renown",
@@ -294,14 +299,17 @@
   "Telepathic Link",
   "The Calendar of Harptos",
   "The Currency of Galifar",
+  "The Expedition Begins (Chult)",
   "The Guildless",
   "The Powers of the Mark",
   "The Spirit Points System",
+  "Throat Leeches",
   "Tiefling Variants",
   "Tracking",
   "Transforming",
   "Transposed",
   "Trapped Spell",
+  "Travel Distances (Chult)",
   "Treasury Containers",
   "Triton Personality",
   "Truesight",
@@ -317,10 +325,12 @@
   "Vicious (level 2)",
   "Wandslinger Characters",
   "Warforged Quirks",
+  "Weather in Chult",
   "Whirlwind",
   "Who Wields Ancestral Weapons",
   "Wide Magic, Not High Magic",
   "Wild Spell",
+  "Wilderness Encounters (Tomb of Annihilation)",
   "Will (level 1)",
   "Will (level 2)",
   "Will of the Ancestors",
@@ -4637,6 +4647,30 @@
     "page": 11
    },
    "also": []
+  },
+  {
+   "id": "toa-dehydration",
+   "title": "Dehydration (Chult)",
+   "tags": [
+    "toa",
+    "chult",
+    "wilderness",
+    "water",
+    "exhaustion",
+    "survival"
+   ],
+   "text": "River and ground water in Chult must be boiled before it is safe to drink; a rain catcher (sold in Port Nyanzaru) lets a party collect rain and bottle it. At the end of each day, a character who drank less than 2 gallons of fresh water makes a DC 15 Constitution saving throw, gaining 1 level of exhaustion on a failure. The save has disadvantage for anyone in medium armor, heavy armor or heavy clothing, and takes a -5 penalty for characters who travelled at a fast pace that day. Pack animals and mounts need food and water too (see the Dungeon Master's Guide's food and water needs by size); dinosaurs and other Chultan natives can forage for their own food and water while in their home terrain.",
+   "tables": [],
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 39
+   },
+   "also": [
+    {
+     "book": "tomb-of-annihilation",
+     "page": 41
+    }
+   ]
   },
   {
    "id": "demon-customization-tables",
@@ -11744,6 +11778,24 @@
    "also": []
   },
   {
+   "id": "toa-mad-monkey-fever",
+   "title": "Mad Monkey Fever",
+   "tags": [
+    "toa",
+    "chult",
+    "disease",
+    "madness",
+    "hazard"
+   ],
+   "text": "A magical disease of giants and humanoids, spread by a faint blue mist with no smell that drifts through the jungle (a mad monkey mist encounter usually covers 1d6 areas of 20-foot squares, 400-2,400 square feet in all). Dispel magic clears the mist from one 20-foot square that starts at a point of the caster's choice within range.\n- Exposure: touching the mist calls for a DC 13 Constitution saving throw; on a failure the creature is infected.\n- Effect: 1d6 hours later the creature gains a random long-term madness (roll on the Dungeon Master's Guide's Long-Term Madness table), lasting 1d10 x 10 hours.\n- Progress: if that madness runs its whole course, the creature repeats the save when it ends; on a failure it gains a new long-term madness (roll again) of the normal duration. Symptoms keep returning in this way until the disease ends.\n- Cure: lesser restoration or similar magic.",
+   "tables": [],
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 41
+   },
+   "also": []
+  },
+  {
    "id": "magewright-spellcasting",
    "title": "Magewright Spellcasting",
    "tags": [
@@ -12115,6 +12167,43 @@
    "source": {
     "book": "the-tortle-package",
     "page": 20
+   },
+   "also": []
+  },
+  {
+   "id": "toa-navigation",
+   "title": "Navigation (Chult)",
+   "tags": [
+    "toa",
+    "chult",
+    "travel",
+    "wilderness",
+    "navigation",
+    "getting-lost"
+   ],
+   "text": "The party picks a navigator each day (an NPC guide can do it, and the role can change from day to day). At the start of each travel day the DM makes a Wisdom (Survival) check for the navigator against a DC set by the day's main terrain: +5 to the check at a slow pace, -5 at a fast pace (disadvantage on tropical-storm days). Even on a river a party can go astray by following a tributary instead of the main channel.\n- Success: the navigator knows the party's exact position on the players' map all day.\n- Failure: the party is lost. Each time it moves 1 hex, roll a d6 to pick which of the six neighbouring hexes it actually enters, and keep its real position secret; the players can't fix their location on their map. The next successful navigation check reveals where the party really is.",
+   "tables": [
+    {
+     "name": "Navigation DCs (Chult)",
+     "columns": [
+      "Most Common Terrain That Day",
+      "Wisdom (Survival) DC"
+     ],
+     "rows": [
+      [
+       "Coasts and lakes",
+       "10"
+      ],
+      [
+       "Jungles, mountains, rivers, swamps and wastelands",
+       "15"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 39
    },
    "also": []
   },
@@ -15984,6 +16073,24 @@
    "also": []
   },
   {
+   "id": "toa-shivering-sickness",
+   "title": "Shivering Sickness",
+   "tags": [
+    "toa",
+    "chult",
+    "disease",
+    "insects",
+    "hazard"
+   ],
+   "text": "An insect-borne disease of giants and humanoids in Chult's jungles and marshes. Insect-repelling salve on all bare skin is the simplest protection.\n- Exposure: a creature that takes damage from insect swarms, giant centipedes, giant scorpions or giant wasps is exposed when the encounter ends. A creature that hasn't applied insect repellent since its last long rest is exposed when it finishes a long rest.\n- Infection: DC 11 Constitution saving throw, with advantage for a creature that has natural armor; failure means infection. Symptoms begin 2d6 hours later: blurred vision, confusion and a sharp chill that brings uncontrollable shivering and chattering teeth.\n- Effect while symptomatic: the creature regains only half the normal hit points from spending Hit Dice, regains no hit points from a long rest, and has disadvantage on ability checks and attack rolls.\n- Recovery: it repeats the save at the end of each long rest and is cured on a success. Lesser restoration or similar magic also cures it.",
+   "tables": [],
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 41
+   },
+   "also": []
+  },
+  {
    "id": "simic-combine-adventures",
    "title": "Simic Combine Adventures",
    "tags": [
@@ -17600,6 +17707,29 @@
    "also": []
   },
   {
+   "id": "toa-expedition-procedure",
+   "title": "The Expedition Begins (Chult)",
+   "tags": [
+    "toa",
+    "chult",
+    "travel",
+    "wilderness",
+    "procedure"
+   ],
+   "text": "The daily routine for a party crossing the Chultan wilderness:\n1. Find the party's hex on the DM's map; show it on the players' map unless the party is lost.\n2. The players choose a direction and a pace (normal, fast or slow).\n3. The players name a navigator, and the DM rolls that character's Wisdom (Survival) check to see whether the party gets lost.\n4. Check for random encounters during the day (morning, afternoon, evening or night).\n5. At day's end, check each character for dehydration.\nThe wilds are not scaled to the party's level: weaker parties are expected to flee, bargain or surrender, and the DM can break off a fight that is going badly (monsters withdraw or demand surrender, deal nonlethal damage, an NPC or an eruption or tremor intervenes).",
+   "tables": [],
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 38
+   },
+   "also": [
+    {
+     "book": "tomb-of-annihilation",
+     "page": 39
+    }
+   ]
+  },
+  {
    "id": "the-guildless",
    "title": "The Guildless",
    "tags": [
@@ -17640,6 +17770,25 @@
    "source": {
     "book": "ancestral-weapons-final-v1-2",
     "page": 4
+   },
+   "also": []
+  },
+  {
+   "id": "toa-throat-leeches",
+   "title": "Throat Leeches",
+   "tags": [
+    "toa",
+    "chult",
+    "disease",
+    "water",
+    "exhaustion",
+    "hazard"
+   ],
+   "text": "Tiny parasites that live in the water of Chult's forests, swamps and rivers. Drinking only rainwater, boiled water or magically purified water avoids them.\n- Exposure: a giant or humanoid that swallows tainted water makes a DC 12 Constitution saving throw and is infested on a failure, with an immediately sore, swollen throat and shortness of breath.\n- Effect: 1d6 hours later the creature gains 1 level of exhaustion that can't be removed while the disease lasts (except as below).\n- Progress: at the end of each long rest it repeats the save. A failure adds 1 level of exhaustion; a success removes 1 level. When a successful save takes the creature below 1 level of exhaustion, it is cured. Lesser restoration or similar magic also cures it.",
+   "tables": [],
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 41
    },
    "also": []
   },
@@ -17721,6 +17870,84 @@
    "source": {
     "book": "ancestral-weapons-final-v1-2",
     "page": 14
+   },
+   "also": []
+  },
+  {
+   "id": "toa-travel-distances",
+   "title": "Travel Distances (Chult)",
+   "tags": [
+    "toa",
+    "chult",
+    "travel",
+    "wilderness",
+    "pace"
+   ],
+   "text": "Each hex on the map of Chult is 10 miles across. Rivers flow so slowly that travel is equally fast up- or downstream; walking along a river without canoes is as fast as the land around it. A fast pace needs a d4 each day (3 or 4: one extra hex) and costs -5 to passive Wisdom (Perception). A slow pace also rolls a d4 (1 or 2: one hex less, so 1 hex by canoe or none on foot; otherwise normal distance) and lets the party move stealthily, so outside open ground it can try to surprise or slip past creatures it meets. Instead of hexes, the DM can count miles per day (10 normal, 15 fast, 9 slow), though that is awkward when the pace changes from day to day. A creature with a flying speed of 30 feet covers 4 miles per hour.",
+   "tables": [
+    {
+     "name": "Chult Travel by Terrain",
+     "columns": [
+      "Mode",
+      "Terrain",
+      "Hexes per Day (Normal Pace)"
+     ],
+     "rows": [
+      [
+       "On foot",
+       "Coastal, jungle, mountain, swamp or wasteland",
+       "1"
+      ],
+      [
+       "Canoe",
+       "River or lake",
+       "2"
+      ],
+      [
+       "Canoe",
+       "Swamp",
+       "1"
+      ],
+      [
+       "On foot along a river (no canoe)",
+       "Any",
+       "Same as the surrounding terrain"
+      ]
+     ]
+    },
+    {
+     "name": "Chult Travel Pace",
+     "columns": [
+      "Pace",
+      "Daily d4 Roll",
+      "Miles per Day",
+      "Other Effects"
+     ],
+     "rows": [
+      [
+       "Normal",
+       "None",
+       "10",
+       "None"
+      ],
+      [
+       "Fast",
+       "3-4: 1 extra hex",
+       "15",
+       "-5 to passive Wisdom (Perception)"
+      ],
+      [
+       "Slow",
+       "1-2: 1 fewer hex",
+       "9",
+       "Can move stealthily"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 39
    },
    "also": []
   },
@@ -18214,6 +18441,23 @@
    "also": []
   },
   {
+   "id": "toa-weather",
+   "title": "Weather in Chult",
+   "tags": [
+    "toa",
+    "chult",
+    "weather",
+    "wilderness"
+   ],
+   "text": "Chult stays hot, humid and wet all year: daytime highs reach about 95 degrees F (35 C) and nights rarely drop under 70 F (20 C). Nearly every day brings rain, anything from a light mist to a cloudburst.\n- Heavy rain: sight reaches only 50 yards, and past that only Huge or larger objects can be made out. Ranged (missile) weapon ranges are halved while it rains.\n- Tropical storm: on a heavy-rain day there is a 25 percent chance of a full storm (wind, lightning, high seas, pounding surf). Locals wait it out. River travel can't be done, since waves swamp canoes within 15 minutes of setting out. A party that walks anyway has every member gain 1 level of exhaustion automatically, and each must pass a DC 10 Constitution check or gain a second level. Checks to avoid getting lost are made with disadvantage on storm days.",
+   "tables": [],
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 12
+   },
+   "also": []
+  },
+  {
    "id": "aw-up-whirlwind",
    "title": "Whirlwind",
    "tags": [
@@ -18275,6 +18519,1595 @@
     "page": 14
    },
    "also": []
+  },
+  {
+   "id": "toa-wilderness-encounters",
+   "title": "Wilderness Encounters (Tomb of Annihilation)",
+   "tags": [
+    "toa",
+    "chult",
+    "random-encounters",
+    "wilderness",
+    "undead"
+   ],
+   "text": "Random encounters for the wilds of Chult. While the party explores or camps, roll a d20 three times per day (morning, afternoon, and evening or night); a 16 or higher means an encounter. Then roll d100 on the column for the terrain the party is in; the book describes each result later in appendix B. Jungle has three columns: no undead, lesser undead territory (black skull-and-bones icons on map 2.1) and greater undead territory (red icons), where undead meetings are more likely. Undead are poor swimmers, so river travel is safer from them than going overland. To make encounters rarer, have them happen only on 18 or higher, or only on a 20. The results aren't scaled to the party's level; give overmatched characters a chance to run, hide or talk, or bring in a distraction. To shorten fights, let monsters flee once they lose the advantage or most of their hit points; to make an easy one tougher, let it draw in a second random encounter. One grid row, Salamander, has no roll in any terrain. Each terrain's column is given here as its own d100 table.",
+   "tables": [
+    {
+     "name": "Wilderness Encounters: Beach",
+     "columns": [
+      "d100",
+      "Encounter"
+     ],
+     "rows": [
+      [
+       "01-07",
+       "Aarakocra"
+      ],
+      [
+       "08",
+       "Artus Cimber"
+      ],
+      [
+       "09-10",
+       "Cache"
+      ],
+      [
+       "11-12",
+       "Chwinga"
+      ],
+      [
+       "13-14",
+       "Dinosaurs, allosaurus"
+      ],
+      [
+       "15-16",
+       "Dinosaurs, dimetrodon"
+      ],
+      [
+       "17-21",
+       "Dinosaurs, plesiosaurus"
+      ],
+      [
+       "22-28",
+       "Dinosaurs, pteranodon"
+      ],
+      [
+       "29-31",
+       "Dinosaurs, quetzalcoatlus"
+      ],
+      [
+       "32-37",
+       "Dinosaurs, velociraptor"
+      ],
+      [
+       "38-40",
+       "Dragon, red"
+      ],
+      [
+       "41-42",
+       "Emerald Enclave"
+      ],
+      [
+       "43-46",
+       "Explorers"
+      ],
+      [
+       "47-49",
+       "Flaming Fist"
+      ],
+      [
+       "50-52",
+       "Flying monkeys"
+      ],
+      [
+       "53-55",
+       "Flying snakes"
+      ],
+      [
+       "56-57",
+       "Frost giants"
+      ],
+      [
+       "58-63",
+       "Giant lizards"
+      ],
+      [
+       "64-67",
+       "Giant snapping turtle"
+      ],
+      [
+       "68-71",
+       "Lizardfolk"
+      ],
+      [
+       "72-74",
+       "Red Wizard"
+      ],
+      [
+       "75-84",
+       "Sea hags"
+      ],
+      [
+       "85-87",
+       "Stirges"
+      ],
+      [
+       "88-89",
+       "Swarms of bats"
+      ],
+      [
+       "90-94",
+       "Tabaxi hunter"
+      ],
+      [
+       "95-00",
+       "Tri-flower frond"
+      ]
+     ]
+    },
+    {
+     "name": "Wilderness Encounters: Jungle (No Undead)",
+     "columns": [
+      "d100",
+      "Encounter"
+     ],
+     "rows": [
+      [
+       "01",
+       "Albino dwarves"
+      ],
+      [
+       "02",
+       "Almiraj"
+      ],
+      [
+       "03-04",
+       "Apes"
+      ],
+      [
+       "05",
+       "Artus Cimber"
+      ],
+      [
+       "06-07",
+       "Assassin vines"
+      ],
+      [
+       "08",
+       "Axe beaks"
+      ],
+      [
+       "09",
+       "Baboons"
+      ],
+      [
+       "10-11",
+       "Cache"
+      ],
+      [
+       "12-13",
+       "Cannibals"
+      ],
+      [
+       "14-15",
+       "Chwinga"
+      ],
+      [
+       "16",
+       "Cyclops"
+      ],
+      [
+       "17",
+       "Dinosaurs, allosaurus"
+      ],
+      [
+       "18",
+       "Dinosaurs, ankylosaurus"
+      ],
+      [
+       "19",
+       "Dinosaurs, brontosaurus"
+      ],
+      [
+       "20-21",
+       "Dinosaurs, deinonychus"
+      ],
+      [
+       "22-23",
+       "Dinosaurs, hadrosaurus"
+      ],
+      [
+       "24",
+       "Dinosaurs, pteranodon"
+      ],
+      [
+       "25-26",
+       "Dinosaurs, stegosaurus"
+      ],
+      [
+       "27-28",
+       "Dinosaurs, triceratops"
+      ],
+      [
+       "29-30",
+       "Dinosaurs, tyrannosaurus"
+      ],
+      [
+       "31-35",
+       "Dinosaurs, velociraptor"
+      ],
+      [
+       "36",
+       "Dragon, faerie"
+      ],
+      [
+       "37",
+       "Eblis"
+      ],
+      [
+       "38-42",
+       "Emerald Enclave"
+      ],
+      [
+       "43-44",
+       "Explorer, dead"
+      ],
+      [
+       "45",
+       "Explorers"
+      ],
+      [
+       "46",
+       "Flail snail"
+      ],
+      [
+       "47-50",
+       "Flaming Fist"
+      ],
+      [
+       "51",
+       "Flying monkeys"
+      ],
+      [
+       "52-53",
+       "Flying snakes"
+      ],
+      [
+       "54-55",
+       "Frost giants"
+      ],
+      [
+       "56",
+       "Giant boars"
+      ],
+      [
+       "57",
+       "Giant frogs"
+      ],
+      [
+       "58",
+       "Giant lizards"
+      ],
+      [
+       "59",
+       "Giant scorpions"
+      ],
+      [
+       "60",
+       "Giant wasps"
+      ],
+      [
+       "61-62",
+       "Girallons"
+      ],
+      [
+       "63-64",
+       "Goblins"
+      ],
+      [
+       "65-66",
+       "Grungs"
+      ],
+      [
+       "67",
+       "Jaculis"
+      ],
+      [
+       "68",
+       "Kamadans"
+      ],
+      [
+       "69-70",
+       "Lizardfolk"
+      ],
+      [
+       "71-72",
+       "Mad monkey mist"
+      ],
+      [
+       "73",
+       "Mantraps"
+      ],
+      [
+       "74",
+       "Night hag"
+      ],
+      [
+       "75",
+       "Pterafolk"
+      ],
+      [
+       "76",
+       "Rare plant(s)"
+      ],
+      [
+       "77",
+       "Red Wizard"
+      ],
+      [
+       "78-79",
+       "Snake, constrictor"
+      ],
+      [
+       "80",
+       "Snake, giant constrictor"
+      ],
+      [
+       "81",
+       "Snake, giant poisonous"
+      ],
+      [
+       "82",
+       "Spiders"
+      ],
+      [
+       "83-85",
+       "Statue of Ubtao"
+      ],
+      [
+       "86",
+       "Stirges"
+      ],
+      [
+       "87",
+       "Su-monsters"
+      ],
+      [
+       "88",
+       "Swarms of bats"
+      ],
+      [
+       "89",
+       "Swarms of insects"
+      ],
+      [
+       "90",
+       "Tabaxi hunter"
+      ],
+      [
+       "91",
+       "Tiger"
+      ],
+      [
+       "92",
+       "Tri-flower frond"
+      ],
+      [
+       "93",
+       "Vegepygmies"
+      ],
+      [
+       "94",
+       "Wereboar"
+      ],
+      [
+       "95",
+       "Weretiger"
+      ],
+      [
+       "96",
+       "Winterscape"
+      ],
+      [
+       "97",
+       "Yellow musk creeper and zombies"
+      ],
+      [
+       "98",
+       "Yuan-ti"
+      ],
+      [
+       "99",
+       "Zhentarim"
+      ],
+      [
+       "00",
+       "Zorbos"
+      ]
+     ]
+    },
+    {
+     "name": "Wilderness Encounters: Jungle (Lesser Undead)",
+     "columns": [
+      "d100",
+      "Encounter"
+     ],
+     "rows": [
+      [
+       "01",
+       "Albino dwarves"
+      ],
+      [
+       "02",
+       "Artus Cimber"
+      ],
+      [
+       "03-05",
+       "Assassin vines"
+      ],
+      [
+       "06",
+       "Axe beaks"
+      ],
+      [
+       "07-08",
+       "Cache"
+      ],
+      [
+       "09-10",
+       "Cannibals"
+      ],
+      [
+       "11",
+       "Dinosaurs, allosaurus"
+      ],
+      [
+       "12",
+       "Dinosaurs, ankylosaurus"
+      ],
+      [
+       "13",
+       "Dinosaurs, deinonychus"
+      ],
+      [
+       "14",
+       "Dinosaurs, hadrosaurus"
+      ],
+      [
+       "15",
+       "Dinosaurs, pteranodon"
+      ],
+      [
+       "16",
+       "Dinosaurs, stegosaurus"
+      ],
+      [
+       "17",
+       "Dinosaurs, triceratops"
+      ],
+      [
+       "18",
+       "Dinosaurs, tyrannosaurus"
+      ],
+      [
+       "19-20",
+       "Emerald Enclave"
+      ],
+      [
+       "21-22",
+       "Explorer, dead"
+      ],
+      [
+       "23",
+       "Explorers"
+      ],
+      [
+       "24-26",
+       "Flaming Fist"
+      ],
+      [
+       "27",
+       "Flying snakes"
+      ],
+      [
+       "28",
+       "Giant lizards"
+      ],
+      [
+       "29",
+       "Giant wasps"
+      ],
+      [
+       "30-31",
+       "Girallons"
+      ],
+      [
+       "32-33",
+       "Goblins"
+      ],
+      [
+       "34-35",
+       "Grungs"
+      ],
+      [
+       "36-39",
+       "Mad monkey mist"
+      ],
+      [
+       "40-41",
+       "Mantraps"
+      ],
+      [
+       "42",
+       "Night hag"
+      ],
+      [
+       "43-44",
+       "Pterafolk"
+      ],
+      [
+       "45",
+       "Rare plant(s)"
+      ],
+      [
+       "46",
+       "Red Wizard"
+      ],
+      [
+       "47-48",
+       "Snake, constrictor"
+      ],
+      [
+       "49",
+       "Snake, giant constrictor"
+      ],
+      [
+       "50",
+       "Snake, giant poisonous"
+      ],
+      [
+       "51-52",
+       "Spiders"
+      ],
+      [
+       "53-55",
+       "Statue of Ubtao"
+      ],
+      [
+       "56-57",
+       "Stirges"
+      ],
+      [
+       "58-59",
+       "Su-monsters"
+      ],
+      [
+       "60-62",
+       "Swarms of bats"
+      ],
+      [
+       "63-65",
+       "Swarms of insects"
+      ],
+      [
+       "66",
+       "Tri-flower frond"
+      ],
+      [
+       "67",
+       "Troll"
+      ],
+      [
+       "68-72",
+       "Undead, ghouls"
+      ],
+      [
+       "73-77",
+       "Undead, skeletons"
+      ],
+      [
+       "78-79",
+       "Undead, specter"
+      ],
+      [
+       "80",
+       "Undead, wight"
+      ],
+      [
+       "81-89",
+       "Undead, zombies"
+      ],
+      [
+       "90-91",
+       "Vegepygmies"
+      ],
+      [
+       "92",
+       "Wereboar"
+      ],
+      [
+       "93",
+       "Weretiger"
+      ],
+      [
+       "94",
+       "Winterscape"
+      ],
+      [
+       "95-96",
+       "Yellow musk creeper and zombies"
+      ],
+      [
+       "97-98",
+       "Yuan-ti"
+      ],
+      [
+       "99",
+       "Zhentarim"
+      ],
+      [
+       "00",
+       "Zorbos"
+      ]
+     ]
+    },
+    {
+     "name": "Wilderness Encounters: Jungle (Greater Undead)",
+     "columns": [
+      "d100",
+      "Encounter"
+     ],
+     "rows": [
+      [
+       "01",
+       "Artus Cimber"
+      ],
+      [
+       "02",
+       "Assassin vines"
+      ],
+      [
+       "03-05",
+       "Cache"
+      ],
+      [
+       "06",
+       "Dinosaurs, allosaurus"
+      ],
+      [
+       "07",
+       "Dinosaurs, ankylosaurus"
+      ],
+      [
+       "08",
+       "Dinosaurs, hadrosaurus"
+      ],
+      [
+       "09",
+       "Dinosaurs, pteranodon"
+      ],
+      [
+       "10",
+       "Dinosaurs, stegosaurus"
+      ],
+      [
+       "11-12",
+       "Dinosaurs, tyrannosaurus"
+      ],
+      [
+       "13-14",
+       "Dinosaurs, velociraptor"
+      ],
+      [
+       "15-16",
+       "Emerald Enclave"
+      ],
+      [
+       "17-20",
+       "Explorer, dead"
+      ],
+      [
+       "21",
+       "Explorers"
+      ],
+      [
+       "22-23",
+       "Flaming Fist"
+      ],
+      [
+       "24",
+       "Giant wasps"
+      ],
+      [
+       "25",
+       "Mantraps"
+      ],
+      [
+       "26",
+       "Pterafolk"
+      ],
+      [
+       "27",
+       "Rare plant(s)"
+      ],
+      [
+       "28",
+       "Red Wizard"
+      ],
+      [
+       "29-31",
+       "Snake, constrictor"
+      ],
+      [
+       "32",
+       "Snake, giant constrictor"
+      ],
+      [
+       "33",
+       "Snake, giant poisonous"
+      ],
+      [
+       "34-36",
+       "Spiders"
+      ],
+      [
+       "37-40",
+       "Statue of Ubtao"
+      ],
+      [
+       "41-44",
+       "Stirges"
+      ],
+      [
+       "45",
+       "Su-monsters"
+      ],
+      [
+       "46",
+       "Swarms of bats"
+      ],
+      [
+       "47-49",
+       "Swarms of insects"
+      ],
+      [
+       "50",
+       "Tri-flower frond"
+      ],
+      [
+       "51",
+       "Troll"
+      ],
+      [
+       "52-63",
+       "Undead, ghouls"
+      ],
+      [
+       "64-67",
+       "Undead, skeletons"
+      ],
+      [
+       "68-70",
+       "Undead, specter"
+      ],
+      [
+       "71-73",
+       "Undead, wight"
+      ],
+      [
+       "74-85",
+       "Undead, zombies"
+      ],
+      [
+       "86-87",
+       "Vegepygmies"
+      ],
+      [
+       "88-89",
+       "Wereboar"
+      ],
+      [
+       "90-91",
+       "Weretiger"
+      ],
+      [
+       "92",
+       "Winterscape"
+      ],
+      [
+       "93-96",
+       "Yellow musk creeper and zombies"
+      ],
+      [
+       "97-98",
+       "Yuan-ti"
+      ],
+      [
+       "99-00",
+       "Zorbos"
+      ]
+     ]
+    },
+    {
+     "name": "Wilderness Encounters: Mountains",
+     "columns": [
+      "d100",
+      "Encounter"
+     ],
+     "rows": [
+      [
+       "01-11",
+       "Aarakocra"
+      ],
+      [
+       "12-17",
+       "Albino dwarves"
+      ],
+      [
+       "18-20",
+       "Apes"
+      ],
+      [
+       "21-22",
+       "Baboons"
+      ],
+      [
+       "23-25",
+       "Cache"
+      ],
+      [
+       "26-27",
+       "Chwinga"
+      ],
+      [
+       "28-29",
+       "Cyclops"
+      ],
+      [
+       "30-38",
+       "Dinosaurs, pteranodon"
+      ],
+      [
+       "39-42",
+       "Dinosaurs, quetzalcoatlus"
+      ],
+      [
+       "43-45",
+       "Dragon, red"
+      ],
+      [
+       "46-47",
+       "Emerald Enclave"
+      ],
+      [
+       "48-50",
+       "Explorer, dead"
+      ],
+      [
+       "51-53",
+       "Explorers"
+      ],
+      [
+       "54-59",
+       "Flying monkeys"
+      ],
+      [
+       "60-61",
+       "Flying snakes"
+      ],
+      [
+       "62",
+       "Giant boars"
+      ],
+      [
+       "63",
+       "Giant lizards"
+      ],
+      [
+       "64-65",
+       "Giant wasps"
+      ],
+      [
+       "66-70",
+       "Girallons"
+      ],
+      [
+       "71-73",
+       "Night hag"
+      ],
+      [
+       "74-80",
+       "Pterafolk"
+      ],
+      [
+       "81",
+       "Red Wizard"
+      ],
+      [
+       "82-84",
+       "Snake, giant poisonous"
+      ],
+      [
+       "85-87",
+       "Stirges"
+      ],
+      [
+       "88-90",
+       "Swarms of bats"
+      ],
+      [
+       "91-92",
+       "Tabaxi hunter"
+      ],
+      [
+       "93-97",
+       "Troll"
+      ],
+      [
+       "98-00",
+       "Wereboar"
+      ]
+     ]
+    },
+    {
+     "name": "Wilderness Encounters: Rivers",
+     "columns": [
+      "d100",
+      "Encounter"
+     ],
+     "rows": [
+      [
+       "01-03",
+       "Aarakocra"
+      ],
+      [
+       "04-07",
+       "Aldani"
+      ],
+      [
+       "08-09",
+       "Artus Cimber"
+      ],
+      [
+       "10",
+       "Assassin vines"
+      ],
+      [
+       "11-12",
+       "Cache"
+      ],
+      [
+       "13-15",
+       "Cannibals"
+      ],
+      [
+       "16-18",
+       "Chwinga"
+      ],
+      [
+       "19-23",
+       "Crocodiles"
+      ],
+      [
+       "24",
+       "Dinosaurs, brontosaurus"
+      ],
+      [
+       "25-26",
+       "Dinosaurs, dimetrodon"
+      ],
+      [
+       "27-28",
+       "Dinosaurs, hadrosaurus"
+      ],
+      [
+       "29-31",
+       "Dinosaurs, plesiosaurus"
+      ],
+      [
+       "32-34",
+       "Dinosaurs, pteranodon"
+      ],
+      [
+       "35-36",
+       "Dinosaurs, quetzalcoatlus"
+      ],
+      [
+       "37",
+       "Dragon, faerie"
+      ],
+      [
+       "38-40",
+       "Eblis"
+      ],
+      [
+       "41-43",
+       "Emerald Enclave"
+      ],
+      [
+       "44-45",
+       "Explorer, dead"
+      ],
+      [
+       "46-49",
+       "Explorers"
+      ],
+      [
+       "50-51",
+       "Flaming Fist"
+      ],
+      [
+       "52-53",
+       "Flying monkeys"
+      ],
+      [
+       "54-55",
+       "Flying snakes"
+      ],
+      [
+       "56-58",
+       "Giant crocodile"
+      ],
+      [
+       "59-60",
+       "Giant frogs"
+      ],
+      [
+       "61-62",
+       "Giant snapping turtle"
+      ],
+      [
+       "63",
+       "Giant wasps"
+      ],
+      [
+       "64-66",
+       "Grungs"
+      ],
+      [
+       "67",
+       "Jaculis"
+      ],
+      [
+       "68",
+       "Lizardfolk"
+      ],
+      [
+       "69-70",
+       "Mad monkey mist"
+      ],
+      [
+       "71-72",
+       "Pterafolk"
+      ],
+      [
+       "73",
+       "Rare plant(s)"
+      ],
+      [
+       "74",
+       "Red Wizard"
+      ],
+      [
+       "75-76",
+       "Sea hags"
+      ],
+      [
+       "77-79",
+       "Snake, constrictor"
+      ],
+      [
+       "80",
+       "Snake, giant constrictor"
+      ],
+      [
+       "81",
+       "Statue of Ubtao"
+      ],
+      [
+       "82-83",
+       "Stirges"
+      ],
+      [
+       "84-85",
+       "Swarms of insects"
+      ],
+      [
+       "86-91",
+       "Swarms of quippers"
+      ],
+      [
+       "92-93",
+       "Tabaxi hunter"
+      ],
+      [
+       "94",
+       "Undead, ghouls"
+      ],
+      [
+       "95",
+       "Undead, skeletons"
+      ],
+      [
+       "96",
+       "Undead, zombies"
+      ],
+      [
+       "97-98",
+       "Yuan-ti"
+      ],
+      [
+       "99-00",
+       "Zhentarim"
+      ]
+     ]
+    },
+    {
+     "name": "Wilderness Encounters: Ruins",
+     "columns": [
+      "d100",
+      "Encounter"
+     ],
+     "rows": [
+      [
+       "01-02",
+       "Albino dwarves"
+      ],
+      [
+       "03",
+       "Almiraj"
+      ],
+      [
+       "04-06",
+       "Apes"
+      ],
+      [
+       "07-08",
+       "Artus Cimber"
+      ],
+      [
+       "09-12",
+       "Assassin vines"
+      ],
+      [
+       "13-14",
+       "Baboons"
+      ],
+      [
+       "15-18",
+       "Cache"
+      ],
+      [
+       "19",
+       "Chwinga"
+      ],
+      [
+       "20-21",
+       "Cyclops"
+      ],
+      [
+       "22",
+       "Dinosaurs, deinonychus"
+      ],
+      [
+       "23",
+       "Dinosaurs, velociraptor"
+      ],
+      [
+       "24-26",
+       "Emerald Enclave"
+      ],
+      [
+       "27-28",
+       "Explorer, dead"
+      ],
+      [
+       "29-31",
+       "Explorers"
+      ],
+      [
+       "32-33",
+       "Flail snail"
+      ],
+      [
+       "34-36",
+       "Flaming Fist"
+      ],
+      [
+       "37-38",
+       "Flying monkeys"
+      ],
+      [
+       "39",
+       "Flying snakes"
+      ],
+      [
+       "40-41",
+       "Frost giants"
+      ],
+      [
+       "42",
+       "Giant lizards"
+      ],
+      [
+       "43-45",
+       "Giant scorpions"
+      ],
+      [
+       "46-48",
+       "Giant wasps"
+      ],
+      [
+       "49-50",
+       "Girallons"
+      ],
+      [
+       "51-52",
+       "Goblins"
+      ],
+      [
+       "53-54",
+       "Jaculis"
+      ],
+      [
+       "55-57",
+       "Kamadans"
+      ],
+      [
+       "58",
+       "Lizardfolk"
+      ],
+      [
+       "59-60",
+       "Mad monkey mist"
+      ],
+      [
+       "61",
+       "Night hag"
+      ],
+      [
+       "62",
+       "Rare plant(s)"
+      ],
+      [
+       "63",
+       "Red Wizard"
+      ],
+      [
+       "64-66",
+       "Snake, giant poisonous"
+      ],
+      [
+       "67-68",
+       "Spiders"
+      ],
+      [
+       "69-73",
+       "Statue of Ubtao"
+      ],
+      [
+       "74-75",
+       "Stirges"
+      ],
+      [
+       "76-77",
+       "Swarms of bats"
+      ],
+      [
+       "78",
+       "Tabaxi hunter"
+      ],
+      [
+       "79-80",
+       "Tri-flower frond"
+      ],
+      [
+       "81",
+       "Troll"
+      ],
+      [
+       "82-84",
+       "Undead, ghouls"
+      ],
+      [
+       "85-87",
+       "Undead, skeletons"
+      ],
+      [
+       "88-89",
+       "Undead, specter"
+      ],
+      [
+       "90-91",
+       "Undead, wight"
+      ],
+      [
+       "92-93",
+       "Undead, zombies"
+      ],
+      [
+       "94",
+       "Weretiger"
+      ],
+      [
+       "95",
+       "Winterscape"
+      ],
+      [
+       "96",
+       "Yellow musk creeper and zombies"
+      ],
+      [
+       "97-98",
+       "Yuan-ti"
+      ],
+      [
+       "99-00",
+       "Zhentarim"
+      ]
+     ]
+    },
+    {
+     "name": "Wilderness Encounters: Swamp",
+     "columns": [
+      "d100",
+      "Encounter"
+     ],
+     "rows": [
+      [
+       "01-10",
+       "Aldani"
+      ],
+      [
+       "11",
+       "Artus Cimber"
+      ],
+      [
+       "12-14",
+       "Assassin vines"
+      ],
+      [
+       "15-16",
+       "Chwinga"
+      ],
+      [
+       "17-21",
+       "Crocodiles"
+      ],
+      [
+       "22",
+       "Dinosaurs, allosaurus"
+      ],
+      [
+       "23",
+       "Dinosaurs, ankylosaurus"
+      ],
+      [
+       "24-25",
+       "Dinosaurs, brontosaurus"
+      ],
+      [
+       "26-30",
+       "Dinosaurs, dimetrodon"
+      ],
+      [
+       "31-33",
+       "Dinosaurs, hadrosaurus"
+      ],
+      [
+       "34-35",
+       "Dinosaurs, pteranodon"
+      ],
+      [
+       "36-39",
+       "Eblis"
+      ],
+      [
+       "40-41",
+       "Explorer, dead"
+      ],
+      [
+       "42-45",
+       "Explorers"
+      ],
+      [
+       "46-47",
+       "Flail snail"
+      ],
+      [
+       "48-50",
+       "Flying snakes"
+      ],
+      [
+       "51-53",
+       "Giant crocodile"
+      ],
+      [
+       "54-56",
+       "Giant frogs"
+      ],
+      [
+       "57-58",
+       "Giant lizards"
+      ],
+      [
+       "59-60",
+       "Giant snapping turtle"
+      ],
+      [
+       "61-62",
+       "Giant wasps"
+      ],
+      [
+       "63-64",
+       "Grungs"
+      ],
+      [
+       "65-66",
+       "Lizardfolk"
+      ],
+      [
+       "67-69",
+       "Mad monkey mist"
+      ],
+      [
+       "70",
+       "Mephits"
+      ],
+      [
+       "71",
+       "Night hag"
+      ],
+      [
+       "72",
+       "Rare plant(s)"
+      ],
+      [
+       "73-76",
+       "Shambling mound"
+      ],
+      [
+       "77-80",
+       "Snake, constrictor"
+      ],
+      [
+       "81-82",
+       "Snake, giant constrictor"
+      ],
+      [
+       "83-85",
+       "Statue of Ubtao"
+      ],
+      [
+       "86-87",
+       "Stirges"
+      ],
+      [
+       "88-89",
+       "Swarms of bats"
+      ],
+      [
+       "90-94",
+       "Swarms of insects"
+      ],
+      [
+       "95",
+       "Undead, ghouls"
+      ],
+      [
+       "96-97",
+       "Undead, skeletons"
+      ],
+      [
+       "98",
+       "Undead, zombies"
+      ],
+      [
+       "99",
+       "Yellow musk creeper and zombies"
+      ],
+      [
+       "00",
+       "Yuan-ti"
+      ]
+     ]
+    },
+    {
+     "name": "Wilderness Encounters: Wasteland",
+     "columns": [
+      "d100",
+      "Encounter"
+     ],
+     "rows": [
+      [
+       "01",
+       "Artus Cimber"
+      ],
+      [
+       "02-05",
+       "Cache"
+      ],
+      [
+       "06-09",
+       "Dragon, red"
+      ],
+      [
+       "10-18",
+       "Explorer, dead"
+      ],
+      [
+       "19",
+       "Explorers"
+      ],
+      [
+       "20-37",
+       "Firenewts"
+      ],
+      [
+       "38-45",
+       "Giant scorpions"
+      ],
+      [
+       "46-54",
+       "Magmins"
+      ],
+      [
+       "55-71",
+       "Mephits"
+      ],
+      [
+       "72-78",
+       "Night hag"
+      ],
+      [
+       "79",
+       "Statue of Ubtao"
+      ],
+      [
+       "80-83",
+       "Troll"
+      ],
+      [
+       "84-85",
+       "Undead, ghouls"
+      ],
+      [
+       "86-95",
+       "Undead, skeletons"
+      ],
+      [
+       "96-97",
+       "Undead, wight"
+      ],
+      [
+       "98",
+       "Undead, zombies"
+      ],
+      [
+       "99-00",
+       "Zhentarim"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 194
+   },
+   "also": [
+    {
+     "book": "tomb-of-annihilation",
+     "page": 195
+    },
+    {
+     "book": "tomb-of-annihilation",
+     "page": 196
+    },
+    {
+     "book": "tomb-of-annihilation",
+     "page": 41
+    }
+   ]
   },
   {
    "id": "aw-up-will-level-1",

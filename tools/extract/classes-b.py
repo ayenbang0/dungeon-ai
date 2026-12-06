@@ -141,10 +141,11 @@ PB = ["+2"] * 4 + ["+3"] * 4 + ["+4"] * 4 + ["+5"] * 4 + ["+6"] * 4
 def table(cols, feats, extra):
     """Build 20 rows: [ordinal, prof bonus, *feats-or-blank, *extra-cols]."""
     # The Features cell goes where the book's table prints it (Rogue and Sorcerer show their resource column first).
+    # Empty cells (no slot, no spells known yet) print as an em dash in the books, so 0 becomes EM.
     fi = cols.index("Features")
     out = []
     for i in range(20):
-        cells = [str(v) for v in extra[i]]
+        cells = [EM if str(v) in ("0", "") else str(v) for v in extra[i]]
         cells.insert(fi - 2, feats[i] if feats[i] else EM)
         out.append([ORD[i], PB[i]] + cells)
     return {"columns": cols, "rows": out}
@@ -182,8 +183,9 @@ SNEAK = ["1d6", "1d6", "2d6", "2d6", "3d6", "3d6", "4d6", "4d6", "5d6", "5d6",
          "6d6", "6d6", "7d6", "7d6", "8d6", "8d6", "9d6", "9d6", "10d6", "10d6"]
 ROG_EXTRA = [[SNEAK[i]] for i in range(20)]
 
+# Book table (PHB PDF p.101, image-checked): level 5 is blank, level 6 is "Sorcerous Origin feature".
 SORC_FEATS = ["Spellcasting, Sorcerous Origin", "Font of Magic", "Metamagic",
-              "Ability Score Improvement", "Sorcerous Origin feature", "",
+              "Ability Score Improvement", "", "Sorcerous Origin feature",
               "", "Ability Score Improvement", "", "Metamagic", "",
               "Ability Score Improvement", "", "Sorcerous Origin feature", "",
               "Ability Score Improvement", "Metamagic", "Sorcerous Origin feature",
@@ -208,7 +210,7 @@ WIZ_FEATS = ["Spellcasting, Arcane Recovery", "Arcane Tradition", "",
              "Ability Score Improvement", "", "Arcane Tradition feature", "",
              "Ability Score Improvement", "", "Arcane Tradition feature", "",
              "Ability Score Improvement", "", "Spell Mastery",
-             "Ability Score Improvement", "Signature Spells"]
+             "Ability Score Improvement", "Signature Spell"]  # table prints the singular (PHB p.114); feature heading is plural
 WIZ_EXTRA = [[WIZ_CANTRIPS[i]] + FULL[i] for i in range(20)]
 
 ART_FEATS = ["Magical Tinkering, Spellcasting", "Infuse Item",
@@ -223,6 +225,25 @@ ART_INF = [EM, 4, 4, 4, 4, 6, 6, 6, 6, 8, 8, 8, 8, 10, 10, 10, 10, 12, 12, 12]
 ART_ITEMS = [EM, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6]
 ART_EXTRA = [[ART_INF[i], ART_ITEMS[i], ART_CANTRIPS[i]] + half_caster([2, 0, 0, 0, 0])[i]
              for i in range(20)]
+
+
+def _norm(x):
+    return re.sub(r"[^a-z0-9 ]", "", x.lower().replace("\u2019", "'")).strip()
+
+
+def check_table_features(cls, table_, feats):
+    """Every feature named in the book table's Features cell must have a feature entry at that level
+    (e.g. "Brutal Critical (1 die)" matches "Brutal Critical"; "Signature Spell" matches "Signature Spells")."""
+    fi = table_["columns"].index("Features")
+    for lvl, row in enumerate(table_["rows"], start=1):
+        cell = row[fi]
+        if cell in ("", EM):
+            continue
+        names = [_norm(f["name"]) for f in feats if f["level"] == lvl]
+        for tok in [t.strip() for t in cell.split(", ")]:
+            t = _norm(tok)
+            ok = any(t == n or t.startswith(n + " ") or n.startswith(t) for n in names)
+            assert ok, "%s level %d: table feature %r has no feature entry" % (cls, lvl, tok)
 
 
 def build():
@@ -378,6 +399,7 @@ def build():
 
     entries = []
     for name, book, page, die in CLASSES:
+        check_table_features(name, meta[name]["progressionTable"], summaries[name.lower()]["features"])
         m = meta[name]
         assert m["hitDie"] == die
         srcbook = TCE if name == "Artificer" else PHB

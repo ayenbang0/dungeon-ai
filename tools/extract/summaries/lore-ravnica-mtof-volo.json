@@ -38,19 +38,29 @@
  "Beneath the Streets": {
   "d": [
    [
-    "The Undercity",
-    "Sewers, Oceti Sakina? No: ancient ruins, Golgari tunnels, and forgotten wards honeycomb the depths."
+    "City works",
+    "The Izzet build and maintain them; Golgari farm fungus and scavenge there, and Orzhov vaults, Dimir hideouts and Simic laboratories are hidden among them."
    ],
    [
-    "Dangers",
-    "Monsters, deserters, and guild secrets hide below; few patrols venture far down."
+    "Undercity",
+    "The Golgari realm beneath the works, reached through places such as Deadbridge Chasm, with waste dumped into subterranean oceans."
    ]
   ],
-  "s": "Below Ravnica's streets lies a lightless underworld of sewers, ruins, and Golgari warrens few dare explore.",
+  "s": "Below Ravnica's streets lie the city works (sewers, pipe and transit tunnels) and, deeper, the undercity, home to creatures that shun the surface.",
   "t": [
    "undercity",
    "underground",
    "ravnica"
+  ],
+  "a": [
+   [
+    "guildmasters-guide-to-ravnica",
+    103
+   ],
+   [
+    "guildmasters-guide-to-ravnica",
+    122
+   ]
   ]
  },
  "Borborygmos": {
@@ -418,25 +428,28 @@
   ]
  },
  "Krenko's Way": {
+  "s": "A short introductory adventure for four to six 1st-level characters set in the Tenth District: the goblin mob boss Krenko has escaped custody, and the party is asked to bring him back quietly.",
   "d": [
    [
-    "Premise",
-    "Goblin boss Krenko hires the party, then betrays them; guild agents entangle the fallout."
+    "Background",
+    "Krenko built a loyal goblin gang and fought a turf war with the rival Shattergang Brothers, who blame him for the death of their youngest brother; the Boros jailed him, but he escaped during a transfer to an Azorius prison with help from a guild patron the DM picks."
    ],
    [
-    "Structure",
-    "A street-level introductory adventure through the Tenth District's gangs and guilds."
-   ],
-   [
-    "Villain",
-    "Krenko leads a goblin mob whose ambitions spark gang war in the precincts."
+    "Plot",
+    "Nassius Ven of the Chamber of the Guildpact summons the party at Sawtooth Prison; they retrace the transfer, question guards and contacts, may be tailed by Shattergang goblins, and finally confront Krenko at a canal-side warehouse."
    ]
   ],
-  "s": "Introductory Ravnica adventure where goblin boss Krenko's gang war drags heroes into guild politics.",
   "t": [
    "adventure",
    "krenko",
-   "goblins"
+   "goblins",
+   "tenth-district"
+  ],
+  "a": [
+   [
+    "guildmasters-guide-to-ravnica",
+    162
+   ]
   ]
  },
  "Niv-Mizzet": {
@@ -461,22 +474,24 @@
   "d": [
    [
     "The Living Guildpact",
-    "Planeswalker Jace Beleren once embodied the Guildpact, judging guild disputes."
+    "Any law Jace confirms becomes magically binding, and keeping the guilds in balance falls to him."
    ],
    [
-    "Visitors",
-    "Walkers like Vraska, Ral Zarek, and Kaya meddle in guild politics for hidden masters."
-   ],
-   [
-    "Danger",
-    "Planar travelers bring cosmic threats that dwarf ordinary guild rivalries."
+    "Absence",
+    "While he is away with other Planeswalkers the guilds slide back into feuding; his office in the Chamber of the Guildpact is seldom used."
    ]
   ],
-  "s": "Wandering planeswalkers, including the Living Guildpact, entangle Ravnica in multiversal schemes.",
+  "s": "Jace Beleren, incarnation of the new Guildpact as the Living Guildpact, is a Planeswalker who travels between worlds; his long absences leave Ravnica to fend for itself.",
   "t": [
    "planeswalkers",
    "jace",
    "guildpact"
+  ],
+  "a": [
+   [
+    "guildmasters-guide-to-ravnica",
+    104
+   ]
   ]
  },
  "Precinct Five": {
@@ -767,7 +782,7 @@
   "d": [
    [
     "Moradin",
-    "The Soul-Forger fathers the dwarven gods and teaches creation through patient craft."
+    "Primary deity of the dwarves and the epitome of all they strive to be; the rest of the Mordinsamman are the first dwarves, whose labors nearly matched his skill."
    ],
    [
     "The Pantheon",
@@ -836,21 +851,27 @@
   ]
  },
  "Glasya": {
+  "s": "Rebellious daughter of Asmodeus who rules Malbolge, the prison layer of the Nine Hells: its warden and also the Hells' most notorious criminal.",
   "d": [
    [
-    "Princess of Hell",
-    "Asmodeus's daughter Glasya rules Malbolge, weaponizing scam, blackmail, and pampered cruelty."
+    "Counterfeit coin",
+    "She bought souls in Minauros with lead transmuted to gold and minted as coin; because no law covered a coin after minting, Asmodeus could not punish her, so he made her an archdevil to tie her down."
    ],
    [
-    "Cult",
-    "Her cultists run criminal networks, trading secrets and ruin with a smile."
+    "Sphere of influence",
+    "She may lure souls only through contracts and legal loopholes, helping petitioners get power, money or love within the letter of the law, and helping souls slip out of bargains with other archdevils."
    ]
   ],
-  "s": "Asmodeus's daughter and archdevil of Malbolge, mistress of crime, blackmail, and indulgence.",
   "t": [
+   "devil",
    "archdevil",
-   "glasya",
-   "crime"
+   "malbolge"
+  ],
+  "a": [
+   [
+    "mordenkainen-s-tome-of-foes",
+    16
+   ]
   ]
  },
  "Graz'zt": {
@@ -1316,39 +1337,60 @@
   ]
  },
  "Dangwaru": {
+  "s": "The Typhoon Palace, a multilevel stone palace with terraces cut into the mountainside, built by tortles almost a century ago for a shipwrecked sea captain; its name loosely means 'high home' in Aquan.",
   "d": [
    [
-    "The Palace",
-    "A ruined cliffside palace built for a sea goddess, now monster-haunted and overgrown."
+    "Origins",
+    "The captain worshiped a sea goddess; she and her crew lived there for the rest of their lives, the last dying more than fifty years ago, and no one remembers her name."
    ],
    [
-    "Rite",
-    "Young tortles brave its halls as a rite of passage; few return unchanged."
+    "Today",
+    "Built to resist storms and quakes, it is damaged mostly by neglect. Young tortles poke around for treasure but are usually frightened off by strange sounds and shadowy shapes; some areas hold wards that anyone wearing a holy symbol of Umberlee can pass."
+   ],
+   [
+    "Access",
+    "A trail climbs south from Ahoyhoy up the mountainside to the palace."
    ]
   ],
-  "s": "A fallen seaside palace of the Snout, holy ruin and proving ground of young tortles.",
   "t": [
    "dangwaru",
+   "typhoon-palace",
    "ruin",
-   "snout"
+   "snout-of-omgar"
+  ],
+  "a": [
+   [
+    "the-tortle-package",
+    2
+   ],
+   [
+    "the-tortle-package",
+    11
+   ]
   ]
  },
  "Elemental Evil": {
+  "s": "The cosmic threat of evil elemental powers that reaches the Forgotten Realms in the adventure Princes of the Apocalypse; the EEPC supplies player options for that campaign.",
   "d": [
    [
-    "The Threat",
-    "Cults of the Elder Elemental Eye summon princes of fire, water, earth, and air."
+    "Cover scene",
+    "The book's art shows the Harper wizard Zelraun Roaringhorn standing against the Air Prophet Aerisi Kalinoth and the Cult of Howling Hatred."
    ],
    [
-    "Princes",
-    "Olhydra, Yan-C-Bin, Imix, and Ogremoch each promise devastation through their element."
+    "Named princes",
+    "Other books name Ogremoch, evil Prince of Elemental Earth; Olhydra, evil Princess of Elemental Water; and Imix, Prince of Evil Fire."
    ]
   ],
-  "s": "Ancient cults bent on unleashing elemental princes to drown, burn, and bury the Realms.",
   "t": [
    "elemental-evil",
    "cults",
    "princes"
+  ],
+  "a": [
+   [
+    "elemental-evil-player-s-companion",
+    4
+   ]
   ]
  },
  "Giants of the Realms": {
@@ -1450,35 +1492,45 @@
   ]
  },
  "Imix": {
+  "s": "The Prince of Evil Fire, revered by firenewts, whose worship makes them aggressive, wrathful and cruel.",
   "d": [
    [
-    "Prince of Fire",
-    "Imix the Fire Lord dreams of a world consumed in endless flame."
-   ],
-   [
-    "Cult",
-    "His Eternal Flame cultists burn villages as offerings to their cinder prince."
+    "Firenewt worship",
+    "Firenewt warlocks of Imix teach that fury in battle can leave a warrior 'touched by the Fire Lord'; they send warriors raiding, take the best loot as a tithe to Imix, and sacrifice useless prisoners to him before eating them."
    ]
   ],
-  "s": "Elemental Prince of Evil Fire, a living inferno worshipped by ash-bringing cultists.",
   "t": [
    "imix",
    "fire",
    "prince"
+  ],
+  "src": [
+   "volo-s-guide-to-monsters",
+   143
+  ],
+  "a": [
+   [
+    "tomb-of-annihilation",
+    220
+   ],
+   [
+    "tomb-of-annihilation",
+    63
+   ]
   ]
  },
  "Kobolds": {
   "d": [
    [
     "Little Dragons",
-    "Kobolds revere dragons, digging warrens and traps to serve and emulate them."
+    "Kobolds revere dragons and the tribe; they work together on tasks no single kobold could manage."
    ],
    [
-    "Cunning",
-    "Weak alone, they overwhelm foes with tunnels, ambushes, and fanatical numbers."
+    "Warrens",
+    "Intricate tunnels and traps let them hold off foes many times their size; even a cowardly kobold may sacrifice itself to collapse a tunnel and save the tribe."
    ]
   ],
-  "s": "Trap-digging dragon-worshippers whose cowardice turns to fanatical courage in the pack.",
+  "s": "Often dismissed as cowardly and weak, kobolds are dragon-revering tunnel builders with a strong tribal structure that values the tribe above any one member.",
   "t": [
    "kobolds",
    "dragons",
@@ -1508,53 +1560,66 @@
   ]
  },
  "Ogremoch": {
+  "s": "The evil Prince of Elemental Earth; shards of rock left in his wake slowly grow into gargoyles, which share his hatred of elemental air and of aarakocra.",
   "d": [
    [
-    "Prince of Earth",
-    "Ogremoch the Stone Tyrant grinds kingdoms beneath avalanches and quakes."
+    "Gargoyles",
+    "He does not create gargoyles on purpose; they are a manifestation of his evil, and on their home plane they carve earth motes that he hurls into Aaqa, home of the aarakocra and the Wind Dukes."
    ],
    [
-    "Cult",
-    "His Black Earth cultists topple keeps and bury the surface world."
+    "Stolen heart",
+    "Gnome lore says the god Callarduran stole and polished Ogremoch's heart into a magic stone, and that theft turned Ogremoch to evil."
    ]
   ],
-  "s": "Elemental Prince of Evil Earth, a mountain of malice worshipped by quake-bringing cultists.",
   "t": [
    "ogremoch",
    "earth",
    "prince"
+  ],
+  "src": [
+   "monster-manual",
+   141
+  ],
+  "a": [
+   [
+    "elemental-evil-player-s-companion",
+    4
+   ],
+   [
+    "mordenkainen-s-tome-of-foes",
+    112
+   ]
   ]
  },
  "Olhydra": {
-  "d": [
-   [
-    "Princess of Water",
-    "Olhydra the Crushing Wave dreams of drowning the world in endless ocean."
-   ],
-   [
-    "Cult",
-    "Her Crushing Wave cultists flood valleys and sacrifice sailors to the deep."
-   ]
-  ],
-  "s": "Elemental Princess of Evil Water, a drowning tide worshipped by flood-bringing cultists.",
+  "s": "The evil Princess of Elemental Water; some krakens ally with her and use her cultists to enforce their will on land and sea.",
+  "d": [],
   "t": [
    "olhydra",
    "water",
    "princess"
+  ],
+  "src": [
+   "monster-manual",
+   197
   ]
  },
  "Orcs": {
   "d": [
    [
-    "Godsworn",
-    "Orcs live under Gruumsh's curse, sworn to endless war against elves and all rivals."
+    "Gods",
+    "Bahgtru and Ilneval lead raiders; the weak serve Yurtrus and Shargaas deep in the den; priestesses of Luthic raise the young and see the old into death."
    ],
    [
-    "Strongholds",
-    "Tribal strongholds breed warriors who raid to prove strength and feed the horde."
+    "Chosen of Gruumsh",
+    "Gruumsh picks proven warriors with a dream or vision; the touched may go mad or rise to lead."
+   ],
+   [
+    "Nishrek",
+    "Orcs who die with honor join Gruumsh's army in Nishrek on Acheron, fighting Maglubiyet's goblinoids forever."
    ]
   ],
-  "s": "War-driven tribes bound to Gruumsh's wrath, raiding to prove strength and claim the world.",
+  "s": "Savage tribes driven by fear of their gods: Gruumsh One-Eye, who made them, pushes them to multiply and take revenge on elves, humans and dwarves.",
   "t": [
    "orcs",
    "gruumsh",
@@ -1564,19 +1629,23 @@
  "Sigil, the City of Doors": {
   "d": [
    [
-    "The Cage",
-    "A torus city floating above the Spire, pierced by portals to everywhere."
+    "Trade",
+    "The city deals briskly in planar information and portal keys."
    ],
    [
     "The Lady",
-    "The silent Lady of Pain bars gods and keeps Sigil's uneasy neutrality."
+    "The Lady of Pain is as old as gods and her purposes are unknown even to Sigil's sages."
    ]
   ],
-  "s": "The portal-city at reality's center, neutral ground ruled by the enigmatic Lady of Pain.",
+  "s": "Ring-shaped city floating above the Spire at the center of the Outlands, full of portals to every plane and ruled by the inscrutable Lady of Pain.",
   "t": [
    "sigil",
    "portals",
    "planes"
+  ],
+  "src": [
+   "dungeon-master-s-guide",
+   68
   ]
  },
  "The Abyss": {
@@ -1744,15 +1813,19 @@
  "The Shadowfell": {
   "d": [
    [
-    "Mirror Dark",
-    "A bleak echo of the world where sorrow pools and the Raven Queen reigns."
+    "Shadow crossings",
+    "Gloomy places such as crypts, graves and battlefields where the veil is so thin creatures can walk between planes; they open only in darkness."
    ],
    [
-    "Danger",
-    "Despair clings; undead and worse stalk its gray wastes."
+    "Domains of Dread",
+    "Remote demiplanes the Dark Powers made as prisons for evil 'darklords' such as Strahd von Zarovich of Barovia, trapping innocents there too."
+   ],
+   [
+    "Despair",
+    "Optional rule: a non-native may have to make a DC 10 Wisdom save, usually no more than once per day, or suffer a despair effect rolled on a d6."
    ]
   ],
-  "s": "The grim shadow-echo of the world, steeped in sorrow and ruled by the Raven Queen.",
+  "s": "The Plane of Shadow: a dark, colorless echo of the Material Plane where shadow dragons and undead roam and hope fades.",
   "t": [
    "shadowfell",
    "undead",
@@ -1760,35 +1833,54 @@
   ]
  },
  "The Snout of Omgar": {
+  "s": "An island off southern Chult, once the tip of the Omgar peninsula until the Spellplague broke it off; local tortles claimed it, the narrow strait keeping out mainland predators.",
   "d": [
    [
-    "The Island",
-    "A Chultan isle cut off by upheaval, where tortles built a quiet haven."
+    "Land",
+    "Rain forest covers the flat northwest, ringed by grassy hills to the north, beaches east and west, and mountains to the south; the tortle fort of Ahoyhoy sits on the west coast where forest meets mountains."
    ],
    [
     "History",
-    "Tortles sheltered shipwrecked strangers, then watched a sea-goddess cult rise and fall."
+    "Tortles rescued the crew of a pirate ship wrecked by a typhoon. Its captain, a cleric of Umberlee, won them over with her magic and stories and had them spend a decade building Dangwaru, secretly a temple to her goddess; her followers later died off and the palace fell to ruin."
+   ],
+   [
+    "Hooks",
+    "Characters may be shipwrecked there, sent by Fort Beluarian's commander Liara Portyr to scout the palace ruins, hired by merchant prince Zhanthi (who offers 1,000 gp) to survey its landmarks after a yuan-ti spy was found carrying its map, or sent after the missing Volo, who washed ashore there."
    ]
   ],
-  "s": "A remote Chultan island haven of the tortles, shaped by shipwrecks and a fallen goddess cult.",
   "t": [
-   "snout",
+   "snout-of-omgar",
    "chult",
-   "island"
+   "island",
+   "tortles"
+  ],
+  "a": [
+   [
+    "the-tortle-package",
+    5
+   ]
   ]
  },
  "Tortle Customs and Beliefs": {
+  "s": "Tortles hatch near sandy coasts, are orphaned within a year, live as roaming wilderness survivalists, and only near the end of life mate and guard their eggs in a walled compound.",
   "d": [
    [
-    "Wanderlust",
-    "Young tortles roam far to test themselves, returning home to raise families."
+    "Life Cycle",
+    "The old parents spend the rest of their lives guarding the eggs and telling stories; the young inherit their tools and weapons, then each sets out alone, later feeling an urge to wander far and come back with tales and new skills."
    ],
    [
     "Faith",
-    "They honor kindly gods of sun and sea, valuing hospitality and simple courage."
+    "They have no pantheon of their own and adopt gods of other peoples whose stories appeal to them; they see the sun and moon as watchful eyes, feel uneasy when neither is in the sky or when underground, and favor days when both are visible for risky ventures."
+   ],
+   [
+    "Outlook",
+    "'We wear our homes on our backs': settlements are meeting and trading places rather than homes worth dying for. Tortles admire simple beauty, love learning crafts and building, and seek friends of other races."
+   ],
+   [
+    "Names",
+    "Short names of up to two syllables, not tied to gender, with no family names; a tortle may change its name many times."
    ]
   ],
-  "s": "Tortle life of wandering youth, hospitable adulthood, and reverence for sun, sea, and kin.",
   "t": [
    "tortles",
    "customs",
@@ -1796,39 +1888,32 @@
   ]
  },
  "Tortle Guides": {
+  "s": "Three tortles who can be hired as wilderness guides in Chult: Eeyal out of Fort Beluarian, Kwilgok in Port Nyanzaru (who works for merchant prince Jobal), and Mudgraw at Ahoyhoy.",
   "d": [
    [
-    "Helpers",
-    "Three veteran tortle guides aid jungle expeditions with lore, muscle, and steady calm."
+    "Eeyal",
+    "A careful 17-year-old artisan who walked from the Snout to Fort Beluarian, wears goggles she made against volcanic ash, carries all her own gear, avoids going underground, and charges 5 gp a day or 40 gp a tenday paid in advance."
    ],
    [
-    "Role",
-    "They serve parties exploring Chult and the Snout as wilderness guides and guards."
+    "Kwilgok",
+    "A 26-year-old former dock repairer and dinosaur racer who rides an ankylosaurus named Deadly Treasure; honest but unwilling to take risks for clients, he charges 6 gp a day with 30 days paid up front and gives Jobal a cut."
+   ],
+   [
+    "Mudgraw",
+    "A loud, never-wrong 44-year-old tortle druid who has led trips to Omu, Shilku, and the Heart of Ubtao; he fled a yuan-ti ambush in Omu, now wears a wooden Ubtao holy symbol, and charges 5 gp a day but waives it for a chance to return to Omu."
    ]
   ],
-  "s": "Veteran tortle wilderness guides for hire in Chult, wise in jungle ways and monster lore.",
   "t": [
    "tortles",
    "npcs",
-   "guides"
-  ]
- },
- "Yan-C-Bin": {
-  "d": [
-   [
-    "Prince of Air",
-    "Yan-C-Bin the Howling Hatred scours the earth with endless storms."
-   ],
-   [
-    "Cult",
-    "His Howling Hatred cultists raze steadings with wind, lightning, and flying terror."
-   ]
+   "guides",
+   "chult"
   ],
-  "s": "Elemental Prince of Evil Air, a storm of malice worshipped by sky-reaving cultists.",
-  "t": [
-   "yan-c-bin",
-   "air",
-   "prince"
+  "a": [
+   [
+    "the-tortle-package",
+    5
+   ]
   ]
  },
  "Yuan-ti": {
@@ -1851,6 +1936,177 @@
    "yuan-ti",
    "serpents",
    "infiltration"
+  ]
+ },
+ "Ahoyhoy": {
+  "s": "A tortle fort on a rocky shelf above a beach on the Snout of Omgar's west coast, where tortles gather to socialize, lay eggs, and trade with visitors.",
+  "d": [
+   [
+    "Life There",
+    "It has no government; guests and tortles must behave or be asked to leave. Tortles sleep without roofs, guard the ramparts in shifts, and protect egg areas with rope nets; the druid Mudgraw lives there."
+   ],
+   [
+    "Trade",
+    "Visitors may camp on the beach, and every few months a ship anchors offshore to trade by rowboat."
+   ],
+   [
+    "Trails",
+    "A north trail leads into the jungle to the Mud Pits of Florrb; a south trail climbs to Dangwaru."
+   ]
+  ],
+  "t": [
+   "ahoyhoy",
+   "tortles",
+   "settlement",
+   "snout-of-omgar"
+  ],
+  "a": [
+   [
+    "the-tortle-package",
+    9
+   ]
+  ]
+ },
+ "Diabolical Cults": {
+  "s": "Each archdevil draws cultists who want what that devil offers; devils need cults because they can rarely leave the Nine Hells except through portals or summoning, and Asmodeus decrees what gifts may be granted.",
+  "d": [
+   [
+    "Asmodeus",
+    "All diabolical cult leaders must acknowledge him; the worthiest can drain life from nearby allies."
+   ],
+   [
+    "Baalzebul",
+    "Recruits individuals seeking redemption after a fall from grace."
+   ],
+   [
+    "Dispater",
+    "Trades in secrets and blackmail; his cults plot to replace governments and religious orders."
+   ],
+   [
+    "Fierna",
+    "Draws those who want to control others' emotions or lead fanatical followers."
+   ],
+   [
+    "Geryon",
+    "Draws brutes seeking strength and domination, such as fighting companies and bandit gangs."
+   ],
+   [
+    "Glasya",
+    "Patron of criminals and corrupt nobles who exploit loopholes and turn systems against themselves."
+   ],
+   [
+    "Levistus",
+    "Offers desperate people a single escape from an inevitable fate."
+   ],
+   [
+    "Mammon",
+    "Draws the greedy, including merchants, trade guilds, and duergar."
+   ],
+   [
+    "Mephistopheles",
+    "Draws wizards and spellcasting monsters hungry for arcane power."
+   ],
+   [
+    "Zariel",
+    "Offers martial skill to warriors and refugees in war-torn lands."
+   ]
+  ],
+  "t": [
+   "devils",
+   "cults",
+   "nine-hells"
+  ],
+  "a": [
+   [
+    "mordenkainen-s-tome-of-foes",
+    20
+   ],
+   [
+    "mordenkainen-s-tome-of-foes",
+    21
+   ],
+   [
+    "mordenkainen-s-tome-of-foes",
+    22
+   ]
+  ]
+ },
+ "Princes of the Abyss": {
+  "s": "Demon princes are mighty demons who reshape the Abyss to their whims and dream of remaking the whole cosmos; demons spread like an infection, warping any world where they linger.",
+  "d": [
+   [
+    "Incursion",
+    "Demons that stay in one area (usually no more than six miles on a side) erode the barrier to the Abyss: weak demons take years, a demon prince about a month. Left alone, the site opens a portal that draws in more demons."
+   ],
+   [
+    "Final Phase",
+    "In the fourth and last phase a demon lord arrives, commands the other demons, and strips the world of life; only expelling the lord saves it, otherwise the world becomes another layer of the Abyss."
+   ],
+   [
+    "Layers",
+    "The Abyss is a tangle of small worlds, each shaped by the demon lord that controls it and fought over by rivals."
+   ]
+  ],
+  "t": [
+   "demons",
+   "abyss",
+   "demon-lords"
+  ],
+  "a": [
+   [
+    "mordenkainen-s-tome-of-foes",
+    26
+   ],
+   [
+    "mordenkainen-s-tome-of-foes",
+    27
+   ]
+  ]
+ },
+ "Fiendish Cults": {
+  "s": "A set of four d6 tables for building a random cult devoted to fiends: its goal, its resources, how it is organized, and the hardship it faces.",
+  "d": [
+   [
+    "Goals",
+    "Examples include local political control, killing a rival, taking over a guild, recovering an item useful in the Blood War, revenge, or comfort for the leaders."
+   ],
+   [
+    "Resources",
+    "Examples include a respectable front, a noble family's backing, control of local law officers, a cache of magic, a portal to the Outer Planes, or a renegade fiend as leader."
+   ],
+   [
+    "Organization and Hardship",
+    "Cults may be conspiracies, false fronts, criminal enterprises, infiltration networks, personality cults, or entrenched local traditions, and may suffer infighting, rival cults, leadership murders, or manipulation by a hidden master."
+   ]
+  ],
+  "t": [
+   "cults",
+   "fiends",
+   "tables"
+  ]
+ },
+ "The Elven Outlook": {
+  "s": "Surface elves see the world through an inborn sorrow over their ancestors' break with Corellon and through lifespans of seven centuries or more.",
+  "d": [
+   [
+    "Melancholy",
+    "Their priests hold the rift cannot heal unless Corellon relents, and Corellon holds all elves responsible for Lolth's betrayal while she exists; so elves must live, die, and live again."
+   ],
+   [
+    "The Long View",
+    "Elves rarely value made objects, which decay before they do, but treasure fleeting beauty they can relive in trance; they seldom bond closely with short-lived races, judge character quickly, and are patient to an extreme."
+   ]
+  ],
+  "t": [
+   "elves",
+   "culture",
+   "corellon"
+  ],
+  "a": [
+   [
+    "mordenkainen-s-tome-of-foes",
+    41
+   ]
   ]
  }
 }

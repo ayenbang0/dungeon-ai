@@ -2,7 +2,11 @@
  "unit": "spells-xgte",
  "category": "spells",
  "books": [
-  "xanathar-s-guide-to-everything"
+  "xanathar-s-guide-to-everything",
+  "elemental-evil-player-s-companion",
+  "guildmasters-guide-to-ravnica",
+  "volo-s-guide-to-monsters",
+  "wayfinders-guide-to-eberron"
  ],
  "expected": [
   "Abi-Dalzim's Horrid Wilting",
@@ -129,12 +133,19 @@
       "dice": "12d8",
       "type": "necrotic"
      }
-    ]
+    ],
+    "area": "30-foot cube"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 151
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 15
+    }
+   ]
   },
   {
    "name": "Absorb Elements",
@@ -165,6 +176,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 151
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 15
+    }
+   ],
    "higherLevels": "Extra damage rises by 1d6 for each slot level above 1st."
   },
   {
@@ -203,6 +220,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 151
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 15
+    }
+   ],
    "higherLevels": "Damage rises by 1d8 for each slot level above 2nd."
   },
   {
@@ -224,15 +247,17 @@
     "Ranger"
    ],
    "summary": "Forge a telepathic link with a touched friendly or charmed beast. While you can see each other it understands messages from you and gains attack advantage against foes within 5 feet of you. Breaks if its Intelligence reaches 4 or higher, and ends if you fall unconscious or part beyond a mile.",
-   "mechanics": {
-    "conditions": [
-     "charmed"
-    ]
-   },
+   "mechanics": {},
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 151
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 15
+    }
+   ]
   },
   {
    "name": "Bones of the Earth",
@@ -267,6 +292,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 151
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 15
+    }
+   ],
    "higherLevels": "Conjure two extra pillars for each slot level above 6th."
   },
   {
@@ -303,6 +334,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 151
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 15
+    }
+   ],
    "higherLevels": "Weight limit rises by 5 pounds and damage by 1d8 for each slot level above 1st."
   },
   {
@@ -334,6 +371,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 152
    },
+   "also": [],
    "higherLevels": "Target one extra willing creature for each slot level above 3rd. Each creature can benefit once per long rest."
   },
   {
@@ -353,7 +391,7 @@
     "Warlock",
     "Wizard"
    ],
-   "summary": "One creature within 60 feet fears you until it repeats a Wisdom save as an action on its turns. Constructs and undead are unaffected.",
+   "summary": "One creature you can see that is not a construct or undead makes a Wisdom save or is frightened of you while you concentrate. It repeats the save at the end of each of its turns, ending the fear on a success.",
    "mechanics": {
     "save": "wis",
     "conditions": [
@@ -364,6 +402,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 152
    },
+   "also": [],
    "higherLevels": "Target one extra creature for each slot level above 1st."
   },
   {
@@ -389,7 +428,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 152
-   }
+   },
+   "also": []
   },
   {
    "name": "Chaos Bolt",
@@ -412,12 +452,28 @@
     "attack": "ranged",
     "scaling": {
      "perSlotLevelDice": "1d6"
-    }
+    },
+    "damage": [
+     {
+      "dice": "2d8",
+      "type": "rolled: acid/cold/fire/force/lightning/poison/psychic/thunder"
+     },
+     {
+      "dice": "1d6",
+      "type": "rolled: same type as the 2d8"
+     }
+    ]
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 152
    },
+   "also": [
+    {
+     "book": "guildmasters-guide-to-ravnica",
+     "page": 68
+    }
+   ],
    "higherLevels": "Damage to each target rises by 1d6 of the rolled type for each slot level above 1st."
   },
   {
@@ -451,6 +507,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 152
    },
+   "also": [],
    "higherLevels": "Target one extra creature for each slot level above 4th."
   },
   {
@@ -476,7 +533,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 153
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 16
+    }
+   ]
   },
   {
    "name": "Control Winds",
@@ -506,7 +569,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 153
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 16
+    }
+   ]
   },
   {
    "name": "Create Bonfire",
@@ -542,12 +611,19 @@
       "3d8",
       "4d8"
      ]
-    }
+    },
+    "area": "5-foot cube"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 153
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 16
+    }
+   ]
   },
   {
    "name": "Create Homunculus",
@@ -571,7 +647,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 153
-   }
+   },
+   "also": []
   },
   {
    "name": "Crown of Stars",
@@ -605,6 +682,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 153
    },
+   "also": [],
    "higherLevels": "Conjure two extra motes for each slot level above 7th."
   },
   {
@@ -630,6 +708,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 154
    },
+   "also": [],
    "higherLevels": "Animate two extra corpses for each slot level above 5th."
   },
   {
@@ -660,12 +739,13 @@
       "type": "radiant"
      }
     ],
-    "area": "30-foot radius"
+    "area": "30-foot-radius, 40-foot-high cylinder"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 154
-   }
+   },
+   "also": []
   },
   {
    "name": "Dragon's Breath",
@@ -685,18 +765,26 @@
     "Sorcerer",
     "Wizard"
    ],
-   "summary": "Grant a touched creature a 15-foot cone breath weapon dealing 3d6 acid, cold, fire, lightning, or poison damage, half on a Dexterity save. Usable once per action until concentration ends.",
+   "summary": "A willing creature you touch can use its action to exhale a 15-foot cone of acid, cold, fire, lightning or poison (your choice when you cast) until the spell ends: 3d6 damage, half on a Dexterity save.",
    "mechanics": {
     "save": "dex",
     "saveEffect": "half damage",
     "scaling": {
      "perSlotLevelDice": "1d6"
-    }
+    },
+    "damage": [
+     {
+      "dice": "3d6",
+      "type": "acid, cold, fire, lightning, or poison (chosen)"
+     }
+    ],
+    "area": "15-foot cone"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 155
    },
+   "also": [],
    "higherLevels": "Damage rises by 1d6 for each slot level above 2nd."
   },
   {
@@ -721,7 +809,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 155
-   }
+   },
+   "also": []
   },
   {
    "name": "Dust Devil",
@@ -760,6 +849,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 155
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 17
+    }
+   ],
    "higherLevels": "Damage rises by 1d8 for each slot level above 2nd."
   },
   {
@@ -801,6 +896,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 156
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 17
+    }
+   ],
    "higherLevels": "Damage rises by 1d6 for each slot level above 1st."
   },
   {
@@ -829,7 +930,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 155
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 17
+    }
+   ]
   },
   {
    "name": "Elemental Bane",
@@ -857,6 +964,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 156
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 17
+    }
+   ],
    "higherLevels": "Target one extra creature within 30 feet of another for each slot level above 4th."
   },
   {
@@ -885,7 +998,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 156
-   }
+   },
+   "also": []
   },
   {
    "name": "Enervation",
@@ -910,22 +1024,20 @@
     "save": "dex",
     "damage": [
      {
-      "dice": "2d8",
-      "type": "necrotic"
-     },
-     {
       "dice": "4d8",
       "type": "necrotic"
      }
     ],
     "scaling": {
      "perSlotLevelDice": "1d8"
-    }
+    },
+    "saveEffect": "on success, half damage (2d8) and the spell ends"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 156
    },
+   "also": [],
    "higherLevels": "Damage rises by 1d8 for each slot level above 5th."
   },
   {
@@ -957,7 +1069,7 @@
       "type": "bludgeoning"
      }
     ],
-    "area": "5-foot square",
+    "area": "20-foot cube",
     "scaling": {
      "perSlotLevelDice": "1d12"
     }
@@ -966,6 +1078,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 156
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 17
+    }
+   ],
    "higherLevels": "Damage rises by 1d12 for each slot level above 3rd."
   },
   {
@@ -991,7 +1109,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 156
-   }
+   },
+   "also": []
   },
   {
    "name": "Find Greater Steed",
@@ -1014,7 +1133,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 157
-   }
+   },
+   "also": []
   },
   {
    "name": "Flame Arrows",
@@ -1048,6 +1168,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 157
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 18
+    }
+   ],
    "higherLevels": "Affect two extra pieces of ammunition for each slot level above 3rd."
   },
   {
@@ -1089,7 +1215,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 157
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 18
+    }
+   ]
   },
   {
    "name": "Guardian of Nature",
@@ -1110,7 +1242,6 @@
    ],
    "summary": "A nature spirit transforms you for a minute: Primal Beast grants speed, darkvision, Strength attack advantage, and +1d6 force on weapon hits, while Great Tree grants temporary hit points, Constitution, Dexterity, and Wisdom advantages, and hindering ground.",
    "mechanics": {
-    "save": "con",
     "damage": [
      {
       "dice": "1d6",
@@ -1121,7 +1252,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 158
-   }
+   },
+   "also": []
   },
   {
    "name": "Gust",
@@ -1148,7 +1280,17 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 158
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 19
+    },
+    {
+     "book": "wayfinders-guide-to-eberron",
+     "page": 107
+    }
+   ]
   },
   {
    "name": "Healing Spirit",
@@ -1178,6 +1320,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 158
    },
+   "also": [],
    "higherLevels": "Healing rises by 1d6 for each slot level above 2nd."
   },
   {
@@ -1200,12 +1343,8 @@
    "summary": "A touched weapon sheds light and deals an extra 2d8 radiant. As a bonus action, dismiss it for a 30-foot burst: 4d8 radiant and blinded on a failed Constitution save, half damage and no blindness on success.",
    "mechanics": {
     "save": "con",
-    "saveEffect": "half damage",
+    "saveEffect": "half damage and not blinded",
     "damage": [
-     {
-      "dice": "2d8",
-      "type": "radiant"
-     },
      {
       "dice": "4d8",
       "type": "radiant"
@@ -1218,7 +1357,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 158
-   }
+   },
+   "also": []
   },
   {
    "name": "Ice Knife",
@@ -1239,18 +1379,18 @@
     "Sorcerer",
     "Wizard"
    ],
-   "summary": "Hurl a shard as a ranged spell attack for 1d10 piercing, then it bursts: 2d6 cold to the target and nearby creatures, half on a Dexterity save.",
+   "summary": "Hurl a shard of ice as a ranged spell attack for 1d10 piercing on a hit. Hit or miss, it then explodes: the target and each creature within 5 feet of it take 2d6 cold unless they succeed on a Dexterity save.",
    "mechanics": {
     "attack": "ranged",
     "save": "dex",
     "damage": [
      {
-      "dice": "1d10",
-      "type": "piercing"
-     },
-     {
       "dice": "2d6",
       "type": "cold"
+     },
+     {
+      "dice": "1d10",
+      "type": "piercing"
      }
     ],
     "scaling": {
@@ -1261,6 +1401,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 158
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 19
+    }
+   ],
    "higherLevels": "Cold burst damage rises by 1d6 for each slot level above 1st."
   },
   {
@@ -1282,7 +1428,7 @@
    "summary": "Weave a Huge shadow dragon for a minute: viewers save or fear it, and it breathes a 60-foot cone dealing 7d6 of a chosen energy type, half on an Intelligence save. The illusion resists inspection and ignores all damage and conditions.",
    "mechanics": {
     "save": "wis",
-    "saveEffect": "half damage",
+    "saveEffect": "on success, not frightened; the breath is a separate Intelligence save (see summary)",
     "conditions": [
      "frightened"
     ]
@@ -1290,7 +1436,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 158
-   }
+   },
+   "also": []
   },
   {
    "name": "Immolation",
@@ -1309,7 +1456,7 @@
     "Sorcerer",
     "Wizard"
    ],
-   "summary": "Wreathe a foe in flame for 8d6 fire, half on a Dexterity save, then 4d6 each round until it saves as an action. Unquenchable ordinary flames; kills reduce victims to ash.",
+   "summary": "Flames wreathe one creature: 8d6 fire, half on a Dexterity save. On a failure it keeps burning and repeats the save at the end of each of its turns, taking 4d6 fire on a failure and ending the spell on a success. Nonmagical means can't put the flames out, and a creature it kills turns to ash.",
    "mechanics": {
     "save": "dex",
     "saveEffect": "half damage",
@@ -1317,17 +1464,19 @@
      {
       "dice": "8d6",
       "type": "fire"
-     },
-     {
-      "dice": "4d6",
-      "type": "fire"
      }
     ]
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 159
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 19
+    }
+   ]
   },
   {
    "name": "Infernal Calling",
@@ -1353,6 +1502,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 159
    },
+   "also": [],
    "higherLevels": "Maximum devil challenge rating rises by 1 for each slot level above 5th."
   },
   {
@@ -1395,7 +1545,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 159
-   }
+   },
+   "also": []
   },
   {
    "name": "Investiture of Flame",
@@ -1422,19 +1573,22 @@
     "saveEffect": "half damage",
     "damage": [
      {
-      "dice": "1d10",
-      "type": "fire"
-     },
-     {
       "dice": "4d8",
       "type": "fire"
      }
-    ]
+    ],
+    "area": "15-foot line, 5 feet wide"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 160
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 19
+    }
+   ]
   },
   {
    "name": "Investiture of Ice",
@@ -1464,12 +1618,19 @@
       "dice": "4d6",
       "type": "cold"
      }
-    ]
+    ],
+    "area": "15-foot cone"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 160
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 19
+    }
+   ]
   },
   {
    "name": "Investiture of Stone",
@@ -1496,12 +1657,19 @@
     "conditions": [
      "prone",
      "stunned"
-    ]
+    ],
+    "area": "15-foot radius"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 160
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 19
+    }
+   ]
   },
   {
    "name": "Investiture of Wind",
@@ -1531,12 +1699,19 @@
       "dice": "2d10",
       "type": "bludgeoning"
      }
-    ]
+    ],
+    "area": "15-foot cube"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 161
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 20
+    }
+   ]
   },
   {
    "name": "Invulnerability",
@@ -1560,7 +1735,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 161
-   }
+   },
+   "also": []
   },
   {
    "name": "Life Transference",
@@ -1595,6 +1771,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 161
    },
+   "also": [],
    "higherLevels": "Damage rises by 1d8 for each slot level above 3rd, raising healing with it."
   },
   {
@@ -1630,7 +1807,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 161
-   }
+   },
+   "also": []
   },
   {
    "name": "Maelstrom",
@@ -1657,12 +1835,19 @@
       "dice": "6d6",
       "type": "bludgeoning"
      }
-    ]
+    ],
+    "area": "30-foot radius"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 161
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 20
+    }
+   ]
   },
   {
    "name": "Magic Stone",
@@ -1683,12 +1868,24 @@
    ],
    "summary": "Enchant up to three pebbles to hurl or sling with your spell attack bonus, dealing 1d6 plus your spellcasting modifier on hit as a ranged spell attack.",
    "mechanics": {
-    "attack": "ranged"
+    "attack": "ranged",
+    "damage": [
+     {
+      "dice": "1d6",
+      "type": "bludgeoning"
+     }
+    ]
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 161
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 20
+    }
+   ]
   },
   {
    "name": "Mass Polymorph",
@@ -1716,7 +1913,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 161
-   }
+   },
+   "also": []
   },
   {
    "name": "Maximilian's Earthen Grasp",
@@ -1736,10 +1934,10 @@
     "Sorcerer",
     "Wizard"
    ],
-   "summary": "A soil hand crushes its target: 2d6 bludgeoning and restrained on a failed Strength save. Crush again each round as a bonus action, half damage on a save, until the target escapes with a Strength check.",
+   "summary": "A soil hand grabs a creature within 5 feet of it: 2d6 bludgeoning and restrained on a failed Strength save. As an action you can crush the restrained target (Strength save, 2d6 bludgeoning, half on success) or move the hand. The target escapes with a Strength check as its action.",
    "mechanics": {
     "save": "str",
-    "saveEffect": "half damage",
+    "saveEffect": "on success, no damage and not restrained",
     "damage": [
      {
       "dice": "2d6",
@@ -1754,7 +1952,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 162
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 20
+    }
+   ]
   },
   {
    "name": "Melf's Minute Meteors",
@@ -1789,6 +1993,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 162
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 20
+    }
+   ],
    "higherLevels": "Conjure two extra meteors for each slot level above 3rd."
   },
   {
@@ -1809,7 +2019,7 @@
     "Warlock",
     "Wizard"
    ],
-   "summary": "Trap a mind in illusory peril for 5d10 psychic whether it saves or not. Failures are restrained, blind and deaf to all but the illusion, and suffer the imagined danger if moved. Repeat Intelligence saves end the restraint.",
+   "summary": "One creature makes an Intelligence save (automatic success if immune to charm) and takes 5d10 psychic either way; a success ends the spell. On a failure it is restrained in an illusion only it perceives; moving out of it, or attacking or reaching through it, deals 10d10 psychic and ends the spell.",
    "mechanics": {
     "save": "int",
     "damage": [
@@ -1820,12 +2030,14 @@
     ],
     "conditions": [
      "restrained"
-    ]
+    ],
+    "saveEffect": "on success, still takes the 5d10 psychic and the spell ends"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 162
-   }
+   },
+   "also": []
   },
   {
    "name": "Mighty Fortress",
@@ -1849,7 +2061,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 162
-   }
+   },
+   "also": []
   },
   {
    "name": "Mind Spike",
@@ -1881,13 +2094,13 @@
     ],
     "scaling": {
      "perSlotLevelDice": "1d6"
-    },
-    "conditions": []
+    }
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 163
    },
+   "also": [],
    "higherLevels": "Damage rises by 1d6 for each slot level above 2nd."
   },
   {
@@ -1913,7 +2126,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 163
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 21
+    }
+   ]
   },
   {
    "name": "Negative Energy Flood",
@@ -1933,7 +2152,7 @@
     "Warlock",
     "Wizard"
    ],
-   "summary": "Lash a living creature for 5d12 necrotic, half on a Constitution save; kills rise as zombies under your sway. Cast on undead instead to grant temporary hit points.",
+   "summary": "Lash a living creature for 5d12 necrotic, half on a Constitution save. A creature it kills rises as a zombie at the start of your next turn and pursues the nearest creature it can see. Cast on an undead instead, it gains half of a 5d12 roll as temporary hit points.",
    "mechanics": {
     "save": "con",
     "saveEffect": "half damage",
@@ -1947,7 +2166,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 164
-   }
+   },
+   "also": []
   },
   {
    "name": "Power Word Pain",
@@ -1974,7 +2194,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 164
-   }
+   },
+   "also": []
   },
   {
    "name": "Primal Savagery",
@@ -2012,7 +2233,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 164
-   }
+   },
+   "also": []
   },
   {
    "name": "Primordial Ward",
@@ -2035,7 +2257,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 164
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 21
+    }
+   ]
   },
   {
    "name": "Psychic Scream",
@@ -2073,7 +2301,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 164
-   }
+   },
+   "also": []
   },
   {
    "name": "Pyrotechnics",
@@ -2103,7 +2332,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 164
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 21
+    }
+   ]
   },
   {
    "name": "Scatter",
@@ -2130,7 +2365,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 165
-   }
+   },
+   "also": []
   },
   {
    "name": "Shadow Blade",
@@ -2163,6 +2399,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 165
    },
+   "also": [],
    "higherLevels": "Blade deals 3d8 at 3rd-4th level, 4d8 at 5th-6th, and 5d8 at 7th level or higher."
   },
   {
@@ -2194,7 +2431,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 165
-   }
+   },
+   "also": []
   },
   {
    "name": "Shape Water",
@@ -2219,7 +2457,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 165
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 21
+    }
+   ]
   },
   {
    "name": "Sickening Radiance",
@@ -2256,7 +2500,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 165
-   }
+   },
+   "also": []
   },
   {
    "name": "Skill Empowerment",
@@ -2281,7 +2526,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 166
-   }
+   },
+   "also": []
   },
   {
    "name": "Skywrite",
@@ -2306,7 +2552,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 166
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 22
+    }
+   ]
   },
   {
    "name": "Snare",
@@ -2337,7 +2589,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 166
-   }
+   },
+   "also": []
   },
   {
    "name": "Snilloc's Snowball Swarm",
@@ -2376,6 +2629,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 166
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 22
+    }
+   ],
    "higherLevels": "Damage rises by 1d6 for each slot level above 1st."
   },
   {
@@ -2403,7 +2662,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 166
-   }
+   },
+   "also": []
   },
   {
    "name": "Steel Wind Strike",
@@ -2436,7 +2696,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 167
-   }
+   },
+   "also": []
   },
   {
    "name": "Storm Sphere",
@@ -2457,16 +2718,11 @@
    ],
    "summary": "Raise a 20-foot storm sphere of difficult air: 2d6 bludgeoning to entrants and enders on a failed Strength save. Hurl lightning as ranged spell attacks for 4d6 within 60 feet.",
    "mechanics": {
-    "attack": "ranged",
     "save": "str",
     "damage": [
      {
       "dice": "2d6",
       "type": "bludgeoning"
-     },
-     {
-      "dice": "4d6",
-      "type": "lightning"
      }
     ],
     "area": "20-foot radius",
@@ -2478,6 +2734,12 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 167
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 22
+    }
+   ],
    "higherLevels": "Bolt and storm damage each rise by 1d6 for each slot level above 4th."
   },
   {
@@ -2506,6 +2768,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 167
    },
+   "also": [],
    "higherLevels": "Maximum demon challenge rating rises by 1 for each slot level above 4th."
   },
   {
@@ -2532,6 +2795,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 168
    },
+   "also": [],
    "higherLevels": "Summon twice as many demons with a 6th or 7th level slot, three times as many with an 8th or 9th."
   },
   {
@@ -2568,7 +2832,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 168
-   }
+   },
+   "also": []
   },
   {
    "name": "Temple of the Gods",
@@ -2594,7 +2859,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 168
-   }
+   },
+   "also": []
   },
   {
    "name": "Tenser's Transformation",
@@ -2629,7 +2895,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 169
-   }
+   },
+   "also": []
   },
   {
    "name": "Thunder Step",
@@ -2667,6 +2934,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 169
    },
+   "also": [],
    "higherLevels": "Damage rises by 1d10 for each slot level above 3rd."
   },
   {
@@ -2709,7 +2977,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 169
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 22
+    }
+   ]
   },
   {
    "name": "Tidal Wave",
@@ -2747,7 +3021,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 169
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 22
+    }
+   ]
   },
   {
    "name": "Tiny Servant",
@@ -2771,6 +3051,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 169
    },
+   "also": [],
    "higherLevels": "Animate two extra objects for each slot level above 3rd."
   },
   {
@@ -2798,10 +3079,6 @@
      {
       "dice": "1d8",
       "type": "necrotic"
-     },
-     {
-      "dice": "1d12",
-      "type": "necrotic"
      }
     ],
     "scaling": {
@@ -2815,7 +3092,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 170
-   }
+   },
+   "also": []
   },
   {
    "name": "Transmute Rock",
@@ -2838,13 +3116,6 @@
    "summary": "Turn 40-foot-cube stone into sinking mud that restrains on a failed Strength save, or mud into binding rock that restrains on a failed Dexterity save until broken. Ceiling mud falls for 4d8 bludgeoning, half on a Dexterity save.",
    "mechanics": {
     "save": "str",
-    "saveEffect": "half damage",
-    "damage": [
-     {
-      "dice": "4d8",
-      "type": "bludgeoning"
-     }
-    ],
     "conditions": [
      "restrained"
     ]
@@ -2852,7 +3123,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 170
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 22
+    }
+   ]
   },
   {
    "name": "Vitriolic Sphere",
@@ -2879,21 +3156,24 @@
      {
       "dice": "10d4",
       "type": "acid"
-     },
-     {
-      "dice": "5d4",
-      "type": "acid"
      }
     ],
     "area": "20-foot radius",
     "scaling": {
      "perSlotLevelDice": "2d4"
-    }
+    },
+    "saveEffect": "half damage (initial 10d4 only)"
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 171
    },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 23
+    }
+   ],
    "higherLevels": "Initial damage rises by 2d4 for each slot level above 4th."
   },
   {
@@ -2917,7 +3197,6 @@
    ],
    "summary": "A 60-by-10-foot radiant wall blocks sight and burns entrants for 4d8, half on a Constitution save, blinding failures. Fire beams as ranged spell attacks for 4d8, shrinking the wall.",
    "mechanics": {
-    "attack": "ranged",
     "save": "con",
     "saveEffect": "half damage",
     "damage": [
@@ -2937,6 +3216,7 @@
     "book": "xanathar-s-guide-to-everything",
     "page": 171
    },
+   "also": [],
    "higherLevels": "Damage and beam damage rise by 1d8 for each slot level above 4th."
   },
   {
@@ -2965,7 +3245,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 171
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 23
+    }
+   ]
   },
   {
    "name": "Wall of Water",
@@ -2987,13 +3273,21 @@
     "Wizard"
    ],
    "summary": "A 30-foot water wall, free-standing or ringed: ranged attacks through it falter, fire damage halves, and cold freezes sections solid.",
-   "mechanics": {
-    "area": "5-foot square"
-   },
+   "mechanics": {},
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 171
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 23
+    },
+    {
+     "book": "volo-s-guide-to-monsters",
+     "page": 117
+    }
+   ]
   },
   {
    "name": "Warding Wind",
@@ -3011,14 +3305,21 @@
    "classes": [
     "Bard",
     "Druid",
-    "Sorcerer"
+    "Sorcerer",
+    "Wizard"
    ],
    "summary": "A 10-foot wind shell deafens those inside, snuffs small flames, bars vapors, slows foes, and weakens passing arrows and bolts.",
    "mechanics": {},
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 171
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 23
+    }
+   ]
   },
   {
    "name": "Watery Sphere",
@@ -3050,7 +3351,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 171
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 23
+    }
+   ]
   },
   {
    "name": "Whirlwind",
@@ -3089,7 +3396,13 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 172
-   }
+   },
+   "also": [
+    {
+     "book": "elemental-evil-player-s-companion",
+     "page": 24
+    }
+   ]
   },
   {
    "name": "Word of Radiance",
@@ -3128,7 +3441,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 172
-   }
+   },
+   "also": []
   },
   {
    "name": "Wrath of Nature",
@@ -3149,27 +3463,19 @@
    ],
    "summary": "Animate a 60-foot cube of wilds: whipping branches for 4d6 slashing, grasping roots that restrain, and hurled rocks as ranged spell attacks for 3d8 that knock prone. Each effect repeats on your turns.",
    "mechanics": {
-    "attack": "ranged",
     "save": "dex",
     "damage": [
      {
       "dice": "4d6",
       "type": "slashing"
-     },
-     {
-      "dice": "3d8",
-      "type": "bludgeoning"
      }
-    ],
-    "conditions": [
-     "prone",
-     "restrained"
     ]
    },
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 172
-   }
+   },
+   "also": []
   },
   {
    "name": "Zephyr Strike",
@@ -3199,7 +3505,8 @@
    "source": {
     "book": "xanathar-s-guide-to-everything",
     "page": 172
-   }
+   },
+   "also": []
   }
  ]
 }

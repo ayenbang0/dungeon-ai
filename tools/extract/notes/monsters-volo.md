@@ -147,3 +147,15 @@ the checks. `RAWFILE=<path>` reads the curated RAW from a file instead of the co
   single value to store, so it is left out.
 - The Gazer familiar variant, the Grung poison variant and the chromatic guard drakes: these are sidebar rules
   changes, not stat blocks.
+
+## Fix pass (2026-12-06)
+- **Quetzalcoatlus AC.** Changed to 13 (natural armor) as printed on Volo p141, read on the image; the ToA
+  reprint on p231 agrees. It was stored wrong before.
+- **Catalog collisions.** Volo is the primary unit for Apprentice Wizard, Bard, Gazer, Martial Arts Adept and
+  Swashbuckler. The identical WDH reprints are no longer stored (see monsters-wdh-wsc notes). The same goes for
+  the 24 ToA/Tyranny reprints listed in that unit's SAME_AS_VOLO.
+- **Spot checks against the page image:** Gnoll Witherling p156, Flail Snail p145, Chitine p132, Martial Arts
+  Adept p217, Dolphin p209, Stone Giant Dreamwalker p151. Each field matches after the AC fix.
+- **Gazer eye rays:** the data stores one Wis save, though the rays use several abilities. This is a
+  representation limit.
+- **Open concern:** the parser embeds a book-text transcription; see the ravnica notes.

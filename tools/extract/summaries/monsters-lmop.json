@@ -47,7 +47,7 @@
    }
   },
   "Ghoul": {
-   "summary": "A ravenous undead that roams by night in packs, craving humanoid flesh and thriving wherever decay and death gather.",
+   "summary": "A ravenous undead that roams by night in packs, craving humanoid flesh and thriving wherever decay and death gather. This is the adventure's printing; unlike the Monster Manual ghoul it lists no immunity to exhaustion.",
    "text": {},
    "extra": {
     "Claws": "a creature other than an elf or undead must succeed on a DC 10 Constitution saving throw or be paralyzed for 1 minute, repeating the save at the end of each of its turns"
@@ -120,7 +120,7 @@
    }
   },
   "Ochre Jelly": {
-   "summary": "An amoeba-like ooze that hunts and digests organic creatures, cunning enough to avoid large groups.",
+   "summary": "An amoeba-like ooze that hunts and digests organic creatures, cunning enough to avoid large groups. This is the adventure's printing; unlike the Monster Manual ochre jelly it lists no immunity to exhaustion.",
    "text": {
     "Amorphous": "It can squeeze through a space as narrow as 1 inch without penalty.",
     "Spider Climb": "It can climb difficult surfaces, even upside down on ceilings, without an ability check.",
@@ -158,11 +158,11 @@
    }
   },
   "Skeleton": {
-   "summary": "Animated bones that obey whoever raised them, or rise on their own in places steeped in deathly magic.",
+   "summary": "Animated bones that obey whoever raised them, or rise on their own in places steeped in deathly magic. This is the adventure's printing; unlike the Monster Manual skeleton it lists no immunity to exhaustion.",
    "text": {}
   },
   "Spectator": {
-   "summary": "A floating spherical eye-monster bound to guard a treasure for up to 101 years; if the treasure is stolen or destroyed it returns to its home plane, otherwise it never leaves its post.",
+   "summary": "A floating spherical eye-monster bound to guard a treasure for up to 101 years; if the treasure is stolen or destroyed it returns to its home plane, otherwise it never leaves its post. This is the adventure's printing, which differs from the Monster Manual spectator: a shorter telepathy range, a smaller bite die and hovering given as a trait.",
    "text": {
     "Hover": "It hovers as long as it is alive.",
     "Telepathy": "It can communicate telepathically with any creature within 100 feet that understands a language.",
@@ -198,7 +198,7 @@
    }
   },
   "Young Green Dragon": {
-   "summary": "A young green dragon, a thoroughly evil wyrm that delights in corrupting the good-hearted and lairs in ancient forests.",
+   "summary": "Venomfang, the young green dragon that has claimed the ruined tower in Thundertree: a thoroughly evil wyrm that delights in corrupting the good-hearted and lairs in ancient forests. This adventure's printing gives it a slower flying speed and a harder poison-breath save than the Monster Manual's young green dragon.",
    "text": {
     "Amphibious": "It can breathe air and water.",
     "Multiattack": "Three attacks: one with its bite and two with its claws.",

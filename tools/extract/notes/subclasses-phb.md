@@ -28,3 +28,18 @@
 ## Paraphrase
 - All `summary`/`text` prose is condensed original wording (<=60 words);
   spell names, levels, dice/DCs and other mechanics transcribed exactly.
+
+## Fix pass
+- Warlock expanded spells (Archfey, Fiend, Great Old One; PHB PDF pp.109-111) are printed by spell
+  level; grantedSpells now uses the warlock class level at which each spell level opens (1/3/5/7/9),
+  like every other subclass unit (parser: 2n-1 for className Warlock).
+- Circle of the Land: the eight terrain lists (PHB PDF p.69, image-checked) are a choice that
+  grantedSpells ({level, spells}) cannot express, so grantedSpells is now [] (it used to merge all
+  terrains into one list). The per-terrain lists are written in the Circle Spells feature text and kept
+  in the parser's LAND_SPELLS (each spell asserted present in the page text and in the feature text).
+  Schema change wanted: an optional `option` string on grantedSpells items for such choices.
+  data/spells/subclass-spells.json (another unit) already splits Land per terrain.
+- Granted spells compared with page images: Knowledge, Life, Light, Nature, Tempest, Trickery, War
+  domains; Devotion, Ancients, Vengeance oaths; Archfey, Fiend, Great Old One; all match. Way of Shadow
+  (minor illusion; darkness, darkvision, pass without trace, silence) checked against the page text.
+- Feature levels of all PHB subclasses checked against the headings/level lines; no mismatch.

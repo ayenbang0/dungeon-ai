@@ -30,10 +30,15 @@ All `source.page` values are PDF page numbers (the `=== PAGE n ===` separators i
   comes from SCAG p.105, hence the "Duergar" entry is sourced to SCAG.
 - Avariel, Lythari, Sea Elves, Star Elves, Wild Elves (SCAG p.107 sidebar) are
   lore mentions with no traits; not extracted.
-- SCAG Half-Elf Variants (p.117: Keen Senses / elf-trait swaps / swim speed in
-  place of Skill Versatility) and Tiefling Variants (p.119: Feral, Devil's
-  Tongue, Hellfire, Winged) are options replacing base traits, not named
-  subraces; covered by the base Half-Elf/Tiefling entries, not separate entries.
+- SCAG Half-Elf Variants (PDF p.117) are now 8 subrace entries with parent
+  Half-Elf (Keen Senses; Wood Elf Descent x3; Moon or Sun Elf Descent x2;
+  Drow Descent; Aquatic Descent), each replacing Skill Versatility.
+- SCAG Tiefling Variants (PDF p.119) are 4 entries with parent Tiefling:
+  Feral (Dex +2, Int +1 instead of Cha +2, Int +1), Devil's Tongue, Hellfire and Winged (each replaces
+  Infernal Legacy).
+- Engine limit: the engine merges parent traits, so a replaced base trait
+  (Skill Versatility / Infernal Legacy) still shows; Feral's ASI adds to the
+  parent's because its name doesn't start with "Variant". Needs code change.
 - Aasimar (DMG p.286) and Eladrin (DMG p.286) are "example" race/subrace builds
   but are the only playable versions of those races in these four books.
 - Nine PHB human ethnicities (Calishite..Turami) and SCAG ethnicities/languages

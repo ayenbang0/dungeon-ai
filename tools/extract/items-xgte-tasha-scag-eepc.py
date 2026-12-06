@@ -149,11 +149,11 @@ def scan_entries(book, first, last):
             prev_tail = tail[-2:]
     # attach continuation bodies: walk blocks again, appending non-heading blocks
     # to the most recent entry on the same page.
+    cur = None  # carried across pages: an entry's text often continues on the next page
     for p in _pages(book):
         if not (first <= p["page"] <= last):
             continue
         blocks = page_blocks_reading_order(p)
-        cur = None
         # map entries by page in order
         page_entries = [e for e in out if e["page"] == p["page"]]
         ei = 0
@@ -172,7 +172,9 @@ def scan_entries(book, first, last):
                     cur = None
             elif cur is not None:
                 # skip chapter footers / section headers
-                if re.match(r"^(CHAPTER|CREATING|MAGIC ITEM|COMMON MAGIC|MAGIC TATTOO|MINOR ITEM|MAJOR ITEM|Item\s*$)", lines[0]):
+                if re.match(r"^CHAPTER", lines[0]):
+                    continue  # running footer: the entry goes on after it (e.g. Crook of Rao p.124-125)
+                if re.match(r"^(CREATING|MAGIC ITEM|COMMON MAGIC|MAGIC TATTOO|MINOR ITEM|MAJOR ITEM|Item\s*$)", lines[0]):
                     cur = None
                     continue
                 if len(lines) == 1 and is_cap(lines[0]):
@@ -190,8 +192,39 @@ def clean(s):
     return s.strip()
 
 
+def _loose(word):
+    """Regex for a word that OCR may split with stray spaces ('r egains', 'cha rges')."""
+    return r"\s?".join(re.escape(c) for c in word)
+
+
+RECHARGE_RE = re.compile(
+    _loose("regain") + r"s?\s+(all|[l1]\s*d\s*\d+(?:\s*\+\s*\d+)?|\d+)\s+" + _loose("expended")
+    + r"\s+" + _loose("charge") + r"s?\s+" + _loose("daily") + r"\s+at\s+dawn")
+
+
+def recharge_of(body):
+    """'1d6 + 1 expended charges daily at dawn' / 'all expended charges daily at dawn' from the
+    item's own regain sentence (OCR 'ld6' -> '1d6'); None when the item states no dawn regain."""
+    m = RECHARGE_RE.search(body)
+    if not m:
+        return None
+    amt = re.sub(r"\s+", "", m.group(1)).replace("l", "1") if m.group(1) != "all" else "all"
+    amt = amt.replace("+", " + ")
+    return f"{amt} expended charges daily at dawn"
+
+
+def full_typeline(typeline, body):
+    """Type lines often wrap ('...(requires attunement by a' / 'wizard)'): pull the rest of the
+    parenthesis from the body. Returns (typeline, body-without-that-continuation)."""
+    tl, rest = typeline, body
+    while tl.count("(") > tl.count(")") and rest:
+        nxt, _, rest = rest.partition("\n")
+        tl = tl.rstrip() + " " + nxt.strip()
+    return tl, rest
+
+
 def parse_type(name, typeline, body):
-    tl = clean(typeline).replace("m edium", "medium").replace("’", "'")
+    tl = clean(typeline).replace("m edium", "medium").replace("’", "'").replace("comm on", "common")
     kind_word = TYPE_RE.match(tl).group(1)
     rarity = None
     if re.search(r"rarity varies", tl, re.I):
@@ -225,15 +258,20 @@ def parse_type(name, typeline, body):
     if ch:
         try:
             magic["charges"] = {"max": int(ch.group(1).replace(" ", ""))}
-            if "daily at dawn" in b2:
-                magic["charges"]["recharge"] = "dawn"
+            rc = recharge_of(b2)
+            if rc:
+                magic["charges"]["recharge"] = rc
         except ValueError:
             pass
-    bo = re.search(r"gain a \+(\d) bonus to attack", b2)
+    bo = re.search(r"(?:gain|grants) a \+(\d) bonus to attack", b2)
     if bo:
         magic["bonus"] = int(bo.group(1))
     return kind_word, rarity, att, magic
 
+
+# Items whose charges belong to individual parts, not the item (Teeth of Dahlver-Nar p.137:
+# each tooth has its own charge count), so no item-level charges are recorded.
+PER_PART_CHARGES = {"Teeth of Dahlver-Nar"}
 
 BOOK_DEFAULT_ARMOR = {"xanathar-s-guide-to-everything": "magic-armor",
                       "tasha-s-cauldron-of-everything": "magic-armor"}
@@ -335,11 +373,17 @@ def build():
             if name not in by_name or len(e["body"]) > len(by_name[name]["body"]):
                 by_name[name] = e
         for name, e in by_name.items():
-            body = clean(e["body"])
-            kind_word, rarity, att, magic = parse_type(name, e["typeline"], body)
+            typeline, rawbody = full_typeline(e["typeline"], e["body"])
+            body = clean(rawbody)
+            kind_word, rarity, att, magic = parse_type(name, typeline, body)
+            if name in PER_PART_CHARGES:
+                magic.pop("charges", None)
             if name not in summaries:
                 raise SystemExit(f"missing summary for {name!r}")
-            ent = {"name": name, "kind": kind_for(book, kind_word),
+            kind = kind_for(book, kind_word)
+            if magic.get("baseItem") == "shield":
+                kind = "shield"  # shields equip to the off hand in the game (character.ts)
+            ent = {"name": name, "kind": kind,
                    "summary": summaries[name], "source": {"book": book, "page": e["page"]}}
             if rarity:
                 ent["rarity"] = rarity

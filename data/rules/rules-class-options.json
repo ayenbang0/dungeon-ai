@@ -1,0 +1,2682 @@
+{
+ "unit": "rules-class-options",
+ "category": "rules",
+ "books": [
+  "player-s-handbook",
+  "tasha-s-cauldron-of-everything",
+  "xanathar-s-guide-to-everything"
+ ],
+ "expected": [
+  "Additional Bard Spells",
+  "Additional Cleric Spells",
+  "Additional Druid Spells",
+  "Additional Paladin Spells",
+  "Additional Ranger Spells",
+  "Additional Sorcerer Spells",
+  "Additional Warlock Spells",
+  "Additional Wizard Spells",
+  "Agonizing Blast",
+  "Ambush",
+  "Arcane Propulsion Armor",
+  "Armor of Magical Strength",
+  "Armor of Shadows",
+  "Ascendant Step",
+  "Aspect of the Moon",
+  "Bait and Switch",
+  "Bardic Versatility",
+  "Beast Speech",
+  "Beguiling Influence",
+  "Bewitching Whispers",
+  "Blessed Strikes",
+  "Blessed Warrior",
+  "Blind Fighting",
+  "Bond of the Talisman",
+  "Book of Ancient Secrets",
+  "Boots of the Winding Path",
+  "Brace",
+  "Cantrip Formulas",
+  "Cantrip Versatility (Cleric)",
+  "Cantrip Versatility (Druid)",
+  "Careful Spell",
+  "Chains of Carceri",
+  "Cloak of Flies",
+  "Commanding Presence",
+  "Dedicated Weapon",
+  "Deft Explorer",
+  "Devil's Sight",
+  "Distant Spell",
+  "Dreadful Word",
+  "Druidic Warrior",
+  "Eldritch Mind",
+  "Eldritch Sight",
+  "Eldritch Smite",
+  "Eldritch Spear",
+  "Eldritch Versatility",
+  "Empowered Spell",
+  "Enhanced Arcane Focus",
+  "Enhanced Defense",
+  "Enhanced Weapon",
+  "Extended Spell",
+  "Eyes of the Rune Keeper",
+  "Far Scribe",
+  "Favored Foe",
+  "Fiendish Vigor",
+  "Focused Aim",
+  "Gaze of Two Minds",
+  "Ghostly Gaze",
+  "Gift of the Depths",
+  "Gift of the Ever-Living Ones",
+  "Gift of the Protectors",
+  "Grappling Strike",
+  "Grasp of Hadar",
+  "Harness Divine Power (Cleric)",
+  "Harness Divine Power (Paladin)",
+  "Heightened Spell",
+  "Helm of Awareness",
+  "Homunculus Servant",
+  "Improved Pact Weapon",
+  "Instinctive Pounce",
+  "Interception",
+  "Investment of the Chain Master",
+  "Ki-Fueled Attack",
+  "Lance of Lethargy",
+  "Lifedrinker",
+  "Maddening Hex",
+  "Magical Guidance",
+  "Magical Inspiration",
+  "Martial Versatility (Fighter)",
+  "Martial Versatility (Paladin)",
+  "Martial Versatility (Ranger)",
+  "Mask of Many Faces",
+  "Master of Myriad Forms",
+  "Mind Sharpener",
+  "Minions of Chaos",
+  "Mire the Mind",
+  "Misty Visions",
+  "Nature's Veil",
+  "One with Shadows",
+  "Otherworldly Leap",
+  "Pact of the Talisman",
+  "Primal Awareness",
+  "Primal Companion",
+  "Primal Knowledge",
+  "Protection of the Talisman",
+  "Quick Toss",
+  "Quickened Healing",
+  "Quickened Spell",
+  "Radiant Weapon",
+  "Rebuke of the Talisman",
+  "Relentless Hex",
+  "Repeating Shot",
+  "Repelling Blast",
+  "Replicate Magic Item",
+  "Repulsion Shield",
+  "Resistant Armor",
+  "Returning Weapon",
+  "Sculptor of Flesh",
+  "Seeking Spell",
+  "Shroud of Shadow",
+  "Sign of Ill Omen",
+  "Sorcerous Versatility",
+  "Spell-Refueling Ring",
+  "Spellcasting Focus (Ranger)",
+  "Steady Aim",
+  "Subtle Spell",
+  "Superior Technique",
+  "Tactical Assessment",
+  "Thief of Five Fates",
+  "Thirsting Blade",
+  "Thrown Weapon Fighting",
+  "Tomb of Levistus",
+  "Transmuted Spell",
+  "Trickster's Escape",
+  "Twinned Spell",
+  "Unarmed Fighting",
+  "Undying Servitude",
+  "Visions of Distant Realms",
+  "Voice of the Chain Master",
+  "Whispers of the Grave",
+  "Wild Companion",
+  "Witch Sight"
+ ],
+ "entries": [
+  {
+   "id": "ocf-bard-additional-bard-spells",
+   "title": "Additional Bard Spells",
+   "tags": [
+    "optional-class-feature",
+    "bard"
+   ],
+   "text": "1st-level bard optional feature. The listed spells join the bard spell list (grouped by spell level, not character level). Spells marked new are from Tasha's chapter 3; the rest are from the Player's Handbook.",
+   "tables": [
+    {
+     "name": "Added Spells",
+     "columns": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "color spray, command"
+      ],
+      [
+       "2nd",
+       "aid, enlarge/reduce, mirror image"
+      ],
+      [
+       "3rd",
+       "intellect fortress (new), mass healing word, slow"
+      ],
+      [
+       "4th",
+       "phantasmal killer"
+      ],
+      [
+       "5th",
+       "Rary's telepathic bond (ritual)"
+      ],
+      [
+       "6th",
+       "heroes' feast"
+      ],
+      [
+       "7th",
+       "dream of the blue veil (new), prismatic spray"
+      ],
+      [
+       "8th",
+       "antipathy/sympathy"
+      ],
+      [
+       "9th",
+       "prismatic wall"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 28
+   }
+  },
+  {
+   "id": "ocf-cleric-additional-cleric-spells",
+   "title": "Additional Cleric Spells",
+   "tags": [
+    "optional-class-feature",
+    "cleric"
+   ],
+   "text": "1st-level cleric optional feature. The listed spells join the cleric spell list (grouped by spell level). Spells marked new are from Tasha's chapter 3; the rest are from the Player's Handbook.",
+   "tables": [
+    {
+     "name": "Added Spells",
+     "columns": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "aura of vitality, spirit shroud (new)"
+      ],
+      [
+       "4th",
+       "aura of life, aura of purity"
+      ],
+      [
+       "5th",
+       "summon celestial (new)"
+      ],
+      [
+       "6th",
+       "sunbeam"
+      ],
+      [
+       "8th",
+       "sunburst"
+      ],
+      [
+       "9th",
+       "power word heal"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 31
+   }
+  },
+  {
+   "id": "ocf-druid-additional-druid-spells",
+   "title": "Additional Druid Spells",
+   "tags": [
+    "optional-class-feature",
+    "druid"
+   ],
+   "text": "1st-level druid optional feature. The listed spells join the druid spell list (grouped by spell level). Spells marked new are from Tasha's chapter 3; the rest are from the Player's Handbook.",
+   "tables": [
+    {
+     "name": "Added Spells",
+     "columns": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "protection from evil and good"
+      ],
+      [
+       "2nd",
+       "augury (ritual), continual flame, enlarge/reduce, summon beast (new)"
+      ],
+      [
+       "3rd",
+       "aura of vitality, elemental weapon, revivify, summon fey (new)"
+      ],
+      [
+       "4th",
+       "divination (ritual), fire shield, summon elemental (new)"
+      ],
+      [
+       "5th",
+       "cone of cold"
+      ],
+      [
+       "6th",
+       "flesh to stone"
+      ],
+      [
+       "7th",
+       "symbol"
+      ],
+      [
+       "8th",
+       "incendiary cloud"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 36
+   }
+  },
+  {
+   "id": "ocf-paladin-additional-paladin-spells",
+   "title": "Additional Paladin Spells",
+   "tags": [
+    "optional-class-feature",
+    "paladin"
+   ],
+   "text": "2nd-level paladin optional feature. The listed spells join the paladin spell list (grouped by spell level). Spells marked new are from Tasha's chapter 3; the rest are from the Player's Handbook.",
+   "tables": [
+    {
+     "name": "Added Spells",
+     "columns": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "2nd",
+       "gentle repose, prayer of healing, warding bond"
+      ],
+      [
+       "3rd",
+       "spirit shroud (new)"
+      ],
+      [
+       "5th",
+       "summon celestial (new)"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 53
+   }
+  },
+  {
+   "id": "ocf-ranger-additional-ranger-spells",
+   "title": "Additional Ranger Spells",
+   "tags": [
+    "optional-class-feature",
+    "ranger"
+   ],
+   "text": "2nd-level ranger optional feature. The listed spells join the ranger spell list (grouped by spell level). Spells marked new are from Tasha's chapter 3; the rest are from the Player's Handbook.",
+   "tables": [
+    {
+     "name": "Added Spells",
+     "columns": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "entangle, searing smite"
+      ],
+      [
+       "2nd",
+       "aid, enhance ability, gust of wind, magic weapon, summon beast (new)"
+      ],
+      [
+       "3rd",
+       "elemental weapon, meld into stone, revivify, summon fey (new)"
+      ],
+      [
+       "4th",
+       "dominate beast, summon elemental (new)"
+      ],
+      [
+       "5th",
+       "greater restoration"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "ocf-sorcerer-additional-sorcerer-spells",
+   "title": "Additional Sorcerer Spells",
+   "tags": [
+    "optional-class-feature",
+    "sorcerer"
+   ],
+   "text": "1st-level sorcerer optional feature. The listed spells join the sorcerer spell list (grouped by spell level). Spells marked new are from Tasha's chapter 3; the rest are from the Player's Handbook.",
+   "tables": [
+    {
+     "name": "Added Spells",
+     "columns": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "Cantrip",
+       "booming blade (new), green-flame blade (new), lightning lure (new), mind sliver (new), sword burst (new)"
+      ],
+      [
+       "1st",
+       "grease, Tasha's caustic brew (new)"
+      ],
+      [
+       "2nd",
+       "flame blade, flaming sphere, magic weapon, Tasha's mind whip (new)"
+      ],
+      [
+       "3rd",
+       "intellect fortress (new), vampiric touch"
+      ],
+      [
+       "4th",
+       "fire shield"
+      ],
+      [
+       "5th",
+       "Bigby's hand"
+      ],
+      [
+       "6th",
+       "flesh to stone, Otiluke's freezing sphere, Tasha's otherworldly guise (new)"
+      ],
+      [
+       "7th",
+       "dream of the blue veil (new)"
+      ],
+      [
+       "8th",
+       "demiplane"
+      ],
+      [
+       "9th",
+       "blade of disaster (new)"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 66
+   }
+  },
+  {
+   "id": "ocf-warlock-additional-warlock-spells",
+   "title": "Additional Warlock Spells",
+   "tags": [
+    "optional-class-feature",
+    "warlock"
+   ],
+   "text": "1st-level warlock optional feature. The listed spells join the warlock spell list (grouped by spell level). Spells marked new are from Tasha's chapter 3; the rest are from the Player's Handbook.",
+   "tables": [
+    {
+     "name": "Added Spells",
+     "columns": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "Cantrip",
+       "booming blade (new), green-flame blade (new), lightning lure (new), mind sliver (new), sword burst (new)"
+      ],
+      [
+       "3rd",
+       "intellect fortress (new), spirit shroud (new), summon fey (new), summon shadowspawn (new), summon undead (new)"
+      ],
+      [
+       "4th",
+       "summon aberration (new)"
+      ],
+      [
+       "5th",
+       "mislead, planar binding, teleportation circle"
+      ],
+      [
+       "6th",
+       "summon fiend (new), Tasha's otherworldly guise (new)"
+      ],
+      [
+       "7th",
+       "dream of the blue veil (new)"
+      ],
+      [
+       "9th",
+       "blade of disaster (new), gate, weird"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 71
+   }
+  },
+  {
+   "id": "ocf-wizard-additional-wizard-spells",
+   "title": "Additional Wizard Spells",
+   "tags": [
+    "optional-class-feature",
+    "wizard"
+   ],
+   "text": "1st-level wizard optional feature. The listed spells join the wizard spell list (grouped by spell level, school in brackets). Spells marked new are from Tasha's chapter 3; the rest are from the Player's Handbook.",
+   "tables": [
+    {
+     "name": "Added Spells",
+     "columns": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "Cantrip",
+       "booming blade (new) [evocation], green-flame blade (new) [evocation], lightning lure (new) [evocation], mind sliver (new) [enchantment], sword burst (new) [conjuration]"
+      ],
+      [
+       "1st",
+       "Tasha's caustic brew (new) [evocation]"
+      ],
+      [
+       "2nd",
+       "augury (ritual) [divination], enhance ability [transmutation], Tasha's mind whip (new) [enchantment]"
+      ],
+      [
+       "3rd",
+       "intellect fortress (new) [abjuration], speak with dead [necromancy], spirit shroud (new) [necromancy], summon fey (new) [conjuration], summon shadowspawn (new) [conjuration], summon undead (new) [conjuration]"
+      ],
+      [
+       "4th",
+       "divination (ritual) [divination], summon aberration (new) [conjuration], summon construct (new) [conjuration], summon elemental (new) [conjuration]"
+      ],
+      [
+       "6th",
+       "summon fiend (new) [conjuration], Tasha's otherworldly guise (new) [transmutation]"
+      ],
+      [
+       "7th",
+       "dream of the blue veil (new) [conjuration]"
+      ],
+      [
+       "9th",
+       "blade of disaster (new) [conjuration]"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 76
+   }
+  },
+  {
+   "id": "inv-agonizing-blast",
+   "title": "Agonizing Blast",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: eldritch blast cantrip. Each eldritch blast hit adds your Charisma modifier to its damage.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 111
+   }
+  },
+  {
+   "id": "man-ambush",
+   "title": "Ambush",
+   "tags": [
+    "maneuver",
+    "battle-master",
+    "fighter"
+   ],
+   "text": "Maneuver option (Tasha's), usable by anyone with access to maneuvers (Battle Master, Superior Technique, Martial Adept). When you make a Dexterity (Stealth) check or an initiative roll, expend one superiority die and add it to the roll, provided you aren't incapacitated.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 43
+   }
+  },
+  {
+   "id": "inf-arcane-propulsion-armor",
+   "title": "Arcane Propulsion Armor",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Prerequisite: 14th-level artificer. Item: a suit of armor (requires attunement). The wearer's walking speed rises by 5 feet. The armor's gauntlets are magic melee weapons usable only by an empty hand; the wearer is proficient with them, each deals 1d8 force damage on a hit and has the thrown property (range 20/60 feet), flying back and reattaching right after a throw. The armor can't be removed against the wearer's will, and it replaces any missing limbs, which then work like the originals.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 21
+   }
+  },
+  {
+   "id": "inf-armor-of-magical-strength",
+   "title": "Armor of Magical Strength",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Item: a suit of armor (requires attunement). The armor has 6 charges and regains 1d6 at dawn. The wearer can spend 1 charge to add its Intelligence modifier to a Strength check or Strength saving throw, or use its reaction and 1 charge to avoid being knocked prone.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 21
+   }
+  },
+  {
+   "id": "inv-armor-of-shadows",
+   "title": "Armor of Shadows",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. You can cast mage armor on yourself at will, with no spell slot and no material components.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 111
+   }
+  },
+  {
+   "id": "inv-ascendant-step",
+   "title": "Ascendant Step",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 9th level (warlock). You can cast levitate on yourself at will, with no spell slot and no material components.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 111
+   }
+  },
+  {
+   "id": "inv-aspect-of-the-moon",
+   "title": "Aspect of the Moon",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: Pact of the Tome. You no longer need sleep and nothing can force you to sleep. You get the benefits of a long rest by spending all 8 hours on light activity, such as reading your Book of Shadows and keeping watch.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 57
+   }
+  },
+  {
+   "id": "man-bait-and-switch",
+   "title": "Bait and Switch",
+   "tags": [
+    "maneuver",
+    "battle-master",
+    "fighter"
+   ],
+   "text": "Maneuver option (Tasha's), usable by anyone with access to maneuvers (Battle Master, Superior Technique, Martial Adept). On your turn, while within 5 feet of a willing creature that isn't incapacitated, expend one superiority die and spend at least 5 feet of movement to swap places with it; this movement provokes no opportunity attacks. Roll the die: you or that creature (your choice) adds the result to AC until the start of your next turn.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 43
+   }
+  },
+  {
+   "id": "ocf-bard-bardic-versatility",
+   "title": "Bardic Versatility",
+   "tags": [
+    "optional-class-feature",
+    "bard"
+   ],
+   "text": "4th-level bard optional feature. Each time you reach a bard level that grants Ability Score Improvement, you may either swap one Expertise skill for another skill proficiency of yours that lacks Expertise, or swap one bard cantrip you learned for another from the bard list.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 29
+   }
+  },
+  {
+   "id": "inv-beast-speech",
+   "title": "Beast Speech",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. You can cast speak with animals at will without using a spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 111
+   }
+  },
+  {
+   "id": "inv-beguiling-influence",
+   "title": "Beguiling Influence",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. You become proficient in the Deception and Persuasion skills.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 111
+   }
+  },
+  {
+   "id": "inv-bewitching-whispers",
+   "title": "Bewitching Whispers",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 7th level (warlock). Once per long rest you can cast compulsion with a warlock spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 111
+   }
+  },
+  {
+   "id": "ocf-cleric-blessed-strikes",
+   "title": "Blessed Strikes",
+   "tags": [
+    "optional-class-feature",
+    "cleric"
+   ],
+   "text": "8th-level cleric optional feature that replaces Divine Strike or Potent Spellcasting. When a creature takes damage from one of your cantrips or weapon attacks, you can also deal 1d8 radiant damage to it; you can't do this again until the start of your next turn.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 32
+   }
+  },
+  {
+   "id": "fs-blessed-warrior",
+   "title": "Blessed Warrior",
+   "tags": [
+    "fighting-style",
+    "paladin"
+   ],
+   "text": "Fighting style option (Tasha's) for: Paladin. You learn two cantrips of your choice from the cleric spell list; they count as paladin spells for you and use Charisma. Whenever you gain a paladin level you can swap one of them for another cleric cantrip.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 53
+   }
+  },
+  {
+   "id": "fs-blind-fighting",
+   "title": "Blind Fighting",
+   "tags": [
+    "fighting-style",
+    "fighter",
+    "paladin",
+    "ranger"
+   ],
+   "text": "Fighting style option (Tasha's) for: Fighter, Paladin, Ranger. You have blindsight out to 10 feet: within that range you can see anything not behind total cover, even while blinded or in darkness, and you see invisible creatures there unless they successfully hide from you.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 42
+   },
+   "also": [
+    {
+     "book": "tasha-s-cauldron-of-everything",
+     "page": 53
+    },
+    {
+     "book": "tasha-s-cauldron-of-everything",
+     "page": 58
+    }
+   ]
+  },
+  {
+   "id": "inv-bond-of-the-talisman",
+   "title": "Bond of the Talisman",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 12th-level warlock, Pact of the Talisman. While someone else wears your talisman and you share a plane, you can use your action to teleport to the unoccupied space nearest them, and they can use their action to teleport to you. The teleport can be used a number of times equal to your proficiency bonus, all restored on a long rest.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 71
+   }
+  },
+  {
+   "id": "inv-book-of-ancient-secrets",
+   "title": "Book of Ancient Secrets",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: Pact of the Tome. Two 1st-level spells with the ritual tag, from any class's list, appear in your Book of Shadows; they don't count against your spells known and you can cast them only as rituals while holding the book, unless you learned them some other way. You may also cast any warlock spell you know with the ritual tag as a ritual. Ritual spells you find can be copied in if their level is at most half your warlock level (round up); each spell level takes 2 hours and 50 gp of rare inks.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 111
+   }
+  },
+  {
+   "id": "inf-boots-of-the-winding-path",
+   "title": "Boots of the Winding Path",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Prerequisite: 6th-level artificer. Item: a pair of boots (requires attunement). As a bonus action the wearer can teleport up to 15 feet to an unoccupied space it can see that it occupied at some point this turn.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 22
+   }
+  },
+  {
+   "id": "man-brace",
+   "title": "Brace",
+   "tags": [
+    "maneuver",
+    "battle-master",
+    "fighter"
+   ],
+   "text": "Maneuver option (Tasha's), usable by anyone with access to maneuvers (Battle Master, Superior Technique, Martial Adept). When a creature you can see moves into the reach of the melee weapon you are wielding, use your reaction and expend one superiority die to make one attack against it with that weapon, adding the die to the damage roll on a hit.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 43
+   }
+  },
+  {
+   "id": "ocf-wizard-cantrip-formulas",
+   "title": "Cantrip Formulas",
+   "tags": [
+    "optional-class-feature",
+    "wizard"
+   ],
+   "text": "3rd-level wizard optional feature. Whenever you finish a long rest and consult the formulas in your spellbook, you can replace one wizard cantrip you know with another from the wizard spell list.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 77
+   }
+  },
+  {
+   "id": "ocf-cleric-cantrip-versatility",
+   "title": "Cantrip Versatility (Cleric)",
+   "tags": [
+    "optional-class-feature",
+    "cleric"
+   ],
+   "text": "4th-level cleric optional feature. Each time you reach a cleric level that grants Ability Score Improvement, you can swap one cleric cantrip you learned for another from the cleric list.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 32
+   }
+  },
+  {
+   "id": "ocf-druid-cantrip-versatility",
+   "title": "Cantrip Versatility (Druid)",
+   "tags": [
+    "optional-class-feature",
+    "druid"
+   ],
+   "text": "4th-level druid optional feature. Each time you reach a druid level that grants Ability Score Improvement, you can swap one druid cantrip you learned for another from the druid list.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 37
+   }
+  },
+  {
+   "id": "meta-careful-spell",
+   "title": "Careful Spell",
+   "tags": [
+    "metamagic",
+    "sorcerer"
+   ],
+   "text": "Cost: 1 sorcery point. When a spell forces other creatures to make a saving throw, pick a number of them up to your Charisma modifier (minimum one); the chosen creatures automatically succeed on that save.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 103
+   }
+  },
+  {
+   "id": "inv-chains-of-carceri",
+   "title": "Chains of Carceri",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 15th level (warlock), Pact of the Chain. You can cast hold monster at will, with no spell slot or material components, but only on a celestial, fiend or elemental. After using it on a creature you must finish a long rest before using it on that same creature again.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 111
+   }
+  },
+  {
+   "id": "inv-cloak-of-flies",
+   "title": "Cloak of Flies",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 5th level (warlock). As a bonus action you wrap yourself in an aura of buzzing flies reaching 5 feet from you (not through total cover), lasting until you are incapacitated or dismiss it as a bonus action. While it lasts you have advantage on Charisma (Intimidation) checks and disadvantage on all other Charisma checks, and any other creature that starts its turn in the aura takes poison damage equal to your Charisma modifier (minimum 0). Once used, it returns after a short or long rest.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 57
+   }
+  },
+  {
+   "id": "man-commanding-presence",
+   "title": "Commanding Presence",
+   "tags": [
+    "maneuver",
+    "battle-master",
+    "fighter"
+   ],
+   "text": "Maneuver option (Tasha's), usable by anyone with access to maneuvers (Battle Master, Superior Technique, Martial Adept). When you make a Charisma (Intimidation), Charisma (Performance) or Charisma (Persuasion) check, expend one superiority die and add it to the check.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 43
+   }
+  },
+  {
+   "id": "ocf-monk-dedicated-weapon",
+   "title": "Dedicated Weapon",
+   "tags": [
+    "optional-class-feature",
+    "monk"
+   ],
+   "text": "2nd-level monk optional feature. After a short or long rest you can touch one weapon and focus your ki on it; it counts as a monk weapon for you until you use this feature again. It must be a simple or martial weapon you are proficient with, without the heavy or special property.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 49
+   }
+  },
+  {
+   "id": "ocf-ranger-deft-explorer",
+   "title": "Deft Explorer",
+   "tags": [
+    "optional-class-feature",
+    "ranger"
+   ],
+   "text": "1st-level ranger optional feature that replaces Natural Explorer. Canny (1st level): pick one of your skill proficiencies; your proficiency bonus is doubled for checks using it, and you learn to speak, read and write two more languages. Roving (6th level): your walking speed rises by 5, and you gain climbing and swimming speeds equal to your walking speed. Tireless (10th level): as an action, gain temporary hit points equal to 1d8 + your Wisdom modifier (minimum 1), a number of times equal to your proficiency bonus per long rest; also, each short rest lowers your exhaustion level, if any, by 1.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 57
+   }
+  },
+  {
+   "id": "inv-devils-sight",
+   "title": "Devil's Sight",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. You see normally in darkness, magical or not, out to 120 feet.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 111
+   }
+  },
+  {
+   "id": "meta-distant-spell",
+   "title": "Distant Spell",
+   "tags": [
+    "metamagic",
+    "sorcerer"
+   ],
+   "text": "Cost: 1 sorcery point. A spell with a range of 5 feet or more has its range doubled; a spell with a range of touch gets a range of 30 feet instead.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 103
+   }
+  },
+  {
+   "id": "inv-dreadful-word",
+   "title": "Dreadful Word",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 7th level (warlock). Once per long rest you can cast confusion with a warlock spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 111
+   }
+  },
+  {
+   "id": "fs-druidic-warrior",
+   "title": "Druidic Warrior",
+   "tags": [
+    "fighting-style",
+    "ranger"
+   ],
+   "text": "Fighting style option (Tasha's) for: Ranger. You learn two cantrips of your choice from the druid spell list; they count as ranger spells for you and use Wisdom. Whenever you gain a ranger level you can swap one of them for another druid cantrip.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "inv-eldritch-mind",
+   "title": "Eldritch Mind",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. You have advantage on Constitution saving throws to keep concentrating on a spell.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 72
+   }
+  },
+  {
+   "id": "inv-eldritch-sight",
+   "title": "Eldritch Sight",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. You can cast detect magic at will without using a spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 111
+   }
+  },
+  {
+   "id": "inv-eldritch-smite",
+   "title": "Eldritch Smite",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 5th level (warlock), Pact of the Blade. Once per turn when your pact weapon hits a creature, you can expend a warlock spell slot to deal an extra 1d8 force damage, plus 1d8 more per level of the slot, and knock the target prone if it is Huge or smaller.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 57
+   }
+  },
+  {
+   "id": "inv-eldritch-spear",
+   "title": "Eldritch Spear",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: eldritch blast cantrip. Your eldritch blast has a range of 300 feet.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "ocf-warlock-eldritch-versatility",
+   "title": "Eldritch Versatility",
+   "tags": [
+    "optional-class-feature",
+    "warlock"
+   ],
+   "text": "4th-level warlock optional feature. Each time you reach a warlock level that grants Ability Score Improvement, choose one: swap a cantrip learned from Pact Magic for another warlock cantrip; swap your Pact Boon option for another of its options; or, at 12th level or higher, swap one Mystic Arcanum spell for another warlock spell of the same level. If the change leaves you ineligible for any Eldritch Invocations, replace them now with ones you qualify for.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 71
+   }
+  },
+  {
+   "id": "meta-empowered-spell",
+   "title": "Empowered Spell",
+   "tags": [
+    "metamagic",
+    "sorcerer"
+   ],
+   "text": "Cost: 1 sorcery point. When you roll damage for a spell, reroll up to your Charisma modifier (minimum one) of the damage dice and keep the new rolls. Usable even if another Metamagic option was already applied to the same casting.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 103
+   }
+  },
+  {
+   "id": "inf-enhanced-arcane-focus",
+   "title": "Enhanced Arcane Focus",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Item: a rod, staff or wand (requires attunement). The holder gains a +1 bonus to spell attack rolls and ignores half cover with spell attacks. The bonus becomes +2 when you reach 10th level in the artificer class.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 22
+   }
+  },
+  {
+   "id": "inf-enhanced-defense",
+   "title": "Enhanced Defense",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Item: a suit of armor or a shield. The creature wearing the armor or wielding the shield gains a +1 bonus to AC, rising to +2 when you reach 10th level in the artificer class.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 22
+   }
+  },
+  {
+   "id": "inf-enhanced-weapon",
+   "title": "Enhanced Weapon",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Item: a simple or martial weapon. The weapon grants a +1 bonus to attack and damage rolls made with it, rising to +2 when you reach 10th level in the artificer class.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 22
+   }
+  },
+  {
+   "id": "meta-extended-spell",
+   "title": "Extended Spell",
+   "tags": [
+    "metamagic",
+    "sorcerer"
+   ],
+   "text": "Cost: 1 sorcery point. A spell with a duration of 1 minute or longer lasts twice as long, up to a maximum of 24 hours.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 103
+   }
+  },
+  {
+   "id": "inv-eyes-of-the-rune-keeper",
+   "title": "Eyes of the Rune Keeper",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. You can read any writing.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inv-far-scribe",
+   "title": "Far Scribe",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 5th-level warlock, Pact of the Tome. A new page in your Book of Shadows holds as many names as your proficiency bonus; with your permission a creature writes its name there as an action. You can cast sending to a creature named on the page with no spell slot and no material components by writing the message on the page; any reply appears on the page instead of in your mind, and the writing fades after 1 minute. Touching a name as an action erases it.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 72
+   }
+  },
+  {
+   "id": "ocf-ranger-favored-foe",
+   "title": "Favored Foe",
+   "tags": [
+    "optional-class-feature",
+    "ranger"
+   ],
+   "text": "1st-level ranger optional feature that replaces Favored Enemy and works with Foe Slayer. When you hit a creature with an attack roll, you can mark it as your favored enemy for 1 minute or until your concentration ends (as if concentrating on a spell). The first time on each of your turns that you hit and damage it, including the hit that marks it, add 1d4 damage. You can mark a number of times equal to your proficiency bonus per long rest. The extra damage becomes 1d6 at 6th level and 1d8 at 14th level.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 57
+   }
+  },
+  {
+   "id": "inv-fiendish-vigor",
+   "title": "Fiendish Vigor",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. You can cast false life on yourself at will as a 1st-level spell, with no spell slot and no material components.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "ocf-monk-focused-aim",
+   "title": "Focused Aim",
+   "tags": [
+    "optional-class-feature",
+    "monk"
+   ],
+   "text": "5th-level monk optional feature. When you miss with an attack roll, you can spend 1 to 3 ki points; each point adds 2 to the roll, which may turn the miss into a hit.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 50
+   }
+  },
+  {
+   "id": "inv-gaze-of-two-minds",
+   "title": "Gaze of Two Minds",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. As an action, touch a willing humanoid to perceive through its senses until the end of your next turn; while it stays on your plane you can spend your action on later turns to extend this to the end of your next turn. Meanwhile you gain any special senses it has, but you are blinded and deafened to your own surroundings.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inv-ghostly-gaze",
+   "title": "Ghostly Gaze",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 7th level (warlock). As an action you gain sight through solid objects out to 30 feet, plus darkvision within that range if you lack it, for 1 minute or until your concentration ends (as if concentrating on a spell); objects look like ghostly, see-through images. Once used, it returns after a short or long rest.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 57
+   }
+  },
+  {
+   "id": "inv-gift-of-the-depths",
+   "title": "Gift of the Depths",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 5th level (warlock). You can breathe underwater and have a swimming speed equal to your walking speed. Once per long rest you can also cast water breathing without a spell slot.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "inv-gift-of-the-ever-living-ones",
+   "title": "Gift of the Ever-Living Ones",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: Pact of the Chain. Whenever you regain hit points while your familiar is within 100 feet of you, every die rolled for that healing counts as its maximum value.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "inv-gift-of-the-protectors",
+   "title": "Gift of the Protectors",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 9th-level warlock, Pact of the Tome. A new page in your Book of Shadows holds as many names as your proficiency bonus; with your permission a creature writes its name there as an action. When a named creature drops to 0 hit points without being killed outright, it drops to 1 hit point instead; after this triggers, no creature can benefit again until you finish a long rest. Touching a name as an action erases it.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 72
+   }
+  },
+  {
+   "id": "man-grappling-strike",
+   "title": "Grappling Strike",
+   "tags": [
+    "maneuver",
+    "battle-master",
+    "fighter"
+   ],
+   "text": "Maneuver option (Tasha's), usable by anyone with access to maneuvers (Battle Master, Superior Technique, Martial Adept). Right after you hit a creature with a melee attack on your turn, expend one superiority die and try to grapple it as a bonus action, adding the die to your Strength (Athletics) check.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 43
+   }
+  },
+  {
+   "id": "inv-grasp-of-hadar",
+   "title": "Grasp of Hadar",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: eldritch blast cantrip. Once on each of your turns when your eldritch blast hits a creature, you can pull it 10 feet straight toward you.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "ocf-cleric-harness-divine-power",
+   "title": "Harness Divine Power (Cleric)",
+   "tags": [
+    "optional-class-feature",
+    "cleric"
+   ],
+   "text": "2nd-level cleric optional feature. As a bonus action, spend one use of Channel Divinity, touch your holy symbol and pray to regain one expended spell slot whose level is at most half your proficiency bonus (round up). Uses: once at 2nd level, twice at 6th, three times at 18th; all uses return on a long rest.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 31
+   }
+  },
+  {
+   "id": "ocf-paladin-harness-divine-power",
+   "title": "Harness Divine Power (Paladin)",
+   "tags": [
+    "optional-class-feature",
+    "paladin"
+   ],
+   "text": "3rd-level paladin optional feature. As a bonus action, spend one use of Channel Divinity, touch your holy symbol and pray to regain one expended spell slot whose level is at most half your proficiency bonus (round up). Uses: once at 3rd level, twice at 7th, three times at 15th; all uses return on a long rest.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 54
+   }
+  },
+  {
+   "id": "meta-heightened-spell",
+   "title": "Heightened Spell",
+   "tags": [
+    "metamagic",
+    "sorcerer"
+   ],
+   "text": "Cost: 3 sorcery points. When a spell forces a saving throw to resist its effects, one target of the spell has disadvantage on its first save against it.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 103
+   }
+  },
+  {
+   "id": "inf-helm-of-awareness",
+   "title": "Helm of Awareness",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Prerequisite: 10th-level artificer. Item: a helmet (requires attunement). The wearer has advantage on initiative rolls and can't be surprised unless incapacitated.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 22
+   }
+  },
+  {
+   "id": "inf-homunculus-servant",
+   "title": "Homunculus Servant",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Item: a gem or crystal worth at least 100 gp, which becomes the heart of a homunculus (Tiny construct) whose look you choose. It is friendly to you and your companions and obeys you. It shares your initiative and acts right after you; it moves and uses its reaction on its own but only takes the Dodge action unless you spend a bonus action to command another action (any action if you are incapacitated). Casting mending on it restores 2d6 hit points. If you or it dies, it vanishes and leaves its heart behind.",
+   "tables": [
+    {
+     "name": "Homunculus Servant",
+     "columns": [
+      "Statistic",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Armor Class",
+       "13 (natural armor)"
+      ],
+      [
+       "Hit Points",
+       "1 + your Intelligence modifier + your artificer level (d4 Hit Dice equal to your artificer level)"
+      ],
+      [
+       "Speed",
+       "20 ft., fly 30 ft."
+      ],
+      [
+       "STR/DEX/CON/INT/WIS/CHA",
+       "4 (-3) / 15 (+2) / 12 (+1) / 10 (+0) / 10 (+0) / 7 (-2)"
+      ],
+      [
+       "Saving Throws",
+       "Dex +2 plus PB"
+      ],
+      [
+       "Skills",
+       "Perception +0 plus PB x 2, Stealth +2 plus PB"
+      ],
+      [
+       "Immunities",
+       "poison damage; exhaustion, poisoned"
+      ],
+      [
+       "Senses",
+       "darkvision 60 ft., passive Perception 10 + (PB x 2)"
+      ],
+      [
+       "Languages",
+       "understands the languages you speak"
+      ],
+      [
+       "Evasion",
+       "on a Dexterity save for half damage, no damage on a success and half on a failure (not while incapacitated)"
+      ],
+      [
+       "Force Strike (action)",
+       "ranged weapon attack with your spell attack modifier, range 30 ft., one target it can see; 1d4 + PB force damage"
+      ],
+      [
+       "Channel Magic (reaction)",
+       "delivers a touch-range spell you cast while within 120 feet of you"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 22
+   }
+  },
+  {
+   "id": "inv-improved-pact-weapon",
+   "title": "Improved Pact Weapon",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: Pact of the Blade. A weapon summoned with Pact of the Blade can serve as your spellcasting focus for warlock spells and gains a +1 bonus to attack and damage rolls, unless it is a magic weapon that already has a bonus to those rolls. The conjured weapon may also be a shortbow, longbow, light crossbow or heavy crossbow.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "ocf-barbarian-instinctive-pounce",
+   "title": "Instinctive Pounce",
+   "tags": [
+    "optional-class-feature",
+    "barbarian"
+   ],
+   "text": "7th-level barbarian optional feature. As part of the bonus action you use to enter a rage, you can move up to half your speed.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 25
+   }
+  },
+  {
+   "id": "fs-interception",
+   "title": "Interception",
+   "tags": [
+    "fighting-style",
+    "fighter",
+    "paladin"
+   ],
+   "text": "Fighting style option (Tasha's) for: Fighter, Paladin. When a creature you can see hits a target other than you that is within 5 feet of you, you can use your reaction to reduce the damage that target takes by 1d10 + your proficiency bonus (to a minimum of 0). You must be wielding a shield or a simple or martial weapon.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 42
+   },
+   "also": [
+    {
+     "book": "tasha-s-cauldron-of-everything",
+     "page": 54
+    }
+   ]
+  },
+  {
+   "id": "inv-investment-of-the-chain-master",
+   "title": "Investment of the Chain Master",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: Pact of the Chain. A familiar you summon with find familiar gains: a flying or swimming speed of 40 feet (your choice); the Attack action on your command as a bonus action; weapon attacks that count as magical for overcoming resistance and immunity to nonmagical attacks; your spell save DC for any saving throw it forces; and, when it takes damage, you can use your reaction to give it resistance to that damage.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 72
+   }
+  },
+  {
+   "id": "ocf-monk-ki-fueled-attack",
+   "title": "Ki-Fueled Attack",
+   "tags": [
+    "optional-class-feature",
+    "monk"
+   ],
+   "text": "3rd-level monk optional feature. If you spend 1 or more ki points as part of your action on your turn, you can make one attack with an unarmed strike or a monk weapon as a bonus action before the turn ends.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 49
+   }
+  },
+  {
+   "id": "inv-lance-of-lethargy",
+   "title": "Lance of Lethargy",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: eldritch blast cantrip. Once on each of your turns when your eldritch blast hits a creature, you can cut its speed by 10 feet until the end of your next turn.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "inv-lifedrinker",
+   "title": "Lifedrinker",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 12th level (warlock), Pact of the Blade. When your pact weapon hits a creature, it takes extra necrotic damage equal to your Charisma modifier (minimum 1).",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inv-maddening-hex",
+   "title": "Maddening Hex",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 5th level (warlock), the hex spell or a warlock feature that curses. As a bonus action, deal psychic damage equal to your Charisma modifier (minimum 1) to the target of your hex or warlock curse (such as Hexblade's Curse or Sign of Ill Omen) and to each creature of your choice that you can see within 5 feet of it. You must be able to see the cursed target, and it must be within 30 feet of you.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "ocf-sorcerer-magical-guidance",
+   "title": "Magical Guidance",
+   "tags": [
+    "optional-class-feature",
+    "sorcerer"
+   ],
+   "text": "5th-level sorcerer optional feature. When an ability check fails, you can spend 1 sorcery point to reroll the d20 and must use the new roll.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 67
+   }
+  },
+  {
+   "id": "ocf-bard-magical-inspiration",
+   "title": "Magical Inspiration",
+   "tags": [
+    "optional-class-feature",
+    "bard"
+   ],
+   "text": "2nd-level bard optional feature. A creature holding one of your Bardic Inspiration dice that casts a spell which restores hit points or deals damage can roll the die and add the result to the healing or damage for one target of that spell; the die is then lost.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 28
+   }
+  },
+  {
+   "id": "ocf-fighter-martial-versatility",
+   "title": "Martial Versatility (Fighter)",
+   "tags": [
+    "optional-class-feature",
+    "fighter"
+   ],
+   "text": "4th-level fighter optional feature. Each time you reach a fighter level that grants Ability Score Improvement, you may either swap one fighting style you know for another available to fighters, or, if you know Battle Master maneuvers, swap one maneuver for a different one.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 43
+   }
+  },
+  {
+   "id": "ocf-paladin-martial-versatility",
+   "title": "Martial Versatility (Paladin)",
+   "tags": [
+    "optional-class-feature",
+    "paladin"
+   ],
+   "text": "4th-level paladin optional feature. Each time you reach a paladin level that grants Ability Score Improvement, you can swap one fighting style you know for another available to paladins.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 54
+   }
+  },
+  {
+   "id": "ocf-ranger-martial-versatility",
+   "title": "Martial Versatility (Ranger)",
+   "tags": [
+    "optional-class-feature",
+    "ranger"
+   ],
+   "text": "4th-level ranger optional feature. Each time you reach a ranger level that grants Ability Score Improvement, you can swap one fighting style you know for another available to rangers.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "inv-mask-of-many-faces",
+   "title": "Mask of Many Faces",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. You can cast disguise self at will without using a spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inv-master-of-myriad-forms",
+   "title": "Master of Myriad Forms",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 15th level (warlock). You can cast alter self at will without using a spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inf-mind-sharpener",
+   "title": "Mind Sharpener",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Item: a suit of armor or robes. The item has 4 charges and regains 1d4 at dawn. When the wearer fails a Constitution saving throw to keep concentrating on a spell, it can use its reaction and 1 charge to succeed instead.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 23
+   }
+  },
+  {
+   "id": "inv-minions-of-chaos",
+   "title": "Minions of Chaos",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 9th level (warlock). Once per long rest you can cast conjure elemental with a warlock spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inv-mire-the-mind",
+   "title": "Mire the Mind",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 5th level (warlock). Once per long rest you can cast slow with a warlock spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inv-misty-visions",
+   "title": "Misty Visions",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. You can cast silent image at will, with no spell slot and no material components.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "ocf-ranger-natures-veil",
+   "title": "Nature's Veil",
+   "tags": [
+    "optional-class-feature",
+    "ranger"
+   ],
+   "text": "10th-level ranger optional feature that replaces Hide in Plain Sight. As a bonus action you turn invisible, along with what you wear and carry, until the start of your next turn. Uses equal your proficiency bonus, all restored on a long rest.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "inv-one-with-shadows",
+   "title": "One with Shadows",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 5th level (warlock). While in dim light or darkness you can use your action to turn invisible until you move or take an action or a reaction.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inv-otherworldly-leap",
+   "title": "Otherworldly Leap",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 9th level (warlock). You can cast jump on yourself at will, with no spell slot and no material components.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "ocf-warlock-pact-of-the-talisman",
+   "title": "Pact of the Talisman",
+   "tags": [
+    "optional-class-feature",
+    "warlock"
+   ],
+   "text": "3rd-level warlock Pact Boon option. Your patron grants you an amulet. When its wearer fails an ability check, they can add a d4 to the roll; this works a number of times equal to your proficiency bonus, all restored on a long rest. If you lose it, a 1-hour ceremony during a short or long rest brings a replacement from your patron and destroys the old one. The talisman turns to ash when you die.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 71
+   }
+  },
+  {
+   "id": "ocf-ranger-primal-awareness",
+   "title": "Primal Awareness",
+   "tags": [
+    "optional-class-feature",
+    "ranger"
+   ],
+   "text": "3rd-level ranger optional feature that replaces Primeval Awareness. At the ranger levels shown you learn the listed spell if you don't already know it; these spells don't count against your ranger spells known. You can cast each of them once without a spell slot, regaining that use on a long rest.",
+   "tables": [
+    {
+     "name": "Primal Awareness Spells",
+     "columns": [
+      "Ranger Level",
+      "Spell"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "speak with animals"
+      ],
+      [
+       "5th",
+       "beast sense"
+      ],
+      [
+       "9th",
+       "speak with plants"
+      ],
+      [
+       "13th",
+       "locate creature"
+      ],
+      [
+       "17th",
+       "commune with nature"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "ocf-ranger-primal-companion",
+   "title": "Primal Companion",
+   "tags": [
+    "optional-class-feature",
+    "ranger"
+   ],
+   "text": "3rd-level Beast Master optional feature that replaces Ranger's Companion. You summon a primal beast (Beast of the Land, Sea or Sky; you pick the animal kind, which bears primal markings) that is friendly and obeys you. It acts on your turn, moving and reacting on its own, but only takes the Dodge action unless you use a bonus action to command another action or give up one of your attacks of the Attack action to have it take the Attack action; if you are incapacitated it acts freely. Its stats use your proficiency bonus (PB); every beast has darkvision 60 ft., passive Perception 12, understands your languages, and you may add your proficiency bonus to its ability checks and saves (Primal Bond). If it died within the last hour, touch it as an action and expend a 1st-level or higher spell slot: it returns after 1 minute at full hit points. After a long rest you can summon a different beast within 5 feet of you; an existing one vanishes, as it does when you die.",
+   "tables": [
+    {
+     "name": "Primal Beasts",
+     "columns": [
+      "Beast",
+      "Size",
+      "AC",
+      "Hit Points",
+      "Speed",
+      "STR/DEX/CON/INT/WIS/CHA",
+      "Trait",
+      "Attack"
+     ],
+     "rows": [
+      [
+       "Beast of the Land",
+       "Medium",
+       "13 + PB",
+       "5 + five times your ranger level (d8 Hit Dice equal to ranger level)",
+       "40 ft., climb 40 ft.",
+       "14/14/15/8/14/11",
+       "Charge: after moving at least 20 ft straight toward a target and hitting it with a maul attack the same turn, extra 1d6 slashing; a creature must pass a Strength save vs your spell save DC or fall prone",
+       "Maul: melee, your spell attack modifier, reach 5 ft., 1d8 + 2 + PB slashing"
+      ],
+      [
+       "Beast of the Sea",
+       "Medium",
+       "13 + PB",
+       "5 + five times your ranger level (d8 Hit Dice equal to ranger level)",
+       "5 ft., swim 60 ft.",
+       "14/14/15/8/14/11",
+       "Amphibious: breathes air and water",
+       "Binding Strike: melee, your spell attack modifier, reach 5 ft., 1d6 + 2 + PB piercing or bludgeoning (your choice) and the target is grappled (escape DC = your spell save DC); it can't use this attack on another target until the grapple ends"
+      ],
+      [
+       "Beast of the Sky",
+       "Small",
+       "13 + PB",
+       "4 + four times your ranger level (d6 Hit Dice equal to ranger level)",
+       "10 ft., fly 60 ft.",
+       "6/16/13/8/14/11",
+       "Flyby: no opportunity attacks when it flies out of an enemy's reach",
+       "Shred: melee, your spell attack modifier, reach 5 ft., 1d4 + 3 + PB slashing"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 62
+   }
+  },
+  {
+   "id": "ocf-barbarian-primal-knowledge",
+   "title": "Primal Knowledge",
+   "tags": [
+    "optional-class-feature",
+    "barbarian"
+   ],
+   "text": "3rd-level barbarian optional feature. At 3rd level and again at 10th level, gain proficiency in one skill of your choice from the barbarian's 1st-level skill list.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 25
+   }
+  },
+  {
+   "id": "inv-protection-of-the-talisman",
+   "title": "Protection of the Talisman",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 7th-level warlock, Pact of the Talisman. When the wearer of your talisman fails a saving throw, they can add a d4 to the roll. Uses equal your proficiency bonus, all restored on a long rest.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 72
+   }
+  },
+  {
+   "id": "man-quick-toss",
+   "title": "Quick Toss",
+   "tags": [
+    "maneuver",
+    "battle-master",
+    "fighter"
+   ],
+   "text": "Maneuver option (Tasha's), usable by anyone with access to maneuvers (Battle Master, Superior Technique, Martial Adept). As a bonus action, expend one superiority die and make a ranged attack with a thrown weapon, drawing it as part of the attack; on a hit, add the die to the damage roll.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 43
+   }
+  },
+  {
+   "id": "ocf-monk-quickened-healing",
+   "title": "Quickened Healing",
+   "tags": [
+    "optional-class-feature",
+    "monk"
+   ],
+   "text": "4th-level monk optional feature. As an action, spend 2 ki points and roll your Martial Arts die; regain hit points equal to the roll plus your proficiency bonus.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 50
+   }
+  },
+  {
+   "id": "meta-quickened-spell",
+   "title": "Quickened Spell",
+   "tags": [
+    "metamagic",
+    "sorcerer"
+   ],
+   "text": "Cost: 2 sorcery points. A spell with a casting time of 1 action is cast as a bonus action this time.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 103
+   }
+  },
+  {
+   "id": "inf-radiant-weapon",
+   "title": "Radiant Weapon",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Prerequisite: 6th-level artificer. Item: a simple or martial weapon (requires attunement). The weapon grants +1 to attack and damage rolls. As a bonus action the wielder can make it shed bright light in a 30-foot radius and dim light 30 feet beyond, or put the light out. It has 4 charges and regains 1d4 at dawn: right after being hit by an attack, the wielder can use its reaction and 1 charge to blind the attacker until the end of the attacker's next turn unless it succeeds on a Constitution saving throw against your spell save DC.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 23
+   }
+  },
+  {
+   "id": "inv-rebuke-of-the-talisman",
+   "title": "Rebuke of the Talisman",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: Pact of the Talisman. When an attacker you can see within 30 feet of you hits the wearer of your talisman, you can use your reaction to deal psychic damage equal to your proficiency bonus to the attacker and push it up to 10 feet away from the wearer.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 72
+   }
+  },
+  {
+   "id": "inv-relentless-hex",
+   "title": "Relentless Hex",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 7th level (warlock), the hex spell or a warlock feature that curses. As a bonus action you can teleport up to 30 feet to an unoccupied space you can see within 5 feet of the target of your hex or warlock curse (such as Hexblade's Curse or Sign of Ill Omen). You must be able to see that target.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "inf-repeating-shot",
+   "title": "Repeating Shot",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Item: a simple or martial weapon with the ammunition property (requires attunement). The weapon grants +1 to attack and damage rolls on ranged attacks and ignores the loading property. If no ammunition is loaded it creates one piece of magic ammunition for each ranged attack, which vanishes right after it hits or misses.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 23
+   }
+  },
+  {
+   "id": "inv-repelling-blast",
+   "title": "Repelling Blast",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: eldritch blast cantrip. When your eldritch blast hits a creature, you can push it up to 10 feet straight away from you.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inf-replicate-magic-item",
+   "title": "Replicate Magic Item",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "You can learn this infusion several times, each time choosing one magic item it lets you make: an item from a Replicable Items table whose artificer level you have reached, or any common magic item other than a potion or scroll. Each table shows whether the item needs attunement; the item's own description (Dungeon Master's Guide) gives the object needed.",
+   "tables": [
+    {
+     "name": "Replicable Items (2nd-Level Artificer)",
+     "columns": [
+      "Magic Item",
+      "Attunement"
+     ],
+     "rows": [
+      [
+       "Alchemy jug",
+       "No"
+      ],
+      [
+       "Bag of holding",
+       "No"
+      ],
+      [
+       "Cap of water breathing",
+       "No"
+      ],
+      [
+       "Goggles of night",
+       "No"
+      ],
+      [
+       "Rope of climbing",
+       "No"
+      ],
+      [
+       "Sending stones",
+       "No"
+      ],
+      [
+       "Wand of magic detection",
+       "No"
+      ],
+      [
+       "Wand of secrets",
+       "No"
+      ]
+     ]
+    },
+    {
+     "name": "Replicable Items (6th-Level Artificer)",
+     "columns": [
+      "Magic Item",
+      "Attunement"
+     ],
+     "rows": [
+      [
+       "Boots of elvenkind",
+       "No"
+      ],
+      [
+       "Cloak of elvenkind",
+       "Yes"
+      ],
+      [
+       "Cloak of the manta ray",
+       "No"
+      ],
+      [
+       "Eyes of charming",
+       "Yes"
+      ],
+      [
+       "Gloves of thievery",
+       "No"
+      ],
+      [
+       "Lantern of revealing",
+       "No"
+      ],
+      [
+       "Pipes of haunting",
+       "No"
+      ],
+      [
+       "Ring of water walking",
+       "No"
+      ]
+     ]
+    },
+    {
+     "name": "Replicable Items (10th-Level Artificer)",
+     "columns": [
+      "Magic Item",
+      "Attunement"
+     ],
+     "rows": [
+      [
+       "Boots of striding and springing",
+       "Yes"
+      ],
+      [
+       "Boots of the winterlands",
+       "Yes"
+      ],
+      [
+       "Bracers of archery",
+       "Yes"
+      ],
+      [
+       "Brooch of shielding",
+       "Yes"
+      ],
+      [
+       "Cloak of protection",
+       "Yes"
+      ],
+      [
+       "Eyes of the eagle",
+       "Yes"
+      ],
+      [
+       "Gauntlets of ogre power",
+       "Yes"
+      ],
+      [
+       "Gloves of missile snaring",
+       "Yes"
+      ],
+      [
+       "Gloves of swimming and climbing",
+       "Yes"
+      ],
+      [
+       "Hat of disguise",
+       "Yes"
+      ],
+      [
+       "Headband of intellect",
+       "Yes"
+      ],
+      [
+       "Helm of telepathy",
+       "Yes"
+      ],
+      [
+       "Medallion of thoughts",
+       "Yes"
+      ],
+      [
+       "Necklace of adaptation",
+       "Yes"
+      ],
+      [
+       "Periapt of wound closure",
+       "Yes"
+      ],
+      [
+       "Pipes of the sewers",
+       "Yes"
+      ],
+      [
+       "Quiver of Ehlonna",
+       "No"
+      ],
+      [
+       "Ring of jumping",
+       "Yes"
+      ],
+      [
+       "Ring of mind shielding",
+       "Yes"
+      ],
+      [
+       "Slippers of spider climbing",
+       "Yes"
+      ],
+      [
+       "Winged boots",
+       "Yes"
+      ]
+     ]
+    },
+    {
+     "name": "Replicable Items (14th-Level Artificer)",
+     "columns": [
+      "Magic Item",
+      "Attunement"
+     ],
+     "rows": [
+      [
+       "Amulet of health",
+       "Yes"
+      ],
+      [
+       "Belt of hill giant strength",
+       "Yes"
+      ],
+      [
+       "Boots of levitation",
+       "Yes"
+      ],
+      [
+       "Boots of speed",
+       "Yes"
+      ],
+      [
+       "Bracers of defense",
+       "Yes"
+      ],
+      [
+       "Cloak of the bat",
+       "Yes"
+      ],
+      [
+       "Dimensional shackles",
+       "No"
+      ],
+      [
+       "Gem of seeing",
+       "Yes"
+      ],
+      [
+       "Horn of blasting",
+       "No"
+      ],
+      [
+       "Ring of free action",
+       "Yes"
+      ],
+      [
+       "Ring of protection",
+       "Yes"
+      ],
+      [
+       "Ring of the ram",
+       "Yes"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 23
+   }
+  },
+  {
+   "id": "inf-repulsion-shield",
+   "title": "Repulsion Shield",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Prerequisite: 6th-level artificer. Item: a shield (requires attunement). The wielder gains a +1 bonus to AC. The shield has 4 charges and regains 1d4 at dawn; right after being hit by a melee attack, the wielder can use its reaction and 1 charge to push the attacker up to 15 feet away.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 24
+   }
+  },
+  {
+   "id": "inf-resistant-armor",
+   "title": "Resistant Armor",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Prerequisite: 6th-level artificer. Item: a suit of armor (requires attunement). The wearer has resistance to one damage type chosen when you infuse it: acid, cold, fire, force, lightning, necrotic, poison, psychic, radiant or thunder.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 24
+   }
+  },
+  {
+   "id": "inf-returning-weapon",
+   "title": "Returning Weapon",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Item: a simple or martial weapon with the thrown property. The weapon grants +1 to attack and damage rolls and flies back to the wielder's hand right after it is used for a ranged attack.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 24
+   }
+  },
+  {
+   "id": "inv-sculptor-of-flesh",
+   "title": "Sculptor of Flesh",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 7th level (warlock). Once per long rest you can cast polymorph with a warlock spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "meta-seeking-spell",
+   "title": "Seeking Spell",
+   "tags": [
+    "metamagic",
+    "sorcerer"
+   ],
+   "text": "Cost: 2 sorcery points. After you miss with a spell attack roll, reroll the d20 and use the new roll. Usable even if another Metamagic option was already applied to the same casting.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 67
+   }
+  },
+  {
+   "id": "inv-shroud-of-shadow",
+   "title": "Shroud of Shadow",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 15th level (warlock). You can cast invisibility at will without using a spell slot.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "inv-sign-of-ill-omen",
+   "title": "Sign of Ill Omen",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 5th level (warlock). Once per long rest you can cast bestow curse with a warlock spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "ocf-sorcerer-sorcerous-versatility",
+   "title": "Sorcerous Versatility",
+   "tags": [
+    "optional-class-feature",
+    "sorcerer"
+   ],
+   "text": "4th-level sorcerer optional feature. Each time you reach a sorcerer level that grants Ability Score Improvement, you may either swap one Metamagic option you chose for another available to you, or swap one sorcerer cantrip you learned for another from the sorcerer list.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 67
+   }
+  },
+  {
+   "id": "inf-spell-refueling-ring",
+   "title": "Spell-Refueling Ring",
+   "tags": [
+    "artificer-infusion",
+    "artificer"
+   ],
+   "text": "Prerequisite: 6th-level artificer. Item: a ring (requires attunement). As an action the wearer recovers one expended spell slot of 3rd level or lower; the ring then can't be used again until the next dawn.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 24
+   }
+  },
+  {
+   "id": "ocf-ranger-spellcasting-focus",
+   "title": "Spellcasting Focus (Ranger)",
+   "tags": [
+    "optional-class-feature",
+    "ranger"
+   ],
+   "text": "2nd-level ranger optional feature. You can use a druidic focus as the spellcasting focus for your ranger spells.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "ocf-rogue-steady-aim",
+   "title": "Steady Aim",
+   "tags": [
+    "optional-class-feature",
+    "rogue"
+   ],
+   "text": "3rd-level rogue optional feature. As a bonus action, give yourself advantage on your next attack roll this turn. You can do this only if you haven't moved this turn, and afterward your speed is 0 until the end of the turn.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 63
+   }
+  },
+  {
+   "id": "meta-subtle-spell",
+   "title": "Subtle Spell",
+   "tags": [
+    "metamagic",
+    "sorcerer"
+   ],
+   "text": "Cost: 1 sorcery point. You cast the spell with no somatic or verbal components.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 103
+   }
+  },
+  {
+   "id": "fs-superior-technique",
+   "title": "Superior Technique",
+   "tags": [
+    "fighting-style",
+    "fighter"
+   ],
+   "text": "Fighting style option (Tasha's) for: Fighter. You learn one Battle Master maneuver of your choice. If it calls for a saving throw, the DC is 8 + your proficiency bonus + your Strength or Dexterity modifier (your choice). You gain one superiority die, a d6, added to any superiority dice you have from elsewhere; it fuels your maneuvers, is spent when used, and comes back after a short or long rest.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 42
+   }
+  },
+  {
+   "id": "man-tactical-assessment",
+   "title": "Tactical Assessment",
+   "tags": [
+    "maneuver",
+    "battle-master",
+    "fighter"
+   ],
+   "text": "Maneuver option (Tasha's), usable by anyone with access to maneuvers (Battle Master, Superior Technique, Martial Adept). When you make an Intelligence (Investigation), Intelligence (History) or Wisdom (Insight) check, expend one superiority die and add it to the check.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 43
+   }
+  },
+  {
+   "id": "inv-thief-of-five-fates",
+   "title": "Thief of Five Fates",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "No prerequisite. Once per long rest you can cast bane with a warlock spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inv-thirsting-blade",
+   "title": "Thirsting Blade",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 5th level (warlock), Pact of the Blade. When you take the Attack action you can attack twice with your pact weapon instead of once.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "fs-thrown-weapon-fighting",
+   "title": "Thrown Weapon Fighting",
+   "tags": [
+    "fighting-style",
+    "fighter",
+    "ranger"
+   ],
+   "text": "Fighting style option (Tasha's) for: Fighter, Ranger. You can draw a weapon with the thrown property as part of the attack you make with it, and you gain a +2 bonus to damage rolls when you hit with a ranged attack using a thrown weapon.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 43
+   },
+   "also": [
+    {
+     "book": "tasha-s-cauldron-of-everything",
+     "page": 58
+    }
+   ]
+  },
+  {
+   "id": "inv-tomb-of-levistus",
+   "title": "Tomb of Levistus",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 5th level (warlock). As a reaction when you take damage, you encase yourself in ice that melts at the end of your next turn, gaining 10 temporary hit points per warlock level, which absorb as much of the triggering damage as they can. Right after that damage you become vulnerable to fire damage, your speed drops to 0 and you are incapacitated; these effects and any temporary hit points left end when the ice melts. Once used, it returns after a short or long rest.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "meta-transmuted-spell",
+   "title": "Transmuted Spell",
+   "tags": [
+    "metamagic",
+    "sorcerer"
+   ],
+   "text": "Cost: 1 sorcery point. When a spell deals acid, cold, fire, lightning, poison or thunder damage, change that damage to another type from the same list.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 67
+   }
+  },
+  {
+   "id": "inv-tricksters-escape",
+   "title": "Trickster's Escape",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 7th level (warlock). Once per long rest you can cast freedom of movement on yourself without a spell slot.",
+   "tables": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 58
+   }
+  },
+  {
+   "id": "meta-twinned-spell",
+   "title": "Twinned Spell",
+   "tags": [
+    "metamagic",
+    "sorcerer"
+   ],
+   "text": "Cost: sorcery points equal to the spell's level (1 for a cantrip). A spell that targets only one creature and doesn't have a range of self can target a second creature in range with the same casting.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 103
+   }
+  },
+  {
+   "id": "fs-unarmed-fighting",
+   "title": "Unarmed Fighting",
+   "tags": [
+    "fighting-style",
+    "fighter"
+   ],
+   "text": "Fighting style option (Tasha's) for: Fighter. Your unarmed strikes can deal 1d6 + your Strength modifier bludgeoning damage on a hit, or 1d8 if you hold no weapon or shield when you make the attack roll. At the start of each of your turns you can deal 1d4 bludgeoning damage to one creature you are grappling.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 43
+   }
+  },
+  {
+   "id": "inv-undying-servitude",
+   "title": "Undying Servitude",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 5th-level warlock. Once per long rest you can cast animate dead without using a spell slot.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 72
+   }
+  },
+  {
+   "id": "inv-visions-of-distant-realms",
+   "title": "Visions of Distant Realms",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 15th level (warlock). You can cast arcane eye at will without using a spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inv-voice-of-the-chain-master",
+   "title": "Voice of the Chain Master",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: Pact of the Chain. While you and your familiar share a plane you can talk to it telepathically and perceive through its senses, and while doing so you can speak through it in your own voice even if it can't normally speak.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "inv-whispers-of-the-grave",
+   "title": "Whispers of the Grave",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 9th level (warlock). You can cast speak with dead at will without using a spell slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  },
+  {
+   "id": "ocf-druid-wild-companion",
+   "title": "Wild Companion",
+   "tags": [
+    "optional-class-feature",
+    "druid"
+   ],
+   "text": "2nd-level druid optional feature. As an action, spend one use of Wild Shape to cast find familiar without material components. The familiar is a fey instead of a beast and vanishes after a number of hours equal to half your druid level.",
+   "tables": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 36
+   }
+  },
+  {
+   "id": "inv-witch-sight",
+   "title": "Witch Sight",
+   "tags": [
+    "eldritch-invocation",
+    "warlock"
+   ],
+   "text": "Prerequisite: 15th level (warlock). You see the true form of any shapechanger, or of any creature hidden by illusion or transmutation magic, while it is within 30 feet of you and in your line of sight.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 112
+   }
+  }
+ ]
+}

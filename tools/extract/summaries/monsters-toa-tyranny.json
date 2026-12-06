@@ -12,7 +12,7 @@
   "Limited Flight": "As a bonus action it gains a 30-foot flying speed until the end of its turn."
  },
  "Acererak": {
-  "summary": "The ancient lich behind the death curse and the Tomb of the Nine Gods; a 20th-level wizard who commands a sphere of annihilation and rebuilds himself beside his hidden phylactery.",
+  "summary": "The ancient lich behind the death curse and the Tomb of the Nine Gods; a 20th-level wizard who commands a sphere of annihilation and rebuilds himself beside his hidden phylactery. This is Acererak in his archlich body as printed in Tomb of Annihilation, not the Monster Manual's demilich variant of the same name.",
   "traits": {
    "Special Equipment": "Carries the Staff of the Forgotten One, wears a talisman of the sphere, and controls a sphere of annihilation.",
    "Legendary Resistance (3/Day)": "Three times a day, turns a failed saving throw into a success.",
@@ -175,7 +175,7 @@
   }
  },
  "Champion": {
-  "summary": "A veteran warrior at the peak of martial training who hits harder while still fresh.",
+  "summary": "A veteran warrior at the peak of martial training who hits harder while still fresh. Tomb of Annihilation's printing; unlike Volo's Guide champion it shoots a shortbow rather than a light crossbow.",
   "traits": {
    "Indomitable (2/Day)": "Twice a day, rerolls a failed saving throw.",
    "Second Wind (Recharges after a Short or Long Rest)": "As a bonus action, regains 20 hit points."
@@ -444,7 +444,7 @@
   }
  },
  "Guard Drake": {
-  "summary": "A loyal, wingless dragon raised by the cult as a watchdog, biting and tail-slapping intruders.",
+  "summary": "A loyal, wingless dragon raised by the cult as a watchdog, biting and tail-slapping intruders. The Tyranny of Dragons printing, which gives it resistance to lightning damage; Volo's Guide's basic guard drake has no resistance.",
   "traits": {},
   "actions": {
    "Multiattack": "Two attacks: one bite and one tail.",

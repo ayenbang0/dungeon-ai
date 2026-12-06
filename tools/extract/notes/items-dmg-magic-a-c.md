@@ -23,3 +23,9 @@ Slice: DMG ch. 7 Magic Item Descriptions, names starting with A, B, C → 50 ent
   `magic.properties` / summary. Cube of Force charge-drain table uses the
   standard DMG values (Disintegrate 1d12, Horn of blasting 1d10, Passwall 1d6,
   Prismatic spray 1d20, Wall of fire 1d4).
+
+## Fixes 2026-12-06 (data worker)
+- Added Blackrazor (sentient, legendary, +3 greatsword, attune by a creature of non-lawful alignment, p.216), Axe of the Dwarvish Lords (artifact, +3 battleaxe, p.221), Book of Exalted Deeds (artifact, attune by a creature of good alignment, p.222), Book of Vile Darkness (artifact, p.222). Heading OCR "AXE OF TH E D WARVISH" normalized in `_ocr_fix`.
+- Cube of Force charge-drain table checked on p.160 (Disintegrate 1d12, Horn of blasting 1d10, Passwall 1d6, Prismatic spray 1d20, Wall of fire 1d4): the values above are the page's, not "standard" ones.
+- Recharge strings no longer start with "regain" (the Inventory screen already prefixes "regains").
+- Animated Shield and Arrow-Catching Shield: kind "shield" so the game equips them to the off hand.

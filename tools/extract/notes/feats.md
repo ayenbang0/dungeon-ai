@@ -26,3 +26,18 @@
 Cleaned from OCR (e.g. "Proliciency" -> "Proficiency", "ar higher" -> "or higher").
 Aberrant Dragonmark prerequisite is "No dragonmark" (must not already have one),
 per WGtE p112 feat text.
+Greater Dragonmark prerequisite is "8th level, a dragonmark" (WGtE p110, image).
+
+## 2026-12 audit pass (fix brief)
+All 75 feats: numbers checked with a script against page text, then wording
+read: PHB pp166-171, XGtE pp74-76, TCoE pp80-82, EEPC p7, WGtE pp110, 112
+(images). Remaining featnum hits are OCR "ld4"/split headings/garbled WGtE text,
+each checked by eye.
+Fixed in summaries/feats.json: Grappler benefit 3 (target no larger than one
+size larger, PHB p168); Dragon Fear benefit 2 (XGtE p75); Second Chance
+benefit 2 (regain on initiative or short/long rest, XGtE p76); Flames of
+Phlegethos benefit 3 (XGtE p75); Martial Adept summary "Battle Master".
+TCoE fixes: Crusher (move to an unoccupied space; crit advantage lasts until the
+start of your next turn, p80), Slasher (both effects end at the start of your
+next turn, p82), Poisoner (adds poisoner's kit proficiency and "1 minute or
+until you hit", p81).

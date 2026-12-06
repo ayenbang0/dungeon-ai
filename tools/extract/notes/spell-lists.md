@@ -61,3 +61,11 @@ Everything else on every class list and subclass table resolves.
 - `classes` errors versus the PHB list images in spells-phb-a-d / e-l / s-z (see the lead report).
 - 43 spells exist in both spells-xgte and spells-tasha-eepc-scag-others (EEPC reprints); the catalog keeps the
   first and records the rest as duplicates.
+
+## 2026-12-06 re-check
+PHB pp.208-212 re-rendered (raw/_img/phb-208..212-h0/h1.png, 170 dpi half pages) and compared list by list with
+phb_class_lists.PHB_LISTS: no differences. Re-running spell-lists.py reproduces class-lists.json, subclass-spells.json
+and spell-lists.json byte for byte. Added phb_class_lists.phb_classes(name) (case-insensitive, maps Destructive Wave to
+the printed "Destructive Smite"); the PHB spell units use it for `classes`. classes_of() is unchanged.
+spell-lists.json stays an empty UnitFile by design (see DECISION above): status.py shows 0 entries / no summaries for it,
+which is expected; its data is class-lists.json + subclass-spells.json (not UnitFiles, so validate_unit.ts rejects them).

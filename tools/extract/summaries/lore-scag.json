@@ -79,7 +79,7 @@
   "details": [
    {
     "name": "Noted coinages",
-    "text": "Amn, Cormyr, Sembia, Silverymoon moon coins, Waterdeep taols, and Balduran trade bars are widely honored."
+    "text": "Amn, Cormyr, Sembia, Silverymoon moon coins, Waterdeep taols, and Baldur's Gate trade bars are widely honored."
    }
   ],
   "summary": "Most great powers mint their own coins; travelers learn which currencies hold value abroad.",
@@ -931,7 +931,7 @@
  },
  "Kossuth": {
   "details": [],
-  "summary": "Neutral god of fire cleansing and craving; Light clerics bear the flame.",
+  "summary": "Neutral god of fire, listed in the Faerunian pantheon with the Light domain and a flame as his symbol; one of the elemental gods some clerics serve as a group.",
   "tags": [
    "faerun",
    "deity"
@@ -1174,8 +1174,17 @@
   ]
  },
  "Tyr": {
-  "details": [],
-  "summary": "Lawful god of justice and sacrifice; War clerics weigh oaths on his warhammer scales.",
+  "details": [
+   {
+    "name": "Wounds",
+    "text": "He lost his hand to Kezef the Chaos Hound in an act of bravery and was blinded by Ao after questioning the Overgod's justice."
+   },
+   {
+    "name": "Followers",
+    "text": "Stern, black-and-white in matters of law; knightly orders such as the Knights of Holy Judgment and of the Merciful Sword serve him."
+   }
+  ],
+  "summary": "Lawful good god of justice (War domain; symbol: balanced scales on a warhammer), shown blind and missing his right hand; his faithful seek truth and punish the guilty.",
   "tags": [
    "faerun",
    "deity"
@@ -1591,7 +1600,7 @@
  },
  "Candlekeep": {
   "details": [],
-  "summary": "Great cliffside library-fortress admitting only those bearing a worthy book as entry fee.",
+  "summary": "Fortress-library on a volcanic crag, the greatest repository of lore in the Realms; the Avowed admit visitors only for an entrance-gift of a written work the library lacks.",
   "tags": [
    "sword-coast",
    "library"
@@ -1661,7 +1670,7 @@
  },
  "Evereska": {
   "details": [],
-  "summary": "Hidden elven refuge in the Shaeradim, last fair city of muted power and pride.",
+  "summary": "Hidden elven city in a sunny canyon high in the Greycloak Hills; outsiders may not enter uninvited and meet its people at the Halfway Inn, and Cormanthan elves have flooded in since Myth Drannor's second fall.",
   "tags": [
    "sword-coast",
    "elves"
@@ -1765,8 +1774,21 @@
   ]
  },
  "Laeral Silverhand": {
-  "details": [],
-  "summary": "Open Lord of Waterdeep and Chosen of Mystra, returned from seeming death to steady the city.",
+  "details": [
+   {
+    "name": "Family",
+    "text": "Widow of the Blackstaff Khelben Arunsun and sister of Alustriel; she cuts off any talk of her children, late husband or sisters."
+   },
+   {
+    "name": "Rule",
+    "text": "Reversed Neverember's law letting poor houses sell noble titles and restored lost titles, winning noble support; cordial but distant with the current Blackstaff, Vajra Safahr."
+   },
+   {
+    "name": "Moonstars",
+    "text": "With Khelben she left the Harpers over a century ago to form the Moonstars; her tie to the revived group is unclear."
+   }
+  ],
+  "summary": "Open Lord of Waterdeep, long thought dead, who recently returned and with the masked lords' backing replaced Dagult Neverember; more reserved than before and unwilling to talk of her family.",
   "tags": [
    "npc",
    "waterdeep"
@@ -1829,7 +1851,7 @@
  },
  "Mintarn": {
   "details": [],
-  "summary": "Mercenary isle kingdom selling swords and ships to the highest Sword Coast bidder.",
+  "summary": "Island long kept as neutral ground where any ship was welcome; its soldiers and ships hire out to outside powers, and Neverember's White Sails company made it the chief supplier of mercenary ships and troops.",
   "tags": [
    "sword-coast",
    "isle"
@@ -1977,7 +1999,7 @@
  },
  "The Serpent Hills": {
   "details": [],
-  "summary": "Desolate red-clay hills and treacherous ravines between the High Moor and the Forest of Wyrms.",
+  "summary": "Desolate country of red clay hills, deep ravines and mesas, crawling with serpents; beneath lie the yuan-ti Serpent Ways, and the Najaran capital Ss'khanaja sits in the northwest.",
   "tags": [
    "sword-coast",
    "hills"
@@ -2078,6 +2100,131 @@
    "sword-coast",
    "vale",
    "giants"
+  ]
+ },
+ "Bardic Colleges": {
+  "details": [
+   {
+    "name": "College of Fochlucan",
+    "text": "Revived at the old college site at Silverymoon's northeastern edge by the House of the Harp under Master Bard 'Flamebeard' Luekuan, after the site had served as a music conservatory; allied with the Harpers though its mission is its own. Most of its bards follow the College of Lore."
+   },
+   {
+    "name": "College of New Olamn",
+    "text": "A prestigious college in two villas on the Cliffride near Waterdeep, founded in 1366 DR by wealthy patrons and named for old Ollamh; students train in instruments, memorization, and ancient songs. Visitors reach it through a music-filled tunnel, the Mount Melody Walk."
+   },
+   {
+    "name": "College of the Herald",
+    "text": "Based at Herald's Holdfast northwest of Silverymoon and founded by the Harper Aliost Oskrunnar in 922 DR, it gathers history, heraldry, and folklore and shares it with all of good and peaceful intent, staying neutral in most conflicts."
+   }
+  ],
+  "summary": "Besides master-apprentice training, the Sword Coast has a few bardic colleges that look back to the seven elder colleges of old (Fochlucan, Mac-Fuirmidh, Doss, Canaith, Cli, Anstruth, and Ollamh), which aspiring master bards once attended in that order.",
+  "tags": [
+   "bards",
+   "colleges",
+   "harpers"
+  ]
+ },
+ "Druid Circles": {
+  "details": [
+   {
+    "name": "Circles of Note",
+    "text": "The High Dance guards the Dancing Place in the Thunder Peaks, the Watchers of Sevreld meet in Old Mushroom Grove in the High Forest, and the Starwater Circle meets at its pool in the forest of Mir."
+   },
+   {
+    "name": "Circle of Swords",
+    "text": "Protects Neverwinter Wood from hobgoblins, bugbears, and their kin, from exploitation by civilized folk, and its ruins and sacred sites from looters; mostly Circle of the Moon, some Circle of the Land (Forest)."
+   },
+   {
+    "name": "Moonshea Circles",
+    "text": "The Ffolk of the Moonshea Isles revere the land as the Earthmother and gather at moonwells ringed by ancient standing stones; most are Circle of the Land (Coast, Forest, or Mountain)."
+   },
+   {
+    "name": "Moonwells",
+    "text": "Drinking from one by cupped hands restores 1d8 hit points plus your Wisdom bonus, or deals 1d8 poison damage if you have threatened nature's balance since the last full moon or the well is corrupted; once per day per drinker."
+   },
+   {
+    "name": "Harpers",
+    "text": "Northern circles often ally with the Harpers and usually offer a Harper food, shelter, and a hearing, but not every druid is friendly to them."
+   }
+  ],
+  "summary": "Druids gather in secretive circles, usually a dozen or fewer plus allies such as rangers, wood elves, and fey; members are equals, decisions are made by the whole circle, and those who disagree may argue or leave.",
+  "tags": [
+   "druids",
+   "circles",
+   "moonwells"
+  ]
+ },
+ "Monastic Orders": {
+  "details": [
+   {
+    "name": "The Dark Moon",
+    "text": "Shar's order, open where she is accepted and hidden elsewhere; it seeks wisdom in darkness and loss, mostly following the Way of Shadow."
+   },
+   {
+    "name": "The Hin Fist",
+    "text": "A halfling order from Luiren following Yondalla's path to self-mastery, now with a few monasteries abroad that accept other races; mostly Way of the Open Hand."
+   },
+   {
+    "name": "Order of the Yellow Rose",
+    "text": "A remote monastery of Ilmater in Damara's Earthspur Mountains, loyal to allies, respected for truth and diplomacy, whose young monks prove themselves by riding remorhazes. Ilmater has more monk orders than any other god."
+   },
+   {
+    "name": "The Sun Souls",
+    "text": "Claim roots in ancient Netheril and train to manifest the light of the spirit, following the Precepts of Incandescence: seek physical perfection, seek spiritual virtue, and shine light into darkness; linked with followers of Sune, Selune, and Lathander."
+   },
+   {
+    "name": "Long Death Monks",
+    "text": "Revere the principle of death rather than a death god, study the dying and dead, and grant death to those they judge ready."
+   },
+   {
+    "name": "The Yielding Way",
+    "text": "Eldath's monks guard sacred sites and gather news for isolated groves; they never provoke violence but are deadly in defense."
+   }
+  ],
+  "summary": "Several monk orders are found across the Forgotten Realms, each tied to a faith or philosophy and favoring particular monastic traditions.",
+  "tags": [
+   "monks",
+   "orders",
+   "faiths"
+  ]
+ },
+ "Paladin Orders": {
+  "details": [
+   {
+    "name": "Order of the Companion",
+    "text": "Sworn to guard Elturgard, centered on Elturel, which it helped found after the Spellplague; it protects civilization from unnatural creatures. Oath of the Crown and Oath of Devotion are equally common."
+   },
+   {
+    "name": "Order of the Gilded Eye",
+    "text": "Based at Helm's Hold near Neverwinter Wood, it guards the hold and the world against threats from other planes, especially fiends; mostly Oath of Devotion, a few zealots of Vengeance."
+   },
+   {
+    "name": "Order of Samular",
+    "text": "Tyr's Knights of Samular, based at Summit Hall with a chapter house in Waterdeep, founded by Samular Caradoon in 952 DR after the Second Troll War. They stayed loyal while Tyr was silent, and many regained paladin powers on his return; many follow the Oath of the Crown."
+   }
+  ],
+  "summary": "Paladin orders found in various parts of the Forgotten Realms, each with its favored sacred oaths.",
+  "tags": [
+   "paladins",
+   "orders"
+  ]
+ },
+ "Wizardly Groups": {
+  "details": [
+   {
+    "name": "Red Wizards",
+    "text": "Shaven-headed, tattooed wizards in red robes who rule Thay; each studies one of the eight schools and serves its zulkir, and their rivalries send them abroad for spells, artifacts, and wealth. They have some diplomatic standing on the Sword Coast but are distrusted everywhere."
+   },
+   {
+    "name": "War Wizards",
+    "text": "Cormyr's soldier-scholars, many once Purple Dragons, who fight in war, guard and advise the royal family, and swear a magic oath to the Crown; royals and officers wear rings that let the War Wizards locate and scry on them, and removing one can bring a cadre teleporting in."
+   }
+  ],
+  "summary": "Of the many wizard groups in the Realms, two stand out: the Red Wizards of Thay and the War Wizards of Cormyr.",
+  "tags": [
+   "wizards",
+   "thay",
+   "cormyr"
   ]
  }
 }

@@ -14,13 +14,17 @@ Method:
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import pages, page_blocks_reading_order, write_unit, load_summaries
+import phb_class_lists as PL
 
 BOOK = "player-s-handbook"
 UNIT = "spells-phb-s-z"
 
 # ---------------- canonical S-Z data (transcription key) ----------------
-# name -> (level, school, classes). Classes adjudicated hit-by-hit against the
-# class lists; thin-raw cases are documented in notes/spells-phb-s-z.md.
+# name -> (level, school, classes). Level/school checked against each spell's heading
+# (notes/spells-phb-s-z.md). The classes column is NOT used for output any more: the
+# entry's classes come from phb_class_lists.classes_of(), the PHB pp.208-212 class
+# lists verified against the page images, and main() asserts the level agrees with
+# the level run each name sits in.
 SPELLS = {
 'Sacred Flame': (0, 'evocation', ['Cleric']),
 'Sanctuary': (1, 'abjuration', ['Cleric']),
@@ -46,7 +50,7 @@ SPELLS = {
 'Spare the Dying': (0, 'necromancy', ['Cleric']),
 'Speak with Animals': (1, 'divination', ['Bard', 'Druid', 'Ranger']),
 'Speak with Dead': (3, 'necromancy', ['Bard', 'Cleric']),
-'Speak with Plants': (3, 'divination', ['Bard', 'Druid', 'Ranger']),
+'Speak with Plants': (3, 'transmutation', ['Bard', 'Druid', 'Ranger']),
 'Spider Climb': (2, 'transmutation', ['Sorcerer', 'Warlock', 'Wizard']),
 'Spike Growth': (2, 'transmutation', ['Druid', 'Ranger']),
 'Spirit Guardians': (3, 'conjuration', ['Cleric']),
@@ -86,7 +90,7 @@ SPELLS = {
 'Wall of Fire': (4, 'evocation', ['Druid', 'Sorcerer', 'Wizard']),
 'Wall of Force': (5, 'evocation', ['Wizard']),
 'Wall of Ice': (6, 'evocation', ['Wizard']),
-'Wall of Stone': (5, 'conjuration', ['Druid', 'Sorcerer', 'Wizard']),
+'Wall of Stone': (5, 'evocation', ['Druid', 'Sorcerer', 'Wizard']),
 'Wall of Thorns': (6, 'conjuration', ['Druid']),
 'Warding Bond': (2, 'abjuration', ['Cleric']),
 'Water Breathing': (3, 'transmutation', ['Druid', 'Sorcerer', 'Wizard']),
@@ -98,7 +102,7 @@ SPELLS = {
 'Wish': (9, 'conjuration', ['Sorcerer', 'Wizard']),
 'Witch Bolt': (1, 'evocation', ['Sorcerer', 'Warlock', 'Wizard']),
 'Word of Recall': (6, 'conjuration', ['Cleric']),
-'Wrathful Smite': (1, 'enchantment', ['Paladin']),
+'Wrathful Smite': (1, 'evocation', ['Paladin']),
 'Zone of Truth': (2, 'enchantment', ['Bard', 'Cleric', 'Paladin']),
 }
 
@@ -172,6 +176,13 @@ MECH_FIXES = [
     ('lodeslone', 'lodestone'), ('exlracl', 'extract'), ('parchmenl', 'parchment'),
     ('minialure doak', 'miniature cloak'), ('worlh aleasl', 'worth at least'),
     ('alleasl', 'at least'), ('worlh', 'worth'), ('doak', 'cloak'),
+    # OCR fixes in the stat block (checked on the page images, see notes)
+    ('worth at least 1.000 gp. such as', 'worth at least 1,000 gp, such as'),  # Scrying p273
+    ('soft clay,which', 'soft clay, which'),           # Stone Shape p278
+    ('spellconsumes', 'spell consumes'),               # True Resurrection p284
+    ('aI leasl', 'at least'),                          # Warding Bond p287
+    ('/ire and holy water', 'fire and holy water'),    # Wind Walk p288
+    ('1 hou r', '1 hour'),                             # True Seeing p284
 ]
 def clean_mech(s):
     s = re.sub(r'\s+', ' ', s).strip()
@@ -214,7 +225,8 @@ def parse_stat(stat):
     m = None
     mm = re.search(r'M\s*\((.*)\)', co, re.S)
     if mm:
-        m = 'M (' + mm.group(1).strip().rstrip(',').strip() + ')'
+        # bare material text, same format as the other spell units (no 'M (...)' wrapper)
+        m = mm.group(1).strip().rstrip(',').strip()
     return ct, rg, v, s_, m, du
 
 DTYPES = ['acid', 'bludgeoning', 'cold', 'fire', 'force', 'lightning',
@@ -369,7 +381,11 @@ def main():
     entries = []
     for e in entries_raw:
         name = e['name']
-        level, school, classes = SPELLS[name]
+        level, school, _old_classes = SPELLS[name]
+        classes = PL.classes_of(name)
+        assert classes, f'{name}: not on any PHB class list'
+        for cl in classes:
+            assert name in PL.PHB_LISTS[cl][level], f'{name}: level {level} disagrees with the {cl} list'
         chunks = e['chunks']
         # heading continuation: first chunk may be 'Nth-level school [(ritual)]'
         ritual = False

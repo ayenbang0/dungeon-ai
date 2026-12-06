@@ -25,18 +25,21 @@
   "details": [
    {
     "name": "The War of the Mark",
-    "text": "Long ago the dragonmarked houses hunted aberrant bearers to extinction in the War of the Mark, ending the threat of the tyrant Halas Tarkanan."
+    "text": "Long ago, when aberrant marks were common and stronger (Halas Tarkanan's earthquakes, the Dreambreaker, the Lady of the Plague), the dragonmarked houses hunted them down in an inquisition called the War of the Mark."
    },
    {
-    "name": "House Tarkanan legacy",
-    "text": "Surviving aberrants hide; in Sharn some shelter with House Tarkanan, a criminal alliance of assassins and thieves."
+    "name": "Since the Mourning",
+    "text": "Aberrant marks were few and weak after that war, but since the Mourning they have been appearing in greater numbers; many fear bearers will go mad, though some learn to control their mark and endure its flaw."
    }
   ],
-  "summary": "Unstable marks granting destructive powers; bearers were purged in the War of the Mark, and survivors still hide or join House Tarkanan.",
+  "summary": "Unpredictable, dangerous dragonmarks that can appear on anyone regardless of bloodline (often on children of two different dragonmarked families, unions the Twelve forbid); each carries a flaw.",
   "tags": [
    "eberron",
    "dragonmark",
    "history"
+  ],
+  "also": [
+   112
   ]
  },
  "adar": {
@@ -115,7 +118,7 @@
    },
    {
     "name": "Characters",
-    "text": "Aundairian PCs value wit and learning; arcane talent is common, and the Royal Eyes run a feared intelligence service."
+    "text": "Aundairians value wit and learning and every one should know a little magic; the Knights Arcane are eldritch knights and the Royal Eyes of Aundair are spies who specialize in divination."
    }
   ],
   "summary": "Realm of grand cities amid fertile farmland, famed for arcane magic, fine wine, education, and witty, learned people.",
@@ -379,15 +382,19 @@
  "daughters-of-sora-kell": {
   "details": [
    {
-    "name": "Sora Kell",
-    "text": "Three legendary hags whose daughters rule Droaam; their will holds monsters, warlords, and ambitious chancers together."
+    "name": "Allies and agents",
+    "text": "Droaam works closely with House Tharashk to sell monstrous mercenaries; the gnolls of the Znir Pact mostly serve the Daughters."
    }
   ],
-  "summary": "The hag rulers of Droaam, whose monstrous nation bargains with the Five Nations as near-equals.",
+  "summary": "The three hags who rule Droaam, a nation of monsters that the other nations refuse to recognize and that was left out of the Treaty of Thronehold.",
   "tags": [
    "eberron",
    "faction",
    "droaam"
+  ],
+  "also": [
+   41,
+   84
   ]
  },
  "distant-lands": {
@@ -590,11 +597,11 @@
  "house-deneith": {
   "details": [
    {
-    "name": "Guilds",
-    "text": "The Defenders and Blademarks sell disciplined mercenaries and bodyguards across Khorvaire."
+    "name": "Neutrality",
+    "text": "Deneith has always obeyed the edicts barring houses from land and titles, selling its services to all, though some want it to act for itself; it is in an escalating rivalry with House Tharashk."
    }
   ],
-  "summary": "The house of the Mark of Sentinel: mercenaries, bodyguards, and the law of contract.",
+  "summary": "Karrnathi-born house of the Mark of Sentinel: its Blademarks Guild governs the mercenary trade, its Defender's Guild provides bodyguards, and its Sentinel Marshals may pursue criminals across Khorvaire.",
   "tags": [
    "eberron",
    "dragonmarked-house"
@@ -707,11 +714,11 @@
  "house-tarkanan": {
   "details": [
    {
-    "name": "Aberrant kin",
-    "text": "Bearers of unstable aberrant marks find shelter and criminal work among Tarkanan's killers and thieves."
+    "name": "Origins",
+    "text": "Named for Halas Tarkanan, an aberrant leader who fought the houses centuries ago; rumor says it began as a secret Brelish black-ops team. It shelters persecuted aberrants, and only aberrants may join."
    }
   ],
-  "summary": "Sharn's alliance of aberrant-marked assassins and thieves, hunted heirs of the War of the Mark.",
+  "summary": "Small, elite Sharn gang of thieves-for-hire and assassins, all bearing aberrant dragonmarks, rivals of the dragonmarked houses and neutral in the brewing gang war.",
   "tags": [
    "eberron",
    "sharn",
@@ -822,27 +829,28 @@
   "details": [
    {
     "name": "Manifest zones",
-    "text": "Lamannia zones breed wild growth and strengthen druidic magic; Wardens of the Wood guard their gates."
+    "text": "A manifest zone tied to Lamannia might have wild vegetation and enhance druidic magic."
    }
   ],
   "summary": "Plane of primordial nature holding every wilderness at once, home to great beasts, lycanthropes, and elementals.",
   "tags": [
    "eberron",
    "plane"
+  ],
+  "also": [
+   56
   ]
  },
  "lord-of-blades": {
-  "details": [
-   {
-    "name": "The Mournland warlord",
-    "text": "A charismatic warforged warlord holding Mournland territory and preaching warforged supremacy and vengeance on flesh."
-   }
-  ],
-  "summary": "Militant warforged prophet in the Mournland preaching that his people must conquer or be scrapped.",
+  "details": [],
+  "summary": "Warforged insurgent, a deadly warrior and artificer seeking vengeance on the humans who made his people as weapons; stories place him among warforged communities in the Mournland.",
   "tags": [
    "eberron",
    "npc",
    "faction"
+  ],
+  "also": [
+   18
   ]
  },
  "lords-of-dust": {
@@ -1150,31 +1158,38 @@
   "details": [
    {
     "name": "The Church",
-    "text": "Based in Thrane under eleven-year-old Keeper Jaela Daran; paladins and inquisitors hunt lycanthropes, undead, and overlord cults."
+    "text": "Friars and ministers guide people to the light while templars defend them; Thrane's 11-year-old Keeper of the Flame, Jaela Daeran, heads the faith, and archery is a devotional practice."
    },
    {
-    "name": "Zeal and schism",
-    "text": "Crusading past and puritan wings embarrass moderates, but the Flame's light genuinely burns fiends."
+    "name": "Shadow in the Flame",
+    "text": "The Overlord Bel Shalor is bound at Flamekeep and whispers to the faithful; zealots can go too far and some priests care more for worldly power."
    }
   ],
-  "summary": "The crusading church of the Silver Flame binding a couatl sacrifice; zealous Thrane guardians against fiends and undead.",
+  "summary": "Disciplined church based in Thrane whose Flame is a force of light holding demons at bay; it holds the essence of the power the couatl and other celestials gave when they sacrificed themselves to bind the Overlords.",
   "tags": [
    "eberron",
    "religion"
+  ],
+  "also": [
+   36,
+   58
   ]
  },
  "sora-kell": {
   "details": [
    {
-    "name": "The three",
-    "text": "Sora Maenya, Sora Katra, and Sora Teraza: warlord, enchanter, and oracle whose combined will no warlord defies."
+    "name": "Rule",
+    "text": "They keep order with ogres and war trolls, feed their people troll sausage and quell brawls with harpy song; few think they can hold the alliance together, yet it is stronger than ever."
    }
   ],
-  "summary": "The three hag queens of Droaam whose combined might founded a monstrous nation.",
+  "summary": "The Daughters of Sora Kell: three hags, each a legend used to frighten children, who claimed the lands west of the Graywall Mountains eleven years ago and founded Droaam.",
   "tags": [
    "eberron",
    "npc",
    "droaam"
+  ],
+  "also": [
+   41
   ]
  },
  "sovereign-host": {
@@ -1268,14 +1283,14 @@
   "details": [
    {
     "name": "Rule and faith",
-    "text": "A theocracy under child Keeper Jaela Daran; the Silver Flame is law, zeal, and Silver Crusade memory."
+    "text": "Templars and peasant militias guard against undead, lycanthropes and monsters; nobles keep their fiefs, and Queen Diani ir'Wynarn is a symbolic 'blood regent' some would restore to the throne."
    },
    {
     "name": "Characters",
-    "text": "Devout paladins, inquisitors, and crusaders; Thranes wrestle with zeal, guilt, and righteous purpose."
+    "text": "Thrane has more divine casters than any other nation; consider your faith, your stance on church versus crown, and how you face corruption and the Shadow in the Flame."
    }
   ],
-  "summary": "The theocracy of the Silver Flame: devout, crusading, and ruled through a child Keeper.",
+  "summary": "Theocracy of the Silver Flame for seventy years, headed by the 11-year-old Keeper of the Flame, Jaela Daeran, with the Council of Cardinals doing the practical work of rule.",
   "tags": [
    "eberron",
    "khorvaire",

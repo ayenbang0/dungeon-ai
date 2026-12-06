@@ -415,7 +415,8 @@
    "speedOther": {},
    "languages": [
     "Common",
-    "Gith"
+    "Gith",
+    "One extra language"
    ],
    "proficiencies": [
     "light armor",
@@ -591,7 +592,8 @@
     "Goblin"
    ],
    "proficiencies": [
-    "light armor"
+    "light armor",
+    "Two martial weapons of your choice"
    ],
    "traits": [
     {
@@ -912,7 +914,8 @@
   {
    "name": "Sea Elf",
    "abilityScoreIncrease": {
-    "dex": 2
+    "dex": 2,
+    "con": 1
    },
    "size": "Medium",
    "speed": 30,
@@ -998,7 +1001,8 @@
     "climb": 20
    },
    "languages": [
-    "Common"
+    "Common",
+    "One extra language"
    ],
    "proficiencies": [
     "Perception",

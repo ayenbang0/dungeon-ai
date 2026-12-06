@@ -4604,6 +4604,10 @@
     [
      "Magic Weapons",
      "Its weapon attacks are magical."
+    ],
+    [
+     "Water Susceptibility",
+     "For every 5 feet it moves through water 1 foot deep or deeper, it takes 1d4 cold damage."
     ]
    ],
    "actions": [
@@ -7178,6 +7182,37 @@
      ]
     }
    }
+  },
+  "Sacred statue": {
+   "summary": "A large statue built to house an eidolon. It is a mere object until an eidolon enters it; it then moves and fights as a creature under the eidolon's control, until it is destroyed or the eidolon leaves or is driven out. The block prints no challenge rating (stored as CR 0, 0 XP); the eidolon that animates it is challenge 12.",
+   "traits": [
+    [
+     "False Appearance",
+     "While motionless it can't be told apart from an ordinary statue."
+    ],
+    [
+     "Ghostly Inhabitant",
+     "The eidolon inside stays until the statue drops to 0 hit points, the eidolon leaves as a bonus action, or it is turned or forced out (as by dispel evil and good); it then appears in an unoccupied space within 5 feet of the statue."
+    ],
+    [
+     "Inert",
+     "Without an eidolon inside, the statue is an object."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "Two slam attacks."
+    ],
+    [
+     "Slam",
+     null
+    ],
+    [
+     "Rock",
+     null
+    ]
+   ]
   }
  },
  "lairs": {

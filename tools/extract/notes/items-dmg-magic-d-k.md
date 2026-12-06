@@ -33,3 +33,6 @@ Heading/type lines with mangled category words (`.J.rmor`, `"ondrous`,
 `Veapon`, `attunem ent`) are matched spaceless in the parser; see
 `is_typeline`. Split heading/type across columns (Dwarven Thrower) uses
 column-aware reading order. H1 counts 280 records, 60 claimed, 0 stray D-K.
+
+## Fixes 2026-12-06 (data worker)
+- Variant entries added (were alias-only): Horn of Valhalla (Silver) rare, (Brass) rare, (Bronze) very rare, (Iron) legendary (p.175 table, berserkers 2d4+2 / 3d4+3 / 4d4+4 / 5d4+5); Instrument of the Bards (Anstruth Harp) very rare, (Canaith Mandolin) rare, (Cli Lyre) rare, (Doss Lute) uncommon, (Fochlucan Bandore) uncommon, (Mac-Fuirmidh Cittern) uncommon, (Ollamh Harp) legendary with their spell lists (p.176). Table F (p.146) prints "Mac-Fuimidh", p.176 prints "Mac-Fuirmidh" (both image-checked): the table spelling is kept as an alias.
