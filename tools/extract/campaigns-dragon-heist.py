@@ -118,6 +118,12 @@ def section(sid):
     return S["sections"][sid]
 
 
+def enc(e):
+    e = dict(e)
+    e["monsters"] = [{"name": n, "count": c} for n, c in e.get("monsters", [])]
+    return e
+
+
 def build_chapter(sid, title, page):
     d = section(sid)
     return {
@@ -129,7 +135,7 @@ def build_chapter(sid, title, page):
         "plotBeats": d.get("plotBeats", []),
         "locations": d.get("locations", []),
         "npcs": d.get("npcs", []),
-        "encounters": d.get("encounters", []),
+"encounters": [enc(e) for e in d.get("encounters", [])],
         "quests": d.get("quests", []),
         "keyItems": d.get("keyItems", []),
     }

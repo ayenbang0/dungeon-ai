@@ -1,0 +1,516 @@
+{
+ "unit": "monsters-lmop",
+ "category": "monsters",
+ "books": [
+  "lost-mine-of-phandelver"
+ ],
+ "expected": [
+  "Evil Mage",
+  "Mormesk the Wraith",
+  "Nezznar the Black Spider",
+  "Redbrand Ruffian",
+  "Sildar Hallwinter"
+ ],
+ "entries": [
+  {
+   "name": "Evil Mage",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 22,
+    "dice": "5d8"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 9,
+    "dex": 14,
+    "con": 11,
+    "int": 17,
+    "wis": 12,
+    "cha": 11
+   },
+   "saves": {
+    "int": 5,
+    "wis": 3
+   },
+   "skills": {
+    "Arcana": 5,
+    "History": 5
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 11,
+   "languages": [
+    "Common",
+    "Draconic",
+    "Dwarvish",
+    "Elvish"
+   ],
+   "cr": "1",
+   "xp": 200,
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 57
+   },
+   "traits": [
+    {
+     "name": "Spellcasting",
+     "text": "Casts as a 4th-level wizard (Intelligence, save DC 13, +5 to hit). Cantrips: light, mage hand, shocking grasp. 1st level (4 slots): charm person, magic missile. 2nd level (3 slots): hold person, misty step."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Quarterstaff",
+     "text": "Feeble fallback swing (+1 to hit, reach 5 ft.); 3 (1d8 - 1) bludgeoning damage. Only used when cornered.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 1,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8-1",
+        "type": "bludgeoning"
+       }
+      ]
+     }
+    }
+   ],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 13,
+    "attackBonus": 5,
+    "casterLevel": 4,
+    "atWill": [
+     "Light",
+     "Mage Hand",
+     "Shocking Grasp"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "Charm Person",
+       "Magic Missile"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "Hold Person",
+       "Misty Step"
+      ]
+     }
+    }
+   },
+   "summary": "Human spellcaster serving a villain as lieutenant or bodyguard; hangs back behind allies, locking foes down with hold person and finishing them with magic missile."
+  },
+  {
+   "name": "Mormesk the Wraith",
+   "aliases": [],
+   "size": "medium",
+   "type": "undead",
+   "tags": [],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 13
+   },
+   "hp": {
+    "average": 45,
+    "dice": "6d8+18"
+   },
+   "speed": {
+    "walk": 0,
+    "fly": 60
+   },
+   "abilities": {
+    "str": 6,
+    "dex": 16,
+    "con": 16,
+    "int": 12,
+    "wis": 14,
+    "cha": 15
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "thunder",
+    "bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+   ],
+   "immunities": [
+    "necrotic",
+    "poison"
+   ],
+   "conditionImmunities": [
+    "charmed",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone",
+    "restrained"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "Common",
+    "Infernal"
+   ],
+   "cr": "3",
+   "xp": 700,
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 59
+   },
+   "traits": [
+    {
+     "name": "Incorporeal Movement",
+     "text": "Can move through objects and other creatures, but cannot end its movement inside one."
+    },
+    {
+     "name": "Sunlight Sensitivity",
+     "text": "In sunlight, has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Life Drain",
+     "text": "Spectral touch (+5 to hit, reach 5 ft.); 16 (3d8 + 3) necrotic damage, and the target's hit point maximum shrinks by the damage taken unless it makes a DC 13 Constitution save. A target reduced to 0 maximum hit points dies; the loss lasts until a long rest.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "3d8+3",
+        "type": "necrotic"
+       }
+      ]
+     },
+     "save": {
+      "ability": "con",
+      "dc": 13
+     }
+    }
+   ],
+   "reactions": [],
+   "summary": "Wraith haunting Wave Echo Cave; drifts through walls to ambush intruders and wears them down with life drain."
+  },
+  {
+   "name": "Nezznar the Black Spider",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "elf"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 11,
+    "note": "14 with mage armor"
+   },
+   "hp": {
+    "average": 27,
+    "dice": "6d8"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 9,
+    "dex": 13,
+    "con": 10,
+    "int": 16,
+    "wis": 14,
+    "cha": 13
+   },
+   "saves": {
+    "int": 5,
+    "wis": 4
+   },
+   "skills": {
+    "Arcana": 5,
+    "Perception": 4,
+    "Stealth": 3
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 120 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "Elvish",
+    "Undercommon"
+   ],
+   "cr": "2",
+   "xp": 450,
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 59
+   },
+   "traits": [
+    {
+     "name": "Special Equipment",
+     "text": "Carries a spider staff that he fights with."
+    },
+    {
+     "name": "Fey Ancestry",
+     "text": "Has advantage on saves against being charmed, and magic cannot put him to sleep."
+    },
+    {
+     "name": "Sunlight Sensitivity",
+     "text": "Has disadvantage on attack rolls while he or his target stands in sunlight."
+    },
+    {
+     "name": "Innate Spellcasting",
+     "text": "Innately casts dancing lights at will, plus darkness and faerie fire (save DC 12) once per day each, requiring no material components."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "Casts as a 4th-level wizard (Intelligence, save DC 13, +5 to hit). Cantrips: mage hand, ray of frost, shocking grasp. 1st level (4 slots): mage armor, magic missile, shield. 2nd level (3 slots): invisibility, suggestion."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Spider Staff",
+     "text": "Staff jab (+1 to hit, reach 5 ft.); 2 (1d6 - 1) bludgeoning damage plus 3 (1d6) poison damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 1,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6-1",
+        "type": "bludgeoning"
+       },
+       {
+        "dice": "1d6",
+        "type": "poison"
+       }
+      ]
+     }
+    }
+   ],
+   "reactions": [],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 13,
+    "attackBonus": 5,
+    "casterLevel": 4,
+    "atWill": [
+     "Mage Hand",
+     "Ray of Frost",
+     "Shocking Grasp"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "Mage Armor",
+       "Magic Missile",
+       "Shield"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "Invisibility",
+       "Suggestion"
+      ]
+     }
+    }
+   },
+   "summary": "Drow wizard behind the mine scheme; opens with invisibility or suggestion from safety, warded by mage armor and shield, and stings with his venomous spider staff."
+  },
+  {
+   "name": "Redbrand Ruffian",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 14,
+    "note": "studded leather armor"
+   },
+   "hp": {
+    "average": 16,
+    "dice": "3d8+3"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 11,
+    "dex": 14,
+    "con": 12,
+    "int": 9,
+    "wis": 9,
+    "cha": 11
+   },
+   "saves": {},
+   "skills": {
+    "Intimidation": 2
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 9,
+   "languages": [
+    "Common"
+   ],
+   "cr": "1/2",
+   "xp": 100,
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 61
+   },
+   "traits": [],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Strikes twice with its shortsword."
+    },
+    {
+     "name": "Shortsword",
+     "text": "Quick slash (+4 to hit, reach 5 ft.); 5 (1d6 + 2) piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "reactions": [],
+   "summary": "Low-ranking human thug of the Redbrand gang; menaces in numbers, cutting twice with a shortsword."
+  },
+  {
+   "name": "Sildar Hallwinter",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ],
+   "alignment": "neutral good",
+   "ac": {
+    "value": 16,
+    "note": "chain mail"
+   },
+   "hp": {
+    "average": 27,
+    "dice": "5d8+5"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 10,
+    "con": 12,
+    "int": 10,
+    "wis": 11,
+    "cha": 10
+   },
+   "saves": {
+    "str": 3,
+    "con": 3
+   },
+   "skills": {
+    "Perception": 2
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 12,
+   "languages": [
+    "Common"
+   ],
+   "cr": "1",
+   "xp": 200,
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 61
+   },
+   "traits": [],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Swings his longsword twice."
+    },
+    {
+     "name": "Longsword",
+     "text": "Knightly cut (+3 to hit, reach 5 ft.); 5 (1d8 + 1) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+1",
+        "type": "slashing"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Heavy Crossbow",
+     "text": "Ranged shot (+2 to hit, 100/400 ft.); 5 (1d10) piercing damage.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 2,
+      "range": "100/400 ft.",
+      "damage": [
+       {
+        "dice": "1d10",
+        "type": "piercing"
+       }
+      ]
+     }
+    }
+   ],
+   "reactions": [
+    {
+     "name": "Parry",
+     "text": "When a visible attacker hits him with a melee attack, rolls 1d6 and adds it to his AC against that attack, provided he is wielding a melee weapon."
+    }
+   ],
+   "summary": "Wounded but capable human knight the party rescues; fights beside them with sword and crossbow, turning aside blows with his parry."
+  }
+ ]
+}

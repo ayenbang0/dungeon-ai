@@ -1,0 +1,3347 @@
+{
+ "unit": "campaigns-dragon-heist",
+ "category": "campaigns",
+ "books": [
+  "waterdeep-dragon-heist"
+ ],
+ "expected": [
+  "A Friend In Need",
+  "A Long History (in Brief)",
+  "Adventure Background",
+  "Adventure Conclusion",
+  "Adventure Flowchart",
+  "Adventure Structure",
+  "After the Blast",
+  "Aftermath",
+  "App. A: Magic Items",
+  "App. B: Monsters and NPCs",
+  "App. C: Handouts",
+  "Cassalanter Villa",
+  "Character Advancement",
+  "Character Creation",
+  "Choose Your Villain",
+  "Completing Volo's Quest",
+  "Court of Asmodeus",
+  "Dragon Season",
+  "Encounter 10: Converted Windmill",
+  "Encounter 1: Alley",
+  "Encounter 2: Mistshore",
+  "Encounter 3: Street Chase",
+  "Encounter 4: Mausoleum",
+  "Encounter 5: Rooftop Chase",
+  "Encounter 6: Theater",
+  "Encounter 7: Old Tower",
+  "Encounter 8: Courthouse",
+  "Encounter 9: Cellar Complex",
+  "Encounter Chains",
+  "Encounter Chains by Season",
+  "Entering Waterdeep",
+  "Extradimensional Sanctum",
+  "Facing Jarlaxle",
+  "Facing Manshoon",
+  "Facing the Cassalanters",
+  "Facing Xanathar",
+  "Factions in Waterdeep",
+  "Fireball",
+  "Foiling Xanathar's Operation",
+  "Gralhund Villa",
+  "Hell of a Summer",
+  "Introduction",
+  "Joining Factions",
+  "Key to the Yawning Portal",
+  "Kolat Towers",
+  "Level Advancement",
+  "Level Advancement (Chapter 1)",
+  "Level Advancement (Chapter 3)",
+  "Life in Waterdeep",
+  "Loose Ends",
+  "Maestro's Fall",
+  "Nim's Secret",
+  "Open for Business?",
+  "Parting Words",
+  "Pronunciation Guide",
+  "Running the Adventure",
+  "Scarlet Marpenoth",
+  "Sea Maidens Faire",
+  "Seasons",
+  "Setting the Stage",
+  "Special Events (Chapter 5)",
+  "Special Events (Chapter 6)",
+  "Special Events (Chapter 7)",
+  "Special Events (Chapter 8)",
+  "Spring Madness",
+  "Story Overview",
+  "Surviving in the City",
+  "Temple of Asmodeus",
+  "The City's Splendors",
+  "The Code Legal",
+  "The Crime Scene",
+  "The Wards of Waterdeep",
+  "The Watch Arrives",
+  "The Yawning Portal",
+  "Tracking Floon",
+  "Troll Skull Alley",
+  "Trollskull Manor and Tavern",
+  "Vault Keys",
+  "Vault of Dragons",
+  "Villain Lairs",
+  "Volo's Waterdeep Enchiridion",
+  "Waterdeep: Dragon Heist",
+  "What Renaer Knows",
+  "What's Happening Here?",
+  "Where to Start",
+  "Winter Wizardry",
+  "Xanathar Guild Hideout",
+  "Xanathar's Lair",
+  "Yawning Portal Friendly Faces",
+  "Zhentarim Hideout"
+ ],
+ "entries": [
+  {
+   "id": "campaigns-dragon-heist",
+   "title": "Waterdeep: Dragon Heist",
+   "book": "waterdeep-dragon-heist",
+   "levelRange": "1-5",
+   "premise": "Someone has hidden half a million dragons embezzled from Waterdeep in a secret vault. The key is the Stone of Golorr, a sentient artifact that knows the vault's location and its three keys. Four villains hunt it across one season in the city, and novice adventurers are caught in the middle.",
+   "chapters": [
+    {
+     "id": "front-pronunciation-guide",
+     "title": "Pronunciation Guide",
+     "page": 5,
+     "summary": "Phonetic guide to the book's non-English names: Aurinax (or-AH-nax), Jarlaxle (JAR-lax-uhl), Xanathar (ZAN-uh-thar), Bregan D'aerthe, and Faerunian month names.",
+     "levelRange": "1-5",
+     "plotBeats": [],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-introduction",
+     "title": "Introduction",
+     "page": 6,
+     "summary": "An urban heist for 1st-5th level characters. The party gains a tavern base, joins factions, investigates a deadly fireball, and chases a sentient artifact through Waterdeep to a hidden vault of dragons.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "The party meets in the Yawning Portal and earns a tavern of its own.",
+      "A fireball throws the city's criminal war into the open.",
+      "The hunt for the Stone of Golorr drives the middle chapters.",
+      "The season villain's lair and the Vault of Dragons close the story."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-story-overview",
+     "title": "Story Overview",
+     "page": 6,
+     "summary": "Volo's missing friend leads to a tavern deed, a fireball murder hands the party the Stone of Golorr's trail, and a city-wide chase ends in a villain's lair and a dragon-guarded vault.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Volo hires the party; they earn Trollskull Manor.",
+      "A fireball kills Dalakhar, bearer of the Stone of Golorr.",
+      "The chase crosses the city through ten linked encounters.",
+      "The lair raid and the vault decide who gets Neverember's gold."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-choose-your-villain",
+     "title": "Choose Your Villain",
+     "page": 7,
+     "summary": "Choose Xanathar (spring), the Cassalanters (summer), Jarlaxle (autumn), or Manshoon (winter) as the main villain. The choice fixes the season and which lair chapter you run.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Pick one villain before play; that choice sets the season and chapters 5-8.",
+      "Each villain wants the stone and the gold for a different end.",
+      "All four villains still act in the background whatever you choose."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-seasons",
+     "title": "Seasons",
+     "page": 8,
+     "summary": "The villain choice sets the season, which reskins encounters and city life: spring guild war, summer noble galas, autumn carnival, winter blizzards and blockades.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Spring: Xanathar's guild war spills into the streets.",
+      "Summer: the Cassalanters race the Founders' Day deadline.",
+      "Autumn: Jarlaxle's carnival sails into harbor.",
+      "Winter: Manshoon's force hides behind a magical blockade."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-running-the-adventure",
+     "title": "Running the Adventure",
+     "page": 8,
+     "summary": "Run the chosen season's chain, use faction missions as side jobs, and let rival villains intrude. Renown and contacts matter as much as gold.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Run one season fully; borrow encounters from others as complications.",
+      "Track faction renown; it decides who helps in the finale.",
+      "Keep the villains scheming offstage so the city feels alive."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-adventure-structure",
+     "title": "Adventure Structure",
+     "page": 11,
+     "summary": "Four chapters of city investigation and chase build toward a raid on the season villain's lair and the opening of the Vault of Dragons at 5th level.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Levels 1-2: neighborhood jobs, faction missions, and the Yawning Portal.",
+      "Levels 3-4: the fireball investigation and the dragon-season chase.",
+      "Level 5: the villain lair and the Vault of Dragons."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-life-in-waterdeep",
+     "title": "Life in Waterdeep",
+     "page": 11,
+     "summary": "Waterdeep runs on guild law, masked Lords, and the dragonward that keeps dragons out. The Watch, the magisters, and the griffon cavalry keep an unruly, crowded city in check.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "The Code Legal punishes crime harshly; masked Lords rule in secret.",
+      "Guilds control every trade; coins are called dragons.",
+      "Ahghairon's dragonward bars dragons from the city."
+     ],
+     "locations": [
+      {
+       "exits": [],
+       "name": "The Yawning Portal",
+       "page": 21,
+       "summary": "Famous Castle Ward inn built over the well to Undermountain; adventurer hiring hall."
+      },
+      {
+       "exits": [],
+       "name": "City Watch and City Guard",
+       "page": 11,
+       "summary": "The Watch polices streets; the Guard defends walls. Magisters judge; griffon cavalry rules the sky."
+      }
+     ],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-adventure-flowchart",
+     "title": "Adventure Flowchart",
+     "page": 12,
+     "summary": "The adventure flows from street-level jobs to the fireball investigation, then a city-wide chase for the stone, a villain-lair raid, and finally the Vault of Dragons.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Chapters 1-2 introduce the city, the tavern, and a faction patron.",
+      "Chapter 3's fireball delivers the Stone of Golorr into play.",
+      "Chapter 4 chases the stone through ten linked encounters.",
+      "Chapters 5-8 raid the season villain's lair; chapter 9 opens the vault."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-villain-lairs",
+     "title": "Villain Lairs",
+     "page": 12,
+     "summary": "Four lairs match four villains: Xanathar's dungeon, the Cassalanter villa-temple, Jarlaxle's ships and submarine, and Kolat Towers with its demiplane sanctum.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Each lair chapter assumes the party arrives around 5th level.",
+      "Lairs can be raided, infiltrated, or collapsed rather than cleared.",
+      "Proof from a lair can turn the city against its villain."
+     ],
+     "locations": [
+      {
+       "exits": [],
+       "name": "Xanathar's lair (sewers/Skullport)",
+       "page": 12,
+       "summary": "Beholder dungeon reached by a secret Castle Ward staircase; collapsible with smokepowder."
+      },
+      {
+       "exits": [],
+       "name": "Cassalanter Villa and Asmodeus temple",
+       "page": 12,
+       "summary": "Sea Ward mansion over a devil temple; Founders' Day deadline."
+      },
+      {
+       "exits": [],
+       "name": "Sea Maidens Faire ships and Scarlet Marpenoth",
+       "page": 12,
+       "summary": "Three carnival ships plus a hidden submarine under the flagship."
+      },
+      {
+       "exits": [],
+       "name": "Kolat Towers and sanctum",
+       "page": 12,
+       "summary": "Force-walled towers plus an extradimensional demiplane reached by teleporter rings."
+      }
+     ],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-adventure-background",
+     "title": "Adventure Background",
+     "page": 12,
+     "summary": "The previous Open Lord stole half a million dragons, hid them in a secret vault, and locked the secret inside the Stone of Golorr. When the stone goes missing, four villains race to claim it.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Lord Dagult Neverember embezzled city funds and hid them in the Vault of Dragons.",
+      "Neverember hid the vault's location and keys inside the Stone of Golorr and fled the city.",
+      "The stone passed to the Xanathar Guild, then was stolen; Dalakhar took it and died in the fireball.",
+      "Four villains each moved to seize the stone during their season."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": [
+      {
+       "name": "Stone of Golorr",
+       "summary": "Sentient aboleth-turned-artifact. Knows the vault location and its three keys; must be attuned and asked the right questions."
+      }
+     ]
+    },
+    {
+     "id": "front-character-creation",
+     "title": "Character Creation",
+     "page": 13,
+     "summary": "First-level characters with ties (or fresh arrivals) to Waterdeep. Urban skills, guild memberships, and faction contacts matter more than wilderness talents.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Characters start at 1st level as newcomers or residents of Waterdeep.",
+      "Any race, class, and background fits; city-based skills and contacts shine.",
+      "Each character picks a faction patron or stays independent."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-character-advancement",
+     "title": "Character Advancement",
+     "page": 15,
+     "summary": "Milestone advancement carries the party from 1st to 5th level across the four chapters.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Reach 2nd level after completing chapter 1.",
+      "Reach 3rd level after chapter 2's faction work.",
+      "Reach 4th level after chapter 3.",
+      "Reach 5th level during chapter 4."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-factions-in-waterdeep",
+     "title": "Factions in Waterdeep",
+     "page": 15,
+     "summary": "Seven factions court the party with paid missions and renown. Patrons include Davil Starsong (Zhentarim), Mirt (Harpers), Jalester Silvermane (Lords' Alliance), and Vajra Safahr (Force Grey).",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "The Harpers, Order of the Gauntlet, Emerald Enclave, Lords' Alliance, Zhentarim, Bregan D'aerthe, and Force Grey all recruit.",
+      "Missions pay gold and build renown, unlocking help in later chapters.",
+      "Rival factions complicate every chapter, especially the villain lairs."
+     ],
+     "locations": [
+      {
+       "exits": [],
+       "name": "Faction headquarters across the city",
+       "page": 15,
+       "summary": "Each faction has a patron, a headquarters, and missions that pay in gold, favors, and renown."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Yawning Portal",
+       "name": "Davil Starsong",
+       "role": "Zhentarim recruiter",
+       "summary": "Retired adventurer hiring muscle for the Black Network."
+      },
+      {
+       "location": "Yawning Portal",
+       "name": "Yagra Stonefist",
+       "role": "Zhentarim enforcer",
+       "summary": "Half-orc mercenary who arm-wrestles strangers and guards Davil."
+      },
+      {
+       "location": "City of the Dead",
+       "name": "Remallia Haventree",
+       "role": "Harpers contact",
+       "summary": "Masked Lord who quietly funds Harper work."
+      },
+      {
+       "location": "Blackstaff Tower",
+       "name": "Vajra Safahr",
+       "role": "Force Grey patron",
+       "summary": "The Blackstaff; recruits battle-ready agents through Meloon Wardragon."
+      },
+      {
+       "location": "Phaulkonmere",
+       "name": "Jeryth Phaulkon",
+       "role": "Emerald Enclave patron",
+       "summary": "Druid who tracks threats to the city from her enclave."
+      },
+      {
+       "location": "Palace of Waterdeep",
+       "name": "Jalester Silvermane",
+       "role": "Lords' Alliance agent",
+       "summary": "Laeral's field agent who hires discreet troubleshooters."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "front-the-yawning-portal",
+     "title": "The Yawning Portal",
+     "page": 21,
+     "summary": "Famous inn over the Undermountain well. Faction recruiters drink here, trolls occasionally climb out, and Volo hires the party at its tables.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Durnan keeps the peace; the well drops to Undermountain.",
+      "Faction agents recruit here: Davil, Yagra, Jalester, Mirt's people.",
+      "Volo finds the party here and offers his quest."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Trollskull Alley",
+        "Undermountain well"
+       ],
+       "name": "The Yawning Portal",
+       "page": 21,
+       "summary": "Durnan's inn; entry to Undermountain. Faction recruiters drink here nightly."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "The Yawning Portal",
+       "name": "Durnan",
+       "role": "Innkeeper",
+       "summary": "Retired adventurer; keeps order with a sword behind the bar."
+      },
+      {
+       "location": "The Yawning Portal",
+       "name": "Bonnie",
+       "role": "Barmaid (doppelganger)",
+       "summary": "Friendly server hiding her true shape; helps parties she likes."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "yp-troll",
+       "monsters": [
+        {
+         "name": "Troll",
+         "count": 1
+        },
+        {
+         "name": "Stirge",
+         "count": 4
+        }
+       ],
+       "page": 22,
+       "summary": "A troll climbs from the Undermountain well mid-meal; stirges follow. Yagra bets on arm-wrestling during the chaos.",
+       "title": "Trollskull Brawl",
+       "location": "The Yawning Portal"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch1-a-friend-in-need",
+     "title": "A Friend In Need",
+     "page": 22,
+     "summary": "Volo hires the party in the Yawning Portal to find his missing friend Floon. The trail runs from a Dock Ward tavern to a Zhentarim warehouse.",
+     "levelRange": "1-2",
+     "plotBeats": [
+      "A troll and stirges crash the Yawning Portal; the party earns its first notice.",
+      "Volo hires the party to find Floon Blagmaar, missing two nights.",
+      "The trail points to a Zhentarim warehouse on Candle Lane."
+     ],
+     "locations": [],
+     "npcs": [
+      {
+       "location": "The Yawning Portal",
+       "name": "Volothamp Geddarm",
+       "role": "Quest giver",
+       "summary": "Famed traveler and terrible planner; hires the party to find his friend Floon."
+      }
+     ],
+     "encounters": [],
+     "quests": [
+      {
+       "giver": "Volothamp Geddarm",
+       "name": "Find Floon",
+       "reward": "Trollskull Manor deed plus gold",
+       "summary": "Track Floon Blagmaar from the Skewered Dragon to the Zhentarim warehouse."
+      }
+     ],
+     "keyItems": []
+    },
+    {
+     "id": "ch1-where-to-start",
+     "title": "Where to Start",
+     "page": 22,
+     "summary": "Start at the Skewered Dragon, reconstruct Floon's last night, and follow the kidnappers to Candle Lane.",
+     "levelRange": "1-2",
+     "plotBeats": [
+      "Ask around the Skewered Dragon for Floon's last night.",
+      "Learn he left with Renaer and was jumped on Fillet Lane.",
+      "Follow the trail to the Zhentarim warehouse."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Yawning Portal"
+       ],
+       "name": "Skewered Dragon",
+       "page": 22,
+       "summary": "Rough Dock Ward tavern; last place Floon was seen."
+      }
+     ],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch1-zhentarim-hideout",
+     "title": "Zhentarim Hideout",
+     "page": 25,
+     "summary": "The Candle Lane drop point. Kenku and thugs guard stolen cargo, and ledgers reveal Floon was already handed to the Xanathar Guild.",
+     "levelRange": "1-2",
+     "plotBeats": [
+      "The warehouse crew grabbed the wrong man and stashed him for transfer.",
+      "Kenku archers fire from the rafters while thugs hold the floor.",
+      "Ledgers point to the sewer handoff and the Xanathar Guild."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Candle Lane"
+       ],
+       "name": "Zhentarim warehouse",
+       "page": 25,
+       "summary": "Two-story storehouse: loading dock, offices, barracks, and a hidden loft with stolen goods."
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch1-warehouse",
+       "monsters": [
+        {
+         "name": "Kenku",
+         "count": 4
+        },
+        {
+         "name": "Thug",
+         "count": 3
+        }
+       ],
+       "page": 25,
+       "summary": "Kenku kidnappers plus Zhent thugs defend stolen goods; a hidden storeroom holds the loot.",
+       "title": "Candle Lane Warehouse",
+       "location": "Zhentarim warehouse"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch1-the-watch-arrives",
+     "title": "The Watch Arrives",
+     "page": 28,
+     "summary": "The City Watch raids the warehouse as the party works. Fast talk beats fast blades: the Watch arrests Zhents, not heroes who cooperate.",
+     "levelRange": "1-2",
+     "plotBeats": [
+      "The Watch answers warehouse noise and arrests Zhentarim survivors.",
+      "Cooperative parties are questioned and released; fighters are fined."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch1-watch",
+       "monsters": [
+        {
+         "name": "Guard",
+         "count": 4
+        },
+        {
+         "name": "Veteran",
+         "count": 1
+        }
+       ],
+       "page": 28,
+       "summary": "City Watch arrives mid-raid; the party must talk, bribe, or scatter before arrest.",
+       "title": "The Watch Arrives",
+       "location": "Zhentarim warehouse"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch1-tracking-floon",
+     "title": "Tracking Floon",
+     "page": 28,
+     "summary": "Floon was grabbed by mistake; the Zhents wanted Renaer Neverember. Witnesses and a dropped purse lead to the Candle Lane warehouse.",
+     "levelRange": "1-2",
+     "plotBeats": [
+      "Floon was mistaken for Renaer Neverember, the Open Lord's son.",
+      "Witnesses point to Zhentarim thugs dragging him to Candle Lane.",
+      "Renaer was the real target: the Zhents want his father's secrets."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Candle Lane warehouse"
+       ],
+       "name": "Skewered Dragon tavern",
+       "page": 28,
+       "summary": "Rough Dock Ward tavern; last place Floon was seen."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Skewered Dragon",
+       "name": "Floon Blagmaar",
+       "role": "Kidnap victim",
+       "summary": "Good-natured sellsword snatched by mistake for Renaer Neverember."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch1-xanathar-guild-hideout",
+     "title": "Xanathar Guild Hideout",
+     "page": 29,
+     "summary": "The Xanathar Guild's sewer den holds both captives. Goblin sentries, a half-ogre with an intellect devourer, and the mind flayer Nihiloor stand between the party and the rescue.",
+     "levelRange": "1-2",
+     "plotBeats": [
+      "Sneak or fight through goblin sentries and kennels.",
+      "Free Floon and Renaer from the cells.",
+      "Survive Grum'shar, his intellect devourer, and Nihiloor."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Castle Ward sewers"
+       ],
+       "name": "Xanathar Guild sewer hideout",
+       "page": 29,
+       "summary": "Sewer den with sentry post, kennels, cells holding Floon and Renaer, and the interrogation room."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Sewer hideout",
+       "name": "Renaer Neverember",
+       "role": "Rescue target",
+       "summary": "Son of the former Open Lord; knows about the Stone of Golorr and becomes a Harper ally."
+      },
+      {
+       "location": "Sewer hideout",
+       "name": "Nihiloor",
+       "role": "Mind flayer interrogator",
+       "summary": "Xanathar's mind flayer; extracts secrets then leaves minions to die."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "ch1-sewer-sentries",
+       "monsters": [
+        {
+         "name": "Goblin",
+         "count": 2
+        }
+       ],
+       "page": 29,
+       "summary": "Goblin sentries Zemk and Krentz guard the sewer door; a kennel of hungry rats backs them.",
+       "title": "Sewer Sentries",
+       "location": "Xanathar Guild sewer hideout"
+      },
+      {
+       "id": "ch1-grumshar",
+       "monsters": [
+        {
+         "name": "Half-Ogre",
+         "count": 1
+        },
+        {
+         "name": "Intellect Devourer",
+         "count": 1
+        }
+       ],
+       "page": 29,
+       "summary": "Grum'shar the half-ogre and his intellect devourer pet hold the cells.",
+       "title": "Grum'shar's Lair",
+       "location": "Xanathar Guild sewer hideout"
+      },
+      {
+       "id": "ch1-nihiloor",
+       "monsters": [
+        {
+         "name": "Mind Flayer",
+         "count": 1
+        }
+       ],
+       "page": 29,
+       "summary": "Nihiloor the mind flayer interrogates a captive; it abandons minions and escapes rather than die.",
+       "title": "Nihiloor's Interrogation",
+       "location": "Xanathar Guild sewer hideout"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch1-completing-volos-quest",
+     "title": "Completing Volo's Quest",
+     "page": 31,
+     "summary": "Volo pays up with coin and the deed to Trollskull Manor, giving the party a home base for the rest of the adventure.",
+     "levelRange": "1-2",
+     "plotBeats": [
+      "Returning Floon (and meeting Renaer) completes Volo's job.",
+      "Volo pays gold and signs over Trollskull Manor.",
+      "Renaer offers the Harpers' friendship and future work."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [
+      {
+       "giver": "Volothamp Geddarm",
+       "name": "Complete Volo's quest",
+       "reward": "Gold and Trollskull Manor",
+       "summary": "Bring Floon home; Volo deeds the party a tavern."
+      }
+     ],
+     "keyItems": []
+    },
+    {
+     "id": "ch1-level-advancement",
+     "title": "Level Advancement (Chapter 1)",
+     "page": 31,
+     "summary": "Milestone: the party reaches 2nd level after rescuing Floon.",
+     "levelRange": "1-2",
+     "plotBeats": [
+      "The party reaches 2nd level."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch2-troll-skull-alley",
+     "title": "Troll Skull Alley",
+     "page": 32,
+     "summary": "The party's new street: rival publican Emmek Frewn, odd neighbors, three urchin messengers, and a haunted manor waiting for owners.",
+     "levelRange": "2-3",
+     "plotBeats": [
+      "Meet the neighbors: Frewn, the Steams, the Tiger's Eye, and the bookshop.",
+      "Learn the manor's history and Lif's death.",
+      "Find staff, suppliers, and guild contacts."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "North Ward"
+       ],
+       "name": "Trollskull Alley",
+       "page": 32,
+       "summary": "North Ward side street: the manor, Frewn's tavern, Steam and Steel, Tiger's Eye, bookshop, and neighbors."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Trollskull Alley",
+       "name": "Emmek Frewn",
+       "role": "Rival tavern owner",
+       "summary": "Half-orc competitor who hires saboteurs against the party."
+      },
+      {
+       "location": "Trollskull Alley",
+       "name": "Lif",
+       "role": "Poltergeist",
+       "summary": "Dead half-elf former owner; haunts the manor until treated as staff."
+      },
+      {
+       "location": "Trollskull Alley",
+       "name": "Nat, Jenks, and Squiddly",
+       "role": "Urchin messengers",
+       "summary": "Street kids who deliver faction messages for coppers."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch2-joining-factions",
+     "title": "Joining Factions",
+     "page": 35,
+     "summary": "Harpers, Gauntlet, Enclave, Alliance, Zhentarim, Bregan D'aerthe, and Force Grey all recruit. Missions earn gold and renown that pay off in the finale.",
+     "levelRange": "2-3",
+     "plotBeats": [
+      "Each faction offers a patron, a signing bonus mission, and renown.",
+      "Missions pay gold and unlock faction help in later chapters.",
+      "Rival patrons pull the party in opposite directions."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [
+      {
+       "giver": "Faction patrons",
+       "name": "Faction missions",
+       "reward": "Gold plus renown",
+       "summary": "Run errands, spy, and carry messages to earn each faction's trust."
+      }
+     ],
+     "keyItems": []
+    },
+    {
+     "id": "ch2-open-for-business",
+     "title": "Open for Business?",
+     "page": 42,
+     "summary": "Renovate the haunted manor, befriend the poltergeist Lif, fend off Emmek Frewn's wererat saboteurs, and open for business.",
+     "levelRange": "2-3",
+     "plotBeats": [
+      "Repair the manor, appease Lif, and get guild permits.",
+      "Frewn's rival tavern plays dirty with saboteurs.",
+      "Opening night builds the tavern into a money-making base."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Trollskull Alley"
+       ],
+       "name": "Trollskull Manor tavern",
+       "page": 42,
+       "summary": "Four-story haunted tavern; needs repairs, guild permits, and staff before opening."
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch2-lif",
+       "monsters": [
+        {
+         "name": "Poltergeist",
+         "count": 1
+        }
+       ],
+       "page": 42,
+       "summary": "Lif the poltergeist haunts the manor: flying bottles, slammed doors, and thrown furniture until befriended.",
+       "title": "Lif's Haunting",
+       "location": "Trollskull Manor tavern"
+      },
+      {
+       "id": "ch2-frewn",
+       "monsters": [
+        {
+         "name": "Wererat",
+         "count": 2
+        },
+        {
+         "name": "Thug",
+         "count": 2
+        }
+       ],
+       "page": 42,
+       "summary": "Emmek Frewn sends wererats and thugs to sabotage the rival tavern.",
+       "title": "Frewn's Sabotage",
+       "location": "Trollskull Alley"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch2-level-advancement",
+     "title": "Level Advancement",
+     "page": 43,
+     "summary": "Milestone: the party reaches 3rd level after settling in and earning faction trust.",
+     "levelRange": "2-3",
+     "plotBeats": [
+      "The party reaches 3rd level."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch3-fireball",
+     "title": "Fireball",
+     "page": 44,
+     "summary": "A fireball explodes in Trollskull Alley, murdering the gnome Dalakhar just as he reaches the party with the Stone of Golorr. The killer flees on mechanical feet.",
+     "levelRange": "3-4",
+     "plotBeats": [
+      "A fireball detonates outside the tavern, killing Dalakhar and his horse.",
+      "The blast is an assassination: the stone's bearer, silenced.",
+      "The nimblewright flees with the Stone of Golorr."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch3-whats-happening-here",
+     "title": "What's Happening Here?",
+     "page": 44,
+     "summary": "The gnome was Dalakhar, Xanathar's thief, carrying the Stone of Golorr to Renaer. The blast killed him; the nimblewright took the stone to Gralhund Villa.",
+     "levelRange": "3-4",
+     "plotBeats": [
+      "Dalakhar stole the stone from Xanathar and ran to Renaer.",
+      "The Gralhunds' nimblewright tracked him and struck.",
+      "The stone is already gone from the ashes."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch3-the-crime-scene",
+     "title": "The Crime Scene",
+     "page": 45,
+     "summary": "Work the blast site with the Watch: identify Dalakhar, inventory his burned gear, and catch the first scent of the nimblewright's trail.",
+     "levelRange": "3-4",
+     "plotBeats": [],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch3-after-the-blast",
+     "title": "After the Blast",
+     "page": 45,
+     "summary": "After the blast the Watch locks down the street. Statements, faction check-ins, and the coroner's report point to a murdered gnome and a stolen artifact.",
+     "levelRange": "3-4",
+     "plotBeats": [
+      "The Watch seals Trollskull Alley; the party gives statements.",
+      "Factions offer help, healing, and pressure for answers.",
+      "Dalakhar's burned body holds the first clue: a stone eye? No, a missing artifact."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch3-nims-secret",
+     "title": "Nim's Secret",
+     "page": 47,
+     "summary": "The fleeing killer is Nim's stolen nimblewright, reprogrammed by the Gralhunds. Nim loans a detector that can hunt his creation.",
+     "levelRange": "3-4",
+     "plotBeats": [
+      "Nim built two nimblewrights; Lady Gralhund bought one and never paid.",
+      "The stolen nimblewright serves the villa and carried the stone away.",
+      "Nim's detector can track his creation across the city."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Temple of Gond"
+       ],
+       "name": "House of Inspired Hands",
+       "page": 47,
+       "summary": "Temple-workshop of Gond where Nim the priest built the nimblewrights."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "House of Inspired Hands",
+       "name": "Nim",
+       "role": "Gond priest and toy-maker",
+       "summary": "Built two nimblewrights; one was stolen and reprogrammed by the Gralhunds."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch3-what-renaer-knows",
+     "title": "What Renaer Knows",
+     "page": 50,
+     "summary": "Renaer confesses everything: his father's theft, the stone's secret, and why every power in Waterdeep will soon want the party dead or hired.",
+     "levelRange": "3-4",
+     "plotBeats": [
+      "Dagult Neverember stole the city's gold and hid it in the Vault of Dragons.",
+      "The Stone of Golorr knows the vault and its three keys.",
+      "Dalakhar was bringing the stone to Renaer when the Gralhunds killed him."
+     ],
+     "locations": [],
+     "npcs": [
+      {
+       "location": "Trollskull Manor",
+       "name": "Renaer Neverember",
+       "role": "Informant",
+       "summary": "Reveals his father stole the gold, the stone knows the vault, and Dalakhar died bringing it to him."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch3-gralhund-villa",
+     "title": "Gralhund Villa",
+     "page": 51,
+     "summary": "Three-story noble villa held by guards, a veteran bodyguard, and a killer nimblewright in the loft. Yalah ordered the fireball; Urstul Floxin watches for Manshoon.",
+     "levelRange": "3-4",
+     "plotBeats": [
+      "Infiltrate by stealth, sewers, invitation, or siege.",
+      "Corner Yalah; she trades what she knows for her life.",
+      "The nimblewright escapes with the stone no matter what."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Northern Ward"
+       ],
+       "name": "Gralhund Villa",
+       "page": 51,
+       "summary": "Three-story noble villa: gatehouse, gardens, great hall, family rooms, and stable loft hiding the nimblewright."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Gralhund Villa",
+       "name": "Lady Yalah Gralhund",
+       "role": "Villa mistress",
+       "summary": "Bought the nimblewright and ordered the hit; flees or bargains when cornered."
+      },
+      {
+       "location": "Gralhund Villa",
+       "name": "Hrabbaz",
+       "role": "Bodyguard",
+       "summary": "Loyal half-orc veteran who holds the stairs to buy his lady time."
+      },
+      {
+       "location": "Gralhund Villa",
+       "name": "Urstul Floxin",
+       "role": "Zhent assassin",
+       "summary": "Manshoon's agent embedded with the Gralhunds; escapes to report."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "ch3-villa-guards",
+       "monsters": [
+        {
+         "name": "Guard",
+         "count": 8
+        },
+        {
+         "name": "Mastiff",
+         "count": 2
+        }
+       ],
+       "page": 51,
+       "summary": "Gate and grounds guards with mastiffs; the alarm brings the Watch in minutes.",
+       "title": "Villa Grounds",
+       "location": "Gralhund Villa"
+      },
+      {
+       "id": "ch3-villa-interior",
+       "monsters": [
+        {
+         "name": "Veteran",
+         "count": 1
+        },
+        {
+         "name": "Guard",
+         "count": 6
+        },
+        {
+         "name": "Mage",
+         "count": 1
+        }
+       ],
+       "page": 51,
+       "summary": "Hrabbaz the bodyguard, house guards, and the villa's mage hold the halls while Lady Gralhund flees.",
+       "title": "Storming the Villa",
+       "location": "Gralhund Villa"
+      },
+      {
+       "id": "ch3-nimblewright",
+       "monsters": [
+        {
+         "name": "Nimblewright",
+         "count": 1
+        }
+       ],
+       "page": 51,
+       "summary": "The stolen nimblewright defends the stable loft, then flees with the stone toward the season villain.",
+       "title": "The Killer in the Loft",
+       "location": "Gralhund Villa"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch3-aftermath",
+     "title": "Aftermath",
+     "page": 56,
+     "summary": "Speak with dead and Renaer's confession lay out the stakes: the Stone of Golorr, the hidden vault, and four villains already hunting both.",
+     "levelRange": "3-4",
+     "plotBeats": [
+      "Speak with the dead on Dalakhar's corpse for direct answers.",
+      "Renaer explains the stone, the vault, and his father's theft.",
+      "Every faction wants the party's report first."
+     ],
+     "locations": [],
+     "npcs": [
+      {
+       "location": "City of the Dead",
+       "name": "Jalester Silvermane",
+       "role": "Alliance investigator",
+       "summary": "Shares what the Lords' Alliance knows and asks for the stone's trail."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch3-loose-ends",
+     "title": "Loose Ends",
+     "page": 57,
+     "summary": "Tie off survivors: Urstul flees to Kolat Towers, the Gralhunds plot revenge, and the nimblewright's path leads into chapter 4's chase.",
+     "levelRange": "3-4",
+     "plotBeats": [
+      "Urstul Floxin escapes to report to Manshoon.",
+      "Surviving Gralhunds hire hunters or blame the party.",
+      "The stolen nimblewright's trail points to the season villain."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch3-level-advancement",
+     "title": "Level Advancement (Chapter 3)",
+     "page": 57,
+     "summary": "Milestone: the party reaches 4th level after surviving Gralhund Villa.",
+     "levelRange": "3-4",
+     "plotBeats": [
+      "The party reaches 4th level."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-dragon-season",
+     "title": "Dragon Season",
+     "page": 58,
+     "summary": "The city-wide hunt for the Stone of Golorr. Ten linked encounters form seasonal chains; each trail ends at the vault keys.",
+     "levelRange": "4",
+     "plotBeats": [
+      "The nimblewright delivers the stone; each season loses it differently.",
+      "The party follows a chain of linked encounters across the city.",
+      "The chain ends with the stone's location and the vault keys' secret."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-setting-the-stage",
+     "title": "Setting the Stage",
+     "page": 58,
+     "summary": "The stone's handoff goes wrong in every season. Fenerus Stormcastle hid it before his arrest; everyone hunts him and it.",
+     "levelRange": "4",
+     "plotBeats": [
+      "The nimblewright delivers the stone; each season loses it a different way.",
+      "Fenerus hid it, got arrested, and becomes the trail's key witness.",
+      "Rival agents strike the moment the party gets close."
+     ],
+     "locations": [],
+     "npcs": [
+      {
+       "location": "Trades Ward",
+       "name": "Fenerus Stormcastle",
+       "role": "Arrested fence",
+       "summary": "Hid the real stone, got arrested, and hopes to trade it for freedom."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-chains",
+     "title": "Encounter Chains",
+     "page": 59,
+     "summary": "How the ten encounters link: every scene yields the next link, and every season orders them into a chase.",
+     "levelRange": "4",
+     "plotBeats": [
+      "Each encounter hands the party the next link: a name, a key, or a witness.",
+      "Combat, stealth, or bribes all advance the chain.",
+      "Losing a fight still leaves clues; the chain never fully breaks."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-chains-by-season",
+     "title": "Encounter Chains by Season",
+     "page": 60,
+     "summary": "Seasonal orderings of the ten encounters, tuned to each villain's agents and territory.",
+     "levelRange": "4",
+     "plotBeats": [
+      "Spring (Xanathar): alley, mistshore, street chase, cellar, windmill.",
+      "Summer (Cassalanters): mausoleum, theater, rooftop, courthouse, villa.",
+      "Autumn (Jarlaxle): theater, street chase, old tower, courthouse, ships.",
+      "Winter (Manshoon): alley, cellar, courthouse, windmill, towers."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-1-alley",
+     "title": "Encounter 1: Alley",
+     "page": 62,
+     "summary": "Xanathar bugbears hit a Zhent safe-house alley. Survivors point to Fenerus and the stone's next stop.",
+     "levelRange": "4",
+     "plotBeats": [
+      "Bugbears strike from below; the stone's trail runs through the safe-house.",
+      "Question survivors about Fenerus and the alley drop."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "South Ward safe-house"
+       ],
+       "name": "Dead-end alley",
+       "page": 62,
+       "summary": "Blizzard-swept alley with sewer grate and Zhent safe-house door."
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch4-e1-bugbears",
+       "monsters": [
+        {
+         "name": "Bugbear",
+         "count": 5
+        }
+       ],
+       "page": 62,
+       "summary": "Five bugbears climb from a sewer grate and attack; Zhent safe-house guards join or flee depending on season.",
+       "title": "Dead-End Alley Ambush",
+       "location": "Dead-end alley"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-2-mistshore",
+     "title": "Encounter 2: Mistshore",
+     "page": 66,
+     "summary": "Mistshore smuggler who shipped the stone. Her ledgers and diving apparatus point to the next link.",
+     "levelRange": "4",
+     "plotBeats": [
+      "Grinda moved the stone for coin; her books name the season receiver.",
+      "The apparatus of Kwalish can reach the harbor or the vault.",
+      "Bargain, rob, or arrest her for the paper trail."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Dock Ward docks"
+       ],
+       "name": "Grinda Garloth's apparatus shop",
+       "page": 66,
+       "summary": "Mistshore salvage shop hiding an apparatus of Kwalish and smuggling ledgers."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Mistshore",
+       "name": "Grinda Garloth",
+       "role": "Smuggler and artificer",
+       "summary": "Sold the stone's transport; keeps ledgers on every buyer."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "ch4-e2-grinda",
+       "monsters": [
+        {
+         "name": "Mage",
+         "count": 1
+        },
+        {
+         "name": "Thug",
+         "count": 2
+        }
+       ],
+       "page": 66,
+       "summary": "Grinda Garloth defends her apparatus workshop with hired muscle; her logbook names the stone's buyer.",
+       "title": "Mistshore Workshop",
+       "location": "Grinda Garloth's apparatus shop"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-3-street-chase",
+     "title": "Encounter 3: Street Chase",
+     "page": 69,
+     "summary": "A running gunfight through crowded streets as drow and guild agents chase the stone's courier.",
+     "levelRange": "4",
+     "plotBeats": [
+      "Join the chase or cut off the runners at the bridge.",
+      "Catch a courier and learn who paid for the stone.",
+      "The Watch arrives; runners scatter with the prize."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Trades Ward rooftops"
+       ],
+       "name": "Crowded street chase route",
+       "page": 69,
+       "summary": "Rooftops, awnings, and crowds; pursuit skill challenge with cover and witnesses."
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch4-e3-chase",
+       "monsters": [
+        {
+         "name": "Drow Gunslinger",
+         "count": 2
+        },
+        {
+         "name": "Drow Elite Warrior",
+         "count": 1
+        }
+       ],
+       "page": 69,
+       "summary": "Bregan drow gunslingers duel Xanathar or Zhent agents across rooftops and crowds; the stone changes hands mid-chase.",
+       "title": "Street Chase Shootout",
+       "location": "Crowded street chase route"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-4-mausoleum",
+     "title": "Encounter 4: Mausoleum",
+     "page": 70,
+     "summary": "The stone hid one night in the Cassalanter crypt. Skeletons, a necromancer, and a dropped key point to the locksmith.",
+     "levelRange": "4",
+     "plotBeats": [
+      "Grave robbers beat the party here and fled with bones.",
+      "A dropped steel key leads to a Trades Ward locksmith.",
+      "The crypt dust shows the stone rested here one night."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "City of the Dead"
+       ],
+       "name": "Cassalanter family mausoleum",
+       "page": 70,
+       "summary": "Plundered crypts, a dropped locksmith's key, and the trail to the Trades Ward."
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch4-e4-crypts",
+       "monsters": [
+        {
+         "name": "Skeleton",
+         "count": 6
+        },
+        {
+         "name": "Mage",
+         "count": 1
+        }
+       ],
+       "page": 70,
+       "summary": "A halfling necromancer and her stolen skeletal ancestors defend the Cassalanter crypt; the stone hid here briefly.",
+       "title": "Plundered Mausoleum",
+       "location": "Cassalanter family mausoleum"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-5-rooftop-chase",
+     "title": "Encounter 5: Rooftop Chase",
+     "page": 73,
+     "summary": "A rooftop race with shapechanging couriers. Cut them off at the chimney stacks or follow them to the theater.",
+     "levelRange": "4",
+     "plotBeats": [
+      "Chase the courier across three blocks of rooftops.",
+      "Wererats cut lines and drop tiles on pursuers.",
+      "Corner the runner at the theater or lose the trail."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Dock Ward roofs"
+       ],
+       "name": "Rooftops and clotheslines",
+       "page": 73,
+       "summary": "Slick tiles, laundry lines, and pigeon coops; falling damage and witnesses below."
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch4-e5-roofs",
+       "monsters": [
+        {
+         "name": "Wererat",
+         "count": 3
+        },
+        {
+         "name": "Thug",
+         "count": 2
+        }
+       ],
+       "page": 73,
+       "summary": "Wererat roof-runners and Zhent thugs race the party across the tiles; falling means the Watch and the gutter.",
+       "title": "Rooftop Pursuit",
+       "location": "Rooftops and clotheslines"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-6-theater",
+     "title": "Encounter 6: Theater",
+     "page": 74,
+     "summary": "The theater is Jarlaxle's mailbox. Doppelganger players run the handoff; the party must out-act or out-bribe them.",
+     "levelRange": "4",
+     "plotBeats": [
+      "'Laeral' sends the party here to collect the stone.",
+      "The troupe performs while the handoff happens backstage.",
+      "Bonnie decides which side deserves the prize."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Dock Ward"
+       ],
+       "name": "Seven Masks Theater",
+       "page": 74,
+       "summary": "Jarlaxle's drop point; shapechanger troupe performs nightly and runs messages."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Seven Masks Theater",
+       "name": "Bonnie",
+       "role": "Doppelganger actor",
+       "summary": "Yawning Portal barmaid by day; courier and spy by night."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "ch4-e6-theater",
+       "monsters": [
+        {
+         "name": "Doppelganger",
+         "count": 2
+        },
+        {
+         "name": "Commoner",
+         "count": 8
+        }
+       ],
+       "page": 74,
+       "summary": "Doppelganger actors (one is Bonnie) stall, misdirect, or hand over the stone depending on who asks nicest.",
+       "title": "Seven Masks Theater",
+       "location": "Seven Masks Theater"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-7-old-tower",
+     "title": "Encounter 7: Old Tower",
+     "page": 77,
+     "summary": "The locksmith's key leads to a squatter-held tower. Bandits found the stone's cache; buy, rob, or rout them for the next link.",
+     "levelRange": "4",
+     "plotBeats": [
+      "The locksmith's key opens the tower's secret nook.",
+      "Squatters found the cache and want paying.",
+      "The nook holds the stone's wrapping and the next clue."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Trades Ward"
+       ],
+       "name": "Abandoned old tower",
+       "page": 77,
+       "summary": "Locked, dusty tower; the locksmith's key opens its hidden nook."
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch4-e7-tower",
+       "monsters": [
+        {
+         "name": "Bandit",
+         "count": 6
+        },
+        {
+         "name": "Bandit Captain",
+         "count": 1
+        }
+       ],
+       "page": 77,
+       "summary": "A bandit gang squats in the abandoned tower and found the stone's hiding nook first; their boss bargains hard.",
+       "title": "Old Tower Squatters",
+       "location": "Abandoned old tower"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-8-courthouse",
+     "title": "Encounter 8: Courthouse",
+     "page": 81,
+     "summary": "Paperwork dungeon: clerks, guards, and rival nobles. The records name Fenerus Stormcastle and the vault's legal trail.",
+     "levelRange": "4",
+     "plotBeats": [
+      "Bribe or befriend clerks to reach sealed records.",
+      "A rival party litigates to block the search.",
+      "Court papers name Fenerus and the vault's paper trail."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Castle Ward"
+       ],
+       "name": "Waterdeep courthouse",
+       "page": 81,
+       "summary": "Clerks' office, magister's court, records rooms, and waiting nobles."
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch4-e8-court",
+       "monsters": [
+        {
+         "name": "Guard",
+         "count": 4
+        },
+        {
+         "name": "Veteran",
+         "count": 1
+        },
+        {
+         "name": "Noble",
+         "count": 2
+        }
+       ],
+       "page": 81,
+       "summary": "Courtroom guards, a knight bodyguard, and hostile noble litigants; the fight is legal as much as physical.",
+       "title": "Courthouse Records",
+       "location": "Waterdeep courthouse"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-9-cellar-complex",
+     "title": "Encounter 9: Cellar Complex",
+     "page": 84,
+     "summary": "Xanathar's smuggling cellars held by invisible duergar. The prize here is a fake; the real stone already moved on.",
+     "levelRange": "4",
+     "plotBeats": [
+      "Invisible duergar ambush; drow strike both sides.",
+      "Korgstrod's 'stone' is a gray fake; the real trail continues.",
+      "Prisoners name the windmill and the season receiver."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Southern Ward cellars"
+       ],
+       "name": "Hidden cellar complex",
+       "page": 84,
+       "summary": "Smuggling cellars under the Southern Ward: barracks, vaults, and Korgstrod's fake stone."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Cellar complex",
+       "name": "Korgstrod Uxgulm",
+       "role": "Duergar leader",
+       "summary": "Holds a fake Stone of Golorr and waits for orders to deliver it."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "ch4-e9-duergar",
+       "monsters": [
+        {
+         "name": "Duergar",
+         "count": 4
+        },
+        {
+         "name": "Drow Elite Warrior",
+         "count": 2
+        }
+       ],
+       "page": 84,
+       "summary": "Invisible duergar hold the cellar for Xanathar; drow rivals ambush both sides over the stone.",
+       "title": "Cellar Complex Brawl",
+       "location": "Hidden cellar complex"
+      },
+      {
+       "id": "ch4-e9-deception",
+       "monsters": [
+        {
+         "name": "Duergar",
+         "count": 1
+        }
+       ],
+       "page": 84,
+       "summary": "Korgstrod Uxgulm guards a clever fake stone; he plans to deliver it to Xanathar and will not yield it.",
+       "title": "Stone of Deception",
+       "location": "Hidden cellar complex"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-encounter-10-converted-windmill",
+     "title": "Encounter 10: Converted Windmill",
+     "page": 87,
+     "summary": "A Field Ward windmill serving as Xanathar lookout. Kenku, goblins, and a talkative captive.",
+     "levelRange": "4",
+     "plotBeats": [
+      "Take the mill quietly or loudly; the floors themselves are traps.",
+      "Free the captive; learn the stone's courier and destination.",
+      "The mill gang describes the season villain's receiver."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Field Ward"
+       ],
+       "name": "Converted windmill",
+       "page": 87,
+       "summary": "Xanathar lookout post: collapsed floors, millstone, locked apartment with captives."
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch4-e10-mill",
+       "monsters": [
+        {
+         "name": "Kenku",
+         "count": 4
+        },
+        {
+         "name": "Goblin",
+         "count": 3
+        }
+       ],
+       "page": 87,
+       "summary": "Kenku lookouts and goblin guards hold the mill; a captive knows which ship or shop took the stone.",
+       "title": "Converted Windmill",
+       "location": "Converted windmill"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch4-vault-keys",
+     "title": "Vault Keys",
+     "page": 91,
+     "summary": "The vault needs three symbolic keys: art, ears, hands, shapechangers, and unicorns among them. The stone reveals which three when asked properly.",
+     "levelRange": "4",
+     "plotBeats": [
+      "The stone names three symbolic keys, different for every telling.",
+      "Keys include a painting, bugbear ears, a drow hand, a shapechanger, and a unicorn.",
+      "Gather keys before facing the adamantine vault door."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": [
+      {
+       "name": "Dwarf miner painting",
+       "summary": "Portrait or performance; buy art or paint it (bagpipes ballad works too)."
+      },
+      {
+       "name": "Pair of bugbear ears",
+       "summary": "Take them from Xanathar bugbears, or bring a live bugbear."
+      },
+      {
+       "name": "Severed drow hand",
+       "summary": "Grim key; rumors point to Xanathar's drow advisor."
+      },
+      {
+       "name": "Shapechanger",
+       "summary": "Any living shapechanger: doppelganger Bonnie or a wererat qualifies."
+      },
+      {
+       "name": "Stuffed unicorn",
+       "summary": "The Cassalanter twins' toy counts as a unicorn."
+      }
+     ]
+    },
+    {
+     "id": "ch4-vault-of-dragons",
+     "title": "Vault of Dragons",
+     "page": 95,
+     "summary": "Past the three-key door waits Aurinax in dragonstaff guise, atop half a million dragons. Convince him, rob him, or die; the dragonstaff tempts all.",
+     "levelRange": "4",
+     "plotBeats": [
+      "Speak the keys to the adamantine door; traps punish force.",
+      "Aurinax tests the party's claim to Neverember's gold.",
+      "The dragonstaff tempts every villain and hero alike."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Undermountain access"
+       ],
+       "name": "Vault of Dragons",
+       "page": 95,
+       "summary": "Adamantine doors, three-key lock, trapped halls, and Aurinax's hoard chamber."
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch4-aurinax",
+       "monsters": [
+        {
+         "name": "Adult Gold Dragon",
+         "count": 1
+        }
+       ],
+       "page": 95,
+       "summary": "Aurinax the gold dragon guards the hoard in dragonstaff form; he tests claimants and punishes thieves. Joined by the season villain if they arrive first.",
+       "title": "Aurinax, Warden of the Vault",
+       "location": "Vault of Dragons"
+      }
+     ],
+     "quests": [],
+     "keyItems": [
+      {
+       "name": "Dragonstaff of Ahghairon",
+       "summary": "Controls the city's dragonward; the season villain may claim it from the vault."
+      }
+     ]
+    },
+    {
+     "id": "ch4-adventure-conclusion",
+     "title": "Adventure Conclusion",
+     "page": 99,
+     "summary": "The chase ends at the vault door. Whoever holds stone plus keys faces Aurinax, and the gold's fate decides the party's legend.",
+     "levelRange": "4",
+     "plotBeats": [
+      "With stone and keys, the party opens the vault and faces Aurinax.",
+      "The season villain moves on the vault; the party arrives first or too late.",
+      "Returning the gold makes heroes; keeping it makes fugitives."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch5-spring-madness",
+     "title": "Spring Madness",
+     "page": 100,
+     "summary": "Xanathar lost the stone mid-deal and blames the Zhents. Spring in Waterdeep means open guild war and a paranoid beholder arming for it.",
+     "levelRange": "5",
+     "plotBeats": [
+      "The stone vanished from the lair during a botched Zhent merger deal.",
+      "Xanathar blames the Zhentarim and wants the gold under its own eye.",
+      "The party must enter the lair to follow or cut the stone's trail."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch5-facing-xanathar",
+     "title": "Facing Xanathar",
+     "page": 100,
+     "summary": "The beholder captures rather than kills, pressing the party into its service. Leverage Sylgar the goldfish; fear its disintegration ray.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Xanathar subjugates intruders and sends them after the stone.",
+      "Threaten Sylgar the fish to make the beholder beg.",
+      "If weakened, it turns invisible and flees to its sanctum."
+     ],
+     "locations": [],
+     "npcs": [
+      {
+       "location": "Xanathar's lair",
+       "name": "Xanathar",
+       "role": "Beholder crime lord",
+       "summary": "Paranoid beholder; loves its pet fish Sylgar, hates the Zhentarim, and subjugates intruders instead of killing them."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch5-foiling-xanathars-operation",
+     "title": "Foiling Xanathar's Operation",
+     "page": 101,
+     "summary": "Sabotage options: the fish, the food, the dream nullifier, the chain of command, or the whole ceiling with smokepowder.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Steal or kill Sylgar to enrage the beholder.",
+      "Destroy the dream nullifier or starve it of kobold-cooked meals.",
+      "Assassinate lieutenants, blind it with Nar'l's poison, or collapse the lair with smokepowder."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch5-xanathars-lair",
+     "title": "Xanathar's Lair",
+     "page": 101,
+     "summary": "Ancient dungeon of eyes, arenas, and cells. Faction guides lead in; the beholder's fish, food, and lieutenants are its weak points.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Enter via the Castle Ward sewer staircase with faction help.",
+      "Cross the watched hall, zombie guard, and arena.",
+      "Reach the sanctum: bargain, threaten Sylgar, or collapse the roof."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Castle Ward sewers",
+        "Skullport tunnel"
+       ],
+       "name": "Xanathar's lair",
+       "page": 101,
+       "summary": "Netherese dungeon: watched hall, zombie guard, arena, cells, guild barracks, audience chamber, sanctum, kitchens, and crypt."
+      },
+      {
+       "exits": [
+        "Audience chamber"
+       ],
+       "name": "Pit of Blood and Fortune (X6)",
+       "page": 101,
+       "summary": "Gladiatorial arena with monster cells and a spectral scrying eye."
+      },
+      {
+       "exits": [
+        "Lair depths"
+       ],
+       "name": "Xanathar's sanctum (X19)",
+       "page": 101,
+       "summary": "Beholder's rest chamber with Sylgar's bowl and invisibility ring cache."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Arena",
+       "name": "Ahmaergo",
+       "role": "Dwarf majordomo",
+       "summary": "Runs the guild day-to-day; minotaur fetishist with a maze-trapped office."
+      },
+      {
+       "location": "Arena",
+       "name": "Noska Ur'gray",
+       "role": "Dwarf enforcer",
+       "summary": "Runs the arena and cells; keeps a rust-monster pet."
+      },
+      {
+       "location": "Sanctum",
+       "name": "Sylgar",
+       "role": "Xanathar's pet fish",
+       "summary": "A goldfish the beholder loves insanely; the ultimate leverage."
+      },
+      {
+       "location": "Lair",
+       "name": "Thorvin Twinbeard",
+       "role": "Engineer and Harper informant",
+       "summary": "Knows the lair's collapse points and sells them for rescue."
+      },
+      {
+       "location": "Lair",
+       "name": "Nar'l Xibrindas",
+       "role": "Drow advisor and Bregan spy",
+       "summary": "Poisoned Xanathar's plans; smuggled the collapse smokepowder."
+      },
+      {
+       "location": "Lair",
+       "name": "Nihiloor",
+       "role": "Mind flayer lieutenant",
+       "summary": "Commands intellect devourers and interrogations."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "ch5-zombie-guard",
+       "monsters": [
+        {
+         "name": "Beholder Zombie",
+         "count": 1
+        },
+        {
+         "name": "Gas Spore",
+         "count": 4
+        }
+       ],
+       "page": 101,
+       "summary": "A beholder zombie and four gas spores guard the Skullport tunnel; the guild symbol grants passage.",
+       "title": "Zombie Guard",
+       "location": "Xanathar's lair"
+      },
+      {
+       "id": "ch5-arena",
+       "monsters": [
+        {
+         "name": "Gladiator",
+         "count": 2
+        },
+        {
+         "name": "Bandit",
+         "count": 10
+        },
+        {
+         "name": "Bugbear",
+         "count": 5
+        },
+        {
+         "name": "Goblin",
+         "count": 2
+        }
+       ],
+       "page": 101,
+       "summary": "Ahmaergo and Noska run blood-sport tournaments; minotaur vs. halfling tonight. Winners earn the beholder's attention.",
+       "title": "Pit of Blood and Fortune",
+       "location": "Pit of Blood and Fortune (X6)"
+      },
+      {
+       "id": "ch5-barracks",
+       "monsters": [
+        {
+         "name": "Bandit",
+         "count": 10
+        }
+       ],
+       "page": 101,
+       "summary": "Drunk off-duty guild bandits; poison their ale or slit throats quietly.",
+       "title": "Guild Barracks",
+       "location": "Xanathar's lair"
+      },
+      {
+       "id": "ch5-apprentices",
+       "monsters": [
+        {
+         "name": "Apprentice Wizard",
+         "count": 3
+        },
+        {
+         "name": "Intellect Devourer",
+         "count": 1
+        }
+       ],
+       "page": 101,
+       "summary": "Apprentice wizards monitor scrying eyes; their intellect devourer eats intruders' minds.",
+       "title": "Wizards' Watch",
+       "location": "Xanathar's lair"
+      },
+      {
+       "id": "ch5-kobold-chefs",
+       "monsters": [
+        {
+         "name": "Kobold",
+         "count": 4
+        }
+       ],
+       "page": 101,
+       "summary": "Kobold chefs cook Xanathar's meals; killing them enrages the beholder.",
+       "title": "Kobold Kitchen",
+       "location": "Xanathar's lair"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch5-special-events",
+     "title": "Special Events (Chapter 5)",
+     "page": 115,
+     "summary": "Tournament rules, faction infiltration routes, and Thorvin's sabotage map round out the spring chapter.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Arena tournaments let winners earn an audience.",
+      "Faction allies smuggle the party in through the sewers.",
+      "Thorvin the engineer sells the collapse points for freedom."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch6-hell-of-a-summer",
+     "title": "Hell of a Summer",
+     "page": 116,
+     "summary": "Summer deadline horror: the Cassalanters must pay Asmodeus the vault gold and ninety-nine poisoned souls at midnight on Founders' Day.",
+     "levelRange": "5",
+     "plotBeats": [
+      "The Cassalanters sold their children's souls and need the gold to buy them back.",
+      "Founders' Day: poisoned feast for a hundred poor souls plus the gold, paid together.",
+      "Foil either the gold or the feast to break the contract."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch6-court-of-asmodeus",
+     "title": "Court of Asmodeus",
+     "page": 116,
+     "summary": "Devil temple under the villa: prisoner cells, undead crypt, cult vestry, and a sacrificial fire bowl fed by Founders' Day gold and corpses.",
+     "levelRange": "5",
+     "plotBeats": [
+      "The crypt's undead guard Caladorn's arms for the worthy.",
+      "The ceremonial bowl burns with conjured flame; breaking the statue ends it.",
+      "The stream exits to the Mud Flats: a way in or out."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Villa secret vault"
+       ],
+       "name": "Temple of Asmodeus",
+       "page": 126,
+       "summary": "Hidden temple: damned hall cells, balconies, crypt with specters and Caladorn's ghost, vestry, ceremonial hall with sacrificial fire bowl, and escape stream."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Temple crypt",
+       "name": "Caladorn Cassalanter",
+       "role": "Ghost ancestor",
+       "summary": "Heroic Masked Lord's ghost; yields his crypt's magic arms to those who vow to fight darkness."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch6-facing-the-cassalanters",
+     "title": "Facing the Cassalanters",
+     "page": 118,
+     "summary": "Formidable spellcasters who subdue rather than kill. Beat them to 30 hit points and they bargain; they dread the deadline, not the party.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Direct assault likely loses or brings Watch arrest.",
+      "Reduce one to 30 hp and they bargain or banish.",
+      "They fear the Founders' Day clock more than the party."
+     ],
+     "locations": [],
+     "npcs": [
+      {
+       "location": "Cassalanter Villa",
+       "name": "Victoro Cassalanter",
+       "role": "Cult lord",
+       "summary": "8th-level dominate person, banishes Ammalia to safety; begs for his children's lives when beaten."
+      },
+      {
+       "location": "Cassalanter Villa",
+       "name": "Ammalia Cassalanter",
+       "role": "Cult lady",
+       "summary": "Mass suggestion on guests; trades anything for Terenzio and Elzerina."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch6-cassalanter-villa",
+     "title": "Cassalanter Villa",
+     "page": 118,
+     "summary": "Sea Ward mansion hiding devil worship. Guards turn to devils on alert; the twins, the butler-doppelganger, and the Black Viper can all help.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Search Victoro's office journal for the stone and vault clues.",
+      "Befriend the twins to learn the house's forbidden rooms.",
+      "Find the attic horror, the poison stash, and the temple stair."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Sea Ward grounds"
+       ],
+       "name": "Cassalanter Villa",
+       "page": 118,
+       "summary": "White mansion: guesthouse, coach house, library, Victoro's office (helmed horror armor, stone clue), ballroom, twins' rooms, Ammalia's study, attic prison, wine cellar to temple."
+      },
+      {
+       "exits": [
+        "Wine cellar secret door"
+       ],
+       "name": "Wine cellar and secret vault (C28-C29)",
+       "page": 118,
+       "summary": "Silver trade bars, then five hundred sacks of vault gold on Founders' Day; stairs to the temple."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Cassalanter Villa",
+       "name": "Willifort Crowelle",
+       "role": "Butler (doppelganger)",
+       "summary": "Knows everything; ushers snoopers away from secrets."
+      },
+      {
+       "location": "Cassalanter Villa",
+       "name": "Terenzio and Elzerina",
+       "role": "Doomed twins",
+       "summary": "Nine-year-old twins whose souls come due on Founders' Day; they befriend intruders and reveal the office journal."
+      },
+      {
+       "location": "Cassalanter Villa",
+       "name": "Esvele Rosznar, the Black Viper",
+       "role": "Burglar ally",
+       "summary": "Hides in the villa to rob it; aids parties that persuade her."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "ch6-grounds",
+       "monsters": [
+        {
+         "name": "Guard",
+         "count": 10
+        },
+        {
+         "name": "Bearded Devil",
+         "count": 2
+        }
+       ],
+       "page": 118,
+       "summary": "Livery guards patrol; after alarms, Victoro replaces interior guards with disguised bearded devils.",
+       "title": "Villa Grounds",
+       "location": "Cassalanter Villa"
+      },
+      {
+       "id": "ch6-kitchen",
+       "monsters": [
+        {
+         "name": "Flying Sword",
+         "count": 10
+        },
+        {
+         "name": "Commoner",
+         "count": 6
+        }
+       ],
+       "page": 118,
+       "summary": "Chef Jandar animates ten flying swords; six commoner cooks cower or flee.",
+       "title": "Kitchen Knives",
+       "location": "Cassalanter Villa"
+      },
+      {
+       "id": "ch6-mimic",
+       "monsters": [
+        {
+         "name": "Mimic",
+         "count": 1
+        }
+       ],
+       "page": 118,
+       "summary": "The banquet table is a Large trained mimic (CR 3); it obeys only the Cassalanters.",
+       "title": "Banquet Table",
+       "location": "Cassalanter Villa"
+      },
+      {
+       "id": "ch6-linen",
+       "monsters": [
+        {
+         "name": "Rug of Smothering",
+         "count": 2
+        }
+       ],
+       "page": 118,
+       "summary": "Two rugs of smothering hide in the linen closet and attack non-household creatures.",
+       "title": "Linen Closet",
+       "location": "Cassalanter Villa"
+      },
+      {
+       "id": "ch6-construct",
+       "monsters": [
+        {
+         "name": "Nimblewright",
+         "count": 1
+        }
+       ],
+       "page": 118,
+       "summary": "The ballroom dance-partner construct (nimblewright stats, no attacks) records guests with magic mouth.",
+       "title": "Dancing Partner",
+       "location": "Cassalanter Villa"
+      },
+      {
+       "id": "ch6-osvaldo",
+       "monsters": [
+        {
+         "name": "Chain Devil",
+         "count": 1
+        },
+        {
+         "name": "Imp",
+         "count": 2
+        }
+       ],
+       "page": 118,
+       "summary": "Osvaldo the transformed heir rages in a pentagram prison; two imp-spiders guard the attic.",
+       "title": "Osvaldo's Prison",
+       "location": "Cassalanter Villa"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch6-temple-of-asmodeus",
+     "title": "Temple of Asmodeus",
+     "page": 126,
+     "summary": "Cells, collapsing balconies, vestry, and fire-bowl hall. Thirty cultists gather at midnight; the statue and bowl are the ritual's heart.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Cells hold future sacrifices; the pillar keys free them.",
+      "The vestry hides regalia; the stream exits to the Mud Flats.",
+      "Crack the Asmodeus statue with a mace of disruption."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "ch6-crypt",
+       "monsters": [
+        {
+         "name": "Specter",
+         "count": 3
+        },
+        {
+         "name": "Ghost",
+         "count": 1
+        }
+       ],
+       "page": 126,
+       "summary": "Three specters plus Caladorn's ghost; the ghost stands down for Siamorphe's symbol and grants its tomb arms.",
+       "title": "Family Crypt",
+       "location": "Temple of Asmodeus"
+      },
+      {
+       "id": "ch6-cultists",
+       "monsters": [
+        {
+         "name": "Cultist",
+         "count": 30
+        },
+        {
+         "name": "Cult Fanatic",
+         "count": 4
+        },
+        {
+         "name": "Bearded Devil",
+         "count": 2
+        }
+       ],
+       "page": 126,
+       "summary": "Thirty cultists chant at midnight mass while devils guard; Victoro tosses offerings into the fire bowl.",
+       "title": "Midnight Mass",
+       "location": "Temple of Asmodeus"
+      },
+      {
+       "id": "ch6-imps",
+       "monsters": [
+        {
+         "name": "Imp",
+         "count": 6
+        }
+       ],
+       "page": 126,
+       "summary": "Six raven-form imps spy for Ammalia and warn the villa of intruders.",
+       "title": "Garden Spies",
+       "location": "Cassalanter Villa"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch6-special-events",
+     "title": "Special Events (Chapter 6)",
+     "page": 131,
+     "summary": "Founders' Day plays out as heist then massacre unless the party destroys the poison, the statue, or the gold convoy.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Getting the gold: Victoro tricks Aurinax disguised as Neverember; invisible imp teams haul sacks.",
+      "Day of the Damned: the poisoned Founders' Day feast and midnight sacrifice.",
+      "Destroying the poison stash or the Asmodeus statue foils the rite."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch7-maestros-fall",
+     "title": "Maestro's Fall",
+     "page": 132,
+     "summary": "Autumn carnival cover for a Luskan power play. Three ships, one hidden submarine, and a spymaster playing three sides.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Jarlaxle wants the gold to buy Luskan into the Lords' Alliance.",
+      "His carnival ships hide drow crews behind figurehead illusions.",
+      "The submarine Scarlet Marpenoth waits under the flagship."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch7-facing-jarlaxle",
+     "title": "Facing Jarlaxle",
+     "page": 132,
+     "summary": "The drow spymaster hires, robs, or charms. Take his gold and his terms, or wake up naked in the Dock Ward.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Jarlaxle meets the party as Zardoz Zord and proposes partnership.",
+      "Refusal means a beating, robbery, and a gutter awakening.",
+      "Killing him only delays Bregan D'aerthe a tenday."
+     ],
+     "locations": [],
+     "npcs": [
+      {
+       "location": "Eyecatcher",
+       "name": "Jarlaxle Baenre as Zardoz Zord",
+       "role": "Disguised spymaster",
+       "summary": "Offers 5,000 gp for the vault plus 5,000 more for the dragonstaff; knocks refusers out and dumps them in the Dock Ward."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch7-sea-maidens-faire",
+     "title": "Sea Maidens Faire",
+     "page": 133,
+     "summary": "Three carnival ships with disguised drow crews. Learn the tells, take the brig, or sink a hull to hurt Jarlaxle.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Spot the crew's elven accents and hand signals (DC 15).",
+      "Captains grant audiences; captives go to the brig.",
+      "Destroy a figurehead to force drow belowdecks."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Deepwater Harbor"
+       ],
+       "name": "Eyecatcher (flagship)",
+       "page": 133,
+       "summary": "Anchored flagship: Zardoz's cabin, training mannequins, sauna, trapdoor to the submarine."
+      },
+      {
+       "exits": [
+        "Dock Ward pier"
+       ],
+       "name": "Heartbreaker and Hellraiser",
+       "page": 133,
+       "summary": "Docked show ships: crew cabins, brig, armory, figurehead illusion magic."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Eyecatcher",
+       "name": "Margo Verida and Khafeyta Murzan",
+       "role": "Star performers",
+       "summary": "Jarlaxle's favorites; know his cabin routine."
+      },
+      {
+       "location": "Ships",
+       "name": "Ship captains",
+       "role": "Drow mage captains",
+       "summary": "Velgos, Tylan, and Llorath; know Zord's plans, reachable via sending."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "ch7-ship-crew",
+       "monsters": [
+        {
+         "name": "Drow Mage",
+         "count": 1
+        },
+        {
+         "name": "Drow Elite Warrior",
+         "count": 3
+        },
+        {
+         "name": "Drow",
+         "count": 17
+        }
+       ],
+       "page": 133,
+       "summary": "Each ship: a drow mage captain, three elite mates, seventeen drow sailors; they capture, not kill, and brig prisoners.",
+       "title": "Ship's Crew",
+       "location": "Eyecatcher (flagship)"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch7-scarlet-marpenoth",
+     "title": "Scarlet Marpenoth",
+     "page": 142,
+     "summary": "Hidden submarine under the flagship. Drow guards, bribable gnome engineers, gunslinger cabins, and Jarlaxle's trapped trunk.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Drop the Eyecatcher trapdoor tube into the sub.",
+      "Bribe gnome engineers or fight drow guards.",
+      "Seize the control room to take or sink the boat."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Eyecatcher trapdoor tube"
+       ],
+       "name": "Scarlet Marpenoth",
+       "page": 142,
+       "summary": "Lantanese submarine: engine room, gunslinger staterooms, Jarlaxle's trapped trunk, control room, brig."
+      },
+      {
+       "exits": [
+        "Submarine"
+       ],
+       "name": "Control room (U7)",
+       "page": 142,
+       "summary": "Pilot chair, electrifiable hull, detachable from the Eyecatcher; gnomes fly it, drow guard it."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Scarlet Marpenoth",
+       "name": "Solunn Xibrindas",
+       "role": "Drow gunslinger",
+       "summary": "Worships at his Lolth shrine; diving-suit owner."
+      },
+      {
+       "location": "Scarlet Marpenoth",
+       "name": "Fel'rekt Lafeen",
+       "role": "Drow gunslinger",
+       "summary": "Cleans his pistol in his stateroom; fights to the death."
+      },
+      {
+       "location": "Scarlet Marpenoth",
+       "name": "Breena Bafflestone",
+       "role": "Gnome engineer",
+       "summary": "Monitors the engine; bribable or intimidatable into sabotage."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "ch7-sub-drow",
+       "monsters": [
+        {
+         "name": "Drow Elite Warrior",
+         "count": 4
+        },
+        {
+         "name": "Drow Mage",
+         "count": 1
+        }
+       ],
+       "page": 142,
+       "summary": "Drow guards question boarders, then attack; nearby crews reinforce.",
+       "title": "Submarine Boarders",
+       "location": "Scarlet Marpenoth"
+      },
+      {
+       "id": "ch7-sub-spiders",
+       "monsters": [
+        {
+         "name": "Swarm of Insects",
+         "count": 1
+        }
+       ],
+       "page": 142,
+       "summary": "Jarlaxle's trunk releases a mechanical spider swarm (lightning-vulnerable constructs) on anyone but him.",
+       "title": "Trapped Trunk",
+       "location": "Scarlet Marpenoth"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch7-special-events",
+     "title": "Special Events (Chapter 7)",
+     "page": 146,
+     "summary": "Harbor fog horrors, Doom Raider deals, and rival bribes complicate the autumn hunt.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Fog ghost-ship haunting tests crews and visitors.",
+      "Doom Raiders offer to split the vault take.",
+      "Jarlaxle's rivals feed the party targets and bribes."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch8-winter-wizardry",
+     "title": "Winter Wizardry",
+     "page": 148,
+     "summary": "Winter: Manshoon the clone-tyrant plots behind a force field. He needs the gold to buy the city; the party needs proof to bring the city down on him.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Manshoon hides in Kolat Towers, hunting the stone while dodging Elminster, Halaster, and the Blackstaff.",
+      "He needs the gold to buy Masked Lords and seize the city.",
+      "Exposure, not combat, is his weakness."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch8-facing-manshoon",
+     "title": "Facing Manshoon",
+     "page": 148,
+     "summary": "Don't duel the archmage: expose him. Proof delivered to the city's powers brings the siege that drives him to his sanctum.",
+     "levelRange": "5",
+     "plotBeats": [
+      "A straight fight likely kills the party; proof and exposure kill Manshoon.",
+      "Deliver the ledger or a lieutenant to Laeral, Vajra, or Mirt to trigger a siege.",
+      "If cornered, Manshoon trades 50,000 gp in promises for the stone and keys."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch8-kolat-towers",
+     "title": "Kolat Towers",
+     "page": 149,
+     "summary": "Force-walled Zhent fortress. Poison cooks, card-playing lieutenants, hidden spellbooks, a bound demon, and a knight in gargoyle form.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Bypass the force field by digging, teleporting, or dispelling.",
+      "Work the towers for rings, the circle, and proof.",
+      "Free the barlgura or Lady Gondafrey to gut the garrison."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Southern Ward street"
+       ],
+       "name": "Kolat Towers",
+       "page": 149,
+       "summary": "Force-walled twin towers: storeroom, dining room, kitchen, library, garbage chute, maze landing, reading room, apprentice bunks, bridge, wizard statue, laboratory, staff display, cells, servants' quarters, summoning chamber, workshop, teleport circle."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Kolat Towers",
+       "name": "Sidra Romeir",
+       "role": "Zhent lieutenant",
+       "summary": "Card-playing veteran with a teleporter ring; proof of Manshoon if captured."
+      },
+      {
+       "location": "Kolat Towers",
+       "name": "Manafret Cherryport",
+       "role": "Zhent cook-mage",
+       "summary": "Halfling mage who poisons guests and knows the teleport circle."
+      },
+      {
+       "location": "Kolat Towers",
+       "name": "Lady Gondafrey",
+       "role": "Trapped knight-gargoyle",
+       "summary": "Lawful ally and guide; rarely, the gargoyle mind turns murderous for a day."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "ch8-dining",
+       "monsters": [
+        {
+         "name": "Veteran",
+         "count": 1
+        },
+        {
+         "name": "Thug",
+         "count": 2
+        }
+       ],
+       "page": 149,
+       "summary": "Sidra Romeir and two thugs play cards; fooled, they escort; exposed, they fight and call the cook.",
+       "title": "Dining Room Cards",
+       "location": "Kolat Towers"
+      },
+      {
+       "id": "ch8-kitchen",
+       "monsters": [
+        {
+         "name": "Mage",
+         "count": 1
+        }
+       ],
+       "page": 149,
+       "summary": "Manafret Cherryport poisons tasters with assassin's blood and calls the guards.",
+       "title": "Poisoned Stew",
+       "location": "Kolat Towers"
+      },
+      {
+       "id": "ch8-library",
+       "monsters": [
+        {
+         "name": "Gargoyle",
+         "count": 2
+        }
+       ],
+       "page": 149,
+       "summary": "Two living gargoyles hide among statues; the shelves hide a dragonhide spellbook.",
+       "title": "Musty Library",
+       "location": "Kolat Towers"
+      },
+      {
+       "id": "ch8-servants",
+       "monsters": [
+        {
+         "name": "Thug",
+         "count": 4
+        }
+       ],
+       "page": 149,
+       "summary": "Four off-duty Zhent thugs in the servants' quarters.",
+       "title": "Servants' Quarters",
+       "location": "Kolat Towers"
+      },
+      {
+       "id": "ch8-apprentices",
+       "monsters": [
+        {
+         "name": "Apprentice Wizard",
+         "count": 3
+        },
+        {
+         "name": "Barlgura",
+         "count": 1
+        }
+       ],
+       "page": 149,
+       "summary": "Three chanting apprentices hold a barlgura; stop the chant and it rampages through the towers.",
+       "title": "Summoning Chamber",
+       "location": "Kolat Towers"
+      },
+      {
+       "id": "ch8-workshop",
+       "monsters": [
+        {
+         "name": "Animated Armor",
+         "count": 1
+        }
+       ],
+       "page": 149,
+       "summary": "Scrap animates as armor; at low health it pulls the lever that slams the floor into the ceiling.",
+       "title": "Construct Workshop",
+       "location": "Kolat Towers"
+      },
+      {
+       "id": "ch8-gargoyle-cell",
+       "monsters": [
+        {
+         "name": "Gargoyle",
+         "count": 1
+        }
+       ],
+       "page": 149,
+       "summary": "Lady Gondafrey, a knight-minded gargoyle, joins the party unless freed into cruelty (daily 1-in-10).",
+       "title": "Holding Cell Ally",
+       "location": "Kolat Towers"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch8-extradimensional-sanctum",
+     "title": "Extradimensional Sanctum",
+     "page": 158,
+     "summary": "A misty demiplane reached by teleporter ring. Alarm-trapped foyer, lying assassin, bound demon, and Manshoon's spellbook plus blackmail ledger.",
+     "levelRange": "5",
+     "plotBeats": [
+      "Enter by teleporter ring; the simulacrum plays host.",
+      "Trip the foyer alarm and face the whole household.",
+      "Reach Manshoon: bargain, kill him, and take the spellbook and ledger."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Kolat Towers teleport circle"
+       ],
+       "name": "Extradimensional sanctum",
+       "page": 158,
+       "summary": "Alabaster demiplane: arrival room, trapped foyer, guard station, laboratory, binding circle, simulacrum ice-room, reading room, library, audience chamber, Manshoon's quarters and study."
+      },
+      {
+       "exits": [
+        "Sanctum"
+       ],
+       "name": "Manshoon's study (E13)",
+       "page": 158,
+       "summary": "Spellbook under helmed-horror guard; blackmail ledger and Masked Lord list in the locked drawer."
+      }
+     ],
+     "npcs": [
+      {
+       "location": "Sanctum",
+       "name": "Manshoon",
+       "role": "Zhent archmage clone",
+       "summary": "Offers 10 percent of the hoard for help, honors nothing; killed, he is celebrated by the city."
+      },
+      {
+       "location": "Sanctum",
+       "name": "Manshoon's Simulacrum",
+       "role": "Duplicate greeter",
+       "summary": "Passes as Manshoon, gives tours, triggers the foyer alarm."
+      },
+      {
+       "location": "Sanctum",
+       "name": "Kaevja Cynavern",
+       "role": "Ex-Red Wizard guard",
+       "summary": "Watches arrivals; breaks her elemental gem in a fight."
+      },
+      {
+       "location": "Sanctum",
+       "name": "Urstul Floxin",
+       "role": "Zhent assassin",
+       "summary": "Punished lab worker; feigns defection to lead the party into a trap."
+      }
+     ],
+     "encounters": [
+      {
+       "id": "ch8-foyer",
+       "monsters": [
+        {
+         "name": "Mage",
+         "count": 1
+        },
+        {
+         "name": "Earth Elemental",
+         "count": 1
+        },
+        {
+         "name": "Veteran",
+         "count": 2
+        },
+        {
+         "name": "Martial Arts Adept",
+         "count": 2
+        }
+       ],
+       "page": 158,
+       "summary": "The foyer alarm summons Kaevja (who breaks her elemental gem), the simulacrum, Yevette and Agorn, and two adepts.",
+       "title": "Foyer Alarm",
+       "location": "Extradimensional sanctum"
+      },
+      {
+       "id": "ch8-binding",
+       "monsters": [
+        {
+         "name": "Barlgura",
+         "count": 1
+        }
+       ],
+       "page": 158,
+       "summary": "Free or fight the bound barlgura; its rampage guts Manshoon's operation.",
+       "title": "Binding Chamber",
+       "location": "Extradimensional sanctum"
+      }
+     ],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch8-special-events",
+     "title": "Special Events (Chapter 8)",
+     "page": 162,
+     "summary": "A holiday feast, a replacement-party-member simulacrum plot, and two blackmailed Masked Lords to confront or free.",
+     "levelRange": "5",
+     "plotBeats": [
+      "The Deadwinter Day feast packs the party's tavern with grateful crowds.",
+      "Manshoon plants a simulacrum of an absent character to spy on the party.",
+      "Confronting blackmailed Lords with the ledger frees or angers them."
+     ],
+     "locations": [],
+     "npcs": [
+      {
+       "location": "Sea Ward",
+       "name": "Corylus Thann",
+       "role": "Blackmailed Masked Lord",
+       "summary": "Travels with guards and crooked Watch backup; refuses to owe anyone."
+      },
+      {
+       "location": "Sea Ward",
+       "name": "Jelenn Urmbrusk",
+       "role": "Indebted Masked Lord",
+       "summary": "Grants a special favor if freed from Manshoon's yoke."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch9-volos-waterdeep-enchiridion",
+     "title": "Volo's Waterdeep Enchiridion",
+     "page": 164,
+     "summary": "Volo's chatty visitor guide to the city: history, survival, wards, and splendors in his unreliable voice.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Volo's visitor guide frames the whole chapter.",
+      "Use entries as read-aloud city color.",
+      "Every splendor hides a hook."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch9-entering-waterdeep",
+     "title": "Entering Waterdeep",
+     "page": 165,
+     "summary": "Gates, tolls, magisters, and griffon patrols: how the party legally (or not) enters the city.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Register with a magister at gates or harbor; the West Gate takes none.",
+      "Beware toll-scams; the Guard mans Zundbridge and the Long Road posts.",
+      "Flying in means the Griffon Cavalry intercepts you."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch9-a-long-history",
+     "title": "A Long History (in Brief)",
+     "page": 165,
+     "summary": "A thousand years in brief: elven roots, troll wars, Ahghairon's flaming throne, masked rule, and Neverember's fall.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Ahghairon bound the Lords' rule and the dragonward in 1032 DR.",
+      "Masked Lords hid their faces; the city grew rich and strange.",
+      "Neverember's exile left Laeral holding the Open Lord's seat."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch9-surviving-in-the-city",
+     "title": "Surviving in the City",
+     "page": 168,
+     "summary": "Money, law, guilds, and daily life: what everything costs and who punishes.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Coins are dragons; guilds tax every trade.",
+      "The Watch patrols; magisters judge on the spot.",
+      "Ten wards plus the lawless Field Ward and Undercliff sprawl."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch9-the-wards-of-waterdeep",
+     "title": "The Wards of Waterdeep",
+     "page": 175,
+     "summary": "Ten wards plus sprawl: Castle, Dock, North, Sea, Southern, Trades and the rest, each with colors, mascots, and hooks.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Ten official wards plus Field Ward and Undercliff.",
+      "Each ward: character, colors, mascot, and notable streets.",
+      "Southern is not South; locals correct you."
+     ],
+     "locations": [
+      {
+       "exits": [],
+       "name": "Castle Ward",
+       "page": 175,
+       "summary": "Government, courts, Market, Mount Waterdeep; griffon colors blue and purple."
+      },
+      {
+       "exits": [],
+       "name": "Dock Ward",
+       "page": 175,
+       "summary": "Dangerous docks; swordfish colors burgundy and orange; Three Daggers Alley curse."
+      },
+      {
+       "exits": [],
+       "name": "North Ward",
+       "page": 175,
+       "summary": "Quiet professionals; dove mascot, green and orange; Manycats Alley."
+      },
+      {
+       "exits": [],
+       "name": "Sea Ward",
+       "page": 175,
+       "summary": "Rich and powerful; sea-lion mascot; Field of Triumph, haunted alleys."
+      },
+      {
+       "exits": [],
+       "name": "Southern Ward",
+       "page": 175,
+       "summary": "Caravan laborers; mule mascot, red and white; Ruid's ghostly stroll."
+      },
+      {
+       "exits": [],
+       "name": "Trades Ward",
+       "page": 175,
+       "summary": "Day-and-night market; mimic mascot, green and purple."
+      }
+     ],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "ch9-the-citys-splendors",
+     "title": "The City's Splendors",
+     "page": 181,
+     "summary": "Ward-by-ward gazetteer: arenas, haunted alleys, temples, markets, and the City of the Dead, all usable as adventure locations.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Each ward gets colors, mascots, haunts, and adventure hooks.",
+      "Temples, alleys, and festivals double as encounter backdrops.",
+      "Use splendors as chase scenery and faction meeting spots."
+     ],
+     "locations": [
+      {
+       "exits": [
+        "Great Harbor"
+       ],
+       "name": "Field of Triumph and House of Heroes",
+       "page": 181,
+       "summary": "Sea Ward arena and Tempus temple; ward games and parades."
+      },
+      {
+       "exits": [
+        "Sea Ward"
+       ],
+       "name": "House of Wonder and Shrines of Nature",
+       "page": 181,
+       "summary": "Gond's workshop temple and the Mielikki-Silvanus gardens."
+      },
+      {
+       "exits": [
+        "Castle Ward"
+       ],
+       "name": "The Market and Font of Knowledge",
+       "page": 181,
+       "summary": "Largest market square in the North; Oghma's free public library."
+      },
+      {
+       "exits": [
+        "Citywide"
+       ],
+       "name": "City of the Dead",
+       "page": 181,
+       "summary": "Walled cemetery-park; driftglobes by night, Cassalanter crypts within."
+      }
+     ],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "app-parting-words",
+     "title": "Parting Words",
+     "page": 189,
+     "summary": "Volo's farewell: the city survives, the gold is spent or saved, and deeper dungeons wait.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Volo signs off and promises a full guide someday.",
+      "Hooks point to Undermountain and the Mad Mage."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "app-a-magic-items",
+     "title": "App. A: Magic Items",
+     "page": 190,
+     "summary": "The vault's dragonstaff, the sentient stone, nimblewright detectors, teleporter rings, and Grinda's diving apparatus.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "New items: dragonstaff, stone of Golorr, nimblewright detector, teleporter rings.",
+      "Returning gear: apparatus of Kwalish, figurines, and faction gifts."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": [
+      {
+       "name": "Dragonstaff of Ahghairon",
+       "summary": "Attuned staff controlling the dragonward; the vault's greatest secondary prize."
+      },
+      {
+       "name": "Stone of Golorr",
+       "summary": "Sentient artifact; know its questions to learn vault and keys."
+      },
+      {
+       "name": "Apparatus of Kwalish",
+       "summary": "Grinda's crab-sub; reaches harbor wrecks and the Eyecatcher unseen."
+      }
+     ]
+    },
+    {
+     "id": "app-b-monsters-and-npcs",
+     "title": "App. B: Monsters and NPCs",
+     "page": 194,
+     "summary": "Full stat blocks for every villain, ally, and specialist: Manshoon and simulacrum, Jarlaxle, Laeral, Mirt, Vajra, Aurinax, drow gunslingers, adepts, apprentices, nimblewrights, gazers, and the walking statues.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Forty-plus stat blocks: villains, allies, gunslingers, adepts, apprentices, swashbucklers.",
+      "Generic guards, veterans, mages, and cultists cover every faction fight.",
+      "Unique monsters: nimblewright, gazer, apprentice wizard, walking statue."
+     ],
+     "locations": [],
+     "npcs": [
+      {
+       "location": "Waterdeep",
+       "name": "Laeral Silverhand",
+       "role": "Open Lord",
+       "summary": "Rewards heroes, buys spellbooks, and hires the party against the season villain."
+      },
+      {
+       "location": "Waterdeep",
+       "name": "Mirt",
+       "role": "Harper Masked Lord",
+       "summary": "Funds Harper work and leads parties into Xanathar's lair."
+      },
+      {
+       "location": "Blackstaff Tower",
+       "name": "Vajra Safahr",
+       "role": "Blackstaff",
+       "summary": "Offers Force Grey membership for Manshoon's fall and his spellbook."
+      },
+      {
+       "location": "Waterdeep",
+       "name": "Jarlaxle Baenre",
+       "role": "Bregan spymaster",
+       "summary": "Full stat block; impossible to kill for long."
+      },
+      {
+       "location": "Sanctum",
+       "name": "Manshoon",
+       "role": "Archmage clone",
+       "summary": "Full stat block with staff of power and simulacrum rules."
+      },
+      {
+       "location": "Vault of Dragons",
+       "name": "Aurinax",
+       "role": "Adult gold dragon",
+       "summary": "Vault warden in dragonstaff guise; tests claimants."
+      },
+      {
+       "location": "Citywide",
+       "name": "Xanathar",
+       "role": "Beholder",
+       "summary": "Full beholder stat block with lair actions."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "app-c-handouts",
+     "title": "App. C: Handouts",
+     "page": 222,
+     "summary": "Printable player handouts: manor and lair maps, in-world letters, posters, and key rhymes.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Player maps: Trollskull Manor, the villa, the ships, Kolat Towers.",
+      "Letters: Renaer's note, Gralhund invitations, faction orders.",
+      "Notices: Watch posters, feast invitations, vault-key rhymes."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "app-yawning-portal-friendly-faces",
+     "title": "Yawning Portal Friendly Faces",
+     "page": 222,
+     "summary": "The Yawning Portal's regulars: Durnan, Bonnie, Meloon, Jalester, and the faction crowd.",
+     "levelRange": "1-5",
+     "plotBeats": [],
+     "locations": [],
+     "npcs": [
+      {
+       "location": "Yawning Portal",
+       "name": "Durnan",
+       "role": "Proprietor",
+       "summary": "Keeps the peace; descends the well when gods demand."
+      },
+      {
+       "location": "Yawning Portal",
+       "name": "Bonnie",
+       "role": "Barmaid",
+       "summary": "Doppelganger server with a heart for underdogs."
+      },
+      {
+       "location": "Yawning Portal",
+       "name": "Meloon Wardragon",
+       "role": "Force Grey regular",
+       "summary": "Brain-damaged hero; Vajra's recruiting poster."
+      },
+      {
+       "location": "Yawning Portal",
+       "name": "Jalester Silvermane",
+       "role": "Alliance regular",
+       "summary": "Hires discreet blades over ale."
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "app-the-code-legal",
+     "title": "The Code Legal",
+     "page": 223,
+     "summary": "Waterdeep's laws in brief: what gets you fined, flogged, exiled, or executed, and who judges.",
+     "levelRange": "1-5",
+     "plotBeats": [
+      "Crimes and punishments: fines, flogging, exile, death.",
+      "Magisters judge; the Watch arrests; masked Lords pardon.",
+      "Noble PCs face politics, not just cells."
+     ],
+     "locations": [],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "app-trollskull-manor-and-tavern",
+     "title": "Trollskull Manor and Tavern",
+     "page": 224,
+     "summary": "Player floor plans for renovating and running the party's tavern.",
+     "levelRange": "1-5",
+     "plotBeats": [],
+     "locations": [
+      {
+       "exits": [
+        "Trollskull Alley"
+       ],
+       "name": "Trollskull Manor floor plans",
+       "page": 224,
+       "summary": "Four floors plus cellar: taproom, kitchen, rooms, Lif's attic haunts."
+      }
+     ],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    },
+    {
+     "id": "app-key-to-the-yawning-portal",
+     "title": "Key to the Yawning Portal",
+     "page": 225,
+     "summary": "Keyed map of the Yawning Portal for the opening scenes.",
+     "levelRange": "1-5",
+     "plotBeats": [],
+     "locations": [
+      {
+       "exits": [
+        "Undermountain"
+       ],
+       "name": "Yawning Portal well room",
+       "page": 225,
+       "summary": "Numbered key: entry, Durnan's rules, well etiquette, and regulars' tables."
+      }
+     ],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": []
+    }
+   ],
+   "villains": [
+    {
+     "goal": "Recover the stone and use the gold to guard it under its own watchful eye.",
+     "name": "Xanathar",
+     "season": "Spring",
+     "role": "Beholder crime lord",
+     "summary": "Paranoid beholder ruling a thieves guild from a dungeon lair; loves its goldfish Sylgar and hates the Zhentarim."
+    },
+    {
+     "goal": "Pay Asmodeus one shy of a million coins plus ninety-nine souls on Founders' Day to save their children.",
+     "name": "Victoro and Ammalia Cassalanter",
+     "season": "Summer",
+     "role": "Asmodeus cult leaders",
+     "summary": "Sea Ward nobles racing a Founders Day deadline to buy back their children’s souls."
+    },
+    {
+     "goal": "Return the gold to Laeral Silverhand to buy Luskan a seat in the Lords' Alliance.",
+     "name": "Jarlaxle Baenre",
+     "season": "Autumn",
+     "role": "Bregan D’aerthe spymaster",
+     "summary": "Drow mercenary posing as Zardoz Zord; wants Luskan in the Lords’ Alliance."
+    },
+    {
+     "goal": "Pay off Masked Lords and Zhentarim to seize Waterdeep as a tyrant.",
+     "name": "Manshoon",
+     "season": "Winter",
+     "role": "Zhentarim archmage clone",
+     "summary": "Clone-tyrant hiding in Kolat Towers; needs the gold to buy the city."
+    }
+   ],
+   "endings": [
+    "If the party recovers the Stone of Golorr, finds the three vault keys, and opens the Vault of Dragons, they confront the vault's guardian Aurinax and decide the gold's fate: return it to the city, split it, or hand it to their villain.",
+    "If the main villain reaches the vault first, the Day of the Damned (Cassalanters), a Guild war (Xanathar), a Luskan power play (Jarlaxle), or a Masked Lord coup (Manshoon) unfolds, and the party must limit the damage.",
+    "If the characters die in the vault with the stone and the villain never learns its location, the gold stays hidden: a bittersweet victory.",
+    "Laeral Silverhand rewards heroes who return the gold; the grateful city offers titles, favors, and a base of operations for further adventures (including descent into Undermountain)."
+   ]
+  }
+ ]
+}
