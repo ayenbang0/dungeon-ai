@@ -9,5 +9,6 @@ export * from "./openai.js";
 export * from "./anthropic.js";
 export * from "./textTools.js";
 export * from "./claudeCode.js";
+export * from "./claudeAuth.js";
 export * from "./config.js";
 export * from "./loop.js";

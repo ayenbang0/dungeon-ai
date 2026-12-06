@@ -14,7 +14,7 @@
  * `ANTHROPIC_MODEL`, passed explicitly in the child env — never inherited
  * secrets, and never echoed into logs or error messages.
  */
-import { spawn } from "node:child_process";
+import { type ChildProcess, spawn } from "node:child_process";
 import { tmpdir } from "node:os";
 import type {
   CompletionRequest,
@@ -78,6 +78,23 @@ export interface SpawnOutcome {
 export type SpawnFn = (options: SpawnOptions) => Promise<SpawnOutcome>;
 
 /**
+ * Kills `child` and everything it started. On Windows `cmd /c` sits between us and
+ * the CLI, so the whole tree is killed. Pre: `child` was spawned by this process.
+ * Post: a kill was requested. Throws: never.
+ */
+export function killProcessTree(child: ChildProcess): void {
+  if (process.platform === "win32" && child.pid !== undefined) {
+    try {
+      spawn("taskkill", ["/pid", String(child.pid), "/T", "/F"], { stdio: "ignore", windowsHide: true }).on("error", () => undefined);
+      return;
+    } catch {
+      /* fall through to a plain kill */
+    }
+  }
+  child.kill("SIGKILL");
+}
+
+/**
  * Default SpawnFn over `node:child_process.spawn` with `shell: false`
  * (no shell string interpolation — argv is passed element-wise).
  */
@@ -94,18 +111,7 @@ export function defaultSpawnImpl(options: SpawnOptions): Promise<SpawnOutcome> {
     // A child that exits before reading stdin raises EPIPE here; the exit code tells the story.
     child.stdin?.on("error", () => undefined);
     child.stdin?.end(options.input ?? "");
-    /** On Windows `cmd /c` sits between us and the CLI, so kill the whole tree. */
-    const killTree = (): void => {
-      if (process.platform === "win32" && child.pid !== undefined) {
-        try {
-          spawn("taskkill", ["/pid", String(child.pid), "/T", "/F"], { stdio: "ignore", windowsHide: true }).on("error", () => undefined);
-          return;
-        } catch {
-          /* fall through to a plain kill */
-        }
-      }
-      child.kill("SIGKILL");
-    };
+    const killTree = (): void => killProcessTree(child);
     let stdout = "";
     let stderr = "";
     let settled = false;

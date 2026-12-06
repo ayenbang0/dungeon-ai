@@ -71,7 +71,7 @@ Choose the provider under **Settings** in the game, or pass `--provider` for one
 | Provider | What it uses | Setup |
 |---|---|---|
 | `mock` (default) | Offline narrator built from the book text | Nothing to set up |
-| `claude_code` | Your installed [Claude Code](https://code.claude.com) CLI and its login | Install Claude Code, run `claude` once and sign in. The game needs no API key. The model defaults to `sonnet` (an alias for the current Sonnet). |
+| `claude_code` | Your installed [Claude Code](https://code.claude.com) CLI and its login | Install Claude Code, then sign in from the game: Settings > Game master = Claude Code CLI > Claude login > Enter (a browser opens; paste the code if the page shows one). Or run `claude auth login` yourself. The game never sees or stores the login and needs no API key; your Claude subscription pays. Set the model to `claude-sonnet-5-5` (or any id the CLI accepts) in Settings; it defaults to `sonnet`. |
 | `anthropic_key` | Anthropic Messages API | Set `ANTHROPIC_API_KEY`, or enter the key in Settings. The default model is `claude-sonnet-5-5`. Other current models are `claude-haiku-5-5` (cheapest), `claude-opus-5-5` and `claude-fable-5-2`. |
 | `openai_key` | OpenAI Chat Completions API | Set `OPENAI_API_KEY` or enter it in Settings, and set the model in Settings. |
 | `opencode_go` | OpenCode Go (OpenAI-compatible) | Set `OPENCODE_API_KEY` or enter it in Settings. The default base URL is `https://opencode.ai/zen/go/v1`. Check it and the model name against your OpenCode Go plan, and change `baseUrls.opencode` / `models.opencode` in the config file if they differ. |

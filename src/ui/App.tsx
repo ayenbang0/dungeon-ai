@@ -5,7 +5,7 @@
  */
 import { Box, Text, useApp } from "ink";
 import { type ReactNode, useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { type AiConfig, createProvider, type GmProvider, loadConfig, type ProviderId } from "../ai/index.js";
+import { type AiConfig, createProvider, getClaudeAuthStatus, type GmProvider, loadConfig, type ProviderId } from "../ai/index.js";
 import type { GameData } from "../engine/data.js";
 import { hasSave, loadGame, type GameState, SaveError } from "../game/state.js";
 import { Narrator } from "../gm/narrator.js";
@@ -42,7 +42,15 @@ async function buildProvider(configDir: string | undefined, override: ProviderId
   let cfg: AiConfig;
   try { cfg = await loadConfig(configDir); } catch (e) { return { provider: null, warning: `AI settings unreadable (${(e as Error).message}); using the offline narrator.` }; }
   if (override) cfg = { ...cfg, provider: override };
-  try { return { provider: createProvider(cfg) }; } catch (e) { return { provider: null, warning: `${(e as Error).message}; using the offline narrator.` }; }
+  try {
+    const provider = createProvider(cfg);
+    if (cfg.provider === "claude-code") {
+      const auth = await getClaudeAuthStatus({ cli: cfg.claude.cli });
+      if (auth.state === "logged-out") return { provider, warning: "The Claude CLI is not signed in, so narration falls back to the offline narrator. Sign in under Settings > Claude login." };
+      if (auth.state === "unavailable") return { provider, warning: `Claude CLI problem: ${auth.detail}` };
+    }
+    return { provider };
+  } catch (e) { return { provider: null, warning: `${(e as Error).message}; using the offline narrator.` }; }
 }
 
 export function App(props: AppProps): ReactNode {
