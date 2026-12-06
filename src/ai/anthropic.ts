@@ -20,7 +20,7 @@ export const ANTHROPIC_DEFAULT_BASE_URL = "https://api.anthropic.com";
 /** API version header the Messages API requires. */
 export const ANTHROPIC_VERSION = "2023-06-01";
 /** Default model when config carries none. */
-export const ANTHROPIC_DEFAULT_MODEL = "claude-sonnet-4-5";
+export const ANTHROPIC_DEFAULT_MODEL = "claude-sonnet-5-5";
 
 /** Options for the Anthropic provider. */
 export interface AnthropicOptions {

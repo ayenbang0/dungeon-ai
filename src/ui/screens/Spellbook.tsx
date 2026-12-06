@@ -47,7 +47,7 @@ export function spellFacts(sp: Spell): string[] {
   return [
     `${sp.level === 0 ? "Cantrip" : `Level ${sp.level}`} ${sp.school}${sp.ritual ? " (ritual)" : ""}`,
     `Casting time: ${sp.castingTime}`, `Range: ${sp.range}`, `Components: ${comp || "none"}`,
-    `Duration: ${sp.concentration ? "Concentration, " : ""}${sp.duration}`, ...(mech ? [mech] : []),
+    `Duration: ${sp.concentration && !/concentration/i.test(sp.duration) ? "Concentration, " : ""}${sp.duration}`, ...(mech ? [mech] : []),
   ];
 }
 

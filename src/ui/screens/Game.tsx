@@ -59,6 +59,12 @@ export interface GameApi {
 
 const AUTOSAVE_STEPS = 10;
 
+/** A blocked target's reason, cut to a list hint ("out of range", "no line of sight"). */
+function shortReason(r: string): string {
+  const m = /(out of range|beyond|no line of sight|line of sight|total cover|cannot see|can't see|unseen|already dead|not hostile|self only|too far)/i.exec(r);
+  return m ? (m[1] as string).toLowerCase() : "not possible";
+}
+
 export function Game(props: { initial: GameState; fresh: boolean; onExit: () => void }): ReactNode {
   const svc = useSvc();
   const { data, glyphs: g } = svc;
@@ -593,14 +599,14 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
       case "attack-option": return { title: "Attack with", index: cmode.index, items: attackOptions(me).map((o) => ({ label: o.name, hint: o.kind === "multiattack" ? "all" : `${signed(o.toHit)} ${o.damage.map((x) => x.dice).join("+")}` })) };
       case "attack-target": {
         const opt = me.attacks.find((a) => a.name === cmode.option);
-        return { title: `${cmode.option}: target`, index: cmode.index, items: opt ? attackTargets(s, me, opt).map((t) => ({ label: t.c.name, hint: t.blocked ? "out of reach" : `${t.feet} ft`, disabled: !!t.blocked })) : [] };
+        return { title: `${cmode.option}: target`, index: cmode.index, items: opt ? attackTargets(s, me, opt).map((t) => ({ label: t.c.name, hint: t.blocked ? shortReason(t.blocked) : `${t.feet} ft`, disabled: !!t.blocked })) : [] };
       }
       case "cast-spell": return { title: "Cast", index: cmode.index, items: spellRows(ctx, me).map((r) => ({ label: r.name, hint: r.usable ? (r.level === 0 ? "cantrip" : `L${r.level}`) : (r.reason ?? "no"), disabled: !r.usable })) };
       case "cast-target": {
         const sp = data.spells.find(cmode.spell);
-        return { title: `${cmode.spell}${cmode.slot ? ` (slot ${cmode.slot})` : ""}`, index: cmode.index, items: sp ? spellTargets(s, me, sp).map((t) => ({ label: t.c.id === me.id ? `${t.c.name} (you)` : t.c.name, hint: t.blocked ? "no" : `${t.feet} ft`, disabled: !!t.blocked, marked: cmode.picked.includes(t.c.id), color: t.c.side === me.side ? "cyan" : "red" })) : [] };
+        return { title: `${cmode.spell}${cmode.slot ? ` (slot ${cmode.slot})` : ""}`, index: cmode.index, items: sp ? spellTargets(s, me, sp).map((t) => ({ label: t.c.id === me.id ? `${t.c.name} (you)` : t.c.name, hint: t.blocked ? shortReason(t.blocked) : `${t.feet} ft`, disabled: !!t.blocked, marked: cmode.picked.includes(t.c.id), color: t.c.side === me.side ? "cyan" : "red" })) : [] };
       }
-      case "cast-point": return { title: `${cmode.spell}${cmode.slot ? ` (slot ${cmode.slot})` : ""}`, index: 0, items: (preview?.targets ?? []).map((t) => ({ label: t.name, color: t.side === me.side ? "cyan" : "red", hint: t.side === me.side ? "ally!" : "" })) };
+      case "cast-point": return { title: `${cmode.spell}${cmode.slot ? ` (slot ${cmode.slot})` : ""}`, index: 0, items: (preview?.targets ?? []).map((t) => (partySees(s, t) ? { label: t.name, color: t.side === me.side ? "cyan" : "red", hint: t.side === me.side ? "ally!" : "" } : { label: "something unseen", color: "gray" })) };
       case "potion": return { title: "Potion", index: cmode.index, items: potionRows(data, pc(gs)).map((p) => ({ label: `${p.name} x${p.qty}`, hint: p.dice })) };
       case "potion-target": return { title: `${cmode.item} for`, index: cmode.index, items: adjacentAllies(s, me, true).map((c) => ({ label: c.name, hint: `${c.hp}/${c.maxHp}` })) };
       case "help-target": return { title: "Help", index: cmode.index, items: adjacentAllies(s, me, false).map((c) => ({ label: c.name })) };

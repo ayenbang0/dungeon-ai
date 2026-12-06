@@ -7,6 +7,8 @@ Run: python3 tests/e2e/playthrough.py [--seed S] [--verbose]   (uses throwaway s
 Exit code 0 when every stage passed.
 """
 import argparse, os, sys, tempfile, time
+
+sys.dont_write_bytecode = True
 from collections import deque
 
 sys.path.insert(0, os.path.dirname(__file__))
