@@ -92,7 +92,7 @@ The GM's memory is tagged per run. Past heroes (legacies) carry across runs. The
 
 ## Data provenance
 
-All game content (monsters, spells, items, classes, rules and campaign material) comes from the owner's own copies of the books. It is summarised and paraphrased into the JSON under `data/`. The book PDFs and the raw extraction scratch files (`sources/`, `raw/`) are not part of the package. Only `dist/`, `data/` and this README ship.
+All game content (monsters, spells, items, classes, rules and campaign material) comes from the owner's own copies of the books. It is summarised and paraphrased into the JSON under `data/`. The book PDFs have been removed from the repository now that extraction is finished, and the raw extraction scratch files (`raw/`) are not part of the package. The scripts in `tools/extract/` need those PDFs and `raw/` to run again. Only `dist/`, `data/` and this README ship.
 
 ## Development
 
