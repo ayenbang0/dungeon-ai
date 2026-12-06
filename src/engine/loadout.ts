@@ -126,10 +126,12 @@ const proficientWith = (cls: ClassDef, item: Item): boolean => {
 };
 
 /** Grants a line's first fully resolvable, proficient option. Returns the unresolved phrases when no option resolved. */
-function grantLine(data: GameData, rng: Rng, cls: ClassDef, ch: Character, line: string, report: LoadoutReport): void {
+function grantLine(data: GameData, rng: Rng, cls: ClassDef, ch: Character, line: string, report: LoadoutReport, forced?: number): void {
   const options = splitOptions(line);
+  if (forced !== undefined && (!Number.isInteger(forced) || forced < 0 || forced >= options.length)) throw new Error(`no option ${forced} on "${line}"`);
   let firstFailures: string[] = [];
   for (const [idx, option] of options.entries()) {
+    if (forced !== undefined && idx !== forced) continue;
     const resolved: { item: Item; qty: number }[] = [];
     const failed: string[] = [];
     const withShield = /\bshield\b/i.test(option);
@@ -138,8 +140,8 @@ function grantLine(data: GameData, rng: Rng, cls: ClassDef, ch: Character, line:
       if (r) resolved.push(r); else failed.push(phrase);
     }
     if (idx === 0) firstFailures = failed;
-    if (failed.length > 0 && options.length > 1) continue;
-    if (options.length > 1 && /if proficient/i.test(line) && !resolved.every((r) => proficientWith(cls, r.item))) continue;
+    if (forced === undefined && failed.length > 0 && options.length > 1) continue;
+    if (forced === undefined && options.length > 1 && /if proficient/i.test(line) && !resolved.every((r) => proficientWith(cls, r.item))) continue;
     for (const r of resolved) { addItem(data, ch, r.item.name, r.qty); report.granted.push({ name: r.item.name, qty: r.qty }); }
     report.unresolved.push(...failed);
     return;
@@ -168,10 +170,10 @@ export function autoEquip(data: GameData, ch: Character): void {
  * Gives a level-1 character its class starting gear plus background gear, then equips the best of it.
  * Post: report lists every granted item and every phrase that could not be matched in the catalog.
  */
-export function grantStartingEquipment(data: GameData, rng: Rng, ch: Character): LoadoutReport {
+export function grantStartingEquipment(data: GameData, rng: Rng, ch: Character, choices: Readonly<Record<number, number>> = {}): LoadoutReport {
   const cls = data.classes.require(ch.className);
   const report: LoadoutReport = { granted: [], unresolved: [] };
-  for (const line of cls.startingEquipment) grantLine(data, rng, cls, ch, line, report);
+  cls.startingEquipment.forEach((line, i) => grantLine(data, rng, cls, ch, line, report, choices[i]));
   const bg = data.backgrounds.find(ch.backgroundName);
   for (const line of bg?.equipment ?? []) {
     for (const phrase of splitPhrases(line)) {
@@ -259,4 +261,97 @@ export function autoSpells(data: GameData, rng: Rng, ch: Character): void {
     for (const n of pickBest(leveled(), known, wanted - have, rng)) { known.add(n); ch.knownSpells.push(n); }
     ch.preparedSpells = ch.knownSpells.filter((n) => (data.spells.find(n)?.level ?? 0) > 0);
   }
+}
+
+// ---------------------------------------------------------------- player choices at creation
+
+/** What a starting-equipment line offers: one entry per "(a) ... (b) ..." option. */
+export interface EquipmentChoice {
+  /** Index into `cls.startingEquipment`. */
+  line: number;
+  options: { text: string; /** Every phrase resolves to catalog items and the class is proficient where the line asks for it. */ usable: boolean }[];
+  /** The option `grantStartingEquipment` takes without a player choice. */
+  defaultOption: number;
+}
+
+/**
+ * The class starting-equipment lines that offer a choice, with each option's usability.
+ * Pre: cls is a catalog class. Post: only lines with two or more options appear; defaultOption is the first usable option (0 when none).
+ */
+export function equipmentChoices(data: GameData, rng: Rng, cls: ClassDef): EquipmentChoice[] {
+  const out: EquipmentChoice[] = [];
+  cls.startingEquipment.forEach((line, lineIdx) => {
+    const options = splitOptions(line);
+    if (options.length < 2) return;
+    const info = options.map((text) => {
+      const withShield = /\bshield\b/i.test(text);
+      const resolved = splitPhrases(text).map((p) => resolvePhrase(data, rng, p, withShield));
+      const items: Item[] = [];
+      for (const r of resolved) if (r) items.push(r.item);
+      const all = items.length === resolved.length;
+      const proficient = !/if proficient/i.test(line) || items.every((it) => proficientWith(cls, it));
+      return { text, usable: all && proficient };
+    });
+    const first = info.findIndex((o) => o.usable);
+    out.push({ line: lineIdx, options: info, defaultOption: first < 0 ? 0 : first });
+  });
+  return out;
+}
+
+/** A caster's creation-time spell picks, derived from the class table. A count of 0 means that group needs no picks. */
+export interface SpellPlan {
+  cantrips: { count: number; pool: string[] };
+  /** Known spells (bard, sorcerer, warlock), the wizard's spellbook, or the spells a cleric/druid/paladin prepares from the full list. */
+  spells: { count: number; pool: string[]; label: "known" | "spellbook" | "prepared" };
+  /** Wizards only: how many spellbook spells to prepare each day (0 for other classes). */
+  prepare: number;
+}
+
+/**
+ * What a level-`level` caster of `cls` with the given final ability scores chooses, mirroring `autoSpells`.
+ * Returns null for classes without spellcasting.
+ */
+export function spellPlan(data: GameData, cls: ClassDef, level: number, abilities: Record<string, number>): SpellPlan | null {
+  const sc = cls.spellcasting;
+  if (!sc || sc.kind === "none") return null;
+  const row = slotRow(cls, level);
+  const maxSpellLevel = row.reduce((m, n, i) => (n > 0 ? i + 1 : m), 0);
+  const cantrips = { count: sc.cantripsKnown?.[level - 1] ?? 0, pool: classList(data, cls, 0).map((s) => s.name) };
+  const pool: string[] = [];
+  for (let l = 1; l <= maxSpellLevel; l++) pool.push(...classList(data, cls, l).map((s) => s.name));
+  if (maxSpellLevel === 0) return { cantrips, spells: { count: 0, pool: [], label: "known" }, prepare: 0 };
+  if (sc.prepared) {
+    const divisor = sc.kind === "half" ? 2 : sc.kind === "third" ? 3 : 1;
+    const preparedCount = Math.max(1, Math.floor(level / divisor) + abilityMod(abilities[sc.ability] ?? 10));
+    if (cls.name === "Wizard") return { cantrips, spells: { count: 6 + 2 * (level - 1), pool, label: "spellbook" }, prepare: preparedCount };
+    return { cantrips, spells: { count: preparedCount, pool, label: "prepared" }, prepare: 0 };
+  }
+  return { cantrips, spells: { count: sc.spellsKnown?.[level - 1] ?? 0, pool, label: "known" }, prepare: 0 };
+}
+
+/** The player's spell picks: cantrips, spells (per `SpellPlan.spells.label`) and, for wizards, which spellbook spells to prepare. */
+export interface SpellPicks { cantrips: string[]; spells: string[]; prepared?: string[] }
+
+const distinctIn = (what: string, picked: readonly string[], count: number, pool: readonly string[]): void => {
+  if (picked.length !== count) throw new Error(`choose exactly ${count} ${what}, got ${picked.length}`);
+  if (new Set(picked).size !== picked.length) throw new Error(`${what} must be different`);
+  for (const n of picked) if (!pool.includes(n)) throw new Error(`${n} is not an available ${what.replace(/s$/, "")}`);
+};
+
+/**
+ * Records the player's spell picks on a fresh character (call before `autoSpells`, which then has nothing left to fill).
+ * Pre: ch is a level-1-style character with no spells yet. Throws: Error when a pick is outside the class list, repeated, or the count is wrong,
+ * or when the class is not a caster.
+ */
+export function applySpellPicks(data: GameData, ch: Character, picks: SpellPicks): void {
+  const plan = spellPlan(data, data.classes.require(ch.className), ch.level, ch.abilities);
+  if (!plan) throw new Error(`${ch.className} does not cast spells`);
+  distinctIn("cantrips", picks.cantrips, plan.cantrips.count, plan.cantrips.pool);
+  distinctIn("spells", picks.spells, plan.spells.count, plan.spells.pool);
+  ch.knownSpells = [...picks.cantrips, ...picks.spells];
+  if (plan.prepare > 0) {
+    const prepared = picks.prepared ?? [];
+    distinctIn("prepared spells", prepared, plan.prepare, picks.spells);
+    ch.preparedSpells = [...prepared];
+  } else if (plan.spells.label === "prepared") ch.preparedSpells = [...picks.spells];
 }

@@ -7,7 +7,7 @@
 import type { Monster } from "../data/schema.js";
 import { type Character, addItem, armorClass, longRest as restLong, removeItem, saveBonus, shortRestHeal, skillBonus } from "../engine/character.js";
 import { type RollEvent, carriedLightKind, characterSenses, monsterCombatant, passivePerception } from "../engine/combat.js";
-import type { GameData } from "../engine/data.js";
+import { type GameData, campaignById } from "../engine/data.js";
 import { parseDice, roll, rollD20 } from "../engine/dice.js";
 import { buildEncounter } from "../engine/encounters.js";
 import { arcaneRecovery, refreshFeatures, songOfRestDie } from "../engine/featureRules.js";
@@ -604,7 +604,7 @@ export interface ChapterRef { title: string; encounters: { title: string; monste
 
 /** The campaign chapter floor `depth` stands for (chapters spread evenly over the floors). */
 export function chapterFor(data: GameData, g: GameState, depth: number): ChapterRef | undefined {
-  const c = g.campaign ? data.campaigns.find(g.campaign.id) : undefined;
+  const c = g.campaign ? campaignById(data, g.campaign.id) : undefined;
   if (!c || c.chapters.length === 0) return undefined;
   const i = Math.min(c.chapters.length - 1, Math.floor(((depth - 1) * c.chapters.length) / g.finalDepth));
   const ch = c.chapters[i];

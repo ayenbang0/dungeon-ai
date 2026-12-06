@@ -27,7 +27,7 @@ function hero(seed = "t1", className = "Fighter", raceName = "Human"): GameState
   const cls = data.classes.require(className);
   return newGame(data, {
     seed, name: "Tess", raceName, className, backgroundName: "Soldier", abilities: standardArrayFor(cls),
-    classSkills: cls.skillChoices.from.slice(0, cls.skillChoices.count), racialChoices: [],
+    classSkills: cls.skillChoices.from.slice(0, cls.skillChoices.count), racialChoices: [], companions: 2,
   });
 }
 
@@ -100,6 +100,15 @@ describe("new game", () => {
     // Humans have no darkvision, so the hero lights a torch from the opened explorer's/dungeoneer's pack if they have one.
     if (pc(g).inventory.some((i) => i.name === "Torch") || g.light.lit) expect(g.light.lit).toBe(true);
     expect(g.floor.explored.includes("1")).toBe(true);
+  });
+
+  // If this fails: a new free-dungeon game gives the player companions they never asked for (the player starts alone unless a campaign is chosen).
+  it("starts alone without a campaign and with two companions in one", () => {
+    const cls = data.classes.require("Fighter");
+    const base = { seed: "solo", name: "Tess", raceName: "Human", className: "Fighter", backgroundName: "Soldier", abilities: standardArrayFor(cls), classSkills: cls.skillChoices.from.slice(0, cls.skillChoices.count), racialChoices: [] };
+    expect(newGame(data, base).party).toHaveLength(1);
+    const campaign = data.campaigns.list()[0];
+    expect(newGame(data, { ...base, campaignId: (campaign as { id: string }).id }).party).toHaveLength(3);
   });
 
   // If this fails: companions do not round out the party (a fighter should get a healer and a caster).

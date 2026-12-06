@@ -178,6 +178,20 @@ describe("openai adapter", () => {
     await provider.complete({ system: "s", messages: [] });
     expect(capturedUrl).toBe("https://opencode.ai/zen/go/v1/chat/completions");
   });
+
+  // If this fails: OpenCode Go answers 400 MissingSessionID again, or the session id changes between turns and defeats routing.
+  it("opencode-go sends one stable x-opencode-session across calls", async () => {
+    const seen: string[] = [];
+    const fetchImpl = stubFetch((_url, init) => {
+      seen.push(init.headers["x-opencode-session"] ?? "");
+      return jsonOk({ choices: [{ message: { content: "ok" }, finish_reason: "stop" }] });
+    });
+    const provider = createOpencodeGoProvider({ model: "m", apiKey: "k", fetchImpl });
+    await provider.complete({ system: "s", messages: [] });
+    await provider.complete({ system: "s", messages: [] });
+    expect(seen[0]).toMatch(/^[0-9a-f-]{36}$/);
+    expect(seen[1]).toBe(seen[0]);
+  });
 });
 
 describe("anthropic adapter", () => {

@@ -10,6 +10,7 @@
  * model name) against their OpenCode Go plan/docs — change it via config
  * `baseUrls.opencode` if it differs.
  */
+import { randomUUID } from "node:crypto";
 import type {
   CompletionRequest,
   CompletionResult,
@@ -47,6 +48,8 @@ export interface OpenAiCompatibleOptions {
    * mostly only know `max_tokens`. Default `max_tokens`.
    */
   readonly maxTokensField?: "max_tokens" | "max_completion_tokens";
+  /** Extra request headers sent with every call (e.g. a session id); override the defaults of the same name. */
+  readonly extraHeaders?: Readonly<Record<string, string>>;
 }
 
 /**
@@ -140,6 +143,7 @@ export class OpenAiCompatibleProvider implements GmProvider {
   private readonly baseUrl: string;
   private readonly fetchImpl: FetchFn;
   private readonly maxTokensField: "max_tokens" | "max_completion_tokens";
+  private readonly extraHeaders: Readonly<Record<string, string>>;
 
   constructor(options: OpenAiCompatibleOptions) {
     if (!options.model) throw new Error("OpenAI-compatible provider needs a model");
@@ -151,6 +155,7 @@ export class OpenAiCompatibleProvider implements GmProvider {
     this.baseUrl = (options.baseUrl ?? OPENAI_DEFAULT_BASE_URL).replace(/\/+$/, "");
     this.fetchImpl = options.fetchImpl ?? fetch;
     this.maxTokensField = options.maxTokensField ?? "max_tokens";
+    this.extraHeaders = options.extraHeaders ?? {};
   }
 
   async complete(request: CompletionRequest): Promise<CompletionResult> {
@@ -193,6 +198,7 @@ export class OpenAiCompatibleProvider implements GmProvider {
       headers: {
         "content-type": "application/json",
         authorization: `Bearer ${this.apiKey}`,
+        ...this.extraHeaders,
       },
       body: JSON.stringify(body),
       signal: request.signal,
@@ -266,6 +272,8 @@ export function createOpencodeGoProvider(options: {
   readonly baseUrl?: string;
   readonly fetchImpl?: FetchFn;
 }): OpenAiCompatibleProvider {
+  // OpenCode Go rejects requests without a stable per-conversation session id
+  // (HTTP 400 MissingSessionID) and asks clients to identify themselves.
   return new OpenAiCompatibleProvider({
     id: "opencode-go",
     label: "OpenCode Go (OpenAI-compatible)",
@@ -273,5 +281,9 @@ export function createOpencodeGoProvider(options: {
     apiKey: options.apiKey,
     baseUrl: options.baseUrl ?? OPENCODE_GO_DEFAULT_BASE_URL,
     fetchImpl: options.fetchImpl,
+    extraHeaders: {
+      "x-opencode-session": randomUUID(),
+      "user-agent": "dungeon-gm/0.1",
+    },
   });
 }

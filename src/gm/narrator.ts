@@ -5,12 +5,17 @@
  * provider is slow or fails, an offline narrator writes from the catalogs' own text instead, so play never waits on the network.
  */
 import { type ChatMessage, type GmProvider, type ToolCall, type ToolSpec, runToolLoop } from "../ai/index.js";
-import type { GameData } from "../engine/data.js";
+import { ABILITY_ORDER, abilityMod } from "../engine/tables.js";
+import { type Character, armorClass, slotsRemaining } from "../engine/character.js";
+import { alive, distance } from "../engine/combat.js";
+import { IMPROV_TOOL_NAMES, IMPROV_TOOLS, runImprovTool } from "../game/improv.js";
+import { type GameData, campaignById } from "../engine/data.js";
 import { type MemoryRecord, type MemoryStore, newMemoryId, parseMemoryDirectives, renderForPrompt, retrieve } from "../memory/index.js";
 import type { GameState } from "../game/state.js";
 
 export type NarrationEvent =
   | { kind: "intro" }
+  | { kind: "act"; text: string }
   | { kind: "room"; role: string; roomId: number }
   | { kind: "combat-start"; foes: string[]; surprised?: "party" | "foes"; title?: string }
   | { kind: "victory"; foes: string[]; xpEach: number; loot: string[] }
@@ -64,6 +69,7 @@ export class Narrator {
   private readonly store?: MemoryStore;
   private readonly timeoutMs: number;
   private readonly maxInFlight: number;
+  private actInFlight = false;
   private inFlight = 0;
 
   constructor(o: NarratorOptions) {
@@ -80,16 +86,49 @@ export class Narrator {
 
   /** Narrates an event. Never rejects: provider errors and timeouts fall back to offline narration (with `error` set). */
   async narrate(e: NarrationEvent, g: GameState): Promise<Narration> {
+    if (e.kind === "act") return this.narrateAct(e.text, g);
     if (!this.provider) return { text: this.offline(e, g), source: "offline" };
     // Rapid events (several rooms in a row) must not pile up requests or CLI processes.
     if (this.inFlight >= this.maxInFlight) return { text: this.offline(e, g), source: "offline" };
+    const provider = this.provider;
     this.inFlight += 1;
+    try {
+      return await this.runOnline(provider, g, e, GM_TOOLS, 4, 400, (call) => this.tool(call, g));
+    } finally {
+      this.inFlight -= 1;
+    }
+  }
+
+  /**
+   * Adjudicates then narrates a free-form player action. Free-form acts run strictly one at a time
+   * (independent of maxInFlight); a second act while one is in flight is refused at once.
+   * Pre: none. Post: the adjudicated narration, or an offline notice. Throws: never.
+   */
+  private async narrateAct(text: string, g: GameState): Promise<Narration> {
+    if (this.actInFlight) return { text: "The GM is still adjudicating your last action.", source: "offline" };
+    const provider = this.provider;
+    if (!provider) return { text: this.offline({ kind: "act", text }, g), source: "offline" };
+    this.actInFlight = true;
+    try {
+      return await this.runOnline(provider, g, { kind: "act", text }, [...GM_TOOLS, ...IMPROV_TOOLS], 8, 700, (call) =>
+        IMPROV_TOOL_NAMES.has(call.name) ? Promise.resolve(runImprovTool(this.data, g, call)) : this.tool(call, g));
+    } finally {
+      this.actInFlight = false;
+    }
+  }
+
+  /**
+   * One provider round-trip with the tool loop; memory directives are stored and empty replies,
+   * errors and timeouts fall back to offline narration.
+   * Pre: provider is online. Post: the narration. Throws: never.
+   */
+  private async runOnline(provider: GmProvider, g: GameState, e: NarrationEvent, tools: readonly ToolSpec[], maxRounds: number, maxTokens: number, executeTool: (call: ToolCall) => Promise<string>): Promise<Narration> {
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), this.timeoutMs);
     try {
       const res = await runToolLoop({
-        provider: this.provider, system: this.system(g, e), messages: [{ role: "user", content: this.prompt(e, g) } satisfies ChatMessage],
-        tools: GM_TOOLS, executeTool: async (call) => this.tool(call, g), maxRounds: 4, maxTokens: 400, signal: ctl.signal,
+        provider, system: this.system(g, e), messages: [{ role: "user", content: this.prompt(e, g) } satisfies ChatMessage],
+        tools, executeTool, maxRounds, maxTokens, signal: ctl.signal,
       });
       const parsed = (() => { try { return parseMemoryDirectives(res.text); } catch { return { text: res.text, remember: [], forget: [] }; } })();
       for (const r of parsed.remember) this.remember(g, r.subject, r.text, r.importance ?? 3);
@@ -102,7 +141,6 @@ export class Narrator {
       return { text: this.offline(e, g), source: "offline", error: msg };
     } finally {
       clearTimeout(timer);
-      this.inFlight -= 1;
     }
   }
 
@@ -112,7 +150,7 @@ export class Narrator {
       "You are the game master narrating a fifth-edition dungeon crawl in a terminal.",
       "You only narrate. The game engine has already resolved every roll, hit, save, damage total and rule; never invent or change numbers, outcomes, monsters, items or spells.",
       "Use the lookup tools to ground descriptions in the books. Write 2-4 vivid sentences in second person, present tense, no lists, no markdown.",
-      "To remember a story fact, call note_memory. Never reveal hidden information the party has not seen.",
+      ...(e.kind === "act" ? ["You are adjudicating a free-form player action under fifth-edition rules. Every mechanical consequence must go through your tools: roll_check for improvised ability checks, cast_spell before narrating any spell, foe_save for enemy saves, deal_damage for improvised damage, apply_condition for imposed conditions. Never invent rolls, DCs, damage totals or outcomes; narrate only what the tools resolve. Be generous but fair: improvised actions are ability checks against DC 5 (very easy), 10 (easy), 15 (medium), 20 (hard), 25 (very hard) or 30 (nearly impossible). When the hero attempts something they cannot do — a spell they do not know or have not prepared, no spell slot left, a reaction spell, or acting outside their turn in combat — refuse it in the fiction without calling tools (the attempt fizzles, the moment passes)."] : []),
       g.campaign ? `Campaign backdrop: ${g.campaign.title}. ${g.campaign.premise}` : "",
       `The final enemy is ${g.bossName} on floor ${g.finalDepth}. The party is on floor ${g.depth}.`,
       memories ? `What you remember:\n${memories}` : "",
@@ -134,9 +172,64 @@ export class Narrator {
         case "death": return `${e.name} has died: ${e.cause}. Write a short eulogy.`;
         case "won": return `The party has slain ${g.bossName} and conquered the dungeon. Close the tale.`;
         case "ask": return `The player asks you: ${e.question}`;
+        case "act": return `The player attempts a free-form action: ${e.text}. Adjudicate it with the tools, then narrate the outcome.\n${this.heroSheet(g)}\n${this.actScene(g)}`;
       }
     })();
     return `${what}\nParty: ${party}\nRecent events: ${recent}`;
+  }
+
+  /**
+   * A compact hero sheet for adjudication: identity, HP, AC, ability mods, cantrips, spells, slots left, packs.
+   * Pre: party[0] is the player hero. Post: one line. Throws: never (lookups fall back to "none"/"empty hands").
+   */
+  /** The hero's own description (alignment, looks, personality, backstory) for the GM to play to; empty when the player wrote none. */
+  private profileLine(h: Character): string {
+    const p = h.profile;
+    if (!p) return "";
+    const parts = [p.alignment && `Alignment ${p.alignment}`, p.appearance, p.trait && `Trait: ${p.trait}`, p.ideal && `Ideal: ${p.ideal}`, p.bond && `Bond: ${p.bond}`, p.flaw && `Flaw: ${p.flaw}`, p.backstory && `Backstory: ${p.backstory}`]
+      .filter((x): x is string => typeof x === "string" && x.length > 0);
+    return parts.length > 0 ? ` About the hero: ${parts.join(" | ")}.` : "";
+  }
+
+  private heroSheet(g: GameState): string {
+    const h = g.party[0] as Character;
+    const d = this.data;
+    const ac = (() => { try { return `, AC ${armorClass(d, h)}`; } catch { return ""; } })();
+    const mods = ABILITY_ORDER.map((a) => { const m = abilityMod(h.abilities[a]); return `${a.toUpperCase()} ${m >= 0 ? "+" : ""}${m}`; }).join(" ");
+    const cantrips = h.knownSpells.filter((n) => d.spells.find(n)?.level === 0);
+    const leveled = h.preparedSpells.length > 0 ? h.preparedSpells : h.knownSpells.filter((n) => (d.spells.find(n)?.level ?? 0) > 0);
+    const slots = slotsRemaining(d, h).map((n, i) => (n > 0 ? `level ${i + 1}: ${n}` : null)).filter((x): x is string => x !== null).join(", ") || "none";
+    const equipped = new Set(Object.values(h.equipment ?? {}).filter(Boolean));
+    const inv = h.inventory.map((e) => `${e.name}${equipped.has(e.name) ? " (equipped)" : ""}${e.qty > 1 ? ` x${e.qty}` : ""}`).join(", ") || "empty hands";
+    return `Hero ${h.name} (${h.raceName} ${h.className} ${h.level}; HP ${h.hp.current}/${h.hp.max}${ac}; ${mods}). Cantrips: ${cantrips.join(", ") || "none"}. Spells: ${leveled.join(", ") || "none"}. Slots left: ${slots}. Carries: ${inv}.${this.profileLine(h)}`;
+  }
+
+  /**
+   * The adjudication scene: living foes with rough health and distance in combat, else the current room role.
+   * Pre: none. Post: one line. Throws: never (missing positions stay vague).
+   */
+  private actScene(g: GameState): string {
+    const s = g.combat;
+    if (s && !s.over) {
+      const me = s.combatants.find((c) => c.kind === "pc");
+      const foes = s.combatants.filter((c) => c.side === "foes" && alive(c));
+      if (foes.length === 0) return "In combat, but no foe stands.";
+      const health = (c: { hp: number; maxHp: number }): string => { const p = c.hp / Math.max(1, c.maxHp); return p >= 0.5 ? "healthy" : p >= 0.25 ? "bloodied" : "near death"; };
+      const parts = foes.map((c) => {
+        let where = "";
+        try { if (me) where = `, ${distance(me.pos, c.pos)} ft away`; } catch { /* positions stay vague */ }
+        return `${c.name} (${c.id}; ${health(c)}${where})`;
+      });
+      return `In combat (round ${s.round}). Living foes: ${parts.join("; ")}.`;
+    }
+    const role = (() => {
+      try {
+        const p = g.floor.positions[0];
+        if (!p) return undefined;
+        return g.floor.layout.rooms.find((r) => p.x >= r.x && p.x < r.x + r.w && p.y >= r.y && p.y < r.y + r.h)?.role;
+      } catch { return undefined; }
+    })();
+    return role ? `Out of combat, in a ${role} room on floor ${g.depth}.` : `Out of combat on floor ${g.depth}.`;
   }
 
   private remember(g: GameState, subject: string, text: string, importance: number): void {
@@ -182,7 +275,7 @@ export class Narrator {
   /** Offline narration written from the book catalogs (monster, item and campaign text) plus a little stock mood. */
   offline(e: NarrationEvent, g: GameState): string {
     const d = this.data;
-    const camp = g.campaign ? d.campaigns.find(g.campaign.id) : undefined;
+    const camp = g.campaign ? campaignById(d, g.campaign.id) : undefined;
     switch (e.kind) {
       case "intro":
         return g.campaign ? `${firstSentence(g.campaign.premise)} The trail leads underground, and somewhere below waits ${g.campaign.villain ?? `a ${g.bossName}`}.` : `You descend into the dark. Somewhere below waits a ${g.bossName}.`;
@@ -220,6 +313,8 @@ export class Narrator {
         return `${g.campaign?.villain ?? `The ${g.bossName}`} is dead. ${camp?.endings[0] ? firstSentence(camp.endings[0]) : "The dungeon falls silent."}`;
       case "ask":
         return this.answer(e.question, g);
+      case "act":
+        return "No game master is connected to adjudicate that. Choose Claude Code or another provider in Settings, or use the menu to cast and attack.";
     }
   }
 

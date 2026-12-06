@@ -4,9 +4,11 @@
  * block) and the first floor. One job: produce a fresh GameState.
  */
 import type { Ability } from "../data/schema.js";
-import type { GameData } from "../engine/data.js";
+import { type GameData, campaignById } from "../engine/data.js";
 import { characterSenses } from "../engine/combat.js";
 import { createRng } from "../engine/rng.js";
+import type { CharacterProfile } from "../engine/character.js";
+import type { SpellPicks } from "../engine/loadout.js";
 import { chapterFor, markExplored, toggleLight } from "./explore.js";
 import { chooseBoss, makeFloor } from "./floor.js";
 import { buildCompanion, buildHero, complementaryClasses } from "./party.js";
@@ -29,20 +31,31 @@ export interface NewGameOptions {
   fightingStyle?: string;
   /** Draconic ancestry for a dragonborn (random when omitted). */
   ancestry?: string;
-  /** Campaign id from data/campaigns; random when omitted or unknown. */
+  /** Campaign id from data/campaigns, or "random". Omitted = a free dungeon with no campaign, and the hero starts alone. */
   campaignId?: string;
+  /** Companions that join the hero; defaults to 2 in a campaign and 0 otherwise. */
   companions?: number;
+  equipmentChoices?: Record<number, number>;
+  spellPicks?: SpellPicks;
+  languagePicks?: readonly (readonly string[])[];
+  profile?: CharacterProfile;
 }
 
 export function newGame(data: GameData, o: NewGameOptions): GameState {
   const rng = createRng(o.seed);
-  const hero = buildHero(data, rng, { id: "pc", name: o.name, raceName: o.raceName, className: o.className, backgroundName: o.backgroundName, abilities: o.abilities, classSkills: o.classSkills, racialChoices: o.racialChoices ?? [], ...(o.fightingStyle ? { fightingStyle: o.fightingStyle } : {}), ...(o.ancestry ? { ancestry: o.ancestry } : {}) });
+  const hero = buildHero(data, rng, {
+    id: "pc", name: o.name, raceName: o.raceName, className: o.className, backgroundName: o.backgroundName, abilities: o.abilities,
+    classSkills: o.classSkills, racialChoices: o.racialChoices ?? [],
+    ...(o.fightingStyle ? { fightingStyle: o.fightingStyle } : {}), ...(o.ancestry ? { ancestry: o.ancestry } : {}),
+    ...(o.equipmentChoices ? { equipmentChoices: o.equipmentChoices } : {}), ...(o.spellPicks ? { spellPicks: o.spellPicks } : {}),
+    ...(o.languagePicks ? { languagePicks: o.languagePicks } : {}), ...(o.profile ? { profile: o.profile } : {}),
+  });
+  const campaigns = data.campaigns.list();
+  const campaign = o.campaignId === "random" ? (campaigns.length > 0 ? rng.pick(campaigns) : undefined) : o.campaignId ? campaignById(data, o.campaignId) : undefined;
   const party = [hero];
-  for (const [i, cls] of complementaryClasses(data, rng, [hero.className], o.companions ?? 2).entries()) {
+  for (const [i, cls] of complementaryClasses(data, rng, [hero.className], o.companions ?? (campaign ? 2 : 0)).entries()) {
     party.push(buildCompanion(data, rng, `c${i + 1}`, cls, party.map((p) => p.name)));
   }
-  const campaigns = data.campaigns.list();
-  const campaign = (o.campaignId ? data.campaigns.find(o.campaignId) : undefined) ?? (campaigns.length > 0 ? rng.pick(campaigns) : undefined);
   const finalDepth: number = FINAL_DEPTH;
   const campaignMonsters = (campaign?.chapters ?? []).flatMap((c) => c.encounters.flatMap((e) => e.monsters.map((m) => m.name)));
   const boss = chooseBoss(data, rng, campaign?.villains ?? [], FINAL_LEVEL, campaignMonsters);
@@ -59,7 +72,7 @@ export function newGame(data: GameData, o: NewGameOptions): GameState {
   g.rngState = rng.state;
   if (campaign) say(g, `${campaign.title}. ${campaign.premise}`, "gm");
   say(g, `${boss.villain ? `${boss.villain} (${boss.monster.name})` : `A ${boss.monster.name}`} lairs on floor ${FINAL_DEPTH}. Reach it and end this.`, "warn");
-  say(g, `You are ${hero.name}, ${hero.raceName} ${hero.className}. With you: ${party.slice(1).map((c) => `${c.name} the ${c.raceName} ${c.className}`).join(", ")}.`, "info");
+  say(g, `You are ${hero.name}, ${hero.raceName} ${hero.className}.${party.length > 1 ? ` With you: ${party.slice(1).map((c) => `${c.name} the ${c.raceName} ${c.className}`).join(", ")}.` : " You go alone."}`, "info");
   say(g, `Floor 1${chapter ? `: ${chapter.title}` : ""}.`, "info");
   if (characterSenses(data, hero).darkvision === 0) toggleLight(data, g);
   markExplored(data, g);

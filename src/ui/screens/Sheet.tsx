@@ -15,8 +15,8 @@ import type { GameApi } from "./Game.js";
 
 const ABILITIES: Ability[] = ["str", "dex", "con", "int", "wis", "cha"];
 
-type Group = "Race" | "Class" | "Subclass" | "Background" | "Feat" | "Proficient" | "Keepsake";
-const GROUP_COLOR: Record<Group, string> = { Race: "yellow", Class: "cyan", Subclass: "cyanBright", Background: "magenta", Feat: "green", Proficient: "blue", Keepsake: "gray" };
+type Group = "Race" | "Class" | "Subclass" | "Background" | "Feat" | "Proficient" | "Keepsake" | "Details";
+const GROUP_COLOR: Record<Group, string> = { Race: "yellow", Class: "cyan", Subclass: "cyanBright", Background: "magenta", Feat: "green", Proficient: "blue", Keepsake: "gray", Details: "white" };
 interface SheetRow { group: Group; name: string; text: string }
 
 /** Everything on a hero's sheet besides numbers, each with its book text: racial traits, class and subclass features
@@ -58,6 +58,12 @@ export function sheetRows(data: GameData, ch: Character): SheetRow[] {
   const langs = [...new Set([...(parent?.languages ?? []), ...(race?.languages ?? [])])];
   if (langs.length || bg?.languages) out.push({ group: "Proficient", name: `Languages: ${[...langs, ...(bg?.languages ? [bg.languages] : [])].join(", ")}`, text: `Languages: ${langs.join(", ")}${bg?.languages ? `; from the background: ${bg.languages}` : ""}.` });
   for (const k of ch.keepsakes ?? []) out.push({ group: "Keepsake", name: k, text: `${k}. Carried from the ${ch.backgroundName} background; it has no rules of its own.` });
+  const pr = ch.profile;
+  if (pr) {
+    const looks = [pr.age && `age ${pr.age}`, pr.height && `height ${pr.height}`, pr.weight && `weight ${pr.weight}`, pr.eyes && `${pr.eyes} eyes`, pr.hair && `${pr.hair} hair`, pr.skin && `${pr.skin} skin`].filter(Boolean).join(", ");
+    const detail: [string, string | undefined][] = [["Alignment", pr.alignment], ["Looks", [looks, pr.appearance].filter(Boolean).join(". ")], ["Trait", pr.trait], ["Ideal", pr.ideal], ["Bond", pr.bond], ["Flaw", pr.flaw], ["Backstory", pr.backstory]];
+    for (const [name, text] of detail) if (text) out.push({ group: "Details", name, text });
+  }
   return out.length ? out : [{ group: "Class", name: "(none)", text: "" }];
 }
 

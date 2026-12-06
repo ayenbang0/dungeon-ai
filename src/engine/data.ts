@@ -77,6 +77,15 @@ export class Catalog<T> {
   }
 }
 
+/** One background's personality tables; each ideal carries the alignment tag the book prints with it. */
+export interface BackgroundCharacteristics {
+  traits: string[];
+  ideals: { text: string; alignment: string }[];
+  bonds: string[];
+  flaws: string[];
+}
+export type BackgroundCharacteristicsTable = Record<string, BackgroundCharacteristics>;
+
 /** Per-class spell lists by spell level: lists[className][level] = names. */
 export type ClassSpellLists = Record<string, Record<string, string[]>>;
 
@@ -94,6 +103,13 @@ export interface GameData {
   readonly campaigns: Catalog<Campaign>;
   readonly classSpellLists: ClassSpellLists;
   readonly subclassSpells: Record<string, Record<string, string[]>>;
+  /** The Player's Handbook "Suggested Characteristics" tables per background (data/backgrounds/characteristics.json). */
+  readonly characteristics: BackgroundCharacteristicsTable;
+}
+
+/** Looks a campaign up by its id ("campaigns-dragon-heist"); the name catalog cannot, since an id need not match the title. Undefined when absent. */
+export function campaignById(data: GameData, id: string): Campaign | undefined {
+  return data.campaigns.list().find((c) => c.id === id);
 }
 
 export function emptyGameData(): GameData {
@@ -101,7 +117,7 @@ export function emptyGameData(): GameData {
     spells: new Catalog("spell"), monsters: new Catalog("monster"), items: new Catalog("item"), classes: new Catalog("class"),
     subclasses: new Catalog("subclass"), races: new Catalog("race"), backgrounds: new Catalog("background"),
     feats: new Catalog("feat"), rules: new Catalog("rule"), lore: new Catalog("lore"), campaigns: new Catalog("campaign"),
-    classSpellLists: {}, subclassSpells: {},
+    classSpellLists: {}, subclassSpells: {}, characteristics: {},
   };
 }
 
@@ -142,6 +158,7 @@ export function loadGameData(dir: string, opts: LoadOptions = {}): GameData {
       }
       if (cat === "spells" && f === "class-lists.json") { data.classSpellLists = json as ClassSpellLists; continue; }
       if (cat === "spells" && f === "subclass-spells.json") { data.subclassSpells = json as GameData["subclassSpells"]; continue; }
+      if (cat === "backgrounds" && f === "characteristics.json") { data.characteristics = json as BackgroundCharacteristicsTable; continue; }
       const catalog = data[CATALOG_KEY[cat]] as Catalog<unknown>;
       if (!lenient) {
         let unit;

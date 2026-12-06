@@ -11,6 +11,23 @@ import { SKILLS, abilityMod, levelForXp, proficiencyBonus, toCopper } from "./ta
 export interface InventoryEntry { name: string; qty: number }
 export interface Equipment { mainHand?: string; offHand?: string; armor?: string }
 
+/** Who the hero is beyond the numbers, as the Player's Handbook's "Details" step records it. Every field is free text. */
+export interface CharacterProfile {
+  alignment?: string;
+  age?: string;
+  height?: string;
+  weight?: string;
+  eyes?: string;
+  hair?: string;
+  skin?: string;
+  appearance?: string;
+  backstory?: string;
+  trait?: string;
+  ideal?: string;
+  bond?: string;
+  flaw?: string;
+}
+
 export interface Character {
   id: string;
   name: string;
@@ -56,6 +73,10 @@ export interface Character {
   invocations?: string[];
   /** Battle Master maneuvers known ("Trip Attack"). */
   maneuvers?: string[];
+  /** Languages the hero speaks (race, background and the player's picks); absent in older saves and for companions. */
+  languages?: string[];
+  /** The hero's description from character creation; absent for companions and older saves. */
+  profile?: CharacterProfile;
 }
 
 export interface CreationChoices {
@@ -201,6 +222,30 @@ export function removeItem(ch: Character, name: string, qty = 1): void {
     for (const slot of ["mainHand", "offHand", "armor"] as const) if (ch.equipment[slot] === name) delete ch.equipment[slot];
     ch.attuned = ch.attuned.filter((a) => a !== name);
   }
+}
+
+/**
+ * Moves qty of an item from one character's pack to another's (equipped copies are unequipped by `removeItem`).
+ * Pre: qty >= 1 integer; `from` holds at least qty; from !== to. Throws: RangeError on bad qty, Error when from === to or from lacks the stock.
+ * Post: from lost qty, to gained qty; nothing changes when it throws.
+ */
+export function transferItem(from: Character, to: Character, name: string, qty = 1): void {
+  if (!Number.isInteger(qty) || qty < 1) throw new RangeError(`bad quantity ${qty}`);
+  if (from === to) throw new Error(`${from.name} cannot give to themselves`);
+  removeItem(from, name, qty);
+  const e = to.inventory.find((x) => x.name === name);
+  if (e) e.qty += qty; else to.inventory.push({ name, qty });
+}
+
+/**
+ * Moves copper pieces between characters.
+ * Pre: cp is a positive integer the giver has; from !== to. Throws: RangeError/Error otherwise, changing nothing.
+ */
+export function transferCoin(from: Character, to: Character, cp: number): void {
+  if (!Number.isInteger(cp) || cp < 1) throw new RangeError(`bad amount ${cp}`);
+  if (from === to) throw new Error(`${from.name} cannot give to themselves`);
+  spendCopper(from, cp);
+  to.cp += cp;
 }
 
 /** Carrying capacity in pounds (15 × STR). */

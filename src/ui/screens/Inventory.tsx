@@ -5,9 +5,10 @@
 import { Box, Text } from "ink";
 import { type ReactNode, useState } from "react";
 import type { Item } from "../../data/schema.js";
-import { type Character, type Slot, armorClass, carriedWeight, carryCapacity, equip } from "../../engine/character.js";
+import { type Character, type Slot, armorClass, carriedWeight, carryCapacity, equip, transferCoin, transferItem } from "../../engine/character.js";
 import { formatCopper } from "../../engine/tables.js";
 import { drinkPotion, healingDice } from "../../game/explore.js";
+import { autoEquip } from "../../engine/loadout.js";
 import { generateSigil } from "../../sigil/sigil.js";
 import { useKeys, Frame, SelectList, listKey, useScreenSize } from "../components.js";
 import { useSvc } from "../services.js";
@@ -42,6 +43,7 @@ export function Inventory(props: { api: GameApi }): ReactNode {
   const [who, setWho] = useState(0);
   const [idx, setIdx] = useState(0);
   const [using, setUsing] = useState<string | null>(null);
+  const [giving, setGiving] = useState<"item" | "stack" | "coin" | null>(null);
   const [note, setNote] = useState<{ text: string; color: Color } | null>(null);
   const [, setV] = useState(0);
   const member = (gs.party[Math.min(who, gs.party.length - 1)] ?? gs.party[0]) as Character;
@@ -51,7 +53,28 @@ export function Inventory(props: { api: GameApi }): ReactNode {
   const item = cur ? data.items.find(cur.name) : undefined;
   const canAct = gs.phase === "explore";
 
+  const startGiving = (what: "item" | "stack" | "coin"): void => {
+    if (gs.party.length < 2) { setNote({ text: "There is no one to give it to.", color: "yellow" }); return; }
+    if (!canAct) { setNote({ text: "Not during a fight.", color: "red" }); return; }
+    if (what !== "coin" && !cur) return;
+    if (what === "coin" && member.cp < 1) { setNote({ text: `${member.name} has no coin.`, color: "yellow" }); return; }
+    setGiving(what);
+  };
+
   useKeys((input, key) => {
+    if (giving) {
+      const n = Number(input);
+      if (Number.isInteger(n) && n >= 1 && n <= gs.party.length && gs.party[n - 1] !== member) {
+        const to = gs.party[n - 1] as Character;
+        try {
+          if (giving === "coin") { const cp = member.cp; transferCoin(member, to, cp); setNote({ text: `${member.name} gives ${formatCopper(cp)} to ${to.name}.`, color: "green" }); }
+          else if (cur) { const qty = giving === "stack" ? cur.qty : 1; transferItem(member, to, cur.name, qty); if (to.companion) autoEquip(data, to); setNote({ text: `${member.name} gives ${qty > 1 ? `${qty} x ` : ""}${cur.name} to ${to.name}.`, color: "green" }); }
+        } catch (e) { setNote({ text: (e as Error).message, color: "red" }); }
+        setV((v) => v + 1);
+      }
+      setGiving(null);
+      return;
+    }
     if (using) {
       const n = Number(input);
       if (Number.isInteger(n) && n >= 1 && n <= gs.party.length) { setNote({ text: drinkPotion(data, gs, using, n - 1), color: "green" }); api.flush(); }
@@ -63,6 +86,7 @@ export function Inventory(props: { api: GameApi }): ReactNode {
     if (key.leftArrow) { setWho((w) => (w - 1 + gs.party.length) % gs.party.length); setIdx(0); setNote(null); return; }
     const ni = listKey(input, key, i, inv.length);
     if (ni !== null) { setIdx(ni); setNote(null); return; }
+    if (input === "m") { startGiving("coin"); return; }
     if (!cur || !item) return;
     if ((input === "e" || input === "o") && !canAct) { setNote({ text: "Not during a fight.", color: "red" }); return; }
     if (input === "e" || input === "o") {
@@ -85,6 +109,7 @@ export function Inventory(props: { api: GameApi }): ReactNode {
       if (member !== gs.party[0]) { setNote({ text: "Only the hero's pack holds usable potions here.", color: "yellow" }); return; }
       setUsing(cur.name);
     }
+    if (input === "g" || input === "G") { startGiving(input === "G" ? "stack" : "item"); return; }
   });
 
   const listW = Math.max(24, Math.floor((width - 4) * 0.45));
@@ -100,7 +125,7 @@ export function Inventory(props: { api: GameApi }): ReactNode {
   const cap = carryCapacity(member);
   return (
     <Frame title={`Inventory: ${member.name} (${gs.party.indexOf(member) + 1}/${gs.party.length})`} g={g} width={width} height={height}
-      footer={using ? [["1-" + gs.party.length, `give ${using} to ${gs.party.map((c, n) => `${n + 1} ${c.name}`).join(", ")}`]] : [["up/down", "pick"], ["Tab", "next member"], ["e", "equip"], ["o", "off hand"], ["r", "unequip"], ["u", "drink potion"], ["Esc", "back"]]}>
+      footer={giving ? [["1-" + gs.party.length, `give ${giving === "coin" ? "all coin" : giving === "stack" ? `all ${cur?.name ?? ""}` : `1 ${cur?.name ?? ""}`} to ${gs.party.map((c, n) => `${n + 1} ${c.name}`).join(", ")}`], ["Esc", "cancel"]] : using ? [["1-" + gs.party.length, `give ${using} to ${gs.party.map((c, n) => `${n + 1} ${c.name}`).join(", ")}`]] : [["up/down", "pick"], ["Tab", "next member"], ["e", "equip"], ["o", "off hand"], ["r", "unequip"], ["u", "drink potion"], ["g", "give one"], ["G", "give stack"], ["m", "give coin"], ["Esc", "back"]]}>
       <Text wrap="truncate"><Text color="gray">{`AC ${armorClass(data, member)}  `}</Text><Text color={w > cap ? "red" : "gray"}>{`Load ${w.toFixed(1)}/${cap} lb  `}</Text><Text color="yellow">{formatCopper(member.cp) || "no coin"}</Text><Text color="gray">{`  Main: ${member.equipment.mainHand ?? "-"}  Off: ${member.equipment.offHand ?? "-"}  Armor: ${member.equipment.armor ?? "-"}`}</Text></Text>
       <Box flexDirection="row" marginTop={1} flexGrow={1}>
         <Box width={listW} flexDirection="column">

@@ -5,9 +5,10 @@
 import { ancestryOptions, chooseAncestry, chooseFightingStyle, needsFightingStyle, suggestedFightingStyle } from "../engine/featureRules.js";
 import type { Ability, ClassDef, Race } from "../data/schema.js";
 import { ABILITIES } from "../data/schema.js";
-import { type Character, createCharacter, resolveRaceBonuses } from "../engine/character.js";
+import { type Character, type CharacterProfile, createCharacter, resolveRaceBonuses } from "../engine/character.js";
 import type { GameData } from "../engine/data.js";
-import { autoEquip, autoSpells, grantStartingEquipment } from "../engine/loadout.js";
+import { applySpellPicks, autoEquip, autoSpells, grantStartingEquipment, type SpellPicks } from "../engine/loadout.js";
+import { resolveLanguages, languagePlan } from "../engine/languages.js";
 import type { Rng } from "../engine/rng.js";
 import { openPacks } from "./packs.js";
 import { autoPickClassOptions, isManeuverName, normalizeClassOptions } from "../engine/classOptions.js";
@@ -39,6 +40,25 @@ export function abilityPriority(cls: ClassDef): Ability[] {
 export function standardArrayFor(cls: ClassDef): Record<Ability, number> {
   const out = {} as Record<Ability, number>;
   abilityPriority(cls).forEach((a, i) => { out[a] = STANDARD_ARRAY[i] as number; });
+  return out;
+}
+
+/** Rolls one score the PHB way: 4d6, drop the lowest die. Result is 3..18. */
+export function rollScore(rng: Rng): number {
+  const dice = [rng.int(1, 6), rng.int(1, 6), rng.int(1, 6), rng.int(1, 6)].sort((a, b) => a - b);
+  return (dice[1] as number) + (dice[2] as number) + (dice[3] as number);
+}
+
+/** Six rolled scores (4d6 drop lowest each), highest first. */
+export function rollAbilityValues(rng: Rng): number[] {
+  return Array.from({ length: 6 }, () => rollScore(rng)).sort((a, b) => b - a);
+}
+
+/** Places six score values (highest first) in the class's priority order. Pre: values.length === 6. */
+export function placeScores(cls: ClassDef, values: readonly number[]): Record<Ability, number> {
+  if (values.length !== 6) throw new RangeError(`need 6 scores, got ${values.length}`);
+  const out = {} as Record<Ability, number>;
+  abilityPriority(cls).forEach((a, i) => { out[a] = values[i] as number; });
   return out;
 }
 
@@ -80,20 +100,36 @@ export interface HeroChoices {
   fightingStyle?: string;
   /** Draconic ancestry (dragonborn); random when omitted. */
   ancestry?: string;
+  /** Index of the option taken on each starting-equipment line that offers one (see `equipmentChoices`); first usable option when omitted. */
+  equipmentChoices?: Record<number, number>;
+  /** Cantrip/spell picks for a caster; chosen automatically when omitted. */
+  spellPicks?: SpellPicks;
+  /** Picks for each free-language group of `languagePlan`, in order; first available languages when omitted. */
+  languagePicks?: readonly (readonly string[])[];
+  /** The hero's description from the "Details" step of character creation. */
+  profile?: CharacterProfile;
 }
 
-/** Creates a level-1 hero with class and background gear equipped and spells chosen from the class list. */
+/**
+ * Creates a level-1 hero with class and background gear equipped and spells chosen from the class list.
+ * Throws: Error when equipment, spell or language picks are invalid for the class/race/background.
+ */
 export function buildHero(data: GameData, rng: Rng, c: HeroChoices): Character {
   const ch = createCharacter(data, c);
-  grantStartingEquipment(data, rng, ch);
+  grantStartingEquipment(data, rng, ch, c.equipmentChoices);
   openPacks(data, ch);
   autoEquip(data, ch);
+  if (c.spellPicks) applySpellPicks(data, ch, c.spellPicks);
   autoSpells(data, rng, ch);
   if (needsFightingStyle(ch)) chooseFightingStyle(data, ch, c.fightingStyle ?? (suggestedFightingStyle(data, ch) as string));
   const ancestries = ancestryOptions(data, ch.raceName);
   if (ancestries.length > 0) chooseAncestry(data, ch, c.ancestry ?? rng.pick(ancestries).dragon);
   normalizeClassOptions(data, ch);
   if (ch.companion) autoPickClassOptions(data, ch);
+  if (!ch.companion) {
+    ch.languages = resolveLanguages(languagePlan(data, ch.raceName, ch.backgroundName), c.languagePicks);
+    if (c.profile) ch.profile = c.profile;
+  }
   return ch;
 }
 

@@ -14,3 +14,4 @@ tools/extract/_scratch/*.txt
 tools/extract/notes/*.txt
 tools/extract/notes/*.jsonl
 tools/extract/*_dump*.txt
+sources/

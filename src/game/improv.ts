@@ -1,0 +1,328 @@
+/**
+ * Free-form adjudication ("improv") tools for the AI game master.
+ *
+ * One job: let the GM resolve a player's free-form action with real engine mechanics — an ability check,
+ * a spell cast from the hero's own slots, a foe's saving throw, improvised damage, or a condition — instead
+ * of inventing numbers. The engine stays authoritative: every tool validates and mutates state itself, and the
+ * model only narrates what the tools return. Bad model input never throws; it comes back as `{"error":"..."}`.
+ */
+import { ABILITIES, type Ability } from "../data/schema.js";
+import type { GameData } from "../engine/data.js";
+import type { ToolCall, ToolSpec } from "../ai/types.js";
+import {
+  type Combatant, type CombatState, type RollEvent,
+  CONDITIONS, type ConditionName, addCondition, alive, applyDamage, evaluateOutcome, log, rollSave,
+} from "../engine/combat.js";
+import { type Character, skillBonus, slotsRemaining } from "../engine/character.js";
+import { averageDice, parseDice, roll, rollD20 } from "../engine/dice.js";
+import { castKind, scaledDamage } from "../engine/spellcast.js";
+import { abilityMod } from "../engine/tables.js";
+import { awaitingPlayer, drainLog, pcCombatant } from "./battle.js";
+import { withRng } from "./explore.js";
+import { type GameState, pc } from "./state.js";
+
+/** GM tools that change state through the engine (the read-only catalog tools live in the narrator). */
+export const IMPROV_TOOLS: readonly ToolSpec[] = [
+  {
+    name: "roll_check",
+    description: "Roll a d20 ability/skill check for the player hero (party[0]) against a DC. Use for every improvised action (DMG: DC 5 very easy, 10 easy, 15 medium, 20 hard, 25 very hard, 30 nearly impossible).",
+    parameters: { type: "object", properties: { skill: { type: "string" }, ability: { type: "string" }, dc: { type: "number" }, reason: { type: "string" }, advantage: { type: "boolean" }, disadvantage: { type: "boolean" } }, required: ["dc", "reason"] },
+  },
+  {
+    name: "cast_spell",
+    description: "Cast a spell the hero knows through the engine: spends the hero's lowest sufficient spell slot (cantrips are free) and, in combat on the hero's turn, the matching action. Call this BEFORE narrating any spell; when it errors, the hero cannot cast it — narrate the failure instead.",
+    parameters: { type: "object", properties: { spell: { type: "string" }, slot_level: { type: "number" } }, required: ["spell"] },
+  },
+  {
+    name: "foe_save",
+    description: "Combat only, hero's turn only: resolve a saving throw for a living foe by name (case-insensitive unique prefix).",
+    parameters: { type: "object", properties: { target: { type: "string" }, ability: { type: "string" }, dc: { type: "number" }, reason: { type: "string" } }, required: ["target", "ability", "dc", "reason"] },
+  },
+  {
+    name: "deal_damage",
+    description: "Combat only, hero's turn only: roll dice damage against a living foe by name (case-insensitive unique prefix), with resistances and death rules applied. Improvised damage is capped (DMG p.249 dangerous row by hero level); the dice average must stay within it.",
+    parameters: { type: "object", properties: { target: { type: "string" }, dice: { type: "string" }, type: { type: "string" }, reason: { type: "string" } }, required: ["target", "dice", "type", "reason"] },
+  },
+  {
+    name: "apply_condition",
+    description: "Combat only, hero's turn only: impose a condition on a living foe by name (case-insensitive unique prefix) or on the hero with target 'self', for 1-10 rounds.",
+    parameters: { type: "object", properties: { target: { type: "string" }, condition: { type: "string" }, rounds: { type: "number" }, reason: { type: "string" } }, required: ["target", "condition", "rounds", "reason"] },
+  },
+];
+
+/** Names of the state-changing tools, for routing model tool calls to runImprovTool. */
+export const IMPROV_TOOL_NAMES: ReadonlySet<string> = new Set(IMPROV_TOOLS.map((t) => t.name));
+
+/** An error result for bad model input (never throws). */
+const err = (message: string): string => JSON.stringify({ error: message });
+
+/**
+ * Runs one improv tool call against the game state.
+ * Pre: `call.arguments` is a JSON object of the tool's parameters. Post: a short JSON string result;
+ * game state mutated only through validated engine mechanics. Throws: never (bad input returns `{"error"}`).
+ */
+export function runImprovTool(data: GameData, g: GameState, call: ToolCall): string {
+  try {
+    const args = (call.arguments ?? {}) as Record<string, unknown>;
+    switch (call.name) {
+      case "roll_check": return rollCheck(g, args);
+      case "cast_spell": return castSpell(data, g, args);
+      case "foe_save": return foeSave(data, g, args);
+      case "deal_damage": return dealDamage(data, g, args);
+      case "apply_condition": return applyCondition(g, args);
+      default: return err(`unknown tool ${call.name}`);
+    }
+  } catch (e) {
+    return err((e as Error).message);
+  }
+}
+
+/**
+ * Finds a living foe by name (case-insensitive unique prefix; an exact combatant id also matches).
+ * Pre: none. Post: the combatant, or an error message when none/ambiguous match. Throws: never.
+ */
+function resolveFoe(s: CombatState, raw: unknown): Combatant | string {
+  if (typeof raw !== "string" || !raw.trim()) return "target is required";
+  const q = raw.trim().toLowerCase();
+  const foes = s.combatants.filter((c) => c.side === "foes" && alive(c));
+  const byId = foes.find((c) => c.id.toLowerCase() === q);
+  if (byId) return byId;
+  const exact = foes.filter((c) => c.name.toLowerCase() === q);
+  if (exact.length === 1) return exact[0] as Combatant;
+  const found = exact.length > 1 ? exact : foes.filter((c) => c.name.toLowerCase().startsWith(q));
+  if (found.length === 0) return `no living foe matches "${raw.trim()}"`;
+  if (found.length === 1) return found[0] as Combatant;
+  return `ambiguous target "${raw.trim()}": ${found.map((c) => `${c.name} (${c.id})`).join(", ")}`;
+}
+
+/**
+ * Requires a running fight waiting on the hero's input.
+ * Pre: none. Post: the combat state, or an error message. Throws: never.
+ */
+function heroTurn(g: GameState): CombatState | string {
+  const s = g.combat;
+  if (!s || s.over) return "there is no fight going on";
+  if (!awaitingPlayer(g)) return "it is not your turn";
+  return s;
+}
+
+/**
+ * Reads an ability argument ("str".."cha", case-insensitive).
+ * Pre: none. Post: the ability, or undefined when the input names none. Throws: never.
+ */
+function asAbility(raw: unknown): Ability | undefined {
+  const q = typeof raw === "string" ? raw.trim().toLowerCase() : "";
+  return (ABILITIES as readonly string[]).includes(q) ? (q as Ability) : undefined;
+}
+
+/**
+ * Rolls a d20 check for the hero with their skill/ability bonus through the run rng.
+ * Pre: dc is an integer 1..30. Post: a RollEvent (kind "check") is queued and the JSON result
+ * holds {natural, total, dc, success}. Throws: never (bad input returns `{"error"}`).
+ */
+function rollCheck(g: GameState, args: Record<string, unknown>): string {
+  const dc = args["dc"];
+  if (typeof dc !== "number" || !Number.isInteger(dc) || dc < 1 || dc > 30) return err("dc must be an integer from 1 to 30");
+  const reason = typeof args["reason"] === "string" && args["reason"].trim() ? args["reason"].trim().slice(0, 120) : "improvised action";
+  const hero = pc(g);
+  let modifier: number;
+  try {
+    if (typeof args["skill"] === "string" && args["skill"].trim()) modifier = skillBonus(hero, args["skill"].trim());
+    else if (typeof args["ability"] === "string" && args["ability"].trim()) {
+      const ab = asAbility(args["ability"]);
+      if (!ab) return err(`unknown ability "${String(args["ability"]).slice(0, 40)}"`);
+      modifier = abilityMod(hero.abilities[ab]);
+    } else modifier = 0;
+  } catch (e) {
+    return err((e as Error).message);
+  }
+  const adv = args["advantage"] === true;
+  const dis = args["disadvantage"] === true;
+  const mode = adv && !dis ? "advantage" : dis && !adv ? "disadvantage" : "normal";
+  const out = withRng(g, (rng) => {
+    const r = rollD20(rng, mode);
+    const total = r.kept + modifier;
+    const success = r.kept === 20 ? true : r.kept === 1 ? false : total >= dc;
+    const ev: RollEvent = {
+      kind: "check", label: reason, sides: 20, dice: [...r.dice], kept: [r.kept], modifier, total,
+      against: { label: "DC", value: dc },
+      outcome: r.kept === 20 ? "crit" : r.kept === 1 ? "fumble" : success ? "success" : "failure",
+      ...(mode !== "normal" ? { mode } : {}),
+    };
+    g.rollQueue.push(ev);
+    return { natural: r.kept, total, dc, success };
+  });
+  return JSON.stringify(out);
+}
+
+/**
+ * Casts a hero spell through the engine: validates knowledge/preparation, spends the lowest sufficient
+ * slot (cantrips free; pact slots flow through the class slot row like any other), and in combat on the
+ * hero's turn also spends the matching action (reaction spells are refused).
+ * Pre: none. Post: on success the slot (and combat action) is spent and the JSON result holds the spell's
+ * rules plus `slotUsed` and `slotsLeft`; on refusal nothing is spent. Throws: never.
+ */
+function castSpell(data: GameData, g: GameState, args: Record<string, unknown>): string {
+  const rawName = args["spell"];
+  if (typeof rawName !== "string" || !rawName.trim()) return err("spell is required");
+  const spell = data.spells.find(rawName.trim()) ?? data.spells.search(rawName.trim(), 1)[0];
+  if (!spell) return err(`unknown spell "${rawName.trim().slice(0, 60)}"`);
+  const hero: Character = pc(g);
+  const key = spell.name.toLowerCase();
+  const known = new Set(hero.knownSpells.map((n) => data.spells.find(n)?.name.toLowerCase() ?? n.toLowerCase()));
+  const prepared = new Set(hero.preparedSpells.map((n) => data.spells.find(n)?.name.toLowerCase() ?? n.toLowerCase()));
+  if (spell.level === 0) {
+    if (!known.has(key)) return err(`${hero.name} does not know ${spell.name}`);
+  } else if (hero.className === "Wizard") {
+    if (!prepared.has(key)) return err(`${hero.name} has not prepared ${spell.name}`);
+  } else if (!known.has(key) && !prepared.has(key)) {
+    return err(`${hero.name} does not know ${spell.name}`);
+  }
+  let slotUsed: number | null = null;
+  if (spell.level > 0) {
+    const req = args["slot_level"];
+    const left = slotsRemaining(data, hero);
+    if (req === undefined || req === null) {
+      const idx = left.findIndex((n, i) => i + 1 >= spell.level && n > 0);
+      if (idx < 0) return err(`${hero.name} has no level ${spell.level} or higher spell slot left`);
+      slotUsed = idx + 1;
+    } else {
+      if (typeof req !== "number" || !Number.isInteger(req) || req < spell.level || req > 9) {
+        return err(`${spell.name} needs a slot of level ${spell.level} or higher`);
+      }
+      if ((left[req - 1] ?? 0) <= 0) return err(`${hero.name} has no level ${req} spell slot left`);
+      slotUsed = req;
+    }
+  }
+  const s = g.combat;
+  const inCombat = s !== null && s.over === null;
+  let me: Combatant | null = null;
+  let spendBonus = false;
+  if (inCombat && s) {
+    if (!awaitingPlayer(g)) return err("it is not your turn");
+    me = pcCombatant(s);
+    let kind: "action" | "bonus" | "reaction";
+    try {
+      kind = castKind(spell);
+    } catch (e) {
+      return err((e as Error).message);
+    }
+    if (kind === "reaction") return err(`${spell.name} takes a reaction to cast and cannot be cast as a free-form action`);
+    if (kind === "action" && !me.turn.action) return err(`${hero.name} has no action left`);
+    if (kind === "bonus" && !me.turn.bonus) return err(`${hero.name} has no bonus action left`);
+    spendBonus = kind === "bonus";
+  }
+  if (slotUsed !== null) {
+    hero.slotsUsed[slotUsed - 1] = (hero.slotsUsed[slotUsed - 1] ?? 0) + 1;
+    if (me) me.slots[slotUsed - 1] = Math.max(0, (me.slots[slotUsed - 1] ?? 0) - 1);
+  }
+  if (me) {
+    if (spendBonus) me.turn.bonus = false;
+    else me.turn.action = false;
+  }
+  return JSON.stringify({
+    name: spell.name, level: spell.level, school: spell.school, castingTime: spell.castingTime,
+    range: spell.range, duration: spell.duration, components: spell.components, summary: spell.summary,
+    damage: scaledDamage(spell, slotUsed ?? 0, hero.level),
+    save: spell.mechanics.save ?? null, attack: spell.mechanics.attack ?? null,
+    slotUsed, slotsLeft: slotsRemaining(data, hero),
+  });
+}
+
+/**
+ * Resolves a saving throw for a named living foe through the engine.
+ * Pre: combat running on the hero's turn. Post: the save is logged (dice queued via drainLog) and the JSON
+ * result holds {success, total, natural}. Throws: never.
+ */
+function foeSave(data: GameData, g: GameState, args: Record<string, unknown>): string {
+  const turned = heroTurn(g);
+  if (typeof turned === "string") return err(turned);
+  const s = turned;
+  const t = resolveFoe(s, args["target"]);
+  if (typeof t === "string") return err(t);
+  const ab = asAbility(args["ability"]);
+  if (!ab) return err(`unknown ability "${String(args["ability"]).slice(0, 40)}"`);
+  const dc = args["dc"];
+  if (typeof dc !== "number" || !Number.isFinite(dc)) return err("dc must be a number");
+  const reason = typeof args["reason"] === "string" && args["reason"].trim() ? args["reason"].trim().slice(0, 120) : t.name;
+  const res = withRng(g, (rng) => rollSave({ data, rng }, s, t, ab, dc, { label: `${t.name} ${ab.toUpperCase()} save (${reason})` }));
+  drainLog(g);
+  return JSON.stringify({ success: res.success, total: res.total, natural: res.natural });
+}
+
+/** DMG p.249 "Improvising Damage": average cap of the 'dangerous' row by hero level. */
+const damageCap = (level: number): number => (level <= 4 ? 11 : level <= 10 ? 22 : level <= 16 ? 55 : 99);
+
+/**
+ * Rolls improvised damage dice against a named living foe with resistances and death rules applied.
+ * Pre: combat running on the hero's turn; dice average within the hero-level cap. Post: damage applied,
+ * logged (dice queued via drainLog) and the combat outcome re-evaluated. Throws: never.
+ */
+function dealDamage(data: GameData, g: GameState, args: Record<string, unknown>): string {
+  const turned = heroTurn(g);
+  if (typeof turned === "string") return err(turned);
+  const s = turned;
+  const t = resolveFoe(s, args["target"]);
+  if (typeof t === "string") return err(t);
+  if (typeof args["dice"] !== "string" || !args["dice"].trim()) return err("dice is required (e.g. \"2d6+3\")");
+  const expr = args["dice"].trim();
+  try {
+    parseDice(expr);
+  } catch (e) {
+    return err((e as Error).message);
+  }
+  const hero = pc(g);
+  const cap = damageCap(hero.level);
+  const avg = averageDice(expr);
+  if (avg > cap) return err(`"${expr}" averages ${avg} damage, above the improvisation limit of ${cap} for level ${hero.level} (DMG p.249)`);
+  if (typeof args["type"] !== "string" || !args["type"].trim()) return err("damage type is required (e.g. \"fire\")");
+  const dtype = args["type"].trim().toLowerCase();
+  const reason = typeof args["reason"] === "string" && args["reason"].trim() ? args["reason"].trim().slice(0, 120) : "improvised damage";
+  const me = pcCombatant(s);
+  const out = withRng(g, (rng) => {
+    const r = roll(expr, rng);
+    const ev: RollEvent = {
+      kind: "damage", label: reason, sides: parseDice(expr).sides, dice: [...r.rolls], kept: [...r.rolls],
+      modifier: r.modifier, total: r.total, outcome: "info",
+    };
+    log(s, `${me.name} deals ${r.total} ${dtype} damage to ${t.name} (${reason}).`, "damage", [ev]);
+    const removed = applyDamage({ data, rng }, s, t, r.total, dtype, { magical: true });
+    evaluateOutcome(s);
+    return { target: t.name, damage: r.total, removed, type: dtype, killed: !alive(t), outcome: s.over ?? "ongoing" };
+  });
+  drainLog(g);
+  return JSON.stringify(out);
+}
+
+/**
+ * Imposes a condition on a named living foe (or the hero via target "self") for 1-10 rounds.
+ * Pre: combat running on the hero's turn; condition one of CONDITIONS. Post: the condition is added
+ * (expiring after `rounds` rounds) and logged. Throws: never.
+ */
+function applyCondition(g: GameState, args: Record<string, unknown>): string {
+  const turned = heroTurn(g);
+  if (typeof turned === "string") return err(turned);
+  const s = turned;
+  const me = pcCombatant(s);
+  let t: Combatant;
+  if (typeof args["target"] === "string" && args["target"].trim().toLowerCase() === "self") {
+    if (!alive(me)) return err(`${me.name} is down`);
+    t = me;
+  } else {
+    const found = resolveFoe(s, args["target"]);
+    if (typeof found === "string") return err(found);
+    t = found;
+  }
+  if (typeof args["condition"] !== "string") return err(`unknown condition; one of: ${CONDITIONS.join(", ")}`);
+  const cname = args["condition"].trim().toLowerCase() as ConditionName;
+  if (!(CONDITIONS as readonly string[]).includes(cname)) return err(`unknown condition "${args["condition"].trim().slice(0, 40)}"; one of: ${CONDITIONS.join(", ")}`);
+  const rounds = args["rounds"];
+  if (typeof rounds !== "number" || !Number.isInteger(rounds) || rounds < 1 || rounds > 10) {
+    return err("rounds must be an integer from 1 to 10");
+  }
+  const reason = typeof args["reason"] === "string" && args["reason"].trim() ? args["reason"].trim().slice(0, 120) : cname;
+  const applied = addCondition(t, { name: cname, sourceId: me.id, expiresRound: s.round + rounds });
+  if (applied) log(s, `${t.name} is ${cname} (${reason}).`, "condition");
+  drainLog(g);
+  return JSON.stringify({ target: t.name, condition: cname, rounds, applied });
+}

@@ -8,7 +8,7 @@ const EXPLORE: [string, string][] = [
   ["arrows, 1-9", "move (numpad compass; Home/PgUp/End/PgDn are diagonals); walk into a monster to fight"],
   [">", "take the stairs down"], ["f", "ambush monsters that have not noticed you (group Stealth)"], ["l", "light or put out a torch/lantern"],
   [". or 5", "wait 6 seconds"], ["r / R", "short rest (1 hour) / long rest (8 hours, once a day); wandering monsters may interrupt"],
-  ["i", "inventory and equipment (item sigils)"], ["b", "spellbook"], ["c or C", "character sheet"], ["g", "ask the game master"], ["L", "level-up choices (subclass, ability scores) when waiting"],
+  ["i", "inventory and equipment (item sigils)"], ["b", "spellbook"], ["c or C", "character sheet"], ["g", "talk to the game master: ask, /commands (try /help), Tab to act"], ["L", "level-up choices (subclass, ability scores) when waiting"],
   ["S", "save"], ["q or Esc", "save and return to the title"],
 ];
 const COMBAT: [string, string][] = [
