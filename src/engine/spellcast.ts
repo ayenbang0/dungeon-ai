@@ -76,6 +76,13 @@ export function parseArea(spell: Spell): ParsedArea | null {
   return { shape, size, width: wm ? Number(wm[1]) : FEET_PER_CELL, fromSelf };
 }
 
+/** Centre of a cube that originates from the caster: its near face touches the caster's cell, in the 8-way direction of `toward`. */
+export function selfCubeCenter(from: Pos, toward: Pos, sizeFeet: number): Pos {
+  const half = Math.max(0, Math.floor(sizeFeet / FEET_PER_CELL / 2));
+  const dx = Math.sign(toward.x - from.x), dy = Math.sign(toward.y - from.y);
+  return { x: from.x + dx * (half + 1), y: from.y + dy * (half + 1) };
+}
+
 /** Cantrip tier or upcast: the damage parts a cast of `spell` deals. Cantrip tiers are totals; slot dice are added to the first part. */
 export function scaledDamage(spell: Spell, slotLevel: number, casterLevel: number): DamagePart[] {
   const base = (spell.mechanics.damage ?? []).map((d) => ({ dice: d.dice, type: String(d.type).toLowerCase() }));
@@ -183,7 +190,9 @@ export function resolveTargeting(s: CombatState, caster: Combatant, spell: Spell
       need(distance(caster.pos, p) <= rangeFeet, `target point is out of range (${distance(caster.pos, p)} ft; range ${rangeFeet} ft)`);
       need(hasLineOfSight(s.env, caster.pos, p) || samePos(caster.pos, p), "no line of sight to the target point");
     } else need(!samePos(caster.pos, p) || area.shape === "sphere", "pick a direction for the area");
-    const cells = areaCells(s.env, area.shape, origin, p, area.size, area.width);
+    // A cube from Self (Thunderwave) sits against the caster, facing the chosen point, not centred on it.
+    const center = area.fromSelf && area.shape === "cube" ? selfCubeCenter(caster.pos, p, area.size) : p;
+    const cells = areaCells(s.env, area.shape, origin, center, area.size, area.width);
     const keys = new Set(cells.map(posKey));
     const targets = s.combatants.filter((c) => alive(c) && keys.has(posKey(c.pos)) && !(area.fromSelf && c.id === caster.id) && hasLineOfSight(s.env, origin, c.pos));
     return { origin, cells, targets, area };
