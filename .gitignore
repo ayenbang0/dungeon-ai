@@ -7,3 +7,10 @@ raw/_img/
 raw/_img/
 __pycache__/
 *.pyc
+# Book-text dumps and scratch output never go in the repo (no bundling of book text)
+/_scratch*
+/*_tmp.txt
+tools/extract/_scratch/*.txt
+tools/extract/notes/*.txt
+tools/extract/notes/*.jsonl
+tools/extract/*_dump*.txt
