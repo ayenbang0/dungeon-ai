@@ -6,6 +6,14 @@ raw/_img/lost-mine-of-phandelver-p<N>.png into RAW below, one line per stat line
 Numbers are parsed from RAW by the functions in this file and checked (ability modifiers vs scores).
 Prose comes from summaries/monsters-lmop.json (own words; missing prose raises).
 Writes data/monsters/monsters-lmop.json.
+
+Dedup policy: 22 of the 27 appendix blocks reprint Monster Manual stat blocks under the same name
+(SKIP below). They are transcribed and census-checked but NOT emitted, so data/monsters keeps one
+canonical entry per name. The MM entries may gain an `also` pointer to the LMoP page (owned by the
+MM units, not this file): Bugbear p56, Commoner p56, Cultist p56, Doppelganger p56, Flameskull p57,
+Ghoul p58, Giant Spider p58, Goblin p58, Grick p58, Hobgoblin p59, Nothic p60, Ochre Jelly p60,
+Ogre p60, Orc p61, Owlbear p61, Skeleton p62, Spectator p62, Stirge p62, Twig Blight p63,
+Wolf p63, Young Green Dragon p63, Zombie p63.
 """
 import os
 import re
@@ -20,6 +28,13 @@ CATEGORY = "monsters"
 # 'Armor Class' lines in the text layer of PDF pp 56-63: 4+2+4+3+3+4+3+4. Pages 10, 34, 52-54, 64 mention
 # armor class in prose only and carry no stat block.
 CENSUS_AC = 27
+# Same-name Monster Manual reprints: transcribed and census-checked, but skipped (see docstring).
+SKIP = frozenset({
+    "Bugbear", "Commoner", "Cultist", "Doppelganger", "Flameskull", "Ghoul",
+    "Giant Spider", "Goblin", "Grick", "Hobgoblin", "Nothic", "Ochre Jelly",
+    "Ogre", "Orc", "Owlbear", "Skeleton", "Spectator", "Stirge", "Twig Blight",
+    "Wolf", "Young Green Dragon", "Zombie",
+})
 PAGES = range(56, 64)
 
 ABBR = {"Strength": "str", "Dexterity": "dex", "Constitution": "con",
@@ -660,7 +675,8 @@ def parse_block(block, summaries):
         if key is not None:
             if key in stat:
                 raise ValueError(f"{name}: duplicate stat line {key}")
-            stat[key] = line[len(key) + 1:]
+            # The STR line carries all six scores; keep its prefix for parse_abilities.
+            stat[key] = line if key == "STR" else line[len(key) + 1:]
             continue
         m = ITEM_RE.match(line)
         if not m:
@@ -734,8 +750,11 @@ def main():
     if len(set(names)) != len(names):
         raise SystemExit("duplicate stat block names in RAW")
     summaries = load_summaries(UNIT)
-    entries = [parse_block(b, summaries) for b in blocks]
-    expected = names
+    kept = [b for b in blocks if b["name"] not in SKIP]
+    skipped = sorted(set(names) - {b["name"] for b in kept})
+    print(f"skipped {len(skipped)} same-name MM reprints: {', '.join(skipped)}")
+    entries = [parse_block(b, summaries) for b in kept]
+    expected = [b["name"] for b in kept]
     write_unit(CATEGORY, UNIT, [BOOK], expected, entries)
     print(f"stat blocks: {len(entries)}; pages {min(PAGES)}-{max(PAGES)}")
 

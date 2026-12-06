@@ -78,6 +78,12 @@ XP = {"0": 10, "1/8": 25, "1/4": 50, "1/2": 100, "1": 200, "2": 450,
       "19": 22000, "20": 25000, "21": 33000, "22": 41000, "23": 50000,
       "24": 62000, "30": 155000}
 
+# Single CHA scores missing from the PDF text layer (dropped cells; the word
+# layer has no CHA column for these five). Values verified against the
+# rendered printed pages (crop renders in _verify/ at time of fix).
+CHA_FALLBACK = {"Awakened Tree": 7, "Giant Boar": 5, "Giant Rat": 4,
+                "Giant Wasp": 3, "Owl": 7}
+
 ABILITY = {"strength": "str", "dexterity": "dex", "constitution": "con",
            "intelligence": "int", "wisdom": "wis", "charisma": "cha",
            "str": "str", "dex": "dex", "con": "con", "int": "int",
@@ -105,9 +111,10 @@ FIXES = [
     ("At wi ll", "At will"), ("at wi ll", "at will"),
     ("bludgeon ing", "bludgeoning"), ("slash ing", "slashing"),
     ("p}ercing", "piercing"), ("pierc ing", "piercing"),
-    ("Sen~es", "Senses"), ("W~a#on", "Weapon"),
+    ("Sen~es", "Senses"), ("W~a#on", "Weapon"), ("Weap'on", "Weapon"),
     ("lnt +", "Int +"), ("lmmunity", "Immunity"), ("lmmunities", "Immunities"),
     ("lfday", "1/day"), ("SO XP", "50 XP"),
+    ("(;t-0)", "(+0)"), ("(:tO)", "(+0)"),
 ]
 
 
@@ -118,6 +125,13 @@ def fix(s):
           .replace("\u2212", "-").replace("ﬁ", "fi").replace("ﬂ", "fl"))
     for a, b in FIXES:
         s = s.replace(a, b)
+    # CHA 3 (L4) is CHA 3 (-4): the minus OCR'd as 'L' (Giant Frog, verified
+    # against the rendered book page).
+    s = re.sub(r"\(\s*L(\d)\s*\)", r"(-\1)", s)
+    # Deer CHA 's r-3)': score 5 OCR'd as 's', the paren as 'r'.
+    s = re.sub(r"\b[Ss]\s+r(-\d+)\)", r"5 (\1)", s)
+    # Gladiator STR '18 (+4i': the closing paren OCR'd as 'i'.
+    s = re.sub(r"\(\s*\+(\d)\s*i\b", r"(+\1)", s)
     s = re.sub(r"(\d)\s*[jJfF]\s*[Dd]\s*ay\b", r"\1/day", s)
     s = re.sub(r"(\d)\s*/\s*[Dd]ay\b", r"\1/day", s)
     s = re.sub(r"[ \t]+", " ", s)
@@ -200,7 +214,34 @@ ATT_RE = re.compile(r"(Melee or Ranged|Melee|Ranged) (?:Weapon|Spell) Attack:"
                     r"\s*\+([\d\slI|]+?)\s*to hit(?:\s*\([^)]*\))?,\s*(.*?)\.\s*(?:Hit:\s*)?(.+)$", re.S)
 DMG_RE = re.compile(r"(?:(\d+)\s*)?(?:\(([^)]+)\))?\s*([A-Za-z][\w ]*?)?\s*damage")
 # "N (±M)" ability pair, tolerant of OCR spaces ("- 4") and digit lookalikes.
-ABIL_PAIR_RE = re.compile(r"([\dlIO|]{1,2})\s*\(\s*([+\-]?)\s*([\dlIO|]{1,2})\s*\)")
+ABIL_PAIR_RE = re.compile(r"(?<![A-Za-z])([\dlIO|]{1,2})\s*[.,]?\s*[,;]?\s*\(([^()\n]{1,8}?)[)\]}]")
+ABIL_MOD_CHARS_RE = re.compile(r"[+\-~,.\dlIO|Ss\s]+")
+
+
+def parse_ability_pair(score_txt, mod_txt, name):
+    """Return the ability score for one printed "N (±M)" pair.
+
+    The score must be 1..30 and the printed modifier must equal (score-10)//2.
+    OCR often garbles the sign ("~ 3" for "-3"); then only the digit magnitude
+    is checked against the rule. Anything else is a parse failure.
+    """
+    score = grab_int(score_txt)
+    if score is None or not 1 <= score <= 30:
+        raise ValueError(f"{name}: ability score {score_txt!r} out of range")
+    expected = (score - 10) // 2
+    body = mod_txt.replace(" ", "")
+    if re.fullmatch(r"[+\-]?\d+", body):
+        mod = int(body)
+        if mod != expected:
+            raise ValueError(f"{name}: ability {score} ({mod:+d}) modifier mismatch")
+        return score
+    if not ABIL_MOD_CHARS_RE.fullmatch(mod_txt):
+        raise ValueError(f"{name}: unreadable ability modifier {mod_txt!r}")
+    magnitude = grab_int(re.sub(r"^[+\-~,.]+", "", body))
+    if magnitude is None or magnitude != abs(expected):
+        raise ValueError(f"{name}: ability {score} modifier {mod_txt!r} magnitude mismatch")
+    warn(f"{name}: ability {score} modifier OCR {mod_txt!r}; sign taken from score ({expected:+d})")
+    return score
 
 def parse_attack(text):
     m = ATT_RE.search(text)
@@ -222,13 +263,26 @@ def parse_attack(text):
         if dice is None or not dm.group(3):
             continue
         dmg.append({"dice": dice, "type": dm.group(3).lower()})
-    if not dmg:
-        return None, None, None
-    atk = {"kind": kind, "toHit": to_hit, "damage": dmg}
+    atk = {"kind": kind, "toHit": to_hit, "damage": dmg} if dmg else None
+    parts = [f"+{to_hit} to hit"]
     if reach:
-        atk["reach"] = f"reach {grab_int(reach.group(1))} ft."
+        parts.append(f"reach {grab_int(reach.group(1))} ft.")
+        atk_reach = f"reach {grab_int(reach.group(1))} ft."
+    else:
+        atk_reach = None
     if rng:
-        atk["range"] = f"range {rng.group(1).replace(' ', '')} ft."
+        parts.append(f"range {rng.group(1).replace(' ', '')} ft.")
+        atk_range = f"range {rng.group(1).replace(' ', '')} ft."
+    else:
+        atk_range = None
+    if not dmg:
+        # Attack line with no damage dice (e.g. grapple-only Tendril): no
+        # schema-legal `attack` object, but keep the to-hit line for the text.
+        return None, f"{'; '.join(parts)}.", dmg
+    if atk_reach:
+        atk["reach"] = atk_reach
+    if atk_range:
+        atk["range"] = atk_range
     tail = hit
     for dm in DMG_RE.finditer(hit):
         tail = tail.replace(dm.group(0), "|", 1)
@@ -237,11 +291,6 @@ def parse_attack(text):
     sent = rest.split(". ")[0].strip().rstrip(".")
     if sent and len(sent) <= 140:
         atk["extra"] = sent
-    parts = [f"+{to_hit} to hit"]
-    if reach:
-        parts.append(f"reach {grab_int(reach.group(1))} ft.")
-    if rng:
-        parts.append(f"range {rng.group(1).replace(' ', '')} ft.")
     dtxt = ", ".join(f"{d['dice']} {d['type']}" for d in dmg)
     return atk, f"{'; '.join(parts)}; {dtxt}.", dmg
 
@@ -273,6 +322,8 @@ def parse_recharge(text):
 
 def mech_text(name, atk, atk_txt, save, raw):
     if atk:
+        return f"{name}: {atk_txt}"
+    if atk_txt:
         return f"{name}: {atk_txt}"
     if save:
         m = re.search(r"taking\s+(.+?)\s+on a failed save", raw)
@@ -381,11 +432,14 @@ def parse_stat(seg_blocks, name, page, summ):
     # values, so match the pairs themselves. Each modifier must equal (score-10)//2.
     pairs = []
     for m in ABIL_PAIR_RE.finditer(full):
-        score = grab_int(m.group(1))
-        mod = grab_int(m.group(3)) * (-1 if m.group(2) == "-" else 1)
-        if (score - 10) // 2 != mod:
-            raise ValueError(f"{name}: ability {score} ({mod:+d}) modifier mismatch")
-        pairs.append(score)
+        if not ABIL_MOD_CHARS_RE.fullmatch(m.group(2)):
+            continue  # not an "N (±M)" pair (e.g. "11 (natural armor)", "7 (2d6)")
+        pairs.append(parse_ability_pair(m.group(1), m.group(2), name))
+    if len(pairs) == 5 and name in CHA_FALLBACK and not re.search(r"\bCHA\b", full):
+        # Dropped CHA cell (see CHA_FALLBACK); the five found pairs are
+        # STR..WIS in order, each already modifier-checked above.
+        pairs.append(CHA_FALLBACK[name])
+        warn(f"{name}: CHA {CHA_FALLBACK[name]} from fallback (cell missing in text layer)")
     if len(pairs) < 6:
         raise ValueError(f"{name}: found {len(pairs)} ability pairs, need 6")
     e["abilities"] = dict(zip(["str", "dex", "con", "int", "wis", "cha"], pairs[:6]))
@@ -418,6 +472,25 @@ def parse_stat(seg_blocks, name, page, summ):
     e["cr"] = cr
     e["xp"] = XP[cr]
 
+    # An "ACTIONS" header is sometimes merged into the first action item by
+    # the text layer ("ACTIONS j Multiattack. ...", Mezzoloth p314): split it
+    # back into a header block plus the item block.
+    widened = []
+    for b in seg_blocks:
+        t = fix(b["text"].replace("\n", " "))
+        m = re.match(r"(?i)^ACTIONS\s*[:.\-]?\s*\S+\s+", t)
+        if (m and m.end() < len(t) and
+                re.match(r"^[A-Z][A-Za-z0-9'\-/() ]{1,38}?\.\s+(?=[A-Z0-9\"(])",
+                         t[m.end():])):
+            hb = dict(b)
+            hb["text"] = "ACTIONS"
+            cb = dict(b)
+            cb["text"] = t[m.end():]
+            widened += [hb, cb]
+        else:
+            widened.append(b)
+    seg_blocks = widened
+    txt = [fix(b["text"].replace("\n", " ")) for b in seg_blocks]
     # region split
     ch_idx = next((i for i, t in enumerate(txt)
                    if re.search(r"Challenge\s*[\d/ ]", t)), len(txt))
@@ -455,6 +528,24 @@ def parse_stat(seg_blocks, name, page, summ):
              set(acc)])
     else:
         trait_items = split_items(trait_blocks)
+    action_items = None
+    if ai is None:
+        # No ACTIONS header in this segment (prints omit it for several
+        # entries: Skeleton, Stirge, Scarecrow, ...). The action items are
+        # still present as head blocks: everything from the first
+        # Multiattack or attack item on is actions, the rest is traits.
+        cut = None
+        for j, (n, raw) in enumerate(trait_items):
+            if n.lower().startswith("multiattack"):
+                cut = j
+                break
+            atk0, _, _ = parse_attack(raw)
+            if atk0 is not None:
+                cut = j
+                break
+        if cut is not None:
+            action_items = trait_items[cut:]
+            trait_items = trait_items[:cut]
     for n, raw in trait_items:
         e.setdefault("traits", []).append(
             {"name": n, "text": trait_text(name, n, raw, summ)})
@@ -478,7 +569,7 @@ def parse_stat(seg_blocks, name, page, summ):
             text = ov or mech_text(n, atk, atk_txt, save, raw)
             if text is None:
                 text = trait_text(name, n, raw, summ)
-                if atk is None and save is None and "Attack:" in raw:
+                if atk_txt is None and save is None and "Attack:" in raw:
                     warn(f"{name}: ATTACK PARSE FAIL {n}: {raw[:110]}")
             a = {"name": n, "text": text}
             if atk:
@@ -499,6 +590,8 @@ def parse_stat(seg_blocks, name, page, summ):
         a_end = min([x for x in [leg, lair_i, rea] if x is not None and x > ai]
                     + [len(txt)])
         e["actions"] = build(split_items(seg_blocks[ai + 1:a_end]), None)
+    elif action_items:
+        e["actions"] = build(action_items, None)
     if rea is not None:
         r_end = min([x for x in [leg, lair_i] if x is not None and x > rea]
                     + [len(txt)])
@@ -712,7 +805,30 @@ def build_segments(pgs):
                         if float(blocks[i]["size"]) >= 9.3:
                             end = i
                             break
-            seg = blocks[start:end]
+                seg = blocks[start:end]
+                # The lore cut above can also drop this entry's own action
+                # region when lore sits between stats and actions in file
+                # order (Umber Hulk p293). If the segment has no ACTIONS
+                # header but the tail does, recover the tail minus lore
+                # (lore runs at size >= 9.0; items run smaller).
+                if not any(re.sub(r"\s+", "", fix(
+                        b["text"].replace("\n", " "))).upper() in
+                        ("ACTIONS", "ACTIONS:") for b in seg):
+                    stop = len(blocks)
+                    found = None
+                    for i in range(end, len(blocks)):
+                        if is_anchor(blocks[i]):
+                            stop = i
+                            break
+                        if found is None and re.sub(r"\s+", "", fix(
+                                blocks[i]["text"].replace("\n", " ")
+                                )).upper() in ("ACTIONS", "ACTIONS:"):
+                            found = i
+                    if found is not None:
+                        seg = seg + [b for b in blocks[end:stop]
+                                   if float(b.get("size", 0) or 0) < 9.0]
+            if k + 1 < len(anchors):
+                seg = blocks[start:end]
             if k + 1 == len(anchors) and page < LAST and NAMES.get(page + 1) is not None:
                 nb = d[page + 1]["blocks"]
                 na = [i for i, b in enumerate(nb) if is_anchor(b)]
@@ -739,6 +855,10 @@ def build_segments(pgs):
 
 def parse_index(pgs):
     names = []
+    # Canonical slice names with spaces removed, for rescuing index lines
+    # whose page digits are OCR-garbled ("Ultrolot h. 31~ ").
+    slice_names = {n.replace(" ", "").lower()
+                   for ns in NAMES.values() for n in ns}
     for p in pgs:
         if p["page"] not in (352, 353):
             continue
@@ -757,9 +877,13 @@ def parse_index(pgs):
                 nm = fix(nm).strip(" .")
                 pgc = pg.replace(" ", "").replace("l", "1").replace("I", "1")
                 pgc = re.sub(r"[^0-9]", "", pgc)
-                if not nm or not pgc:
+                if not nm:
                     continue
-                if 260 <= int(pgc) <= 350:
+                if pgc and 260 <= int(pgc) <= 350:
+                    names.append(nm)
+                elif nm.replace(" ", "").lower() in slice_names:
+                    # Page digits lost to OCR, but the name is unambiguously
+                    # one of this slice's stat blocks (verified in the index).
                     names.append(nm)
     return names
 
@@ -808,7 +932,8 @@ def main():
         if n == "Diseased Giant Rat":
             continue
         sq = n.replace(" ", "").lower()
-        hits = [v for k, v in by_squashed.items() if k == sq or k.endswith(sq)]
+        hits = [v for k, v in by_squashed.items()
+                if k == sq or k.endswith(sq) or sq in k.split("/")]
         if sq in by_squashed:
             exp.append(by_squashed[sq])
         elif len(hits) == 1:

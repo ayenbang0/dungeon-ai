@@ -262,7 +262,8 @@ function advance(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly Combatan
 export function playAiTurn(ctx: Ctx, s: CombatState): void {
   const c = currentActor(s);
   if (s.over || c.dead || isIncapacitated(c)) return;
-  const foes = (): Combatant[] => enemiesOf(s, c).filter((e) => conscious(e) && canSee(s, c, e));
+  // Adjacent enemies are felt even in darkness; attacking them unseen only costs disadvantage, so a mutual-blindness standoff cannot stall a fight.
+  const foes = (): Combatant[] => enemiesOf(s, c).filter((e) => conscious(e) && (canSee(s, c, e) || distanceFeet(c.pos, e.pos) <= 5));
   const known = (): Combatant[] => enemiesOf(s, c).filter((e) => conscious(e));
   if (hasCondition(c, "prone") && c.turn.movement >= Math.floor(c.speed / 2) && known().some((e) => distanceFeet(c.pos, e.pos) <= 10)) standUp(s, c);
   const act = (): boolean => {

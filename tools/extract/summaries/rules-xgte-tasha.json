@@ -1,0 +1,125 @@
+{
+ "dungeon-masters-tools": {
+  "text": "Chapter 2 of Xanathar's gives optional rules and refined tools for running adventures and campaigns, supplementing the Dungeon Master's Guide: simultaneous effects, falling, sleep, tool proficiencies, spellcasting options, encounter building, random encounters, traps, magic item awarding, and downtime. Use what helps and customize the rest; the rules serve you."
+ },
+ "simultaneous-effects": {
+  "text": "Most effects resolve in succession, but when two or more things happen at the same time on a creature's turn, the person controlling that creature (player or DM) decides the order. For example, if two effects end on a PC's turn, that player picks which resolves first."
+ },
+ "falling": {
+  "text": "Falling uses the PHB rule: 1d6 bludgeoning damage per 10 feet fallen, to a maximum of 20d6, and you land prone unless you somehow avoid taking damage. Two optional rules expand on this: rate of falling and flying creatures falling."
+ },
+ "rate-of-falling": {
+  "text": "Optional rule for high-altitude falls. When you fall from a great height, you instantly descend up to 500 feet. If still falling on your next turn, you descend up to 500 feet at the end of that turn, repeating until the fall ends by landing or being halted."
+ },
+ "flying-creatures-and-falling": {
+  "text": "A flying creature falls if knocked prone, if its speed drops to 0 feet, or if it otherwise cannot move, unless it can hover or is held aloft by magic such as the fly spell. Optional: subtract the creature's current flying speed from the distance fallen before computing damage (helps a conscious prone flier). If also using the rate-of-falling rule, the flier descends 500 feet on the turn it falls but can halt the fall on a later turn by spending half its flying speed to counter the prone condition, as if standing up in midair."
+ },
+ "waking-someone": {
+  "text": "A naturally sleeping creature (not magically or chemically asleep) wakes if it takes any damage, if someone uses an action to shake or slap it awake, or on a sudden loud noise such as yelling, thunder, or a ringing bell. Whispers wake a sleeper only with passive Wisdom (Perception) 20 or higher within 10 feet. Normal speech wakes a sleeper only in an otherwise silent environment with passive Wisdom (Perception) 15 or higher."
+ },
+ "sleeping-in-armor": {
+  "text": "Sleeping in light armor has no adverse effect. Finishing a long rest while wearing medium or heavy armor (having slept in it) restores only one quarter of spent Hit Dice (minimum one die), and any exhaustion levels are not reduced."
+ },
+ "going-without-a-long-rest": {
+  "text": "Optional sleep-deprivation rule. Each 24-hour period ended without a long rest forces a DC 10 Constitution saving throw or one level of exhaustion. After the first 24 hours the DC rises by 5 per consecutive 24-hour period without a long rest; it resets to 10 on finishing a long rest."
+ },
+ "adamantine-weapons": {
+  "text": "Melee weapons and ammunition made of or coated with adamantine crit when they hit an object, making them unusually effective at breaking objects. An adamantine melee weapon or ten pieces of adamantine ammunition costs 500 gp more than the normal version."
+ },
+ "tying-knots": {
+  "text": "Optional rule: the knot-tier makes an Intelligence (Sleight of Hand) check, and the total becomes the DC to untie the knot with Intelligence (Sleight of Hand) or slip out with Dexterity (Acrobatics). This deliberately pairs Sleight of Hand with Intelligence, an example of skills with different abilities (PHB ch. 7)."
+ },
+ "tool-proficiencies": {
+  "text": "Tool proficiencies spotlight background and talents, but their use overlaps skills. This section offers ways to combine tools and skills (advantage and added benefits) plus detailed guidance for each PHB tool: components, skill interactions, special uses, and sample DCs."
+ },
+ "tools-and-skills-together": {
+  "text": "To make tools attractive: Advantage - when a tool and a skill both apply and the character is proficient with both, grant advantage on the check. Added Benefit - on a success with both proficiencies, add extra value such as more detailed information or an automatic success on a follow-up check (e.g. mason's tools turning a successful Wisdom (Perception) find of a secret stone door into an automatic Intelligence (Investigation) success to open it)."
+ },
+ "tool-descriptions": {
+  "text": "Each tool entry lists Components (what the kit contains; proficiency means knowing every part), Skills (which checks gain advantage with dual proficiency; benefits need tool proficiency, not just ownership), Special Use (a particular benefit of proficiency), and Sample DCs (a table of activities and check DCs). Proficiency also implies trade knowledge beyond the tool itself, and the DM may grant extra information or benefits on skill checks."
+ },
+ "alchemists-supplies": {
+  "text": "Alchemist's supplies produce concoctions such as acid or alchemist's fire. Components: two glass beakers, frame, stirring rod, mortar and pestle, and common ingredients (salt, powdered iron, purified water). Arcana reveals more about potions; Investigation grants insight into chemicals at a scene. Alchemical Crafting: stock raw materials (1 pound per 50 gp spent); as part of a long rest, craft one dose of acid, alchemist's fire, antitoxin, oil, perfume, or soap, subtracting half the item's value from carried raw materials."
+ },
+ "brewers-supplies": {
+  "text": "Brewing purifies water and takes weeks of fermentation but only hours of work. Components: large glass jug, hops, siphon, tubing. History covers alcohol-related events; Medicine helps alcohol poisoning and dulling pain; Persuasion to ply drink and mellow moods. Potable Water: purify up to 6 gallons as part of a long rest, or 1 gallon as part of a short rest."
+ },
+ "calligraphers-supplies": {
+  "text": "Calligraphy treats writing as art that is hard to forge, and trains the eye to judge scripts' legitimacy. Components: ink, a dozen parchment sheets, three quills. Arcana can identify who wrote a magical script; History aids analyzing ancient writings and runes. Decipher Treasure Map: an Intelligence check reveals a map's age, hidden messages, and similar facts."
+ },
+ "carpenters-tools": {
+  "text": "Build wooden structures (houses, shacks, cabinets). Components: saw, hammer, nails, hatchet, square, ruler, adze, plane, chisel. History identifies wooden buildings' origin; Investigation finds concealed areas in wooden structures; Perception spots irregularities hiding trapdoors and secret passages; Stealth avoids creaky floor spots. Fortify: 1 minute plus materials raises a door or window's forced-entry DC by 5. Temporary Shelter: a long-rest lean-to that collapses 1d3 days after assembly."
+ },
+ "cartographers-tools": {
+  "text": "Draft accurate maps from mountain ranges to dungeon levels. Components: quill, ink, parchment, compasses, calipers, ruler. Arcana, History, or Religion checks yield detail such as hidden messages or the map's age; Nature answers terrain questions; Survival finds paths, predicts settlements, and avoids getting lost. Craft a Map while traveling without forgoing other activity."
+ },
+ "cobblers-tools": {
+  "text": "Good boots matter; the trade covers hides, leather armor, and goods. Components: hammer, awl, knife, shoe stand, cutter, spare leather, thread. Arcana and History identify enchanted boots and their past; Investigation reads wear and dirt to learn where someone has been. Maintain Shoes: during a long rest, treat shoes so up to six chosen creatures can travel 10 hours a day for 24 hours without exhaustion saves. Craft Hidden Compartment: 8 hours adds a shoe compartment (3 inches by 1 by 1); your Intelligence check with the tools sets the Intelligence (Investigation) DC to find it."
+ },
+ "cooks-utensils": {
+  "text": "A cook beats hardtack and dried fruit. Components: metal pot, knives, forks, stirring spoon, ladle. History reads cultures' eating habits; Medicine sweetens bitter remedies; Survival forages nourishing meals from scraps. Prepare Meals: as part of a short rest, you and up to five chosen creatures regain 1 extra hit point per Hit Die spent, with utensils and sufficient food."
+ },
+ "disguise-kit": {
+  "text": "Adopt false identities for trickery. Components: cosmetics, hair dye, small props, spare clothing. Deception weaves better lies; Intimidation frightens (plague victim, bully); Performance delights audiences; Persuasion trades on uniforms and authority. Create Disguise: build one during a long rest (1 minute to don; one worn at a time without drawing attention unless hidden, e.g. bag of holding; 1 pound each). Otherwise crafting takes 10 minutes for moderate changes, 30 minutes for extensive ones."
+ },
+ "forgery-kit": {
+  "text": "Duplicate documents and copy seals and signatures. Components: inks, parchments, quills, seals and sealing wax, gold and silver leaf, wax-sculpting tools. Arcana tests magic items' authenticity; Deception gains credence from fine forgeries; History fakes or authenticates old documents; Investigation judges how objects were made. Other Tools: combine with tools like cartographer's for fake maps. Quick Fake: one page per short rest, up to four pages per long rest; your Intelligence check with the kit sets others' Intelligence (Investigation) DC to spot the fake."
+ },
+ "gaming-set": {
+  "text": "Proficiency covers one game (e.g. Three-Dragon Ante, dice games). Components: the pieces for that game (deck, board and tokens). History recalls the game's past and figures; Insight reads opponents' lies and moods across the table. Sleight of Hand cheats (swap pieces, palm cards, alter rolls) or creates a dexterous distraction for pickpocketing."
+ },
+ "glassblowers-tools": {
+  "text": "Shape glass and know glassmaking methods. Components: blowpipe, marver, blocks, tweezers, plus a heat source. Arcana and History examine glass objects (a potion bottle's residue, deformation, or stains hint at its effects); Investigation follows clues in broken glass. Identify Weakness: 1 minute of study doubles damage dealt to a glass object by striking a weak spot."
+ },
+ "herbalism-kit": {
+  "text": "Identify plants and safely harvest useful parts. Components: herb pouches, clippers, leather gloves, mortar and pestle, glass jars. Arcana aids plant magic and potion identification; Investigation picks out clues in overgrown areas; Medicine treats illness and wounds with medicinal plants; Nature and Survival find plants and wild food. Identify Plants by appearance and smell with a quick inspection."
+ },
+ "jewelers-tools": {
+  "text": "Beautify gems and appraise precious stones. Components: small saw and hammer, files, pliers, tweezers. Arcana recalls gems' reputed mystical uses for checks on gems and gem-encrusted items; Investigation picks clues from jeweled objects. Identify Gems and their value at a glance."
+ },
+ "leatherworkers-tools": {
+  "text": "Work hides into leather armor and goods. Components: knife, small mallet, edger, hole punch, thread, leather scraps. Arcana inspects leather magic items (boots, cloaks); Investigation studies leather clues. Identify Hides: name a hide's source animal and treatment (e.g. dwarven vs. halfling methods)."
+ },
+ "masons-tools": {
+  "text": "Craft stone structures from brick walls to buildings. Components: trowel, hammer, chisel, brushes, square. History dates stone buildings and names builders; Investigation searches stone areas; Perception spots irregularities hiding trapdoors and secret passages. Demolition: spot weak points in brick walls and deal double damage to them with weapon attacks."
+ },
+ "navigators-tools": {
+  "text": "Plot a true course by the stars and read charts with a developed sense of direction. Components: sextant, compass, calipers, ruler, parchment, ink, quill. Survival avoids getting lost and predicts roads and settlements. Sighting: careful measurements fix your position on a nautical chart and the time of day."
+ },
+ "painters-supplies": {
+  "text": "Paint, draw, and know art history. Components: easel, canvas, paints, brushes, charcoal, palette. Arcana, History, or Religion unlock lore in art (a painting's magic, a dungeon mural's origin); Investigation and Perception read technique for clues. Painting and Drawing: produce a simple work during a short or long rest, capturing a scene or copying seen art."
+ },
+ "poisoners-kit": {
+  "text": "Apply and brew poisons; favored by thieves and assassins, and useful for treating victims. Components: glass vials, mortar and pestle, chemicals, glass stirring rod. History recalls infamous poisonings; Investigation and Perception inspect poisoned objects; Medicine treats poisoning; Nature and Survival name poisonous plants and animals. Handle Poison: proficiency lets you handle and apply poisons with no risk of self-exposure."
+ },
+ "potters-tools": {
+  "text": "Shape ceramic vessels. Components: needles, ribs, scrapers, knife, calipers. History identifies ceramics' age and origin; Investigation and Perception spot irregularities and hidden clues. Reconstruction: read shards to recover an object's original form and likely purpose."
+ },
+ "smiths-tools": {
+  "text": "Work metal: reshape, repair, forge ingots into items. Components: hammers, tongs, charcoal, rags, whetstone. Arcana and History examine metal objects such as weapons; Investigation follows clues in armor and metalwork. Repair: with tools and flame hot enough to soften metal, restore 10 hit points per hour to a damaged metal object."
+ },
+ "tinkers-tools": {
+  "text": "Repair mundane objects (mend clothes, sharpen swords, patch chain mail) but manufacture little. Components: hand tools, thread, needles, whetstone, cloth and leather scraps, glue. History dates objects from fragments; Investigation reads how and when damage happened. Repair: restore 10 hit points per hour with needed raw materials (open flame for metal)."
+ },
+ "weavers-tools": {
+  "text": "Make cloth and tailor clothing (looms are too large to travel with). Components: thread, needles, cloth scraps. Arcana and History examine cloth goods like cloaks and robes; Investigation reads tapestries, upholstery, and clothing for clues. Repair one damaged cloth object per short rest. Craft Clothing: an outfit for one creature per long rest with sufficient cloth and thread."
+ },
+ "woodcarvers-tools": {
+  "text": "Carve intricate wooden objects such as tokens or arrows. Components: knife, gouge, small saw. Arcana and History examine wooden objects; Nature examines trees. Repair one damaged wooden object per short rest. Craft Arrows: up to five per short rest or twenty per long rest with enough wood on hand."
+ },
+ "spellcasting-xge": {
+  "text": "Expands the PHB and DMG spellcasting rules with clarifications and new options: perceiving casters at work, identifying spells, invalid targets, and grid areas of effect."
+ },
+ "perceiving-a-caster-at-work": {
+  "text": "You normally know a spell was cast only if it produces a noticeable effect. Casting itself is perceptible only if it uses a verbal, somatic, or material component (including a focus or pouch). If components are removed (Subtle Spell, Innate Spellcasting), the casting is imperceptible; if that casting still produces a perceptible effect, the caster usually cannot be identified without other evidence."
+ },
+ "identifying-a-spell": {
+  "text": "Identify a spell being cast with your reaction, or a cast spell by its effect with an action on your turn, provided you perceived the casting, the effect, or both. Make an Intelligence (Arcana) check, DC 15 + the spell's level, with advantage if the spell was cast as a class spell of a class you belong to (e.g. cleric identifying a cleric's spell). Spells with no class association, such as Innate Spellcasting, grant no such advantage. Casting ability does not matter; identification takes a quick mind and theory."
+ },
+ "invalid-spell-targets": {
+  "text": "If a spell targets something it cannot affect (e.g. charm person on a believed humanoid that is secretly a vampire), nothing happens to the target but an expended spell slot stays expended. If the spell normally does nothing on a successful save, the invalid target appears to have succeeded (giving no hint of invalidity); otherwise you perceive the spell did nothing."
+ },
+ "areas-of-effect-on-a-grid": {
+  "text": "DMG baseline: originate at a square intersection; a circular area affects a square it covers at least half of. Two easier alternatives (pick one, do not combine): Template method - cut a shape to scale (5 feet = 1 inch; a 20-foot-radius fireball is an 8-inch circle) and lay it on the grid; any square entirely or partly covered is affected (without a grid, any miniature base overlapped). Token method - place a die/token in each 5-foot square: a token's square is in the area. Circles become squares (flame strike's 10-foot radius is a 20-foot-sided square); cones become rows of side- or corner-adjoining tokens from the origin, with other shapes similarly squared off (diagrams 2.3-2.6). Follow all PHB placement rules; caster-originated templates extend from the caster."
+ }
+}

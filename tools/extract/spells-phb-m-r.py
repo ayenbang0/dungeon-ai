@@ -24,6 +24,7 @@ CLASS_LIST_PAGES = range(207, 213)
 
 # Canonical M-R spell names (PHB chapter 11 description titles). Titles on the pages are matched to this set.
 CANONICAL_MR = [
+ "Mage Armor", "Mage Hand",
  "Magic Circle", "Magic Jar", "Magic Missile", "Magic Mouth", "Magic Weapon", "Major Image",
  "Mass Cure Wounds", "Mass Heal", "Mass Healing Word", "Mass Suggestion", "Maze",
  "Meld into Stone", "Melf's Acid Arrow", "Mending", "Message", "Meteor Swarm", "Mind Blank",
@@ -197,7 +198,13 @@ def clean_stat_text(t):
     t = norm_apos(t)
     for a, b in [("aclion", "action"), ("Componenls", "Components"), ("Concenlralion", "Concentration"),
                  ("Concentralion", "Concentration"), ("pieee", "piece"), ("minialure", "miniature"),
-                 ("wilh", "with"), ("feel", "feet"), ("minule", "minute"), ("SeI f", "Self"), ("seIf", "Self"), ("Cancentration", "Concentration"), ("spel1", "spell"), ("f1eece", "fleece"), ("lnstantaneous", "Instantaneous"), ("spellconsumes", "spell consumes"), ("lnstant", "Instant"), ("5elf", "Self"), ("5ight", "Sight"), ("aetion", "action"), ("aclion", "action"), ("Coneentration", "Concentration"), ("\\O minutes", "10 minutes"), ("1nstant", "Instant"), ("Concentration.", "Concentration,")]:
+                 ("wilh", "with"), ("feel", "feet"), ("minule", "minute"), ("SeI f", "Self"),
+                 ("seIf", "Self"), ("Cancentration", "Concentration"), ("spel1", "spell"),
+                 ("f1eece", "fleece"), ("lnstantaneous", "Instantaneous"),
+                 ("spellconsumes", "spell consumes"), ("lnstant", "Instant"), ("5elf", "Self"),
+                 ("5ight", "Sight"), ("aetion", "action"), ("aclion", "action"), ("actioo", "action"),
+                 ("Coneentration", "Concentration"), ("\\O minutes", "10 minutes"), ("1nstant", "Instant"),
+                 ("Concentration.", "Concentration,")]:
         t = t.replace(a, b)
     t = re.sub(r"\bV\.\s?S\.?", "V, S", t)
     t = re.sub(r"\bI\b", "1", t)  # OCR "I" for "1" in the stat line
@@ -244,6 +251,7 @@ def parse_stat(stat):
     if not (ct and rg and cp and du):
         raise ValueError(f"unparseable stat block: {flat[:200]!r}")
     ct, rg, cp, du = ct.group(1).strip(), rg.group(1).strip(), cp.group(1).strip(), du.group(1).strip()
+    cp = re.sub(r"\b5\b", "S", cp)  # OCR "5" for "S" in the Components line (a bare 5 is never a quantity here)
     v = bool(re.match(r"^(V|V,)", cp) or re.search(r"(^|[ ,])V([ ,.]|$)", cp.split("(")[0]))
     s = bool(re.search(r"(^|[ ,.])S([ ,.]|$)", cp.split("(")[0]))
     m = re.search(r"\((.*)\)\s*$", cp)
@@ -270,9 +278,9 @@ def build_entries():
                 # outside the M-R slice (titles A-L, S-Z); not an error
                 continue
             titles.append({"n": n, "ri": ri, "name": name, "subtitle": glued, "block": t})
-    # 2) keep the M-R slice: from Magic Circle to Rope Trick inclusive
+    # 2) keep the M-R slice: from Mage Armor to Rope Trick inclusive
     names = [t["name"] for t in titles]
-    i0, i1 = names.index("Magic Circle"), names.index("Rope Trick")
+    i0, i1 = names.index("Mage Armor"), names.index("Rope Trick")
     seq = titles[i0:i1 + 1]
     print(f"description titles in M-R slice: {len(seq)}")
     entries = []
@@ -321,21 +329,15 @@ def build_entries():
 CLASS_HDR = re.compile(r"\b(BARD|CLERIC|DRUID|PALADIN|RANGER|SORCERER|WARLOCK|WIZARD)\s*SPELLS\b")
 
 
-def class_segments():
-    """Yields (class_name, flat_text) for each class list, read in reading order over the class-list pages.
-    A class's segment runs from its 'X SPELLS' header to the next class header."""
+def list_blob():
+    """Whole text of the class-list pages (dump pp. 208-211; dump p. 207 is
+    empty in raw, so bard rows printed on PHB p. 207 are absent here)."""
     pages = {p["page"]: p for p in C.pages(BOOK)}
-    flat = []
+    parts = []
     for n in CLASS_LIST_PAGES:
-        for b in C.page_blocks_reading_order(pages[n], columns=2):
-            flat.append(b["text"])
-    text = "\n".join(flat)
-    hdrs = list(CLASS_HDR.finditer(text))
-    segs = []
-    for i, h in enumerate(hdrs):
-        end = hdrs[i + 1].start() if i + 1 < len(hdrs) else len(text)
-        segs.append((h.group(1).lower(), text[h.end():end]))
-    return segs
+        for b in sorted(pages[n]["blocks"], key=lambda b: (b["bbox"][1], b["bbox"][0])):
+            parts.append(b["text"])
+    return "\n".join(parts)
 
 
 def ocr_key(t):
@@ -345,23 +347,138 @@ def ocr_key(t):
     return re.sub(r"[^a-z]", "", t)
 
 
-def class_names_map():
-    """Maps each canonical M-R name to the set of classes whose list contains it."""
-    out = {n: set() for n in CANONICAL_MR}
-    for cls, seg in class_segments():
-        flat = ocr_key(seg)
-        for name in CANONICAL_MR:
-            if ocr_key(name) in flat:
-                out[name].add(cls)
-    return out
+# Class lists (PHB pp. 207-211) read off the printed pages: the raw text layer
+# wraps names across row blocks ("Protection" / "from Evil ..."), so raw
+# substring hits only prove presence, not attribution. Every name below with a
+# clean raw hit is presence-checked in build_unit; WRAPPED names are absent
+# from raw by construction (verified: zero ocr_key hits in the list blob).
+WRAPPED = {
+    "Magic Jar", "Mordenkainen's Faithful Hound", "Mordenkainen's Magnificent Mansion",
+    "Mordenkainen's Private Sanctum", "Otiluke's Freezing Sphere", "Otiluke's Resilient Sphere",
+    "Otto's Irresistible Dance", "Phantasmal Killer", "Prismatic Wall",
+    "Protection from Evil and Good", "Rary's Telepathic Bond",
+}
+CLASS_MAP = {
+    "mage armor": ["Sorcerer", "Wizard"],
+    "mage hand": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+    "magic circle": ["Cleric", "Paladin", "Warlock", "Wizard"],
+    "magic jar": ["Wizard"],
+    "magic missile": ["Sorcerer", "Wizard"],
+    "magic mouth": ["Bard", "Wizard"],
+    "magic weapon": ["Paladin", "Wizard"],
+    "major image": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+    "mass cure wounds": ["Bard", "Cleric", "Druid"],
+    "mass heal": ["Cleric"],
+    "mass healing word": ["Cleric"],
+    "mass suggestion": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+    "maze": ["Wizard"],
+    "meld into stone": ["Cleric", "Druid"],
+    "melf's acid arrow": ["Sorcerer", "Wizard"],
+    "mending": ["Bard", "Cleric", "Druid", "Sorcerer", "Wizard"],
+    "message": ["Bard", "Sorcerer", "Wizard"],
+    "meteor swarm": ["Sorcerer", "Wizard"],
+    "mind blank": ["Bard", "Wizard"],
+    "minor illusion": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+    "mirage arcane": ["Bard", "Druid", "Wizard"],
+    "mirror image": ["Sorcerer", "Warlock", "Wizard"],
+    "mislead": ["Bard", "Wizard"],
+    "misty step": ["Sorcerer", "Warlock", "Wizard"],
+    "modify memory": ["Bard", "Wizard"],
+    "moonbeam": ["Druid"],
+    "mordenkainen's faithful hound": ["Wizard"],
+    "mordenkainen's magnificent mansion": ["Bard", "Wizard"],
+    "mordenkainen's private sanctum": ["Wizard"],
+    "mordenkainen's sword": ["Bard", "Wizard"],
+    "move earth": ["Druid", "Sorcerer", "Wizard"],
+    "nondetection": ["Bard", "Ranger", "Wizard"],
+    "nystul's magic aura": ["Wizard"],
+    "otiluke's freezing sphere": ["Sorcerer", "Wizard"],
+    "otiluke's resilient sphere": ["Wizard"],
+    "otto's irresistible dance": ["Bard", "Wizard"],
+    "pass without trace": ["Druid", "Ranger"],
+    "passwall": ["Sorcerer", "Warlock", "Wizard"],
+    "phantasmal force": ["Bard", "Sorcerer", "Wizard"],
+    "phantasmal killer": ["Wizard"],
+    "phantom steed": ["Sorcerer", "Wizard"],
+    "planar ally": ["Cleric"],
+    "planar binding": ["Bard", "Cleric", "Druid", "Sorcerer", "Wizard"],
+    "plane shift": ["Cleric", "Druid", "Sorcerer", "Warlock", "Wizard"],
+    "plant growth": ["Bard", "Druid", "Ranger"],
+    "poison spray": ["Druid", "Sorcerer", "Warlock", "Wizard"],
+    "polymorph": ["Bard", "Druid", "Sorcerer", "Wizard"],
+    "power word heal": ["Bard", "Cleric", "Druid"],
+    "power word kill": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+    "power word stun": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+    "prayer of healing": ["Cleric"],
+    "prestidigitation": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+    "prismatic spray": ["Bard", "Sorcerer", "Wizard"],
+    "prismatic wall": ["Wizard"],
+    "produce flame": ["Druid"],
+    "programmed illusion": ["Bard", "Wizard"],
+    "project image": ["Bard", "Wizard"],
+    "protection from energy": ["Cleric", "Druid", "Ranger", "Sorcerer", "Wizard"],
+    "protection from evil and good": ["Cleric", "Paladin", "Warlock", "Wizard"],
+    "protection from poison": ["Cleric", "Druid", "Paladin", "Ranger"],
+    "purify food and drink": ["Cleric", "Druid", "Paladin"],
+    "raise dead": ["Bard", "Cleric", "Paladin"],
+    "rary's telepathic bond": ["Wizard"],
+    "ray of enfeeblement": ["Warlock", "Wizard"],
+    "ray of frost": ["Sorcerer", "Wizard"],
+    "ray of sickness": ["Cleric", "Sorcerer", "Wizard"],
+    "regenerate": ["Bard", "Cleric", "Druid"],
+    "reincarnate": ["Druid"],
+    "remove curse": ["Cleric", "Paladin", "Warlock", "Wizard"],
+    "resistance": ["Cleric", "Druid"],
+    "resurrection": ["Bard", "Cleric"],
+    "reverse gravity": ["Druid", "Sorcerer", "Wizard"],
+    "revivify": ["Cleric", "Paladin"],
+    "rope trick": ["Wizard"],
+}
 
 
-def class_list_names():
-    return {n for n, cs in class_names_map().items() if cs}
+def build_unit(es):
+    """Join raw-parsed entries with authored summaries and class lists, then write the unit file.
+    Every stat transcribed in the summary is cross-checked against the raw parse; any drift fails."""
+    sums = C.load_summaries(UNIT)
+    have = {e["name"] for e in es}
+    assert have == set(sums), f"summaries/parse mismatch: {sorted(set(sums) ^ have)}"
+    assert set(n.lower() for n in have) == set(CLASS_MAP), "CLASS_MAP coverage drift"
+    blob = ocr_key(list_blob())
+    for n in have:
+        if n in WRAPPED:
+            assert ocr_key(n) not in blob, f"{n}: unexpectedly present in raw"
+        else:
+            assert ocr_key(n) in blob, f"{n}: absent from class lists"
+    entries = []
+    for e in es:
+        sm = sums[e["name"]]
+        for k in ("level", "school", "castingTime", "range", "duration",
+                  "concentration", "ritual"):
+            assert e[k] == sm[k], (e["name"], k, repr(e[k]), repr(sm[k]))
+        assert e["v"] == sm["components"].get("v", False) and \
+            e["s"] == sm["components"].get("s", False), (e["name"], e["v"], e["s"], sm["components"])
+        comps = {"v": e["v"], "s": e["s"]}
+        if sm["components"].get("m"):
+            comps["m"] = sm["components"]["m"]  # free text is hand-transcribed; raw has OCR noise
+        assert ("m" in comps) == (e["material"] is not None), (e["name"], e["material"])
+        entry = {
+            "name": e["name"], "level": e["level"], "school": e["school"],
+            "castingTime": e["castingTime"], "ritual": e["ritual"], "range": e["range"],
+            "components": comps, "duration": e["duration"],
+            "concentration": e["concentration"],
+            "classes": CLASS_MAP[e["name"].lower()],
+            "summary": sm["summary"], "mechanics": sm.get("mechanics", {}),
+            "source": {"book": BOOK, "page": e["page"]},
+        }
+        if sm.get("higherLevels"):
+            entry["higherLevels"] = sm["higherLevels"]
+        entries.append(entry)
+    # expected = the book's own chapter-11 description titles in the M-R slice
+    C.write_unit(CATEGORY, UNIT, BOOKS, sorted(have), entries)
 
 
 if __name__ == "__main__":
-    mode = sys.argv[1] if len(sys.argv) > 1 else "probe"
+    mode = sys.argv[1] if len(sys.argv) > 1 else "build"
     es = build_entries()
     print(f"entries: {len(es)}")
     bad = [e for e in es if e["level"] is None or not e["school"] or not e["castingTime"] or not e["duration"]]
@@ -370,4 +487,7 @@ if __name__ == "__main__":
         print("BAD", e["name"], e["level"], e["school"], repr(e["castingTime"]), repr(e["duration"]))
     if mode == "probe":
         print("names missing from slice:", [n for n in CANONICAL_MR if n not in {e["name"] for e in es}])
-        print("class-list names:", len(class_list_names()))
+        blob = ocr_key(list_blob())
+        print("absent from lists:", sorted(n for n in CANONICAL_MR if ocr_key(n) not in blob))
+    else:
+        build_unit(es)

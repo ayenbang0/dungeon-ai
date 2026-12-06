@@ -44,7 +44,6 @@ PUA = re.compile(r"[\ue000-\uf8ff]")
 WS = re.compile(r"\s+")
 
 PAGES = {X: pages(X), T: pages(T)}
-WIDTH = {b: {p["page"]: p["width"] for p in PAGES[b]} for b in BOOKS}
 
 
 def clean(s):
@@ -55,65 +54,39 @@ def clean(s):
     return s
 
 
-def lines_in(book, p0, p1, smin=0.0, smax=99.0):
-    """Line-level rows: (page, x-center, y-center, size, bold, text)."""
-    out = []
+def page_w(book, page):
     for p in PAGES[book]:
-        if not (p0 <= p["page"] <= p1):
-            continue
-        for b in p["blocks"]:
-            s = b.get("size", 0)
-            if not (smin <= s <= smax):
-                continue
-            t = PUA.sub("", b["text"])
-            ls = [l.strip() for l in t.split("\n")]
-            ls = [l for l in ls if l]
-            if not ls:
-                continue
-            x0, y0, x1, y1 = b["bbox"]
-            h = (y1 - y0) / len(ls)
-            for i, l in enumerate(ls):
-                l = clean(l)
-                if l:
-                    out.append({"page": p["page"], "x": (x0 + x1) / 2,
-                                "y": y0 + (i + 0.5) * h, "size": s,
-                                "bold": b.get("bold", 0), "t": l})
-    return out
+        if p["page"] == page:
+            return p["width"]
+    return 612.0
 
 
+
+def norm_title(t):
+    t = unicodedata.normalize("NFKD", t or "")
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r"[^A-Z0-9]+", " ", t.upper()).strip()
 
 
 def numfix(t):
     t = t.replace("‑", "-").replace("–", "-").replace("—", "-").replace("−", "-")
     t = t.replace("‘", "'").replace("’", "'").replace("“", '"').replace("”", '"')
     t = re.sub(r"-\s+", "-", t)
-    t = re.sub(r"\bl(?=\\s*d\\d)", "1", t)
-    t = re.sub(r"\\b(\\d+)\\s*d\\s*(\\d+)\\b", r"\\1d\\2", t)
+    t = re.sub(r"\bl(?=\s*d\d)", "1", t)
+    t = re.sub(r"\b(\d+)\s*d\s*(\d+)\b", r"\1d\2", t)
     return t
-
-
-PAGES_W = {}
-
-
-def page_w(book, page):
-    if (book, page) not in PAGES_W:
-        for p in pages(book):
-            if p["page"] == page:
-                PAGES_W[(book, page)] = p["width"]
-                break
-    return PAGES_W.get((book, page), 612.0)
 
 
 def lines_in(book, p0, p1, smin=0.0, smax=99.0):
     """All text lines in page range with size filter: (page, y, x, size, text)."""
     out = []
-    for p in pages(book):
+    for p in PAGES[book]:
         if not (p0 <= p["page"] <= p1):
             continue
         for b in p["blocks"]:
             if not (smin <= b["size"] <= smax):
                 continue
-            for i, ln in enumerate(b["text"].split("\\n")):
+            for i, ln in enumerate(b["text"].split("\n")):
                 t = clean(ln)
                 if not t:
                     continue
@@ -124,7 +97,7 @@ def lines_in(book, p0, p1, smin=0.0, smax=99.0):
 
 def roll_pair(t):
     t = re.sub(r"^l(?= [a-z])", "1", t)
-    m = re.match(r"^(\\d+)(?:\\s*-\\s*(\\d+|00))?\\b\\s*(.*)$", t)
+    m = re.match(r"^(\d+)(?:\s*-\s*(\d+|00))?\b\s*(.*)$", t)
     if not m:
         return None
     lo = int(m.group(1))
@@ -150,8 +123,8 @@ def check_coverage(rows, lo, hi, tag):
 
 
 def subj(t):
-    t = re.sub(r"(\\w)-\\s+(\\w)", r"\\1\\2", t)
-    return re.sub(r"\\s+", " ", t).strip()
+    t = re.sub(r"(\w)-\s+(\w)", r"\1\2", t)
+    return re.sub(r"\s+", " ", t).strip()
 
 
 def walk_roll(seg):
@@ -187,8 +160,8 @@ def walk_roll_sides(book, seg):
 
 def join_cell(parts):
     s = " / ".join(p for p in parts if p)
-    s = re.sub(r"(\\w)- / (\\w)", r"\\1\\2", s)
-    return re.sub(r"\\s*/\\s*", " ", s).strip()
+    s = re.sub(r"(\w)- / (\w)", r"\1\2", s)
+    return re.sub(r"\s*/\s*", " ", s).strip()
 
 
 def dc_zip(seg, tag):
@@ -370,30 +343,30 @@ R("complex-traps", "Complex Traps", ["traps"], XG, 119, 119,
   tables=[{"kind": "grid", "name": "Complex Trap Experience Awards",
            "columns": ["Level", "Setback", "Dangerous", "Deadly"]}])
 R("example-complex-traps", "Example Complex Traps", ["traps"], XG, 119, 119)
-R("path-of-blades", "Path of Blades", ["traps", "complex-trap"], XG, 119, 121)
-R("sphere-of-crushing-doom", "Sphere of Crushing Doom", ["traps", "complex-trap"], XG, 121, 121)
+R("path-of-blades", "Path of Blades", ["traps", "complex-trap"], XG, 119, 120)
+R("sphere-of-crushing-doom", "Sphere of Crushing Doom", ["traps", "complex-trap"], XG, 120, 121)
 R("poisoned-tempest", "Poisoned Tempest", ["traps", "complex-trap"], XG, 121, 122,
-  tables=[{"kind": "roll", "name": "Tempest Effects", "die": 6}])
-R("designing-complex-traps", "Designing Complex Traps", ["traps"], XG, 122, 123)
+ tables=[{"kind": "roll", "name": "Tempest Effects", "die": 6}])
+R("designing-complex-traps", "Designing Complex Traps", ["traps"], XG, 122, 124)
 R("complex-traps-and-legendary-monsters", "Complex Traps and Legendary Monsters",
-  ["traps", "sidebar"], XG, 123, 123)
+ ["traps", "sidebar"], XG, 123, 124)
 # -- downtime
 R("downtime-revisited", "Downtime Revisited", ["downtime"], XG, 124, 124)
 R("rivals", "Rivals", ["downtime"], XG, 124, 125)
 ACTS = [
-    ("buying-a-magic-item", "Buying a Magic Item", 126, 127),
-    ("carousing", "Carousing", 127, 128),
-    ("crafting-an-item", "Crafting an Item", 128, 130),
-    ("crime", "Crime", 130, 130),
-    ("gambling", "Gambling", 130, 131),
-    ("pit-fighting", "Pit Fighting", 131, 131),
-    ("relaxation", "Relaxation", 131, 131),
-    ("religious-service", "Religious Service", 131, 132),
-    ("research", "Research", 132, 133),
-    ("scribing-a-spell-scroll", "Scribing a Spell Scroll", 133, 133),
-    ("selling-a-magic-item", "Selling a Magic Item", 133, 134),
-    ("training", "Training", 134, 134),
-    ("work", "Work", 134, 135),
+ ("buying-a-magic-item", "Buying a Magic Item", 127, 127),
+ ("carousing", "Carousing", 127, 128),
+ ("crafting-an-item", "Crafting an Item", 129, 131),
+ ("crime", "Crime", 131, 131),
+ ("gambling", "Gambling", 131, 132),
+ ("pit-fighting", "Pit Fighting", 132, 132),
+ ("relaxation", "Relaxation", 132, 132),
+ ("religious-service", "Religious Service", 132, 133),
+ ("research", "Research", 133, 134),
+ ("scribing-a-spell-scroll", "Scribing a Spell Scroll", 134, 134),
+ ("selling-a-magic-item", "Selling a Magic Item", 134, 135),
+ ("training", "Training", 135, 135),
+ ("work", "Work", 135, 135),
 ]
 for id, title, p0, p1 in ACTS:
     R(id, title, ["downtime", "downtime-activity"], XG, p0, p1,

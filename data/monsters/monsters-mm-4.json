@@ -101,6 +101,7 @@
   "Nycaloth",
   "Octopus",
   "Ogre Zombie",
+  "Owl",
   "Panther",
   "Phase Spider",
   "Poisonous Snake",
@@ -138,7 +139,6 @@
   "Sprite",
   "Spy",
   "Stirge",
-  "Succubus",
   "Succubus/Incubus",
   "Swarm of Bats",
   "Swarm of Beetles",
@@ -153,6 +153,7 @@
   "Tarrasque",
   "Thri-kreen",
   "Thug",
+  "Tiger",
   "Treant",
   "Tribal Warrior",
   "Troglodyte",
@@ -238,22 +239,50 @@
     {
      "name": "Snow Camouflage",
      "text": "Snow Camouflage."
-    },
+    }
+   ],
+   "actions": [
     {
      "name": "Multiattack",
      "text": "Multiattack."
     },
     {
      "name": "Claw",
-     "text": "Claw."
+     "text": "Claw: +11 to hit; reach 5 ft.; 2d6+7 slashing, 2d6 cold.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 11,
+      "damage": [
+       {
+        "dice": "2d6+7",
+        "type": "slashing"
+       },
+       {
+        "dice": "2d6",
+        "type": "cold"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": "plus  "
+     }
     },
     {
      "name": "Chilling Gaze",
-     "text": "Chilling Gaze."
+     "text": "Chilling Gaze: DC 18 con save.",
+     "save": {
+      "ability": "con",
+      "dc": 18
+     }
     },
     {
      "name": "Cold Breath (Recharge 6)",
-     "text": "Cold Breath (Recharge 6)."
+     "text": "Cold Breath (Recharge 6): DC 18 con save; 45 (10d8) cold damage, half on success.",
+     "save": {
+      "ability": "con",
+      "dc": 18,
+      "effect": "half damage on success"
+     },
+     "recharge": "6"
     }
    ]
   },
@@ -328,6 +357,126 @@
      }
     }
    ]
+  },
+  {
+   "name": "Androsphinx",
+   "source": {
+    "book": "monster-manual",
+    "page": 282
+   },
+   "size": "large",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "lawful neutral",
+   "ac": {
+    "value": 17,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 199,
+    "dice": "19d10+95"
+   },
+   "speed": {
+    "walk": 40,
+    "fly": 60
+   },
+   "abilities": {
+    "str": 22,
+    "dex": 10,
+    "con": 20,
+    "int": 16,
+    "wis": 18,
+    "cha": 23
+   },
+   "saves": {
+    "Dex": 6,
+    "Con": 11,
+    "I nt": 9,
+    "Wis": 10
+   },
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [
+    "charmed",
+    "frightened"
+   ],
+   "senses": [
+    "truesight 120 ft."
+   ],
+   "passivePerception": 20,
+   "languages": [
+    "Common",
+    "Sphinx"
+   ],
+   "cr": "17",
+   "xp": 18000,
+   "traits": [
+    {
+     "name": "Inscrutable",
+     "text": "Inscrutable."
+    },
+    {
+     "name": "Magic Weapons",
+     "text": "Magic Weapons."
+    }
+   ],
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 18,
+    "attackBonus": 10,
+    "atWill": [],
+    "perDay": {},
+    "bySlotLevel": {}
+   },
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Multiattack."
+    },
+    {
+     "name": "Claw",
+     "text": "Claw: +12 to hit; reach 5 ft.; 2d10+6 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 12,
+      "damage": [
+       {
+        "dice": "2d10+6",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    },
+    {
+     "name": "Roar (3/day)",
+     "text": "Roar (3/day): DC 18 wis save.",
+     "save": {
+      "ability": "wis",
+      "dc": 18
+     },
+     "recharge": "3/day"
+    }
+   ],
+   "legendary": {
+    "perRound": 3,
+    "actions": [
+     {
+      "name": "Claw Attack",
+      "text": "Claw Attack.",
+      "cost": 2
+     }
+    ]
+   },
+   "lair": {
+    "actions": [
+     {
+      "name": "Lair Rule",
+      "text": "Lair Rule. On initiative count 20 (losing initiative ties), the sphinx can take a lair action to cause one of the following magical effects; the sphinx can't use an effect again until it finishes a short or long rest: The flow of time is altered such that every creature in the lair must reroll initiative. The sphinx can choose not to reroll. • The effects of time are altered such that every crea- ture in the lair must succeed on a DC 15 Constitution saving throw or become 1d20 years older or younger (the sphinx's choice), but never any younger than 1 year old. A greater restoration spell can restore a crea- ture's age to normal. The flow of time within the lair is altered such that everything within moves up to 10 years forward or backward (sphinx's choice). Only the sphinx is imme- diately aware of the time change. A wish spell can return the caster and up to seven other creatures des- ignated by the caster to their normal time. The sphinx shifts itself and up to seven other crea- tures it can see within in its lair to another plane of existence. Once outside its lair, the sphinx can't use lair actions, but it can return to its lair as a bonus action on its turn, taking up to seven creatures with it."
+     }
+    ]
+   }
   },
   {
    "name": "Ape",
@@ -775,6 +924,74 @@
    ]
   },
   {
+   "name": "Awakened Tree",
+   "source": {
+    "book": "monster-manual",
+    "page": 318
+   },
+   "size": "huge",
+   "type": "plant",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 13,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 59,
+    "dice": "7d12+14"
+   },
+   "speed": {
+    "walk": 20
+   },
+   "abilities": {
+    "str": 19,
+    "dex": 6,
+    "con": 15,
+    "int": 10,
+    "wis": 10,
+    "cha": 7
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [
+    "bludgeoning",
+    "piercing"
+   ],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 10,
+   "languages": [
+    "one language known by its creator"
+   ],
+   "cr": "2",
+   "xp": 450,
+   "traits": [
+    {
+     "name": "False Appearance",
+     "text": "False Appearance."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Slam",
+     "text": "Slam: +6 to hit; reach 10 ft.; 3d6+4 bludgeoning.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "damage": [
+       {
+        "dice": "3d6+4",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "reach 10 ft."
+     }
+    }
+   ]
+  },
+  {
    "name": "Axe Beak",
    "source": {
     "book": "monster-manual",
@@ -965,6 +1182,82 @@
    ]
   },
   {
+   "name": "Bandit",
+   "source": {
+    "book": "monster-manual",
+    "page": 344
+   },
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "any race"
+   ],
+   "alignment": "any non-lawful alignment",
+   "ac": {
+    "value": 12,
+    "note": "leather armor"
+   },
+   "hp": {
+    "average": 11,
+    "dice": "2d8+2"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 11,
+    "dex": 12,
+    "con": 12,
+    "int": 10,
+    "wis": 10,
+    "cha": 10
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 10,
+   "languages": [
+    "any one language (usually Common)"
+   ],
+   "cr": "1/8",
+   "xp": 25,
+   "actions": [
+    {
+     "name": "Scimitar",
+     "text": "Scimitar: +3 to hit; reach 5 ft.; 1d6+1 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "damage": [
+       {
+        "dice": "1d6+1",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    },
+    {
+     "name": "Light Crossbow",
+     "text": "Light Crossbow: +3 to hit; range 80 ft.; 1d8+1 piercing.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 3,
+      "damage": [
+       {
+        "dice": "1d8+1",
+        "type": "piercing"
+       }
+      ],
+      "range": "range 80 ft."
+     }
+    }
+   ]
+  },
+  {
    "name": "Bandit Captain",
    "source": {
     "book": "monster-manual",
@@ -1108,10 +1401,23 @@
     {
      "name": "Keen Hearing",
      "text": "Keen Hearing."
-    },
+    }
+   ],
+   "actions": [
     {
      "name": "Bite",
-     "text": "Bite."
+     "text": "Bite: +0 to hit; reach 5 ft.; 1 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 0,
+      "damage": [
+       {
+        "dice": "1",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
     }
    ]
   },
@@ -1586,6 +1892,71 @@
      "save": {
       "ability": "con",
       "dc": 15
+     }
+    }
+   ]
+  },
+  {
+   "name": "Boar",
+   "source": {
+    "book": "monster-manual",
+    "page": 320
+   },
+   "size": "medium",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 11,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 11,
+    "dice": "2d8+2"
+   },
+   "speed": {
+    "walk": 40
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 11,
+    "con": 12,
+    "int": 2,
+    "wis": 9,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 9,
+   "languages": [
+    "-"
+   ],
+   "cr": "1/4",
+   "xp": 50,
+   "traits": [
+    {
+     "name": "Charge",
+     "text": "Charge."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Tusk",
+     "text": "Tusk: +3 to hit; reach 5 ft.; 1d6+1 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "damage": [
+       {
+        "dice": "1d6+1",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
      }
     }
    ]
@@ -2078,6 +2449,73 @@
    ]
   },
   {
+   "name": "Crocodile",
+   "source": {
+    "book": "monster-manual",
+    "page": 321
+   },
+   "size": "large",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 12,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 19,
+    "dice": "3d10+3"
+   },
+   "speed": {
+    "walk": 20,
+    "swim": 30
+   },
+   "abilities": {
+    "str": 15,
+    "dex": 10,
+    "con": 13,
+    "int": 2,
+    "wis": 10,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 10,
+   "languages": [
+    "-"
+   ],
+   "cr": "1/2",
+   "xp": 100,
+   "traits": [
+    {
+     "name": "Hold Breath",
+     "text": "Hold Breath."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Bite: +4 to hit; reach 5 ft.; 1d10+2 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "damage": [
+       {
+        "dice": "1d10+2",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": ", and the target is grappled (escape DC 12)"
+     }
+    }
+   ]
+  },
+  {
    "name": "Cult Fanatic",
    "source": {
     "book": "monster-manual",
@@ -2447,6 +2885,64 @@
       ],
       "reach": "reach 5 ft.",
       "extra": "plus  "
+     }
+    }
+   ]
+  },
+  {
+   "name": "Deer",
+   "source": {
+    "book": "monster-manual",
+    "page": 322
+   },
+   "size": "medium",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 13
+   },
+   "hp": {
+    "average": 4,
+    "dice": "1d8"
+   },
+   "speed": {
+    "walk": 50
+   },
+   "abilities": {
+    "str": 11,
+    "dex": 16,
+    "con": 11,
+    "int": 2,
+    "wis": 14,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 12,
+   "languages": [
+    "-"
+   ],
+   "cr": "0",
+   "xp": 10,
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Bite: +2 to hit; reach 5 ft.; 1d4 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 2,
+      "damage": [
+       {
+        "dice": "1d4",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft."
      }
     }
    ]
@@ -3336,6 +3832,71 @@
    ]
   },
   {
+   "name": "Giant Boar",
+   "source": {
+    "book": "monster-manual",
+    "page": 324
+   },
+   "size": "large",
+   "type": "giant",
+   "tags": [],
+   "alignment": "boar large beast, unaligned",
+   "ac": {
+    "value": 12,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 42,
+    "dice": "5d10+15"
+   },
+   "speed": {
+    "walk": 40
+   },
+   "abilities": {
+    "str": 17,
+    "dex": 10,
+    "con": 16,
+    "int": 2,
+    "wis": 7,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 8,
+   "languages": [
+    "-"
+   ],
+   "cr": "2",
+   "xp": 450,
+   "traits": [
+    {
+     "name": "Charge",
+     "text": "Charge."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Tusk",
+     "text": "Tusk: +5 to hit; reach 5 ft.; 2d6+3 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "2d6+3",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    }
+   ]
+  },
+  {
    "name": "Giant Centipede",
    "source": {
     "book": "monster-manual",
@@ -3544,6 +4105,96 @@
       ],
       "reach": "reach 5 ft.",
       "extra": ", and the target is grappled (escape DC 11)"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Giant Crocodile",
+   "source": {
+    "book": "monster-manual",
+    "page": 325
+   },
+   "size": "huge",
+   "type": "giant",
+   "tags": [],
+   "alignment": ". crocodile huge beast, unaligned",
+   "ac": {
+    "value": 14,
+    "note": "natural armo r"
+   },
+   "hp": {
+    "average": 85,
+    "dice": "9d12+27"
+   },
+   "speed": {
+    "walk": 30,
+    "swim": 50
+   },
+   "abilities": {
+    "str": 21,
+    "dex": 9,
+    "con": 17,
+    "int": 2,
+    "wis": 10,
+    "cha": 7
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 10,
+   "languages": [
+    "-"
+   ],
+   "cr": "5",
+   "xp": 1800,
+   "traits": [
+    {
+     "name": "Hold Breath",
+     "text": "Hold Breath."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Multiattack."
+    },
+    {
+     "name": "Bite",
+     "text": "Bite: +8 to hit; reach 5 ft.; 3d10+5 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "damage": [
+       {
+        "dice": "3d10+5",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": ", and the target is grappled (escape DC 16)"
+     }
+    },
+    {
+     "name": "Tail",
+     "text": "Tail: +8 to hit; reach 10 ft.; 2d8+5 bludgeoning.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "damage": [
+       {
+        "dice": "2d8+5",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "reach 10 ft."
+     },
+     "save": {
+      "ability": "str",
+      "dc": 16
      }
     }
    ]
@@ -3784,6 +4435,82 @@
    ]
   },
   {
+   "name": "Giant Frog",
+   "source": {
+    "book": "monster-manual",
+    "page": 326
+   },
+   "size": "medium",
+   "type": "giant",
+   "tags": [],
+   "alignment": "frog medium beast, unaligned",
+   "ac": {
+    "value": 11
+   },
+   "hp": {
+    "average": 18,
+    "dice": "4d8"
+   },
+   "speed": {
+    "walk": 30,
+    "swim": 30
+   },
+   "abilities": {
+    "str": 12,
+    "dex": 13,
+    "con": 11,
+    "int": 2,
+    "wis": 10,
+    "cha": 3
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 30 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "-"
+   ],
+   "cr": "1/4",
+   "xp": 50,
+   "traits": [
+    {
+     "name": "Amphibious",
+     "text": "Amphibious."
+    },
+    {
+     "name": "Standing Leap",
+     "text": "Standing Leap."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Bite: +3 to hit; reach 5 ft.; 1d6+1 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "damage": [
+       {
+        "dice": "1d6+1",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": ", and the target is grappled (escape DC 11)"
+     }
+    },
+    {
+     "name": "Swallow",
+     "text": "Swallow."
+    }
+   ]
+  },
+  {
    "name": "Giant Goat",
    "source": {
     "book": "monster-manual",
@@ -3960,10 +4687,21 @@
    ],
    "cr": "1/4",
    "xp": 50,
-   "traits": [
+   "actions": [
     {
      "name": "Bite",
-     "text": "Bite."
+     "text": "Bite: +4 to hit; reach 5 ft.; 1d8+2 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "damage": [
+       {
+        "dice": "1d8+2",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
     }
    ]
   },
@@ -4180,6 +4918,76 @@
       "ability": "con",
       "dc": 11,
       "effect": "half damage on success"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Giant Rat",
+   "source": {
+    "book": "monster-manual",
+    "page": 328
+   },
+   "size": "small",
+   "type": "giant",
+   "tags": [],
+   "alignment": "rat small beast, unaligned",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 7,
+    "dice": "2d6"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 7,
+    "dex": 15,
+    "con": 11,
+    "int": 2,
+    "wis": 10,
+    "cha": 4
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [
+    "-"
+   ],
+   "cr": "1/8",
+   "xp": 25,
+   "traits": [
+    {
+     "name": "Keen Smell",
+     "text": "Keen Smell."
+    },
+    {
+     "name": "Pack Tactics",
+     "text": "Pack Tactics."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Bite: +4 to hit; reach 5 ft.; 1d4+2 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft."
      }
     }
    ]
@@ -4665,6 +5473,71 @@
    ]
   },
   {
+   "name": "Giant Wasp",
+   "source": {
+    "book": "monster-manual",
+    "page": 330
+   },
+   "size": "medium",
+   "type": "giant",
+   "tags": [],
+   "alignment": "wasp medium beast, unaligned",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 13,
+    "dice": "3d8"
+   },
+   "speed": {
+    "walk": 10,
+    "fly": 50
+   },
+   "abilities": {
+    "str": 10,
+    "dex": 14,
+    "con": 10,
+    "int": 1,
+    "wis": 10,
+    "cha": 3
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 10,
+   "languages": [
+    "-"
+   ],
+   "cr": "1/2",
+   "xp": 100,
+   "actions": [
+    {
+     "name": "Sting",
+     "text": "Sting: +4 to hit; reach 5 ft.; 1d6+2 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": ", and the target must make a DC 11 Constitution saving throw, taking   on a failed save,  on a successful one"
+     },
+     "save": {
+      "ability": "con",
+      "dc": 11,
+      "effect": "half damage on success"
+     }
+    }
+   ]
+  },
+  {
    "name": "Giant Weasel",
    "source": {
     "book": "monster-manual",
@@ -4809,6 +5682,114 @@
       "dc": 11,
       "effect": "half damage on success"
      }
+    }
+   ]
+  },
+  {
+   "name": "Gladiator",
+   "source": {
+    "book": "monster-manual",
+    "page": 347
+   },
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "any race"
+   ],
+   "alignment": "any alignment",
+   "ac": {
+    "value": 16,
+    "note": "studded leather, shield"
+   },
+   "hp": {
+    "average": 112,
+    "dice": "15d8+45"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 15,
+    "con": 16,
+    "int": 10,
+    "wis": 12,
+    "cha": 15
+   },
+   "saves": {
+    "Str": 7,
+    "Dex": 5,
+    "Con": 6
+   },
+   "skills": {
+    "Athletics": 10,
+    "Intimidation": 5
+   },
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 11,
+   "languages": [
+    "any one language (usually Common)"
+   ],
+   "cr": "5",
+   "xp": 1800,
+   "traits": [
+    {
+     "name": "Brave",
+     "text": "Brave."
+    },
+    {
+     "name": "Brute",
+     "text": "Brute."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Multiattack."
+    },
+    {
+     "name": "Spear",
+     "text": "Spear: +7 to hit; reach 5 ft.; 2d6+4 piercing.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 7,
+      "damage": [
+       {
+        "dice": "2d6+4",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": ", or   if used with two hands to make a melee attack"
+     }
+    },
+    {
+     "name": "Shield Bash",
+     "text": "Shield Bash: +7 to hit; reach 5 ft.; 2d4+4 bludgeoning.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "damage": [
+       {
+        "dice": "2d4+4",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "reach 5 ft."
+     },
+     "save": {
+      "ability": "str",
+      "dc": 15
+     }
+    }
+   ],
+   "reactions": [
+    {
+     "name": "Parry",
+     "text": "Parry."
     }
    ]
   },
@@ -5213,6 +6194,119 @@
    ]
   },
   {
+   "name": "Gynosphinx",
+   "source": {
+    "book": "monster-manual",
+    "page": 283
+   },
+   "size": "large",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "lawful neutral",
+   "ac": {
+    "value": 17,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 136,
+    "dice": "16d10+48"
+   },
+   "speed": {
+    "walk": 40,
+    "fly": 60
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 15,
+    "con": 16,
+    "int": 18,
+    "wis": 18,
+    "cha": 18
+   },
+   "saves": {},
+   "skills": {
+    "Arcana": 14,
+    "History": 14,
+    "Perception": 9,
+    "Religion": 9
+   },
+   "resistances": [],
+   "immunities": [
+    "psychic"
+   ],
+   "conditionImmunities": [
+    "charmed",
+    "frighten ed"
+   ],
+   "senses": [
+    "truesight 120 ft."
+   ],
+   "passivePerception": 19,
+   "languages": [
+    "Common",
+    "Sphinx"
+   ],
+   "cr": "11",
+   "xp": 7200,
+   "traits": [
+    {
+     "name": "Inscrutable",
+     "text": "Inscrutable."
+    },
+    {
+     "name": "Magic Weapons",
+     "text": "Magic Weapons."
+    }
+   ],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 17,
+    "casterLevel": 9,
+    "atWill": [],
+    "perDay": {},
+    "bySlotLevel": {}
+   },
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Multiattack."
+    },
+    {
+     "name": "Claw",
+     "text": "Claw: +9 to hit; reach 5 ft.; 2d8+4 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "damage": [
+       {
+        "dice": "2d8+4",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    }
+   ],
+   "legendary": {
+    "perRound": 3,
+    "actions": [
+     {
+      "name": "Claw Attack",
+      "text": "Claw Attack.",
+      "cost": 2
+     }
+    ]
+   },
+   "lair": {
+    "actions": [
+     {
+      "name": "Lair Rule",
+      "text": "Lair Rule. On initiative count 20 (losing initiative ties), the sphinx can take a lair action to cause one of the following magical effects; the sphinx can't use an effect again until it finishes a short or long rest: The flow of time is altered such that every creature in the lair must reroll initiative. The sphinx can choose not to reroll. • The effects of time are altered such that every crea- ture in the lair must succeed on a DC 15 Constitution saving throw or become 1d20 years older or younger (the sphinx's choice), but never any younger than 1 year old. A greater restoration spell can restore a crea- ture's age to normal. The flow of time within the lair is altered such that everything within moves up to 10 years forward or backward (sphinx's choice). Only the sphinx is imme- diately aware of the time change. A wish spell can return the caster and up to seven other creatures des- ignated by the caster to their normal time. The sphinx shifts itself and up to seven other crea- tures it can see within in its lair to another plane of existence. Once outside its lair, the sphinx can't use lair actions, but it can return to its lair as a bonus action on its turn, taking up to seven creatures with it."
+     }
+    ]
+   }
+  },
+  {
    "name": "Hawk",
    "source": {
     "book": "monster-manual",
@@ -5473,6 +6567,82 @@
       "damage": [
        {
         "dice": "1d4-1",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    }
+   ]
+  },
+  {
+   "name": "Killer Whale",
+   "source": {
+    "book": "monster-manual",
+    "page": 332
+   },
+   "size": "huge",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 12,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 90,
+    "dice": "12d12+12"
+   },
+   "speed": {
+    "walk": 0,
+    "swim": 60
+   },
+   "abilities": {
+    "str": 19,
+    "dex": 10,
+    "con": 13,
+    "int": 3,
+    "wis": 12,
+    "cha": 7
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "blindsight 120 ft."
+   ],
+   "passivePerception": 13,
+   "languages": [
+    "-"
+   ],
+   "cr": "3",
+   "xp": 700,
+   "traits": [
+    {
+     "name": "Echolocation",
+     "text": "Echolocation."
+    },
+    {
+     "name": "Hold Breath",
+     "text": "Hold Breath."
+    },
+    {
+     "name": "Keen Hearing",
+     "text": "Keen Hearing."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Bite: +6 to hit; reach 5 ft.; 5d6+4 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "damage": [
+       {
+        "dice": "5d6+4",
         "type": "piercing"
        }
       ],
@@ -6010,18 +7180,6 @@
     {
      "name": "Magic Weapons",
      "text": "Magic Weapons."
-    },
-    {
-     "name": "ACTIONS j Multiattack",
-     "text": "ACTIONS j Multiattack."
-    },
-    {
-     "name": "Claws",
-     "text": "Claws."
-    },
-    {
-     "name": "Teleport",
-     "text": "Teleport."
     }
    ],
    "spellcasting": {
@@ -6030,7 +7188,32 @@
     "atWill": [],
     "perDay": {},
     "bySlotLevel": {}
-   }
+   },
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Multiattack."
+    },
+    {
+     "name": "Claws",
+     "text": "Claws: +7 to hit; reach 5 ft.; 2d4+4 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "damage": [
+       {
+        "dice": "2d4+4",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    },
+    {
+     "name": "Teleport",
+     "text": "Teleport."
+    }
+   ]
   },
   {
    "name": "Minotaur Skeleton",
@@ -6511,6 +7694,77 @@
        {
         "dice": "2d8+4",
         "type": "bludgeoning"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    }
+   ]
+  },
+  {
+   "name": "Owl",
+   "source": {
+    "book": "monster-manual",
+    "page": 334
+   },
+   "size": "tiny",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 11
+   },
+   "hp": {
+    "average": 1,
+    "dice": "1d4-1"
+   },
+   "speed": {
+    "walk": 5,
+    "fly": 60
+   },
+   "abilities": {
+    "str": 3,
+    "dex": 13,
+    "con": 8,
+    "int": 2,
+    "wis": 12,
+    "cha": 7
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 120 ft."
+   ],
+   "passivePerception": 13,
+   "languages": [
+    "-"
+   ],
+   "cr": "0",
+   "xp": 10,
+   "traits": [
+    {
+     "name": "Flyby",
+     "text": "Flyby."
+    },
+    {
+     "name": "Keen Hearing and Sight",
+     "text": "Keen Hearing and Sight."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Talons",
+     "text": "Talons: +3 to hit; reach 5 ft.; 1 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "damage": [
+       {
+        "dice": "1",
+        "type": "slashing"
        }
       ],
       "reach": "reach 5 ft."
@@ -7727,7 +8981,7 @@
     },
     {
      "name": "Tendril",
-     "text": "Tendril."
+     "text": "Tendril: +7 to hit; reach 50 ft.."
     },
     {
      "name": "Reel",
@@ -8187,18 +9441,6 @@
     {
      "name": "Shark Telepathy",
      "text": "Shark Telepathy."
-    },
-    {
-     "name": "Multiattack",
-     "text": "Multiattack."
-    },
-    {
-     "name": "Bite",
-     "text": "Bite."
-    },
-    {
-     "name": "Claws",
-     "text": "Claws."
     }
    ],
    "spellcasting": {
@@ -8209,7 +9451,43 @@
     "atWill": [],
     "perDay": {},
     "bySlotLevel": {}
-   }
+   },
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Multiattack."
+    },
+    {
+     "name": "Bite",
+     "text": "Bite: +3 to hit; reach 5 ft.; 1d4+1 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "damage": [
+       {
+        "dice": "1d4+1",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    },
+    {
+     "name": "Claws",
+     "text": "Claws: +3 to hit; reach 5 ft.; 1d4+1 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "damage": [
+       {
+        "dice": "1d4+1",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    }
+   ]
   },
   {
    "name": "Salamander",
@@ -8462,18 +9740,39 @@
     {
      "name": "False Appearance",
      "text": "False Appearance."
-    },
+    }
+   ],
+   "actions": [
     {
      "name": "Multiattack",
      "text": "Multiattack."
     },
     {
      "name": "Claw",
-     "text": "Claw."
+     "text": "Claw: +3 to hit; reach 5 ft.; 2d4+1 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "damage": [
+       {
+        "dice": "2d4+1",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     },
+     "save": {
+      "ability": "wis",
+      "dc": 11
+     }
     },
     {
      "name": "Terrifying Glare",
-     "text": "Terrifying Glare."
+     "text": "Terrifying Glare: DC 11 wis save.",
+     "save": {
+      "ability": "wis",
+      "dc": 11
+     }
     }
    ]
   },
@@ -8978,14 +10277,35 @@
    ],
    "cr": "1/4",
    "xp": 50,
-   "traits": [
+   "actions": [
     {
      "name": "Shortsword",
-     "text": "Shortsword."
+     "text": "Shortsword: +4 to hit; reach 5 ft.; 1d6+2 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
     },
     {
      "name": "Shortbow",
-     "text": "Shortbow."
+     "text": "Shortbow: +4 to hit; 1d6+2 piercing.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 4,
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "piercing"
+       }
+      ]
+     }
     }
    ]
   },
@@ -9450,10 +10770,22 @@
    ],
    "cr": "1/8",
    "xp": 25,
-   "traits": [
+   "actions": [
     {
      "name": "Blood Drain",
-     "text": "Blood Drain."
+     "text": "Blood Drain: +5 to hit; reach 5 ft.; 1d4+3 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d4+3",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": ", and the stirge attaches to the target"
+     }
     }
    ]
   },
@@ -9518,22 +10850,124 @@
     {
      "name": "Shapechanger",
      "text": "Shapechanger."
-    },
+    }
+   ],
+   "actions": [
     {
      "name": "Claw (Fiend Form Only)",
-     "text": "Claw (Fiend Form Only)."
+     "text": "Claw (Fiend Form Only): +5 to hit; reach 5 ft.; 1d6+3 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
     },
     {
      "name": "Charm",
-     "text": "Charm."
+     "text": "Charm: DC 15 wis save.",
+     "save": {
+      "ability": "wis",
+      "dc": 15
+     }
     },
     {
      "name": "Draining Kiss",
-     "text": "Draining Kiss."
+     "text": "Draining Kiss: DC 15 con save; 32 (5d10 + 5) psychic damage, half on success.",
+     "save": {
+      "ability": "con",
+      "dc": 15,
+      "effect": "half damage on success"
+     }
     },
     {
      "name": "Etherealness",
      "text": "Etherealness."
+    }
+   ]
+  },
+  {
+   "name": "Swarm of Bats",
+   "source": {
+    "book": "monster-manual",
+    "page": 338
+   },
+   "size": "medium",
+   "type": "swarm",
+   "tags": [],
+   "alignment": "of bats medium swarm of tiny beasts, unaligned",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 22,
+    "dice": "5d8"
+   },
+   "speed": {
+    "walk": 0,
+    "fly": 30
+   },
+   "abilities": {
+    "str": 5,
+    "dex": 15,
+    "con": 10,
+    "int": 2,
+    "wis": 12,
+    "cha": 4
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+   ],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "blindsight 60 ft."
+   ],
+   "passivePerception": 11,
+   "languages": [
+    "-"
+   ],
+   "cr": "1/4",
+   "xp": 50,
+   "traits": [
+    {
+     "name": "Echolocation",
+     "text": "Echolocation."
+    },
+    {
+     "name": "Keen Hearing",
+     "text": "Keen Hearing."
+    },
+    {
+     "name": "Swarm",
+     "text": "Swarm."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bites",
+     "text": "Bites: +4 to hit; reach 0 ft.; 2d4 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "damage": [
+       {
+        "dice": "2d4",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 0 ft.",
+      "extra": ", or   if the swarm has half of its hit points or fewer"
+     }
     }
    ]
   },
@@ -10520,6 +11954,90 @@
    ]
   },
   {
+   "name": "Tiger",
+   "source": {
+    "book": "monster-manual",
+    "page": 340
+   },
+   "size": "large",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 37,
+    "dice": "5d10+10"
+   },
+   "speed": {
+    "walk": 40
+   },
+   "abilities": {
+    "str": 17,
+    "dex": 15,
+    "con": 14,
+    "int": 3,
+    "wis": 12,
+    "cha": 8
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft.",
+    "anguages-"
+   ],
+   "passivePerception": 131,
+   "languages": [],
+   "cr": "1",
+   "xp": 200,
+   "traits": [
+    {
+     "name": "Keen Smell",
+     "text": "Keen Smell."
+    },
+    {
+     "name": "Pounce",
+     "text": "Pounce."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Bite: +5 to hit; reach 5 ft.; 1d10+3 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d10+3",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    },
+    {
+     "name": "Claw",
+     "text": "Claw: +5 to hit; reach 5 ft.; 1d8+3 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d8+3",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    }
+   ]
+  },
+  {
    "name": "Treant",
    "source": {
     "book": "monster-manual",
@@ -10615,6 +12133,74 @@
      "name": "Animate Trees (1/day)",
      "text": "Animate Trees (1/day).",
      "recharge": "1/day"
+    }
+   ]
+  },
+  {
+   "name": "Tribal Warrior",
+   "source": {
+    "book": "monster-manual",
+    "page": 351
+   },
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "any race"
+   ],
+   "alignment": "any alignment",
+   "ac": {
+    "value": 12,
+    "note": "hide armor"
+   },
+   "hp": {
+    "average": 11,
+    "dice": "2d8+2"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 11,
+    "con": 12,
+    "int": 8,
+    "wis": 11,
+    "cha": 8
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 10,
+   "languages": [
+    "any one language"
+   ],
+   "cr": "1/8",
+   "xp": 25,
+   "traits": [
+    {
+     "name": "Pack Tactics",
+     "text": "Pack Tactics."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Spear",
+     "text": "Spear: +3 to hit; reach 5 ft.; 1d6+1 piercing.",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 3,
+      "damage": [
+       {
+        "dice": "1d6+1",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": ", or   if used with two hands to make a melee attack"
+     }
     }
    ]
   },
@@ -10961,8 +12547,328 @@
     {
      "name": "Confusing Gaze",
      "text": "Confusing Gaze."
+    },
+    {
+     "name": "Tunneler",
+     "text": "Tunneler."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Multiattack."
+    },
+    {
+     "name": "Claw",
+     "text": "Claw: +8 to hit; reach 5 ft.; 1d8+5 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "damage": [
+       {
+        "dice": "1d8+5",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    },
+    {
+     "name": "Mandibles",
+     "text": "Mandibles: +8 to hit; reach 5 ft.; 2d8+5 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "damage": [
+       {
+        "dice": "2d8+5",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
     }
    ]
+  },
+  {
+   "name": "Unicorn",
+   "source": {
+    "book": "monster-manual",
+    "page": 295
+   },
+   "size": "large",
+   "type": "celestial",
+   "tags": [],
+   "alignment": "lawful good",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 67,
+    "dice": "9d10+18"
+   },
+   "speed": {
+    "walk": 50
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 14,
+    "con": 15,
+    "int": 11,
+    "wis": 17,
+    "cha": 16
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [
+    "charmed",
+    "paralyzed",
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 13,
+   "languages": [
+    "Celestial",
+    "Elvish",
+    "Sylvan",
+    "telepathy 60ft."
+   ],
+   "cr": "5",
+   "xp": 1800,
+   "traits": [
+    {
+     "name": "Charge",
+     "text": "Charge."
+    },
+    {
+     "name": "Innate Spel/casting",
+     "text": "Innate Spel/casting."
+    },
+    {
+     "name": "Magic Resistance",
+     "text": "Magic Resistance."
+    },
+    {
+     "name": "Magic Weapons",
+     "text": "Magic Weapons."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Multiattack."
+    },
+    {
+     "name": "Hooves",
+     "text": "Hooves: +7 to hit; reach 5 ft.; 2d6+4 bludgeoning.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "damage": [
+       {
+        "dice": "2d6+4",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    },
+    {
+     "name": "Horn",
+     "text": "Horn: +7 to hit; reach 5 ft.; 1d8+4 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "damage": [
+       {
+        "dice": "1d8+4",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    },
+    {
+     "name": "Healing Touch (3/day)",
+     "text": "Healing Touch (3/day).",
+     "recharge": "3/day"
+    },
+    {
+     "name": "Teleport (1/day)",
+     "text": "Teleport (1/day).",
+     "recharge": "1/day"
+    }
+   ],
+   "legendary": {
+    "perRound": 3,
+    "actions": [
+     {
+      "name": "Hooves",
+      "text": "Hooves.",
+      "cost": 2
+     }
+    ]
+   }
+  },
+  {
+   "name": "Vampire",
+   "source": {
+    "book": "monster-manual",
+    "page": 298
+   },
+   "size": "medium",
+   "type": "undead",
+   "tags": [
+    "shapechanger"
+   ],
+   "alignment": "lawful evil",
+   "ac": {
+    "value": 16,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 144,
+    "dice": "17d8+68"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 18,
+    "con": 18,
+    "int": 17,
+    "wis": 15,
+    "cha": 18
+   },
+   "saves": {
+    "Dex": 9,
+    "Wis": 7,
+    "Cha": 9
+   },
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 120 ft."
+   ],
+   "passivePerception": 17,
+   "languages": [
+    "the languages it knew in life"
+   ],
+   "cr": "13",
+   "xp": 10000,
+   "traits": [
+    {
+     "name": "Shapechanger",
+     "text": "Shapechanger."
+    },
+    {
+     "name": "Legendary Resistance (3/day)",
+     "text": "Legendary Resistance (3/day)."
+    },
+    {
+     "name": "Misty Escape",
+     "text": "Misty Escape."
+    },
+    {
+     "name": "Regeneration",
+     "text": "Regeneration."
+    },
+    {
+     "name": "Spider Climb",
+     "text": "Spider Climb."
+    },
+    {
+     "name": "Vampire Weaknesses",
+     "text": "Vampire Weaknesses."
+    },
+    {
+     "name": "Forbiddance",
+     "text": "Forbiddance."
+    },
+    {
+     "name": "Harmed by Running Water",
+     "text": "Harmed by Running Water."
+    },
+    {
+     "name": "Stake to the Heart",
+     "text": "Stake to the Heart."
+    },
+    {
+     "name": "Sunlight Hypersensitivity",
+     "text": "Sunlight Hypersensitivity."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack (Vampire Form Only)",
+     "text": "Multiattack (Vampire Form Only)."
+    },
+    {
+     "name": "Unarmed Strike (Vampire Form Only)",
+     "text": "Unarmed Strike (Vampire Form Only): +9 to hit; reach 5 ft.; 1d8+4 bludgeoning.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "damage": [
+       {
+        "dice": "1d8+4",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    },
+    {
+     "name": "Bite (Bat or Vampire Form Only)",
+     "text": "Bite (Bat or Vampire Form Only): +9 to hit; reach 5 ft.; 1d6+4 piercing, 3d6 necrotic.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "damage": [
+       {
+        "dice": "1d6+4",
+        "type": "piercing"
+       },
+       {
+        "dice": "3d6",
+        "type": "necrotic"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": "plus"
+     }
+    },
+    {
+     "name": "Charm",
+     "text": "Charm: DC 17 wis save.",
+     "save": {
+      "ability": "wis",
+      "dc": 17
+     }
+    },
+    {
+     "name": "Children of the Night (1/day)",
+     "text": "Children of the Night (1/day).",
+     "recharge": "1/day"
+    }
+   ],
+   "legendary": {
+    "perRound": 3,
+    "actions": [
+     {
+      "name": "Move",
+      "text": "Move.",
+      "cost": 2
+     }
+    ]
+   }
   },
   {
    "name": "Vampire Spawn",
@@ -11889,6 +13795,78 @@
    ]
   },
   {
+   "name": "Worg",
+   "source": {
+    "book": "monster-manual",
+    "page": 342
+   },
+   "size": "large",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 13,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 26,
+    "dice": "4d10+4"
+   },
+   "speed": {
+    "walk": 50
+   },
+   "abilities": {
+    "str": 16,
+    "dex": 13,
+    "con": 13,
+    "int": 7,
+    "wis": 11,
+    "cha": 8
+   },
+   "saves": {},
+   "skills": {},
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "Goblin",
+    "Worg"
+   ],
+   "cr": "1/2",
+   "xp": 100,
+   "traits": [
+    {
+     "name": "Keen Hearing and Smell",
+     "text": "Keen Hearing and Smell."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "text": "Bite: +5 to hit; reach 5 ft.; 2d6+3 piercing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "2d6+3",
+        "type": "piercing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     },
+     "save": {
+      "ability": "str",
+      "dc": 13
+     }
+    }
+   ]
+  },
+  {
    "name": "Wraith",
    "source": {
     "book": "monster-manual",
@@ -12469,50 +14447,6 @@
     {
      "name": "Malison Type",
      "text": "Malison Type."
-    },
-    {
-     "name": "Multiattack (Yuan-ti Form Only)",
-     "text": "Multiattack (Yuan-ti Form Only)."
-    },
-    {
-     "name": "Bite",
-     "text": "Bite."
-    },
-    {
-     "name": "Scimitar (Yuan-ti Form Only)",
-     "text": "Scimitar (Yuan-ti Form Only)."
-    },
-    {
-     "name": "Longbow (Yuan-ti Form Only)",
-     "text": "Longbow (Yuan-ti Form Only)."
-    },
-    {
-     "name": "Multiattack (Yuan-ti Form Only)",
-     "text": "Multiattack (Yuan-ti Form Only)."
-    },
-    {
-     "name": "Bite",
-     "text": "Bite."
-    },
-    {
-     "name": "Multiattack (Yuan-ti Form Only)",
-     "text": "Multiattack (Yuan-ti Form Only)."
-    },
-    {
-     "name": "Bite (Snake Form Only)",
-     "text": "Bite (Snake Form Only)."
-    },
-    {
-     "name": "Constrict",
-     "text": "Constrict."
-    },
-    {
-     "name": "Scimitar (Yuan-ti Form Only)",
-     "text": "Scimitar (Yuan-ti Form Only)."
-    },
-    {
-     "name": "Longbow (Yuan-ti Form Only)",
-     "text": "Longbow (Yuan-ti Form Only)."
     }
    ],
    "spellcasting": {
@@ -12521,7 +14455,162 @@
     "atWill": [],
     "perDay": {},
     "bySlotLevel": {}
-   }
+   },
+   "actions": [
+    {
+     "name": "Multiattack (Yuan-ti Form Only)",
+     "text": "Multiattack (Yuan-ti Form Only)."
+    },
+    {
+     "name": "Bite",
+     "text": "Bite: +5 to hit; reach 5 ft.; 1d4+3 piercing, 2d6 poison.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d4+3",
+        "type": "piercing"
+       },
+       {
+        "dice": "2d6",
+        "type": "poison"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": "plus  "
+     }
+    },
+    {
+     "name": "Scimitar (Yuan-ti Form Only)",
+     "text": "Scimitar (Yuan-ti Form Only): +5 to hit; reach 5 ft.; 1d6+3 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    },
+    {
+     "name": "Longbow (Yuan-ti Form Only)",
+     "text": "Longbow (Yuan-ti Form Only): +4 to hit; range 150/600 ft.; 1d8+2 piercing, 2d6 poison.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 4,
+      "damage": [
+       {
+        "dice": "1d8+2",
+        "type": "piercing"
+       },
+       {
+        "dice": "2d6",
+        "type": "poison"
+       }
+      ],
+      "range": "range 150/600 ft.",
+      "extra": "plus"
+     }
+    },
+    {
+     "name": "Multiattack (Yuan-ti Form Only)",
+     "text": "Multiattack (Yuan-ti Form Only)."
+    },
+    {
+     "name": "Bite",
+     "text": "Bite: +5 to hit; reach 5 ft.; 1d4+3 piercing, 2d6 poison.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d4+3",
+        "type": "piercing"
+       },
+       {
+        "dice": "2d6",
+        "type": "poison"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": "plus"
+     }
+    },
+    {
+     "name": "Multiattack (Yuan-ti Form Only)",
+     "text": "Multiattack (Yuan-ti Form Only)."
+    },
+    {
+     "name": "Bite (Snake Form Only)",
+     "text": "Bite (Snake Form Only): +5 to hit; reach 5 ft.; 1d4+3 piercing, 2d6 poison.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d4+3",
+        "type": "piercing"
+       },
+       {
+        "dice": "2d6",
+        "type": "poison"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": "plus  "
+     }
+    },
+    {
+     "name": "Constrict",
+     "text": "Constrict: +5 to hit; reach 5 ft.; 2d6+3 bludgeoning.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "2d6+3",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "reach 5 ft.",
+      "extra": ", and the target is grappled (escape DC 13)"
+     }
+    },
+    {
+     "name": "Scimitar (Yuan-ti Form Only)",
+     "text": "Scimitar (Yuan-ti Form Only): +5 to hit; reach 5 ft.; 1d6+3 slashing.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "slashing"
+       }
+      ],
+      "reach": "reach 5 ft."
+     }
+    },
+    {
+     "name": "Longbow (Yuan-ti Form Only)",
+     "text": "Longbow (Yuan-ti Form Only): +4 to hit; range 150/600 ft.; 1d8+2 piercing.",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 4,
+      "damage": [
+       {
+        "dice": "1d8+2",
+        "type": "piercing"
+       }
+      ],
+      "range": "range 150/600 ft."
+     }
+    }
+   ]
   },
   {
    "name": "Yuan-ti Pureblood",

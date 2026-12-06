@@ -106,7 +106,6 @@
   "Retriever",
   "Rot troll",
   "Rutterkin",
-  "Sacred statue",
   "Shadow dancer",
   "Sibriex",
   "Skulk",
@@ -382,7 +381,7 @@
     },
     {
      "name": "Pseudopod",
-     "text": "Melee Weapon Attack: +7 to hit, reach S ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage plus S (2d4) psychic damage.",
+     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage plus S (2d4) psychic damage.",
      "attack": {
       "kind": "melee",
       "toHit": 7,
@@ -392,6 +391,7 @@
         "type": "bludgeoning"
        }
       ],
+      "reach": "5 ft.",
       "extra": "plus S (2d4) psychic damage."
      }
     },
@@ -476,7 +476,19 @@
     },
     {
      "name": "Flail",
-     "text": "Me/ee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) bludgeoning damage."
+     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) bludgeoning damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "damage": [
+       {
+        "dice": "1d8+4",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Lightning Strike",
@@ -956,11 +968,35 @@
     },
     {
      "name": "Hooves",
-     "text": "Melee Weapon Attack: +8 to hit, reach S ft., one target. Hit: 12 (2d6 + S) bludgeoning damage."
+     "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12 (2d6 + S) bludgeoning damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "damage": [
+       {
+        "dice": "2d6+5",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Claws",
-     "text": "Melee Weapon Attack: +8 to hit, reach S ft., one target. Hit: 10 (2d4 + 5) slashing damage."
+     "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 10 (2d4 + 5) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "damage": [
+       {
+        "dice": "2d4+5",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Serrated Tail",
@@ -1107,7 +1143,19 @@
     },
     {
      "name": "Claw",
-     "text": "Melee Weapon Attack:+ 16 to hit, reach 20 ft., one target. Hit: 19 (3d6 + 9) slashing damage."
+     "text": "Melee Weapon Attack:+ 16 to hit, reach 20 ft., one target. Hit: 19 (3d6 + 9) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 16,
+      "damage": [
+       {
+        "dice": "3d6+9",
+        "type": "slashing"
+       }
+      ],
+      "reach": "20 ft.",
+      "extra": "."
+     }
     }
    ],
    "legendary": {
@@ -1120,7 +1168,12 @@
      {
       "name": "Donjon Visit",
       "text": "One creature that is Huge or smaller that the astral dreadnought can see within 60 feet of it must succeed on a DC 19 Charisma saving throw or be magically teleported to an unoccupied space on the floor of the astral dreadnought's Demi planar Donjon. feet of the astral dreadnought must make a DC 19 Wisdom saving throw, taking 15",
-      "cost": 2
+      "cost": 2,
+      "save": {
+       "ability": "cha",
+       "dc": 19,
+       "effect": "be magically teleported to an unoccupied space on the floor of the astral dreadnought's Demi"
+      }
      }
     ],
     "intro": "The astral dreadnought can take 3 legendary actions, choosing from the options below. Only one legendary option can be"
@@ -1195,7 +1248,7 @@
     {
      "name": "Fey Step",
      "text": "As a bonus action, the eladrin can teleport up to 30 feet to an unoccupied space it can see.",
-     "recharge": "4- 6"
+     "recharge": "4-6"
     },
     {
      "name": "Innate Spe/lcasting",
@@ -1246,9 +1299,11 @@
       "range": "150/600 ft.",
       "extra": "."
      }
-    },
+    }
+   ],
+   "reactions": [
     {
-     "name": "REACTIONS Foster Peace",
+     "name": "Foster Peace",
      "text": "If a creature charmed by the eladrin hits with an attack roll while within 60 feet of the eladrin, the eladrin magically causes the attack to miss, provided the eladrin can see the attacker."
     }
    ],
@@ -1688,7 +1743,7 @@
      "text": "Baphomet makes three attacks: one with Heartcleaver, one with his bite, and one with his gore attack ."
     },
     {
-     "name": "Heartcleaver",
+     "name": "Heartc/eaver",
      "text": "Melee Weapon Attack: +17 to hit, reach 15 ft., one target. Hit: 21 (2d10 + 10) slashing damage.",
      "attack": {
       "kind": "melee",
@@ -1838,7 +1893,7 @@
     },
     {
      "name": "Bite",
-     "text": "Melee Weapon Attack: +5 to hit, reach S ft., one target. Hit: 8 (l d1 O + 3) piercing damage.",
+     "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (l d1 O + 3) piercing damage.",
      "attack": {
       "kind": "melee",
       "toHit": 5,
@@ -1848,12 +1903,13 @@
         "type": "piercing"
        }
       ],
+      "reach": "5 ft.",
       "extra": "."
      }
     },
     {
      "name": "Claws",
-     "text": "Melee Weapon Attack: +5 to hit, reach S ft., one target. Hit: 8 (2d4 + 3) slashing damage. The most important part of the transformation ritual occurs when the soul of the aspiring lich migrates to a prepared phylactery. ness to be sliced apart or teleported elsewhere to be tortured to death.",
+     "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) slashing damage. The most important part of the transformation ritual occurs when the soul of the aspiring lich migrates to a prepared phylactery. ness to be sliced apart or teleported elsewhere to be tortured to death.",
      "attack": {
       "kind": "melee",
       "toHit": 5,
@@ -1863,6 +1919,7 @@
         "type": "slashing"
        }
       ],
+      "reach": "5 ft.",
       "extra": "."
      }
     }
@@ -1984,7 +2041,7 @@
     },
     {
      "name": "Bite",
-     "text": "Melee Weapon Attack: +6 to hit, reach S ft., one target. Hit: 8 (1d1O + 3) piercing damage plus 9 (2d8) acid damage.",
+     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d1O + 3) piercing damage plus 9 (2d8) acid damage.",
      "attack": {
       "kind": "melee",
       "toHit": 6,
@@ -1998,6 +2055,7 @@
         "type": "acid"
        }
       ],
+      "reach": "5 ft.",
       "extra": "."
      }
     },
@@ -2427,7 +2485,7 @@
    "actions": [
     {
      "name": "Barbed Tail",
-     "text": "Melee Weapon Attack: +4 to hit, reach S ft., one target. Hit: 8 (1d12 + 2) piercing damage. Diseased manifestations of animalistic rage, bulezaus embody the violence of nature. reek of rotten meat that follows them wherever they go.",
+     "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 8 (1d12 + 2) piercing damage. Diseased manifestations of animalistic rage, bulezaus embody the violence of nature. reek of rotten meat that follows them wherever they go.",
      "attack": {
       "kind": "melee",
       "toHit": 4,
@@ -2437,6 +2495,7 @@
         "type": "piercing"
        }
       ],
+      "reach": "5 ft.",
       "extra": ". If the target is a creature, it must succeed on a DC 13 Constitution saving throw"
      },
      "save": {
@@ -2523,7 +2582,19 @@
     },
     {
      "name": "Slam",
-     "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 18 (3d8 + 5) bludgeoning damage plus 16 (3d10) ne· erotic damage."
+     "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 18 (3d8 + 5) bludgeoning damage plus 16 (3d10) ne· erotic damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 10,
+      "damage": [
+       {
+        "dice": "3d8+5",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "plus 16 (3d10) ne· erotic damage."
+     }
     },
     {
      "name": "Paralyzing Breath",
@@ -2533,7 +2604,7 @@
       "dc": 18,
       "effect": "be paralyzed for l minute."
      },
-     "recharge": "5- 6"
+     "recharge": "5-6"
     }
    ],
    "passivePerception": 10,
@@ -2646,7 +2717,19 @@
     },
     {
      "name": "Claws",
-     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 15 (2d10 + 4) slashing damage."
+     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 15 (2d10 + 4) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "damage": [
+       {
+        "dice": "2d10+4",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Tongue",
@@ -3185,7 +3268,7 @@
     },
     {
      "name": "Life Drain",
-     "text": "Melee Weapon Attack: +4 to hit, reach S ft., one creature. Hit: 9 (2d6 + 2) necrotic damage. The target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest.",
+     "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 9 (2d6 + 2) necrotic damage. The target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest.",
      "attack": {
       "kind": "melee",
       "toHit": 4,
@@ -3195,6 +3278,7 @@
         "type": "necrotic"
        }
       ],
+      "reach": "5 ft.",
       "extra": "."
      },
      "save": {
@@ -3310,7 +3394,19 @@
     },
     {
      "name": "Tentacle",
-     "text": "Me/ee Weapon Attack: +17 to hit, reach 10 ft., one target. Hit: 28 (3d12 + 9) bludgeoning damage. If the target is a creature, it must succeed on a DC 23 Constit~tion saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest."
+     "text": "Melee Weapon Attack: +17 to hit, reach 10 ft., one target. Hit: 28 (3d12 + 9) bludgeoning damage. If the target is a creature, it must succeed on a DC 23 Constit~tion saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 17,
+      "damage": [
+       {
+        "dice": "3d12+9",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Gaze",
@@ -3327,7 +3423,23 @@
     "actions": [
      {
       "name": "Tail",
-      "text": "Melee Weapon Attack: +17 to hit, reach 15 ft., one target. Hit: 20 (2d10 + 9) bludgeoning damage plus 11 (2d10) necrotic damage. Maddening Gaze. Demogorgon uses his Gaze action, and must choose either the Beguiling Gaze or the Insanity Gaze effect."
+      "text": "Melee Weapon Attack: +17 to hit, reach 15 ft., one target. Hit: 20 (2d10 + 9) bludgeoning damage plus 11 (2d10) necrotic damage. Maddening Gaze. Demogorgon uses his Gaze action, and must choose either the Beguiling Gaze or the Insanity Gaze effect.",
+      "attack": {
+       "kind": "melee",
+       "toHit": 17,
+       "damage": [
+        {
+         "dice": "2d10+9",
+         "type": "bludgeoning"
+        },
+        {
+         "dice": "2d10",
+         "type": "necrotic"
+        }
+       ],
+       "reach": "15 ft.",
+       "extra": ". Maddening Gaze. Demogorgon uses his Gaze action, and must choose either the Beguiling Gaze or the Insanity Gaze effect."
+      }
      }
     ]
    },
@@ -3557,13 +3669,14 @@
     {
      "name": "Sunlight Sensitivity",
      "text": "While in sunlight, the derro savant has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
-    },
-    {
-     "name": "Quarterstaff",
-     "text": "Melee Weapon Attack: +l to hit, reach 5 ft., one 41/11 target. Hit: 2 (1d6 - 1) bludgeoning damage. c::=:::::::=::============:=======:=====i"
     }
    ],
-   "actions": [],
+   "actions": [
+    {
+     "name": "Quarterstaff",
+     "text": "Melee Weapon Attack: +l to hit, reach 5 ft., one 41/11 target."
+    }
+   ],
    "spellcasting": {
     "ability": "cha",
     "dc": 12,
@@ -3660,12 +3773,29 @@
     },
     {
      "name": "Claw",
-     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) slashing damage."
+     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "damage": [
+       {
+        "dice": "2d8+3",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Flailing Claws",
      "text": "The dhergoloth moves up to its walking speed in a straight line and targets each creature within 5 feet of it during its movement. Each target must succeed on a DC 14 Dexterity saving throw or take 22 (3d12 + 3) slashing damage.",
-     "recharge": "5-6"
+     "recharge": "5-6",
+     "save": {
+      "ability": "dex",
+      "dc": 14,
+      "effect": "take 22 (3d12 + 3) slashing damage"
+     }
     },
     {
      "name": "Teleport",
@@ -3769,7 +3899,19 @@
     },
     {
      "name": "Claws",
-     "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 16 (3d6 + 6) slashing damage."
+     "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 16 (3d6 + 6) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 11,
+      "damage": [
+       {
+        "dice": "3d6+6",
+        "type": "slashing"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Whirlwind of Claws",
@@ -3857,18 +3999,24 @@
     {
      "name": "Web Walker",
      "text": "The drow ignores movement restrictions caused by webbing."
-    },
+    }
+   ],
+   "actions": [
     {
-     "name": "ACTI O NS Change Shape",
+     "name": "Change Shape",
      "text": "The drow can use a bonus action to magically polymorph into a giant spi· Multiattack. The drow makes two poisonous touch attacks or der, remaining in that form for up to 1 hour. It can revert to its two bite attacks. The first of these attacks that hits each round true form as a bonus action. ment.",
-     "recharge": "short or long rest"
+     "recharge": "short or long rest",
+     "save": {
+      "ability": "con",
+      "dc": 15,
+      "effect": "taking 26 (4d12) poison damage on a failed save, or half as much Innate Spetlcasting."
+     }
     },
     {
      "name": "Spellcasting",
      "text": "The drow is a 16th-level spellcaster. Its spellcast-Attack: +8 to hit, range 30/60 ft., one target. Hit: The target is ing ability is Charisma (spell save DC 16, +8 to hit with spell restrained by webbing. Nearly all priestess es of Lolth, including the powerful matron mothers, take attractive drow as their consorts."
     }
    ],
-   "actions": [],
    "passivePerception": 12,
    "vulnerabilities": [],
    "immunities": [],
@@ -4203,7 +4351,23 @@
     },
     {
      "name": "Death Lance",
-     "text": "Me/ee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 8 (1d6 + 5) piercing damage plus 18 (4d8) necrotic damage. The target's hit point maximum is reduced by an amount equal to the necrotic damage it takes. This reduction lasts until the target finishes a long rest."
+     "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 8 (1d6 + 5) piercing damage plus 18 (4d8) necrotic damage. The target's hit point maximum is reduced by an amount equal to the necrotic damage it takes. This reduction lasts until the target finishes a long rest.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 10,
+      "damage": [
+       {
+        "dice": "1d6+5",
+        "type": "piercing"
+       },
+       {
+        "dice": "4d8",
+        "type": "necrotic"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": ". The target's hit point maximum is reduced by an amount equal to the necrotic damage it takes."
+     }
     },
     {
      "name": "Summon Demon",
@@ -4324,6 +4488,11 @@
       ],
       "reach": "5 ft.",
       "extra": ", or 8 (1d8 + 4)"
+     },
+     "save": {
+      "ability": "wis",
+      "dc": 19,
+      "effect": "become frightened of the drow for l minute."
      }
     },
     {
@@ -4349,7 +4518,7 @@
     },
     {
      "name": "Summon Servant",
-     "text": "The drow magically summons a retriever or a yochlol. The summoned creature appears in an unoccupied space within 60 feet of its summoner, acts as an ally of its summoner, and can't summon other demons. It remains for 10 minutes, until it or its summoner dies, or until its summoner dismisses it as an action.",
+     "text": "The drow magically summons a retriever or a yochlol. The summoned creature appears in an unoccupied space within 60 feet of its summoner, acts as an ally of its summoner, and can't summon other demons. It rep.1ains for 10 minutes, until it or its summoner dies, or until its summoner dismisses it as an action.",
      "recharge": "1/day"
     }
    ],
@@ -4707,7 +4876,19 @@
     },
     {
      "name": "Claw",
-     "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage."
+     "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Hammer",
@@ -4931,7 +5112,7 @@
     {
      "name": "Invisibility",
      "text": "The duergar magically turns invisible for up to l hour or until it attacks, it casts a spell, it uses its Reduce, or its concentration is broken (as if concentrating on a spell). Any equipment the duergar wears or carries is invisible with it.",
-     "recharge": "4- 6"
+     "recharge": "4-6"
     },
     {
      "name": "Mind Mastery",
@@ -5016,7 +5197,19 @@
     },
     {
      "name": "Drill",
-     "text": "Me/ee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) piercing damage."
+     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "damage": [
+       {
+        "dice": "1d12+4",
+        "type": "piercing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Sonic Scream",
@@ -5298,12 +5491,18 @@
      "text": "While in sunlight, the duergar has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight. .. ."
     },
     {
+     "name": "Scouring Instruction",
+     "text": "When an ally that the duergar can see makes a d20 roll, the duergar can roll a d6 and the ally can add the number rolled to the d20 roll by taking 3 (1 d6) psychic damage. A creature immune to psychic damage can't be affected by Scouring Instruction . A warlord is cunning, inspiring, and cruel in equal parts."
+    }
+   ],
+   "actions": [
+    {
      "name": "Multiattack",
      "text": "The duergar makes three hammer or javelin attacks and uses Call to Attack, or Enlarge ifit is available."
     },
     {
      "name": "Psychic-Attuned Hammer",
-     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (1d1O + 4) bludgeoning damage, or 15 (2d1 0 + 4) bludgeoning damage while enlarged, plus 5 (1d1O) psychic damage. javelin. Me/ee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 30/120 ft., one target.",
+     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (1d1O + 4) bludgeoning damage, or 15 (2d1 0 + 4) bludgeoning damage while enlarged, plus 5 (1d1O) psychic damage. javelin. Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 30/120 ft., one target.",
      "attack": {
       "kind": "melee",
       "toHit": 7,
@@ -5334,13 +5533,8 @@
      "name": "Invisibility",
      "text": "The duergar magically turns invisible for up to 1 hour or until it attacks, it casts a spell, it uses its Enlarge, or its concentration is broken (as if concentrating on a spell). Any equipment the duergar wears or carries is invisible with it. . ..",
      "recharge": "4-6"
-    },
-    {
-     "name": "Scouring Instruction",
-     "text": "When an ally that the duergar can see makes a d20 roll, the duergar can roll a d6 and the ally can add the number rolled to the d20 roll by taking 3 (1 d6) psychic damage. A creature immune to psychic damage can't be affected by Scouring Instruction . A warlord is cunning, inspiring, and cruel in equal parts."
     }
    ],
-   "actions": [],
    "passivePerception": 11,
    "saves": {},
    "skills": {},
@@ -5523,8 +5717,10 @@
     },
     {
      "name": "Violate Corpse",
-     "text": "The dybbuk can use a bonus action while it is possessing a corpse to make it do something unnatural, such as vomit blood, twist its head all the way around, or cause a it can then indulge its hideous vices. ture. quadruped to move as a biped. ACTION"
-    },
+     "text": "The dybbuk can use a bonus action while it is possessing a corpse to make it do something unnatural, such as vomit blood, twist its head all the way around, or cause a it can then indulge its hideous vices. ture. quadruped to move as a biped."
+    }
+   ],
+   "actions": [
     {
      "name": "Tendril",
      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) necrotic damage. If the target is a creature, its hit point maximum is also reduced by 3 (1d6). This reduction lasts until the target finishes a short or long rest. The target dies if this effect reduces its hit point maximum to 0.",
@@ -5555,7 +5751,6 @@
      "text": "Maurezhi are contagion incarnate. Their bite attacks can drain a victim's sense of self. If this affliction is allowed to go far enough, the victim is infected with an unholy hunger for flesh that overpowers their personality and transforms them into a ghoul."
     }
    ],
-   "actions": [],
    "spellcasting": {
     "ability": "cha",
     "dc": 12
@@ -5875,6 +6070,142 @@
    "environments": []
   },
   {
+   "name": "Elder tempest",
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 201
+   },
+   "size": "gargantuan",
+   "type": "elemental",
+   "tags": [],
+   "alignment": "neutral",
+   "ac": {
+    "value": 19
+   },
+   "saves": {
+    "wis": 12,
+    "cha": 11
+   },
+   "resistances": [
+    "bludgeoning",
+    "piercing",
+    "slashing from nonmagical attacks"
+   ],
+   "immunities": [
+    "lightning",
+    "poison",
+    "thunder"
+   ],
+   "conditionImmunities": [
+    "exhaustion",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone",
+    "restrained",
+    "stunned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "languages": [],
+   "cr": "23",
+   "xp": 50000,
+   "speed": {
+    "walk": 0,
+    "fly": 120,
+    "hover": 1
+   },
+   "hp": {
+    "average": 264,
+    "dice": "16d20+96"
+   },
+   "traits": [
+    {
+     "name": "Air Form",
+     "text": "The tempest can enter a hostile creature's space and stop there. It can move through a space as narrow as 1 inch wide without squeezing."
+    },
+    {
+     "name": "Flyby",
+     "text": "The tempest doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+    },
+    {
+     "name": "Legendary Resistance",
+     "text": "If the tempest fails a saving throw, it can choose to succeed instead.",
+     "recharge": "3/day"
+    },
+    {
+     "name": "Living Storm",
+     "text": "The tempest is always at the center of a storm 1d6 + 4 miles in diameter. Heavy precipitation in the form of either rain or snow falls there7 causing the area to be lightly obscured. Heavy rain also extinguishes open flames and imposes disadvantage on Wisdom (Perception) checks that rely on hearing."
+    },
+    {
+     "name": "Siege Monster",
+     "text": "The tempest deals double damage to objects and structures."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "The tempest makes two attacks with its thunderous slam."
+    },
+    {
+     "name": "Thunderous Slam",
+     "text": "Melee Weapon Attack: +16 to hit, reach 20 ft., one target. Hit: 23 (4d6 + 9) thunder damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 16,
+      "damage": [
+       {
+        "dice": "4d6+9",
+        "type": "thunder"
+       }
+      ],
+      "reach": "20 ft.",
+      "extra": "."
+     }
+    },
+    {
+     "name": "Lightning Storm",
+     "text": "All other creatures within 120 feet of the tempest must each make a DC 20 Dexterity saving throw, taking 27 (6d8) lightning damage on a failed save, or half as much damage on a successful one. If a target's saving throw fails by 5 or more, the creature is also stunned until the end of its next turn.",
+     "save": {
+      "ability": "dex",
+      "dc": 20,
+      "effect": "taking 27 (6d8) lightning damage on a failed save, or half as much damage on"
+     },
+     "recharge": "6"
+    }
+   ],
+   "legendary": {
+    "perRound": 3,
+    "actions": [
+     {
+      "name": "Move",
+      "text": "The tempest moves up to its speed. Lightning Strike (Costs 2 Actions). The tempest can cause a bolt of lightning to strike a point on the ground anywhere under its storm. of thunder and wind in a line that is 1 mile long and 20 feet wide.",
+      "save": {
+       "ability": "dex",
+       "dc": 20,
+       "effect": "taking 16 (3d10) lightning damage on a failed save, or half as much damage on"
+      }
+     }
+    ],
+    "intro": "The tempest can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only qt the end of another creature's turn."
+   },
+   "abilities": {
+    "str": 23,
+    "dex": 28,
+    "con": 23,
+    "cha": 18,
+    "int": 2,
+    "wis": 21
+   },
+   "passivePerception": 15,
+   "skills": {},
+   "vulnerabilities": [],
+   "aliases": [],
+   "environments": []
+  },
+  {
    "name": "Female steeder",
    "source": {
     "book": "mordenkainen-s-tome-of-foes",
@@ -6034,7 +6365,19 @@
     },
     {
      "name": "Scimitar",
-     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) slashing damage."
+     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "damage": [
+       {
+        "dice": "1d6+4",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Fiery Strikes",
@@ -6137,9 +6480,11 @@
     {
      "name": "Undetectable",
      "text": "Fraz-Urb'luu can't be targeted by divination magic, perceived through magical scrying sensors, or detected by abilities that sense demons or fiends."
-    },
+    }
+   ],
+   "actions": [
     {
-     "name": "ACTIONS Multiattack",
+     "name": "Multiattack",
      "text": "Fraz-Urb'luu makes three attacks: one with his bite and two with his fists."
     },
     {
@@ -6175,13 +6520,33 @@
      }
     }
    ],
-   "actions": [],
    "legendary": {
     "perRound": 3,
     "actions": [
      {
       "name": "Tail",
-      "text": "Melee Weapon Attack: +16 to hit, reach 15 ft., one target. Hit: 20 (2d10 + 9) bludgeoning damage. If the target is a Large or smaller creature, it is also grappled (escape DC 24). The grappled target is also restrained. Fraz-Urb'luu can grap· pie only one creature with his tail at a time. • Fraz-Urb'luu creates a wave of anguish."
+      "text": "Melee Weapon Attack: +16 to hit, reach 15 ft., one target. Hit: 20 (2d10 + 9) bludgeoning damage. If the target is a Large or smaller creature, it is also grappled (escape DC 24). The grappled target is also restrained. Fraz-Urb'luu can grap· pie only one creature with his tail at a time. • Fraz-Urb'luu creates a wave of anguish.",
+      "attack": {
+       "kind": "melee",
+       "toHit": 16,
+       "damage": [
+        {
+         "dice": "2d10+9",
+         "type": "bludgeoning"
+        },
+        {
+         "dice": "6d10",
+         "type": "psychic"
+        }
+       ],
+       "reach": "15 ft.",
+       "extra": "."
+      },
+      "save": {
+       "ability": "wis",
+       "dc": 23,
+       "effect": "take 33 (6d10) psychic damage"
+      }
      }
     ]
    },
@@ -6361,16 +6726,45 @@
     },
     {
      "name": "Claws",
-     "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 8 (1d6 + S) piercing damage."
+     "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 8 (1d6 + S) piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "damage": [
+       {
+        "dice": "1d6+5",
+        "type": "piercing"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Bite",
-     "text": "Melee Weapon Attack: +9 to hit, reach 15 ft., one target. Hit: 9 (1d8 + S) piercing damage and S (1d1O) cold damage."
+     "text": "Melee Weapon Attack: +9 to hit, reach 15 ft., one target. Hit: 9 (1d8 + S) piercing damage and S (1d1O) cold damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "damage": [
+       {
+        "dice": "1d8+5",
+        "type": "piercing"
+       }
+      ],
+      "reach": "15 ft.",
+      "extra": "and S (1d1O) cold damage."
+     }
     },
     {
      "name": "Freezing Breath",
      "text": "The salamander exhales chill wind in a 60-foot cone. the Raven Queen, but should it be detected, a gloom weaver uses its shadow magic to reduce its enemies to ghastly corpses. Those who have fought shadow dancers describe the experience as similar to fighting a living darkness.",
-     "recharge": "6"
+     "recharge": "6",
+     "save": {
+      "ability": "con",
+      "dc": 17,
+      "effect": "taking 44 (8d10) cold damage ~ on a failed save, or half as much damage"
+     }
     }
    ],
    "passivePerception": 14,
@@ -6534,7 +6928,12 @@
     "actions": [
      {
       "name": "Infernal Glare",
-      "text": "Geryon targets one creature he can see within 60 feet of him. If the target can see Geryon, the target must succeed on a DC 23 Wisdom saving throw or become frightened ofGeryon until the end of its next turn. Swift Sting (Costs 2 Actions). Geryon attacks with his stinger. ~ Teleport. tor with a long and agonizing death."
+      "text": "Geryon targets one creature he can see within 60 feet of him. If the target can see Geryon, the target must succeed on a DC 23 Wisdom saving throw or become frightened ofGeryon until the end of its next turn. Swift Sting (Costs 2 Actions). Geryon attacks with his stinger. ~ Teleport. tor with a long and agonizing death.",
+      "save": {
+       "ability": "wis",
+       "dc": 23,
+       "effect": "become frightened ofGeryon until the end of its next turn. Swift Sting (Costs 2 Actions)."
+      }
      }
     ]
    },
@@ -6932,7 +7331,19 @@
     },
     {
      "name": "Silver Greatsword",
-     "text": "Melee Weapon Attack: +1 2 to hit, reach 5 ft., one target. Hit: 14 (2d6 + 7) slashing damage plus 17 (Sd6) psychic damage. On a critical hit against a target in an astral body (as with the astral projection spell), the githyanki can cut the silvery cord that tethers the target to its material body, instead of dealing damage."
+     "text": "Melee Weapon Attack: +1 2 to hit, reach 5 ft., one target. Hit: 14 (2d6 + 7) slashing damage plus 17 (Sd6) psychic damage. On a critical hit against a target in an astral body (as with the astral projection spell), the githyanki can cut the silvery cord that tethers the target to its material body, instead of dealing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 12,
+      "damage": [
+       {
+        "dice": "2d6+7",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "plus 17 (Sd6)"
+     }
     }
    ],
    "reactions": [
@@ -7046,7 +7457,7 @@
     },
     {
      "name": "Unarmed Strike",
-     "text": "Melee Weapon Attack: +10 to hit, reach S ft., one target. Hit: 14 (2d8 + 5) bludgeoning damage plus 18 (4d8) psychic damage.",
+     "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) bludgeoning damage plus 18 (4d8) psychic damage.",
      "attack": {
       "kind": "melee",
       "toHit": 10,
@@ -7056,6 +7467,7 @@
         "type": "bludgeoning"
        }
       ],
+      "reach": "5 ft.",
       "extra": "plus 18 (4d8)"
      }
     }
@@ -7361,7 +7773,19 @@
     },
     {
      "name": "Bite",
-     "text": "Me/ee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 17 (2d12 + 4) piercing damage. If the target is Medium or smaller, the target must succeed on a DC 16 Strength saving throw or be knocked prone.",
+     "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 17 (2d12 + 4) piercing damage. If the target is Medium or smaller, the target must succeed on a DC 16 Strength saving throw or be knocked prone.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "damage": [
+       {
+        "dice": "2d12+4",
+        "type": "piercing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": ". If the target is Medium or smaller, the target must succeed on a DC 16 Strength saving throw or be knocked prone."
+     },
      "save": {
       "ability": "str",
       "dc": 16,
@@ -7527,7 +7951,12 @@
     "actions": [
      {
       "name": "Attack",
-      "text": "Graz'zt attacks once with Wave of Sorrow. Dance, My Puppet! One creature charmed by Graz'zt that Graz'zt can see must use its reaction to move up to its speed as Graz'zt directs. Sow Discord. Graz'zt casts crown of madness or disso· nant whispers. Teleport."
+      "text": "Graz'zt attacks once with Wave of Sorrow. Dance, My Puppet! One creature charmed by Graz'zt that Graz'zt can see must use its reaction to move up to its speed as Graz'zt directs. Sow Discord. Graz'zt casts crown of madness or disso· nant whispers. Teleport.",
+      "save": {
+       "ability": "wis",
+       "dc": 18,
+       "effect": "descend into a madness determined by the Madness of Juiblex table."
+      }
      }
     ]
    },
@@ -7651,10 +8080,68 @@
     },
     {
      "name": "Innate Spellcasting",
-     "text": "Innate Spellcasting. The abishai's innate spellcasting ability is Charisma (spell save DC 17). It can innately cast the following spells, requiring no material components:"
+     "text": "Innate Spellcasting. The abishai's innate spellcasting ability is Charisma (spell save DC 17). It can innately cast the following spells, requiring no material components: At will: alter self, major image 3/day each: charm person, detect thoughts.fear 1/day each: confusion, dominate person, mass suggestion Multiattack. The abishai makes two attacks, one with its claws and one with its longsword, or it casts one spell from its Innate Spellcasting trait and makes one claw attack."
+    },
+    {
+     "name": "Magic Resistance",
+     "text": "The abishai has advantage on saving throws against spells and other magical effects."
+    },
+    {
+     "name": "Magic Weapons",
+     "text": "The abishai's weapon attacks are magical."
     }
    ],
-   "actions": [],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "The abishai makes two attacks, one with its claws and one with its longsword, or it casts one spell from its Innate Spellcasting trait and makes one claw attack."
+    },
+    {
+     "name": "Longsword",
+     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d1O + 1) slashing damage if used with two hands.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "damage": [
+       {
+        "dice": "1d8+1",
+        "type": "slashing"
+       },
+       {
+        "dice": "1d10+1",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "if used with two hands."
+     }
+    },
+    {
+     "name": "Claws",
+     "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) piercing damage. If the target is a creature, it must succeed on a DC 16 Constitution saving throw or take 11 (2d10) poison damage and become poisoned for 1 minute.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "damage": [
+       {
+        "dice": "2d8+3",
+        "type": "piercing"
+       },
+       {
+        "dice": "2d10",
+        "type": "poison"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "and become poisoned for 1 minute."
+     },
+     "save": {
+      "ability": "con",
+      "dc": 16,
+      "effect": "take 11 (2d10) poison damage and become poisoned for 1 minute."
+     }
+    }
+   ],
    "spellcasting": {
     "ability": "cha",
     "dc": 17
@@ -7751,7 +8238,12 @@
     },
     {
      "name": "Bonemelt Sprayer",
-     "text": "The hellfire engine spews acidic flame in a 60-foot cone. Each creature in the cone must make a DC 20 Dexterity saving throw, taking 11 (2d10) fire damage plus 18 (4d8) acid damage on a failed save, or half as much damage on a successful one. one creature."
+     "text": "The hellfire engine spews acidic flame in a 60-foot cone. Each creature in the cone must make a DC 20 Dexterity saving throw, taking 11 (2d10) fire damage plus 18 (4d8) acid damage on a failed save, or half as much damage on a successful one. one creature.",
+     "save": {
+      "ability": "dex",
+      "dc": 20,
+      "effect": "taking 11 (2d10) fire damage plus 18 (4d8) acid damage on a failed save, or"
+     }
     }
    ],
    "passivePerception": 10,
@@ -7971,7 +8463,19 @@
     },
     {
      "name": "Claw",
-     "text": "Melee Weapon Attack: +5 to hit, reach 10 ft., one target. Hit: 17 (2d8 + 8) slashing damage."
+     "text": "Melee Weapon Attack: +5 to hit, reach 10 ft., one target. Hit: 17 (2d8 + 8) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "2d8+8",
+        "type": "slashing"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Mace",
@@ -8027,7 +8531,12 @@
     "actions": [
      {
       "name": "Attack",
-      "text": "Hutijin attacks once with his mace. Lightning Storm (Costs 2 Actions). Hutijin releases lightning in a 20-foot radius. All other creatures in that area must each make a DC 22 Dexterity saving throw, taking 18 (4d8) lightning damage on a failed save, or half as much damage on a successful one."
+      "text": "Hutijin attacks once with his mace. Lightning Storm (Costs 2 Actions). Hutijin releases lightning in a 20-foot radius. All other creatures in that area must each make a DC 22 Dexterity saving throw, taking 18 (4d8) lightning damage on a failed save, or half as much damage on a successful one.",
+      "save": {
+       "ability": "dex",
+       "dc": 22,
+       "effect": "taking 18 (4d8) lightning damage on a failed save, or half as much damage on"
+      }
      }
     ]
    },
@@ -8124,7 +8633,19 @@
     },
     {
      "name": "Claws",
-     "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) slashing damage."
+     "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "damage": [
+       {
+        "dice": "2d8+5",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Bite",
@@ -8425,7 +8946,12 @@
     "actions": [
      {
       "name": "Acid Splash",
-      "text": ")uiblex casts acid splash. Attack. Juiblex makes one acid lash attack. Corrupting Touch (Costs 2 Actions). Melee Weapon AUack: + 14 to hit, reach 10 ft., one creature. Hit: 21 (4d6 + 7) poison damage, and the target is slimed. Orcus is the Demon Prince of Undeath, known as the Blood Lord. • Orcus's voice booms throughout the lair."
+      "text": ")uiblex casts acid splash. Attack. Juiblex makes one acid lash attack. Corrupting Touch (Costs 2 Actions). Melee Weapon AUack: + 14 to hit, reach 10 ft., one creature. Hit: 21 (4d6 + 7) poison damage, and the target is slimed. Orcus is the Demon Prince of Undeath, known as the Blood Lord. • Orcus's voice booms throughout the lair.",
+      "save": {
+       "ability": "str",
+       "dc": 23,
+       "effect": "be restrajned until the arms disappear or until Orcus releases them (no action required)"
+      }
      }
     ]
    },
@@ -8686,7 +9212,23 @@
     },
     {
      "name": "Tail",
-     "text": "Melee Weapon Attack: + 16 to hit, reach 20 ft., one target. Hit: 16 (1d12 + 10) bludgeoning damage plus 6 (1d12) acid damage."
+     "text": "Melee Weapon Attack: + 16 to hit, reach 20 ft., one target. Hit: 16 (1d12 + 10) bludgeoning damage plus 6 (1d12) acid damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 16,
+      "damage": [
+       {
+        "dice": "1d12+10",
+        "type": "bludgeoning"
+       },
+       {
+        "dice": "1d12",
+        "type": "acid"
+       }
+      ],
+      "reach": "20 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Tidal Wave",
@@ -9211,7 +9753,9 @@
     {
      "name": "Magic Resistance",
      "text": "The merregon has advantage on saving throws against spells and other magical effects."
-    },
+    }
+   ],
+   "actions": [
     {
      "name": "Multiattack",
      "text": "The merregon makes two halberd attacks, or if an allied fiend of challenge rating 6 or higher is within 60 feet of it, the merregon makes three halberd attacks."
@@ -9253,7 +9797,6 @@
      "text": "When another fiend within 5 feet of the merregon is hit by an attack, the merregon causes itself to be hit instead."
     }
    ],
-   "actions": [],
    "passivePerception": 11,
    "saves": {},
    "skills": {},
@@ -9353,7 +9896,19 @@
     },
     {
      "name": "Oar",
-     "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) slashing damage."
+     "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "2d4+3",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Fear Gaze",
@@ -9478,7 +10033,19 @@
     },
     {
      "name": "Claw",
-     "text": "Melee Weapon Attack:+ 15 to hit, reach 10 ft., one target. Hit: 17 (2d8 + 8) slashing damage."
+     "text": "Melee Weapon Attack:+ 15 to hit, reach 10 ft., one target. Hit: 17 (2d8 + 8) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 15,
+      "damage": [
+       {
+        "dice": "2d8+8",
+        "type": "slashing"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Many-Tailed Whip",
@@ -9494,6 +10061,11 @@
       ],
       "reach": "30 ft.",
       "extra": "plus 11 (2d10)"
+     },
+     "save": {
+      "ability": "str",
+      "dc": 24,
+      "effect": "be pulled up to 30 feet in a straight line toward Moloch"
      }
     },
     {
@@ -9665,6 +10237,18 @@
     {
      "name": "Snakebite",
      "text": "Melee Weapon Attack: +1 6 to hit, reach 15 ft., one creature. Hit: 12 (1d6 + 9) piercing damage, and the target must succeed on a DC 22 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. maximum to 0.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 16,
+      "damage": [
+       {
+        "dice": "1d6+9",
+        "type": "piercing"
+       }
+      ],
+      "reach": "15 ft.",
+      "extra": ", and the target must succeed on a DC 22 Constitution saving throw or its hit point maximum is reduced by an amount equal to"
+     },
      "save": {
       "ability": "con",
       "dc": 22,
@@ -9778,7 +10362,19 @@
     },
     {
      "name": "Claws",
-     "text": "Melee Weapon Attack:+ 11 to hit, reach 5 ft., one target. Hit: 17 (2d10 + 6) slashing damage."
+     "text": "Melee Weapon Attack:+ 11 to hit, reach 5 ft., one target. Hit: 17 (2d10 + 6) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 11,
+      "damage": [
+       {
+        "dice": "2d10+6",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Bite",
@@ -9887,9 +10483,11 @@
     {
      "name": "Spe/lcasting",
      "text": "The nagpa is a 15th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 20, +12 to hit with spell attacks)."
-    },
+    }
+   ],
+   "actions": [
     {
-     "name": "ACTIO NS Staff",
+     "name": "Staff",
      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) bludgeoning damage.",
      "attack": {
       "kind": "melee",
@@ -9905,7 +10503,6 @@
      }
     }
    ],
-   "actions": [],
    "passivePerception": 20,
    "vulnerabilities": [],
    "resistances": [],
@@ -10002,7 +10599,27 @@
    "actions": [
     {
      "name": "Multiattack",
-     "text": "The narzugon uses its Infernal Command or Terrifying Command. It also makes three hellfire lance attacks. Hel!fire Lance. Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 11 (1d12 + 5) piercing damage plus 16 (3d10) fire damage."
+     "text": "The narzugon uses its Infernal Command or Terrifying Command. It also makes three hellfire lance attacks."
+    },
+    {
+     "name": "Hellfire Lance",
+     "text": "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 11 (1d12 + 5) piercing damage plus 16 (3d10) fire damage. If this damage kills a creature, the creature's soul rises from the River Styx as a lemure in Avernus in 1d4 hours.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 10,
+      "damage": [
+       {
+        "dice": "1d12+5",
+        "type": "piercing"
+       },
+       {
+        "dice": "3d10",
+        "type": "fire"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": ". If this damage kills a creature, the creature's soul rises from the River Styx as a lemure in Avernus in 1d4 hours."
+     }
     },
     {
      "name": "Terrifying Command",
@@ -10341,7 +10958,12 @@
     {
      "name": "Explosive Bolt",
      "text": "The oaken bolter launches an explosive charge at a point within 120 feet. Each creature within 20 feet of that point must make a DC 15 Dexterity saving throw, taking 17 (5d6) fire damage on a failed save, or half as much damage on a successful one. CHAPT.ER 6 I BESTJARY",
-     "recharge": "5-6"
+     "recharge": "5-6",
+     "save": {
+      "ability": "dex",
+      "dc": 15,
+      "effect": "taking 17 (5d6) fire damage on a failed save, or half as much damage on"
+     }
     }
    ],
    "passivePerception": 10,
@@ -10405,9 +11027,11 @@
     {
      "name": "Aversion to Fire",
      "text": "If the obi ex takes fire damage, it has disadvantage on attack rolls and ability checks until the end of its next turn."
-    },
+    }
+   ],
+   "actions": [
     {
-     "name": "ACTIONS ·-Pseudopod",
+     "name": "Pseudopod",
      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage plus 2 (1d4) psychic damage. 2 17",
      "attack": {
       "kind": "melee",
@@ -10427,7 +11051,6 @@
      }
     }
    ],
-   "actions": [],
    "passivePerception": 12,
    "skills": {},
    "vulnerabilities": [],
@@ -10669,7 +11292,24 @@
     {
      "name": "Chain Smash",
      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage, and the target must succeed on a DC 14 Constitution saving throw or be knocked unconscious for 1 minute.",
-     "recharge": "6"
+     "recharge": "6",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "damage": [
+       {
+        "dice": "2d8+4",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": ", and the target must succeed on a DC 14 Constitution saving throw or be knocked unconscious for 1 minute."
+     },
+     "save": {
+      "ability": "con",
+      "dc": 14,
+      "effect": "be knocked unconscious for 1 minute."
+     }
     }
    ],
    "passivePerception": 8,
@@ -10729,7 +11369,7 @@
    "actions": [
     {
      "name": "Mace",
-     "text": "Melee Weapon Attack: +6 to hit, reach S ft., one target. Hjt: 11 (2d6 + 4) bludgeoning damage. purpose- to prowl the Abyss and capture demons for the drow to enslave or use in their rituals. The automatons proved so effective and so fearsome that they now perform many different missions. back alive and intact."
+     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hjt: 11 (2d6 + 4) bludgeoning damage. purpose- to prowl the Abyss and capture demons for the drow to enslave or use in their rituals. The automatons proved so effective and so fearsome that they now perform many different missions. back alive and intact."
     }
    ],
    "passivePerception": 8,
@@ -10826,7 +11466,9 @@
     {
      "name": "Magic Weapons",
      "text": "The oinoloth's weapon attacks are magical."
-    },
+    }
+   ],
+   "actions": [
     {
      "name": "Claw",
      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 14 (3d6 + 4) slashing damage plus 22 (4d10) necrotic damage.",
@@ -10866,7 +11508,6 @@
      }
     }
    ],
-   "actions": [],
    "spellcasting": {
     "ability": "cha",
     "dc": 16
@@ -10997,7 +11638,23 @@
     },
     {
      "name": "Tail",
-     "text": "Me/ee Weapon Attack:+16 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) piercing damage plus 9 (2d8) poison damage."
+     "text": "Melee Weapon Attack:+16 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) piercing damage plus 9 (2d8) poison damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 16,
+      "damage": [
+       {
+        "dice": "3d8+8",
+        "type": "piercing"
+       },
+       {
+        "dice": "2d8",
+        "type": "poison"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": "."
+     }
     }
    ],
    "legendary": {
@@ -11133,7 +11790,7 @@
    "actions": [
     {
      "name": "Infernal Dagger",
-     "text": "Melee Weapon Attack: +10 to hit, reach S ft., one target. Hit: 11 (2d4 + 6) slashing damage, and the target must make a DC 17 Constitution saving throw, taking 22 (4d10) poison damage on a failed save, or half as much damage on a successful one. On a failure, the target is also poisoned for 1 minute.",
+     "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 11 (2d4 + 6) slashing damage, and the target must make a DC 17 Constitution saving throw, taking 22 (4d10) poison damage on a failed save, or half as much damage on a successful one. On a failure, the target is also poisoned for 1 minute.",
      "attack": {
       "kind": "melee",
       "toHit": 10,
@@ -11143,7 +11800,13 @@
         "type": "slashing"
        }
       ],
+      "reach": "5 ft.",
       "extra": ", and the target"
+     },
+     "save": {
+      "ability": "con",
+      "dc": 17,
+      "effect": "taking 22 (4d10) poison damage on a failed save, or half as much damage on"
      }
     },
     {
@@ -11160,10 +11823,17 @@
       ],
       "range": "100/400 ft.",
       "extra": ", plus one of the following effects:"
+     },
+     "save": {
+      "ability": "con",
+      "dc": 17,
+      "effect": "taking an additional 17 (Sd6) acid damage on a failed save, or half as much"
      }
-    },
+    }
+   ],
+   "reactions": [
     {
-     "name": "REACTIONS Explosive Retribution",
+     "name": "Explosive Retribution",
      "text": "When it is reduced to 15 hit points or fewer, the orthon causes itself to explode. All other creatures within 30 feet of it must each make a DC 17 Dexterity saving throw, taking 9 (2d8) fire damage plus 9 (2d8) thunder damage on a failed save, or half as much damage on a successful one. brass crossbow.",
      "save": {
       "ability": "dex",
@@ -11278,11 +11948,39 @@
     },
     {
      "name": "Beak",
-     "text": "Melee Weapon Attack: + 13 to hit, reach 15 ft., one target. Hit: 15 (2d6 + 8) fire damage. If the target is a creature or a flammable object, it ignites. Until a creature takes an action to douse the fire, the target takes 5 (1d1O) fire damage at the start of each of its turns."
+     "text": "Melee Weapon Attack: + 13 to hit, reach 15 ft., one target. Hit: 15 (2d6 + 8) fire damage. If the target is a creature or a flammable object, it ignites. Until a creature takes an action to douse the fire, the target takes 5 (1d1O) fire damage at the start of each of its turns.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 13,
+      "damage": [
+       {
+        "dice": "2d6+8",
+        "type": "fire"
+       },
+       {
+        "dice": "1d10",
+        "type": "fire"
+       }
+      ],
+      "reach": "15 ft.",
+      "extra": "at the start of each of its turns."
+     }
     },
     {
      "name": "Fiery Talons",
-     "text": "Melee Weapon Attack: + 13 to hit, reach 15 ft., one target. Hit: 17 (2d8 + 8) fire damage."
+     "text": "Melee Weapon Attack: + 13 to hit, reach 15 ft., one target. Hit: 17 (2d8 + 8) fire damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 13,
+      "damage": [
+       {
+        "dice": "2d8+8",
+        "type": "fire"
+       }
+      ],
+      "reach": "15 ft.",
+      "extra": "."
+     }
     }
    ],
    "legendary": {
@@ -11378,10 +12076,6 @@
      "text": "The abishai's weapon attacks are magical."
     },
     {
-     "name": "Magic Resistance",
-     "text": "The abishai has advantage on saving throws against spells and other magical effects."
-    },
-    {
      "name": "Incite Fanaticism",
      "text": "The abishai chooses up to four of its allies within 60 feet of it that can see it. For 1 minute, each of those allies makes attack rolls with advantage and can't be frightened."
     }
@@ -11389,39 +12083,7 @@
    "actions": [
     {
      "name": "Multiattack",
-     "text": "The abishai can use its Frightful Presence. It also makes three attacks: one with its morningstar, one with its claw, and one with its bite. CTlAPTER 6 I BESTTARY At will: alter self, major image 3/day each: charm person, detect thoughts.fear 1/day each: confusion, dominate person, mass suggestion"
-    },
-    {
-     "name": "Magic Weapons",
-     "text": "The abishai's weapon attacks are magical."
-    },
-    {
-     "name": "Multiattack",
-     "text": "The abishai makes two attacks, one with its claws and one with its longsword, or it casts one spell from its Innate Spellcasting trait and makes one claw attack."
-    },
-    {
-     "name": "Longsword",
-     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d1O + 1) slashing damage if used with two hands.",
-     "attack": {
-      "kind": "melee",
-      "toHit": 6,
-      "damage": [
-       {
-        "dice": "1d8+1",
-        "type": "slashing"
-       },
-       {
-        "dice": "1d10+1",
-        "type": "slashing"
-       }
-      ],
-      "reach": "5 ft.",
-      "extra": "if used with two hands."
-     }
-    },
-    {
-     "name": "Claws",
-     "text": "Melee Weapon Auack: +8 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) piercing damage. If the target is a creature, it must succeed on a DC 16 Constitution saving throw or take 11 (2d10) poison damage and become poisoned for 1 minute. I"
+     "text": "The abishai can use its Frightful Presence. It also makes three attacks: one with its morningstar, one with its claw, and one with its bite. CTlAPTER 6 I BESTTARY I"
     },
     {
      "name": "Morningstar",
@@ -12001,11 +12663,23 @@
    "actions": [
     {
      "name": "Chain",
-     "text": "Melee Weapon Attack: +6 to hit, reach 15 ft., one target. Hit: 20 (2d12 + 7) piercing damage."
+     "text": "Melee Weapon Attack: +6 to hit, reach 15 ft., one target. Hit: 20 (2d12 + 7) piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "damage": [
+       {
+        "dice": "2d12+7",
+        "type": "piercing"
+       }
+      ],
+      "reach": "15 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Bite",
-     "text": "Melee Weapon Attack: +6 to hit, reach S ft., one target. Hit: 9 (2d8) piercing damage plus 9 (2d8) acid damage.",
+     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9 (2d8) piercing damage plus 9 (2d8) acid damage.",
      "attack": {
       "kind": "melee",
       "toHit": 6,
@@ -12019,6 +12693,7 @@
         "type": "acid"
        }
       ],
+      "reach": "5 ft.",
       "extra": "."
      }
     },
@@ -12063,6 +12738,92 @@
    "vulnerabilities": [],
    "aliases": [],
    "environments": []
+  },
+  {
+   "name": "Skulk",
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 228
+   },
+   "ac": {
+    "value": 14
+   },
+   "abilities": {
+    "str": 6,
+    "dex": 19,
+    "con": 10,
+    "int": 10,
+    "wis": 7,
+    "cha": 1
+   },
+   "saves": {
+    "con": 2
+   },
+   "skills": {
+    "stealth": 8
+   },
+   "immunities": [
+    "radiant"
+   ],
+   "conditionImmunities": [
+    "blinded"
+   ],
+   "senses": [
+    "darkvision 120 ft."
+   ],
+   "languages": [
+    "understands Common but can't speak"
+   ],
+   "cr": "1/2",
+   "xp": 100,
+   "speed": {
+    "walk": 30
+   },
+   "hp": {
+    "average": 18,
+    "dice": "4d8"
+   },
+   "traits": [
+    {
+     "name": "Fallible Invisibility",
+     "text": "The skulk is invisible."
+    },
+    {
+     "name": "Trackless",
+     "text": "The skulk leaves no tracks to indicate where it has been or where it's headed."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Claws",
+     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (ld4 + 4) slashing damage. their masters.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "damage": [
+       {
+        "dice": "1d4+4",
+        "type": "slashing"
+       },
+       {
+        "dice": "2d6",
+        "type": "necrotic"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
+    }
+   ],
+   "passivePerception": 8,
+   "vulnerabilities": [],
+   "resistances": [],
+   "tags": [],
+   "aliases": [],
+   "environments": [],
+   "size": "medium",
+   "type": "humanoid",
+   "alignment": "chaotic neutral"
   },
   {
    "name": "Skull lord",
@@ -12153,7 +12914,22 @@
     },
     {
      "name": "Bone Staff",
-     "text": "Melee Weapon Ateack: +8 to hit, reach 5 ft .. one target. Hit: 7 (1d8 + 3) bludgeoning damage plus 14 (4d6) necrotic damage."
+     "text": "Melee Weapon Attack: +8 to hit, reach 5 ft .. one target. Hit: 7 (1d8 + 3) bludgeoning damage plus 14 (4d6) necrotic damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "damage": [
+       {
+        "dice": "1d8+3",
+        "type": "bludgeoning"
+       },
+       {
+        "dice": "4d6",
+        "type": "necrotic"
+       }
+      ],
+      "extra": "."
+     }
     }
    ],
    "legendary": {
@@ -12403,7 +13179,19 @@
     },
     {
      "name": "Claws",
-     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 14 (2d10 + 3) psychic damage."
+     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 14 (2d10 + 3) psychic damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "damage": [
+       {
+        "dice": "2d10+3",
+        "type": "psychic"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     }
    ],
    "passivePerception": 13,
@@ -12686,7 +13474,19 @@
     },
     {
      "name": "Slam",
-     "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 14 (2d8 + 5) bludgeoning damage."
+     "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 14 (2d8 + 5) bludgeoning damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "damage": [
+       {
+        "dice": "2d8+5",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Reaping Arms",
@@ -12696,7 +13496,7 @@
       "dc": 17,
       "effect": "be knocked prone"
      },
-     "recharge": "5- 6"
+     "recharge": "5-6"
     }
    ],
    "passivePerception": 15,
@@ -12780,7 +13580,24 @@
    "actions": [
     {
      "name": "Slam",
-     "text": "Me/ee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 7 (1d8 + 3) bludgeoning damage, and the target must succeed on a DC 19 Constitution saving throw or be poisoned until the end of its next turn."
+     "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 7 (1d8 + 3) bludgeoning damage, and the target must succeed on a DC 19 Constitution saving throw or be poisoned until the end of its next turn.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "damage": [
+       {
+        "dice": "1d8+3",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": ", and the target must succeed on a DC 19 Constitution saving throw or be poisoned until the end of its next turn."
+     },
+     "save": {
+      "ability": "con",
+      "dc": 19,
+      "effect": "be poisoned until the end of its next turn"
+     }
     },
     {
      "name": "Plague of Worms",
@@ -12890,7 +13707,23 @@
     },
     {
      "name": "Claw",
-     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage. If the attack roll has advan· tage, the target also takes 7 (2d6) psychic damage."
+     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage. If the attack roll has advan· tage, the target also takes 7 (2d6) psychic damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 7,
+      "damage": [
+       {
+        "dice": "1d8+4",
+        "type": "slashing"
+       },
+       {
+        "dice": "2d6",
+        "type": "psychic"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Flurry of Claws",
@@ -12977,7 +13810,7 @@
     },
     {
      "name": "Comet Staff",
-     "text": "Melee Weapon Attack: +11 to hit, reach S ft., one target.",
+     "text": "Melee Weapon Attack: +11 to hit, reach 5 ft., one target.",
      "attack": {
       "kind": "melee",
       "toHit": 11,
@@ -12995,6 +13828,7 @@
         "type": "psychic"
        }
       ],
+      "reach": "5 ft.",
       "extra": ", and the target must succeed on a DC 19 Constitution saving throw or be incapacitated until the end of its"
      },
      "save": {
@@ -13032,7 +13866,12 @@
    "reactions": [
     {
      "name": "Bend Space",
-     "text": "When the seer would be hit by an attack, it teleports, exchanging positions with another star spawn it can see within 60 feet ofit. The other star spawn is hit by the attack instead. no more than one of them. CULT OF ITRANTH RAXUS THE FLAMED ONE Radiant Flames (1/Day)."
+     "text": "When the seer would be hit by an attack, it teleports, exchanging positions with another star spawn it can see within 60 feet ofit. The other star spawn is hit by the attack instead. no more than one of them. CULT OF ITRANTH RAXUS THE FLAMED ONE Radiant Flames (1/Day).",
+     "save": {
+      "ability": "dex",
+      "dc": 15,
+      "effect": "be coated in sticky, steaming mud."
+     }
     }
    ],
    "passivePerception": 19,
@@ -13116,15 +13955,17 @@
     },
     {
      "name": "Magic Weapons",
-     "text": "The steel predator's weapon attacks I are magical. ~~ .. ,.· -· ACTIONS"
-    },
+     "text": "The steel predator's weapon attacks I are magical"
+    }
+   ],
+   "actions": [
     {
      "name": "Multiattack",
      "text": "The steel predator makes three attacks: one with its bite and two with its claw."
     },
     {
      "name": "Bite",
-     "text": "Melee Weapon Attack: +12 to hit, reach S ft., one target. Hit: 14 (2d6 + 7) piercing damage.",
+     "text": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 14 (2d6 + 7) piercing damage.",
      "attack": {
       "kind": "melee",
       "toHit": 12,
@@ -13134,12 +13975,25 @@
         "type": "piercing"
        }
       ],
+      "reach": "5 ft.",
       "extra": "."
      }
     },
     {
      "name": "Claw",
-     "text": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 16 (2d8 + 7) slashing damage."
+     "text": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 16 (2d8 + 7) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 12,
+      "damage": [
+       {
+        "dice": "2d8+7",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Stunning Roar",
@@ -13152,7 +14006,6 @@
      "recharge": "5-6"
     }
    ],
-   "actions": [],
    "spellcasting": {
     "ability": "wis"
    },
@@ -13223,7 +14076,23 @@
    "actions": [
     {
      "name": "Petrifying Claws",
-     "text": "Me/ee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d1 O + 3) slashing damage, or 14 (2d10 + 3) slashing damage if the attack roll had advantage.",
+     "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d1 O + 3) slashing damage, or 14 (2d10 + 3) slashing damage if the attack roll had advantage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d10+3",
+        "type": "slashing"
+       },
+       {
+        "dice": "2d10+3",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "if the attack roll had advantage."
+     },
      "save": {
       "ability": "con",
       "dc": 12,
@@ -13302,7 +14171,19 @@
    "actions": [
     {
      "name": "Slam",
-     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage, and ifthe target is Large or smaller, it is knocked prone."
+     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage, and ifthe target is Large or smaller, it is knocked prone.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "damage": [
+       {
+        "dice": "2d6+4",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": ", and ifthe target is Large or smaller, it is knocked prone."
+     }
     }
    ],
    "reactions": [
@@ -13390,7 +14271,7 @@
     },
     {
      "name": "Longsword",
-     "text": "Melee Weapon Attack: +8 to hit, reach S ft., one target. Hit: 13 (2d8 + 4) slashing damage, or 15 (2d1 0 + 4) slashing damage if used with two hands, plus 4 (1d8) fire damage.",
+     "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage, or 15 (2d1 0 + 4) slashing damage if used with two hands, plus 4 (1d8) fire damage.",
      "attack": {
       "kind": "melee",
       "toHit": 8,
@@ -13408,6 +14289,7 @@
         "type": "fire"
        }
       ],
+      "reach": "5 ft.",
       "extra": "."
      }
     },
@@ -13799,10 +14681,6 @@
     {
      "name": "Life Hunger",
      "text": "If a creature the Hungry can see regains hit points, the Hungry gains two benefits until the end of its next turn: it has advantage on attack rolls, and its bite deals an extra 22 (4d10) necrotic damage on a hit."
-    },
-    {
-     "name": "Claws",
-     "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 18 (4d6 + 4) slashing damage. If the target is Medium or smaller, it is grappled (escape DC 16) and restrained until the grapple ends. While grappling a creature, the Hungry can't attack with its claws. Ct!APTER 6 I BESTI ARY"
     }
    ],
    "actions": [
@@ -13828,6 +14706,22 @@
       ],
       "reach": "5 ft.",
       "extra": "."
+     }
+    },
+    {
+     "name": "Claws",
+     "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 18 (4d6 + 4) slashing damage. If the target is Medium or smaller, it is grappled (escape DC 16) and restrained until the grapple ends. While grappling a creature, the Hungry can't attack with its claws. Ct!APTER 6 I BESTI ARY",
+     "attack": {
+      "kind": "melee",
+      "toHit": 8,
+      "damage": [
+       {
+        "dice": "4d6+4",
+        "type": "slashing"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": ". If the target is Medium or smaller, it is grappled (escape DC 16) and restrained until the grapple ends."
      }
     }
    ],
@@ -14072,7 +14966,7 @@
    "actions": [
     {
      "name": "Bite",
-     "text": "Melee Weapon Attack: +3 to hit, reach S ft., one target. Hit: 6 (1d1O + l) piercing damage, and the Wretched attaches to the target. However much they might desire to enter and dominate the Material Plane, the Elder Evils are unable or unwilling to leave their realms.",
+     "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 6 (1d1O + l) piercing damage, and the Wretched attaches to the target. However much they might desire to enter and dominate the Material Plane, the Elder Evils are unable or unwilling to leave their realms.",
      "attack": {
       "kind": "melee",
       "toHit": 3,
@@ -14086,6 +14980,7 @@
         "type": "necrotic"
        }
       ],
+      "reach": "5 ft.",
       "extra": "."
      }
     },
@@ -14195,10 +15090,16 @@
     {
      "name": "Regeneration",
      "text": "Titivilus regains 10 hit points at the start of his turn. lfhe takes cold or radiant damage, this trait doesn't func· ti on at the start of his next turn. Titivilus dies only if he starts his turn with 0 hit points and doesn't regenerate."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Titivilus makes one sword attack and uses his Frightful Word once."
     },
     {
      "name": "Silver Sword",
-     "text": "Melee Weapon Attack: +9 to hit, reach S ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d1O + 4) slash· ing damage if used with two hands, plus 16 (3d10) necrotic damage. If the target is a creature, its hit point maximum is re· duced by an amount equal to half the necrotic damage it takes.",
+     "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d1O + 4) slash· ing damage if used with two hands, plus 16 (3d10) necrotic damage. If the target is a creature, its hit point maximum is re· duced by an amount equal to half the necrotic damage it takes.",
      "attack": {
       "kind": "melee",
       "toHit": 9,
@@ -14212,6 +15113,7 @@
         "type": "necrotic"
        }
       ],
+      "reach": "5 ft.",
       "extra": ". If the target is a creature, its hit point maximum is re· duced by an amount equal to half the necrotic damage it takes."
      }
     },
@@ -14234,7 +15136,6 @@
      }
     }
    ],
-   "actions": [],
    "legendary": {
     "perRound": 3,
     "actions": [
@@ -14663,7 +15564,7 @@
     },
     {
      "name": "Claws",
-     "text": "Melee Weapon Attack: +7 to hit, reach S ft., one target. Hit: 11 (2d6 + 4) slashing damage plus 4 (1d8) poison damage.",
+     "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage plus 4 (1d8) poison damage.",
      "attack": {
       "kind": "melee",
       "toHit": 7,
@@ -14677,6 +15578,7 @@
         "type": "poison"
        }
       ],
+      "reach": "5 ft.",
       "extra": "."
      }
     },
@@ -14767,6 +15669,10 @@
    ],
    "actions": [
     {
+     "name": "Multiattack",
+     "text": "The wastrilith uses Grasping Spout and makes three attacks: one with its bite and two with its claws."
+    },
+    {
      "name": "Bite",
      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 30 (4d12 + 4) piercing damage.",
      "attack": {
@@ -14784,7 +15690,23 @@
     },
     {
      "name": "Claws",
-     "text": "Me/ee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 18 (4d6 + 4) slashing damage. Corrupt Water. At the start of each of the wastrilith's turns, Grasping Spout.",
+     "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 18 (4d6 + 4) slashing damage. Corrupt Water. At the start of each of the wastrilith's turns, Grasping Spout.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 9,
+      "damage": [
+       {
+        "dice": "4d6+4",
+        "type": "slashing"
+       },
+       {
+        "dice": "4d6",
+        "type": "poison"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": "and is ~"
+     },
      "save": {
       "ability": "str",
       "dc": 17,
@@ -15014,7 +15936,7 @@
     },
     {
      "name": "Longsword",
-     "text": "Melee Weapon Attack: +6 to hit, reach S ft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8 (1d1O + 3) slashing damage if used with two hands.",
+     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8 (1d1O + 3) slashing damage if used with two hands.",
      "attack": {
       "kind": "melee",
       "toHit": 6,
@@ -15028,16 +15950,29 @@
         "type": "slashing"
        }
       ],
+      "reach": "5 ft.",
       "extra": "if used with two hands."
      }
     },
     {
      "name": "Claw",
-     "text": "Melee Weapon Attack: +6 to hit, reach S ft., one target. Hit: 8 (1d1O + 3) slashing damage."
+     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d1O + 3) slashing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 6,
+      "damage": [
+       {
+        "dice": "1d10+3",
+        "type": "slashing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Bite",
-     "text": "Melee Weapon Attack: +6 to hit, reach S ft., one target. Hit: S (1d4 + 3) piercing damage plus 3 (1d6) cold damage.",
+     "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: S (1d4 + 3) piercing damage plus 3 (1d6) cold damage.",
      "attack": {
       "kind": "melee",
       "toHit": 6,
@@ -15047,11 +15982,14 @@
         "type": "cold"
        }
       ],
+      "reach": "5 ft.",
       "extra": "."
      }
-    },
+    }
+   ],
+   "reactions": [
     {
-     "name": "REACTIONS Vicious Reprisal",
+     "name": "Vicious Reprisal",
      "text": "In response to taking damage, the abishai makes a bite attack against a random creature within S feet of it. If no creature is within reach, the abishai moves up to half its speed toward an enemy it can see, without provoking opportunity attacks."
     },
     {
@@ -15174,9 +16112,11 @@
       "range": "150/600 ft.",
       "extra": "."
      }
-    },
+    }
+   ],
+   "reactions": [
     {
-     "name": "REACTIONS Frigid Rebuke",
+     "name": "Frigid Rebuke",
      "text": "When the eladrin takes damage from a creature the eladrin can see within 60 feet of it, the eladrin can force that creature to succeed on a DC 16 Constitution saving throw or take 11 (2d10) cold damage. SPRING ELl\\ORIN SUMMER ELl\\ORIN WINTER ELl\\ORIN beings of apocalyptic capability, entities whose mere existence promises destruction.",
      "save": {
       "ability": "con",
@@ -15437,7 +16377,12 @@
    "actions": [
     {
      "name": "Multiattack",
-     "text": "Yeenoghu makes three flail attacks. If an attack hits, he can cause it to create an additional effect of his choice or at random (each effect can be used only once per Multiattack): 1. The attack deals an extra 13 (2d12) bludgeoning damage. ~ 2."
+     "text": "Yeenoghu makes three flail attacks. If an attack hits, he can cause it to create an additional effect of his choice or at random (each effect can be used only once per Multiattack): 1. The attack deals an extra 13 (2d12) bludgeoning damage. ~ 2.",
+     "save": {
+      "ability": "con",
+      "dc": 17,
+      "effect": "be paralyzed until the start ofYeenoghu's next turn. 3."
+     }
     },
     {
      "name": "Flail",
@@ -15457,7 +16402,19 @@
     },
     {
      "name": "Bite",
-     "text": "Me/ee Weapon Attack: +16 to hit, reach 10 ft., one target. Hit: 14 (1d1O + 9) piercing damage."
+     "text": "Melee Weapon Attack: +16 to hit, reach 10 ft., one target. Hit: 14 (1d1O + 9) piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 16,
+      "damage": [
+       {
+        "dice": "1d10+9",
+        "type": "piercing"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": "."
+     }
     }
    ],
    "legendary": {
@@ -15465,7 +16422,12 @@
     "actions": [
      {
       "name": "Charge",
-      "text": "Yeenoghu moves up to his speed. Swat Away. Yeenoghu makes a flail attack. If the attack hits, the target must succeed on a DC 24 Strength saving throw or be pushed 15 feet in a straight line away from Yeenoghu."
+      "text": "Yeenoghu moves up to his speed. Swat Away. Yeenoghu makes a flail attack. If the attack hits, the target must succeed on a DC 24 Strength saving throw or be pushed 15 feet in a straight line away from Yeenoghu.",
+      "save": {
+       "ability": "str",
+       "dc": 24,
+       "effect": "be pushed 15 feet in a straight line away from Yeenoghu."
+      }
      }
     ]
    },
@@ -15578,7 +16540,19 @@
    "actions": [
     {
      "name": "Stab",
-     "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
+     "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "damage": [
+       {
+        "dice": "1d4+3",
+        "type": "piercing"
+       }
+      ],
+      "reach": "5 ft.",
+      "extra": "."
+     }
     }
    ],
    "passivePerception": 10,
@@ -15677,7 +16651,9 @@
     {
      "name": "Siege Monster",
      "text": "The elemental deals double damage to objects and structures (included in Earth-Shaking Movement)."
-    },
+    }
+   ],
+   "actions": [
     {
      "name": "Multiattack",
      "text": "The zaratan makes two attacks: one with its bite and one with its stomp."
@@ -15700,7 +16676,19 @@
     },
     {
      "name": "Stomp",
-     "text": "Me/ee Weapon Attack: +17 to hit, reach 20 ft., one target. Hit: 26 (3d10 + 10) bludgeoning damage."
+     "text": "Melee Weapon Attack: +17 to hit, reach 20 ft., one target. Hit: 26 (3d10 + 10) bludgeoning damage.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 17,
+      "damage": [
+       {
+        "dice": "3d10+10",
+        "type": "bludgeoning"
+       }
+      ],
+      "reach": "20 ft.",
+      "extra": "."
+     }
     },
     {
      "name": "Spit Rock",
@@ -15729,7 +16717,6 @@
      "recharge": "5-6"
     }
    ],
-   "actions": [],
    "legendary": {
     "perRound": 3,
     "actions": [
@@ -15877,6 +16864,18 @@
     {
      "name": "Horrid Touch",
      "text": "Melee Weapon Attack:+ 16 to hit, reach 10 ft., one target. Hit: 44 (8d10) necrotic damage, and the target is poisoned for 1 minute. While poisoned in this way, the target is also blinded and deafened. The target can repeat the saving throw at the end of each of its turns, ending the ef· feet on itself on a success.",
+     "attack": {
+      "kind": "melee",
+      "toHit": 16,
+      "damage": [
+       {
+        "dice": "8d10",
+        "type": "necrotic"
+       }
+      ],
+      "reach": "10 ft.",
+      "extra": ", and the target is poisoned for 1 minute. While poisoned in this way, the target is also blinded and deafened."
+     },
      "recharge": "5-6"
     },
     {
@@ -15890,7 +16889,12 @@
      {
       "name": "Immolating Gaze",
       "text": "Zariel turns her magical gaze toward one creature she can see within 120 feet of her and commands it to combust. The target must succeed on a DC 26 Wisdom saving throw or take 22 (4d10) fire damage. Teleport. Zariel uses her Teleport action.",
-      "cost": 2
+      "cost": 2,
+      "save": {
+       "ability": "wis",
+       "dc": 26,
+       "effect": "take 22 (4d10) fire damage. Teleport. Zariel uses her Teleport action"
+      }
      }
     ]
    },
@@ -16018,7 +17022,12 @@
     {
      "name": "Mind Control Spores",
      "text": "Zuggtmoy releases spores that burst out in a cloud that fills a 20-foot-radius sphere centered on her, and it lingers for 1 minute. Humanoids and beasts in the cloud when it appears, or that enter it later, must make a DC 19 Wisdom saving throw. On a successful save, the creature can't be infected by these spores for 24 hours.",
-     "recharge": "5- 6"
+     "recharge": "5-6",
+     "save": {
+      "ability": "wis",
+      "dc": 19,
+      "effect": "On a successful save, the creature can't be infected by these spores for 24 hours."
+     }
     }
    ],
    "reactions": [

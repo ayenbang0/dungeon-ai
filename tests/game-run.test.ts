@@ -45,6 +45,8 @@ function autoFight(run: Run): void {
       endPlayerTurn(run);
     } else advanceAi(run);
   }
+  // A fight still running after 300 rounds is a stalemate (both sides dodging), not progress.
+  if (run.combat) throw new Error(`fight stalemate vs ${run.combat.combatants.filter((c) => c.side === "foes").map((c) => c.name).join(", ")}`);
 }
 
 describe("hero creation", () => {

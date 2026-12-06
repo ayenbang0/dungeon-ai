@@ -32,8 +32,8 @@ PREFIXES = ["Damage Resistances", "Damage Vulnerabilities", "Damage Immunities",
             "Condition Immunities", "Senses", "Languages", "Challenge",
             "Saving Throws", "Skills", "Speed", "Hit Points"]
 
-SECTION_OF = {"ACTIONS": "actions", "BONUSACTIONS": "bonus",
-              "REACTIONS": "reactions", "LEGENDARYACTIONS": "legendary"}
+SECTION_OF = {"ACTIONS": "actions", "ACTION": "actions", "BONUSACTIONS": "bonus",
+               "REACTIONS": "reactions", "LEGENDARYACTIONS": "legendary"}
 
 
 def norm_text(t):
@@ -82,11 +82,13 @@ def norm_text(t):
                  ("CANO LOTH", "CANOLOTH"), ("E FFECT", "EFFECT"), ("ACT ION S", "ACTIONS"),
                  ("ACT IONS", "ACTIONS"), ("LEGEN DARY ACTIONS", "LEGENDARY ACTIONS"),
                  ("REACTION S", "REACTIONS"), ("REGIONAL E FFECT S", "REGIONAL EFFECTS"),
+                 ("ACTI O NS", "ACTIONS"), ("ACTIO NS", "ACTIONS"),
                  ("REGIONAL EFFECT S", "REGIONAL EFFECTS"), ("1S LAIR", "'S LAIR")):
         t = t.replace(a, b)
     t = t.replace("sacred.flame", "sacred flame").replace("death ward.freedom", "death ward, freedom")
-    t = t.replace("rep.1ains", "remains").replace("Heartc/eaver", "Heartcleaver")
     t = t.replace("Spel/casting", "Spellcasting").replace("E FFECT", "EFFECT")
+    t = t.replace("Me/ee", "Melee").replace("Ateack", "Attack").replace("Hel!fire", "Hellfire")
+    t = t.replace("Auack", "Attack").replace("reach S ft.", "reach 5 ft.")
     t = t.replace("l st level", "1st level").replace("l/day", "1/day").replace("(l slot)", "(1 slot)")
     t = t.replace("lOdlO", "10d10")
     t = t.replace("Challe nge", "Challenge")
@@ -148,11 +150,12 @@ def condense(t, n=60):
 
 
 def parse_attack(text):
-    m = re.match(r"(Melee or Ranged|Melee|Ranged) (Weapon|Spell) Attack:\s*\+(\d+)\s*to hit,\s*(.+?)\.\s*Hit:\s*(.+)$",
+    m = re.match(r"(Melee or Ranged|Melee|Ranged) (Weapon|Spell) Attack:\s*\+\s*(\d(?:[\d ]*\d)?)\s*to hit,\s*(.+?)\.\s*Hit:\s*(.+)$",
                  text, re.S)
     if not m:
         return None, text
     kind_raw, _, to_hit, target, hit = m.groups()
+    to_hit = int(to_hit.replace(" ", ""))
     kind = {"Melee": "melee", "Ranged": "ranged",
             "Melee or Ranged": "melee-or-ranged"}[kind_raw]
     reach = rng = None
@@ -211,7 +214,7 @@ def parse_recharge(name_paren):
         return None
     m = re.search(r"Recharges?\s*(?:after\s+a\s+)?([^)]+)", name_paren, re.I)
     if m:
-        v = m.group(1).strip()
+        v = re.sub(r"(?<=\d)\s*-\s*(?=\d)", "-", m.group(1).strip())
         if re.fullmatch(r"\d(-\d)?", v):
             return v
         return "short or long rest" if "short" in v.lower() else condense(v, 8)
@@ -673,9 +676,17 @@ EXPECTED_CANON = {
 CANON_BY_KEY = {norm_name_key(k): v for k, v in EXPECTED_CANON.items()}
 def canon_name(name):
     return CANON_BY_KEY.get(norm_name_key(name), name)
-# Stat fields the text layer omits are NOT filled from outside knowledge; see notes/monsters-mtof.md.
-STAT_OVERRIDES = {}
-ABILITY_OVERRIDES = {}
+# Text-layer gaps verified against the rendered PDF pages (not filled from
+# memory): p201 prints Elder Tempest INT 2 (-4), WIS 21 (+5) but the text
+# layer drops both blocks (words API confirms); p228 prints Skulk's
+# "Medium humanoid, chaotic neutral" type line, absent from the text layer.
+STAT_OVERRIDES = {
+    "skulk": {"size": "medium", "type": "humanoid",
+              "alignment": "chaotic neutral"},
+ }
+ABILITY_OVERRIDES = {
+    "elder tempest": {"int": 2, "wis": 21},
+ }
 
 
 def assemble(stream, anchors, names_assigned):
@@ -780,7 +791,7 @@ def make_entry(name, mon_name, text, summaries):
         return None
     nm, paren, body = sp
     ov = summaries.get(mon_name, {}).get("actions", {}).get(nm)
-    entry = {"name": nm, "text": ov if ov else condense(body)}
+    entry = {"name": nm, "text": ov if ov else condense(body), "_raw": body}
     atk, _ = parse_attack(body)
     if atk:
         entry["attack"] = atk
@@ -831,6 +842,51 @@ def parse_monster(name, page, blocks, summaries):
         t = norm_text(raw)
         if not re.search(r"[A-Za-z0-9]", t):
             continue
+        # merged section headers: "ACTIONS Tail. Melee ..." (prefix) or
+        # "... weapon attacks are magical. ACTIONS" (suffix fused to prior text)
+        _sec_pre = re.match(r"^(ACTIONS|BONUS ACTIONS|REACTIONS|LEGENDARY ACTIONS)\s*[.·•\-–—:~]*\s*(?=[A-Z\(\"'])", t)
+        if _sec_pre and len(t) > _sec_pre.end() + 8:
+            section = SECTION_OF[re.sub(r"\s+", "", _sec_pre.group(1))]
+            if section == "legendary" and leg is None:
+                leg = {"perRound": 3, "actions": []}
+            in_lair = None
+            in_header = False
+            last_list = None
+            if "Challenge" not in t:
+                # remainder is the first entry of the new section
+                t = t[_sec_pre.end():]
+                b = {"text": t, "size": b["size"]}
+            # else: block also carries the stat-header tail (Challenge ...);
+            # leave t intact so header parsing consumes it, section already set
+        else:
+            _sec_suf = re.search(r"(ACTIONS|BONUS ACTIONS|REACTIONS|LEGENDARY ACTIONS)\s*[.·~,\-–—]*$", t)
+            if _sec_suf and _sec_suf.start() > 20:
+                _head = t[:_sec_suf.start()].rstrip(" .·~,-")
+                _newsec = SECTION_OF[re.sub(r"\s+", "", _sec_suf.group(1))]
+                if _head:
+                    _entry = make_entry(name, name, _head, summaries)
+                    if _entry is not None:
+                        _, _lst = target_list()
+                        if _lst is None:
+                            if leg is None:
+                                leg = {"perRound": 3, "actions": []}
+                            _lst = leg["actions"]
+                        _entry["_raw"] = _head
+                        _lst.append(_entry)
+                        last_list = (None, _lst)
+                    elif last_list is not None:
+                        _, _lst = last_list
+                        if _lst:
+                            _lst[-1]["text"] = condense(_lst[-1]["text"] + " " + _head)
+                            if "_raw" in _lst[-1]:
+                                _lst[-1]["_raw"] += " " + _head
+                section = _newsec
+                if section == "legendary" and leg is None:
+                    leg = {"perRound": 3, "actions": []}
+                in_lair = None
+                in_header = False
+                last_list = None
+                continue
         kind, pay = classify(b, [])
         if kind == "table":
             continue
@@ -934,7 +990,8 @@ def parse_monster(name, page, blocks, summaries):
             last_list = None
             continue
         # lore guard
-        if split_name_text(t) and b["size"] >= 9.55 and \
+        _sp0 = split_name_text(t)
+        if _sp0 and b["size"] >= 9.55 and _sp0[0] != "Multiattack" and \
                 not any(rx.search(t) for rx in MECH_RES):
             last_list = None
             continue
@@ -947,7 +1004,14 @@ def parse_monster(name, page, blocks, summaries):
             if lst:
                 prev = lst[-1]
                 prev["text"] = condense(prev["text"] + " " + t)
+                if "_raw" in prev:
+                    prev["_raw"] += " " + t
             continue
+        # No ACTIONS banner survived in the text layer for some blocks: a
+        # Multiattack entry or a real attack stat block opens the actions.
+        if section == "traits" and (entry["name"] == "Multiattack" or
+                "Weapon Attack:" in entry["_raw"] or "Spell Attack:" in entry["_raw"]):
+            section = "actions"
         _, lst = target_list()
         if lst is None:
             if leg is None:
@@ -959,6 +1023,25 @@ def parse_monster(name, page, blocks, summaries):
             sc = parse_spellcasting([t.split(". ", 1)[1] if ". " in t else t])
             # gather following spell-list lines: they are continuations; handled below via _spellraw
             e.setdefault("_spellraw", []).append(entry["name"])
+    # Attacks/saves split across text-layer blocks: the to-hit/Hit/DC half
+    # lands in a continuation, so the per-block parse above misses them.
+    # Re-parse from the full raw text stashed on each entry.
+    for _lst in (actions, reactions, bonus, leg["actions"] if leg else []):
+        for _en in _lst:
+            _rawfull = _en.get("_raw")
+            if _rawfull is None:
+                continue
+            if "attack" not in _en and ("Weapon Attack:" in _rawfull or
+                                        "Spell Attack:" in _rawfull):
+                _atk, _ = parse_attack(_rawfull)
+                if _atk:
+                    _en["attack"] = _atk
+            if "save" not in _en and "saving throw" in _rawfull:
+                _sv = parse_save(_rawfull)
+                if _sv:
+                    _en["save"] = _sv
+    for _en in traits:
+        _en.pop("_raw", None)
     # move passive-worded entries out of actions/legendary into traits
     for lst in (actions, leg["actions"] if leg else []):
         for en in list(lst):
@@ -967,6 +1050,8 @@ def parse_monster(name, page, blocks, summaries):
                                   en["text"], re.I):
                 lst.remove(en)
                 traits.append(en)
+    for _en in traits + actions + reactions + bonus + (leg["actions"] if leg else []):
+        _en.pop("_raw", None)
     # structured spellcasting: re-parse from raw blocks of spell traits
     # (spell list lines were merged as continuations; re-split from trait text? instead
     #  re-scan blocks for spell lines)
@@ -1035,6 +1120,16 @@ def main():
     print("in index not appendix:", only_idx)
     print("in appendix not index:", only_app)
     stream = build_stream()
+    # p163 two-column interleave: green abishai's spell list, traits and
+    # actions were extracted after red abishai's blocks. Splice the green
+    # run (its "At will" spell list through its Claws Hit block) back to
+    # directly after the green head so each span holds one monster.
+    _gi = next((i for i, b in enumerate(stream) if norm_text(b["text"]).startswith("GREEN ABISHAI")), None)
+    _ri = next((i for i, b in enumerate(stream) if norm_text(b["text"]).startswith("REDABISHAI")), None)
+    _rs = next((i for i, b in enumerate(stream) if norm_text(b["text"]).startswith("At will: alter self, major image")), None)
+    _re = next((i for i, b in enumerate(stream) if norm_text(b["text"]).startswith("Hit: 12 (2d8 + 3)")), None)
+    if None not in (_gi, _ri, _rs, _re) and _gi < _ri < _rs < _re:
+        stream = stream[:_ri] + stream[_rs:_re + 1] + stream[_ri:_rs] + stream[_re + 1:]
     anchors = find_ac_anchors(stream)
     print("AC anchors:", len(anchors))
     assigned = resolve_names(stream, anchors, idx_names)
@@ -1116,6 +1211,12 @@ def main():
     print("problems: %d" % len(problems))
     for p in problems[:60]:
         print("  !!", p)
+    # The Sacred Statue (p195) is a real stat block, but the book prints no
+    # Challenge rating for it (rendered page: Languages is followed directly
+    # by False Appearance), and the schema requires cr+xp. Withheld by design
+    # rather than inventing numbers; excluded from expected so it is not
+    # reported missing.
+    union = [u for u in union if norm_name_key(u) != "SACREDSTATUE"]
     common.write_unit("monsters", UNIT, [BOOK], union, entries)
 
 
