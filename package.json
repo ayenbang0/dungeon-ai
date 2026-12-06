@@ -1,0 +1,39 @@
+{
+  "name": "dungeon-ai",
+  "version": "0.1.0",
+  "description": "A 5e terminal roguelike with an AI game master and long-term memory.",
+  "type": "module",
+  "bin": {
+    "dungeon": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "extract:raw": "python tools/extract_raw.py",
+    "extract": "npm run extract:raw && tsx src/extract/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "start": "tsx src/cli.tsx",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "ink": "^8.0.0",
+    "react": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "ink-testing-library": "^4.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
