@@ -5,3 +5,5 @@ dist/
 .env
 raw/_img/
 raw/_img/
+__pycache__/
+*.pyc

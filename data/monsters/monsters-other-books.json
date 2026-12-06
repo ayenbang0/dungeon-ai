@@ -1,0 +1,2912 @@
+{
+ "unit": "monsters-other-books",
+ "category": "monsters",
+ "books": [
+  "dungeon-master-s-guide",
+  "xanathar-s-guide-to-everything",
+  "tasha-s-cauldron-of-everything",
+  "the-tortle-package",
+  "player-s-handbook",
+  "wayfinders-guide-to-eberron"
+ ],
+ "expected": [
+  "Aberrant Spirit",
+  "Avatar of Death",
+  "Beast of the Land",
+  "Beast of the Sea",
+  "Beast of the Sky",
+  "Bestial Spirit",
+  "Boar",
+  "Celestial Spirit",
+  "Clawfoot Raptor",
+  "Constrictor Snake",
+  "Construct Spirit",
+  "Crocodile",
+  "Dancing Item",
+  "Decapus",
+  "Elemental Spirit",
+  "Fey Spirit",
+  "Fiendish Spirit",
+  "Geonid",
+  "Giant Eagle",
+  "Giant Fly",
+  "Homunculus Servant",
+  "Juvenile Mimic",
+  "Larva",
+  "Mighty Servant of Leuk-o",
+  "Mule",
+  "Owl",
+  "Pseudodragon",
+  "Shadow Spirit",
+  "Steel Defender",
+  "Tiger",
+  "Tiny Servant",
+  "Topi",
+  "Tortle",
+  "Tortle Druid",
+  "Undead Spirit",
+  "Wildfire Spirit"
+ ],
+ "entries": [
+  {
+   "name": "Aberrant Spirit",
+   "aliases": [],
+   "size": "medium",
+   "type": "aberration",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 15,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 40,
+    "dice": "40"
+   },
+   "speed": {
+    "walk": 30,
+    "fly (Beholderkin only)": 30,
+    "hover (Beholderkin only)": 1
+   },
+   "abilities": {
+    "str": 16,
+    "dex": 10,
+    "con": 15,
+    "int": 16,
+    "wis": 10,
+    "cha": 6
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "psychic"
+   ],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [
+    "Deep Speech",
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 11 + the spell's level (natural armor); hit points are 40 + 10 for each spell level above 4th; proficiency bonus equals the caster's. Stored values are for a 4th-level casting: AC 15, 40 hit points. The fly and hover speeds belong to the beholderkin form only."
+    },
+    {
+     "name": "Regeneration (Slaad Only)",
+     "text": "Slaad form: regains 5 hit points at the start of each of its turns if it has at least 1 hit point."
+    },
+    {
+     "name": "Whispering Aura (Star Spawn Only)",
+     "text": "Star spawn form: at the start of each of its turns, unless it is incapacitated, every creature within 5 feet must pass a Wisdom save against the caster's spell save DC or take 2d6 psychic damage."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Makes a number of attacks equal to half the spell's level, rounded down."
+    },
+    {
+     "name": "Claws (Slaad Only)",
+     "text": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d10 + 3 + the spell's level slashing damage, and a creature hit can't regain hit points until the start of the spirit's next turn."
+    },
+    {
+     "name": "Eye Ray (Beholderkin Only)",
+     "text": "Ranged spell attack using the caster's spell attack modifier, range 150 ft., one creature. Hit: 1d8 + 3 + the spell's level psychic damage."
+    },
+    {
+     "name": "Psychic Slam (Star Spawn Only)",
+     "text": "Melee spell attack using the caster's spell attack modifier, reach 5 ft., one creature. Hit: 1d8 + 3 + the spell's level psychic damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Alien spirit called by the summon aberration spell (4th level or higher) in one of three forms: beholderkin, slaad or star spawn. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 110
+   },
+   "also": []
+  },
+  {
+   "name": "Beast of the Land",
+   "aliases": [],
+   "size": "medium",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 15,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 20,
+    "dice": "20"
+   },
+   "speed": {
+    "walk": 40,
+    "climb": 40
+   },
+   "abilities": {
+    "str": 14,
+    "dex": 14,
+    "con": 15,
+    "int": 8,
+    "wis": 14,
+    "cha": 11
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 13 + PB (natural armor); hit points are 5 + five times the ranger's level (d8 Hit Dice equal to the ranger's level). Stored values are for a 3rd-level ranger (proficiency bonus +2): AC 15, 20 hit points."
+    },
+    {
+     "name": "Charge",
+     "text": "After moving at least 20 feet straight at a target and hitting it with its maul in the same turn, it deals an extra 1d6 slashing damage, and a creature must pass a Strength save against the ranger's spell save DC or be knocked prone."
+    },
+    {
+     "name": "Primal Bond",
+     "text": "The ranger can add their proficiency bonus to any ability check or saving throw the beast makes."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Maul",
+     "text": "Melee weapon attack using the ranger's spell attack modifier, reach 5 ft. Hit: 1d8 + 2 + PB slashing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Land-bound primal beast. Primal companion of a Beast Master ranger (3rd level); it acts on the ranger's turn and uses the ranger's spell attack modifier, spell save DC and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 62
+   },
+   "also": []
+  },
+  {
+   "name": "Beast of the Sea",
+   "aliases": [],
+   "size": "medium",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 15,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 20,
+    "dice": "20"
+   },
+   "speed": {
+    "walk": 5,
+    "swim": 60
+   },
+   "abilities": {
+    "str": 14,
+    "dex": 14,
+    "con": 15,
+    "int": 8,
+    "wis": 14,
+    "cha": 11
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 13 + PB (natural armor); hit points are 5 + five times the ranger's level (d8 Hit Dice equal to the ranger's level). Stored values are for a 3rd-level ranger (proficiency bonus +2): AC 15, 20 hit points."
+    },
+    {
+     "name": "Amphibious",
+     "text": "Breathes both air and water."
+    },
+    {
+     "name": "Primal Bond",
+     "text": "The ranger can add their proficiency bonus to any ability check or saving throw the beast makes."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Binding Strike",
+     "text": "Melee weapon attack using the ranger's spell attack modifier, reach 5 ft. Hit: 1d6 + 2 + PB piercing or bludgeoning damage (ranger's choice), and the target is grappled with an escape DC equal to the ranger's spell save DC; while it holds that grapple the beast can't use this attack on anyone else."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Aquatic primal beast. Primal companion of a Beast Master ranger (3rd level); it acts on the ranger's turn and uses the ranger's spell attack modifier, spell save DC and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 62
+   },
+   "also": []
+  },
+  {
+   "name": "Beast of the Sky",
+   "aliases": [],
+   "size": "small",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 15,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 16,
+    "dice": "16"
+   },
+   "speed": {
+    "walk": 10,
+    "fly": 60
+   },
+   "abilities": {
+    "str": 6,
+    "dex": 16,
+    "con": 13,
+    "int": 8,
+    "wis": 14,
+    "cha": 11
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 13 + PB (natural armor); hit points are 4 + four times the ranger's level (d6 Hit Dice equal to the ranger's level). Stored values are for a 3rd-level ranger (proficiency bonus +2): AC 15, 16 hit points."
+    },
+    {
+     "name": "Flyby",
+     "text": "Flying out of an enemy's reach provokes no opportunity attack."
+    },
+    {
+     "name": "Primal Bond",
+     "text": "The ranger can add their proficiency bonus to any ability check or saving throw the beast makes."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Shred",
+     "text": "Melee weapon attack using the ranger's spell attack modifier, reach 5 ft. Hit: 1d4 + 3 + PB slashing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Winged primal beast. Primal companion of a Beast Master ranger (3rd level); it acts on the ranger's turn and uses the ranger's spell attack modifier, spell save DC and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 62
+   },
+   "also": []
+  },
+  {
+   "name": "Bestial Spirit",
+   "aliases": [],
+   "size": "small",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 13,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 30,
+    "dice": "30"
+   },
+   "speed": {
+    "walk": 30,
+    "climb (Land only)": 30,
+    "fly (Air only)": 60,
+    "swim (Water only)": 30
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 11,
+    "con": 16,
+    "int": 4,
+    "wis": 14,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 11 + the spell's level (natural armor); hit points are 20 (air form) or 30 (land and water forms) + 5 for each spell level above 2nd; proficiency bonus equals the caster's. Stored values are for a 2nd-level casting in land or water form: AC 13, 30 hit points. Climb, fly and swim speeds each belong to one form."
+    },
+    {
+     "name": "Flyby (Air Only)",
+     "text": "Air form: flying out of an enemy's reach provokes no opportunity attack."
+    },
+    {
+     "name": "Pack Tactics (Land and Water Only)",
+     "text": "Land and water forms: advantage on attack rolls against a creature when an ally of the spirit that isn't incapacitated is within 5 feet of that creature."
+    },
+    {
+     "name": "Water Breathing (Water Only)",
+     "text": "Water form: can breathe only underwater."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Makes a number of attacks equal to half the spell's level, rounded down."
+    },
+    {
+     "name": "Maul",
+     "text": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d8 + 4 + the spell's level piercing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Nature spirit called by the summon beast spell (2nd level or higher) in air, land or water form. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 110
+   },
+   "also": []
+  },
+  {
+   "name": "Boar",
+   "aliases": [
+    "Boar (Player's Handbook)"
+   ],
+   "size": "medium",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 11,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 11,
+    "dice": "2d8+2"
+   },
+   "speed": {
+    "walk": 40
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 11,
+    "con": 12,
+    "int": 2,
+    "wis": 9,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 9,
+   "languages": [],
+   "cr": "1/4",
+   "xp": 50,
+   "traits": [
+    {
+     "name": "Charge",
+     "text": "After moving at least 20 feet straight at a creature right before hitting it with a tusk, the target takes an extra 3 (1d6) slashing damage and must pass a DC 11 Strength save or be knocked prone."
+    },
+    {
+     "name": "Relentless (Recharges after the Boar Finishes a Short or Long Rest)",
+     "text": "When damage drops it to 0 hit points, it is left at 1 hit point instead, unless that damage was 7 or more or came from a critical hit. Usable again after a short or long rest."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Tusk",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+1",
+        "type": "slashing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1d6+1 slashing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Bad-tempered wild pig that charges to bowl foes over and keeps fighting after wounds that should drop it. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: its Relentless trait saves it from any blow under 7 damage that isn't a critical hit.",
+   "environments": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 305
+   },
+   "also": []
+  },
+  {
+   "name": "Celestial Spirit",
+   "aliases": [],
+   "size": "large",
+   "type": "celestial",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 16,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 40,
+    "dice": "40"
+   },
+   "speed": {
+    "walk": 30,
+    "fly": 40
+   },
+   "abilities": {
+    "str": 16,
+    "dex": 14,
+    "con": 16,
+    "int": 10,
+    "wis": 14,
+    "cha": 16
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [
+    "radiant"
+   ],
+   "immunities": [],
+   "conditionImmunities": [
+    "charmed",
+    "frightened"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "Celestial",
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 11 + the spell's level (natural armor), plus 2 more in defender form; hit points are 40 + 10 for each spell level above 5th; proficiency bonus equals the caster's. Stored values are for a 5th-level casting in avenger form: AC 16, 40 hit points."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Makes a number of attacks equal to half the spell's level, rounded down."
+    },
+    {
+     "name": "Radiant Bow (Avenger Only)",
+     "text": "Ranged weapon attack using the caster's spell attack modifier, range 150/600 ft. Hit: 2d6 + 2 + the spell's level radiant damage."
+    },
+    {
+     "name": "Radiant Mace (Defender Only)",
+     "text": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d10 + 3 + the spell's level radiant damage, and the spirit or another creature it can see within 10 feet of the target gains 1d10 temporary hit points."
+    },
+    {
+     "name": "Healing Touch",
+     "recharge": "1/day",
+     "text": "Touches another creature, which regains 2d8 + the spell's level hit points."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Radiant spirit called by the summon celestial spell (5th level or higher) as an avenger (archer) or a defender (warrior and healer). Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 111
+   },
+   "also": []
+  },
+  {
+   "name": "Clawfoot Raptor",
+   "aliases": [],
+   "size": "medium",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 14,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 16,
+    "dice": "3d8+3"
+   },
+   "speed": {
+    "walk": 50
+   },
+   "abilities": {
+    "str": 17,
+    "dex": 17,
+    "con": 13,
+    "int": 2,
+    "wis": 12,
+    "cha": 10
+   },
+   "saves": {},
+   "skills": {
+    "Athletics": 5,
+    "Perception": 5,
+    "Stealth": 5
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 15,
+   "languages": [],
+   "cr": "1/2",
+   "xp": 100,
+   "traits": [
+    {
+     "name": "Pounce",
+     "text": "After moving at least 30 feet straight at a creature and hitting it with a claw attack in the same turn, the target must make a DC 13 Strength save or fall prone; against a prone target the raptor can bite as a bonus action."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Claws",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+3",
+        "type": "slashing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 2d6+3 slashing damage."
+    },
+    {
+     "name": "Bite",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d4+3",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 2d4+3 piercing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Fast, feathered bipedal dinosaur ridden by Talenta halflings in Eberron; it charges in to knock prey down and then savages it with claws and bite.",
+   "environments": [],
+   "source": {
+    "book": "wayfinders-guide-to-eberron",
+    "page": 81
+   },
+   "also": []
+  },
+  {
+   "name": "Constrictor Snake",
+   "aliases": [
+    "Constrictor Snake (Player's Handbook)"
+   ],
+   "size": "large",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 13,
+    "dice": "2d10+2"
+   },
+   "speed": {
+    "walk": 30,
+    "swim": 30
+   },
+   "abilities": {
+    "str": 15,
+    "dex": 14,
+    "con": 12,
+    "int": 1,
+    "wis": 10,
+    "cha": 3
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "blindsight 10 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [],
+   "cr": "1/4",
+   "xp": 50,
+   "traits": [],
+   "actions": [
+    {
+     "name": "Bite",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+2 piercing damage."
+    },
+    {
+     "name": "Constrict",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+2",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft., one creature. Hit: 1d8+2 bludgeoning damage, and the target is grappled and restrained while the grapple lasts; the snake can constrict only one target at a time."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Large snake that bites and then coils around prey to crush it. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: its constriction grapple prints no escape DC.",
+   "environments": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 306
+   },
+   "also": []
+  },
+  {
+   "name": "Construct Spirit",
+   "aliases": [],
+   "size": "medium",
+   "type": "construct",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 17,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 55,
+    "dice": "55"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 10,
+    "con": 18,
+    "int": 14,
+    "wis": 11,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [
+    "poison"
+   ],
+   "immunities": [],
+   "conditionImmunities": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "incapacitated",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 13 + the spell's level (natural armor); hit points are 40 + 15 for each spell level above 3rd; proficiency bonus equals the caster's. Stored values are for a 4th-level casting, the spell's lowest: AC 17, 55 hit points."
+    },
+    {
+     "name": "Heated Body (Metal Only)",
+     "text": "Metal form: a creature that touches it, or hits it with a melee attack from within 5 feet, takes 1d10 fire damage."
+    },
+    {
+     "name": "Stony Lethargy (Stone Only)",
+     "text": "Stone form: when a creature it can see starts its turn within 10 feet, the spirit can force a Wisdom save against the caster's spell save DC; on a failure the creature can't take reactions and its speed is halved until the start of its next turn."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Makes a number of attacks equal to half the spell's level, rounded down."
+    },
+    {
+     "name": "Slam",
+     "text": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d8 + 4 + the spell's level bludgeoning damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [
+    {
+     "name": "Berserk Lashing (Clay Only)",
+     "text": "Clay form: when it takes damage, it slams a random creature within 5 feet; if none is in reach, it moves up to half its speed toward a visible enemy without provoking opportunity attacks."
+    }
+   ],
+   "summary": "Animated spirit called by the summon construct spell (4th level or higher) in clay, metal or stone form. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 112
+   },
+   "also": []
+  },
+  {
+   "name": "Crocodile",
+   "aliases": [
+    "Crocodile (Player's Handbook)"
+   ],
+   "size": "large",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 12,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 19,
+    "dice": "3d10+3"
+   },
+   "speed": {
+    "walk": 20,
+    "swim": 30
+   },
+   "abilities": {
+    "str": 15,
+    "dex": 10,
+    "con": 13,
+    "int": 2,
+    "wis": 10,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {
+    "Stealth": 2
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 10,
+   "languages": [],
+   "cr": "1/2",
+   "xp": 100,
+   "traits": [
+    {
+     "name": "Hold Breath",
+     "text": "Can hold its breath for 15 minutes."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d10+2",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft., one target. Hit: 1d10+2 piercing damage, and the target is grappled and restrained while the grapple lasts; the crocodile can bite only that target meanwhile."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Patient river ambusher that clamps its jaws on prey and holds on. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: its bite works on any target and its grapple prints no escape DC.",
+   "environments": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 306
+   },
+   "also": []
+  },
+  {
+   "name": "Dancing Item",
+   "aliases": [],
+   "size": "large or smaller",
+   "type": "construct",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 16,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 40,
+    "dice": "40"
+   },
+   "speed": {
+    "walk": 30,
+    "fly": 30,
+    "hover": 1
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 14,
+    "con": 16,
+    "int": 4,
+    "wis": 10,
+    "cha": 6
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison",
+    "psychic"
+   ],
+   "conditionImmunities": [
+    "charmed",
+    "exhaustion",
+    "poisoned",
+    "frightened"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "Hit points are 10 + five times the bard's level; proficiency bonus equals the bard's. Stored value is for a 6th-level bard (proficiency bonus +3): 40 hit points. Its size is whatever the animated item's is, up to Large."
+    },
+    {
+     "name": "Immutable Form",
+     "text": "Immune to any spell or effect that would change its form."
+    },
+    {
+     "name": "Irrepressible Dance",
+     "text": "Unless incapacitated, when a creature starts its turn within 10 feet, the item can raise or lower that creature's walking speed by 10 feet until the end of the turn."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Force-Empowered Slam",
+     "text": "Melee weapon attack using the bard's spell attack modifier, reach 5 ft., one target it can see. Hit: 1d10 + PB force damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Large or smaller object animated by a College of Creation bard's Animating Performance (6th level). Its attack bonus, save DCs and some damage use the controlling character's spell attack modifier, spell save DC and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 30
+   },
+   "also": []
+  },
+  {
+   "name": "Decapus",
+   "aliases": [],
+   "size": "large",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 14,
+    "note": "natural"
+   },
+   "hp": {
+    "average": 75,
+    "dice": "10d10+20"
+   },
+   "speed": {
+    "walk": 15,
+    "climb": 30
+   },
+   "abilities": {
+    "str": 15,
+    "dex": 14,
+    "con": 14,
+    "int": 4,
+    "wis": 10,
+    "cha": 7
+   },
+   "saves": {},
+   "skills": {
+    "Athletics": 4,
+    "Perception": 2,
+    "Stealth": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [],
+   "cr": "4",
+   "xp": 1100,
+   "traits": [],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Makes two attacks: one bite and one with its tentacles."
+    },
+    {
+     "name": "Bite",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d4+2",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft., only against a creature it is grappling. Hit: 2d4+2 piercing damage."
+    },
+    {
+     "name": "Tentacles",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "10 ft.",
+      "damage": [
+       {
+        "dice": "9d4+2",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 10 ft. Hit: 9d4+2 bludgeoning damage, or only 5d4+2 if it is grappling a different creature or is standing on the ground or floor. Unless it already grapples a creature, the target is also grappled (escape DC 14) and restrained while the grapple lasts."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Ten-armed tree-dwelling ambusher that hangs from branches or ceilings, grabbing passers-by with its tentacles and biting whatever it holds.",
+   "environments": [],
+   "source": {
+    "book": "the-tortle-package",
+    "page": 21
+   },
+   "also": []
+  },
+  {
+   "name": "Elemental Spirit",
+   "aliases": [],
+   "size": "medium",
+   "type": "elemental",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 15,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 50,
+    "dice": "50"
+   },
+   "speed": {
+    "walk": 40,
+    "burrow (Earth only)": 40,
+    "fly (Air only)": 40,
+    "hover (Air only)": 1,
+    "swim (Water only)": 40
+   },
+   "abilities": {
+    "str": 18,
+    "dex": 15,
+    "con": 17,
+    "int": 4,
+    "wis": 10,
+    "cha": 16
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [
+    "acid (Water only)",
+    "lightning and thunder (Air only)",
+    "piercing and slashing (Earth only)"
+   ],
+   "immunities": [
+    "poison",
+    "fire (Fire only)"
+   ],
+   "conditionImmunities": [
+    "exhaustion",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "unconscious"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [
+    "Primordial",
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 11 + the spell's level (natural armor); hit points are 50 + 10 for each spell level above 4th; proficiency bonus equals the caster's. Stored values are for a 4th-level casting: AC 15, 50 hit points. Burrow, fly/hover and swim speeds, the acid, lightning, thunder, piercing and slashing resistances and the fire immunity each belong to one form, as noted in the lists."
+    },
+    {
+     "name": "Amorphous Form (Air, Fire, and Water Only)",
+     "text": "Air, fire and water forms: can squeeze through a gap as narrow as 1 inch without penalty."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Makes a number of attacks equal to half the spell's level, rounded down."
+    },
+    {
+     "name": "Slam",
+     "text": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d10 + 4 + the spell's level damage, bludgeoning in air, earth and water form or fire in fire form."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Primordial spirit called by the summon elemental spell (4th level or higher) in air, earth, fire or water form. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 112
+   },
+   "also": []
+  },
+  {
+   "name": "Fey Spirit",
+   "aliases": [],
+   "size": "small",
+   "type": "fey",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 15,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 30,
+    "dice": "30"
+   },
+   "speed": {
+    "walk": 40
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 16,
+    "con": 14,
+    "int": 14,
+    "wis": 11,
+    "cha": 16
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [
+    "charmed"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [
+    "Sylvan",
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 12 + the spell's level (natural armor); hit points are 30 + 10 for each spell level above 3rd; proficiency bonus equals the caster's. Stored values are for a 3rd-level casting: AC 15, 30 hit points."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Makes a number of attacks equal to half the spell's level, rounded down."
+    },
+    {
+     "name": "Shortsword",
+     "text": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d6 + 3 + the spell's level piercing damage plus 1d6 force damage."
+    }
+   ],
+   "bonusActions": [
+    {
+     "name": "Fey Step",
+     "text": "Teleports up to 30 feet to an unoccupied space it can see, then gets an effect by mood. Fuming: advantage on its next attack roll this turn. Mirthful: one creature it can see within 10 feet must pass a Wisdom save against the caster's spell save DC or be charmed by the caster and the fey for 1 minute or until it takes damage. Tricksy: fills a 5-foot cube within 5 feet with magical darkness until the end of its next turn."
+    }
+   ],
+   "reactions": [],
+   "summary": "Capricious spirit called by the summon fey spell (3rd level or higher) in a fuming, mirthful or tricksy mood. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 113
+   },
+   "also": []
+  },
+  {
+   "name": "Fiendish Spirit",
+   "aliases": [],
+   "size": "large",
+   "type": "fiend",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 18,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 50,
+    "dice": "50"
+   },
+   "speed": {
+    "walk": 40,
+    "climb (Demon only)": 40,
+    "fly (Devil only)": 60
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 16,
+    "con": 15,
+    "int": 10,
+    "wis": 10,
+    "cha": 16
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [
+    "fire"
+   ],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [
+    "Abyssal",
+    "Infernal",
+    "telepathy 60 ft."
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 12 + the spell's level (natural armor); hit points are 50 (demon), 40 (devil) or 60 (yugoloth) + 15 for each spell level above 6th; proficiency bonus equals the caster's. Stored values are for a 6th-level casting in demon form, the first one printed: AC 18, 50 hit points. The climb speed belongs to the demon form and the fly speed to the devil form."
+    },
+    {
+     "name": "Death Throes (Demon Only)",
+     "text": "Demon form: when it drops to 0 hit points or the spell ends, it explodes; each creature within 10 feet makes a Dexterity save against the caster's spell save DC, taking 2d10 + the spell's level fire damage on a failure or half as much on a success."
+    },
+    {
+     "name": "Devil's Sight (Devil Only)",
+     "text": "Devil form: magical darkness doesn't block its darkvision."
+    },
+    {
+     "name": "Magic Resistance",
+     "text": "Advantage on saving throws against spells and other magical effects."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Makes a number of attacks equal to half the spell's level, rounded down."
+    },
+    {
+     "name": "Bite (Demon Only)",
+     "text": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d12 + 3 + the spell's level necrotic damage."
+    },
+    {
+     "name": "Claws (Yugoloth Only)",
+     "text": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d8 + 3 + the spell's level slashing damage. Hit or miss, it can then teleport up to 30 feet to an unoccupied space it can see."
+    },
+    {
+     "name": "Hurl Flame (Devil Only)",
+     "text": "Ranged spell attack using the caster's spell attack modifier, range 150 ft. Hit: 2d6 + 3 + the spell's level fire damage; an unattended flammable object hit catches fire."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Infernal spirit called by the summon fiend spell (6th level or higher) as a demon, devil or yugoloth. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 113
+   },
+   "also": []
+  },
+  {
+   "name": "Geonid",
+   "aliases": [],
+   "size": "small",
+   "type": "elemental",
+   "tags": [],
+   "alignment": "neutral",
+   "ac": {
+    "value": 17,
+    "note": "natural"
+   },
+   "hp": {
+    "average": 26,
+    "dice": "4d6+12"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 12,
+    "dex": 10,
+    "con": 16,
+    "int": 9,
+    "wis": 14,
+    "cha": 11
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 4,
+    "Stealth": 2
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft.",
+    "tremorsense 30 ft."
+   ],
+   "passivePerception": 14,
+   "languages": [
+    "Terran"
+   ],
+   "cr": "1/4",
+   "xp": 50,
+   "traits": [
+    {
+     "name": "Boulder Guise",
+     "text": "Fully withdrawn into its shell, it can't see and looks exactly like a small boulder."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Club",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+1",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1d4+1 bludgeoning damage."
+    },
+    {
+     "name": "Stone Tell",
+     "text": "Touches stone and learns what kinds of creatures, and how many of each, have been within 10 feet of it in the past 24 hours, but not who they were."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Small stone-shelled elemental of underground lakes and caves that hides as a boulder; geonids trade with tortles and can read the passage of creatures from stone.",
+   "environments": [],
+   "source": {
+    "book": "the-tortle-package",
+    "page": 22
+   },
+   "also": []
+  },
+  {
+   "name": "Giant Eagle",
+   "aliases": [
+    "Giant Eagle (Player's Handbook)"
+   ],
+   "size": "large",
+   "type": "beast",
+   "tags": [],
+   "alignment": "neutral good",
+   "ac": {
+    "value": 13
+   },
+   "hp": {
+    "average": 26,
+    "dice": "4d10+4"
+   },
+   "speed": {
+    "walk": 10,
+    "fly": 80
+   },
+   "abilities": {
+    "str": 16,
+    "dex": 17,
+    "con": 13,
+    "int": 8,
+    "wis": 14,
+    "cha": 10
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 14,
+   "languages": [
+    "Giant Eagle",
+    "understands Common but doesn't speak it"
+   ],
+   "cr": "1",
+   "xp": 200,
+   "traits": [
+    {
+     "name": "Keen Sight",
+     "text": "Advantage on Wisdom (Perception) checks that rely on sight."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Makes two attacks: one with its beak and one with its talons."
+    },
+    {
+     "name": "Beak",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+3",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d6+3 piercing damage."
+    },
+    {
+     "name": "Talons",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "2d6+3",
+        "type": "slashing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 2d6+3 slashing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Noble, intelligent eagle large enough to carry a rider, often an ally of good-aligned folk. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: it understands Common only, not Auran.",
+   "environments": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 307
+   },
+   "also": []
+  },
+  {
+   "name": "Giant Fly",
+   "aliases": [],
+   "size": "large",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 11
+   },
+   "hp": {
+    "average": 19,
+    "dice": "3d10+3"
+   },
+   "speed": {
+    "walk": 30,
+    "fly": 60
+   },
+   "abilities": {
+    "str": 14,
+    "dex": 13,
+    "con": 13,
+    "int": 2,
+    "wis": 10,
+    "cha": 3
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [],
+   "cr": "0",
+   "xp": 0,
+   "traits": [],
+   "actions": [],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Oversized fly that the Figurine of Wondrous Power (ebony fly) turns into; it serves as a flying mount and has no attacks. The book prints no challenge rating for it (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 169
+   },
+   "also": []
+  },
+  {
+   "name": "Juvenile Mimic",
+   "aliases": [],
+   "size": "tiny",
+   "type": "monstrosity",
+   "tags": [
+    "shapechanger"
+   ],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 11
+   },
+   "hp": {
+    "average": 7,
+    "dice": "2d4+2"
+   },
+   "speed": {
+    "walk": 10,
+    "climb": 10
+   },
+   "abilities": {
+    "str": 1,
+    "dex": 12,
+    "con": 13,
+    "int": 10,
+    "wis": 13,
+    "cha": 10
+   },
+   "saves": {},
+   "skills": {
+    "Stealth": 3
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "acid"
+   ],
+   "conditionImmunities": [
+    "prone"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 11,
+   "languages": [
+    "Common",
+    "Undercommon",
+    "telepathy 120 ft."
+   ],
+   "cr": "0",
+   "xp": 10,
+   "traits": [
+    {
+     "name": "False Appearance (Object Form Only)",
+     "text": "In object form, it is indistinguishable from an ordinary object while it stays motionless."
+    },
+    {
+     "name": "Spider Climb",
+     "text": "Climbs difficult surfaces, even upside down on ceilings, without an ability check."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1",
+        "type": "piercing"
+       },
+       {
+        "dice": "1d4",
+        "type": "acid"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1 piercing plus 1d4 acid damage."
+    },
+    {
+     "name": "Shape-Shift",
+     "text": "Turns into an object or back into its amorphous true form; its statistics stay the same, carried equipment doesn't change, and it reverts to its true form when it dies."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Tiny offspring of a mimic colony that can pass for an ordinary object, cling to walls and speak telepathically; it bites with acidic saliva.",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 168
+   },
+   "also": []
+  },
+  {
+   "name": "Larva",
+   "aliases": [],
+   "size": "medium",
+   "type": "fiend",
+   "tags": [],
+   "alignment": "neutral evil",
+   "ac": {
+    "value": 9
+   },
+   "hp": {
+    "average": 9,
+    "dice": "2d8"
+   },
+   "speed": {
+    "walk": 20
+   },
+   "abilities": {
+    "str": 9,
+    "dex": 9,
+    "con": 10,
+    "int": 6,
+    "wis": 10,
+    "cha": 2
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 10,
+   "languages": [
+    "understands the languages it knew in life but can't speak"
+   ],
+   "cr": "0",
+   "xp": 10,
+   "traits": [],
+   "actions": [
+    {
+     "name": "Bite",
+     "attack": {
+      "kind": "melee",
+      "toHit": 1,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4-1",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +1 to hit, reach 5 ft. Hit: 1d4-1 piercing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "A wretched soul reshaped into a maggot-like fiend in the Lower Planes; weak, slow and harmless alone, it is mostly a food source or plaything for greater fiends and hags.",
+   "environments": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 63
+   },
+   "also": []
+  },
+  {
+   "name": "Mighty Servant of Leuk-o",
+   "aliases": [],
+   "size": "huge",
+   "type": "construct",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 22,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 310,
+    "dice": "27d12+135"
+   },
+   "speed": {
+    "walk": 60
+   },
+   "abilities": {
+    "str": 30,
+    "dex": 14,
+    "con": 20,
+    "int": 1,
+    "wis": 14,
+    "cha": 10
+   },
+   "saves": {
+    "wis": 9,
+    "cha": 7
+   },
+   "skills": {
+    "Perception": 9
+   },
+   "vulnerabilities": [],
+   "resistances": [
+    "piercing",
+    "slashing"
+   ],
+   "immunities": [
+    "acid",
+    "bludgeoning",
+    "cold",
+    "fire",
+    "lightning",
+    "necrotic",
+    "poison",
+    "psychic",
+    "radiant"
+   ],
+   "conditionImmunities": [
+    "all conditions but invisible and prone"
+   ],
+   "senses": [
+    "blindsight 120 ft."
+   ],
+   "passivePerception": 19,
+   "languages": [
+    "understands the languages of creatures attuned to it but can't speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Immutable Existence",
+     "text": "Immune to any spell or effect that would change its form or send it to another plane."
+    },
+    {
+     "name": "Magic Resistant Construction",
+     "text": "Advantage on saving throws against spells and other magical effects, and spell attacks against it have disadvantage."
+    },
+    {
+     "name": "Regeneration",
+     "text": "Regains 10 hit points at the start of its turn; at 0 hit points this stops working until an attuned creature spends 24 hours repairing it or it takes lightning damage."
+    },
+    {
+     "name": "Standing Leap",
+     "text": "Long jumps up to 50 feet and high jumps up to 25 feet, with or without a running start."
+    },
+    {
+     "name": "Unusual Nature",
+     "text": "Needs no air, food, drink or sleep."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Destructive Fist",
+     "attack": {
+      "kind": "melee-or-ranged",
+      "toHit": 17,
+      "reach": "10 ft.",
+      "range": "120 ft.",
+      "damage": [
+       {
+        "dice": "4d12+10",
+        "type": "force"
+       }
+      ],
+      "extra": "an object hit takes triple damage"
+     },
+     "text": "Melee or ranged weapon attack, +17 to hit, reach 10 ft. or range 120 ft. Hit: 4d12+10 force damage. An object hit takes triple damage."
+    },
+    {
+     "name": "Crushing Leap",
+     "save": {
+      "ability": "dex",
+      "dc": 25,
+      "effect": "half damage on a successful save"
+     },
+     "text": "After jumping at least 25 feet during its move, it can land on a space holding other creatures; each is pushed to an unoccupied space within 5 feet and makes a DC 25 Dexterity save, taking 26 (4d12) bludgeoning damage and falling prone on a failure, or half damage without falling on a success."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Huge walking war machine of legend, an artifact that a crew pilots from inside; it smashes with a force-charged fist, leaps onto foes and regenerates. It prints a proficiency bonus of +7 but no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 133
+   },
+   "also": []
+  },
+  {
+   "name": "Mule",
+   "aliases": [
+    "Mule (Player's Handbook)"
+   ],
+   "size": "medium",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 10
+   },
+   "hp": {
+    "average": 11,
+    "dice": "2d8+2"
+   },
+   "speed": {
+    "walk": 40
+   },
+   "abilities": {
+    "str": 14,
+    "dex": 10,
+    "con": 13,
+    "int": 2,
+    "wis": 10,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 10,
+   "languages": [],
+   "cr": "1/8",
+   "xp": 25,
+   "traits": [
+    {
+     "name": "Beast of Burden",
+     "text": "Counts as a Large animal when working out its carrying capacity."
+    },
+    {
+     "name": "Sure-Footed",
+     "text": "When it would be knocked prone, it stays standing if it passes a DC 10 Dexterity save."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hooves",
+     "attack": {
+      "kind": "melee",
+      "toHit": 2,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +2 to hit, reach 5 ft. Hit: 1d4+2 bludgeoning damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Sure-footed pack animal that hauls loads like a larger beast. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: Sure-Footed lets it stay standing on a DC 10 Dexterity save.",
+   "environments": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 308
+   },
+   "also": []
+  },
+  {
+   "name": "Owl",
+   "aliases": [
+    "Owl (Player's Handbook)"
+   ],
+   "size": "tiny",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 11
+   },
+   "hp": {
+    "average": 1,
+    "dice": "1d4-1"
+   },
+   "speed": {
+    "walk": 5,
+    "fly": 60
+   },
+   "abilities": {
+    "str": 3,
+    "dex": 13,
+    "con": 8,
+    "int": 2,
+    "wis": 12,
+    "cha": 7
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 3,
+    "Stealth": 3
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "darkvision 120 ft."
+   ],
+   "passivePerception": 13,
+   "languages": [],
+   "cr": "0",
+   "xp": 10,
+   "traits": [
+    {
+     "name": "Flyby",
+     "text": "Flying out of an enemy's reach provokes no opportunity attack."
+    },
+    {
+     "name": "Keen Sight",
+     "text": "Advantage on Wisdom (Perception) checks that rely on sight."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Talons",
+     "attack": {
+      "kind": "melee",
+      "toHit": 3,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1",
+        "type": "slashing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +3 to hit, reach 5 ft. Hit: 1 slashing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Nocturnal hunting bird and a common familiar, able to swoop in and out of reach. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: it has Keen Sight rather than Keen Hearing and Sight.",
+   "environments": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 309
+   },
+   "also": []
+  },
+  {
+   "name": "Pseudodragon",
+   "aliases": [
+    "Pseudodragon (Player's Handbook)"
+   ],
+   "size": "tiny",
+   "type": "dragon",
+   "tags": [],
+   "alignment": "neutral good",
+   "ac": {
+    "value": 13,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 7,
+    "dice": "2d4+2"
+   },
+   "speed": {
+    "walk": 15,
+    "fly": 60
+   },
+   "abilities": {
+    "str": 6,
+    "dex": 15,
+    "con": 13,
+    "int": 10,
+    "wis": 12,
+    "cha": 10
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 3,
+    "Stealth": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [
+    "blindsight 10 ft.",
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 13,
+   "languages": [
+    "understands Common and Draconic but doesn't speak"
+   ],
+   "cr": "1/4",
+   "xp": 50,
+   "traits": [
+    {
+     "name": "Keen Senses",
+     "text": "Advantage on Wisdom (Perception) checks that rely on sight, hearing or smell."
+    },
+    {
+     "name": "Magic Resistance",
+     "text": "Advantage on saving throws against spells and other magical effects."
+    },
+    {
+     "name": "Limited Telepathy",
+     "text": "Can share simple ideas, emotions and images telepathically with a creature within 100 feet that understands a language."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d4+2 piercing damage."
+    },
+    {
+     "name": "Sting",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "piercing"
+       }
+      ]
+     },
+     "save": {
+      "ability": "con",
+      "dc": 11
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft., one creature. Hit: 1d4+2 piercing damage, and the target must pass a DC 11 Constitution save or be poisoned for 1 hour; with a save result of 6 or lower it also falls unconscious for that time, or until it takes damage or someone uses an action to wake it."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Tiny, cat-sized dragon that makes a loyal familiar and puts foes to sleep with a venomous sting. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: its sting knocks a target out on a save result of 6 or lower.",
+   "environments": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 309
+   },
+   "also": []
+  },
+  {
+   "name": "Shadow Spirit",
+   "aliases": [],
+   "size": "medium",
+   "type": "monstrosity",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 14,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 35,
+    "dice": "35"
+   },
+   "speed": {
+    "walk": 40
+   },
+   "abilities": {
+    "str": 13,
+    "dex": 16,
+    "con": 15,
+    "int": 4,
+    "wis": 10,
+    "cha": 16
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [
+    "necrotic"
+   ],
+   "immunities": [],
+   "conditionImmunities": [
+    "frightened"
+   ],
+   "senses": [
+    "darkvision 120 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 11 + the spell's level (natural armor); hit points are 35 + 15 for each spell level above 3rd; proficiency bonus equals the caster's. Stored values are for a 3rd-level casting: AC 14, 35 hit points."
+    },
+    {
+     "name": "Terror Frenzy (Fury Only)",
+     "text": "Fury form: advantage on attack rolls against frightened creatures."
+    },
+    {
+     "name": "Weight of Sorrow (Despair Only)",
+     "text": "Despair form: any creature other than the caster that starts its turn within 5 feet has its speed reduced by 20 feet until the start of its next turn."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Makes a number of attacks equal to half the spell's level, rounded down."
+    },
+    {
+     "name": "Chilling Rend",
+     "text": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d12 + 3 + the spell's level cold damage."
+    },
+    {
+     "name": "Dreadful Scream",
+     "recharge": "1/day",
+     "text": "Each creature within 30 feet must pass a Wisdom save against the caster's spell save DC or be frightened of the spirit for 1 minute, repeating the save at the end of each of its turns."
+    }
+   ],
+   "bonusActions": [
+    {
+     "name": "Shadow Stealth (Fear Only)",
+     "text": "Fear form: takes the Hide action while in dim light or darkness."
+    }
+   ],
+   "reactions": [],
+   "summary": "Spirit of dread from the Shadowfell called by the summon shadowspawn spell (3rd level or higher), shaped by fury, despair or fear. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 115
+   },
+   "also": []
+  },
+  {
+   "name": "Tiger",
+   "aliases": [
+    "Tiger (Player's Handbook)"
+   ],
+   "size": "large",
+   "type": "beast",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 12
+   },
+   "hp": {
+    "average": 37,
+    "dice": "5d10+10"
+   },
+   "speed": {
+    "walk": 40
+   },
+   "abilities": {
+    "str": 17,
+    "dex": 15,
+    "con": 14,
+    "int": 3,
+    "wis": 12,
+    "cha": 8
+   },
+   "saves": {},
+   "skills": {
+    "Perception": 3,
+    "Stealth": 6
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 13,
+   "languages": [],
+   "cr": "1",
+   "xp": 200,
+   "traits": [
+    {
+     "name": "Keen Smell",
+     "text": "Advantage on Wisdom (Perception) checks that rely on smell."
+    },
+    {
+     "name": "Pounce",
+     "text": "After moving at least 20 feet straight at a creature right before hitting it with a claw, the target must pass a DC 13 Strength save or be knocked prone; it can then make one bite attack against the prone target as a bonus action."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d10+3",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d10+3 piercing damage."
+    },
+    {
+     "name": "Claw",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d8+3",
+        "type": "slashing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d8+3 slashing damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Large striped hunter that stalks prey, pounces to knock it down and then bites. This is the Player's Handbook appendix D version, which differs from the Monster Manual block: it has no darkvision.",
+   "environments": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 312
+   },
+   "also": []
+  },
+  {
+   "name": "Tiny Servant",
+   "aliases": [],
+   "size": "tiny",
+   "type": "construct",
+   "tags": [],
+   "alignment": "unaligned",
+   "ac": {
+    "value": 15,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 10,
+    "dice": "4d4"
+   },
+   "speed": {
+    "walk": 30,
+    "climb": 30
+   },
+   "abilities": {
+    "str": 4,
+    "dex": 16,
+    "con": 10,
+    "int": 2,
+    "wis": 10,
+    "cha": 1
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "poison",
+    "psychic"
+   ],
+   "conditionImmunities": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+   ],
+   "senses": [
+    "blindsight 60 ft. (blind beyond this radius)"
+   ],
+   "passivePerception": 10,
+   "languages": [],
+   "cr": "0",
+   "xp": 0,
+   "traits": [],
+   "actions": [
+    {
+     "name": "Slam",
+     "attack": {
+      "kind": "melee",
+      "toHit": 5,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+3",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +5 to hit, reach 5 ft. Hit: 1d4+3 bludgeoning damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Tiny animated object made by the tiny servant spell; it obeys its creator, climbs walls and fights with a slam. The book prints no challenge rating for it (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 170
+   },
+   "also": []
+  },
+  {
+   "name": "Topi",
+   "aliases": [],
+   "size": "small",
+   "type": "undead",
+   "tags": [],
+   "alignment": "chaotic evil",
+   "ac": {
+    "value": 13,
+    "note": "natural"
+   },
+   "hp": {
+    "average": 13,
+    "dice": "3d6+3"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 7,
+    "dex": 15,
+    "con": 12,
+    "int": 6,
+    "wis": 10,
+    "cha": 5
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [
+    "bludgeoning"
+   ],
+   "immunities": [
+    "poison"
+   ],
+   "conditionImmunities": [
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [
+    "understands the languages it knew in life but can't speak"
+   ],
+   "cr": "1/2",
+   "xp": 100,
+   "traits": [
+    {
+     "name": "Turn Resistance",
+     "text": "Advantage on saving throws against effects that turn undead."
+    },
+    {
+     "name": "Undead Fortitude",
+     "text": "When damage would drop it to 0 hit points, it makes a Constitution save with DC 5 + the damage taken; on a success it stays at 1 hit point. Radiant damage and critical hits bypass this."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Venomous Claws",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "slashing"
+       },
+       {
+        "dice": "1d4",
+        "type": "poison"
+       }
+      ]
+     },
+     "save": {
+      "ability": "con",
+      "dc": 11
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d4+2 slashing plus 1d4 poison damage, and the target must pass a DC 11 Constitution save or be poisoned until the end of its next turn."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Undead creature of the Chult jungle, the risen corpse of a tortle or other humanoid that scratches victims with venomous claws and shrugs off killing blows.",
+   "environments": [],
+   "source": {
+    "book": "the-tortle-package",
+    "page": 22
+   },
+   "also": []
+  },
+  {
+   "name": "Tortle",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "tortle"
+   ],
+   "alignment": "lawful good",
+   "ac": {
+    "value": 17,
+    "note": "natural"
+   },
+   "hp": {
+    "average": 22,
+    "dice": "4d8+4"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 15,
+    "dex": 10,
+    "con": 12,
+    "int": 11,
+    "wis": 13,
+    "cha": 12
+   },
+   "saves": {},
+   "skills": {
+    "Athletics": 4,
+    "Survival": 3
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 11,
+   "languages": [
+    "Aquan",
+    "Common"
+   ],
+   "cr": "1/4",
+   "xp": 50,
+   "traits": [
+    {
+     "name": "Hold Breath",
+     "text": "Can hold its breath for 1 hour."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Claws",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "slashing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d4+2 slashing damage."
+    },
+    {
+     "name": "Quarterstaff",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+2 bludgeoning damage, or 1d8+2 when wielded two-handed."
+    },
+    {
+     "name": "Light Crossbow",
+     "attack": {
+      "kind": "ranged",
+      "toHit": 2,
+      "range": "80/320 ft.",
+      "damage": [
+       {
+        "dice": "1d8",
+        "type": "piercing"
+       }
+      ]
+     },
+     "text": "Ranged weapon attack, +2 to hit, range 80/320 ft. Hit: 1d8 piercing damage."
+    },
+    {
+     "name": "Shell Defense",
+     "text": "Pulls into its shell: +4 bonus to AC and advantage on Strength and Constitution saves, but it is prone, has speed 0, has disadvantage on Dexterity saves, can't take reactions and can only use a bonus action to come out."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Turtle-like humanoid wanderer who carries its home on its back; a sturdy fighter with claws, staff or crossbow that can retreat into its shell.",
+   "environments": [],
+   "source": {
+    "book": "the-tortle-package",
+    "page": 23
+   },
+   "also": []
+  },
+  {
+   "name": "Tortle Druid",
+   "aliases": [],
+   "size": "medium",
+   "type": "humanoid",
+   "tags": [
+    "tortle"
+   ],
+   "alignment": "lawful neutral",
+   "ac": {
+    "value": 17,
+    "note": "natural"
+   },
+   "hp": {
+    "average": 33,
+    "dice": "6d8+6"
+   },
+   "speed": {
+    "walk": 30
+   },
+   "abilities": {
+    "str": 14,
+    "dex": 10,
+    "con": 12,
+    "int": 11,
+    "wis": 15,
+    "cha": 12
+   },
+   "saves": {},
+   "skills": {
+    "Animal Handling": 4,
+    "Nature": 2,
+    "Survival": 4
+   },
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [],
+   "conditionImmunities": [],
+   "senses": [],
+   "passivePerception": 12,
+   "languages": [
+    "Aquan",
+    "Common"
+   ],
+   "cr": "2",
+   "xp": 450,
+   "traits": [
+    {
+     "name": "Hold Breath",
+     "text": "Can hold its breath for 1 hour."
+    },
+    {
+     "name": "Spellcasting",
+     "text": "4th-level druid spellcaster using Wisdom (spell save DC 12, +4 to hit with spell attacks). Cantrips at will: druidcraft, guidance, produce flame. 1st level (4 slots): animal friendship, cure wounds, speak with animals, thunderwave. 2nd level (3 slots): darkvision, hold person."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Claws",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d4+2",
+        "type": "slashing"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d4+2 slashing damage."
+    },
+    {
+     "name": "Quarterstaff",
+     "attack": {
+      "kind": "melee",
+      "toHit": 4,
+      "reach": "5 ft.",
+      "damage": [
+       {
+        "dice": "1d6+2",
+        "type": "bludgeoning"
+       }
+      ]
+     },
+     "text": "Melee weapon attack, +4 to hit, reach 5 ft. Hit: 1d6+2 bludgeoning damage, or 1d8+2 when wielded two-handed."
+    },
+    {
+     "name": "Shell Defense",
+     "text": "Pulls into its shell: +4 bonus to AC and advantage on Strength and Constitution saves, but it is prone, has speed 0, has disadvantage on Dexterity saves, can't take reactions and can only use a bonus action to come out."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "spellcasting": {
+    "atWill": [
+     "druidcraft",
+     "guidance",
+     "produce flame"
+    ],
+    "perDay": {},
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "animal friendship",
+       "cure wounds",
+       "speak with animals",
+       "thunderwave"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "darkvision",
+       "hold person"
+      ]
+     }
+    },
+    "ability": "wis",
+    "dc": 12,
+    "attackBonus": 4,
+    "casterLevel": 4
+   },
+   "summary": "Tortle nature priest who casts druid spells such as thunderwave and hold person alongside claws, staff and shell defense.",
+   "environments": [],
+   "source": {
+    "book": "the-tortle-package",
+    "page": 23
+   },
+   "also": []
+  },
+  {
+   "name": "Undead Spirit",
+   "aliases": [],
+   "size": "medium",
+   "type": "undead",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 14,
+    "note": "natural armor; base value, see Scaling Statistics"
+   },
+   "hp": {
+    "average": 30,
+    "dice": "30"
+   },
+   "speed": {
+    "walk": 30,
+    "fly (Ghostly only)": 40,
+    "hover (Ghostly only)": 1
+   },
+   "abilities": {
+    "str": 12,
+    "dex": 16,
+    "con": 15,
+    "int": 4,
+    "wis": 10,
+    "cha": 9
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "necrotic",
+    "poison"
+   ],
+   "conditionImmunities": [
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "poisoned"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 10,
+   "languages": [
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "AC is 11 + the spell's level (natural armor); hit points are 30 (ghostly and putrid) or 20 (skeletal) + 10 for each spell level above 3rd; proficiency bonus equals the caster's. Stored values are for a 3rd-level casting in ghostly or putrid form: AC 14, 30 hit points. The fly/hover speed belongs to the ghostly form."
+    },
+    {
+     "name": "Festering Aura (Putrid Only)",
+     "text": "Putrid form: any creature other than the caster that starts its turn within 5 feet must pass a Constitution save against the caster's spell save DC or be poisoned until the start of its next turn."
+    },
+    {
+     "name": "Incorporeal Passage (Ghostly Only)",
+     "text": "Ghostly form: moves through creatures and objects as difficult terrain; ending a turn inside an object shunts it to the nearest free space and deals 1d10 force damage per 5 feet moved."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "text": "Makes a number of attacks equal to half the spell's level, rounded down."
+    },
+    {
+     "name": "Deathly Touch (Ghostly Only)",
+     "text": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft., one creature. Hit: 1d8 + 3 + the spell's level necrotic damage, and the creature must pass a Wisdom save against the caster's spell save DC or be frightened of the spirit until the end of its next turn."
+    },
+    {
+     "name": "Grave Bolt (Skeletal Only)",
+     "text": "Ranged spell attack using the caster's spell attack modifier, range 150 ft. Hit: 2d4 + 3 + the spell's level necrotic damage."
+    },
+    {
+     "name": "Rotting Claw (Putrid Only)",
+     "text": "Melee weapon attack using the caster's spell attack modifier, reach 5 ft. Hit: 1d6 + 3 + the spell's level slashing damage; a poisoned target must also pass a Constitution save against the caster's spell save DC or be paralyzed until the end of its next turn."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Restless dead called by the summon undead spell (3rd level or higher) in ghostly, putrid or skeletal form. Stat block summoned by a Tasha's spell; its armor class, hit points, attack bonus, save DCs and damage scale with the spell level and the caster, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 115
+   },
+   "also": []
+  },
+  {
+   "name": "Wildfire Spirit",
+   "aliases": [],
+   "size": "small",
+   "type": "elemental",
+   "tags": [],
+   "alignment": "unspecified",
+   "ac": {
+    "value": 13,
+    "note": "natural armor"
+   },
+   "hp": {
+    "average": 15,
+    "dice": "15"
+   },
+   "speed": {
+    "walk": 30,
+    "fly": 30,
+    "hover": 1
+   },
+   "abilities": {
+    "str": 10,
+    "dex": 14,
+    "con": 14,
+    "int": 13,
+    "wis": 15,
+    "cha": 11
+   },
+   "saves": {},
+   "skills": {},
+   "vulnerabilities": [],
+   "resistances": [],
+   "immunities": [
+    "fire"
+   ],
+   "conditionImmunities": [
+    "charmed",
+    "frightened",
+    "grappled",
+    "prone",
+    "restrained"
+   ],
+   "senses": [
+    "darkvision 60 ft."
+   ],
+   "passivePerception": 12,
+   "languages": [
+    "understands the languages you speak"
+   ],
+   "cr": "0",
+   "xp": 0,
+   "traits": [
+    {
+     "name": "Scaling Statistics",
+     "text": "Hit points are 5 + five times the druid's level; proficiency bonus equals the druid's. Stored value is for a 2nd-level druid (proficiency bonus +2): 15 hit points."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Flame Seed",
+     "text": "Ranged weapon attack using the druid's spell attack modifier, range 60 ft., one target it can see. Hit: 1d6 + PB fire damage."
+    },
+    {
+     "name": "Fiery Teleportation",
+     "text": "The spirit and any willing creatures of the druid's choice within 5 feet of it teleport up to 15 feet to unoccupied spaces the druid can see; each creature within 5 feet of the space it left must pass a Dexterity save against the druid's spell save DC or take 1d6 + PB fire damage."
+    }
+   ],
+   "bonusActions": [],
+   "reactions": [],
+   "summary": "Fiery spirit summoned by a Circle of Wildfire druid (2nd level) with Wild Shape. Its attack bonus, save DCs and some damage use the controlling character's spell attack modifier, spell save DC and proficiency bonus, and it has no challenge rating (stored as CR 0, 0 XP).",
+   "environments": [],
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 41
+   },
+   "also": []
+  }
+ ]
+}

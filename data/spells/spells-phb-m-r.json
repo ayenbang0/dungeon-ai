@@ -1,0 +1,2242 @@
+{
+ "unit": "spells-phb-m-r",
+ "category": "spells",
+ "books": [
+  "player-s-handbook"
+ ],
+ "expected": [
+  "Mage Armor",
+  "Mage Hand",
+  "Magic Circle",
+  "Magic Jar",
+  "Magic Missile",
+  "Magic Mouth",
+  "Magic Weapon",
+  "Major Image",
+  "Mass Cure Wounds",
+  "Mass Heal",
+  "Mass Healing Word",
+  "Mass Suggestion",
+  "Maze",
+  "Meld into Stone",
+  "Melf's Acid Arrow",
+  "Mending",
+  "Message",
+  "Meteor Swarm",
+  "Mind Blank",
+  "Minor Illusion",
+  "Mirage Arcane",
+  "Mirror Image",
+  "Mislead",
+  "Misty Step",
+  "Modify Memory",
+  "Moonbeam",
+  "Mordenkainen's Faithful Hound",
+  "Mordenkainen's Magnificent Mansion",
+  "Mordenkainen's Private Sanctum",
+  "Mordenkainen's Sword",
+  "Move Earth",
+  "Nondetection",
+  "Nystul's Magic Aura",
+  "Otiluke's Freezing Sphere",
+  "Otiluke's Resilient Sphere",
+  "Otto's Irresistible Dance",
+  "Pass without Trace",
+  "Passwall",
+  "Phantasmal Force",
+  "Phantasmal Killer",
+  "Phantom Steed",
+  "Planar Ally",
+  "Planar Binding",
+  "Plane Shift",
+  "Plant Growth",
+  "Poison Spray",
+  "Polymorph",
+  "Power Word Heal",
+  "Power Word Kill",
+  "Power Word Stun",
+  "Prayer of Healing",
+  "Prestidigitation",
+  "Prismatic Spray",
+  "Prismatic Wall",
+  "Produce Flame",
+  "Programmed Illusion",
+  "Project Image",
+  "Protection from Energy",
+  "Protection from Evil and Good",
+  "Protection from Poison",
+  "Purify Food and Drink",
+  "Raise Dead",
+  "Rary's Telepathic Bond",
+  "Ray of Enfeeblement",
+  "Ray of Frost",
+  "Ray of Sickness",
+  "Regenerate",
+  "Reincarnate",
+  "Remove Curse",
+  "Resistance",
+  "Resurrection",
+  "Reverse Gravity",
+  "Revivify",
+  "Rope Trick"
+ ],
+ "entries": [
+  {
+   "name": "Mage Armor",
+   "level": 1,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a piece of cured leather"
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Touch a willing creature wearing no armor; a protective force gives its base AC as 13 plus its Dexterity modifier. The spell ends if the target dons armor or you dismiss it as an action.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 257
+   }
+  },
+  {
+   "name": "Mage Hand",
+   "level": 0,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A spectral floating hand appears within range and you control it as an action. It can manipulate objects, open unlocked doors and containers, and move 30 feet per use. It cannot attack, activate magic items, or carry more than 10 pounds. It vanishes if it goes more than 30 feet from you or if you cast the spell again.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 257
+   }
+  },
+  {
+   "name": "Magic Circle",
+   "level": 3,
+   "school": "abjuration",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "10 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "holy water or powdered silver and iron worth at least 100 gp, which the spell consumes"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Paladin",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Creates a 10-foot-radius, 20-foot-tall cylinder of energy centred on a visible point. Choose celestials, elementals, fey, fiends, or undead: those creatures cannot willingly enter by nonmagical means, must make a Charisma save to teleport in, have disadvantage on attacks against targets inside, and cannot charm, frighten, or possess targets inside. Can be reversed to keep creatures in.",
+   "higherLevels": "The duration increases by 1 hour for each spell slot level above 3rd.",
+   "mechanics": {
+    "save": "cha",
+    "area": "10-foot-radius, 20-foot-tall cylinder"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 257
+   }
+  },
+  {
+   "name": "Magic Jar",
+   "level": 6,
+   "school": "necromancy",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a gem, crystal, reliquary, or some other ornamental container worth at least 500 gp"
+   },
+   "duration": "Until dispelled",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Your body becomes catatonic while your soul sits in the container. From it you may project your soul up to 100 feet to possess a humanoid you can see, using its body while keeping your alignment, mental scores, and class features. If the host dies you must make a Charisma save against your DC or die. Destroying the container ends the spell.",
+   "mechanics": {
+    "save": "cha"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 258
+   }
+  },
+  {
+   "name": "Magic Missile",
+   "level": 1,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Three darts of magical force strike creatures you can see within range, each automatically hitting and dealing 1d4+1 force damage. The darts strike simultaneously and can be split among one or several targets.",
+   "higherLevels": "The spell creates one more dart for each spell slot level above 1st.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "1d4+1",
+      "type": "force"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 258
+   }
+  },
+  {
+   "name": "Magic Mouth",
+   "level": 2,
+   "school": "illusion",
+   "castingTime": "1 minute",
+   "ritual": true,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a small bit of honeycomb and jade dust worth at least 10 gp, which the spell consumes"
+   },
+   "duration": "Until dispelled",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "Implants a message of 25 words or fewer into an unattended object you can see. You set a trigger based on visible or audible conditions within 30 feet. When it occurs, a magical mouth on the object speaks the message in your voice and volume, then the spell ends or repeats.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 258
+   }
+  },
+  {
+   "name": "Magic Weapon",
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Paladin",
+    "Wizard"
+   ],
+   "summary": "Touch a nonmagical weapon; it becomes magical with a +1 bonus to attack and damage rolls for the duration.",
+   "higherLevels": "The bonus becomes +2 with a 4th-level spell slot or higher and +3 with a 6th-level spell slot or higher.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 258
+   }
+  },
+  {
+   "name": "Major Image",
+   "level": 3,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of fleece"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Creates an illusion of an object, creature, or phenomenon no larger than a 20-foot cube, including sound, smell, and temperature, but no damaging heat, cold, or thunder. You can move it with your action and change its appearance and sounds. A creature can discern it with an Intelligence (Investigation) check against your spell save DC.",
+   "higherLevels": "At 6th level or higher the spell lasts until dispelled without requiring concentration.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 259
+   }
+  },
+  {
+   "name": "Mass Cure Wounds",
+   "level": 5,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "A wave of healing energy spreads from a point within range. Up to six creatures in a 30-foot-radius sphere around that point each regain hit points equal to 3d8 plus your spellcasting ability modifier. Undead and constructs are unaffected.",
+   "higherLevels": "The healing increases by 1d8 for each spell slot level above 5th.",
+   "mechanics": {
+    "healing": "3d8",
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    },
+    "area": "30-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 259
+   }
+  },
+  {
+   "name": "Mass Heal",
+   "level": 9,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Healing energy flows into injured creatures around you, restoring up to 700 hit points divided among any number of creatures you can see within range. Healed creatures are cured of all diseases and of any effect making them blinded or deafened. Undead and constructs are unaffected.",
+   "mechanics": {
+    "healing": "700"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 259
+   }
+  },
+  {
+   "name": "Mass Healing Word",
+   "level": 3,
+   "school": "evocation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Calling out words of restoration, up to six creatures of your choice that you can see within range each regain hit points equal to 1d4 plus your spellcasting ability modifier. Undead and constructs are unaffected.",
+   "higherLevels": "The healing increases by 1d4 for each spell slot level above 3rd.",
+   "mechanics": {
+    "healing": "1d4",
+    "scaling": {
+     "perSlotLevelDice": "1d4"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 259
+   }
+  },
+  {
+   "name": "Mass Suggestion",
+   "level": 6,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false,
+    "m": "a snake's tongue and either a bit of honeycomb or a drop of sweet oil"
+   },
+   "duration": "24 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Suggest a course of activity limited to a sentence or two to up to twelve creatures within range that can hear and understand you. Each must make a Wisdom save or pursue it. Obviously harmful suggestions automatically negate the effect. The effect ends early for a creature that is damaged by you or your companions, or when the suggested task finishes.",
+   "higherLevels": "A 7th-level slot gives a 10-day duration, an 8th-level slot 30 days, and a 9th-level slot a year and a day.",
+   "mechanics": {
+    "save": "wis",
+    "saveEffect": "negates"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 259
+   }
+  },
+  {
+   "name": "Maze",
+   "level": 8,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Banishes a creature you can see within range into a labyrinthine demiplane until the spell ends or it escapes. On each of its turns it may use its action to make a DC 20 Intelligence check to escape, ending the spell on success. A minotaur or goristro demon escapes automatically. On ending, the creature returns to its former space or the nearest open space.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 259
+   }
+  },
+  {
+   "name": "Meld into Stone",
+   "level": 3,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "You step into a stone object or surface large enough to contain your body and equipment, leaving no visible trace. You cannot see outside, Wisdom (Perception) checks to hear outside are made with disadvantage, and you can still cast spells on yourself. Using movement you can leave where you entered, ending the spell. Minor damage to the stone is harmless; partial destruction expels you with 6d6 bludgeoning damage, and complete destruction expels you with 50 bludgeoning damage.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "6d6",
+      "type": "bludgeoning"
+     },
+     {
+      "dice": "50",
+      "type": "bludgeoning"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 260
+   }
+  },
+  {
+   "name": "Melf's Acid Arrow",
+   "level": 2,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "powdered rhubarb leaf and an adder's stomach"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Make a ranged spell attack against a target within range. On a hit the target takes 4d4 acid damage immediately and 2d4 acid damage at the end of its next turn. On a miss it is splashed for half the initial damage and takes no damage later.",
+   "higherLevels": "Both the initial and the later damage increase by 1d4 for each spell slot level above 2nd.",
+   "mechanics": {
+    "attack": "ranged",
+    "damage": [
+     {
+      "dice": "4d4",
+      "type": "acid"
+     },
+     {
+      "dice": "2d4",
+      "type": "acid"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d4"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 260
+   }
+  },
+  {
+   "name": "Mending",
+   "level": 0,
+   "school": "transmutation",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "two lodestones"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Repairs a single break or tear in an object you touch, such as a broken chain link, torn cloak, or leaking wineskin, if it is no larger than 1 foot in any dimension, leaving no trace. It can physically repair a magic item or construct but cannot restore magic to it.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 260
+   }
+  },
+  {
+   "name": "Message",
+   "level": 0,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a short piece of copper wire"
+   },
+   "duration": "1 round",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Point toward a creature within range and whisper a message only it can hear; it can whisper a reply you alone hear. You can speak through solid barriers if you know the target is beyond them. Magical silence, 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood blocks it.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 260
+   }
+  },
+  {
+   "name": "Meteor Swarm",
+   "level": 9,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "1 mile",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Blazing orbs strike four points you can see within range. Each creature in a 40-foot-radius sphere around each point makes a Dexterity save, taking 20d6 fire and 20d6 bludgeoning damage on a failure or half on a success. A creature in more than one burst is affected only once. Objects in the area are damaged and flammable ones ignite.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "area": "four 40-foot-radius spheres",
+    "damage": [
+     {
+      "dice": "20d6",
+      "type": "fire"
+     },
+     {
+      "dice": "20d6",
+      "type": "bludgeoning"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 260
+   }
+  },
+  {
+   "name": "Mind Blank",
+   "level": 8,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "24 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "Until the spell ends, one willing creature you touch is immune to psychic damage, to effects that sense its emotions or read its thoughts, to divination spells, and to the charmed condition. It also defeats wish spells and similar effects used against its mind or to gain information about it.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 260
+   }
+  },
+  {
+   "name": "Minor Illusion",
+   "level": 0,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": false,
+    "s": true,
+    "m": "a bit of fleece"
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Create a sound, or an image of an object no larger than a 5-foot cube that cannot make sound, light, smell, or other sensory effects. A sound can be any volume and voice you choose and can change over the duration. Physical interaction reveals an image as an illusion, and a creature examining it can discern it with an Intelligence (Investigation) check against your spell save DC.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 261
+   }
+  },
+  {
+   "name": "Mirage Arcane",
+   "level": 7,
+   "school": "illusion",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "Sight",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "10 days",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "Make terrain in an area up to 1 mile square look, sound, smell, and feel like other terrain while keeping its general shape. Open fields can seem like swamps or precipices like gentle slopes, and structures can be altered or added. The spell cannot disguise or add creatures, and removed illusory pieces vanish. Creatures with truesight see the true form but still feel the illusion.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 261
+   }
+  },
+  {
+   "name": "Mirror Image",
+   "level": 2,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Three illusory duplicates of you appear and move with you for the duration. When a creature attacks you, roll a d20: with three duplicates you need a 6 or higher to redirect the attack, with two an 8 or higher, with one an 11 or higher. A duplicate's AC is 10 plus your Dexterity modifier and it is destroyed only by an attack that hits it. The spell ends when all three are destroyed. You can dismiss them as an action.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 261
+   }
+  },
+  {
+   "name": "Mislead",
+   "level": 5,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": false,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "You become invisible while an illusory double appears where you stand. The double lasts for the duration, and your invisibility ends if you attack or cast a spell. Using your action you can move the double up to twice your speed and make it gesture and speak. As a bonus action you can switch between seeing through its eyes and your own; while using its senses you are blinded and deafened to your own surroundings.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 261
+   }
+  },
+  {
+   "name": "Misty Step",
+   "level": 2,
+   "school": "conjuration",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied space you can see.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 261
+   }
+  },
+  {
+   "name": "Modify Memory",
+   "level": 5,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "A creature you can see makes a Wisdom save, with advantage if you are fighting it. On a failure it is charmed by you and incapacitated, unaware of its surroundings but able to hear you. You alter its memory of an event from the last 24 hours that lasted no more than 10 minutes, and the change takes hold when the spell ends. Damage or another targeting spell ends the spell with no change.",
+   "mechanics": {
+    "save": "wis",
+    "saveEffect": "negates",
+    "conditions": [
+     "charmed",
+     "incapacitated"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 262
+   }
+  },
+  {
+   "name": "Moonbeam",
+   "level": 2,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "several seeds of any moonseed plant and a piece of opalescent feldspar"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid"
+   ],
+   "summary": "A 5-foot-radius, 40-foot-high cylinder of pale light appears within range. A creature entering it for the first time on a turn or starting its turn there makes a Constitution save, taking 2d10 radiant damage on a failure or half on a success. Shapechangers make the save with disadvantage and revert to their true form on a failure. Each of your later turns you can move the beam 60 feet as an action.",
+   "higherLevels": "The damage increases by 1d10 for each spell slot level above 2nd.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "area": "5-foot-radius, 40-foot-high cylinder",
+    "damage": [
+     {
+      "dice": "2d10",
+      "type": "radiant"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d10"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 262
+   }
+  },
+  {
+   "name": "Mordenkainen's Faithful Hound",
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a tiny silver whistle, a piece of bone, and a thread"
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Conjures an invisible phantom watchdog that can't be harmed in an unoccupied space within range. It barks when a Small or larger creature comes within 30 feet without speaking your password, sees invisible creatures, and sees into the Ethereal Plane. At the start of each of your turns it bites a hostile creature within 5 feet, using your spellcasting modifier plus proficiency bonus for the attack.",
+   "mechanics": {
+    "attack": "melee",
+    "damage": [
+     {
+      "dice": "4d8",
+      "type": "piercing"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 262
+   }
+  },
+  {
+   "name": "Mordenkainen's Magnificent Mansion",
+   "level": 7,
+   "school": "conjuration",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "300 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a miniature portal carved from ivory, a small piece of polished marble, and a tiny silver spoon, each item worth at least 5 gp"
+   },
+   "duration": "24 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "Conjures an extradimensional dwelling with one 5-by-10-foot entrance you place within range, which you or designated creatures can enter while it is open. You design up to 50 cubes of floor plan, furnish it, and it supplies a nine-course banquet for 100 people with 100 obedient servants who cannot harm creatures. Creatures inside are expelled to the nearest open space when it ends.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 262
+   }
+  },
+  {
+   "name": "Mordenkainen's Private Sanctum",
+   "level": 4,
+   "school": "abjuration",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a thin sheet of lead, a piece of opaque glass, a wad of cotton or cloth, and powdered chrysolite"
+   },
+   "duration": "24 hours",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Makes a cube from 5 to 100 feet on a side magically secure for 24 hours, or until you dismiss it as an action. You choose which protections apply: sound blocked at the barrier, a dark and foggy barrier blocking vision including darkvision, divination sensors barred, creatures inside untargetable by divination, teleportation and planar travel blocked. Casting it on the same spot daily for a year makes it permanent.",
+   "higherLevels": "The cube can be increased by 100 feet per side for each spell slot level above 4th.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 263
+   }
+  },
+  {
+   "name": "Mordenkainen's Sword",
+   "level": 7,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a miniature platinum sword with a grip and pommel of copper and zinc, worth 250 gp"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "A sword-shaped plane of force hovers within range. When it appears you make a melee spell attack against a target within 5 feet of it, dealing 3d10 force damage on a hit. Using a bonus action on each of your turns you can move the sword up to 20 feet to a visible spot and repeat the attack against the same or a different target.",
+   "mechanics": {
+    "attack": "melee",
+    "damage": [
+     {
+      "dice": "3d10",
+      "type": "force"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 263
+   }
+  },
+  {
+   "name": "Move Earth",
+   "level": 6,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "an iron blade and a small bag containing a mixture of soils—clay, loam, and sand"
+   },
+   "duration": "Concentration, up to 2 hours",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Choose terrain no larger than 40 feet on a side within range and reshape its dirt, sand, or clay. You can raise or lower elevation, dig or fill a trench, erect or flatten a wall, or form a pillar, with changes no larger than half the area's largest dimension. Each change takes 10 minutes, and every 10 minutes you may choose a new area. Natural stone and plant growth are not directly affected.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 264
+   }
+  },
+  {
+   "name": "Nondetection",
+   "level": 3,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of diamond dust worth 25 gp sprinkled over the target, which the spell consumes"
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Ranger",
+    "Wizard"
+   ],
+   "summary": "For the duration, you hide a touched target from divination magic. The target can be a willing creature or a place or object no larger than 10 feet in any dimension. It cannot be targeted by divination magic or perceived through magical scrying sensors.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 264
+   }
+  },
+  {
+   "name": "Nystul's Magic Aura",
+   "level": 2,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a small square of silk"
+   },
+   "duration": "24 hours",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Place a false aura on a willing creature or an unattended object you touch so divination spells reveal false information. You can change its magical aura to appear magical, nonmagical, or of a chosen school, or alter the creature type or alignment it appears to be. Casting it on the same target every day for 30 days makes the illusion last until dispelled.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 264
+   }
+  },
+  {
+   "name": "Otiluke's Freezing Sphere",
+   "level": 6,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "300 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a small crystal sphere"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "A frigid globe streaks to a point within range and explodes in a 60-foot-radius sphere. Each creature there makes a Constitution save, taking 10d6 cold damage on a failure or half on a success. Striking water freezes a 30-foot-square area 6 inches deep for 1 minute, trapping swimmers. You may keep the unfired globe, which you or another creature can throw later.",
+   "higherLevels": "The damage increases by 1d6 for each spell slot level above 6th.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "area": "60-foot-radius sphere",
+    "damage": [
+     {
+      "dice": "10d6",
+      "type": "cold"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 264
+   }
+  },
+  {
+   "name": "Otiluke's Resilient Sphere",
+   "level": 4,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a hemispherical piece of clear crystal and a matching hemispherical piece of gum arabic"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "A sphere of shimmering force encloses a creature or object of Large size or smaller within range. An unwilling creature makes a Dexterity save to avoid it. Nothing passes through the sphere, which is immune to all damage, but a creature inside can breathe. An enclosed creature can push the sphere to roll it at up to half its speed. A disintegrate spell destroys the sphere without harming its contents.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "negates"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 265
+   }
+  },
+  {
+   "name": "Otto's Irresistible Dance",
+   "level": 6,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "A visible creature begins a comic dance in place for the duration. It must use all its movement to dance without leaving its space and has disadvantage on Dexterity saves and attack rolls, while other creatures have advantage on attacks against it. Each action it makes a Wisdom save to regain control and end the spell. Creatures that cannot be charmed are immune.",
+   "mechanics": {
+    "save": "wis"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 265
+   }
+  },
+  {
+   "name": "Pass without Trace",
+   "level": 2,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "ashes from a burned leaf of mistletoe and a sprig of spruce"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "A veil of shadows and silence masks you and chosen companions within 30 feet, including you. Each gains a +10 bonus to Dexterity (Stealth) checks and cannot be tracked except by magic, leaving no tracks or other traces.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 265
+   }
+  },
+  {
+   "name": "Passwall",
+   "level": 5,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of sesame seeds"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "A passage appears on a visible wooden, plaster, or stone surface within range. You choose its size, up to 5 feet wide, 8 feet tall, and 20 feet deep, and it creates no instability in the surrounding structure. When the passage disappears, creatures and objects inside are ejected to the nearest unoccupied space beside the surface.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 265
+   }
+  },
+  {
+   "name": "Phantasmal Force",
+   "level": 2,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of fleece"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Create a phantasmal object, creature, or phenomenon no larger than a 10-foot cube, perceivable only to a creature within range that fails an Intelligence save. The target treats it as real, including its sound and temperature, and rationalises illogical outcomes. It can use its action to make an Intelligence (Investigation) check against your DC to recognise the illusion. Each of your turns the phantasm can deal 1d6 psychic damage while the target is in or within 5 feet of it.",
+   "mechanics": {
+    "save": "int",
+    "damage": [
+     {
+      "dice": "1d6",
+      "type": "psychic"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 265
+   }
+  },
+  {
+   "name": "Phantasmal Killer",
+   "level": 4,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Taps the nightmares of a creature you can see within range. It makes a Wisdom save or becomes frightened for the duration. At the start of each of its turns it makes another Wisdom save: on a success the spell ends, on a failure it takes 4d10 psychic damage.",
+   "higherLevels": "The damage increases by 1d10 for each spell slot level above 4th.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "frightened"
+    ],
+    "damage": [
+     {
+      "dice": "4d10",
+      "type": "psychic"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d10"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 266
+   }
+  },
+  {
+   "name": "Phantom Steed",
+   "level": 3,
+   "school": "illusion",
+   "castingTime": "1 minute",
+   "ritual": true,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "A Large quasi-real horselike creature with saddle and bridle appears in an unoccupied space within range. You or a creature you choose can ride it. It has a speed of 100 feet and travels 10 miles in an hour, or 13 at a fast pace. Equipment vanishes if carried more than 10 feet from it. It fades when the spell ends, giving the rider 1 minute to dismount; it ends early if you dismiss it or it takes damage.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 266
+   }
+  },
+  {
+   "name": "Planar Ally",
+   "level": 6,
+   "school": "conjuration",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "You beseech a known otherworldly entity, which sends a celestial, elemental, or fiend to appear in an unoccupied space within range. It is under no compulsion to act, but may perform a service for payment, typically 100 gp per minute of a minute-scale task, 1,000 gp per hour, or 10,000 gp per day. Nonhazardous tasks need only half the payment. A creature that joins your group receives a full share of experience.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 266
+   }
+  },
+  {
+   "name": "Planar Binding",
+   "level": 5,
+   "school": "abjuration",
+   "castingTime": "1 hour",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a jewel worth at least 1,000 gp, which the spell consumes"
+   },
+   "duration": "24 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "Attempts to bind a celestial, elemental, fey, or fiend within range to serve you. The creature must remain within range for the whole casting. At the completion it makes a Charisma save; on a failure it is bound to follow your instructions, which hostile creatures twist. A creature summoned by another spell has that spell's duration extended to match. Completing the task returns it to you if you share a plane.",
+   "higherLevels": "The duration increases to 10 days with a 6th-level slot, 30 days with a 7th, 180 days with an 8th, and a year and a day with a 9th.",
+   "mechanics": {
+    "save": "cha"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 266
+   }
+  },
+  {
+   "name": "Plane Shift",
+   "level": 7,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a forked, metal rod worth at least 250 gp, attuned to a particular plane of existence"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "You and up to eight willing creatures holding hands in a circle are transported to another plane of existence. You can name a destination in general terms or use a teleportation circle's sigil sequence. Against an unwilling creature within your reach, make a melee spell attack; on a hit it makes a Charisma save and, on a failure, is transported to a random location on the plane you choose.",
+   "mechanics": {
+    "attack": "melee",
+    "save": "cha"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 267
+   }
+  },
+  {
+   "name": "Plant Growth",
+   "level": 3,
+   "school": "transmutation",
+   "castingTime": "1 action or 8 hours",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "With a 1-action casting, normal plants in a 100-foot radius become thick and overgrown; creatures spend 4 feet of movement per foot moved in that area, and you can exclude areas of any size. With an 8-hour casting, plants within a half-mile radius are enriched for 1 year and yield twice the normal food when harvested.",
+   "mechanics": {
+    "area": "100-foot radius"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 267
+   }
+  },
+  {
+   "name": "Poison Spray",
+   "level": 0,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "10 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Project a puff of noxious gas from your palm at a creature you can see within range. It must succeed on a Constitution save or take 1d12 poison damage.",
+   "higherLevels": "Damage rises to 2d12 at 5th level, 3d12 at 11th, and 4d12 at 17th.",
+   "mechanics": {
+    "save": "con",
+    "damage": [
+     {
+      "dice": "1d12",
+      "type": "poison"
+     }
+    ],
+    "scaling": {
+     "cantripTiers": [
+      "1d12",
+      "2d12",
+      "3d12",
+      "4d12"
+     ]
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 267
+   }
+  },
+  {
+   "name": "Polymorph",
+   "level": 4,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a caterpillar cocoon"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Transform a visible creature within range into a beast whose challenge rating is no higher than its own (or its level if it has none). An unwilling creature makes a Wisdom save; a shapechanger succeeds automatically. The target takes the beast's statistics and hit points, keeps its alignment and personality, and reverts with its prior hit points when the form drops to 0 hit points.",
+   "mechanics": {
+    "save": "wis"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 267
+   }
+  },
+  {
+   "name": "Power Word Heal",
+   "level": 9,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard"
+   ],
+   "summary": "A wave of healing energy restores all hit points of the creature you touch. It also ends the charmed, frightened, paralysed, or stunned condition on it, and if it is prone it may use its reaction to stand. It has no effect on undead or constructs.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 267
+   }
+  },
+  {
+   "name": "Power Word Kill",
+   "level": 9,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A word of power compels one creature you can see within range to die instantly if it has 100 hit points or fewer. Otherwise the spell has no effect.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 267
+   }
+  },
+  {
+   "name": "Power Word Stun",
+   "level": 8,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A word of power overwhelms one creature you can see within range. If the target has 150 hit points or fewer it is stunned. At the end of each of its turns it makes a Constitution save, ending the stun on a success.",
+   "mechanics": {
+    "save": "con",
+    "conditions": [
+     "stunned"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 268
+   }
+  },
+  {
+   "name": "Prayer of Healing",
+   "level": 2,
+   "school": "evocation",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Up to six creatures of your choice that you can see within range each regain hit points equal to 2d8 plus your spellcasting ability modifier. Undead and constructs are unaffected.",
+   "higherLevels": "The healing increases by 1d8 for each spell slot level above 2nd.",
+   "mechanics": {
+    "healing": "2d8",
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 268
+   }
+  },
+  {
+   "name": "Prestidigitation",
+   "level": 0,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "10 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Up to 1 hour",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A minor trick: create a harmless instant sensory effect; light or snuff a candle, torch, or small campfire; clean or soil an object up to 1 cubic foot; chill, warm, or flavour up to 1 cubic foot of nonliving material for 1 hour; mark a surface for 1 hour; or create a trinket or illusory image that lasts until the end of your next turn. Up to three non-instantaneous effects can be active, and you can dismiss each as an action.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 268
+   }
+  },
+  {
+   "name": "Prismatic Spray",
+   "level": 7,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (60-foot cone)",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Eight rays flash from your hand. Each creature in a 60-foot cone makes a Dexterity save, and a d8 picks its ray: red fire, orange acid, yellow lightning, green poison, or blue cold deal 10d6 damage, half on a success. Indigo restrains on a failure, requiring three Constitution save successes or failures to end in petrification. Violet blinds on a failure, with a Wisdom save at the start of your next turn or banishment to another plane. Rolling 8 means two rays.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "area": "60-foot cone",
+    "damage": [
+     {
+      "dice": "10d6",
+      "type": "fire"
+     },
+     {
+      "dice": "10d6",
+      "type": "acid"
+     },
+     {
+      "dice": "10d6",
+      "type": "lightning"
+     },
+     {
+      "dice": "10d6",
+      "type": "poison"
+     },
+     {
+      "dice": "10d6",
+      "type": "cold"
+     }
+    ],
+    "conditions": [
+     "restrained",
+     "petrified",
+     "blinded"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 268
+   }
+  },
+  {
+   "name": "Prismatic Wall",
+   "level": 9,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "10 minutes",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "A shimmering opaque wall of seven coloured layers, up to 90 feet long, 30 feet high, and 1 inch thick, or a sphere up to 30 feet in diameter, appears within range; if it passes through a creature's space the spell fails. It sheds bright light 100 feet and dim light 100 more. You and creatures you designate pass safely; another creature that can see it and comes within 20 feet must succeed on a Constitution save or be blinded for 1 minute. Reaching or passing through calls for a Dexterity save against each layer in turn: red fire, orange acid, yellow lightning, green poison and blue cold (10d6 each, half on a success), indigo restraint that can end in petrification, violet blindness and banishment to another plane. Each layer is destroyed by its own means, red to violet.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "10d6",
+      "type": "fire"
+     },
+     {
+      "dice": "10d6",
+      "type": "acid"
+     },
+     {
+      "dice": "10d6",
+      "type": "lightning"
+     },
+     {
+      "dice": "10d6",
+      "type": "poison"
+     },
+     {
+      "dice": "10d6",
+      "type": "cold"
+     }
+    ],
+    "conditions": [
+     "blinded",
+     "restrained",
+     "petrified"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 268
+   }
+  },
+  {
+   "name": "Produce Flame",
+   "level": 0,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "10 minutes",
+   "concentration": false,
+   "classes": [
+    "Druid"
+   ],
+   "summary": "A flame appears in your hand for the duration, harming neither you nor your equipment, and sheds bright light in a 10-foot radius plus 10 feet of dim light. When you cast the spell or as a later action you can hurl it at a creature within 30 feet with a ranged spell attack, dealing 1d8 fire damage on a hit and ending the spell. Dismissing it or casting it again also ends it.",
+   "higherLevels": "Damage rises to 2d8 at 5th level, 3d8 at 11th, and 4d8 at 17th.",
+   "mechanics": {
+    "attack": "ranged",
+    "damage": [
+     {
+      "dice": "1d8",
+      "type": "fire"
+     }
+    ],
+    "scaling": {
+     "cantripTiers": [
+      "1d8",
+      "2d8",
+      "3d8",
+      "4d8"
+     ]
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 270
+   }
+  },
+  {
+   "name": "Programmed Illusion",
+   "level": 6,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of fleece and jade dust worth at least 25 gp"
+   },
+   "duration": "Until dispelled",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "Create an illusion of an object, creature, or visible phenomenon no larger than a 30-foot cube within range. It is imperceptible until a trigger you set occurs, based on visual or audible conditions within 30 feet. It then performs a scripted performance of up to 5 minutes, disappears, and stays dormant for 10 minutes before it can be activated again. Physical interaction reveals it, and a creature can discern it with an Intelligence (Investigation) check.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 270
+   }
+  },
+  {
+   "name": "Project Image",
+   "level": 7,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "500 miles",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a small replica of you made from materials worth at least 5 gp"
+   },
+   "duration": "Concentration, up to 1 day",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "Create an intangible illusory copy of yourself that can appear at any location within range you have seen before, regardless of obstacles. It looks and sounds like you and mimics your mannerisms. You move it with your action, and see and hear through it. It disappears if it takes any damage, ending the spell. Physical interaction reveals it and a creature can discern it with an Intelligence (Investigation) check.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 271
+   }
+  },
+  {
+   "name": "Protection from Energy",
+   "level": 3,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Druid",
+    "Ranger",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "For the duration, the willing creature you touch has resistance to one damage type of your choice: acid, cold, fire, lightning, or thunder.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 271
+   }
+  },
+  {
+   "name": "Protection from Evil and Good",
+   "level": 1,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "holy water or powdered silver and iron, which the spell consumes"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Paladin",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A willing creature you touch is protected from aberrations, celestials, elementals, fey, fiends, and undead. Those creatures have disadvantage on attack rolls against it, and it cannot be charmed, frightened, or possessed by them. If it is already charmed, frightened, or possessed by such a creature, it has advantage on any new saving throw against that effect.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 271
+   }
+  },
+  {
+   "name": "Protection from Poison",
+   "level": 2,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid",
+    "Paladin",
+    "Ranger"
+   ],
+   "summary": "You touch a creature and neutralize one poison affecting it; if several poisons afflict it, you neutralize one you know is present or one at random. For the duration it has advantage on saves against being poisoned and resistance to poison damage.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 271
+   }
+  },
+  {
+   "name": "Purify Food and Drink",
+   "level": 1,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "10 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid",
+    "Paladin"
+   ],
+   "summary": "All nonmagical food and drink within a 5-foot-radius sphere centred on a point you choose within range is purified and rendered free of poison and disease.",
+   "mechanics": {
+    "area": "5-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 271
+   }
+  },
+  {
+   "name": "Raise Dead",
+   "level": 5,
+   "school": "necromancy",
+   "castingTime": "1 hour",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a diamond worth at least 500 gp, which the spell consumes"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Paladin"
+   ],
+   "summary": "Return a dead creature you touch that has been dead no longer than 10 days to life with 1 hit point, if its soul is willing and free. It neutralises poisons and cures nonmagical diseases, but not magical diseases or curses. It closes mortal wounds but does not restore missing body parts, and the spell fails if the creature lacks an integral part such as its head. The returned creature takes a -4 penalty to attack rolls, saves, and ability checks, reduced by 1 after each long rest.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 271
+   }
+  },
+  {
+   "name": "Rary's Telepathic Bond",
+   "level": 5,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "pieces of eggshell from two different kinds of creatures"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Forge a telepathic link among up to eight willing creatures of your choice within range, each linked to all the others for the duration. Creatures with Intelligence 2 or less are not affected. Linked creatures can communicate telepathically over any distance, with or without a shared language, but not across planes of existence.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 271
+   }
+  },
+  {
+   "name": "Ray of Enfeeblement",
+   "level": 2,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Make a ranged spell attack against a creature within range. On a hit, the target deals only half damage with weapon attacks that use Strength until the spell ends. At the end of each of its turns it may make a Constitution save, ending the spell on success.",
+   "mechanics": {
+    "attack": "ranged",
+    "save": "con"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 272
+   }
+  },
+  {
+   "name": "Ray of Frost",
+   "level": 0,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A frigid beam streaks toward a creature within range. Make a ranged spell attack; on a hit it takes 1d8 cold damage and its speed is reduced by 10 feet until the start of your next turn.",
+   "higherLevels": "Damage rises to 2d8 at 5th level, 3d8 at 11th, and 4d8 at 17th.",
+   "mechanics": {
+    "attack": "ranged",
+    "damage": [
+     {
+      "dice": "1d8",
+      "type": "cold"
+     }
+    ],
+    "scaling": {
+     "cantripTiers": [
+      "1d8",
+      "2d8",
+      "3d8",
+      "4d8"
+     ]
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 272
+   }
+  },
+  {
+   "name": "Ray of Sickness",
+   "level": 1,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Make a ranged spell attack against a creature within range. On a hit it takes 2d8 poison damage and must make a Constitution save; on a failure it is also poisoned until the end of your next turn.",
+   "higherLevels": "The damage increases by 1d8 for each spell slot level above 1st.",
+   "mechanics": {
+    "attack": "ranged",
+    "save": "con",
+    "damage": [
+     {
+      "dice": "2d8",
+      "type": "poison"
+     }
+    ],
+    "conditions": [
+     "poisoned"
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 272
+   }
+  },
+  {
+   "name": "Regenerate",
+   "level": 7,
+   "school": "transmutation",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a prayer wheel and holy water"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "Touch a creature to stimulate its healing: it regains 4d8 + 15 hit points immediately and regains 1 hit point at the start of each of its turns for the duration. Severed body members regrow after 2 minutes, and a held severed part knits back to the stump instantly.",
+   "mechanics": {
+    "healing": "4d8+15"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 272
+   }
+  },
+  {
+   "name": "Reincarnate",
+   "level": 5,
+   "school": "transmutation",
+   "castingTime": "1 hour",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "rare oils and unguents worth at least 1,000 gp, which the spell consumes"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid"
+   ],
+   "summary": "Touch a dead humanoid or a piece of one dead no longer than 10 days; the spell forms a new adult body and calls the soul into it if the soul is free and willing. The new race is determined by the DM rolling d100 on a table, and the creature recalls its former life, keeps its capabilities, and gains the new race's traits.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 272
+   }
+  },
+  {
+   "name": "Remove Curse",
+   "level": 3,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Paladin",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "At your touch, all curses affecting one creature or object end. If the object is a cursed magic item its curse remains, but the spell breaks its owner's attunement so it can be removed or discarded.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 272
+   }
+  },
+  {
+   "name": "Resistance",
+   "level": 0,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a miniature cloak"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "Touch one willing creature. Once before the spell ends, it can roll a d4 and add the result to one saving throw of its choice, rolling the die before or after the save. The spell then ends.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 273
+   }
+  },
+  {
+   "name": "Resurrection",
+   "level": 7,
+   "school": "necromancy",
+   "castingTime": "1 hour",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a diamond worth at least 1,000 gp, which the spell consumes"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric"
+   ],
+   "summary": "Touch a creature that has been dead no more than a century, did not die of old age, and is not undead. If its soul is free and willing it returns with all its hit points; poisons and normal diseases are cured, mortal wounds close and missing body parts are restored, but magical diseases and curses remain. It takes a -4 penalty to attack rolls, saves, and ability checks, reduced by 1 per long rest. Raising a creature dead a year or longer taxes you: until you finish a long rest you can't cast spells and have disadvantage on attack rolls, ability checks, and saving throws.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 273
+   }
+  },
+  {
+   "name": "Reverse Gravity",
+   "level": 7,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "100 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a lodestone and iron filings"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Gravity reverses in a 50-foot-radius, 100-foot-high cylinder centred on a point within range. Unanchored creatures and objects fall upward; a creature may make a Dexterity save to grab a fixed object. Objects that strike a solid object during the fall strike as they would falling downward. Anything reaching the top without impact hangs there until the spell ends, then falls back.",
+   "mechanics": {
+    "save": "dex",
+    "area": "50-foot-radius, 100-foot-high cylinder"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 273
+   }
+  },
+  {
+   "name": "Revivify",
+   "level": 3,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "diamonds worth 300 gp, which the spell consumes"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Paladin"
+   ],
+   "summary": "Touch a creature that has died within the last minute, and it returns to life with 1 hit point. It cannot return a creature that died of old age, nor restore any missing body parts.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 273
+   }
+  },
+  {
+   "name": "Rope Trick",
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "powdered corn extract and a twisted loop of parchment"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Touch a rope up to 60 feet long; it rises until it hangs perpendicular to the ground, and an invisible entrance at its top opens to an extradimensional space. Up to eight Medium or smaller creatures can climb inside. The rope can be pulled in to hide it. Attacks and spells cannot pass through the entrance, but occupants see out through a 3-by-5-foot window. Anything inside drops out when the spell ends.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 273
+   }
+  }
+ ]
+}

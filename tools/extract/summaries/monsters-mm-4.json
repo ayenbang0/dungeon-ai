@@ -1,0 +1,4913 @@
+{
+ "monsters": {
+  "Roc": {
+   "summary": "Rocs are colossal birds of prey that nest on the highest mountain peaks and hunt whales, elephants and anything else large enough to fill their bellies. Their shadow alone sends whole herds into a panic, and they snatch prey in their talons to carry it back to their eyries.",
+   "traits": [
+    [
+     "Keen Sight",
+     "Advantage on Wisdom (Perception) checks that rely on sight."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The roc makes two attacks: one with its beak and one with its talons."
+    ],
+    [
+     "Beak",
+     null
+    ],
+    [
+     "Talons",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 19) and restrained until the grapple ends, and the roc can't use its talons on another target meanwhile"
+     }
+    ]
+   ]
+  },
+  "Roper": {
+   "summary": "Ropers are cave predators that look like stalagmites or stalactites until prey wanders close. They lash out with sticky, strength-sapping tendrils, reel victims in and devour them with a gaping maw.",
+   "traits": [
+    [
+     "False Appearance",
+     "While motionless, the roper looks exactly like a normal cave formation such as a stalagmite."
+    ],
+    [
+     "Grasping Tendrils",
+     "The roper can have up to six tendrils at once. Each can be attacked (AC 20; 10 hit points; immune to poison and psychic damage). Destroying one doesn't harm the roper, which can grow a replacement on its next turn. A creature can also break a tendril by using an action and succeeding on a DC 15 Strength check against it."
+    ],
+    [
+     "Spider Climb",
+     "The roper can climb difficult surfaces, even upside down on ceilings, without an ability check."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The roper makes four attacks with its tendrils, uses Reel, and makes one attack with its bite."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Tendril",
+     "Melee weapon attack, +7 to hit, reach 50 ft., one creature. Hit: the target is grappled (escape DC 15). Until the grapple ends, the target is restrained and has disadvantage on Strength checks and Strength saving throws, and the roper can't use that tendril on another target.",
+     {
+      "noAttack": true
+     }
+    ],
+    [
+     "Reel",
+     "The roper pulls each creature it is grappling up to 25 feet straight toward it."
+    ]
+   ]
+  },
+  "Rust Monster": {
+   "summary": "Rust monsters are insect-like scavengers of the Underdark that feed on metal, corroding it to rust with a touch of their feathery antennae. They can smell iron and steel from afar and will ignore adventurers in favour of their weapons and armour.",
+   "traits": [
+    [
+     "Iron Scent",
+     "The rust monster can pinpoint by scent the location of ferrous metal within 30 feet."
+    ],
+    [
+     "Rust Metal",
+     "A nonmagical metal weapon that hits the rust monster corrodes after dealing damage, taking a permanent, cumulative -1 penalty to damage rolls and being destroyed if the penalty reaches -5. Nonmagical metal ammunition that hits it is destroyed after dealing damage."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Antennae",
+     "The rust monster corrodes a nonmagical ferrous metal object it can see within 5 feet. An unattended object loses a 1-foot cube of material. If a creature wears or carries the object, that creature can make a DC 11 Dexterity save to avoid the touch. Touched metal armor or a shield takes a permanent, cumulative -1 penalty to the AC it offers, and is destroyed when armor reaches AC 10 or a shield's bonus drops to +0. A touched metal weapon in hand rusts as described in Rust Metal.",
+     {
+      "saveEffect": "the object is corroded"
+     }
+    ]
+   ]
+  },
+  "Sahuagin": {
+   "summary": "Sahuagin are savage, shark-like humanoids of the seas, called sea devils by sailors, who raid coastal settlements and ships for slaves and food. They worship the shark god Sekolah, command sharks telepathically and are driven into a frenzy by the scent of blood.",
+   "traits": [
+    [
+     "Blood Frenzy",
+     "The sahuagin has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+    ],
+    [
+     "Limited Amphibiousness",
+     "The sahuagin can breathe air and water, but must be submerged at least once every 4 hours or begin to suffocate."
+    ],
+    [
+     "Shark Telepathy",
+     "The sahuagin can magically command any shark within 120 feet using a limited telepathy."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The sahuagin makes two melee attacks: one with its bite and one with its claws or spear."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claws",
+     null
+    ],
+    [
+     "Spear",
+     null,
+     {
+      "extra": "or 1d8+1 piercing damage if used with two hands to make a melee attack"
+     }
+    ]
+   ]
+  },
+  "Sahuagin Priestess": {
+   "summary": "Sahuagin priestesses serve the shark god Sekolah and hold great power in sahuagin society, second only to the barons. They lead rituals and raids, and use divine magic to bolster their warriors.",
+   "traits": [
+    [
+     "Blood Frenzy",
+     "The sahuagin has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+    ],
+    [
+     "Limited Amphibiousness",
+     "The sahuagin can breathe air and water, but must be submerged at least once every 4 hours or begin to suffocate."
+    ],
+    [
+     "Shark Telepathy",
+     "The sahuagin can magically command any shark within 120 feet using a limited telepathy."
+    ],
+    [
+     "Spellcasting",
+     "The sahuagin is a 6th-level spellcaster using Wisdom (spell save DC 12, +4 to hit with spell attacks), with these cleric spells prepared. Cantrips (at will): guidance, thaumaturgy. 1st level (4 slots): bless, detect magic, guiding bolt. 2nd level (3 slots): hold person, spiritual weapon (trident). 3rd level (3 slots): mass healing word, tongues."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The sahuagin makes two attacks: one with her bite and one with her claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claws",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 12,
+    "attackBonus": 4,
+    "casterLevel": 6,
+    "atWill": [
+     "guidance",
+     "thaumaturgy"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "bless",
+       "detect magic",
+       "guiding bolt"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "hold person",
+       "spiritual weapon (trident)"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "mass healing word",
+       "tongues"
+      ]
+     }
+    }
+   }
+  },
+  "Sahuagin Baron": {
+   "summary": "Sahuagin barons are huge, four-armed sahuagin born to rule, commanding the sea devils' warriors and priestesses from undersea fortresses. They are the most ferocious fighters of their kind.",
+   "traits": [
+    [
+     "Blood Frenzy",
+     "The sahuagin has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+    ],
+    [
+     "Limited Amphibiousness",
+     "The sahuagin can breathe air and water, but must be submerged at least once every 4 hours or begin to suffocate."
+    ],
+    [
+     "Shark Telepathy",
+     "The sahuagin can magically command any shark within 120 feet using a limited telepathy."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The sahuagin makes three attacks: one with his bite and two with his claws or trident."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claws",
+     null
+    ],
+    [
+     "Trident",
+     null,
+     {
+      "extra": "or 2d8+4 piercing damage if used with two hands to make a melee attack"
+     }
+    ]
+   ]
+  },
+  "Fire Snake": {
+   "summary": "Fire snakes are the larval form of salamanders, serpents of living flame born on the Elemental Plane of Fire. They are often kept as pets or guardians by salamanders and other fire creatures.",
+   "traits": [
+    [
+     "Heated Body",
+     "A creature that touches the snake or hits it with a melee attack while within 5 feet takes 1d6 fire damage."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The snake makes two attacks: one with its bite and one with its tail."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Tail",
+     null
+    ]
+   ]
+  },
+  "Salamander": {
+   "summary": "Salamanders are serpentine fire elementals with humanlike torsos, cruel and covetous servants of efreet on the Elemental Plane of Fire. They wield red-hot metal weapons and crush foes in their burning coils.",
+   "traits": [
+    [
+     "Heated Body",
+     "A creature that touches the salamander or hits it with a melee attack while within 5 feet takes 2d6 fire damage."
+    ],
+    [
+     "Heated Weapons",
+     "Any metal melee weapon the salamander wields deals an extra 1d6 fire damage on a hit (already included in its attacks)."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The salamander makes two attacks: one with its spear and one with its tail."
+    ],
+    [
+     "Spear",
+     null,
+     {
+      "attack": {
+       "range": "20/60 ft.",
+       "damage": [
+        {
+         "dice": "2d6+4",
+         "type": "piercing"
+        },
+        {
+         "dice": "1d6",
+         "type": "fire"
+        }
+       ]
+      },
+      "extra": "or 2d8+4 piercing damage plus the fire damage if used with two hands to make a melee attack"
+     }
+    ],
+    [
+     "Tail",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 14); until the grapple ends, the target is restrained, the salamander automatically hits it with its tail and can't make tail attacks against other targets"
+     }
+    ]
+   ]
+  },
+  "Satyr": {
+   "summary": "Satyrs are goat-legged fey revellers who wander forests in search of wine, music and pleasure. They are mischievous rather than malicious, but can be dangerous when their merriment is disturbed.",
+   "traits": [
+    [
+     "Magic Resistance",
+     "The satyr has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Ram",
+     null
+    ],
+    [
+     "Shortsword",
+     null
+    ],
+    [
+     "Shortbow",
+     null
+    ]
+   ]
+  },
+  "Scarecrow": {
+   "summary": "Scarecrows are straw-stuffed constructs animated by hags or witches, bound with the spirit of an evil creature. They stand motionless in fields until they strike, terrifying victims with their glare before tearing at them with claws.",
+   "traits": [
+    [
+     "False Appearance",
+     "While motionless, the scarecrow looks exactly like an ordinary, lifeless scarecrow."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The scarecrow makes two claw attacks."
+    ],
+    [
+     "Claw",
+     null,
+     {
+      "extra": "a creature must succeed on a DC 11 Wisdom saving throw or be frightened until the end of the scarecrow's next turn",
+      "saveEffect": "frightened until the end of the scarecrow's next turn"
+     }
+    ],
+    [
+     "Terrifying Glare",
+     "One creature the scarecrow can see within 30 feet that can see it must succeed on a DC 11 Wisdom save or be magically frightened until the end of the scarecrow's next turn, and paralyzed while frightened this way.",
+     {
+      "saveEffect": "frightened and paralyzed until the end of the scarecrow's next turn"
+     }
+    ]
+   ]
+  },
+  "Shadow": {
+   "summary": "Shadows are undead made of darkness that drain the strength from the living, and a humanoid slain by one rises as a new shadow. They lurk in dim places, slipping through cracks and hiding in the gloom.",
+   "traits": [
+    [
+     "Amorphous",
+     "The shadow can move through a space as narrow as 1 inch wide without squeezing."
+    ],
+    [
+     "Shadow Stealth",
+     "In dim light or darkness, the shadow can take the Hide action as a bonus action."
+    ],
+    [
+     "Sunlight Weakness",
+     "In sunlight, the shadow has disadvantage on attack rolls, ability checks and saving throws."
+    ]
+   ],
+   "actions": [
+    [
+     "Strength Drain",
+     null,
+     {
+      "extra": "the target's Strength score is reduced by 1d4, killing it if this reduces its Strength to 0; otherwise the reduction lasts until it finishes a short or long rest. A non-evil humanoid killed this way rises as a new shadow 1d4 hours later"
+     }
+    ]
+   ]
+  },
+  "Shambling Mound": {
+   "summary": "Shambling mounds are heaps of rotting vegetation animated by a dim, hungry will, lurking in swamps and dank forests. They smother prey inside their bodies, and lightning only makes them stronger.",
+   "traits": [
+    [
+     "Lightning Absorption",
+     "Lightning damage doesn't harm the shambling mound; instead it regains hit points equal to the lightning damage dealt."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The shambling mound makes two slam attacks. If both hit a Medium or smaller target, the target is grappled (escape DC 14) and the mound uses its Engulf on it."
+    ],
+    [
+     "Slam",
+     null
+    ],
+    [
+     "Engulf",
+     "The shambling mound engulfs a Medium or smaller creature it is grappling. The engulfed target is blinded, restrained and can't breathe, and at the start of each of the mound's turns must succeed on a DC 14 Constitution save or take 2d8+4 bludgeoning damage. The target moves with the mound, which can engulf only one creature at a time.",
+     {
+      "saveEffect": "2d8+4 bludgeoning damage"
+     }
+    ]
+   ]
+  },
+  "Shield Guardian": {
+   "summary": "A shield guardian is a hulking construct bound to a magical amulet, built by wizards to protect whoever wears that amulet. It follows its wearer's commands, absorbs part of the harm meant for them and can hold a spell to unleash on command.",
+   "traits": [
+    [
+     "Bound",
+     "The guardian is magically bound to an amulet. While both are on the same plane, the amulet's wearer can telepathically call the guardian, which knows the distance and direction to the amulet. If the guardian is within 60 feet of the wearer, half of any damage the wearer takes (rounded up) is transferred to the guardian."
+    ],
+    [
+     "Regeneration",
+     "The shield guardian regains 10 hit points at the start of its turn if it has at least 1 hit point."
+    ],
+    [
+     "Spell Storing",
+     "A spellcaster wearing the amulet can store one spell of 4th level or lower in the guardian by casting it on the guardian. The guardian later casts the stored spell, with the original caster's parameters and no components, when the wearer commands or a preset situation arises. Casting it or storing a new spell erases the previous one."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The guardian makes two fist attacks."
+    ],
+    [
+     "Fist",
+     null
+    ]
+   ],
+   "reactions": [
+    [
+     "Shield",
+     "When a creature attacks the wearer of the guardian's amulet, the guardian gives the wearer a +2 bonus to AC if it is within 5 feet of the wearer."
+    ]
+   ]
+  },
+  "Skeleton": {
+   "summary": "Skeletons are the animated bones of the dead, raised by necromancers to serve as tireless guards and soldiers. They follow simple orders without thought or fear and fight with whatever weapons they carried in life.",
+   "traits": [],
+   "actions": [
+    [
+     "Shortsword",
+     null
+    ],
+    [
+     "Shortbow",
+     null
+    ]
+   ]
+  },
+  "Minotaur Skeleton": {
+   "summary": "A minotaur skeleton is the animated remains of a minotaur, still charging foes with its horns. It keeps the brute strength and fury of the living creature but none of its cunning.",
+   "traits": [
+    [
+     "Charge",
+     "If the skeleton moves at least 10 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 2d8 piercing damage, and a creature must succeed on a DC 14 Strength save or be pushed up to 10 feet away and knocked prone."
+    ]
+   ],
+   "actions": [
+    [
+     "Greataxe",
+     null
+    ],
+    [
+     "Gore",
+     null
+    ]
+   ]
+  },
+  "Warhorse Skeleton": {
+   "summary": "A warhorse skeleton is the animated skeleton of a war mount, often barded in scraps of armour and ridden by other undead.",
+   "traits": [],
+   "actions": [
+    [
+     "Hooves",
+     null
+    ]
+   ]
+  },
+  "Red Slaad": {
+   "summary": "Slaadi are toad-like monsters of Limbo, the plane of chaos, who reproduce by implanting eggs or a transforming disease in other creatures. Red slaadi are the least of the adult slaadi, infecting victims with eggs that hatch into tadpoles.",
+   "traits": [
+    [
+     "Magic Resistance",
+     "The slaad has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Regeneration",
+     "The slaad regains 10 hit points at the start of its turn if it has at least 1 hit point."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The slaad makes three attacks: one with its bite and two with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null,
+     {
+      "extra": "a humanoid must succeed on a DC 14 Constitution saving throw or be infected with a disease: a tiny slaad egg. A host can carry only one egg at a time; over three months it becomes a slaad tadpole, and in the 24 hours before the birth the host's speed is halved and it has disadvantage on attack rolls, ability checks and saving throws. At birth the tadpole chews its way out in 1 round, killing the host. Curing the disease before then destroys the unborn slaad",
+      "saveEffect": "infected with a slaad egg"
+     }
+    ]
+   ]
+  },
+  "Slaad Tadpole": {
+   "summary": "Slaad tadpoles are the newborn young of slaadi, hatched inside living hosts. They flee and hide after birth, growing into adult slaadi within a few months if they survive.",
+   "traits": [
+    [
+     "Magic Resistance",
+     "The slaad has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Blue Slaad": {
+   "summary": "Slaadi are toad-like monsters of Limbo, the plane of chaos, who reproduce by implanting eggs or a transforming disease in other creatures. Blue slaadi are savage brutes whose claws spread chaos phage, a disease that turns victims into new slaadi.",
+   "traits": [
+    [
+     "Magic Resistance",
+     "The slaad has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Regeneration",
+     "The slaad regains 10 hit points at the start of its turn if it has at least 1 hit point."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The slaad makes three attacks: one with its bite and two with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null,
+     {
+      "extra": "a humanoid must succeed on a DC 15 Constitution saving throw or be infected with chaos phage: it can't regain hit points, and its hit point maximum drops by 3d6 every 24 hours. If the disease reduces its maximum to 0, it instantly becomes a red slaad (or a green slaad if it can cast spells of 3rd level or higher); only a wish spell can reverse this",
+      "saveEffect": "infected with chaos phage"
+     }
+    ]
+   ]
+  },
+  "Green Slaad": {
+   "summary": "Slaadi are toad-like monsters of Limbo, the plane of chaos. Green slaadi are cunning shapechangers born from spellcasting hosts, able to disguise themselves as humanoids and hurl magical flames.",
+   "traits": [
+    [
+     "Shapechanger",
+     "As an action, the slaad polymorphs into a Small or Medium humanoid or back into its true form. Apart from size its statistics stay the same; its gear doesn't change, and it reverts to its true form if it dies."
+    ],
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Charisma (spell save DC 12); it needs no material components. At will: detect magic, detect thoughts, mage hand. 2/day each: fear, invisibility (self only). 1/day: fireball."
+    ],
+    [
+     "Magic Resistance",
+     "The slaad has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Regeneration",
+     "The slaad regains 10 hit points at the start of its turn if it has at least 1 hit point."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The slaad makes three attacks: one with its bite and two with its claws or staff. Alternatively, it uses its Hurl Flame twice."
+    ],
+    [
+     "Bite (Slaad Form Only)",
+     null
+    ],
+    [
+     "Claw (Slaad Form Only)",
+     null
+    ],
+    [
+     "Staff",
+     null
+    ],
+    [
+     "Hurl Flame",
+     null,
+     {
+      "extra": "the fire ignites flammable objects that aren't being worn or carried"
+     }
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 12,
+    "atWill": [
+     "detect magic",
+     "detect thoughts",
+     "mage hand"
+    ],
+    "perDay": {
+     "2/day": [
+      "fear",
+      "invisibility (self only)"
+     ],
+     "1/day": [
+      "fireball"
+     ]
+    }
+   }
+  },
+  "Gray Slaad": {
+   "summary": "Slaadi are toad-like monsters of Limbo, the plane of chaos. Gray slaadi are green slaadi that have grown in power and serve the death slaadi as agents, travelling the planes in humanoid guise.",
+   "traits": [
+    [
+     "Shapechanger",
+     "As an action, the slaad polymorphs into a Small or Medium humanoid or back into its true form. Apart from size its statistics stay the same; its gear doesn't change, and it reverts to its true form if it dies."
+    ],
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Charisma (spell save DC 14); it needs no material components. At will: detect magic, detect thoughts, invisibility (self only), mage hand, major image. 2/day each: fear, fly, fireball, tongues. 1/day: plane shift (self only)."
+    ],
+    [
+     "Magic Resistance",
+     "The slaad has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Magic Weapons",
+     "The slaad's weapon attacks are magical."
+    ],
+    [
+     "Regeneration",
+     "The slaad regains 10 hit points at the start of its turn if it has at least 1 hit point."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The slaad makes three attacks: one with its bite and two with its claws or greatsword."
+    ],
+    [
+     "Bite (Slaad Form Only)",
+     null
+    ],
+    [
+     "Claws (Slaad Form Only)",
+     null
+    ],
+    [
+     "Greatsword",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 14,
+    "atWill": [
+     "detect magic",
+     "detect thoughts",
+     "invisibility (self only)",
+     "mage hand",
+     "major image"
+    ],
+    "perDay": {
+     "2/day": [
+      "fear",
+      "fly",
+      "fireball",
+      "tongues"
+     ],
+     "1/day": [
+      "plane shift (self only)"
+     ]
+    }
+   }
+  },
+  "Death Slaad": {
+   "summary": "Slaadi are toad-like monsters of Limbo, the plane of chaos. Death slaadi are evil, deathly-touched slaadi created from gray slaadi by the will of the slaad lord Ygorl, and they rule over lesser slaadi with cruelty.",
+   "traits": [
+    [
+     "Shapechanger",
+     "As an action, the slaad polymorphs into a Small or Medium humanoid or back into its true form. Apart from size its statistics stay the same; its gear doesn't change, and it reverts to its true form if it dies."
+    ],
+    [
+     "Innate Spellcasting",
+     "Its innate spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks); it needs no material components. At will: detect magic, detect thoughts, invisibility (self only), mage hand, major image. 2/day each: fear, fireball, fly, tongues. 1/day each: cloudkill, plane shift."
+    ],
+    [
+     "Magic Resistance",
+     "The slaad has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Magic Weapons",
+     "The slaad's weapon attacks are magical."
+    ],
+    [
+     "Regeneration",
+     "The slaad regains 10 hit points at the start of its turn if it has at least 1 hit point."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The slaad makes three attacks: one with its bite and two with its claws or greatsword."
+    ],
+    [
+     "Bite (Slaad Form Only)",
+     null
+    ],
+    [
+     "Claws (Slaad Form Only)",
+     null
+    ],
+    [
+     "Greatsword",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 15,
+    "attackBonus": 7,
+    "atWill": [
+     "detect magic",
+     "detect thoughts",
+     "invisibility (self only)",
+     "mage hand",
+     "major image"
+    ],
+    "perDay": {
+     "2/day": [
+      "fear",
+      "fireball",
+      "fly",
+      "tongues"
+     ],
+     "1/day": [
+      "cloudkill",
+      "plane shift"
+     ]
+    }
+   }
+  },
+  "Specter": {
+   "summary": "A specter is the angry, unfettered spirit of a humanoid denied a peaceful afterlife, hating the living and draining their vitality. It drifts through walls and haunts dark places, unable to bear sunlight.",
+   "traits": [
+    [
+     "Incorporeal Movement",
+     "The specter can move through creatures and objects as if they were difficult terrain, taking 1d10 force damage if it ends its turn inside an object."
+    ],
+    [
+     "Sunlight Sensitivity",
+     "In sunlight, the specter has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+    ]
+   ],
+   "actions": [
+    [
+     "Life Drain",
+     null,
+     {
+      "extra": "the target must succeed on a DC 10 Constitution saving throw or its hit point maximum is reduced by the damage taken until it finishes a long rest, dying if its maximum reaches 0",
+      "saveEffect": "hit point maximum reduced by the damage taken"
+     }
+    ]
+   ]
+  },
+  "Androsphinx": {
+   "summary": "Androsphinxes are lion-bodied, eagle-winged guardians with the head of a man, placed by the gods to guard secrets and sacred places. They test those who seek what they guard, and their roars can shake the earth and drive foes mad with fear.",
+   "traits": [
+    [
+     "Inscrutable",
+     "The sphinx is immune to any effect that would sense its emotions or read its thoughts, and to any divination spell it refuses. Wisdom (Insight) checks to read its intentions or sincerity have disadvantage."
+    ],
+    [
+     "Magic Weapons",
+     "The sphinx's weapon attacks are magical."
+    ],
+    [
+     "Spellcasting",
+     "The sphinx is a 12th-level spellcaster using Wisdom (spell save DC 18, +10 to hit with spell attacks) and needs no material components. It has these cleric spells prepared. Cantrips (at will): sacred flame, spare the dying, thaumaturgy. 1st level (4 slots): command, detect evil and good, detect magic. 2nd level (3 slots): lesser restoration, zone of truth. 3rd level (3 slots): dispel magic, tongues. 4th level (3 slots): banishment, freedom of movement. 5th level (2 slots): flame strike, greater restoration. 6th level (1 slot): heroes' feast."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The sphinx makes two claw attacks."
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Roar",
+     "The sphinx lets out a magical roar; each time it roars before finishing a long rest, the roar is louder and its effect changes. Each creature within 500 feet that can hear it must make a saving throw. First roar: a creature that fails a DC 18 Wisdom save is frightened for 1 minute. Second roar: a creature that fails a DC 18 Wisdom save is deafened and frightened for 1 minute, and paralyzed while frightened. In both cases the creature repeats the save at the end of each of its turns, ending the effect on a success. Third roar: each creature makes a DC 18 Constitution save, taking 8d10 thunder damage and being knocked prone on a failure, or taking half as much damage and not knocked prone on a success.",
+     {
+      "saveEffect": "frightened for 1 minute (first roar); later roars are stronger"
+     }
+    ]
+   ],
+   "legendary": [
+    [
+     "Claw Attack",
+     "The sphinx makes one claw attack."
+    ],
+    [
+     "Teleport",
+     "The sphinx magically teleports, with its gear, up to 120 feet to an unoccupied space it can see."
+    ],
+    [
+     "Cast a Spell",
+     "The sphinx casts one of its prepared spells, using a spell slot as normal."
+    ]
+   ],
+   "legendaryIntro": "The sphinx gets 3 legendary actions per round, used one at a time at the end of another creature's turn; spent actions return at the start of its turn.",
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 18,
+    "attackBonus": 10,
+    "casterLevel": 12,
+    "atWill": [
+     "sacred flame",
+     "spare the dying",
+     "thaumaturgy"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "command",
+       "detect evil and good",
+       "detect magic"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "lesser restoration",
+       "zone of truth"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "dispel magic",
+       "tongues"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "banishment",
+       "freedom of movement"
+      ]
+     },
+     "5": {
+      "slots": 2,
+      "spells": [
+       "flame strike",
+       "greater restoration"
+      ]
+     },
+     "6": {
+      "slots": 1,
+      "spells": [
+       "heroes' feast"
+      ]
+     }
+    }
+   }
+  },
+  "Gynosphinx": {
+   "summary": "Gynosphinxes are lion-bodied, eagle-winged guardians with the head of a woman, keepers of lore and riddles who guard knowledge for the gods. They test visitors with puzzles and bargain their knowledge for secrets and treasure.",
+   "traits": [
+    [
+     "Inscrutable",
+     "The sphinx is immune to any effect that would sense its emotions or read its thoughts, and to any divination spell it refuses. Wisdom (Insight) checks to read its intentions or sincerity have disadvantage."
+    ],
+    [
+     "Magic Weapons",
+     "The sphinx's weapon attacks are magical."
+    ],
+    [
+     "Spellcasting",
+     "The sphinx is a 9th-level spellcaster using Intelligence (spell save DC 17, +9 to hit with spell attacks) and needs no material components. It has these wizard spells prepared. Cantrips (at will): mage hand, minor illusion, prestidigitation. 1st level (4 slots): detect magic, identify, shield. 2nd level (3 slots): darkness, locate object, suggestion. 3rd level (3 slots): dispel magic, remove curse, tongues. 4th level (3 slots): banishment, greater invisibility. 5th level (1 slot): legend lore."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The sphinx makes two claw attacks."
+    ],
+    [
+     "Claw",
+     null
+    ]
+   ],
+   "legendary": [
+    [
+     "Claw Attack",
+     "The sphinx makes one claw attack."
+    ],
+    [
+     "Teleport",
+     "The sphinx magically teleports, with its gear, up to 12 feet to an unoccupied space it can see (the distance as printed)."
+    ],
+    [
+     "Cast a Spell",
+     "The sphinx casts one of its prepared spells, using a spell slot as normal."
+    ]
+   ],
+   "legendaryIntro": "The sphinx gets 3 legendary actions per round, used one at a time at the end of another creature's turn; spent actions return at the start of its turn.",
+   "spellcasting": {
+    "ability": "int",
+    "dc": 17,
+    "attackBonus": 9,
+    "casterLevel": 9,
+    "atWill": [
+     "mage hand",
+     "minor illusion",
+     "prestidigitation"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "detect magic",
+       "identify",
+       "shield"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "darkness",
+       "locate object",
+       "suggestion"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "dispel magic",
+       "remove curse",
+       "tongues"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "banishment",
+       "greater invisibility"
+      ]
+     },
+     "5": {
+      "slots": 1,
+      "spells": [
+       "legend lore"
+      ]
+     }
+    }
+   }
+  },
+  "Sprite": {
+   "summary": "Sprites are tiny winged fey who guard forest glades and other wild places with fierce territorial zeal. They judge intruders by reading their hearts, and they put foes to sleep with poisoned arrows rather than kill them outright.",
+   "traits": [],
+   "actions": [
+    [
+     "Longsword",
+     null
+    ],
+    [
+     "Shortbow",
+     null,
+     {
+      "extra": "the target must succeed on a DC 10 Constitution saving throw or be poisoned for 1 minute; if the save result is 5 or lower, it also falls unconscious for that time, or until it takes damage or another creature uses an action to shake it awake",
+      "saveEffect": "poisoned for 1 minute"
+     }
+    ],
+    [
+     "Heart Sight",
+     "The sprite touches a creature and magically learns its current emotional state. If the target fails a DC 10 Charisma saving throw, the sprite also learns its alignment. Celestials, fiends and undead fail the save automatically."
+    ],
+    [
+     "Invisibility",
+     "The sprite magically turns invisible, along with what it wears and carries, until it attacks or casts a spell or until its concentration ends (as if concentrating on a spell)."
+    ]
+   ]
+  },
+  "Stirge": {
+   "summary": "Stirges are bat-winged, mosquito-like pests that swarm out of caves and ruins to feed on blood. A stirge latches onto its victim with its proboscis and drinks until it is sated or the prey dies.",
+   "traits": [],
+   "actions": [
+    [
+     "Blood Drain",
+     null,
+     {
+      "extra": "the stirge attaches to the target. While attached it doesn't attack; instead the target loses 5 (1d4 + 3) hit points to blood loss at the start of each of the stirge's turns. The stirge can detach by spending 5 feet of movement, and does so once it has drained 10 hit points or the target dies. Any creature, the target included, can use its action to detach it"
+     }
+    ]
+   ]
+  },
+  "Succubus/Incubus": {
+   "summary": "Succubi and incubi are shapeshifting fiends of the Lower Planes who tempt mortals into evil, serving devils, demons and other fiendish masters. They hide in mortal guise, charm their victims and slowly corrupt them, draining life with a kiss.",
+   "traits": [
+    [
+     "Telepathic Bond",
+     "The fiend ignores the range limit on its telepathy when speaking to a creature it has charmed, even across planes of existence."
+    ],
+    [
+     "Shapechanger",
+     "The fiend can use its action to polymorph into a Small or Medium humanoid or back into its true form. Without wings it loses its flying speed; apart from size and speed its statistics stay the same. Its equipment isn't transformed, and it reverts to its true form if it dies."
+    ]
+   ],
+   "actions": [
+    [
+     "Claw (Fiend Form Only)",
+     null
+    ],
+    [
+     "Charm",
+     "One humanoid the fiend can see within 30 feet must succeed on a DC 15 Wisdom saving throw or be magically charmed for 1 day, obeying the fiend's spoken or telepathic commands. If the target is harmed or given a suicidal command, it can repeat the save, ending the effect on a success. A target that saves, or whose charm ends, is immune to this fiend's Charm for 24 hours. The fiend can charm only one target at a time; charming another ends the previous charm.",
+     {
+      "saveEffect": "charmed for 1 day"
+     }
+    ],
+    [
+     "Draining Kiss",
+     "The fiend kisses a creature it has charmed or a willing creature. The target makes a DC 15 Constitution saving throw against this magic, taking 5d10+5 psychic damage on a failure or half as much on a success. Its hit point maximum drops by the damage taken until it finishes a long rest, and it dies if this reduces its maximum to 0."
+    ],
+    [
+     "Etherealness",
+     "The fiend magically moves from the Material Plane to the Ethereal Plane, or back."
+    ]
+   ]
+  },
+  "Tarrasque": {
+   "summary": "The tarrasque is a legendary, nearly unstoppable titan that slumbers deep underground for ages before rising to devour everything in its path. Its carapace turns spells back on their casters, and whole cities have fallen during its rampages.",
+   "traits": [
+    [
+     "Legendary Resistance (3/Day)",
+     "If the tarrasque fails a saving throw, it can choose to succeed instead."
+    ],
+    [
+     "Magic Resistance",
+     "The tarrasque has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Reflective Carapace",
+     "When the tarrasque is targeted by a magic missile spell, a line spell or a spell that needs a ranged attack roll, roll a d6. On a 1 to 5 it is unaffected. On a 6 it is unaffected and the effect is reflected back, as if it came from the tarrasque, with the caster as the target."
+    ],
+    [
+     "Siege Monster",
+     "The tarrasque deals double damage to objects and structures."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The tarrasque can use its Frightful Presence, then makes five attacks: one bite, two claws, one horns and one tail. It can use Swallow in place of its bite."
+    ],
+    [
+     "Bite",
+     null,
+     {
+      "extra": "a creature is grappled (escape DC 20); until the grapple ends it is restrained and the tarrasque can't bite another target"
+     }
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Horns",
+     null
+    ],
+    [
+     "Tail",
+     null,
+     {
+      "extra": "a creature must succeed on a DC 20 Strength saving throw or be knocked prone",
+      "saveEffect": "knocked prone"
+     }
+    ],
+    [
+     "Frightful Presence",
+     "Each creature of the tarrasque's choice within 120 feet that is aware of it must succeed on a DC 17 Wisdom saving throw or be frightened for 1 minute. It can repeat the save at the end of each of its turns, with disadvantage while the tarrasque is in line of sight, ending the effect on a success. A creature that saves or whose effect ends is immune to this Frightful Presence for 24 hours.",
+     {
+      "saveEffect": "frightened for 1 minute"
+     }
+    ],
+    [
+     "Swallow",
+     "The tarrasque makes one bite attack against a Large or smaller creature it is grappling. On a hit the target takes the bite's damage, is swallowed and the grapple ends. A swallowed creature is blinded and restrained, has total cover from effects outside, and takes 16d6 acid damage at the start of each of the tarrasque's turns. If the tarrasque takes 60 damage or more in one turn from a creature inside it, it must succeed on a DC 20 Constitution saving throw at the end of that turn or regurgitate everything it has swallowed, which falls prone within 10 feet of it. If the tarrasque dies, a swallowed creature is no longer restrained and can escape the corpse with 30 feet of movement, exiting prone.",
+     {
+      "noSave": true
+     }
+    ]
+   ],
+   "legendary": [
+    [
+     "Attack",
+     "The tarrasque makes one claw attack or tail attack."
+    ],
+    [
+     "Move",
+     "The tarrasque moves up to half its speed."
+    ],
+    [
+     "Chomp",
+     "The tarrasque makes one bite attack or uses its Swallow."
+    ]
+   ],
+   "legendaryIntro": "The tarrasque gets 3 legendary actions per round, used one at a time at the end of another creature's turn; spent actions return at the start of its turn."
+  },
+  "Thri-kreen": {
+   "summary": "Thri-kreen are nomadic insect-folk who roam deserts and savannas in hunting bands. They feel no need for sleep and change the colour of their carapaces to blend into the land.",
+   "traits": [
+    [
+     "Chameleon Carapace",
+     "The thri-kreen can change the colour of its carapace to match its surroundings, giving it advantage on Dexterity (Stealth) checks made to hide."
+    ],
+    [
+     "Standing Leap",
+     "The thri-kreen's long jump is up to 30 feet and its high jump up to 15 feet, with or without a running start."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The thri-kreen makes two attacks: one bite and one with its claws."
+    ],
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target must succeed on a DC 11 Constitution saving throw or be poisoned for 1 minute, and also paralyzed while poisoned this way if it fails by 5 or more. It can repeat the save on each of its turns, ending the effect on a success",
+      "saveEffect": "poisoned for 1 minute"
+     }
+    ],
+    [
+     "Claws",
+     null
+    ]
+   ]
+  },
+  "Treant": {
+   "summary": "Treants are ancient, awakened trees that watch over deep forests, slow to anger but terrible when roused. They can wake nearby trees to fight beside them and tear apart stone walls with ease.",
+   "traits": [
+    [
+     "False Appearance",
+     "While motionless, the treant can't be told apart from a normal tree."
+    ],
+    [
+     "Siege Monster",
+     "The treant deals double damage to objects and structures."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The treant makes two slam attacks."
+    ],
+    [
+     "Slam",
+     null
+    ],
+    [
+     "Rock",
+     null
+    ],
+    [
+     "Animate Trees (1/Day)",
+     "The treant magically animates one or two trees it can see within 60 feet. They use treant statistics, except their Intelligence and Charisma are 1, they can't speak, and their only action option is Slam. An animated tree is the treant's ally and stays animate for 1 day or until it dies, until the treant dies or moves more than 120 feet away, or until the treant uses a bonus action to return it to normal. The tree then takes root if it can."
+    ]
+   ]
+  },
+  "Troglodyte": {
+   "summary": "Troglodytes are brutish reptilian humanoids that raid from deep caves, hated even by other underground peoples. They reek of a foul musk that sickens anyone nearby.",
+   "traits": [
+    [
+     "Chameleon Skin",
+     "The troglodyte has advantage on Dexterity (Stealth) checks made to hide."
+    ],
+    [
+     "Stench",
+     "Any creature other than a troglodyte that starts its turn within 5 feet of the troglodyte must succeed on a DC 12 Constitution saving throw or be poisoned until the start of its next turn. On a success it is immune to the stench of all troglodytes for 1 hour."
+    ],
+    [
+     "Sunlight Sensitivity",
+     "In sunlight, the troglodyte has disadvantage on attack rolls and on sight-based Wisdom (Perception) checks."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The troglodyte makes three attacks: one bite and two claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ]
+   ]
+  },
+  "Troll": {
+   "summary": "Trolls are ravenous, rubbery-skinned giants that eat anything they can catch and regrow almost any wound. Only acid or fire keeps a troll from knitting itself back together.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The troll has advantage on Wisdom (Perception) checks that rely on smell."
+    ],
+    [
+     "Regeneration",
+     "The troll regains 10 hit points at the start of its turn. If it takes acid or fire damage, this trait doesn't work at the start of its next turn. The troll dies only if it starts its turn at 0 hit points and doesn't regenerate."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The troll makes three attacks: one bite and two claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ]
+   ]
+  },
+  "Umber Hulk": {
+   "summary": "Umber hulks are hulking insectoid burrowers that tear through solid rock to ambush prey in the Underdark. Their strange eyes scramble the minds of anyone who meets their gaze.",
+   "traits": [
+    [
+     "Confusing Gaze",
+     "When a creature starts its turn within 30 feet of the umber hulk and can see its eyes, the umber hulk can magically force it to make a DC 15 Charisma saving throw, unless the umber hulk is incapacitated. On a failure the creature can't take reactions until the start of its next turn and rolls a d8 for what it does that turn: on a 1 to 4 it does nothing; on a 5 or 6 it takes no action and uses all its movement in a random direction; on a 7 or 8 it makes one melee attack against a random creature, or does nothing if none is in reach. Unless surprised, a creature can avert its eyes at the start of its turn to avoid the save, but then can't see the umber hulk until the start of its next turn; if it looks in the meantime, it must save at once."
+    ],
+    [
+     "Tunneler",
+     "The umber hulk can burrow through solid rock at half its burrowing speed, leaving a 5-foot-wide, 8-foot-high tunnel behind it."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The umber hulk makes three attacks: two claws and one with its mandibles."
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Mandibles",
+     null
+    ]
+   ]
+  },
+  "Unicorn": {
+   "summary": "Unicorns are fey-touched celestial steeds that guard enchanted forests on behalf of good deities. They heal the worthy, drive off evil and can whisk allies away to safety with a touch of their horn.",
+   "traits": [
+    [
+     "Charge",
+     "If the unicorn moves at least 20 feet straight toward a target and then hits it with a horn attack on the same turn, the target takes an extra 2d8 piercing damage, and a creature must succeed on a DC 15 Strength saving throw or be knocked prone."
+    ],
+    [
+     "Innate Spellcasting",
+     "The unicorn's innate spellcasting ability is Charisma (spell save DC 14), and it needs no components. At will: detect evil and good, druidcraft, pass without trace. 1/day each: calm emotions, dispel evil and good, entangle."
+    ],
+    [
+     "Magic Resistance",
+     "The unicorn has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Magic Weapons",
+     "The unicorn's weapon attacks are magical."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The unicorn makes two attacks: one with its hooves and one with its horn."
+    ],
+    [
+     "Hooves",
+     null
+    ],
+    [
+     "Horn",
+     null
+    ],
+    [
+     "Healing Touch (3/Day)",
+     "The unicorn touches another creature with its horn. The target magically regains 2d8+2 hit points, and all diseases and poisons affecting it are removed."
+    ],
+    [
+     "Teleport (1/Day)",
+     "The unicorn magically teleports itself and up to three willing creatures it can see within 5 feet of it, with their gear, to a place it knows up to 1 mile away."
+    ]
+   ],
+   "legendary": [
+    [
+     "Hooves",
+     "The unicorn makes one attack with its hooves."
+    ],
+    [
+     "Shimmering Shield",
+     "The unicorn surrounds itself or another creature it can see within 60 feet with a shimmering magical field, granting a +2 bonus to AC until the end of the unicorn's next turn."
+    ],
+    [
+     "Heal Self",
+     "The unicorn magically regains 2d8+2 hit points."
+    ]
+   ],
+   "legendaryIntro": "The unicorn gets 3 legendary actions per round, used one at a time at the end of another creature's turn; spent actions return at the start of its turn.",
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 14,
+    "atWill": [
+     "detect evil and good",
+     "druidcraft",
+     "pass without trace"
+    ],
+    "perDay": {
+     "1/day": [
+      "calm emotions",
+      "dispel evil and good",
+      "entangle"
+     ]
+    }
+   }
+  },
+  "Vampire": {
+   "summary": "Vampires are undead nobles of the night who feed on the blood of the living and rule over spawn and lesser servants. They are bound to their resting places, shun sunlight and running water, and can become bats or mist at will.",
+   "traits": [
+    [
+     "Shapechanger",
+     "If the vampire isn't in sunlight or running water, it can use its action to polymorph into a Tiny bat or a Medium cloud of mist, or back into its true form. As a bat it can't speak, its walking speed is 5 feet and it has a flying speed of 30 feet; its other statistics are unchanged, and what it wears transforms with it but not what it carries. As mist it can't take actions, speak or handle objects; it is weightless, has a flying speed of 20 feet, can hover, can enter and stop in a hostile creature's space, and can pass through any space air can (but not water). In mist form it has advantage on Strength, Dexterity and Constitution saving throws and is immune to all nonmagical damage except damage from sunlight. It reverts to its true form if it dies."
+    ],
+    [
+     "Legendary Resistance (3/Day)",
+     "If the vampire fails a saving throw, it can choose to succeed instead."
+    ],
+    [
+     "Misty Escape",
+     "When the vampire drops to 0 hit points outside its resting place, it turns into mist (as in Shapechanger) instead of falling unconscious, provided it isn't in sunlight or running water; if it can't, it is destroyed. At 0 hit points in mist form it can't revert to vampire form and must reach its resting place within 2 hours or be destroyed. There it reverts to vampire form and is paralyzed until it regains at least 1 hit point, which it does after 1 hour of rest."
+    ],
+    [
+     "Regeneration",
+     "The vampire regains 20 hit points at the start of its turn if it has at least 1 hit point and isn't in sunlight or running water. If it takes radiant damage or damage from holy water, this trait doesn't work at the start of its next turn."
+    ],
+    [
+     "Spider Climb",
+     "The vampire can climb difficult surfaces, even upside down on ceilings, without an ability check."
+    ],
+    [
+     "Vampire Weaknesses",
+     "Forbiddance: the vampire can't enter a residence without an invitation from one of its occupants. Harmed by Running Water: it takes 20 acid damage if it ends its turn in running water. Stake to the Heart: if a wooden piercing weapon is driven into its heart while it is incapacitated in its resting place, it is paralyzed until the stake is removed. Sunlight Hypersensitivity: it takes 20 radiant damage when it starts its turn in sunlight, and while in sunlight it has disadvantage on attack rolls and ability checks."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack (Vampire Form Only)",
+     "The vampire makes two attacks, only one of which can be a bite."
+    ],
+    [
+     "Unarmed Strike (Vampire Form Only)",
+     null,
+     {
+      "extra": "instead of dealing damage, the vampire can grapple the target (escape DC 18)"
+     }
+    ],
+    [
+     "Bite (Bat or Vampire Form Only)",
+     null,
+     {
+      "extra": "only a willing target, or one the vampire has grappled or that is incapacitated or restrained, can be bitten. The target's hit point maximum drops by the necrotic damage taken and the vampire regains that many hit points; the reduction lasts until a long rest, and the target dies if its maximum reaches 0. A humanoid killed this way and buried rises the next night as a vampire spawn under the vampire's control"
+     }
+    ],
+    [
+     "Charm",
+     "The vampire targets one humanoid it can see within 30 feet. If the target can see the vampire, it must succeed on a DC 17 Wisdom saving throw against this magic or be charmed. A charmed target treats the vampire as a trusted friend, takes its requests in the best possible light and is a willing target for its bite. Each time the vampire or its companions harm the target, it can repeat the save, ending the effect on a success. Otherwise the charm lasts 24 hours, or until the vampire is destroyed, is on another plane, or ends it as a bonus action.",
+     {
+      "saveEffect": "charmed for 24 hours"
+     }
+    ],
+    [
+     "Children of the Night (1/Day)",
+     "If the sun isn't up, the vampire magically calls 2d4 swarms of bats or rats, or 3d6 wolves if it is outdoors. They arrive in 1d4 rounds, act as its allies and obey its spoken commands, staying for 1 hour, until it dies, or until it dismisses them as a bonus action."
+    ]
+   ],
+   "legendary": [
+    [
+     "Move",
+     "The vampire moves up to its speed without provoking opportunity attacks."
+    ],
+    [
+     "Unarmed Strike",
+     "The vampire makes one unarmed strike."
+    ],
+    [
+     "Bite",
+     "The vampire makes one bite attack."
+    ]
+   ],
+   "legendaryIntro": "The vampire gets 3 legendary actions per round, used one at a time at the end of another creature's turn; spent actions return at the start of its turn."
+  },
+  "Vampire Spawn": {
+   "summary": "Vampire spawn are victims of a vampire's bite who rose as its undead thralls. They keep their memories but obey their creator, sharing many of its powers and all of its weaknesses.",
+   "traits": [
+    [
+     "Regeneration",
+     "The vampire regains 10 hit points at the start of its turn if it has at least 1 hit point and isn't in sunlight or running water. If it takes radiant damage or damage from holy water, this trait doesn't work at the start of its next turn."
+    ],
+    [
+     "Spider Climb",
+     "The vampire can climb difficult surfaces, even upside down on ceilings, without an ability check."
+    ],
+    [
+     "Vampire Weaknesses",
+     "Forbiddance: the vampire can't enter a residence without an invitation from one of its occupants. Harmed by Running Water: it takes 20 acid damage when it ends its turn in running water. Stake to the Heart: it is destroyed if a wooden piercing weapon is driven into its heart while it is incapacitated in its resting place. Sunlight Hypersensitivity: it takes 20 radiant damage when it starts its turn in sunlight, and while in sunlight it has disadvantage on attack rolls and ability checks."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The vampire makes two attacks, only one of which can be a bite."
+    ],
+    [
+     "Claws",
+     null,
+     {
+      "extra": "instead of dealing damage, the vampire can grapple the target (escape DC 13)"
+     }
+    ],
+    [
+     "Bite",
+     null,
+     {
+      "extra": "only a willing target, or one the vampire has grappled or that is incapacitated or restrained, can be bitten. The target's hit point maximum drops by the necrotic damage taken and the vampire regains that many hit points; the reduction lasts until a long rest, and the target dies if its maximum reaches 0"
+     }
+    ]
+   ]
+  },
+  "Water Weird": {
+   "summary": "Water weirds are water elementals bound to guard a pool, fountain or well, invisible until they rise to strike. They seize intruders in serpentine coils and try to drown them.",
+   "traits": [
+    [
+     "Invisible in Water",
+     "The water weird is invisible while fully immersed in water."
+    ],
+    [
+     "Water Bound",
+     "The water weird dies if it leaves the water it is bound to or if that water is destroyed."
+    ]
+   ],
+   "actions": [
+    [
+     "Constrict",
+     null,
+     {
+      "extra": "a Medium or smaller target is grappled (escape DC 13) and pulled 5 feet toward the water weird. Until the grapple ends the target is restrained, the water weird tries to drown it, and it can't constrict another target"
+     }
+    ]
+   ]
+  },
+  "Wight": {
+   "summary": "Wights are malevolent undead driven by hatred of the living, who drain life with a touch and command the zombies of those they slay. They often lead bands of lesser undead from barrows and crypts.",
+   "traits": [
+    [
+     "Sunlight Sensitivity",
+     "In sunlight, the wight has disadvantage on attack rolls and on sight-based Wisdom (Perception) checks."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The wight makes two longsword attacks or two longbow attacks. It can use Life Drain in place of one longsword attack."
+    ],
+    [
+     "Life Drain",
+     null,
+     {
+      "extra": "the target must succeed on a DC 13 Constitution saving throw or its hit point maximum drops by the damage taken until it finishes a long rest; it dies if its maximum reaches 0. A humanoid slain by this attack rises 24 hours later as a zombie under the wight's control unless it is restored to life or its body is destroyed. The wight can control no more than twelve zombies at once",
+      "saveEffect": "hit point maximum reduced"
+     }
+    ],
+    [
+     "Longsword",
+     null
+    ],
+    [
+     "Longbow",
+     null
+    ]
+   ]
+  },
+  "Will-o'-Wisp": {
+   "summary": "Will-o'-wisps are malevolent balls of ghostly light that lure travellers into swamps and other deadly places. They feed on the fear and dying breath of their victims.",
+   "traits": [
+    [
+     "Consume Life",
+     "As a bonus action, the will-o'-wisp targets one creature it can see within 5 feet that has 0 hit points and is still alive. The target must succeed on a DC 10 Constitution saving throw against this magic or die, and if it dies the will-o'-wisp regains 3d6 hit points."
+    ],
+    [
+     "Ephemeral",
+     "The will-o'-wisp can't wear or carry anything."
+    ],
+    [
+     "Incorporeal Movement",
+     "The will-o'-wisp can move through creatures and objects as if they were difficult terrain, taking 1d10 force damage if it ends its turn inside an object."
+    ],
+    [
+     "Variable Illumination",
+     "The will-o'-wisp sheds bright light in a 5- to 20-foot radius and dim light for the same distance beyond. It can change the radius as a bonus action."
+    ]
+   ],
+   "actions": [
+    [
+     "Shock",
+     null
+    ],
+    [
+     "Invisibility",
+     "The will-o'-wisp and its light magically turn invisible until it attacks or uses its Life Drain (as printed), or until its concentration ends (as if concentrating on a spell)."
+    ]
+   ]
+  },
+  "Wraith": {
+   "summary": "Wraiths are spiteful undead born of dark pacts or great evil, wrapped in shadow and hatred of the living. They drain life with a touch and raise the spirits of the violently slain as specters to serve them.",
+   "traits": [
+    [
+     "Incorporeal Movement",
+     "The wraith can move through creatures and objects as if they were difficult terrain, taking 1d10 force damage if it ends its turn inside an object."
+    ],
+    [
+     "Sunlight Sensitivity",
+     "In sunlight, the wraith has disadvantage on attack rolls and on sight-based Wisdom (Perception) checks."
+    ]
+   ],
+   "actions": [
+    [
+     "Life Drain",
+     null,
+     {
+      "extra": "the target must succeed on a DC 14 Constitution saving throw or its hit point maximum drops by the damage taken until it finishes a long rest; it dies if its maximum reaches 0",
+      "saveEffect": "hit point maximum reduced"
+     }
+    ],
+    [
+     "Create Specter",
+     "The wraith targets a humanoid within 10 feet that died violently no more than 1 minute ago. Its spirit rises as a specter in or next to its corpse's space, under the wraith's control. The wraith can control no more than seven specters at once."
+    ]
+   ]
+  },
+  "Wyvern": {
+   "summary": "Wyverns are aggressive two-legged dragon kin with a venomous barbed tail, too dim to speak. They hunt from the sky and can be tamed as mounts by those bold enough to try.",
+   "traits": [],
+   "actions": [
+    [
+     "Multiattack",
+     "The wyvern makes two attacks: one bite and one with its stinger. While flying, it can use its claws in place of one other attack."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claws",
+     null
+    ],
+    [
+     "Stinger",
+     null,
+     {
+      "extra": "the target must make a DC 15 Constitution saving throw, taking 7d6 poison damage on a failure or half as much on a success"
+     }
+    ]
+   ]
+  },
+  "Xorn": {
+   "summary": "Xorns are three-armed, three-legged elementals from the Plane of Earth that swim through stone as easily as fish through water. They hunger for gems and precious metals and can smell them through solid rock.",
+   "traits": [
+    [
+     "Earth Glide",
+     "The xorn can burrow through nonmagical, unworked earth and stone without disturbing the material it passes through."
+    ],
+    [
+     "Stone Camouflage",
+     "The xorn has advantage on Dexterity (Stealth) checks made to hide in rocky terrain."
+    ],
+    [
+     "Treasure Sense",
+     "The xorn can pinpoint by scent the location of precious metals and stones, such as coins and gems, within 60 feet."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The xorn makes three claw attacks and one bite attack."
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Yeti": {
+   "summary": "Yetis are shaggy white predators of frozen mountains that stalk prey through blizzards, hidden against the snow. Their icy gaze can freeze a victim in place, and they fear fire.",
+   "traits": [
+    [
+     "Fear of Fire",
+     "If the yeti takes fire damage, it has disadvantage on attack rolls and ability checks until the end of its next turn."
+    ],
+    [
+     "Keen Smell",
+     "The yeti has advantage on Wisdom (Perception) checks that rely on smell."
+    ],
+    [
+     "Snow Camouflage",
+     "The yeti has advantage on Dexterity (Stealth) checks made to hide in snowy terrain."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The yeti can use its Chilling Gaze and makes two claw attacks."
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Chilling Gaze",
+     "The yeti targets one creature it can see within 30 feet. If the target can see the yeti, it must succeed on a DC 13 Constitution saving throw against this magic or take 3d6 cold damage and be paralyzed for 1 minute, unless it is immune to cold damage. It can repeat the save at the end of each of its turns, ending the effect on a success. A target that saves, or whose effect ends, is immune to the Chilling Gaze of all yetis (but not abominable yetis) for 1 hour.",
+     {
+      "saveEffect": "paralyzed for 1 minute"
+     }
+    ]
+   ]
+  },
+  "Abominable Yeti": {
+   "summary": "Abominable yetis are towering, ancient yetis that rule the highest peaks and hunt anything that enters their territory. They breathe killing cold and can freeze foes with a glance.",
+   "traits": [
+    [
+     "Fear of Fire",
+     "If the yeti takes fire damage, it has disadvantage on attack rolls and ability checks until the end of its next turn."
+    ],
+    [
+     "Keen Smell",
+     "The yeti has advantage on Wisdom (Perception) checks that rely on smell."
+    ],
+    [
+     "Snow Camouflage",
+     "The yeti has advantage on Dexterity (Stealth) checks made to hide in snowy terrain."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The yeti can use its Chilling Gaze and makes two claw attacks."
+    ],
+    [
+     "Claw",
+     null
+    ],
+    [
+     "Chilling Gaze",
+     "The yeti targets one creature it can see within 30 feet. If the target can see the yeti, it must succeed on a DC 18 Constitution saving throw against this magic or take 6d6 cold damage and be paralyzed for 1 minute, unless it is immune to cold damage. It can repeat the save at the end of each of its turns, ending the effect on a success. A target that saves, or whose effect ends, is immune to this yeti's gaze for 1 hour.",
+     {
+      "saveEffect": "paralyzed for 1 minute"
+     }
+    ],
+    [
+     "Cold Breath",
+     "The yeti exhales a 30-foot cone of frigid air. Each creature in the cone makes a DC 18 Constitution saving throw, taking 10d8 cold damage on a failure or half as much on a success."
+    ]
+   ]
+  },
+  "Yuan-ti Abomination": {
+   "summary": "Abominations are the most snakelike and powerful of the yuan-ti, serpent-bodied priests and leaders who rule over their lesser kin. They plot to restore their ancient empires and keep slaves and cultists to serve them.",
+   "traits": [
+    [
+     "Shapechanger",
+     "The yuan-ti can use its action to polymorph into a Large snake or back into its true form. Its statistics are the same in each form; its equipment isn't transformed, and it doesn't change form when it dies."
+    ],
+    [
+     "Innate Spellcasting (Abomination Form Only)",
+     "The yuan-ti's innate spellcasting ability is Charisma (spell save DC 15), and it needs no material components. At will: animal friendship (snakes only). 3/day: suggestion. 1/day: fear."
+    ],
+    [
+     "Magic Resistance",
+     "The yuan-ti has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack (Abomination Form Only)",
+     "The yuan-ti makes two ranged attacks or three melee attacks, but can use its bite and its constrict only once each."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Constrict",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 14); until the grapple ends it is restrained and the yuan-ti can't constrict another target"
+     }
+    ],
+    [
+     "Scimitar (Abomination Form Only)",
+     null
+    ],
+    [
+     "Longbow (Abomination Form Only)",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 15,
+    "atWill": [
+     "animal friendship (snakes only)"
+    ],
+    "perDay": {
+     "3/day": [
+      "suggestion"
+     ],
+     "1/day": [
+      "fear"
+     ]
+    }
+   }
+  },
+  "Yuan-ti Malison": {
+   "summary": "Malisons are yuan-ti that blend human and serpent features in one of three forms, serving as the cult's enforcers and infiltrators. The actions below are listed separately for each of the three body types.",
+   "traits": [
+    [
+     "Shapechanger",
+     "The yuan-ti can use its action to polymorph into a Medium snake or back into its true form. Its statistics are the same in each form; its equipment isn't transformed, and it doesn't change form when it dies."
+    ],
+    [
+     "Innate Spellcasting (Yuan-ti Form Only)",
+     "The yuan-ti's innate spellcasting ability is Charisma (spell save DC 13), and it needs no material components. At will: animal friendship (snakes only). 3/day: suggestion."
+    ],
+    [
+     "Magic Resistance",
+     "The yuan-ti has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Malison Type",
+     "The yuan-ti has one of three body types. Type 1: a human body with a snake's head. Type 2: a human head and body with snakes for arms. Type 3: a human head and upper body with a serpent's lower body instead of legs. Each action below is labelled with the type that uses it."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack (Yuan-ti Form Only)",
+     "Type 1: the yuan-ti makes two ranged attacks or two melee attacks, but can use its bite only once.",
+     {
+      "display": "Multiattack (Type 1, Yuan-ti Form Only)"
+     }
+    ],
+    [
+     "Bite",
+     null,
+     {
+      "display": "Bite (Type 1)"
+     }
+    ],
+    [
+     "Scimitar (Yuan-ti Form Only)",
+     null,
+     {
+      "display": "Scimitar (Type 1, Yuan-ti Form Only)"
+     }
+    ],
+    [
+     "Longbow (Yuan-ti Form Only)",
+     null,
+     {
+      "display": "Longbow (Type 1, Yuan-ti Form Only)"
+     }
+    ],
+    [
+     "Multiattack (Yuan-ti Form Only)",
+     "Type 2: the yuan-ti makes two bite attacks with its snake arms.",
+     {
+      "display": "Multiattack (Type 2, Yuan-ti Form Only)",
+      "nums": [
+       "2"
+      ]
+     }
+    ],
+    [
+     "Bite",
+     null,
+     {
+      "display": "Bite (Type 2)"
+     }
+    ],
+    [
+     "Multiattack (Yuan-ti Form Only)",
+     "Type 3: the yuan-ti makes two ranged attacks or two melee attacks, but can constrict only once.",
+     {
+      "display": "Multiattack (Type 3, Yuan-ti Form Only)",
+      "nums": [
+       "3"
+      ]
+     }
+    ],
+    [
+     "Bite (Snake Form Only)",
+     null,
+     {
+      "display": "Bite (Type 3, Snake Form Only)"
+     }
+    ],
+    [
+     "Constrict",
+     null,
+     {
+      "display": "Constrict (Type 3)",
+      "extra": "the target is grappled (escape DC 13); until the grapple ends it is restrained and the yuan-ti can't constrict another target"
+     }
+    ],
+    [
+     "Scimitar (Yuan-ti Form Only)",
+     null,
+     {
+      "display": "Scimitar (Type 3, Yuan-ti Form Only)"
+     }
+    ],
+    [
+     "Longbow (Yuan-ti Form Only)",
+     null,
+     {
+      "display": "Longbow (Type 3, Yuan-ti Form Only)"
+     }
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 13,
+    "atWill": [
+     "animal friendship (snakes only)"
+    ],
+    "perDay": {
+     "3/day": [
+      "suggestion"
+     ]
+    }
+   }
+  },
+  "Yuan-ti Pureblood": {
+   "summary": "Purebloods are the most human-looking yuan-ti, passing among other peoples as spies and agents with only a few scaly patches or slitted eyes to give them away. They gather information and recruits for their serpent masters.",
+   "traits": [
+    [
+     "Innate Spellcasting",
+     "The yuan-ti's spellcasting ability is Charisma (spell save DC 12), and it needs no material components. At will: animal friendship (snakes only). 3/day each: poison spray, suggestion."
+    ],
+    [
+     "Magic Resistance",
+     "The yuan-ti has advantage on saving throws against spells and other magical effects."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The yuan-ti makes two melee attacks."
+    ],
+    [
+     "Scimitar",
+     null
+    ],
+    [
+     "Shortbow",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 12,
+    "atWill": [
+     "animal friendship (snakes only)"
+    ],
+    "perDay": {
+     "3/day": [
+      "poison spray",
+      "suggestion"
+     ]
+    }
+   }
+  },
+  "Arcanaloth": {
+   "summary": "Arcanaloths are jackal-headed yugoloths who serve as the scribes, negotiators and record-keepers of their mercenary race. They master both innate and wizardly magic and trade secrets for power.",
+   "traits": [
+    [
+     "Innate Spellcasting",
+     "The arcanaloth's innate spellcasting ability is Charisma (spell save DC 15), and it needs no material components. At will: alter self, darkness, heat metal, invisibility (self only), magic missile."
+    ],
+    [
+     "Magic Resistance",
+     "The arcanaloth has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Magic Weapons",
+     "The arcanaloth's weapon attacks are magical."
+    ],
+    [
+     "Spellcasting",
+     "The arcanaloth is a 16th-level spellcaster using Intelligence (spell save DC 17, +9 to hit with spell attacks), with these wizard spells prepared. Cantrips (at will): fire bolt, mage hand, minor illusion, prestidigitation. 1st level (4 slots): detect magic, identify, shield, Tenser's floating disk. 2nd level (3 slots): detect thoughts, mirror image, phantasmal force, suggestion. 3rd level (3 slots): counterspell, fear, fireball. 4th level (3 slots): banishment, dimension door. 5th level (2 slots): contact other plane, hold monster. 6th level (1 slot): chain lightning. 7th level (1 slot): finger of death. 8th level (1 slot): mind blank."
+    ]
+   ],
+   "actions": [
+    [
+     "Claws",
+     null,
+     {
+      "extra": "the target must make a DC 14 Constitution saving throw, taking 3d6 poison damage on a failure or half as much on a success"
+     }
+    ],
+    [
+     "Teleport",
+     "The arcanaloth magically teleports, with its gear, up to 60 feet to an unoccupied space it can see."
+    ]
+   ],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 17,
+    "attackBonus": 9,
+    "casterLevel": 16,
+    "atWill": [
+     "fire bolt",
+     "mage hand",
+     "minor illusion",
+     "prestidigitation"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "detect magic",
+       "identify",
+       "shield",
+       "Tenser's floating disk"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "detect thoughts",
+       "mirror image",
+       "phantasmal force",
+       "suggestion"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "counterspell",
+       "fear",
+       "fireball"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "banishment",
+       "dimension door"
+      ]
+     },
+     "5": {
+      "slots": 2,
+      "spells": [
+       "contact other plane",
+       "hold monster"
+      ]
+     },
+     "6": {
+      "slots": 1,
+      "spells": [
+       "chain lightning"
+      ]
+     },
+     "7": {
+      "slots": 1,
+      "spells": [
+       "finger of death"
+      ]
+     },
+     "8": {
+      "slots": 1,
+      "spells": [
+       "mind blank"
+      ]
+     }
+    }
+   },
+   "_spellAccept": [
+    "atWill ['alter self', 'darkness', 'heat metal', 'invisibility (self only)', 'magic missile', 'fire bolt', 'mage hand', 'minor illusion', 'prestidigitation'] vs ['fire bolt', 'mage hand', 'minor illusion', 'prestidigitation']",
+    "slot 8 {'slots': 1, 'spells': ['mind blank ACT IONS']} vs {'slots': 1, 'spells': ['mind blank']}"
+   ]
+  },
+  "Mezzoloth": {
+   "summary": "Mezzoloths are insectile yugoloths that form the rank and file of yugoloth mercenary armies. They fight for whoever pays best, wielding tridents and conjuring clouds of poison.",
+   "traits": [
+    [
+     "Innate Spellcasting",
+     "The mezzoloth's innate spellcasting ability is Charisma (spell save DC 11), and it needs no material components. 2/day each: darkness, dispel magic. 1/day: cloudkill."
+    ],
+    [
+     "Magic Resistance",
+     "The mezzoloth has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Magic Weapons",
+     "The mezzoloth's weapon attacks are magical."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The mezzoloth makes two attacks: one with its claws and one with its trident."
+    ],
+    [
+     "Claws",
+     null
+    ],
+    [
+     "Trident",
+     null
+    ],
+    [
+     "Teleport",
+     "The mezzoloth magically teleports, with its gear, up to 60 feet to an unoccupied space it can see."
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 11,
+    "atWill": [],
+    "perDay": {
+     "2/day": [
+      "darkness",
+      "dispel magic"
+     ],
+     "1/day": [
+      "cloudkill"
+     ]
+    }
+   }
+  },
+  "Nycaloth": {
+   "summary": "Nycaloths are winged, gargoyle-like yugoloths who serve as the elite shock troops and commanders of yugoloth armies. They tear foes open with wounds that keep bleeding and teleport around the battlefield at will.",
+   "traits": [
+    [
+     "Innate Spellcasting",
+     "The nycaloth's innate spellcasting ability is Charisma, and it needs no material components. At will: darkness, detect magic, dispel magic, invisibility (self only), mirror image."
+    ],
+    [
+     "Magic Resistance",
+     "The nycaloth has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Magic Weapons",
+     "The nycaloth's weapon attacks are magical."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The nycaloth makes two melee attacks, or one melee attack and teleports before or after it."
+    ],
+    [
+     "Claw",
+     null,
+     {
+      "extra": "a creature must succeed on a DC 16 Constitution saving throw or suffer a fiendish wound that deals 2d4 slashing damage at the start of each of its turns. Each further hit from this attack raises the wound's damage by 2d4. Any creature can use an action to stanch the wound with a successful DC 13 Wisdom (Medicine) check, and magical healing also closes it",
+      "saveEffect": "fiendish wound"
+     }
+    ],
+    [
+     "Greataxe",
+     null
+    ],
+    [
+     "Teleport",
+     "The nycaloth magically teleports, with its gear, up to 60 feet to an unoccupied space it can see."
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "atWill": [
+     "darkness",
+     "detect magic",
+     "dispel magic",
+     "invisibility (self only)",
+     "mirror image"
+    ]
+   }
+  },
+  "Ultroloth": {
+   "summary": "Ultroloths are the grey, featureless masters of the yugoloths, scheming generals who command the mercenary armies of the Lower Planes. Their shimmering eyes can stun a foe in place.",
+   "traits": [
+    [
+     "Innate Spellcasting",
+     "The ultroloth's innate spellcasting ability is Charisma (spell save DC 17), and it needs no material components. At will: alter self, clairvoyance, darkness, detect magic, detect thoughts, dispel magic, invisibility (self only), suggestion. 3/day each: dimension door, fear, wall of fire. 1/day each: fire storm, mass suggestion."
+    ],
+    [
+     "Magic Resistance",
+     "The ultroloth has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Magic Weapons",
+     "The ultroloth's weapon attacks are magical."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The ultroloth can use its Hypnotic Gaze and makes three melee attacks."
+    ],
+    [
+     "Longsword",
+     null
+    ],
+    [
+     "Hypnotic Gaze",
+     "The ultroloth's eyes glitter with opalescent light as it targets one creature it can see within 30 feet. If the target can see it, the target must succeed on a DC 17 Wisdom saving throw against this magic or be charmed, and stunned while charmed, until the end of the ultroloth's next turn. A target that saves is immune to this gaze for 24 hours.",
+     {
+      "saveEffect": "charmed and stunned"
+     }
+    ],
+    [
+     "Teleport",
+     "The ultroloth magically teleports, with its gear, up to 60 feet to an unoccupied space it can see."
+    ]
+   ],
+   "spellcasting": {
+    "ability": "cha",
+    "dc": 17,
+    "atWill": [
+     "alter self",
+     "clairvoyance",
+     "darkness",
+     "detect magic",
+     "detect thoughts",
+     "dispel magic",
+     "invisibility (self only)",
+     "suggestion"
+    ],
+    "perDay": {
+     "3/day": [
+      "dimension door",
+      "fear",
+      "wall of fire"
+     ],
+     "1/day": [
+      "fire storm",
+      "mass suggestion"
+     ]
+    }
+   }
+  },
+  "Zombie": {
+   "summary": "Zombies are corpses raised by necromancy, mindless servants that shamble after their creators' orders without fear or fatigue. They are hard to put down, often rising again from wounds that should have finished them.",
+   "traits": [
+    [
+     "Undead Fortitude",
+     "If damage drops the zombie to 0 hit points, it makes a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, it drops to 1 hit point instead."
+    ]
+   ],
+   "actions": [
+    [
+     "Slam",
+     null
+    ]
+   ]
+  },
+  "Ogre Zombie": {
+   "summary": "Ogre zombies are the reanimated corpses of ogres, slow and mindless but with all the brute strength they had in life. Necromancers use them as heavy guards and shock troops.",
+   "traits": [
+    [
+     "Undead Fortitude",
+     "If damage drops the zombie to 0 hit points, it makes a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, it drops to 1 hit point instead."
+    ]
+   ],
+   "actions": [
+    [
+     "Morningstar",
+     null
+    ]
+   ]
+  },
+  "Beholder Zombie": {
+   "summary": "Beholder zombies are dead beholders raised as floating undead servants, their eyes still able to fire random rays. They lack the cunning of living beholders and simply obey their masters.",
+   "traits": [
+    [
+     "Undead Fortitude",
+     "If damage drops the zombie to 0 hit points, it makes a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, it drops to 1 hit point instead."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Eye Ray",
+     "The zombie fires a random magical eye ray at a target it can see within 60 feet (roll a d4). 1. Paralyzing Ray: the creature must succeed on a DC 14 Constitution saving throw or be paralyzed for 1 minute, repeating the save at the end of each of its turns. 2. Fear Ray: the creature must succeed on a DC 14 Wisdom saving throw or be frightened for 1 minute, repeating the save at the end of each of its turns. 3. Enervation Ray: the creature makes a DC 14 Constitution saving throw, taking 8d8 necrotic damage on a failure or half as much on a success. 4. Disintegration Ray: a creature must succeed on a DC 14 Dexterity saving throw or take 10d8 force damage, turning to fine gray dust if this drops it to 0 hit points. A Large or smaller nonmagical object or creation of magical force is disintegrated without a save; for a Huge or larger one, the ray disintegrates a 10-foot cube of it.",
+     {
+      "noSave": true
+     }
+    ]
+   ]
+  },
+  "Ape": {
+   "summary": "Apes are strong, intelligent primates that live in family troops in forests and jungles. They defend their territory by pounding foes with their fists or hurling rocks.",
+   "traits": [],
+   "actions": [
+    [
+     "Multiattack",
+     "The ape makes two fist attacks."
+    ],
+    [
+     "Fist",
+     null
+    ],
+    [
+     "Rock",
+     null
+    ]
+   ]
+  },
+  "Awakened Shrub": {
+   "summary": "An awakened shrub is an ordinary bush given a mind and the power to move by the awaken spell or similar magic. It is weak and easily burned, but it can hide among other plants until it strikes.",
+   "traits": [
+    [
+     "False Appearance",
+     "While motionless, the shrub can't be told apart from a normal shrub."
+    ]
+   ],
+   "actions": [
+    [
+     "Rake",
+     null
+    ]
+   ]
+  },
+  "Awakened Tree": {
+   "summary": "An awakened tree is an ordinary tree given a mind and the power to move by the awaken spell or similar magic. It often serves as a guardian of the druid or grove that woke it.",
+   "traits": [
+    [
+     "False Appearance",
+     "While motionless, the tree can't be told apart from a normal tree."
+    ]
+   ],
+   "actions": [
+    [
+     "Slam",
+     null
+    ]
+   ]
+  },
+  "Axe Beak": {
+   "summary": "Axe beaks are tall, flightless birds with powerful legs and heavy, wedge-shaped beaks. They are bad-tempered and attack unfamiliar creatures that come too close.",
+   "traits": [],
+   "actions": [
+    [
+     "Beak",
+     null
+    ]
+   ]
+  },
+  "Baboon": {
+   "summary": "Baboons are clever, noisy primates that live in troops and gang up on threats. Alone they are little danger, but a group can drive off much larger creatures.",
+   "traits": [
+    [
+     "Pack Tactics",
+     "The baboon has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Badger": {
+   "summary": "Badgers are small, stocky burrowing mammals with a keen nose and a fierce temper when cornered. They dig dens in fields and woodland.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The badger has advantage on Wisdom (Perception) checks that rely on smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Bat": {
+   "summary": "Bats are small flying mammals that hunt at night, finding their way in darkness by echolocation. They roost in caves, ruins and hollow trees.",
+   "traits": [
+    [
+     "Echolocation",
+     "The bat can't use its blindsight while deafened."
+    ],
+    [
+     "Keen Hearing",
+     "The bat has advantage on Wisdom (Perception) checks that rely on hearing."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Black Bear": {
+   "summary": "Black bears are woodland omnivores that forage for berries, insects and carrion. They usually avoid people but fight hard when threatened or protecting cubs.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The bear has advantage on Wisdom (Perception) checks that rely on smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The bear makes two attacks: one bite and one with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claws",
+     null
+    ]
+   ]
+  },
+  "Blink Dog": {
+   "summary": "Blink dogs are intelligent fey canines that blink in and out of existence, teleporting short distances to strike and dodge. They hunt in packs and hate displacer beasts, attacking them on sight.",
+   "traits": [
+    [
+     "Keen Hearing and Smell",
+     "The dog has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Teleport",
+     "The dog magically teleports, with its gear, up to 40 feet to an unoccupied space it can see, and can make one bite attack before or after teleporting."
+    ]
+   ]
+  },
+  "Blood Hawk": {
+   "summary": "Blood hawks are crimson-feathered birds of prey with dagger-like beaks that attack almost anything without fear. They hunt in large flocks that swarm their prey.",
+   "traits": [
+    [
+     "Keen Sight",
+     "The hawk has advantage on Wisdom (Perception) checks that rely on sight."
+    ],
+    [
+     "Pack Tactics",
+     "The hawk has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ]
+   ],
+   "actions": [
+    [
+     "Beak",
+     null
+    ]
+   ]
+  },
+  "Boar": {
+   "summary": "Boars are bad-tempered wild pigs with sharp tusks that charge anything that threatens them. A wounded boar keeps fighting long after it should have fallen.",
+   "traits": [
+    [
+     "Charge",
+     "If the boar moves at least 20 feet straight toward a target and then hits it with a tusk attack on the same turn, the target takes an extra 1d6 slashing damage, and a creature must succeed on a DC 11 Strength saving throw or be knocked prone."
+    ],
+    [
+     "Relentless (Recharges after a Short or Long Rest)",
+     "If the boar takes 7 damage or less that would drop it to 0 hit points, it drops to 1 hit point instead."
+    ]
+   ],
+   "actions": [
+    [
+     "Tusk",
+     null
+    ]
+   ]
+  },
+  "Brown Bear": {
+   "summary": "Brown bears are large, powerful omnivores of forests and mountains. They are dangerous when surprised, hungry or protecting their young.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The bear has advantage on Wisdom (Perception) checks that rely on smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The bear makes two attacks: one bite and one with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claws",
+     null
+    ]
+   ]
+  },
+  "Camel": {
+   "summary": "Camels are hardy desert pack animals that can travel long distances with little water. They carry riders and cargo across arid lands and bite when provoked.",
+   "traits": [],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Cat": {
+   "summary": "Cats are small, agile hunters kept as pets and mousers in towns and farms. They are quiet, curious and quick to climb out of reach.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The cat has advantage on Wisdom (Perception) checks that rely on smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Claws",
+     null
+    ]
+   ]
+  },
+  "Constrictor Snake": {
+   "summary": "Constrictor snakes are large serpents that seize prey with their jaws and then crush it in their coils. They lurk in jungles, swamps and tree branches.",
+   "traits": [],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Constrict",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 14); until the grapple ends it is restrained and the snake can't constrict another target"
+     }
+    ]
+   ]
+  },
+  "Crab": {
+   "summary": "Crabs are small shelled scavengers of shores and shallows that pinch anything that bothers them. They are at home both in water and on land.",
+   "traits": [
+    [
+     "Amphibious",
+     "The crab can breathe air and water."
+    ]
+   ],
+   "actions": [
+    [
+     "Claw",
+     null
+    ]
+   ]
+  },
+  "Crocodile": {
+   "summary": "Crocodiles are armoured reptiles that lie in wait in rivers and swamps. They clamp their jaws on prey and drag it under the water.",
+   "traits": [
+    [
+     "Hold Breath",
+     "The crocodile can hold its breath for 15 minutes."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 12); until the grapple ends it is restrained and the crocodile can't bite another target"
+     }
+    ]
+   ]
+  },
+  "Death Dog": {
+   "summary": "Death dogs are ugly two-headed hounds that roam plains, deserts and the Underdark, driven by hatred and a hunger for humanoid flesh. Their saliva carries a disease that slowly rots a victim's flesh.",
+   "traits": [
+    [
+     "Two-Headed",
+     "The dog has advantage on Wisdom (Perception) checks and on saving throws against being blinded, charmed, deafened, frightened, stunned or knocked unconscious."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The dog makes two bite attacks."
+    ],
+    [
+     "Bite",
+     null,
+     {
+      "extra": "a creature must succeed on a DC 12 Constitution saving throw against disease or be poisoned until the disease is cured. Every 24 hours it must repeat the save, and on a failure its hit point maximum drops by 1d10 until the disease is cured; it dies if its maximum reaches 0",
+      "saveEffect": "diseased and poisoned"
+     }
+    ]
+   ]
+  },
+  "Deer": {
+   "summary": "Deer are graceful grazing animals of forests and meadows. They flee from danger but can bite or kick if cornered.",
+   "traits": [],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Dire Wolf": {
+   "summary": "Dire wolves are huge, primeval wolves that hunt in packs through ancient forests. Their bite can drag prey to the ground.",
+   "traits": [
+    [
+     "Keen Hearing and Smell",
+     "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+    ],
+    [
+     "Pack Tactics",
+     "The wolf has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "a creature must succeed on a DC 13 Strength saving throw or be knocked prone",
+      "saveEffect": "knocked prone"
+     }
+    ]
+   ]
+  },
+  "Draft Horse": {
+   "summary": "Draft horses are big, strong horses bred to pull ploughs, wagons and heavy loads. They are calm workers rather than war mounts.",
+   "traits": [],
+   "actions": [
+    [
+     "Hooves",
+     null
+    ]
+   ]
+  },
+  "Eagle": {
+   "summary": "Eagles are large birds of prey with sharp eyes and powerful talons. They nest on cliffs and tall trees and hunt small animals from the air.",
+   "traits": [
+    [
+     "Keen Sight",
+     "The eagle has advantage on Wisdom (Perception) checks that rely on sight."
+    ]
+   ],
+   "actions": [
+    [
+     "Talons",
+     null
+    ]
+   ]
+  },
+  "Elephant": {
+   "summary": "Elephants are huge, intelligent herd animals that are gentle unless threatened. A charging elephant can knock a foe flat and trample it underfoot.",
+   "traits": [
+    [
+     "Trampling Charge",
+     "If the elephant moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, the target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the elephant can make one stomp attack against it as a bonus action."
+    ]
+   ],
+   "actions": [
+    [
+     "Gore",
+     null
+    ],
+    [
+     "Stomp",
+     null
+    ]
+   ]
+  },
+  "Elk": {
+   "summary": "Elk are large deer with broad antlers that roam forests and plains in herds. A bull elk defends itself with a charging ram of its antlers.",
+   "traits": [
+    [
+     "Charge",
+     "If the elk moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 2d6 damage, and a creature must succeed on a DC 13 Strength saving throw or be knocked prone."
+    ]
+   ],
+   "actions": [
+    [
+     "Ram",
+     null
+    ],
+    [
+     "Hooves",
+     null
+    ]
+   ]
+  },
+  "Flying Snake": {
+   "summary": "Flying snakes are brightly coloured winged serpents of remote jungles. Some peoples tame them as messengers that carry scrolls wrapped in their coils.",
+   "traits": [
+    [
+     "Flyby",
+     "The snake doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Frog": {
+   "summary": "Frogs are small amphibians that live near water, in trees or underground, eating insects. They have no real attacks; the same statistics can represent a toad.",
+   "traits": [
+    [
+     "Amphibious",
+     "The frog can breathe air and water."
+    ],
+    [
+     "Standing Leap",
+     "The frog's long jump is up to 10 feet and its high jump up to 5 feet, with or without a running start."
+    ]
+   ],
+   "actions": []
+  },
+  "Giant Ape": {
+   "summary": "Giant apes are huge, powerful primates of remote jungles and islands. They pummel enemies with their fists and hurl boulders at foes out of reach.",
+   "traits": [],
+   "actions": [
+    [
+     "Multiattack",
+     "The ape makes two fist attacks."
+    ],
+    [
+     "Fist",
+     null
+    ],
+    [
+     "Rock",
+     null
+    ]
+   ]
+  },
+  "Giant Badger": {
+   "summary": "Giant badgers are dog-sized burrowers with powerful claws and a fierce temper. They dig extensive tunnels and fight savagely when disturbed.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The badger has advantage on Wisdom (Perception) checks that rely on smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The badger makes two attacks: one bite and one with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claws",
+     null
+    ]
+   ]
+  },
+  "Giant Bat": {
+   "summary": "Giant bats are bats grown to the size of a horse that hunt by echolocation in caves and other dark places. They seize prey with a strong bite.",
+   "traits": [
+    [
+     "Echolocation",
+     "The bat can't use its blindsight while deafened."
+    ],
+    [
+     "Keen Hearing",
+     "The bat has advantage on Wisdom (Perception) checks that rely on hearing."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Giant Boar": {
+   "summary": "Giant boars are huge, ill-tempered swine that charge with lowered tusks. Like smaller boars, they keep fighting through wounds that should have dropped them.",
+   "traits": [
+    [
+     "Charge",
+     "If the boar moves at least 20 feet straight toward a target and then hits it with a tusk attack on the same turn, the target takes an extra 2d6 slashing damage, and a creature must succeed on a DC 13 Strength saving throw or be knocked prone."
+    ],
+    [
+     "Relentless (Recharges after a Short or Long Rest)",
+     "If the boar takes 10 damage or less that would drop it to 0 hit points, it drops to 1 hit point instead."
+    ]
+   ],
+   "actions": [
+    [
+     "Tusk",
+     null
+    ]
+   ]
+  },
+  "Giant Centipede": {
+   "summary": "Giant centipedes are long, many-legged vermin that skitter through caves and ruins. Their venomous bite can leave prey paralyzed.",
+   "traits": [],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target must succeed on a DC 11 Constitution saving throw or take 3d6 poison damage. If this poison drops the target to 0 hit points, it is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned this way",
+      "saveEffect": "3d6 poison damage"
+     }
+    ]
+   ]
+  },
+  "Giant Constrictor Snake": {
+   "summary": "Giant constrictor snakes are enormous serpents of jungles and swamps that can crush a horse in their coils. They hunt from water and trees.",
+   "traits": [],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Constrict",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 16); until the grapple ends it is restrained and the snake can't constrict another target"
+     }
+    ]
+   ]
+  },
+  "Giant Crab": {
+   "summary": "Giant crabs are man-sized crustaceans of coasts and shallow seas that grab prey with their pincers. Each of their two claws can hold a different victim.",
+   "traits": [
+    [
+     "Amphibious",
+     "The crab can breathe air and water."
+    ]
+   ],
+   "actions": [
+    [
+     "Claw",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 11). The crab has two claws, each able to grapple one target"
+     }
+    ]
+   ]
+  },
+  "Giant Crocodile": {
+   "summary": "Giant crocodiles are monstrous reptiles of great rivers and swamps, big enough to drag down a boat's crew. They drown prey in their jaws and smash others with their tails.",
+   "traits": [
+    [
+     "Hold Breath",
+     "The crocodile can hold its breath for 30 minutes."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The crocodile makes two attacks: one bite and one with its tail."
+    ],
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 16); until the grapple ends it is restrained and the crocodile can't bite another target"
+     }
+    ],
+    [
+     "Tail",
+     null,
+     {
+      "extra": "only a target not grappled by the crocodile can be hit; a creature must succeed on a DC 16 Strength saving throw or be knocked prone",
+      "saveEffect": "knocked prone"
+     }
+    ]
+   ]
+  },
+  "Giant Eagle": {
+   "summary": "Giant eagles are noble, intelligent birds that speak their own language and understand Common. They nest in high places and sometimes aid good folk as allies or mounts.",
+   "traits": [
+    [
+     "Keen Sight",
+     "The eagle has advantage on Wisdom (Perception) checks that rely on sight."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The eagle makes two attacks: one with its beak and one with its talons."
+    ],
+    [
+     "Beak",
+     null
+    ],
+    [
+     "Talons",
+     null
+    ]
+   ]
+  },
+  "Giant Elk": {
+   "summary": "Giant elk are majestic, rare beasts whose sighting is often taken as an omen of great events. Some cultures believe gods take this form, and hunting one invites divine anger.",
+   "traits": [
+    [
+     "Charge",
+     "If the elk moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 2d6 damage, and a creature must succeed on a DC 14 Strength saving throw or be knocked prone."
+    ]
+   ],
+   "actions": [
+    [
+     "Ram",
+     null
+    ],
+    [
+     "Hooves",
+     null
+    ]
+   ]
+  },
+  "Giant Fire Beetle": {
+   "summary": "Giant fire beetles are nocturnal beetles with two glowing glands that light the dark. Miners prize the glands, which keep shining for 1d6 days after the beetle dies.",
+   "traits": [
+    [
+     "Illumination",
+     "The beetle sheds bright light in a 10-foot radius and dim light for a further 10 feet."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Giant Frog": {
+   "summary": "Giant frogs are dog-sized amphibians of swamps and ponds that snatch prey with their tongues and swallow small creatures whole.",
+   "traits": [
+    [
+     "Amphibious",
+     "The frog can breathe air and water."
+    ],
+    [
+     "Standing Leap",
+     "The frog's long jump is up to 20 feet and its high jump up to 10 feet, with or without a running start."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 11); until the grapple ends it is restrained and the frog can't bite another target"
+     }
+    ],
+    [
+     "Swallow",
+     "The frog makes one bite attack against a Small or smaller target it is grappling. On a hit the target is swallowed and the grapple ends. A swallowed target is blinded and restrained, has total cover from effects outside, and takes 2d4 acid damage at the start of each of the frog's turns. The frog can hold only one swallowed target. If the frog dies, the target is no longer restrained and can escape the corpse with 5 feet of movement, exiting prone."
+    ]
+   ]
+  },
+  "Giant Goat": {
+   "summary": "Giant goats are huge, sure-footed mountain goats that butt intruders with a charging ram. They are hard to knock off their feet.",
+   "traits": [
+    [
+     "Charge",
+     "If the goat moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 2d4 bludgeoning damage, and a creature must succeed on a DC 13 Strength saving throw or be knocked prone."
+    ],
+    [
+     "Sure-Footed",
+     "The goat has advantage on Strength and Dexterity saving throws against effects that would knock it prone."
+    ]
+   ],
+   "actions": [
+    [
+     "Ram",
+     null
+    ]
+   ]
+  },
+  "Giant Hyena": {
+   "summary": "Giant hyenas are large, savage scavengers that grow more frenzied with every kill, lunging at the next foe after dropping one.",
+   "traits": [
+    [
+     "Rampage",
+     "When the hyena drops a creature to 0 hit points with a melee attack on its turn, it can use a bonus action to move up to half its speed and make a bite attack."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Giant Lizard": {
+   "summary": "Giant lizards are big reptiles used as mounts and draft animals, kept as pets by lizardfolk and ridden through the Underdark by its peoples. Some kinds can swim or climb walls.",
+   "traits": [],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Giant Octopus": {
+   "summary": "Giant octopuses are huge, clever sea creatures that seize prey with long tentacles. They hide by changing colour and escape behind clouds of ink.",
+   "traits": [
+    [
+     "Hold Breath",
+     "Out of water, the octopus can hold its breath for 1 hour."
+    ],
+    [
+     "Underwater Camouflage",
+     "The octopus has advantage on Dexterity (Stealth) checks made underwater."
+    ],
+    [
+     "Water Breathing",
+     "The octopus can breathe only underwater."
+    ]
+   ],
+   "actions": [
+    [
+     "Tentacles",
+     null,
+     {
+      "extra": "a creature is grappled (escape DC 16); until the grapple ends it is restrained and the octopus can't use its tentacles on another target"
+     }
+    ],
+    [
+     "Ink Cloud (Recharges after a Short or Long Rest)",
+     "If underwater, the octopus releases ink in a 20-foot radius around itself. The area is heavily obscured for 1 minute, though a strong current can disperse it. Afterwards the octopus can take the Dash action as a bonus action."
+    ]
+   ]
+  },
+  "Giant Owl": {
+   "summary": "Giant owls are intelligent birds of prey that often befriend fey and other woodland creatures. They serve as guardians of their forest realms, hunting silently at night.",
+   "traits": [
+    [
+     "Flyby",
+     "The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+    ],
+    [
+     "Keen Hearing and Sight",
+     "The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+    ]
+   ],
+   "actions": [
+    [
+     "Talons",
+     null
+    ]
+   ]
+  },
+  "Giant Poisonous Snake": {
+   "summary": "Giant poisonous snakes are large venomous serpents that strike from long range with a toxic bite. They lurk in jungles, swamps and ruins.",
+   "traits": [],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target must make a DC 11 Constitution saving throw, taking 3d6 poison damage on a failure or half as much on a success"
+     }
+    ]
+   ]
+  },
+  "Giant Rat": {
+   "summary": "Giant rats are dog-sized vermin that infest sewers, cellars and ruins in large packs. They swarm weaker prey and some carry disease.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The rat has advantage on Wisdom (Perception) checks that rely on smell."
+    ],
+    [
+     "Pack Tactics",
+     "The rat has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Giant Scorpion": {
+   "summary": "Giant scorpions are huge armoured arachnids of deserts and caves. They grab prey in their claws and inject a deadly poison with their stingers.",
+   "traits": [],
+   "actions": [
+    [
+     "Multiattack",
+     "The scorpion makes three attacks: two with its claws and one with its sting."
+    ],
+    [
+     "Claw",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 12). The scorpion has two claws, each able to grapple one target"
+     }
+    ],
+    [
+     "Sting",
+     null,
+     {
+      "extra": "the target must make a DC 12 Constitution saving throw, taking 4d10 poison damage on a failure or half as much on a success"
+     }
+    ]
+   ]
+  },
+  "Giant Sea Horse": {
+   "summary": "Giant sea horses are shy, colourful fish with long bodies and curled tails, like their smaller kin. Aquatic elves train them as mounts.",
+   "traits": [
+    [
+     "Charge",
+     "If the sea horse moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 2d6 bludgeoning damage, and a creature must succeed on a DC 11 Strength saving throw or be knocked prone."
+    ],
+    [
+     "Water Breathing",
+     "The sea horse can breathe only underwater."
+    ]
+   ],
+   "actions": [
+    [
+     "Ram",
+     null
+    ]
+   ]
+  },
+  "Giant Shark": {
+   "summary": "Giant sharks are 30-foot-long predators of the deep ocean. Utterly fearless, they attack anything they meet, even whales and ships.",
+   "traits": [
+    [
+     "Blood Frenzy",
+     "The shark has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+    ],
+    [
+     "Water Breathing",
+     "The shark can breathe only underwater."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Giant Spider": {
+   "summary": "Giant spiders spin elaborate webs or shoot sticky strands to snare prey, then deliver a venomous bite. They lair underground or in dark, web-choked crevices hung with cocooned victims.",
+   "traits": [
+    [
+     "Spider Climb",
+     "The spider can climb difficult surfaces, even upside down on ceilings, without an ability check."
+    ],
+    [
+     "Web Sense",
+     "While in contact with a web, the spider knows the exact location of any other creature touching the same web."
+    ],
+    [
+     "Web Walker",
+     "The spider ignores movement restrictions caused by webbing."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target must make a DC 11 Constitution saving throw, taking 2d8 poison damage on a failure or half as much on a success. If the poison drops the target to 0 hit points, it is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned this way"
+     }
+    ],
+    [
+     "Web",
+     "Ranged weapon attack, +5 to hit, range 30/60 ft., one creature. Hit: the target is restrained by webbing. As an action it can make a DC 12 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed (AC 10; hp 5; vulnerability to fire damage; immunity to bludgeoning, poison and psychic damage).",
+     {
+      "noAttack": true
+     }
+    ]
+   ]
+  },
+  "Giant Toad": {
+   "summary": "Giant toads are huge amphibians with poisonous skin that lurk in marshes and swallow prey whole.",
+   "traits": [
+    [
+     "Amphibious",
+     "The toad can breathe air and water."
+    ],
+    [
+     "Standing Leap",
+     "The toad's long jump is up to 20 feet and its high jump up to 10 feet, with or without a running start."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 13); until the grapple ends it is restrained and the toad can't bite another target"
+     }
+    ],
+    [
+     "Swallow",
+     "The toad makes one bite attack against a Medium or smaller target it is grappling. On a hit the target is swallowed and the grapple ends. A swallowed target is blinded and restrained, has total cover from effects outside, and takes 3d6 acid damage at the start of each of the toad's turns. The toad can hold only one swallowed target. If the toad dies, the target is no longer restrained and can escape the corpse with 5 feet of movement, exiting prone."
+    ]
+   ]
+  },
+  "Giant Vulture": {
+   "summary": "Giant vultures are intelligent and malevolent carrion birds that attack the wounded to hasten their end. They have been known to follow starving creatures for days to savour their suffering.",
+   "traits": [
+    [
+     "Keen Sight and Smell",
+     "The vulture has advantage on Wisdom (Perception) checks that rely on sight or smell."
+    ],
+    [
+     "Pack Tactics",
+     "The vulture has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The vulture makes two attacks: one with its beak and one with its talons."
+    ],
+    [
+     "Beak",
+     null
+    ],
+    [
+     "Talons",
+     null
+    ]
+   ]
+  },
+  "Giant Wasp": {
+   "summary": "Giant wasps are horse-sized stinging insects that build huge paper nests. They attack anything that threatens the nest, and their venom can paralyze.",
+   "traits": [],
+   "actions": [
+    [
+     "Sting",
+     null,
+     {
+      "extra": "the target must make a DC 11 Constitution saving throw, taking 3d6 poison damage on a failure or half as much on a success. If the poison drops the target to 0 hit points, it is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned this way"
+     }
+    ]
+   ]
+  },
+  "Giant Weasel": {
+   "summary": "Giant weasels are long, quick predators with keen senses that hunt small game in woods and fields.",
+   "traits": [
+    [
+     "Keen Hearing and Smell",
+     "The weasel has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Giant Wolf Spider": {
+   "summary": "Giant wolf spiders are smaller than giant spiders and hunt across open ground rather than waiting in webs. They also ambush from burrows, crevices or hollows under debris.",
+   "traits": [
+    [
+     "Spider Climb",
+     "The spider can climb difficult surfaces, even upside down on ceilings, without an ability check."
+    ],
+    [
+     "Web Sense",
+     "While in contact with a web, the spider knows the exact location of any other creature touching the same web."
+    ],
+    [
+     "Web Walker",
+     "The spider ignores movement restrictions caused by webbing."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target must make a DC 11 Constitution saving throw, taking 2d6 poison damage on a failure or half as much on a success. If the poison drops the target to 0 hit points, it is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned this way"
+     }
+    ]
+   ]
+  },
+  "Goat": {
+   "summary": "Goats are hardy, sure-footed animals kept for milk, meat and wool, or found wild on rocky slopes. They defend themselves with a butting charge.",
+   "traits": [
+    [
+     "Charge",
+     "If the goat moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 1d4 bludgeoning damage, and a creature must succeed on a DC 10 Strength saving throw or be knocked prone."
+    ],
+    [
+     "Sure-Footed",
+     "The goat has advantage on Strength and Dexterity saving throws against effects that would knock it prone."
+    ]
+   ],
+   "actions": [
+    [
+     "Ram",
+     null
+    ]
+   ]
+  },
+  "Hawk": {
+   "summary": "Hawks are swift birds of prey with keen eyesight that dive on small animals from above.",
+   "traits": [
+    [
+     "Keen Sight",
+     "The hawk has advantage on Wisdom (Perception) checks that rely on sight."
+    ]
+   ],
+   "actions": [
+    [
+     "Talons",
+     null
+    ]
+   ]
+  },
+  "Hunter Shark": {
+   "summary": "Hunter sharks are fierce predators of deep waters, 15 to 20 feet long when grown, larger than reef sharks but smaller than giant sharks. They usually hunt alone, though several may feed in the same area.",
+   "traits": [
+    [
+     "Blood Frenzy",
+     "The shark has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+    ],
+    [
+     "Water Breathing",
+     "The shark can breathe only underwater."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Hyena": {
+   "summary": "Hyenas are scavenging pack hunters of plains and savannas, known for their cackling calls. They gang up on weak or wounded prey.",
+   "traits": [
+    [
+     "Pack Tactics",
+     "The hyena has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Jackal": {
+   "summary": "Jackals are small wild dogs that scavenge and hunt in packs across dry lands. They rely on keen senses and numbers rather than strength.",
+   "traits": [
+    [
+     "Keen Hearing and Smell",
+     "The jackal has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+    ],
+    [
+     "Pack Tactics",
+     "The jackal has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Killer Whale": {
+   "summary": "Killer whales are intelligent, powerful ocean hunters that find prey by echolocation. They hunt seals, sharks and even larger whales.",
+   "traits": [
+    [
+     "Echolocation",
+     "The whale can't use its blindsight while deafened."
+    ],
+    [
+     "Hold Breath",
+     "The whale can hold its breath for 30 minutes."
+    ],
+    [
+     "Keen Hearing",
+     "The whale has advantage on Wisdom (Perception) checks that rely on hearing."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Lion": {
+   "summary": "Lions are big cats of grasslands that hunt in prides. They pounce on prey to knock it down before tearing into it.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The lion has advantage on Wisdom (Perception) checks that rely on smell."
+    ],
+    [
+     "Pack Tactics",
+     "The lion has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ],
+    [
+     "Pounce",
+     "If the lion moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, the target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the lion can make one bite attack against it as a bonus action."
+    ],
+    [
+     "Running Leap",
+     "With a 10-foot running start, the lion can long jump up to 25 feet."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ]
+   ]
+  },
+  "Lizard": {
+   "summary": "Lizards are small reptiles that bask on rocks and walls and snap up insects. They are harmless to anything larger than a mouse.",
+   "traits": [],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Mammoth": {
+   "summary": "Mammoths are shaggy, long-tusked relatives of elephants, stockier and fiercer than their kin. They live in climates from the subarctic to the subtropical.",
+   "traits": [
+    [
+     "Trampling Charge",
+     "If the mammoth moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, the target must succeed on a DC 18 Strength saving throw or be knocked prone. If the target is prone, the mammoth can make one stomp attack against it as a bonus action."
+    ]
+   ],
+   "actions": [
+    [
+     "Gore",
+     null
+    ],
+    [
+     "Stomp",
+     null
+    ]
+   ]
+  },
+  "Mastiff": {
+   "summary": "Mastiffs are big, loyal hounds prized for their keen senses and trained as guard, hunting and war dogs. Halflings and other Small folk ride them as mounts.",
+   "traits": [
+    [
+     "Keen Hearing and Smell",
+     "The mastiff has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "a creature must succeed on a DC 11 Strength saving throw or be knocked prone",
+      "saveEffect": "knocked prone"
+     }
+    ]
+   ]
+  },
+  "Mule": {
+   "summary": "Mules are stubborn, hardy crossbreeds of horse and donkey used to carry heavy loads over rough ground. They are steadier on their feet than horses.",
+   "traits": [
+    [
+     "Beast of Burden",
+     "The mule counts as a Large animal when working out its carrying capacity."
+    ],
+    [
+     "Sure-Footed",
+     "The mule has advantage on Strength and Dexterity saving throws against effects that would knock it prone."
+    ]
+   ],
+   "actions": [
+    [
+     "Hooves",
+     null
+    ]
+   ]
+  },
+  "Octopus": {
+   "summary": "Octopuses are small, clever sea creatures that grab prey with their tentacles. They hide by changing colour and escape behind clouds of ink.",
+   "traits": [
+    [
+     "Hold Breath",
+     "Out of water, the octopus can hold its breath for 30 minutes."
+    ],
+    [
+     "Underwater Camouflage",
+     "The octopus has advantage on Dexterity (Stealth) checks made underwater."
+    ],
+    [
+     "Water Breathing",
+     "The octopus can breathe only underwater."
+    ]
+   ],
+   "actions": [
+    [
+     "Tentacles",
+     null,
+     {
+      "extra": "the target is grappled (escape DC 10); until the grapple ends the octopus can't use its tentacles on another target"
+     }
+    ],
+    [
+     "Ink Cloud (Recharges after a Short or Long Rest)",
+     "If underwater, the octopus releases ink in a 5-foot radius around itself. The area is heavily obscured for 1 minute, though a strong current can disperse it. Afterwards the octopus can take the Dash action as a bonus action."
+    ]
+   ]
+  },
+  "Owl": {
+   "summary": "Owls are silent night hunters with keen hearing and sight that snatch mice and other small prey on the wing.",
+   "traits": [
+    [
+     "Flyby",
+     "The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+    ],
+    [
+     "Keen Hearing and Sight",
+     "The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+    ]
+   ],
+   "actions": [
+    [
+     "Talons",
+     null
+    ]
+   ]
+  },
+  "Panther": {
+   "summary": "Panthers are sleek big cats that stalk prey through forests and jungles. They pounce from hiding to knock prey down.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The panther has advantage on Wisdom (Perception) checks that rely on smell."
+    ],
+    [
+     "Pounce",
+     "If the panther moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, the target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the panther can make one bite attack against it as a bonus action."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ]
+   ]
+  },
+  "Phase Spider": {
+   "summary": "Phase spiders can slip in and out of the Ethereal Plane at will, seeming to appear from nowhere, bite, and vanish again. Their movement through the Ethereal makes them look as if they teleport.",
+   "traits": [
+    [
+     "Ethereal Jaunt",
+     "As a bonus action, the spider can magically shift from the Material Plane to the Ethereal Plane, or back."
+    ],
+    [
+     "Spider Climb",
+     "The spider can climb difficult surfaces, even upside down on ceilings, without an ability check."
+    ],
+    [
+     "Web Walker",
+     "The spider ignores movement restrictions caused by webbing."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target must make a DC 11 Constitution saving throw, taking 4d8 poison damage on a failure or half as much on a success. If the poison drops the target to 0 hit points, it is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned this way"
+     }
+    ]
+   ]
+  },
+  "Poisonous Snake": {
+   "summary": "Poisonous snakes are small venomous serpents found in grass, rocks and ruins. Their bite carries a painful toxin.",
+   "traits": [],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target must make a DC 10 Constitution saving throw, taking 2d4 poison damage on a failure or half as much on a success"
+     }
+    ]
+   ]
+  },
+  "Polar Bear": {
+   "summary": "Polar bears are huge white bears of the frozen north that hunt seals and anything else they can catch. They are strong swimmers and fearsome fighters.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The bear has advantage on Wisdom (Perception) checks that rely on smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The bear makes two attacks: one bite and one with its claws."
+    ],
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claws",
+     null
+    ]
+   ]
+  },
+  "Pony": {
+   "summary": "Ponies are small, sturdy horses suited to Small riders and to hauling light loads.",
+   "traits": [],
+   "actions": [
+    [
+     "Hooves",
+     null
+    ]
+   ]
+  },
+  "Quipper": {
+   "summary": "Quippers are small carnivorous fish with sharp teeth that adapt to almost any waters, even cold underground lakes. They often gather in swarms.",
+   "traits": [
+    [
+     "Blood Frenzy",
+     "The quipper has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+    ],
+    [
+     "Water Breathing",
+     "The quipper can breathe only underwater."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Rat": {
+   "summary": "Rats are common vermin of cities, ships and sewers. Alone they are a nuisance; in great numbers they become a menace.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The rat has advantage on Wisdom (Perception) checks that rely on smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Raven": {
+   "summary": "Ravens are clever black birds that can imitate sounds they have heard. They gather around battlefields and graveyards to scavenge.",
+   "traits": [
+    [
+     "Mimicry",
+     "The raven can mimic simple sounds it has heard, such as whispering, a crying baby or an animal's chittering. A listener can tell they are imitations with a successful DC 10 Wisdom (Insight) check."
+    ]
+   ],
+   "actions": [
+    [
+     "Beak",
+     null
+    ]
+   ]
+  },
+  "Reef Shark": {
+   "summary": "Reef sharks are the smallest of the sharks here, 6 to 10 feet long when grown, living in shallow waters and coral reefs. They hunt in small packs.",
+   "traits": [
+    [
+     "Pack Tactics",
+     "The shark has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ],
+    [
+     "Water Breathing",
+     "The shark can breathe only underwater."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Rhinoceros": {
+   "summary": "Rhinoceroses are massive, thick-skinned grazers with horned snouts and poor tempers. A charging rhinoceros can bowl over almost anything in its path.",
+   "traits": [
+    [
+     "Charge",
+     "If the rhinoceros moves at least 20 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 2d8 bludgeoning damage, and a creature must succeed on a DC 15 Strength saving throw or be knocked prone."
+    ]
+   ],
+   "actions": [
+    [
+     "Gore",
+     null
+    ]
+   ]
+  },
+  "Riding Horse": {
+   "summary": "Riding horses are swift, common mounts used for travel and messengers. They are not trained for battle.",
+   "traits": [],
+   "actions": [
+    [
+     "Hooves",
+     null
+    ]
+   ]
+  },
+  "Saber-Toothed Tiger": {
+   "summary": "Saber-toothed tigers are prehistoric big cats with huge stabbing fangs. They pounce on prey to knock it down before biting.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The tiger has advantage on Wisdom (Perception) checks that rely on smell."
+    ],
+    [
+     "Pounce",
+     "If the tiger moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, the target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the tiger can make one bite attack against it as a bonus action."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ]
+   ]
+  },
+  "Scorpion": {
+   "summary": "Scorpions are small armoured arachnids of deserts and dry places, armed with a venomous stinger.",
+   "traits": [],
+   "actions": [
+    [
+     "Sting",
+     null,
+     {
+      "extra": "the target must make a DC 9 Constitution saving throw, taking 1d8 poison damage on a failure or half as much on a success"
+     }
+    ]
+   ]
+  },
+  "Sea Horse": {
+   "summary": "Sea horses are tiny, shy fish with curled tails that drift among sea grasses. They have no real attacks.",
+   "traits": [
+    [
+     "Water Breathing",
+     "The sea horse can breathe only underwater."
+    ]
+   ],
+   "actions": []
+  },
+  "Spider": {
+   "summary": "Spiders are small eight-legged hunters that catch prey in webs and subdue it with a venomous bite.",
+   "traits": [
+    [
+     "Spider Climb",
+     "The spider can climb difficult surfaces, even upside down on ceilings, without an ability check."
+    ],
+    [
+     "Web Sense",
+     "While in contact with a web, the spider knows the exact location of any other creature touching the same web."
+    ],
+    [
+     "Web Walker",
+     "The spider ignores movement restrictions caused by webbing."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "the target must succeed on a DC 9 Constitution saving throw or take 1d4 poison damage",
+      "saveEffect": "1d4 poison damage"
+     }
+    ]
+   ]
+  },
+  "Swarm of Bats": {
+   "summary": "Swarms of bats are clouds of bats driven together by some sinister influence, such as a vampire's call. They engulf creatures in a storm of tiny bites.",
+   "traits": [
+    [
+     "Echolocation",
+     "The swarm can't use its blindsight while deafened."
+    ],
+    [
+     "Keen Hearing",
+     "The swarm has advantage on Wisdom (Perception) checks that rely on hearing."
+    ],
+    [
+     "Swarm",
+     "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny bat. It can't regain hit points or gain temporary hit points."
+    ]
+   ],
+   "actions": [
+    [
+     "Bites",
+     null
+    ]
+   ]
+  },
+  "Swarm of Insects": {
+   "summary": "Swarms of insects are masses of beetles, centipedes, spiders or wasps drawn together by an unnatural, malevolent force. They cover victims and bite them from every side.",
+   "traits": [
+    [
+     "Swarm",
+     "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny insect. It can't regain hit points or gain temporary hit points."
+    ]
+   ],
+   "actions": [
+    [
+     "Bites",
+     null
+    ]
+   ]
+  },
+  "Swarm of Poisonous Snakes": {
+   "summary": "Swarms of poisonous snakes are writhing masses of venomous serpents, sometimes found in the wake of yuan-ti or other dark powers. Their bites deliver a heavy dose of poison.",
+   "traits": [
+    [
+     "Swarm",
+     "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny snake. It can't regain hit points or gain temporary hit points."
+    ]
+   ],
+   "actions": [
+    [
+     "Bites",
+     null,
+     {
+      "extra": "the target must make a DC 10 Constitution saving throw, taking 4d6 poison damage on a failure or half as much on a success"
+     }
+    ]
+   ]
+  },
+  "Swarm of Quippers": {
+   "summary": "Swarms of quippers are schools of sharp-toothed carnivorous fish that strip flesh from anything that enters their waters, growing frenzied at the smell of blood.",
+   "traits": [
+    [
+     "Blood Frenzy",
+     "The swarm has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+    ],
+    [
+     "Swarm",
+     "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny quipper. It can't regain hit points or gain temporary hit points."
+    ],
+    [
+     "Water Breathing",
+     "The swarm can breathe only underwater."
+    ]
+   ],
+   "actions": [
+    [
+     "Bites",
+     null
+    ]
+   ]
+  },
+  "Swarm of Rats": {
+   "summary": "Swarms of rats are seething packs of vermin that pour out of sewers and cellars, sometimes at a vampire's summons. They overwhelm prey by sheer numbers.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The swarm has advantage on Wisdom (Perception) checks that rely on smell."
+    ],
+    [
+     "Swarm",
+     "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny rat. It can't regain hit points or gain temporary hit points."
+    ]
+   ],
+   "actions": [
+    [
+     "Bites",
+     null
+    ]
+   ]
+  },
+  "Swarm of Ravens": {
+   "summary": "Swarms of ravens are flocks of black birds that mob and peck at their victims, sometimes sent by hags against their enemies.",
+   "traits": [
+    [
+     "Swarm",
+     "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny raven. It can't regain hit points or gain temporary hit points."
+    ]
+   ],
+   "actions": [
+    [
+     "Beaks",
+     null
+    ]
+   ]
+  },
+  "Tiger": {
+   "summary": "Tigers are large striped hunting cats of jungles and forests. They stalk prey and pounce to knock it down.",
+   "traits": [
+    [
+     "Keen Smell",
+     "The tiger has advantage on Wisdom (Perception) checks that rely on smell."
+    ],
+    [
+     "Pounce",
+     "If the tiger moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, the target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the tiger can make one bite attack against it as a bonus action."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ],
+    [
+     "Claw",
+     null
+    ]
+   ]
+  },
+  "Vulture": {
+   "summary": "Vultures are carrion birds that circle over the dying and gather to feed in groups. They rarely attack healthy creatures.",
+   "traits": [
+    [
+     "Keen Sight and Smell",
+     "The vulture has advantage on Wisdom (Perception) checks that rely on sight or smell."
+    ],
+    [
+     "Pack Tactics",
+     "The vulture has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ]
+   ],
+   "actions": [
+    [
+     "Beak",
+     null
+    ]
+   ]
+  },
+  "Warhorse": {
+   "summary": "Warhorses are big, strong horses trained to carry riders into battle and to trample foes. An armoured warhorse's AC depends on the barding it wears, which doesn't change its challenge rating.",
+   "traits": [
+    [
+     "Trampling Charge",
+     "If the horse moves at least 20 feet straight toward a creature and then hits it with a hooves attack on the same turn, the target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the horse can make another hooves attack against it as a bonus action."
+    ]
+   ],
+   "actions": [
+    [
+     "Hooves",
+     null
+    ]
+   ]
+  },
+  "Weasel": {
+   "summary": "Weasels are small, slender hunters with keen senses that slip into burrows after mice and rabbits.",
+   "traits": [
+    [
+     "Keen Hearing and Smell",
+     "The weasel has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null
+    ]
+   ]
+  },
+  "Winter Wolf": {
+   "summary": "Winter wolves are huge, white-furred, evil wolves of the frozen north that breathe freezing wind. They are as cunning as they are cruel and hunt in packs.",
+   "traits": [
+    [
+     "Keen Hearing and Smell",
+     "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+    ],
+    [
+     "Pack Tactics",
+     "The wolf has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ],
+    [
+     "Snow Camouflage",
+     "The wolf has advantage on Dexterity (Stealth) checks made to hide in snowy terrain."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "a creature must succeed on a DC 14 Strength saving throw or be knocked prone",
+      "saveEffect": "knocked prone"
+     }
+    ],
+    [
+     "Cold Breath",
+     "The wolf exhales freezing wind in a 15-foot cone. Each creature in the cone makes a DC 12 Dexterity saving throw, taking 4d8 cold damage on a failure or half as much on a success."
+    ]
+   ]
+  },
+  "Wolf": {
+   "summary": "Wolves are pack hunters of forests and plains that work together to bring down prey larger than themselves.",
+   "traits": [
+    [
+     "Keen Hearing and Smell",
+     "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+    ],
+    [
+     "Pack Tactics",
+     "The wolf has advantage on attack rolls against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "a creature must succeed on a DC 11 Strength saving throw or be knocked prone",
+      "saveEffect": "knocked prone"
+     }
+    ]
+   ]
+  },
+  "Worg": {
+   "summary": "Worgs are evil, cunning wolves that delight in hunting weaker creatures, speaking their own language and Goblin. Goblins and hobgoblins raise them as mounts, but a worg turns on a rider who mistreats or starves it.",
+   "traits": [
+    [
+     "Keen Hearing and Smell",
+     "The worg has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+    ]
+   ],
+   "actions": [
+    [
+     "Bite",
+     null,
+     {
+      "extra": "a creature must succeed on a DC 13 Strength saving throw or be knocked prone",
+      "saveEffect": "knocked prone"
+     }
+    ]
+   ]
+  },
+  "Acolyte": {
+   "summary": "Acolytes are junior members of a clergy, usually answering to a priest. They carry out temple duties and receive minor spellcasting power from their deity.",
+   "traits": [
+    [
+     "Spellcasting",
+     "The acolyte is a 1st-level spellcaster using Wisdom (spell save DC 12, +4 to hit with spell attacks), with these cleric spells prepared. Cantrips (at will): light, sacred flame, thaumaturgy. 1st level (3 slots): bless, cure wounds, sanctuary."
+    ]
+   ],
+   "actions": [
+    [
+     "Club",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 12,
+    "attackBonus": 4,
+    "casterLevel": 1,
+    "atWill": [
+     "light",
+     "sacred flame",
+     "thaumaturgy"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 3,
+      "spells": [
+       "bless",
+       "cure wounds",
+       "sanctuary"
+      ]
+     }
+    }
+   }
+  },
+  "Archmage": {
+   "summary": "Archmages are powerful, usually reclusive wizards devoted to the study of magic, often found in towers or other isolated retreats. They protect themselves with layers of defensive spells before any fight.",
+   "traits": [
+    [
+     "Magic Resistance",
+     "The archmage has advantage on saving throws against spells and other magical effects."
+    ],
+    [
+     "Spellcasting",
+     "The archmage is an 18th-level spellcaster using Intelligence (spell save DC 17, +9 to hit with spell attacks). It can cast disguise self and invisibility at will and has these wizard spells prepared. Cantrips (at will): fire bolt, light, mage hand, prestidigitation, shocking grasp. 1st level (4 slots): detect magic, identify, mage armor*, magic missile. 2nd level (3 slots): detect thoughts, mirror image, misty step. 3rd level (3 slots): counterspell, fly, lightning bolt. 4th level (3 slots): banishment, fire shield, stoneskin*. 5th level (3 slots): cone of cold, scrying, wall of force. 6th level (1 slot): globe of invulnerability. 7th level (1 slot): teleport. 8th level (1 slot): mind blank*. 9th level (1 slot): time stop. *The archmage casts these spells on itself before combat."
+    ]
+   ],
+   "actions": [
+    [
+     "Dagger",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 17,
+    "attackBonus": 9,
+    "casterLevel": 18,
+    "atWill": [
+     "disguise self",
+     "invisibility",
+     "fire bolt",
+     "light",
+     "mage hand",
+     "prestidigitation",
+     "shocking grasp"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "detect magic",
+       "identify",
+       "mage armor",
+       "magic missile"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "detect thoughts",
+       "mirror image",
+       "misty step"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "counterspell",
+       "fly",
+       "lightning bolt"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "banishment",
+       "fire shield",
+       "stoneskin"
+      ]
+     },
+     "5": {
+      "slots": 3,
+      "spells": [
+       "cone of cold",
+       "scrying",
+       "wall of force"
+      ]
+     },
+     "6": {
+      "slots": 1,
+      "spells": [
+       "globe of invulnerability"
+      ]
+     },
+     "7": {
+      "slots": 1,
+      "spells": [
+       "teleport"
+      ]
+     },
+     "8": {
+      "slots": 1,
+      "spells": [
+       "mind blank"
+      ]
+     },
+     "9": {
+      "slots": 1,
+      "spells": [
+       "time stop"
+      ]
+     }
+    }
+   },
+   "_spellAccept": [
+    "atWill ['fire bolt', 'light', 'mage hand', 'prestidigitation', 'shocking grasp'] vs ['disguise self', 'invisibility', 'fire bolt', 'light', 'mage hand', 'prestidigitation', 'shocking grasp']",
+    "slot 9 {'slots': 1, 'spells': ['time stop *The archmage casts these spells on itself before combat']} vs {'slots': 1, 'spells': ['time stop']}"
+   ]
+  },
+  "Assassin": {
+   "summary": "Assassins are remorseless killers trained in the use of poison, hired by nobles, guildmasters, rulers and anyone else who can pay. They strike first and from hiding.",
+   "traits": [
+    [
+     "Assassinate",
+     "During its first turn, the assassin has advantage on attack rolls against any creature that hasn't taken a turn, and any hit it scores against a surprised creature is a critical hit."
+    ],
+    [
+     "Evasion",
+     "When the assassin is subjected to an effect that allows a Dexterity saving throw for half damage, it takes no damage on a success and only half damage on a failure."
+    ],
+    [
+     "Sneak Attack (1/Turn)",
+     "The assassin deals an extra 4d6 damage when it hits with a weapon attack and has advantage on the roll, or when the target is within 5 feet of an ally of the assassin that isn't incapacitated and the assassin doesn't have disadvantage on the roll."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The assassin makes two shortsword attacks."
+    ],
+    [
+     "Shortsword",
+     null,
+     {
+      "extra": "the target must make a DC 15 Constitution saving throw, taking 7d6 poison damage on a failure or half as much on a success"
+     }
+    ],
+    [
+     "Light Crossbow",
+     null,
+     {
+      "extra": "the target must make a DC 15 Constitution saving throw, taking 7d6 poison damage on a failure or half as much on a success"
+     }
+    ]
+   ]
+  },
+  "Bandit": {
+   "summary": "Bandits are outlaws who rob travellers in gangs, usually led by a thug, veteran or spellcaster. Not all are evil; hunger and poverty drive many to crime.",
+   "traits": [],
+   "actions": [
+    [
+     "Scimitar",
+     null
+    ],
+    [
+     "Light Crossbow",
+     null
+    ]
+   ]
+  },
+  "Bandit Captain": {
+   "summary": "Bandit captains keep their gangs in line through force of personality, cunning and a silver tongue; pirate captains are the same at sea, with a ship to command. They crave infamy, and a prisoner who flatters their vanity is likelier to be treated fairly.",
+   "traits": [],
+   "actions": [
+    [
+     "Multiattack",
+     "The captain makes three melee attacks: two with its scimitar and one with its dagger. Or it makes two ranged attacks with its daggers."
+    ],
+    [
+     "Scimitar",
+     null
+    ],
+    [
+     "Dagger",
+     null
+    ]
+   ],
+   "reactions": [
+    [
+     "Parry",
+     "The captain adds 2 to its AC against one melee attack that would hit it. It must see the attacker and be wielding a melee weapon."
+    ]
+   ]
+  },
+  "Berserker": {
+   "summary": "Berserkers are warriors from wild lands who gather in war parties and seek out battle wherever they can find it. They fight with reckless fury, ignoring their own defence.",
+   "traits": [
+    [
+     "Reckless",
+     "At the start of its turn, the berserker can gain advantage on all its melee weapon attack rolls that turn, but attack rolls against it have advantage until the start of its next turn."
+    ]
+   ],
+   "actions": [
+    [
+     "Greataxe",
+     null
+    ]
+   ]
+  },
+  "Commoner": {
+   "summary": "Commoners are the ordinary folk of the world: peasants, serfs, servants, pilgrims, merchants, artisans and hermits.",
+   "traits": [],
+   "actions": [
+    [
+     "Club",
+     null
+    ]
+   ]
+  },
+  "Cultist": {
+   "summary": "Cultists swear loyalty to dark powers such as elemental princes, demon lords or archdevils, usually hiding their allegiance to avoid punishment. Unlike evil acolytes, they often show signs of madness.",
+   "traits": [
+    [
+     "Dark Devotion",
+     "The cultist has advantage on saving throws against being charmed or frightened."
+    ]
+   ],
+   "actions": [
+    [
+     "Scimitar",
+     null
+    ]
+   ]
+  },
+  "Cult Fanatic": {
+   "summary": "Cult fanatics are the leaders of cults, using divine magic and charisma to bend followers to their will. Many are insane, driven by visions of their dark masters.",
+   "traits": [
+    [
+     "Dark Devotion",
+     "The fanatic has advantage on saving throws against being charmed or frightened."
+    ],
+    [
+     "Spellcasting",
+     "The fanatic is a 4th-level spellcaster using Wisdom (spell save DC 11, +3 to hit with spell attacks), with these cleric spells prepared. Cantrips (at will): light, sacred flame, thaumaturgy. 1st level (4 slots): command, inflict wounds, shield of faith. 2nd level (3 slots): hold person, spiritual weapon."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The fanatic makes two melee attacks."
+    ],
+    [
+     "Dagger",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 11,
+    "attackBonus": 3,
+    "casterLevel": 4,
+    "atWill": [
+     "light",
+     "sacred flame",
+     "thaumaturgy"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "command",
+       "inflict wounds",
+       "shield of faith"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "hold person",
+       "spiritual weapon"
+      ]
+     }
+    }
+   }
+  },
+  "Druid": {
+   "summary": "Druids live in forests and other remote wilds, protecting nature from monsters and the spread of civilization. Some serve as tribal shamans who heal the sick, pray to animal spirits and give spiritual guidance.",
+   "traits": [
+    [
+     "Spellcasting",
+     "The druid is a 4th-level spellcaster using Wisdom (spell save DC 12, +4 to hit with spell attacks), with these druid spells prepared. Cantrips (at will): druidcraft, produce flame, shillelagh. 1st level (4 slots): entangle, longstrider, speak with animals, thunderwave. 2nd level (3 slots): animal messenger, barkskin."
+    ]
+   ],
+   "actions": [
+    [
+     "Quarterstaff",
+     null,
+     {
+      "extra": "with shillelagh the attack is +4 to hit, and with shillelagh or if wielded with two hands it deals 1d8 bludgeoning damage instead"
+     }
+    ]
+   ],
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 12,
+    "attackBonus": 4,
+    "casterLevel": 4,
+    "atWill": [
+     "druidcraft",
+     "produce flame",
+     "shillelagh"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "entangle",
+       "longstrider",
+       "speak with animals",
+       "thunderwave"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "animal messenger",
+       "barkskin"
+      ]
+     }
+    }
+   }
+  },
+  "Gladiator": {
+   "summary": "Gladiators fight for the entertainment of crowds in arenas, some as slaves and others as celebrated professionals. They are brave, brutal and skilled at turning aside blows.",
+   "traits": [
+    [
+     "Brave",
+     "The gladiator has advantage on saving throws against being frightened."
+    ],
+    [
+     "Brute",
+     "A melee weapon deals one extra die of its damage when the gladiator hits with it (included in the attack)."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The gladiator makes three melee attacks or two ranged attacks."
+    ],
+    [
+     "Spear",
+     null
+    ],
+    [
+     "Shield Bash",
+     null,
+     {
+      "extra": "a Medium or smaller creature must succeed on a DC 15 Strength saving throw or be knocked prone",
+      "saveEffect": "knocked prone"
+     }
+    ]
+   ],
+   "reactions": [
+    [
+     "Parry",
+     "The gladiator adds 3 to its AC against one melee attack that would hit it. It must see the attacker and be wielding a melee weapon."
+    ]
+   ]
+  },
+  "Guard": {
+   "summary": "Guards are the city watch, the sentries of citadels and walled towns, and the bodyguards of merchants and nobles.",
+   "traits": [],
+   "actions": [
+    [
+     "Spear",
+     null
+    ]
+   ]
+  },
+  "Knight": {
+   "summary": "Knights are warriors sworn to serve rulers, religious orders or noble causes, and their alignment shapes how faithfully they keep their oaths. They often travel with squires and hirelings.",
+   "traits": [
+    [
+     "Brave",
+     "The knight has advantage on saving throws against being frightened."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The knight makes two melee attacks."
+    ],
+    [
+     "Greatsword",
+     null
+    ],
+    [
+     "Heavy Crossbow",
+     null
+    ],
+    [
+     "Leadership (Recharges after a Short or Long Rest)",
+     "For 1 minute, whenever a non-hostile creature the knight can see within 30 feet makes an attack roll or saving throw, the knight can call out a command or warning. If the creature can hear and understand the knight, it adds a d4 to the roll. A creature can benefit from only one Leadership die at a time, and the effect ends if the knight is incapacitated."
+    ]
+   ],
+   "reactions": [
+    [
+     "Parry",
+     "The knight adds 2 to its AC against one melee attack that would hit it. It must see the attacker and be wielding a melee weapon."
+    ]
+   ]
+  },
+  "Mage": {
+   "summary": "Mages devote their lives to the study and practice of magic. Good mages advise rulers and the powerful, while evil ones work in isolation on unspeakable experiments.",
+   "traits": [
+    [
+     "Spellcasting",
+     "The mage is a 9th-level spellcaster using Intelligence (spell save DC 14, +6 to hit with spell attacks), with these wizard spells prepared. Cantrips (at will): fire bolt, light, mage hand, prestidigitation. 1st level (4 slots): detect magic, mage armor, magic missile, shield. 2nd level (3 slots): misty step, suggestion. 3rd level (3 slots): counterspell, fireball, fly. 4th level (3 slots): greater invisibility, ice storm. 5th level (1 slot): cone of cold."
+    ]
+   ],
+   "actions": [
+    [
+     "Dagger",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "int",
+    "dc": 14,
+    "attackBonus": 6,
+    "casterLevel": 9,
+    "atWill": [
+     "fire bolt",
+     "light",
+     "mage hand",
+     "prestidigitation"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "detect magic",
+       "mage armor",
+       "magic missile",
+       "shield"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "misty step",
+       "suggestion"
+      ]
+     },
+     "3": {
+      "slots": 3,
+      "spells": [
+       "counterspell",
+       "fireball",
+       "fly"
+      ]
+     },
+     "4": {
+      "slots": 3,
+      "spells": [
+       "greater invisibility",
+       "ice storm"
+      ]
+     },
+     "5": {
+      "slots": 1,
+      "spells": [
+       "cone of cold"
+      ]
+     }
+    }
+   }
+  },
+  "Noble": {
+   "summary": "Nobles are members of the upper class whose wealth and connections can make them as powerful as monarchs or generals. They travel with guards and servants; the same statistics serve for courtiers of common birth.",
+   "traits": [],
+   "actions": [
+    [
+     "Rapier",
+     null
+    ]
+   ],
+   "reactions": [
+    [
+     "Parry",
+     "The noble adds 2 to its AC against one melee attack that would hit it. It must see the attacker and be wielding a melee weapon."
+    ]
+   ]
+  },
+  "Priest": {
+   "summary": "Priests serve gods and temples, bringing their deity's teachings and divine magic to the faithful. They can channel spell slots into radiant power in combat.",
+   "traits": [
+    [
+     "Divine Eminence",
+     "As a bonus action, the priest can spend a spell slot to make its melee weapon attacks deal an extra 3d6 radiant damage on a hit until the end of the turn. The extra damage rises by 1d6 for each slot level above 1st."
+    ],
+    [
+     "Spellcasting",
+     "The priest is a 5th-level spellcaster using Wisdom (spell save DC 13, +5 to hit with spell attacks), with these cleric spells prepared. Cantrips (at will): light, sacred flame, thaumaturgy. 1st level (4 slots): cure wounds, guiding bolt, sanctuary. 2nd level (3 slots): lesser restoration, spiritual weapon. 3rd level (2 slots): dispel magic, spirit guardians."
+    ]
+   ],
+   "actions": [
+    [
+     "Mace",
+     null
+    ]
+   ],
+   "spellcasting": {
+    "ability": "wis",
+    "dc": 13,
+    "attackBonus": 5,
+    "casterLevel": 5,
+    "atWill": [
+     "light",
+     "sacred flame",
+     "thaumaturgy"
+    ],
+    "bySlotLevel": {
+     "1": {
+      "slots": 4,
+      "spells": [
+       "cure wounds",
+       "guiding bolt",
+       "sanctuary"
+      ]
+     },
+     "2": {
+      "slots": 3,
+      "spells": [
+       "lesser restoration",
+       "spiritual weapon"
+      ]
+     },
+     "3": {
+      "slots": 2,
+      "spells": [
+       "dispel magic",
+       "spirit guardians"
+      ]
+     }
+    }
+   }
+  },
+  "Scout": {
+   "summary": "Scouts are skilled hunters and trackers who hire out their services. Most hunt game, but some work as bounty hunters, guides or military scouts.",
+   "traits": [
+    [
+     "Keen Hearing and Sight",
+     "The scout has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The scout makes two melee attacks or two ranged attacks."
+    ],
+    [
+     "Shortsword",
+     null
+    ],
+    [
+     "Longbow",
+     null
+    ]
+   ]
+  },
+  "Spy": {
+   "summary": "Spies gather secrets for rulers, nobles, merchants and guildmasters in a world of ruthless politics. A loyal spy would rather die than reveal what could compromise it or its employer.",
+   "traits": [
+    [
+     "Cunning Action",
+     "On each of its turns, the spy can use a bonus action to take the Dash, Disengage or Hide action."
+    ],
+    [
+     "Sneak Attack (1/Turn)",
+     "The spy deals an extra 2d6 damage when it hits with a weapon attack and has advantage on the roll, or when the target is within 5 feet of an ally of the spy that isn't incapacitated and the spy doesn't have disadvantage on the roll."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The spy makes two melee attacks."
+    ],
+    [
+     "Shortsword",
+     null
+    ],
+    [
+     "Hand Crossbow",
+     null
+    ]
+   ]
+  },
+  "Thug": {
+   "summary": "Thugs are ruthless enforcers who intimidate and hurt people for money, with few scruples. They work best in groups.",
+   "traits": [
+    [
+     "Pack Tactics",
+     "The thug has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ]
+   ],
+   "actions": [
+    [
+     "Multiattack",
+     "The thug makes two melee attacks."
+    ],
+    [
+     "Mace",
+     null
+    ],
+    [
+     "Heavy Crossbow",
+     null
+    ]
+   ]
+  },
+  "Tribal Warrior": {
+   "summary": "Tribal warriors live beyond civilization, mostly by fishing and hunting. Each tribe follows its chief, who is its greatest or oldest warrior or a member blessed by the gods.",
+   "traits": [
+    [
+     "Pack Tactics",
+     "The warrior has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of that creature and isn't incapacitated."
+    ]
+   ],
+   "actions": [
+    [
+     "Spear",
+     null
+    ]
+   ]
+  },
+  "Veteran": {
+   "summary": "Veterans are seasoned professional fighters, such as retired soldiers, mercenaries or bodyguards, who have survived many battles.",
+   "traits": [],
+   "actions": [
+    [
+     "Multiattack",
+     "The veteran makes two longsword attacks. If it has a shortsword drawn, it can also make a shortsword attack."
+    ],
+    [
+     "Longsword",
+     null
+    ],
+    [
+     "Shortsword",
+     null
+    ],
+    [
+     "Heavy Crossbow",
+     null
+    ]
+   ]
+  }
+ },
+ "anchors": {
+  "Sahuagin Baron|Limited Amphibiousness": "Limi.ted Amphibiousness",
+  "Tarrasque|Legendary Resistance (3/Day)": "Legendary Resistance (3/day)",
+  "Treant|Animate Trees (1/Day)": "Animate Trees (1/day)",
+  "Unicorn|Healing Touch (3/Day)": "Healing Touch (3/day)",
+  "Unicorn|Teleport (1/Day)": "Teleport (1/day)",
+  "Vampire|Legendary Resistance (3/Day)": "Legendary Resistance (3/day)",
+  "Vampire|Children of the Night (1/Day)": "Children of the Night (1/day)",
+  "Phase Spider|Ethereal Jaunt": "Ethereal jaunt"
+ },
+ "lairs": {
+  "Androsphinx": {
+   "actions": [
+    [
+     "Reroll initiative",
+     "Time shifts so that every creature in the lair must reroll initiative; the sphinx may choose not to."
+    ],
+    [
+     "Age shift",
+     "Each creature in the lair must succeed on a DC 15 Constitution save or become 1d20 years older or younger (the sphinx's choice), though never younger than 1 year old. A greater restoration spell restores a creature's true age."
+    ],
+    [
+     "Time slip",
+     "Everything in the lair moves up to 10 years forward or back in time (the sphinx's choice); only the sphinx notices at once. A wish spell can return the caster and up to seven creatures it designates to their own time."
+    ],
+    [
+     "Planar shift",
+     "The sphinx moves itself and up to seven other creatures it can see in its lair to another plane. Outside its lair it can't use lair actions, but it can return as a bonus action on its turn, bringing up to seven creatures with it."
+    ]
+   ],
+   "regionalEffects": []
+  },
+  "Gynosphinx": {
+   "actions": [
+    [
+     "Reroll initiative",
+     "Time shifts so that every creature in the lair must reroll initiative; the sphinx may choose not to."
+    ],
+    [
+     "Age shift",
+     "Each creature in the lair must succeed on a DC 15 Constitution save or become 1d20 years older or younger (the sphinx's choice), though never younger than 1 year old. A greater restoration spell restores a creature's true age."
+    ],
+    [
+     "Time slip",
+     "Everything in the lair moves up to 10 years forward or back in time (the sphinx's choice); only the sphinx notices at once. A wish spell can return the caster and up to seven creatures it designates to their own time."
+    ],
+    [
+     "Planar shift",
+     "The sphinx moves itself and up to seven other creatures it can see in its lair to another plane. Outside its lair it can't use lair actions, but it can return as a bonus action on its turn, bringing up to seven creatures with it."
+    ]
+   ],
+   "regionalEffects": []
+  },
+  "Unicorn": {
+   "actions": [],
+   "regionalEffects": [
+    [
+     "No open flame",
+     "Nonmagical open flames go out in the unicorn's domain: torches and campfires won't burn, though closed lanterns still work."
+    ],
+    [
+     "Hidden natives",
+     "Creatures native to the domain have advantage on Dexterity (Stealth) checks made to hide."
+    ],
+    [
+     "Maximum healing",
+     "When a good-aligned creature uses a spell or magical effect to restore hit points to another good-aligned creature, the target regains the maximum possible."
+    ],
+    [
+     "Curses suppressed",
+     "Curses affecting any good-aligned creature are suppressed."
+    ]
+   ]
+  },
+  "Vampire": {
+   "actions": [],
+   "regionalEffects": [
+    [
+     "Vermin",
+     "Bats, rats and wolves become noticeably more numerous in the region."
+    ],
+    [
+     "Withering plants",
+     "Plants within 500 feet of the lair wither, their stems and branches twisting and growing thorns."
+    ],
+    [
+     "Living shadows",
+     "Shadows within 500 feet of the lair look unnaturally gaunt and sometimes move as if alive."
+    ],
+    [
+     "Creeping fog",
+     "A fog clings to the ground within 500 feet of the lair, sometimes forming eerie shapes such as grasping claws or writhing serpents."
+    ]
+   ]
+  }
+ },
+ "variants": {
+  "Poltergeist": {
+   "of": "Specter",
+   "page": 280,
+   "aliases": [],
+   "set": {
+    "cr": "2",
+    "xp": 450,
+    "summary": "A poltergeist is a different kind of specter: the confused, invisible spirit of someone with no idea how they died. It vents its rage by hurling creatures and objects with the power of its shattered mind."
+   },
+   "addTraits": [
+    [
+     "Invisibility",
+     "The poltergeist is invisible."
+    ]
+   ],
+   "dropActions": [
+    "Life Drain"
+   ],
+   "addActions": [
+    [
+     "Forceful Slam",
+     "Melee weapon attack, +4 to hit, reach 5 ft., one creature. Hit: 3d6 force damage.",
+     {
+      "attack": {
+       "kind": "melee",
+       "toHit": 4,
+       "reach": "5 ft.",
+       "damage": [
+        {
+         "dice": "3d6",
+         "type": "force"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     "Telekinetic Thrust",
+     "The poltergeist targets a creature or unattended object within 30 feet. A creature must be Medium or smaller, and an object can weigh up to 150 pounds. Against a creature, the poltergeist makes a Charisma check contested by the target's Strength check; if it wins, it hurls the target up to 30 feet in any direction, including upward, and a target that hits a hard surface or heavy object takes 1d6 damage per 10 feet moved. An object that isn't worn or carried is hurled up to 30 feet in any direction, and the poltergeist can use it as a ranged weapon against one creature along its path (+4 to hit), dealing 2d4 bludgeoning damage on a hit."
+    ]
+   ]
+  },
+  "Cave Bear": {
+   "of": "Polar Bear",
+   "page": 335,
+   "aliases": [],
+   "set": {
+    "senses": [
+     "darkvision 60 ft."
+    ],
+    "summary": "Cave bears are bears adapted to life underground, eating lichen and blind fish. These ill-tempered behemoths have coarse, dark hair and darkvision, and otherwise share the polar bear's statistics."
+   }
+  },
+  "Swarm of Beetles": {
+   "of": "Swarm of Insects",
+   "page": 339,
+   "aliases": [],
+   "set": {
+    "speed": {
+     "walk": 20,
+     "climb": 20,
+     "burrow": 5
+    },
+    "summary": "A swarm of beetles is a swarm of insects made of beetles, which gives it a burrowing speed of 5 feet."
+   }
+  },
+  "Swarm of Centipedes": {
+   "of": "Swarm of Insects",
+   "page": 339,
+   "aliases": [],
+   "set": {
+    "summary": "A swarm of centipedes is a swarm of insects made of centipedes, whose bites can leave a fallen victim paralyzed."
+   },
+   "addTraits": [
+    [
+     "Centipede Poison",
+     "A creature reduced to 0 hit points by the swarm is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned this way."
+    ]
+   ]
+  },
+  "Swarm of Spiders": {
+   "of": "Swarm of Insects",
+   "page": 339,
+   "aliases": [],
+   "set": {
+    "summary": "A swarm of spiders is a swarm of insects made of spiders, which climb walls and sense movement through webs."
+   },
+   "addTraits": [
+    [
+     "Spider Climb",
+     "The swarm can climb difficult surfaces, even upside down on ceilings, without an ability check."
+    ],
+    [
+     "Web Sense",
+     "While in contact with a web, the swarm knows the exact location of any other creature touching the same web."
+    ],
+    [
+     "Web Walker",
+     "The swarm ignores movement restrictions caused by webbing."
+    ]
+   ]
+  },
+  "Swarm of Wasps": {
+   "of": "Swarm of Insects",
+   "page": 339,
+   "aliases": [],
+   "set": {
+    "speed": {
+     "walk": 5,
+     "fly": 30
+    },
+    "summary": "A swarm of wasps is a swarm of insects made of wasps, which fly rather than climb."
+   }
+  }
+ }
+}
