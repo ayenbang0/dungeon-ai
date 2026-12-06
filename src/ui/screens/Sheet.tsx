@@ -6,6 +6,7 @@ import type { Ability } from "../../data/schema.js";
 import type { GameData } from "../../engine/data.js";
 import { type Character, armorClass, proficiency, resolveRaceBonuses, saveBonus, skillBonus } from "../../engine/character.js";
 import { characterSenses } from "../../engine/combat.js";
+import { type OptionKind, findOption, isManeuverName, optionScopeLabel } from "../../engine/classOptions.js";
 import { SKILLS, XP_FOR_LEVEL, abilityMod } from "../../engine/tables.js";
 import { useKeys, Frame, useScreenSize } from "../components.js";
 import { useSvc } from "../services.js";
@@ -28,7 +29,15 @@ export function sheetRows(data: GameData, ch: Character): SheetRow[] {
   const cls = data.classes.find(ch.className);
   for (const f of cls?.features ?? []) if (f.level <= ch.level && ch.features.includes(f.name)) out.push({ group: "Class", name: `${f.name} (L${f.level})`, text: f.text });
   const sub = ch.subclassName ? data.subclasses.find(ch.subclassName) : undefined;
-  for (const f of sub?.features ?? []) if (f.level <= ch.level) out.push({ group: "Subclass", name: `${f.name} (L${f.level})`, text: f.text });
+  for (const f of sub?.features ?? []) if (f.level <= ch.level && !isManeuverName(data, f.name)) out.push({ group: "Subclass", name: `${f.name} (L${f.level})`, text: f.text });
+  // Chosen class options (classOptions.ts), with how much of each the tactical engine plays out.
+  const optRows: [OptionKind, string, string[]][] = [["pact", "Pact", ch.pactBoon ? [ch.pactBoon] : []], ["metamagic", "Metamagic", ch.metamagic ?? []], ["invocation", "Invocation", ch.invocations ?? []], ["maneuver", "Maneuver", ch.maneuvers ?? []]];
+  for (const [kind, label, names] of optRows) for (const n of names) {
+    const o = findOption(data, kind, n);
+    const scope = o ? optionScopeLabel(o) : "";
+    const cost = kind === "metamagic" && o?.cost !== undefined ? ` (${o.cost < 0 ? "spell level" : o.cost} SP)` : "";
+    out.push({ group: kind === "maneuver" ? "Subclass" : "Class", name: `${label}: ${kind === "pact" ? `Pact of the ${n}` : n}${cost}${scope ? ` [${scope}]` : ""}`, text: o?.text ?? n });
+  }
   if (ch.fightingStyle) out.push({ group: "Class", name: `Fighting style: ${ch.fightingStyle}`, text: STYLE_TEXT[ch.fightingStyle as FightingStyle] ?? ch.fightingStyle });
   const anc = characterAncestry(data, ch);
   if (anc) out.push({ group: "Race", name: `Ancestry: ${anc.dragon} dragon`, text: `Breath weapon: ${anc.damage} damage in a ${anc.shape === "line" ? "5 by 30 ft. line" : "15 ft. cone"}, ${anc.save.toUpperCase()} save for half. Resistance to ${anc.damage} damage.` });
@@ -60,6 +69,8 @@ export function Sheet(props: { api: GameApi }): ReactNode {
   const [who, setWho] = useState(0);
   const [scroll, setScroll] = useState(0);
   const ch = (gs.party[Math.min(who, gs.party.length - 1)] ?? gs.party[0]) as Character;
+  // During a fight the hero's combatant may be in a Wild Shape form; the sheet shows it above the normal numbers.
+  const shaped = gs.combat?.combatants.find((c) => c.side === "party" && c.ref === ch.id && c.wildShape);
   useKeys((input, key) => {
     if (key.escape || input === "c" || input === "C" || input === "q") { api.close(); return; }
     if (key.tab || key.rightArrow) { setWho((w) => (w + 1) % gs.party.length); setScroll(0); return; }
@@ -82,7 +93,8 @@ export function Sheet(props: { api: GameApi }): ReactNode {
   return (
     <Frame title={`${ch.name}${ch.companion ? " (companion)" : ""}`} g={g} width={width} height={height} footer={[["Tab", "next member"], ["up/down", "read traits and features"], ["Esc", "back"]]}>
       <Text wrap="truncate"><Text bold color="whiteBright">{`Level ${ch.level} ${ch.raceName} ${ch.className}${ch.subclassName ? ` (${ch.subclassName})` : ""}`}</Text><Text color="gray">{`  ${ch.backgroundName}  XP ${ch.xp}${next ? `/${next}` : ""}`}</Text></Text>
-      <Text wrap="truncate"><Text color="green">{`HP ${ch.hp.current}/${ch.hp.max}${ch.hp.temp ? ` +${ch.hp.temp}` : ""}`}</Text><Text>{`  AC ${armorClass(data, ch)}  Speed ${speed} ft  Proficiency ${signed(proficiency(ch))}  Hit dice ${ch.hitDiceLeft}/${ch.level}`}</Text><Text color="gray">{senses.darkvision ? `  Darkvision ${senses.darkvision} ft` : ""}</Text></Text>
+      {shaped ? <Text wrap="truncate" color="greenBright">{`In Wild Shape as a ${shaped.wildShape?.form} (${shaped.hp}/${shaped.maxHp} HP, AC ${shaped.ac}); normal form ${shaped.wildShape?.normal.hp}/${shaped.wildShape?.normal.maxHp} HP.`}</Text> : null}
+      <Text wrap="truncate"><Text color="green">{`HP ${ch.hp.current}/${ch.hp.max}${ch.hp.temp ? ` +${ch.hp.temp}` : ""}`}</Text><Text>{`  AC ${armorClass(data, ch)}  Speed ${speed} ft  Proficiency ${signed(proficiency(ch))}  Hit dice ${ch.hitDiceLeft}/${ch.level}`}</Text><Text color="gray">{senses.darkvision ? `  Darkvision ${senses.darkvision} ft` : ""}{senses.devilsSight ? `  Devil's Sight ${senses.devilsSight} ft` : ""}</Text></Text>
       <Box flexDirection="row" marginTop={1}>
         <Box flexDirection="column" width={colW}>
           <Text bold color="cyanBright">Abilities   (save)</Text>

@@ -5,7 +5,7 @@
  * --ascii swaps box-drawing and block glyphs for plain ASCII where the font lacks them).
  */
 import { render } from "ink";
-import { PROVIDER_IDS, type ProviderId } from "./ai/index.js";
+import { normalizeProviderId, PROVIDER_IDS, type ProviderId } from "./ai/index.js";
 import { loadGameData } from "./engine/data.js";
 import { gameDataDir, packageVersion } from "./paths.js";
 import { App } from "./ui/App.js";
@@ -18,6 +18,7 @@ Options:
   --ascii            plain ASCII glyphs (for terminals or fonts without box drawing)
   --seed <text>      seed for the next new game (same seed, same dungeon)
   --provider <id>    game master for this session: ${PROVIDER_IDS.join(", ")}
+                     (underscores also work, e.g. anthropic_key)
   --new              go straight to creating a new hero
   --help, -h         show this help
   --version, -v      show the version
@@ -42,8 +43,9 @@ export function parseFlags(argv: readonly string[]): Flags {
       case "--seed": f.seed = value(); break;
       case "--provider": {
         const v = value();
-        if (!(PROVIDER_IDS as readonly string[]).includes(v)) throw new Error(`unknown provider "${v}" (choose from ${PROVIDER_IDS.join(", ")})`);
-        f.provider = v as ProviderId;
+        const id = normalizeProviderId(v);
+        if (!id) throw new Error(`unknown provider "${v}" (choose from ${PROVIDER_IDS.join(", ")})`);
+        f.provider = id;
         break;
       }
       case "--new": f.newGame = true; break;
@@ -83,4 +85,5 @@ async function main(): Promise<void> {
   await app.waitUntilExit();
 }
 
-void main();
+// Importing this module (tests read parseFlags) must not start the game.
+if (!process.env["VITEST"]) void main();

@@ -63,6 +63,10 @@ export function ExploreSide(props: { data: GameData; gs: GameState; g: Glyphs; w
 
 function conditionsOf(c: Combatant): string {
   const names: string[] = c.conditions.map((x) => x.name);
+  if (c.wildShape) names.unshift(`${c.wildShape.form.toLowerCase()} form`);
+  const star = c.effects.find((e) => e.startsWith("starry:"));
+  if (star) names.push(`starry ${star.slice("starry:".length)}`);
+  if (c.effects.some((e) => e.startsWith("symbiotic:"))) names.push("symbiotic entity");
   if (c.hp <= 0 && !c.dead) names.unshift(c.stable ? "stable" : `dying (saves ${c.deathSaves.success} ok, ${c.deathSaves.failure} failed)`);
   if (c.concentration) names.push(`conc. ${c.concentration.spell}`);
   if (c.hiddenStealth !== undefined) names.push("hidden");

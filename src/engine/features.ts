@@ -1,7 +1,7 @@
 /**
  * Class and race features used as combat actions: Second Wind, Action Surge, Rage, Reckless Attack, Cunning Action, Martial Arts,
  * Flurry of Blows, Patient Defense, Step of the Wind, Stunning Strike, Divine Smite, Lay on Hands, Turn Undead, Bardic Inspiration,
- * two-weapon fighting, Font of Magic and the dragonborn Breath Weapon. One job: say which of these a combatant can use right now
+ * two-weapon fighting, Font of Magic and the dragonborn Breath Weapon; Wild Shape and its circle features come from wildshape.ts. One job: say which of these a combatant can use right now
  * (and why not), and carry one out under the same action economy as everything else.
  *
  * Numbers follow the class text in the books: Second Wind 1d10 + fighter level; Rage lasts 1 minute and its damage bonus comes from
@@ -17,11 +17,14 @@ import {
 import { crValue } from "./tables.js";
 import { roll } from "./dice.js";
 import type { Pos } from "./environment.js";
+import { aiWildShapeAfter, aiWildShapeBefore, featureTargetsArrow, useWildShapeFeature, wildShapeRows } from "./wildshape.js";
+import { aiOptionBonus, aiOptionFeint, optionFeatureRows, optionFeatureTargets, useOptionFeature } from "./classCombat.js";
 
 const need = (cond: boolean, msg: string): void => { if (!cond) throw new Error(msg); };
 
 export type FeatureCost = "action" | "bonus" | "free";
-export type FeatureTarget = "none" | "ally" | "foe" | "point";
+/** "beast": the player picks a form (wildshape.ts beastOptions). */
+export type FeatureTarget = "none" | "ally" | "foe" | "point" | "beast";
 
 export interface FeatureRow {
   id: string;
@@ -110,6 +113,9 @@ export function featureRows(ctx: Ctx, s: CombatState, c: Combatant): FeatureRow[
     const n = c.uses["limited:Breath Weapon"] ?? 0;
     rows.push({ id: "breath-weapon", name: "Breath Weapon", cost: "action", target: "point", detail: `${breath.damage[0]?.dice} ${breath.damage[0]?.type}, ${breath.save?.shape} ${breath.save?.areaFeet} ft, DC ${breath.save?.dc} ${breath.save?.ability.toUpperCase()} (${n} left)`, blocked: why(actionOk, [n > 0, "used; returns on a rest"]) });
   }
+  rows.push(...wildShapeRows(ctx, s, c, why));
+  // Eldritch Smite, Repelling Blast, Grasp of Hadar, Battle Master maneuvers (classCombat.ts).
+  rows.push(...optionFeatureRows(s, c, why));
   return rows;
 }
 
@@ -122,12 +128,13 @@ export function featureTargets(s: CombatState, c: Combatant, id: string): Combat
     case "bardic-inspiration": return s.combatants.filter((o) => o.side === c.side && o.id !== c.id && conscious(o) && near(o, 60) && !o.effects.some((e) => e.startsWith("inspired:")));
     case "off-hand": { const o = offHand(c); return o ? enemiesOf(s, c).filter((e) => alive(e) && attackBlockedReason(s, c, e, o) === null) : []; }
     case "martial-arts": case "flurry": { const u = unarmed(c); return u ? enemiesOf(s, c).filter((e) => alive(e) && attackBlockedReason(s, c, e, u) === null) : []; }
-    default: return [];
+    case "starry-arrow": return featureTargetsArrow(s, c);
+    default: return id.startsWith("opt-") ? optionFeatureTargets(s, c, id) : [];
   }
 }
 
 /** Uses feature `id` for `c` (aimed at `targetId` or `point` where the feature needs one). Throws when it is not usable now. */
-export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, aim: { targetId?: string; point?: Pos } = {}): void {
+export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, aim: { targetId?: string; point?: Pos; beast?: string } = {}): void {
   assertTurn(s, c);
   const row = featureRows(ctx, s, c).find((r) => r.id === id);
   need(row !== undefined, `${c.name} cannot use ${id}`);
@@ -232,6 +239,14 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
     }
     default: break;
   }
+  if (id.startsWith("form-ability:")) {
+    // A save ability of the Wild Shape form (an elemental's Whirlwind, Whelm...).
+    need(aim.point !== undefined, `${r.name} needs a direction`);
+    useSaveAbility(ctx, s, c, id.slice("form-ability:".length), aim.point as Pos);
+    return;
+  }
+  if (useWildShapeFeature(ctx, s, c, id, r, aim)) return;
+  if (id.startsWith("opt-")) { useOptionFeature(ctx, s, c, id, aim.targetId); return; }
   const font = /^font-(slot|points)-(\d)$/.exec(id);
   if (font) {
     const lvl = Number(font[2]);
@@ -256,7 +271,7 @@ function toggleFlag(c: Combatant, f: string): void {
 
 // ---------------------------------------------------------------- companion tactics
 
-const tryUse = (ctx: Ctx, s: CombatState, c: Combatant, id: string, aim: { targetId?: string; point?: Pos } = {}): boolean => {
+const tryUse = (ctx: Ctx, s: CombatState, c: Combatant, id: string, aim: { targetId?: string; point?: Pos; beast?: string } = {}): boolean => {
   try { useFeature(ctx, s, c, id, aim); return true; } catch (e) { if (e instanceof Error) return false; throw e; }
 };
 const usable = (ctx: Ctx, s: CombatState, c: Combatant, id: string): boolean => featureRows(ctx, s, c).some((r) => r.id === id && r.blocked === undefined);
@@ -264,7 +279,8 @@ const feetTo = (a: Combatant, b: Combatant): number => Math.max(Math.abs(a.pos.x
 
 /**
  * Companion feature use before acting: heal the badly hurt (Lay on Hands on a downed or bloodied neighbour, Second Wind when
- * bloodied), Turn Undead when undead are close, Rage and Reckless Attack when a foe is within striking distance this turn.
+ * bloodied), Turn Undead when undead are close, Wild Shape and its circle features (wildshape.ts), Rage and Reckless Attack when a
+ * foe is within striking distance this turn.
  * Returns true when it spent the action.
  */
 export function aiFeaturesBefore(ctx: Ctx, s: CombatState, c: Combatant): boolean {
@@ -279,9 +295,11 @@ export function aiFeaturesBefore(ctx: Ctx, s: CombatState, c: Combatant): boolea
     const undead = foes.filter((e) => /undead/.test((ctx.data.monsters.find(e.ref)?.type ?? "").toLowerCase()) && feetTo(c, e) <= 30);
     if (undead.length >= 2 || (undead.length === 1 && (undead[0] as Combatant).hp >= 15)) { if (tryUse(ctx, s, c, "turn-undead")) return true; }
   }
+  if (aiWildShapeBefore(ctx, s, c, (id) => usable(ctx, s, c, id), (id, aim) => tryUse(ctx, s, c, id, aim))) return true;
   const close = foes.some((e) => feetTo(c, e) <= c.turn.movement + 5);
   if (close && usable(ctx, s, c, "rage")) tryUse(ctx, s, c, "rage");
   if (close && usable(ctx, s, c, "reckless") && c.hp > c.maxHp / 2) tryUse(ctx, s, c, "reckless");
+  aiOptionFeint(ctx, s, c);
   return false;
 }
 
@@ -294,12 +312,14 @@ export function aiFeaturesAfter(ctx: Ctx, s: CombatState, c: Combatant, again: (
   const foes = enemiesOf(s, c).filter((e) => conscious(e));
   const hard = foes.reduce((sum, e) => sum + e.hp, 0) > 25 || s.combatants.some((a) => a.side === c.side && !a.dead && a.hp <= 0);
   if (hard && !c.turn.action && usable(ctx, s, c, "action-surge") && tryUse(ctx, s, c, "action-surge")) again();
+  if (!s.over) aiWildShapeAfter(ctx, s, c, (id) => usable(ctx, s, c, id), (id, aim) => tryUse(ctx, s, c, id, aim));
   if (s.over || !c.turn.bonus) return;
   for (const id of [(c.uses["feat:Ki"] ?? 0) >= 2 ? "flurry" : "", "martial-arts", "off-hand"]) {
     if (!id || !usable(ctx, s, c, id)) continue;
     const t = featureTargets(s, c, id).sort((a, b) => a.hp - b.hp)[0];
     if (t && tryUse(ctx, s, c, id, { targetId: t.id })) return;
   }
+  if (aiOptionBonus(ctx, s, c)) return;
   if (usable(ctx, s, c, "bardic-inspiration")) {
     const ally = featureTargets(s, c, "bardic-inspiration").filter((a) => a.kind !== "monster").sort((a, b) => Number(b.kind === "pc") - Number(a.kind === "pc"))[0];
     if (ally) tryUse(ctx, s, c, "bardic-inspiration", { targetId: ally.id });

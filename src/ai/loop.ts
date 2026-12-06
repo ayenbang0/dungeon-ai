@@ -80,7 +80,12 @@ export async function runToolLoop(options: ToolLoopOptions): Promise<ToolLoopRes
       temperature: options.temperature,
       signal: options.signal,
     });
-    transcript.push({ role: "assistant", content: result.text, toolCalls: result.toolCalls });
+    transcript.push({
+      role: "assistant",
+      content: result.text,
+      toolCalls: result.toolCalls,
+      ...(result.providerState !== undefined ? { providerState: result.providerState } : {}),
+    });
     if (result.toolCalls.length === 0) {
       return { text: result.text, toolCalls: executed, rounds, transcript };
     }

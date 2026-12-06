@@ -28,8 +28,10 @@ export interface NarratorOptions {
   /** Null for offline narration (the mock provider counts as offline: it has nothing to say). */
   provider: GmProvider | null;
   store?: MemoryStore;
-  /** Wait at most this long for the provider before narrating offline. */
+  /** Wait at most this long for the provider before narrating offline (default 20 s; 60 s for the CLI providers, which start a process per round). */
   timeoutMs?: number;
+  /** At most this many provider narrations run at once; extra events narrate offline at once (default 2). */
+  maxInFlight?: number;
 }
 
 const firstSentence = (t: string): string => (/^(.+?[.!?])(\s|$)/.exec(t.trim())?.[1] ?? t.trim());
@@ -61,12 +63,16 @@ export class Narrator {
   private readonly provider: GmProvider | null;
   private readonly store?: MemoryStore;
   private readonly timeoutMs: number;
+  private readonly maxInFlight: number;
+  private inFlight = 0;
 
   constructor(o: NarratorOptions) {
     this.data = o.data;
     this.provider = o.provider && o.provider.id !== "mock" ? o.provider : null;
     this.store = o.store;
-    this.timeoutMs = o.timeoutMs ?? 20_000;
+    const cli = this.provider?.id === "claude-code" || this.provider?.id === "openai-via-claude-code";
+    this.timeoutMs = o.timeoutMs ?? (cli ? 60_000 : 20_000);
+    this.maxInFlight = Math.max(1, o.maxInFlight ?? 2);
   }
 
   get online(): boolean { return this.provider !== null; }
@@ -75,6 +81,9 @@ export class Narrator {
   /** Narrates an event. Never rejects: provider errors and timeouts fall back to offline narration (with `error` set). */
   async narrate(e: NarrationEvent, g: GameState): Promise<Narration> {
     if (!this.provider) return { text: this.offline(e, g), source: "offline" };
+    // Rapid events (several rooms in a row) must not pile up requests or CLI processes.
+    if (this.inFlight >= this.maxInFlight) return { text: this.offline(e, g), source: "offline" };
+    this.inFlight += 1;
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), this.timeoutMs);
     try {
@@ -93,6 +102,7 @@ export class Narrator {
       return { text: this.offline(e, g), source: "offline", error: msg };
     } finally {
       clearTimeout(timer);
+      this.inFlight -= 1;
     }
   }
 

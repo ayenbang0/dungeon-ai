@@ -10,9 +10,14 @@
  *   subject x3 / tags x2 / text x1, then BM25 (k1=1.2, b=0.75) per query term.
  * - The BM25 sum is multiplied by an importance boost (1 + 0.15*(importance-1))
  *   and, when currentTurn is given, a recency boost 1/(1+0.05*max(0,currentTurn-lastUsedTurn)).
- * - Guaranteed inclusion: every `legacy` record, and every same-run
- *   (`runId` equal) `quest`/`world-state` record, is placed before all other
- *   records regardless of score. `limit` (default 10) is still respected.
+ * - Guaranteed inclusion: the best-ranked `legacy` records (at most
+ *   MAX_GUARANTEED_LEGACIES, so a long hall of fallen heroes cannot crowd out
+ *   the current run), and every same-run (`runId` equal) `quest`/`world-state`
+ *   record, are placed before all other records regardless of score; further
+ *   legacies compete on score. `limit` (default 10) is still respected.
+ * - When `runId` is given, non-legacy records from other runs score at
+ *   OTHER_RUN_FACTOR of their value: another dungeon's NPCs rarely belong here.
+ * - Each record is tokenized once per call (the corpus can hold ~1000 records).
  * - Ties break by importance desc, lastUsedTurn desc, then id asc, so equal
  *   scores always order identically.
  * - renderForPrompt never exceeds maxChars: whole bullet lines only, or "".
@@ -31,6 +36,10 @@ const TAG_WEIGHT = 2;
 const IMPORTANCE_STEP = 0.15;
 /** Recency decay per turn since lastUsedTurn. */
 const RECENCY_DECAY = 0.05;
+/** Most legacy records guaranteed a place. */
+export const MAX_GUARANTEED_LEGACIES = 3;
+/** Score multiplier for non-legacy records of another run. */
+const OTHER_RUN_FACTOR = 0.5;
 
 /** Small English stopword set dropped before scoring. */
 const STOPWORDS = new Set([
@@ -78,9 +87,13 @@ export function retrieve(store: MemoryStore, query: string, opts: RetrieveOption
   }
   const records = store.all();
   const queryTerms = tokenize(query);
-  const scored = records.map((record) => ({ record, score: scoreRecord(record, queryTerms, records, opts.currentTurn) }));
-  const guaranteed = (r: MemoryRecord): boolean =>
-    r.kind === "legacy" || (opts.runId !== undefined && r.runId === opts.runId && (r.kind === "quest" || r.kind === "world-state"));
+  const tokens = new Map(records.map((r) => [r.id, weightedTokens(r)]));
+  const corpus = buildCorpusStats(records, tokens, queryTerms);
+  const scored = records.map((record) => {
+    let score = scoreRecord(record, queryTerms, tokens.get(record.id) ?? [], corpus, opts.currentTurn);
+    if (opts.runId !== undefined && record.kind !== "legacy" && record.runId !== opts.runId) score *= OTHER_RUN_FACTOR;
+    return { record, score };
+  });
   const byRank = (
     a: { record: MemoryRecord; score: number },
     b: { record: MemoryRecord; score: number },
@@ -89,33 +102,55 @@ export function retrieve(store: MemoryStore, query: string, opts: RetrieveOption
     b.record.importance - a.record.importance ||
     b.record.lastUsedTurn - a.record.lastUsedTurn ||
     (a.record.id < b.record.id ? -1 : a.record.id > b.record.id ? 1 : 0);
-  const first = scored.filter((s) => guaranteed(s.record)).sort(byRank);
-  const rest = scored.filter((s) => !guaranteed(s.record)).sort(byRank);
+  const sameRunCore = (r: MemoryRecord): boolean =>
+    opts.runId !== undefined && r.runId === opts.runId && (r.kind === "quest" || r.kind === "world-state");
+  const legacies = scored.filter((s) => s.record.kind === "legacy").sort(byRank);
+  const guaranteedIds = new Set([
+    ...legacies.slice(0, MAX_GUARANTEED_LEGACIES).map((s) => s.record.id),
+    ...scored.filter((s) => sameRunCore(s.record)).map((s) => s.record.id),
+  ]);
+  const first = scored.filter((s) => guaranteedIds.has(s.record.id)).sort(byRank);
+  const rest = scored.filter((s) => !guaranteedIds.has(s.record.id)).sort(byRank);
   return [...first, ...rest].slice(0, limit).map((s) => s.record);
+}
+
+/** Per-call corpus statistics: average weighted length and document frequency of each query term. */
+interface CorpusStats {
+  readonly size: number;
+  readonly avgLen: number;
+  readonly df: ReadonlyMap<string, number>;
+}
+
+/** Computes CorpusStats in one pass. Pre: `tokens` holds every record's weighted tokens. */
+function buildCorpusStats(records: readonly MemoryRecord[], tokens: ReadonlyMap<string, string[]>, queryTerms: readonly string[]): CorpusStats {
+  const terms = new Set(queryTerms);
+  const df = new Map<string, number>();
+  let total = 0;
+  for (const r of records) {
+    const t = tokens.get(r.id) ?? [];
+    total += t.length;
+    for (const term of new Set(t)) if (terms.has(term)) df.set(term, (df.get(term) ?? 0) + 1);
+  }
+  return { size: records.length, avgLen: records.length > 0 ? total / records.length || 1 : 1, df };
 }
 
 /**
  * BM25-style score of one record against tokenized query terms.
- * Pre: corpus includes record. Post: >= 0; 0 when the query has no tokens.
+ * Pre: corpus stats include record. Post: >= 0; 0 when the query has no tokens.
  */
-function scoreRecord(record: MemoryRecord, queryTerms: string[], corpus: MemoryRecord[], currentTurn: number | undefined): number {
-  if (queryTerms.length === 0 || corpus.length === 0) return 0;
-  const weighted = weightedTokens(record);
+function scoreRecord(record: MemoryRecord, queryTerms: string[], weighted: readonly string[], corpus: CorpusStats, currentTurn: number | undefined): number {
+  if (queryTerms.length === 0 || corpus.size === 0) return 0;
   const docLen = weighted.length;
   if (docLen === 0) return 0;
-  const avgLen = corpus.reduce((sum, r) => sum + weightedTokens(r).length, 0) / corpus.length || 1;
   const counts = new Map<string, number>();
   for (const t of weighted) counts.set(t, (counts.get(t) ?? 0) + 1);
   let sum = 0;
   for (const term of new Set(queryTerms)) {
     const tf = counts.get(term) ?? 0;
     if (tf === 0) continue;
-    let df = 0;
-    for (const other of corpus) {
-      if (weightedTokens(other).includes(term)) df++;
-    }
-    const idf = Math.log(1 + (corpus.length - df + 0.5) / (df + 0.5));
-    sum += (idf * (tf * (K1 + 1))) / (tf + K1 * (1 - B + (B * docLen) / avgLen));
+    const df = corpus.df.get(term) ?? 0;
+    const idf = Math.log(1 + (corpus.size - df + 0.5) / (df + 0.5));
+    sum += (idf * (tf * (K1 + 1))) / (tf + K1 * (1 - B + (B * docLen) / corpus.avgLen));
   }
   const importanceBoost = 1 + IMPORTANCE_STEP * (record.importance - 1);
   const recencyBoost =

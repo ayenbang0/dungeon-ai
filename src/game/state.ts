@@ -5,6 +5,8 @@
 import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Character } from "../engine/character.js";
+import { autoPickClassOptions, normalizeClassOptions } from "../engine/classOptions.js";
+import type { GameData } from "../engine/data.js";
 import type { CombatState, RollEvent } from "../engine/combat.js";
 import type { Layout } from "../engine/dungeon.js";
 import type { LightKind, Pos } from "../engine/environment.js";
@@ -128,7 +130,7 @@ export class SaveError extends Error {
  * Loads the save, or null when there is none. Throws SaveError for an unreadable or incompatible file (never silently discards it).
  * Post: a fight in progress shares the floor's Environment object again (combat mutates the floor it is fought on).
  */
-export function loadGame(dir: string = resolveDataDir()): GameState | null {
+export function loadGame(dir: string = resolveDataDir(), data?: GameData): GameState | null {
   const path = savePath(dir);
   if (!existsSync(path)) return null;
   let g: GameState;
@@ -136,6 +138,8 @@ export function loadGame(dir: string = resolveDataDir()): GameState | null {
   if (typeof g !== "object" || g === null || g.version !== SAVE_VERSION) throw new SaveError(`save file version ${(g as { version?: unknown })?.version} is not ${SAVE_VERSION}`);
   if (!Array.isArray(g.party) || g.party.length === 0 || !g.floor?.layout?.env) throw new SaveError("save file is missing the party or the floor");
   if (g.combat) g.combat.env = g.floor.layout.env;
+  // Saves from before class options: empty Metamagic/invocation/maneuver lists, and Battle Master maneuvers moved out of the features.
+  if (data) for (const ch of g.party) { normalizeClassOptions(data, ch); if (ch.companion) autoPickClassOptions(data, ch); }
   return g;
 }
 

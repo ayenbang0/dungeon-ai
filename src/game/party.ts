@@ -10,6 +10,7 @@ import type { GameData } from "../engine/data.js";
 import { autoEquip, autoSpells, grantStartingEquipment } from "../engine/loadout.js";
 import type { Rng } from "../engine/rng.js";
 import { openPacks } from "./packs.js";
+import { autoPickClassOptions, isManeuverName, normalizeClassOptions } from "../engine/classOptions.js";
 import { SKILLS, STANDARD_ARRAY } from "../engine/tables.js";
 
 /** PHB point-buy costs for scores 8..15. */
@@ -91,6 +92,8 @@ export function buildHero(data: GameData, rng: Rng, c: HeroChoices): Character {
   if (needsFightingStyle(ch)) chooseFightingStyle(data, ch, c.fightingStyle ?? (suggestedFightingStyle(data, ch) as string));
   const ancestries = ancestryOptions(data, ch.raceName);
   if (ancestries.length > 0) chooseAncestry(data, ch, c.ancestry ?? rng.pick(ancestries).dragon);
+  normalizeClassOptions(data, ch);
+  if (ch.companion) autoPickClassOptions(data, ch);
   return ch;
 }
 
@@ -182,6 +185,8 @@ export function autoAdvance(data: GameData, rng: Rng, ch: Character): void {
   autoSpells(data, rng, ch);
   autoEquip(data, ch);
   if (needsFightingStyle(ch)) { const st = suggestedFightingStyle(data, ch); if (st) chooseFightingStyle(data, ch, st); }
+  // Metamagic, pact boon, invocations and maneuvers (classOptions.ts).
+  autoPickClassOptions(data, ch);
 }
 
 /** Records a subclass and adds its features up to the character's level. Throws for a subclass of another class. */
@@ -189,7 +194,8 @@ export function chooseSubclass(data: GameData, ch: Character, subclassName: stri
   const sub = data.subclasses.require(subclassName);
   if (sub.className.toLowerCase() !== ch.className.toLowerCase()) throw new Error(`${sub.name} is not a ${ch.className} subclass`);
   ch.subclassName = sub.name;
-  for (const f of sub.features) if (f.level <= ch.level && !ch.features.includes(f.name)) ch.features.push(f.name);
+  // Battle Master maneuvers are listed as subclass features but are choices (learnOption), not features every Battle Master has.
+  for (const f of sub.features) if (f.level <= ch.level && !ch.features.includes(f.name) && !isManeuverName(data, f.name)) ch.features.push(f.name);
 }
 
 /** Adds the subclass features the character has reached but not yet gained. Returns their names. */
@@ -197,6 +203,6 @@ export function subclassFeaturesAt(data: GameData, ch: Character): string[] {
   if (!ch.subclassName) return [];
   const sub = data.subclasses.find(ch.subclassName);
   const out: string[] = [];
-  for (const f of sub?.features ?? []) if (f.level <= ch.level && !ch.features.includes(f.name)) { ch.features.push(f.name); out.push(f.name); }
+  for (const f of sub?.features ?? []) if (f.level <= ch.level && !ch.features.includes(f.name) && !isManeuverName(data, f.name)) { ch.features.push(f.name); out.push(f.name); }
   return out;
 }

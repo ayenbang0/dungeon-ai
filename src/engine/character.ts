@@ -48,6 +48,14 @@ export interface Character {
   ancestry?: string;
   /** Uses spent of limited-use features since their last refresh ("Rage": 1, "Ki": 3). */
   featureUses?: Record<string, number>;
+  /** Sorcerer Metamagic options known ("Quickened Spell"); absent in saves from before options existed. */
+  metamagic?: string[];
+  /** Warlock Pact Boon ("Blade", "Chain", "Tome", "Talisman"). */
+  pactBoon?: string;
+  /** Warlock Eldritch Invocations known ("Agonizing Blast"). */
+  invocations?: string[];
+  /** Battle Master maneuvers known ("Trip Attack"). */
+  maneuvers?: string[];
 }
 
 export interface CreationChoices {

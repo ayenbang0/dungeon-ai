@@ -19,8 +19,52 @@ import { ProviderHttpError, ProviderParseError } from "./types.js";
 export const ANTHROPIC_DEFAULT_BASE_URL = "https://api.anthropic.com";
 /** API version header the Messages API requires. */
 export const ANTHROPIC_VERSION = "2023-06-01";
-/** Default model when config carries none. */
+/** Default model when config carries none: the current Claude Sonnet. */
 export const ANTHROPIC_DEFAULT_MODEL = "claude-sonnet-5-5";
+
+/**
+ * Current Claude model ids suggested in docs and settings (any id the API
+ * accepts may still be typed in). Sonnet is the default: fast, capable and
+ * moderately priced for short narration; Haiku is the cheapest; Opus and
+ * Fable cost more and are rarely worth it for 2-4 sentence narration.
+ */
+export const ANTHROPIC_MODELS = [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5",
+  "claude-opus-5-5",
+  "claude-fable-5-2",
+] as const;
+
+/**
+ * Models with adaptive thinking on by default that take `output_config.effort`
+ * (Claude 4.6 and later, all Claude 5 models). Older models (Haiku 4.5,
+ * Sonnet 4.5 and earlier) reject `effort`, so it is only sent to these.
+ */
+const EFFORT_MODEL_RE = /^claude-(?:(?:opus|sonnet|fable|mythos|haiku)-5|(?:opus|sonnet)-4-[6-9])/;
+/** Models that reject non-default sampling parameters (`temperature` 400s). */
+const NO_SAMPLING_MODEL_RE = /^claude-(?:(?:opus|sonnet|fable|mythos|haiku)-5|opus-4-[7-9])/;
+/**
+ * Thinking counts toward `max_tokens`, so thinking models get at least this
+ * much room; the narration's length is set by the prompt, not by the cap.
+ */
+const THINKING_MIN_MAX_TOKENS = 2048;
+
+/** Tag on CompletionResult.providerState so only this adapter replays it. */
+interface AnthropicReplay {
+  readonly kind: "anthropic-content";
+  readonly content: readonly unknown[];
+}
+
+function isAnthropicReplay(value: unknown): value is AnthropicReplay {
+  return (
+    typeof value === "object" &&
+    value !== null &&
+    "kind" in value &&
+    value.kind === "anthropic-content" &&
+    "content" in value &&
+    Array.isArray(value.content)
+  );
+}
 
 /** Options for the Anthropic provider. */
 export interface AnthropicOptions {
@@ -80,7 +124,17 @@ export class AnthropicProvider implements GmProvider {
       }
     };
     for (const m of request.messages) {
-      if (m.role === "assistant" && m.toolCalls && m.toolCalls.length > 0) {
+      if (m.role === "assistant" && isAnthropicReplay(m.providerState)) {
+        // Send the assistant turn back exactly as the API returned it (thinking
+        // blocks included, unchanged), as the Messages API requires mid tool loop.
+        const blocks = [...m.providerState.content];
+        const last = messages[messages.length - 1];
+        if (last && last.role === "assistant" && Array.isArray(last.content)) {
+          for (const b of blocks) last.content.push(b);
+        } else {
+          messages.push({ role: "assistant", content: blocks });
+        }
+      } else if (m.role === "assistant" && m.toolCalls && m.toolCalls.length > 0) {
         const blocks: unknown[] = [];
         if (m.content !== "") blocks.push({ type: "text", text: m.content });
         for (const c of m.toolCalls) {
@@ -99,14 +153,20 @@ export class AnthropicProvider implements GmProvider {
           content: m.content,
         });
       } else if (m.role === "assistant") {
-        pushBlock("assistant", { type: "text", text: m.content });
-      } else {
+        // The API rejects empty text blocks.
+        if (m.content !== "") pushBlock("assistant", { type: "text", text: m.content });
+      } else if (m.content !== "") {
         pushBlock("user", { type: "text", text: m.content });
       }
     }
+    const thinks = EFFORT_MODEL_RE.test(this.model);
+    const requested = request.maxTokens ?? 1024;
     const body: Record<string, unknown> = {
       model: this.model,
-      max_tokens: request.maxTokens ?? 1024,
+      max_tokens: thinks ? Math.max(requested, THINKING_MIN_MAX_TOKENS) : requested,
+      // Narration is short content generation: low effort keeps thinking (and
+      // latency) small. Older models do not accept `effort`, so it is omitted there.
+      ...(thinks ? { output_config: { effort: "low" } } : {}),
       system: request.system,
       messages,
       ...(request.tools && request.tools.length > 0
@@ -118,7 +178,9 @@ export class AnthropicProvider implements GmProvider {
             })),
           }
         : {}),
-      ...(request.temperature !== undefined ? { temperature: request.temperature } : {}),
+      ...(request.temperature !== undefined && !NO_SAMPLING_MODEL_RE.test(this.model)
+        ? { temperature: request.temperature }
+        : {}),
     };
     const response = await this.fetchImpl(`${this.baseUrl}/v1/messages`, {
       method: "POST",
@@ -140,6 +202,10 @@ export class AnthropicProvider implements GmProvider {
     }
     if (!Array.isArray(data.content)) {
       throw new ProviderParseError("anthropic", "content is not an array");
+    }
+    const stop = "stop_reason" in data ? data.stop_reason : undefined;
+    if (stop === "refusal") {
+      throw new ProviderParseError("anthropic", "the model declined this request (stop_reason refusal)");
     }
     let text = "";
     const toolCalls: ToolCall[] = [];
@@ -164,10 +230,8 @@ export class AnthropicProvider implements GmProvider {
         toolCalls.push({ id, name, arguments: record });
       }
     }
-    const stopReason =
-      toolCalls.length > 0
-        ? "tool_calls"
-        : mapStopReason("stop_reason" in data ? data.stop_reason : undefined);
-    return { text, toolCalls, stopReason };
+    const stopReason = toolCalls.length > 0 ? "tool_calls" : mapStopReason(stop);
+    const providerState: AnthropicReplay = { kind: "anthropic-content", content: [...data.content] };
+    return { text, toolCalls, stopReason, providerState };
   }
 }

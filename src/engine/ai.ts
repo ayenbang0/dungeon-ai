@@ -15,6 +15,7 @@ import {
 import { averageDice } from "./dice.js";
 import { type Pos, COVER_RANK, distanceFeet, posKey } from "./environment.js";
 import { castKind, castSpell, castableSpells, parseArea, resolveTargeting, scaledDamage } from "./spellcast.js";
+import { carefulCount, grantFor, knownMetamagic, singleTargetSpell, sorceryPoints, validateMetamagic } from "./metamagic.js";
 import { aiFeaturesAfter, aiFeaturesBefore, isTurned } from "./features.js";
 import { riderSpec, scaleRiderDice } from "./riders.js";
 import { abilityMod } from "./tables.js";
@@ -131,28 +132,49 @@ function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly 
   const out: Candidate[] = [];
   const seenSpell = new Set<string>();
   // Spells this caster can pay for right now (per-day uses, slots); a used-up innate spell is never chosen.
-  const payable = new Set(castableSpells(ctx, c).filter((x) => x.usable).map((x) => x.name.toLowerCase()));
+  const castable = castableSpells(ctx, c).filter((x) => x.usable);
+  const payable = new Set(castable.map((x) => x.name.toLowerCase()));
+  // Sorcerer Metamagic (PHB p.102): Quickened once the action is spent, Twinned single-target spells, Heightened and Careful saves,
+  // Empowered big damage rolls. Points are kept for Quickened/Twinned/Heightened before Empowered spends the last ones.
+  const quickable = new Set(castable.filter((x) => x.quicken).map((x) => x.name.toLowerCase()));
+  const metaKnown = knownMetamagic(c);
+  const pts = sorceryPoints(c);
   for (const name of c.spells) {
     const spell = ctx.data.spells.find(name);
     if (!spell || seenSpell.has(spell.name)) continue;
     seenSpell.add(spell.name);
     const kind = legal(() => castKind(spell));
     if (kind === null || (kind === "reaction")) continue;
-    if (kind === "action" ? !c.turn.action : !c.turn.bonus) continue;
+    const quick = kind === "action" && !c.turn.action && quickable.has(spell.name.toLowerCase());
+    if (!quick && (kind === "action" ? !c.turn.action : !c.turn.bonus)) continue;
     if (c.flags.includes("bonus-spell") && !(kind === "action" && spell.level === 0)) continue;
     if (kind === "bonus" && c.flags.includes("levelled-spell")) continue;
     if (!payable.has(spell.name.toLowerCase())) continue;
-    const slot = payingSlot(c, spell.level);
+    // Eldritch Invocation grants pay their own way (at will, or once per long rest), see spellcast.ts resourceFor.
+    const grant = spell.level > 0 ? grantFor(c, spell) : undefined;
+    const slot = grant && grant.mode !== "slot-once" ? undefined : payingSlot(c, spell.level);
     if (slot === null) continue;
     if (c.kind === "monster" && spell.level > 0 && !ctx.data.spells.find(name)) continue;
-    const slotLevel = slot ?? spell.level;
+    const slotLevel = grant?.mode === "atwill" ? grant.level : slot ?? spell.level;
     const parts = scaledDamage(spell, slotLevel, c.level);
     const m = spell.mechanics;
     const dc = c.spellDc ?? 8 + c.proficiency + abilityMod(c.abilities[c.spellAbility ?? "int"]);
     const atk = c.spellAttack ?? c.proficiency + abilityMod(c.abilities[c.spellAbility ?? "int"]);
-    const resourcePenalty = c.kind === "monster" ? 0 : spell.level * 1.5;
+    const resourcePenalty = c.kind === "monster" || grant?.mode === "atwill" ? 0 : spell.level * 1.5 + (quick ? 3 : 0);
     const concPenalty = spell.concentration && c.concentration ? 8 : 0;
-    const cast = (req: { targetIds?: string[]; point?: Pos }): void => { castSpell(ctx, s, c, { spell: spell.name, ...(slot !== undefined ? { slotLevel: slot } : {}), ...req }); };
+    const base: string[] = quick ? ["Quickened Spell"] : [];
+    const okMeta = (meta: string[]): boolean => legal(() => validateMetamagic(c, spell, slotLevel, meta)) !== null;
+    /** Adds Empowered Spell when the roll is big and points remain after `meta`. */
+    const withEmpower = (meta: string[]): string[] => {
+      const dice = parts.reduce((n, p) => n + (/^(\d+)d/.exec(p.dice)?.[1] ? Number(/^(\d+)d/.exec(p.dice)?.[1]) : 0), 0);
+      const spent = (meta.includes("Quickened Spell") ? 2 : 0) + (meta.includes("Heightened Spell") ? 3 : 0) + (meta.includes("Twinned Spell") ? Math.max(1, slotLevel) : 0) + (meta.includes("Careful Spell") ? 1 : 0);
+      const more = [...meta, "Empowered Spell"];
+      return metaKnown.includes("Empowered Spell") && dice >= 4 && pts - spent >= 3 && okMeta(more) ? more : meta;
+    };
+    const cast = (req: { targetIds?: string[]; point?: Pos }, meta: string[] = base): void => {
+      castSpell(ctx, s, c, { spell: spell.name, ...(slot !== undefined ? { slotLevel: slot } : {}), ...req, ...(meta.length > 0 ? { metamagic: meta } : {}) });
+    };
+    const metaLabel = (meta: string[]): string => (meta.length > 0 ? ` [${meta.join(", ")}]` : "");
 
     const rider = riderSpec(spell.name);
     if (rider) {
@@ -185,6 +207,14 @@ function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly 
       continue;
     }
     const offensive = m.attack !== undefined || m.save !== undefined;
+    if (!offensive && grant?.self) {
+      // Self-buff invocations: Armor of Shadows (Mage Armor), Fiendish Vigor (False Life).
+      const lname = spell.name.toLowerCase();
+      const gain = lname === "mage armor" ? 13 + abilityMod(c.abilities.dex) - c.ac : 0;
+      if (lname === "mage armor" && gain > 0 && !c.effects.includes("mage-armor")) out.push({ score: gain * 2, label: `${spell.name} (invocation)`, run: () => cast({}) });
+      if (lname === "false life" && c.temp === 0) out.push({ score: 2.5, label: `${spell.name} (invocation)`, run: () => cast({}) });
+      continue;
+    }
     if (!offensive) {
       if (spell.concentration && c.concentration) continue;
       if (spell.name.toLowerCase() === "bless" && !c.effects.some((e) => e.startsWith("bless"))) {
@@ -209,14 +239,39 @@ function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly 
         seen.add(posKey(f.pos));
         const tg = legal(() => resolveTargeting(s, c, spell, { point: f.pos }));
         if (!tg || tg.targets.length === 0) continue;
-        const v = tg.targets.reduce((sum, t) => sum + valueOn(t), 0) - resourcePenalty - concPenalty;
-        if (v > 0) out.push({ score: v, label: `${spell.name} at ${posKey(f.pos)}`, run: () => cast({ point: f.pos }) });
+        let v = tg.targets.reduce((sum, t) => sum + valueOn(t), 0) - resourcePenalty - concPenalty;
+        let meta = base;
+        const friends = tg.targets.filter((t) => t.side === c.side);
+        if (!quick && m.save && friends.length > 0 && metaKnown.includes("Careful Spell") && okMeta(["Careful Spell"])) {
+          // Careful Spell: friends in the area automatically succeed (still taking half damage from a half-on-save spell).
+          const safe = [...friends].sort((a, b) => valueOn(a) - valueOn(b)).slice(0, carefulCount(c));
+          const after = safe.reduce((sum, t) => sum - valueOn(t) - (half ? avgDamage(parts, t) * 0.5 * 1.5 : 0), 0) - 1;
+          if (after > 0) { v += after; meta = ["Careful Spell"]; }
+        }
+        meta = withEmpower(meta);
+        const chosen = meta;
+        if (v > 0) out.push({ score: v, label: `${spell.name} at ${posKey(f.pos)}${metaLabel(chosen)}`, run: () => cast({ point: f.pos }, chosen) });
       }
     } else {
+      const twinCost = Math.max(1, slotLevel);
+      const canTwin = !quick && metaKnown.includes("Twinned Spell") && pts >= twinCost && singleTargetSpell(spell, slotLevel);
       for (const f of foes) {
         if (!legal(() => resolveTargeting(s, c, spell, { targetIds: [f.id] }))) continue;
         const v = valueOn(f) + (f.hp <= avgDamage(parts, f) ? 6 : 0) + targetValue(c, f) * 0.5 - resourcePenalty - concPenalty;
-        if (v > 0) out.push({ score: v, label: `${spell.name} on ${f.name}`, run: () => cast({ targetIds: [f.id] }) });
+        let meta = base;
+        let bonus = 0;
+        if (!quick && m.save && (controlConds || spell.level >= 3) && pts >= 3 && f.hp >= 20 && metaKnown.includes("Heightened Spell") && okMeta(["Heightened Spell"])) { meta = ["Heightened Spell"]; bonus = 2; }
+        meta = withEmpower(meta);
+        const chosen = meta;
+        if (v + bonus > 0) out.push({ score: v + bonus, label: `${spell.name} on ${f.name}${metaLabel(chosen)}`, run: () => cast({ targetIds: [f.id] }, chosen) });
+        if (canTwin && v > 0) {
+          // Twinned Spell: a second creature in range for (spell level, min 1) sorcery points.
+          const second = foes.filter((g) => g.id !== f.id && legal(() => resolveTargeting(s, c, spell, { targetIds: [f.id, g.id] })) !== null).sort((a, b) => valueOn(b) - valueOn(a))[0];
+          if (!second) continue;
+          const twin = withEmpower(["Twinned Spell"]);
+          const v2 = valueOn(second) - twinCost * 1.5;
+          if (v2 > 0 && okMeta(twin)) out.push({ score: v + v2, label: `${spell.name} on ${f.name} and ${second.name}${metaLabel(twin)}`, run: () => cast({ targetIds: [f.id, second.id] }, twin) });
+        }
       }
     }
   }

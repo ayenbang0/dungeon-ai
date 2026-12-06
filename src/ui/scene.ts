@@ -151,7 +151,9 @@ export function combatScene(data: GameData, gs: GameState, g: Glyphs, current: s
     if (!alive(c)) continue;
     if (c.side === "foes" && !partySees(s, c)) continue;
     const down = c.hp <= 0;
-    const base: Mark = c.kind === "pc" ? { glyph: g.pc, color: "yellowBright", bold: true }
+    // A druid in Wild Shape shows the form's letter, in green.
+    const base: Mark = c.wildShape && c.kind !== "monster" ? { glyph: monsterLetter(data, c.wildShape.form), color: "greenBright", bold: true }
+      : c.kind === "pc" ? { glyph: g.pc, color: "yellowBright", bold: true }
       : c.kind === "companion" ? { glyph: (c.name[0] ?? "c").toUpperCase(), color: "cyanBright", bold: true }
       : { glyph: monsterLetter(data, c.ref), color: c.ref === bossName ? "magentaBright" : "redBright", bold: true };
     live.set(posKey(c.pos), { ...base, ...(down ? { dim: true } : {}), ...(c.id === current ? { inverse: true } : {}) });

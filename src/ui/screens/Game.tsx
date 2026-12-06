@@ -14,6 +14,7 @@ import type { RollEvent } from "../../engine/combat.js";
 import { type Pos, distanceFeet, posKey } from "../../engine/environment.js";
 import { castSpell } from "../../engine/spellcast.js";
 import { featureRows, featureTargets, useFeature } from "../../engine/features.js";
+import { beastOptions } from "../../engine/wildshape.js";
 import { saveAbilityTargets } from "../../engine/abilities.js";
 import {
   type CombatReport, awaitingPlayer, combatPotion, endPlayerTurn, finishCombat, pcCombatant, pendingChoices, playerAct, runOtherTurn,
@@ -27,9 +28,10 @@ import type { NarrationEvent } from "../../gm/narrator.js";
 import { newMemoryId, recordDeath } from "../../memory/index.js";
 import { useKeys, Keys, Panel, SelectList, type ListItem, listKey } from "../components.js";
 import {
-  type CMode, MENU, adjacentAllies, areaPreview, attackOptions, attackTargets, moveCursor, potionRows, slotChoices, spellRows, spellTargets,
+  type CMode, MENU, adjacentAllies, areaPreview, attackOptions, attackTargets, metaRows, moveCursor, potionRows, slotChoices, spellRows, spellTargets,
   targetingKind,
 } from "../combatUi.js";
+import type { Spell } from "../../data/schema.js";
 import { DiceTray, animatesWhenFast } from "../DiceTray.js";
 import { direction } from "../keys.js";
 import { MapView } from "../MapView.js";
@@ -197,7 +199,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
       return;
     }
     const p = pendingChoices(data, st);
-    setView(p.asi || p.subclass || p.fightingStyle ? "levelup" : "main");
+    setView(p.asi || p.subclass || p.fightingStyle || p.option ? "levelup" : "main");
   }, [data, narrate, recordLegacy, svc.saveDir]);
 
   // ---------------------------------------------------------------- exploration actions
@@ -246,7 +248,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
     if (input === "S") { save(); say2("Game saved.", "green"); return true; }
     if (input === "L") {
       const p = pendingChoices(data, gs);
-      if (p.asi || p.subclass || p.fightingStyle) setView("levelup"); else say2("No level-up choices waiting.");
+      if (p.asi || p.subclass || p.fightingStyle || p.option) setView("levelup"); else say2("No level-up choices waiting.");
       return true;
     }
     if (input === "q") { quit(); return true; }
@@ -307,6 +309,19 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   };
 
   const endTurn = (): void => { endPlayerTurn(data, gs); setCmode(MENU); setPrompt(null); flush(); };
+
+  /** After the spell (and any Metamagic) is chosen: cast a self spell at once, else pick creatures or aim an area. */
+  const aimSpell = (sp: Spell, slot: number | undefined, meta: string[], transmute: string | undefined): void => {
+    const s = gs.combat as CombatState;
+    const me = currentActor(s);
+    const extra = { ...(meta.length > 0 ? { meta } : {}), ...(transmute ? { transmute } : {}) };
+    const tk = targetingKind(sp, me);
+    if (tk === "self") { castNow(sp.name, slot, {}, meta, transmute); return; }
+    if (tk === "creatures") { setCmode({ kind: "cast-target", spell: sp.name, slot, index: 0, picked: [], ...extra }); setPrompt(null); return; }
+    const foe = s.combatants.filter((c) => c.side === "foes" && alive(c) && partySees(s, c)).sort((a, b) => distanceFeet(me.pos, a.pos) - distanceFeet(me.pos, b.pos))[0];
+    setCmode({ kind: "cast-point", spell: sp.name, slot, cursor: foe ? { ...foe.pos } : { ...me.pos }, ...extra });
+    setPrompt(null);
+  };
 
   const combatKey = (input: string, key: Key): void => {
     const s = gs.combat as CombatState;
@@ -404,12 +419,33 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
         if (!row) return;
         if (!row.usable) { say2(`${row.name}: ${row.reason ?? "not now"}`, "red"); return; }
         const slot = slotChoices(me, row.spell)[0];
-        const tk = targetingKind(row.spell);
-        if (tk === "self") { castNow(row.name, slot, {}); return; }
-        if (tk === "creatures") { setCmode({ kind: "cast-target", spell: row.name, slot, index: 0, picked: [] }); setPrompt(null); return; }
-        const foe = s.combatants.filter((c) => c.side === "foes" && alive(c) && partySees(s, c)).sort((a, b) => distanceFeet(me.pos, a.pos) - distanceFeet(me.pos, b.pos))[0];
-        setCmode({ kind: "cast-point", spell: row.name, slot, cursor: foe ? { ...foe.pos } : { ...me.pos } });
-        setPrompt(null);
+        // Sorcerers choose Metamagic before aiming (Distant changes the range, Twinned needs a second target).
+        if (metaRows(me, row.spell, slot ?? row.spell.level).length > 0) {
+          setCmode({ kind: "cast-meta", spell: row.name, slot, index: 0, picked: row.quicken ? ["Quickened Spell"] : [], locked: Boolean(row.quicken) });
+          setPrompt(null);
+          return;
+        }
+        aimSpell(row.spell, slot, [], undefined);
+        return;
+      }
+      case "cast-meta": {
+        if (key.escape) { setCmode({ kind: "cast-spell", index: 0 }); setPrompt(null); return; }
+        const sp = data.spells.find(cmode.spell);
+        if (!sp) { back(); return; }
+        const rowsM = metaRows(me, sp, cmode.slot ?? sp.level);
+        const ni = listKey(input, key, cmode.index, rowsM.length);
+        if (ni !== null) { setCmode({ ...cmode, index: ni }); return; }
+        const cur = rowsM[cmode.index];
+        if (input === " " && cur) {
+          if (cur.blocked) { say2(`${cur.name}: ${cur.blocked}`, "red"); return; }
+          if (cmode.locked && cur.name === "Quickened Spell") { say2("Your action is spent: this spell needs Quickened Spell.", "yellow"); return; }
+          const on = cmode.picked.includes(cur.name) && (cur.transmute === undefined || cmode.transmute === cur.transmute);
+          const picked = on ? cmode.picked.filter((x) => x !== cur.name) : [...cmode.picked.filter((x) => x !== cur.name), cur.name];
+          const transmute = cur.name === "Transmuted Spell" ? (on ? undefined : cur.transmute) : cmode.transmute;
+          setCmode({ kind: "cast-meta", spell: cmode.spell, slot: cmode.slot, index: cmode.index, picked, locked: cmode.locked, ...(transmute ? { transmute } : {}) });
+          return;
+        }
+        if (key.return) aimSpell(sp, cmode.slot, cmode.picked, cmode.transmute);
         return;
       }
       case "cast-target": case "cast-point": {
@@ -434,13 +470,13 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
             return;
           }
           if (key.return) {
-            const pv = areaPreview(s, me, sp, cmode.cursor);
+            const pv = areaPreview(s, me, sp, cmode.cursor, cmode.meta);
             if (pv.error) { say2(pv.error, "red"); return; }
-            castNow(sp.name, cmode.slot, { point: cmode.cursor });
+            castNow(sp.name, cmode.slot, { point: cmode.cursor }, cmode.meta, cmode.transmute);
           }
           return;
         }
-        const rowsT = spellTargets(s, me, sp);
+        const rowsT = spellTargets(s, me, sp, cmode.meta);
         const ni = key.tab ? (cmode.index + 1) % Math.max(1, rowsT.length) : listKey(input, key, cmode.index, rowsT.length);
         if (ni !== null) { setCmode({ ...cmode, index: ni }); return; }
         const cur = rowsT[cmode.index];
@@ -453,7 +489,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
           const ids = cmode.picked.length > 0 ? cmode.picked : cur ? [cur.c.id] : [];
           if (ids.length === 0) { say2("No target.", "yellow"); return; }
           if (cmode.picked.length === 0 && cur?.blocked) { say2(cur.blocked, "red"); return; }
-          castNow(sp.name, cmode.slot, { targetIds: ids });
+          castNow(sp.name, cmode.slot, { targetIds: ids }, cmode.meta, cmode.transmute);
         }
         return;
       }
@@ -492,11 +528,21 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
           if (featureTargets(s, me, row.id).length === 0) { say2(row.target === "ally" ? "No ally in reach." : "No foe in reach.", "yellow"); return; }
           setCmode({ kind: "feature-target", id: row.id, index: 0 }); setPrompt(null); return;
         }
+        if (row.target === "beast") { setCmode({ kind: "feature-beast", id: row.id, index: 0, all: false }); setPrompt(null); return; }
         if (row.target === "point") {
           const foe = s.combatants.filter((c) => c.side === "foes" && alive(c) && partySees(s, c)).sort((a, b) => distanceFeet(me.pos, a.pos) - distanceFeet(me.pos, b.pos))[0];
           setCmode({ kind: "feature-point", id: row.id, cursor: foe ? { ...foe.pos } : { ...me.pos } }); setPrompt(null); return;
         }
         act((cx, st, c) => useFeature(cx, st, c, row.id));
+        return;
+      }
+      case "feature-beast": {
+        if (key.escape) { setCmode({ kind: "feature", index: 0 }); return; }
+        if (key.tab) { setCmode({ ...cmode, all: !cmode.all, index: 0 }); return; }
+        const list = beastOptions({ data, rng: undefined as never }, me, cmode.all);
+        const ni = listKey(input, key, cmode.index, list.length);
+        if (ni !== null) { setCmode({ ...cmode, index: ni }); return; }
+        if (key.return) { const b = list[cmode.index]; const id = cmode.id; if (b) act((cx, st, c) => useFeature(cx, st, c, id, { beast: b.name })); }
         return;
       }
       case "feature-target": {
@@ -531,9 +577,9 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
     }
   };
 
-  const castNow = (spell: string, slot: number | undefined, req: { targetIds?: string[]; point?: Pos }): void => {
+  const castNow = (spell: string, slot: number | undefined, req: { targetIds?: string[]; point?: Pos }, meta: readonly string[] = [], transmute?: string): void => {
     act((cx, st, c) => {
-      const r = castSpell(cx, st, c, { spell, ...(slot !== undefined ? { slotLevel: slot } : {}), ...req });
+      const r = castSpell(cx, st, c, { spell, ...(slot !== undefined ? { slotLevel: slot } : {}), ...req, ...(meta.length > 0 ? { metamagic: meta } : {}), ...(transmute ? { transmute } : {}) });
       if (r.narrativeOnly && r.note) say(gs, `${spell}: ${r.note}`, "info");
     });
   };
@@ -576,14 +622,14 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
         }
         if (cmode.kind === "cast-target") {
           const sp = data.spells.find(cmode.spell);
-          const list = sp ? spellTargets(s, me, sp) : [];
+          const list = sp ? spellTargets(s, me, sp, cmode.meta) : [];
           for (const id of cmode.picked) { const c = s.combatants.find((x) => x.id === id); if (c) highlight.set(posKey(c.pos), "magenta"); }
           const t = list[cmode.index];
           if (t) { cursor = t.c.pos; if (!highlight.has(posKey(t.c.pos))) highlight.set(posKey(t.c.pos), t.blocked ? "gray" : "magenta"); }
         }
         if (cmode.kind === "cast-point") {
           const sp = data.spells.find(cmode.spell);
-          if (sp) { pv = areaPreview(s, me, sp, cmode.cursor); for (const k of pv.cells) highlight.set(k, pv.error ? "gray" : "magenta"); }
+          if (sp) { pv = areaPreview(s, me, sp, cmode.cursor, cmode.meta); for (const k of pv.cells) highlight.set(k, pv.error ? "gray" : "magenta"); }
           cursor = cmode.cursor;
         }
         if (cmode.kind === "feature-target") {
@@ -591,7 +637,8 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
           if (t) { cursor = t.pos; highlight.set(posKey(t.pos), t.side === me.side ? "cyan" : "red"); }
         }
         if (cmode.kind === "feature-point") {
-          const opt = me.attacks.find((a) => a.name === "Breath Weapon");
+          const optName = cmode.id.startsWith("form-ability:") ? cmode.id.slice("form-ability:".length) : "Breath Weapon";
+          const opt = me.attacks.find((a) => a.name === optName);
           if (opt) {
             try { const r = saveAbilityTargets(s, me, opt, cmode.cursor); pv = { cells: new Set(r.cells.map(posKey)), targets: r.targets, error: null }; }
             catch (e) { pv = { cells: new Set(), targets: [], error: (e as Error).message }; }
@@ -642,12 +689,14 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
         case "attack-option": return { text: "Attack: pick a weapon, Enter, Esc back", color: "cyan" };
         case "attack-target": return { text: "Target: up/down or Tab, Enter attack, Esc back", color: "cyan" };
         case "cast-spell": return { text: "Cast: pick a spell, Enter, Esc back", color: "cyan" };
+        case "cast-meta": return { text: `Metamagic (${me?.uses["feat:Sorcery Points"] ?? 0} SP): Space toggle, Enter aim, Esc back${cmode.picked.length ? `  [${cmode.picked.map((n) => (n === "Transmuted Spell" && cmode.transmute ? `Transmuted: ${cmode.transmute}` : n)).join(", ")}]` : ""}`, color: "cyan" };
         case "cast-target": return { text: "Targets: up/down, Space add more, [ ] slot level, Enter cast, Esc back", color: "cyan" };
         case "cast-point": return { text: preview?.error ? preview.error : `Aim: arrows move, Tab next foe, [ ] slot level, Enter cast (${preview?.targets.length ?? 0} caught)`, color: preview?.error ? "red" : "cyan" };
         case "potion": return { text: "Potion: pick one, Enter, Esc back", color: "cyan" };
         case "potion-target": case "help-target": case "feature-target": return { text: "Who? up/down, Enter, Esc back", color: "cyan" };
+        case "feature-beast": { const b = s && me ? beastOptions({ data, rng: undefined as never }, me, cmode.all)[cmode.index] : undefined; return { text: `${b ? `${b.name}: CR ${b.cr}, ${b.hp} HP, AC ${b.ac}, ${b.speed}${b.elemental ? ", 2 uses" : ""}. ` : ""}Enter shift, Tab ${cmode.all ? "best forms" : "all forms"}, Esc back`, color: "cyan" }; }
         case "feature": { const r = s && me ? featureRows({ data, rng: undefined as never }, s, me)[cmode.index] : undefined; return { text: r ? `${r.name}: ${r.detail}. Enter ${r.toggle ? "toggle" : "use"}, Esc back` : "Features: Esc back", color: "cyan" }; }
-        case "feature-point": return { text: preview?.error ? preview.error : `Aim: arrows move, Tab next foe, Enter breathe (${preview?.targets.length ?? 0} caught)`, color: preview?.error ? "red" : "cyan" };
+        case "feature-point": return { text: preview?.error ? preview.error : `Aim: arrows move, Tab next foe, Enter ${cmode.id === "breath-weapon" ? "breathe" : "use"} (${preview?.targets.length ?? 0} caught)`, color: preview?.error ? "red" : "cyan" };
       }
     }
     if (partyInDarkness(data, gs)) return { text: "It is pitch dark. Press l to light a torch.", color: "red" };
@@ -663,10 +712,20 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
         const opt = me.attacks.find((a) => a.name === cmode.option);
         return { title: `${cmode.option}: target`, index: cmode.index, items: opt ? attackTargets(s, me, opt).map((t) => ({ label: t.c.name, hint: t.blocked ? shortReason(t.blocked) : `${t.feet} ft`, disabled: !!t.blocked })) : [] };
       }
-      case "cast-spell": return { title: "Cast", index: cmode.index, items: spellRows(ctx, me).map((r) => ({ label: r.name, hint: r.usable ? (r.level === 0 ? "cantrip" : `L${r.level}`) : (r.reason ?? "no"), disabled: !r.usable })) };
+      case "cast-spell": return { title: "Cast", index: cmode.index, items: spellRows(ctx, me).map((r) => ({ label: r.name, hint: r.usable ? `${r.level === 0 ? "cantrip" : `L${r.level}`}${r.quicken ? " quick" : ""}` : (r.reason ?? "no"), disabled: !r.usable })) };
+      case "cast-meta": {
+        const sp = data.spells.find(cmode.spell);
+        return {
+          title: `${cmode.spell}: Metamagic`, index: cmode.index,
+          items: sp ? metaRows(me, sp, cmode.slot ?? sp.level).map((r) => ({
+            label: r.transmute ? `${r.name}: ${r.transmute}` : r.name, hint: r.blocked ? shortReason(r.blocked) : `${r.cost} SP`, disabled: Boolean(r.blocked),
+            marked: cmode.picked.includes(r.name) && (r.transmute === undefined || r.transmute === cmode.transmute),
+          })) : [],
+        };
+      }
       case "cast-target": {
         const sp = data.spells.find(cmode.spell);
-        return { title: `${cmode.spell}${cmode.slot ? ` (slot ${cmode.slot})` : ""}`, index: cmode.index, items: sp ? spellTargets(s, me, sp).map((t) => ({ label: t.c.id === me.id ? `${t.c.name} (you)` : t.c.name, hint: t.blocked ? shortReason(t.blocked) : `${t.feet} ft`, disabled: !!t.blocked, marked: cmode.picked.includes(t.c.id), color: t.c.side === me.side ? "cyan" : "red" })) : [] };
+        return { title: `${cmode.spell}${cmode.slot ? ` (slot ${cmode.slot})` : ""}`, index: cmode.index, items: sp ? spellTargets(s, me, sp, cmode.meta).map((t) => ({ label: t.c.id === me.id ? `${t.c.name} (you)` : t.c.name, hint: t.blocked ? shortReason(t.blocked) : `${t.feet} ft`, disabled: !!t.blocked, marked: cmode.picked.includes(t.c.id), color: t.c.side === me.side ? "cyan" : "red" })) : [] };
       }
       case "cast-point": return { title: `${cmode.spell}${cmode.slot ? ` (slot ${cmode.slot})` : ""}`, index: 0, items: (preview?.targets ?? []).map((t) => (partySees(s, t) ? { label: t.name, color: t.side === me.side ? "cyan" : "red", hint: t.side === me.side ? "ally!" : "" } : { label: "something unseen", color: "gray" })) };
       case "potion": return { title: "Potion", index: cmode.index, items: potionRows(data, pc(gs)).map((p) => ({ label: `${p.name} x${p.qty}`, hint: p.dice })) };
@@ -674,7 +733,8 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
       case "help-target": return { title: "Help", index: cmode.index, items: adjacentAllies(s, me, false).map((c) => ({ label: c.name })) };
       case "feature": return { title: "Class features", index: cmode.index, items: featureRows(ctx, s, me).map((r) => ({ label: r.toggle ? `${r.name} [${r.on ? "on" : "off"}]` : r.name, hint: r.blocked ? shortReason(r.blocked) : r.cost === "free" ? "free" : r.cost, disabled: !!r.blocked })) };
       case "feature-target": return { title: "Use on", index: cmode.index, items: featureTargets(s, me, cmode.id).map((c) => ({ label: c.name, hint: `${c.hp}/${c.maxHp}`, color: c.side === me.side ? "cyan" : "red" })) };
-      case "feature-point": return { title: "Breath Weapon", index: 0, items: (preview?.targets ?? []).map((t) => (partySees(s, t) ? { label: t.name, color: t.side === me.side ? "cyan" : "red", hint: t.side === me.side ? "ally!" : "" } : { label: "something unseen", color: "gray" })) };
+      case "feature-beast": return { title: cmode.all ? "Wild Shape: every legal form" : "Wild Shape: best forms", index: cmode.index, items: beastOptions(ctx, me, cmode.all).map((b) => ({ label: `${b.name} (CR ${b.cr})`, hint: `${b.hp}hp AC${b.ac}${b.elemental ? " 2 uses" : ""}` })) };
+      case "feature-point": return { title: cmode.id.startsWith("form-ability:") ? cmode.id.slice("form-ability:".length) : "Breath Weapon", index: 0, items: (preview?.targets ?? []).map((t) => (partySees(s, t) ? { label: t.name, color: t.side === me.side ? "cyan" : "red", hint: t.side === me.side ? "ally!" : "" } : { label: "something unseen", color: "gray" })) };
       default: return null;
     }
   })();

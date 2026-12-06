@@ -11,6 +11,7 @@ import type { Ability } from "../data/schema.js";
 import type { Character } from "./character.js";
 import type { GameData } from "./data.js";
 import { abilityMod, proficiencyBonus } from "./tables.js";
+import { optionPools } from "./classOptions.js";
 
 export const FIGHTING_STYLES = ["Archery", "Defense", "Dueling", "Great Weapon Fighting", "Protection", "Two-Weapon Fighting"] as const;
 export type FightingStyle = (typeof FIGHTING_STYLES)[number];
@@ -135,6 +136,10 @@ export function featurePools(data: GameData, ch: Character): Record<string, Pool
   if (hasFeature(ch, "Font of Magic")) p["Sorcery Points"] = { max: Number(tableValue(data, ch, "Sorcery Points")) || L, per: "long" };
   if (hasTrait(data, ch, "Relentless Endurance")) p["Relentless Endurance"] = { max: 1, per: "long" };
   if (characterAncestry(data, ch)) p["Breath Weapon"] = { max: 1, per: "short" };
+  // Wild Shape (PHB p.66): twice per short or long rest; Archdruid (PHB p.68) makes it unlimited.
+  if (ch.className === "Druid" && hasFeature(ch, "Wild Shape")) p["Wild Shape"] = { max: hasFeature(ch, "Archdruid") ? 99 : 2, per: "short" };
+  // Superiority dice and once-per-long-rest invocation spells (classOptions.ts).
+  Object.assign(p, optionPools(ch));
   return p;
 }
 
@@ -240,6 +245,15 @@ export function combatEffects(data: GameData, ch: Character): string[] {
     e.push(`inspire:${die}`);
   }
   if (ch.className === "Cleric" && hasFeature(ch, "Channel Divinity")) e.push("turn-undead");
+  // Wild Shape and the circle features that change it (wildshape.ts). Symbiotic Entity deals necrotic in TCE, poison in GGR.
+  for (const [feat, tag] of [
+    ["Combat Wild Shape", "combat-wild-shape"], ["Circle Forms", "circle-forms"], ["Primal Strike", "primal-strike"], ["Elemental Wild Shape", "elemental-wild-shape"],
+    ["Beast Spells", "beast-spells"], ["Archdruid", "archdruid"], ["Starry Form", "starry-form"], ["Twinkling Constellations", "twinkling-constellations"], ["Full of Stars", "full-of-stars"],
+  ] as const) if (ch.className === "Druid" && hasFeature(ch, feat)) e.push(tag);
+  if (ch.className === "Druid" && hasFeature(ch, "Symbiotic Entity")) {
+    const book = ch.subclassName ? data.subclasses.find(ch.subclassName)?.source.book : undefined;
+    e.push(`symbiotic-entity:${book === "guildmasters-guide-to-ravnica" ? "poison" : "necrotic"}`);
+  }
   if (holdsShield(data, ch)) e.push("shield");
   if (heavyArmor(data, ch)) e.push("heavy-armor");
   return e;

@@ -20,6 +20,7 @@ import { lootForMonsters } from "../engine/loot.js";
 import { crValue, formatCopper } from "../engine/tables.js";
 import { healingDice, killMember, markExplored, withRng } from "./explore.js";
 import { autoAdvance, subclassFeaturesAt } from "./party.js";
+import { type OptionKind, availableOptions, pendingOptions } from "../engine/classOptions.js";
 import { type FloorEncounter, type GameState, type Msg, pc, say } from "./state.js";
 
 const TAG_KIND: Record<LogEntry["tag"], Msg["kind"]> = {
@@ -220,12 +221,21 @@ export function finishCombat(data: GameData, g: GameState): CombatReport {
   return report;
 }
 
-/** Party members who still need the player's level-up choices (ASI or subclass). */
-export function pendingChoices(data: GameData, g: GameState): { asi: boolean; subclass: boolean; fightingStyle: boolean } {
+/**
+ * The hero's level-up choices still waiting (ASI, subclass, fighting style, and the class options of classOptions.ts: pact boon,
+ * Metamagic, Eldritch Invocations, maneuvers). `options` counts each kind; `option` is true when any is waiting.
+ */
+export function pendingChoices(data: GameData, g: GameState): { asi: boolean; subclass: boolean; fightingStyle: boolean; option: boolean; options: Record<OptionKind, number> } {
   const hero = pc(g);
   const cls = data.classes.require(hero.className);
   const hasSubs = data.subclasses.list().some((s) => s.className.toLowerCase() === cls.name.toLowerCase());
-  return { asi: hero.pendingAsi > 0, subclass: hasSubs && !hero.subclassName && hero.level >= cls.subclassLevel, fightingStyle: needsFightingStyle(hero) };
+  const options = pendingOptions(data, hero);
+  // A choice with nothing left to qualify for is not waiting (it would block the screen forever).
+  for (const k of Object.keys(options) as OptionKind[]) if (options[k] > 0 && availableOptions(data, hero, k).length === 0) options[k] = 0;
+  return {
+    asi: hero.pendingAsi > 0, subclass: hasSubs && !hero.subclassName && hero.level >= cls.subclassLevel, fightingStyle: needsFightingStyle(hero),
+    option: Object.values(options).some((n) => n > 0), options,
+  };
 }
 
 export { conscious, currentActor };

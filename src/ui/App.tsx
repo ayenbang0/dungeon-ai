@@ -82,7 +82,7 @@ export function App(props: AppProps): ReactNode {
     if (c === "quit") { exit(); return; }
     if (c === "continue") {
       try {
-        const loaded = loadGame(dir);
+        const loaded = loadGame(dir, data);
         if (!loaded) { setNotice("No saved run found."); setSaveExists(false); return; }
         fresh.current = false;
         setGs(loaded);

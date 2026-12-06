@@ -30,6 +30,18 @@ export function isProviderId(value: unknown): value is ProviderId {
 }
 
 /**
+ * Normalizes a user-typed provider name: trims, lowercases and accepts the
+ * underscore spellings from the spec (`anthropic_key`, `opencode_go`, ...).
+ * Pre: none. Post: the matching ProviderId, or undefined when none matches.
+ * Throws: never.
+ */
+export function normalizeProviderId(value: unknown): ProviderId | undefined {
+  if (typeof value !== "string") return undefined;
+  const candidate = value.trim().toLowerCase().replace(/_/g, "-");
+  return isProviderId(candidate) ? candidate : undefined;
+}
+
+/**
  * Exhaustiveness guard for `switch`es over closed unions.
  * Pre: `value` is statically `never` (all cases handled). Post: does not return. Throws: always (Error).
  */
@@ -50,6 +62,12 @@ export interface ChatMessage {
   readonly content: string;
   readonly toolCallId?: string;
   readonly toolCalls?: readonly ToolCall[];
+  /**
+   * Opaque provider-specific replay data for an assistant turn (for example the
+   * Anthropic content blocks, thinking blocks included, that must be sent back
+   * unchanged). Only the provider that produced it reads it.
+   */
+  readonly providerState?: unknown;
 }
 
 /**
@@ -100,6 +118,8 @@ export interface CompletionResult {
   readonly text: string;
   readonly toolCalls: readonly ToolCall[];
   readonly stopReason: StopReason;
+  /** Opaque replay data; the tool loop copies it onto the assistant transcript turn. */
+  readonly providerState?: unknown;
 }
 
 /**

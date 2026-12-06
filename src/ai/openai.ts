@@ -25,7 +25,7 @@ import { ProviderHttpError, ProviderParseError } from "./types.js";
 export const OPENAI_DEFAULT_BASE_URL = "https://api.openai.com/v1";
 /**
  * Default OpenCode Go base URL — UNVERIFIED, user must confirm.
- * Override with config `baseUrls.opencode` or `OPENCODE_BASE_URL`.
+ * Override with config `baseUrls.opencode`.
  */
 export const OPENCODE_GO_DEFAULT_BASE_URL = "https://opencode.ai/zen/go/v1";
 
@@ -41,8 +41,14 @@ export interface OpenAiCompatibleOptions {
   readonly baseUrl?: string;
   /** Injected fetch (tests stub this; defaults to global fetch). */
   readonly fetchImpl?: FetchFn;
+  /**
+   * Name of the output-cap field. OpenAI itself wants `max_completion_tokens`
+   * (its reasoning models reject `max_tokens`); other OpenAI-compatible servers
+   * mostly only know `max_tokens`. Default `max_tokens`.
+   */
+  readonly maxTokensField?: "max_tokens" | "max_completion_tokens";
 }
- 
+
 /**
  * Maps an OpenAI `finish_reason` to the closed StopReason set.
  * Pre: none. Post: "tool_calls" exactly for tool calls, "length" for max tokens.
@@ -133,6 +139,7 @@ export class OpenAiCompatibleProvider implements GmProvider {
   private readonly apiKey: string;
   private readonly baseUrl: string;
   private readonly fetchImpl: FetchFn;
+  private readonly maxTokensField: "max_tokens" | "max_completion_tokens";
 
   constructor(options: OpenAiCompatibleOptions) {
     if (!options.model) throw new Error("OpenAI-compatible provider needs a model");
@@ -143,6 +150,7 @@ export class OpenAiCompatibleProvider implements GmProvider {
     this.apiKey = options.apiKey;
     this.baseUrl = (options.baseUrl ?? OPENAI_DEFAULT_BASE_URL).replace(/\/+$/, "");
     this.fetchImpl = options.fetchImpl ?? fetch;
+    this.maxTokensField = options.maxTokensField ?? "max_tokens";
   }
 
   async complete(request: CompletionRequest): Promise<CompletionResult> {
@@ -177,7 +185,7 @@ export class OpenAiCompatibleProvider implements GmProvider {
             tool_choice: "auto",
           }
         : {}),
-      ...(request.maxTokens !== undefined ? { max_tokens: request.maxTokens } : {}),
+      ...(request.maxTokens !== undefined ? { [this.maxTokensField]: this.outputCap(request.maxTokens) } : {}),
       ...(request.temperature !== undefined ? { temperature: request.temperature } : {}),
     };
     const response = await this.fetchImpl(`${this.baseUrl}/chat/completions`, {
@@ -215,6 +223,15 @@ export class OpenAiCompatibleProvider implements GmProvider {
       toolCalls.length > 0 ? "tool_calls" : mapStopReason("finish_reason" in first ? first.finish_reason : undefined);
     return { text, toolCalls, stopReason };
   }
+
+  /**
+   * OpenAI reasoning models spend hidden reasoning tokens out of
+   * `max_completion_tokens`, so a small narration cap would leave no visible
+   * text; give them headroom (length is set by the prompt). Pre: n > 0.
+   */
+  private outputCap(n: number): number {
+    return this.maxTokensField === "max_completion_tokens" ? Math.max(n, 2048) : n;
+  }
 }
 
 /**
@@ -234,6 +251,7 @@ export function createOpenAiKeyProvider(options: {
     apiKey: options.apiKey,
     baseUrl: options.baseUrl ?? OPENAI_DEFAULT_BASE_URL,
     fetchImpl: options.fetchImpl,
+    maxTokensField: "max_completion_tokens",
   });
 }
 
