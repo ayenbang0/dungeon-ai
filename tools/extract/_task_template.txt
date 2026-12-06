@@ -1,8 +1,0 @@
-Complete assignment thoroughly:
-
-# Target
-unit `spells-phb-m-r`, category `spells`, books [player-s-handbook]. Slice: every spell in PHB chapter 11 'Spell Descriptions' whose NAME starts with M through R inclusive.
-# Change
-Full Spell schema (level, school, castingTime, ritual, range, components with material cost facts exact, duration, concentration, classes from each class spell list at the start of chapter 11, condensed summary, higherLevels, structured mechanics, source page). `expected` = names from the PHB class spell lists starting M-R, unioned across classes.
-# Acceptance
-validate exits 0; entry count equals count of 'Casting Time:' blocks for your letters; every expected name present.

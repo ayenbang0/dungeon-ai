@@ -1,7 +1,27 @@
 node_modules/
-raw/
 dist/
 *.tgz
 .env
-raw/_img/
-raw/_img/
+
+# Source books and anything derived verbatim from them stay local, never in the repo.
+sources/
+raw/
+__pycache__/
+*.pyc
+
+# Throwaway extraction scratch (page dumps, probes, work files).
+/_scratch_*.txt
+/*_tmp.txt
+/*_tmp.py
+/markers.txt
+/mm1table.json
+/mm1work.txt
+/phb_sub_dump.txt
+/sub_heads.txt
+/sub_titles.txt
+tools/extract/_*
+tools/extract/tmp_*
+tools/extract/_scratch/
+tools/extract/notes/
+tools/extract/*.txt
+tools/extract/toa_p*.json
