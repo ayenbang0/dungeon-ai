@@ -287,6 +287,12 @@ MANUAL_STATS = {
 
 # Headerless stat blocks: entries (name in traits region) that belong to
 # actions even though no ACTIONS header precedes them.
+# Ability scores whose text layer is garbled, read from the page image (PDF page in comment).
+VERIFIED_ABILITY_FIXES = {
+    "Otyugh": {"str": 16},  # p249: text layer reads "116 (+3)", image shows 16 (+3)
+    "Pentadrone": {"cha": 13},  # p227: text layer reads "3 (+1)", image shows 13 (+1)
+}
+
 ACTION_OVERRIDES = {
     "Kuo-toa Archpriest": {"Multiattack", "Scepter", "Unarmed Strike"},
     "Magma Mephit": {"Claws", "Fire Breath"},
@@ -597,7 +603,13 @@ def parse_header_block(head: str, name: str):
     abil = {}
     if len(names) >= 6 and len(pairs) >= 6:
         for n, p in zip(names[:6], pairs[:6]):
-            abil[ABILITY_FULL[n]] = int(p[0])
+            score, mod = int(p[0]), int(p[2]) * (1 if p[1] == "+" else -1)
+            fixed = VERIFIED_ABILITY_FIXES.get(name, {}).get(ABILITY_FULL[n])
+            if fixed is not None:
+                score = fixed
+            elif (score - 10) // 2 != mod:
+                raise ValueError(f"{name} {n}: score {score} does not match modifier {mod} (OCR?)")
+            abil[ABILITY_FULL[n]] = score
     if len(abil) != 6:
         raise ValueError(f"abilities failed for {name}: names={names} pairs={pairs}")
     out["abilities"] = abil

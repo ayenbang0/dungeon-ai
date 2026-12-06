@@ -14,7 +14,7 @@ import {
 } from "./combat.js";
 import { averageDice } from "./dice.js";
 import { type Pos, COVER_RANK, distanceFeet, posKey } from "./environment.js";
-import { castKind, castSpell, parseArea, resolveTargeting, scaledDamage } from "./spellcast.js";
+import { castKind, castSpell, castableSpells, parseArea, resolveTargeting, scaledDamage } from "./spellcast.js";
 import { abilityMod } from "./tables.js";
 
 /** One executable option for this turn with its estimated value (higher is better). */
@@ -128,6 +128,8 @@ function payingSlot(c: Combatant, level: number): number | undefined | null {
 function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly Combatant[]): Candidate[] {
   const out: Candidate[] = [];
   const seenSpell = new Set<string>();
+  // Spells this caster can pay for right now (per-day uses, slots); a used-up innate spell is never chosen.
+  const payable = new Set(castableSpells(ctx, c).filter((x) => x.usable).map((x) => x.name.toLowerCase()));
   for (const name of c.spells) {
     const spell = ctx.data.spells.find(name);
     if (!spell || seenSpell.has(spell.name)) continue;
@@ -137,6 +139,7 @@ function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly 
     if (kind === "action" ? !c.turn.action : !c.turn.bonus) continue;
     if (c.flags.includes("bonus-spell") && !(kind === "action" && spell.level === 0)) continue;
     if (kind === "bonus" && c.flags.includes("levelled-spell")) continue;
+    if (!payable.has(spell.name.toLowerCase())) continue;
     const slot = payingSlot(c, spell.level);
     if (slot === null) continue;
     if (c.kind === "monster" && spell.level > 0 && !ctx.data.spells.find(name)) continue;
