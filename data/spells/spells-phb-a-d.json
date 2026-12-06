@@ -1238,17 +1238,28 @@
     "v": true,
     "s": false
    },
-   "duration": "Concentration,",
+   "duration": "Concentration, up to 1 minute",
    "concentration": true,
    "classes": [
     "Paladin"
    ],
    "summary": "Strike with radiant damage that outlines an invisible foe and stops it hiding while you concentrate.",
-   "mechanics": {},
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "2d6",
+      "type": "radiant"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
+   },
    "source": {
     "book": "player-s-handbook",
     "page": 220
-   }
+   },
+   "higherLevels": "The extra radiant damage rises by 1d6 for each slot level above 2nd."
   },
   {
    "name": "Burning Hands",

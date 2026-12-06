@@ -1,5 +1,5 @@
 /**
- * The hero's level-up choices: a subclass when the class reaches its subclass level, and Ability Score Improvements (+2 to one
+ * The hero's level-up choices: a Fighting Style when the class gains one, a subclass when the class reaches its subclass level, and Ability Score Improvements (+2 to one
  * score or +1 to two, none above 20). Companions choose for themselves.
  */
 import { Box, Text } from "ink";
@@ -7,6 +7,7 @@ import { type ReactNode, useState } from "react";
 import type { Ability } from "../../data/schema.js";
 import { applyAsi } from "../../engine/character.js";
 import { abilityMod } from "../../engine/tables.js";
+import { STYLE_TEXT, chooseFightingStyle, fightingStyleOptions } from "../../engine/featureRules.js";
 import { pendingChoices } from "../../game/battle.js";
 import { chooseSubclass } from "../../game/party.js";
 import { pc } from "../../game/state.js";
@@ -29,14 +30,23 @@ export function LevelUp(props: { api: GameApi }): ReactNode {
   const [picks, setPicks] = useState<Ability[]>([]);
   const [note, setNote] = useState<{ text: string; color: Color } | null>(null);
   const [, setV] = useState(0);
-  const stage: "subclass" | "asi" | "done" = pend.subclass ? "subclass" : pend.asi ? "asi" : "done";
+  const styles = fightingStyleOptions(data, hero.className);
+  const stage: "style" | "subclass" | "asi" | "done" = pend.fightingStyle ? "style" : pend.subclass ? "subclass" : pend.asi ? "asi" : "done";
 
   useKeys((input, key) => {
     if (stage === "done") { if (key.return || key.escape) api.close(); return; }
     if (key.escape) { api.close(); return; }
-    const len = stage === "subclass" ? subs.length : ABILITIES.length;
+    const len = stage === "style" ? styles.length : stage === "subclass" ? subs.length : ABILITIES.length;
     const ni = listKey(input, key, idx, len);
     if (ni !== null) { setIdx(ni); return; }
+    if (stage === "style" && key.return) {
+      const st = styles[idx];
+      if (!st) return;
+      try { chooseFightingStyle(data, hero, st); setNote({ text: `${hero.name} adopts the ${st} style.`, color: "green" }); } catch (e) { setNote({ text: (e as Error).message, color: "red" }); }
+      setIdx(0);
+      setV((v) => v + 1);
+      return;
+    }
     if (stage === "subclass" && key.return) {
       const s = subs[idx];
       if (!s) return;
@@ -62,6 +72,20 @@ export function LevelUp(props: { api: GameApi }): ReactNode {
 
   const listW = Math.max(24, Math.floor((width - 4) * 0.4));
   const detW = width - 4 - listW - 2;
+  if (stage === "style") {
+    const st = styles[idx];
+    return (
+      <Frame title={`Level ${hero.level}: choose a fighting style`} g={g} width={width} height={height} color="cyanBright" footer={[["up/down", "browse"], ["Enter", "choose"], ["Esc", "later (L)"]]}>
+        <Box flexDirection="row">
+          <Box width={listW}><SelectList items={styles.map((x) => ({ label: x }))} index={idx} height={Math.max(3, height - 6)} width={listW} g={g} /></Box>
+          <Box width={detW} marginLeft={2} flexDirection="column">
+            {st ? wrap(STYLE_TEXT[st], detW).map((l, i) => <Text key={`${i}`}>{l}</Text>) : null}
+          </Box>
+        </Box>
+        {note ? <Text color={note.color}>{note.text}</Text> : null}
+      </Frame>
+    );
+  }
   if (stage === "subclass") {
     const s = subs[idx];
     const cls = data.classes.find(hero.className);

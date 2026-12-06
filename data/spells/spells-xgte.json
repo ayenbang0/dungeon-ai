@@ -5,105 +5,105 @@
   "xanathar-s-guide-to-everything"
  ],
  "expected": [
-  "Abi-Dalzim's horrid wilting",
-  "Absorb elements",
-  "Aganazzar's scorcher",
-  "Beast bond",
-  "Bones of the earth",
+  "Abi-Dalzim's Horrid Wilting",
+  "Absorb Elements",
+  "Aganazzar's Scorcher",
+  "Beast Bond",
+  "Bones of the Earth",
   "Catapult",
   "Catnap",
-  "Cause fear",
+  "Cause Fear",
   "Ceremony",
-  "Chaos bolt",
-  "Charm monster",
-  "Control flames",
-  "Control winds",
-  "Create bonfire",
-  "Create homunculus",
-  "Crown of stars",
-  "Danse macabre",
+  "Chaos Bolt",
+  "Charm Monster",
+  "Control Flames",
+  "Control Winds",
+  "Create Bonfire",
+  "Create Homunculus",
+  "Crown of Stars",
+  "Danse Macabre",
   "Dawn",
-  "Dragon's breath",
-  "Druid grove",
-  "Dust devil",
-  "Earth tremor",
+  "Dragon's Breath",
+  "Druid Grove",
+  "Dust Devil",
+  "Earth Tremor",
   "Earthbind",
-  "Elemental bane",
-  "Enemies abound",
+  "Elemental Bane",
+  "Enemies Abound",
   "Enervation",
-  "Erupting earth",
-  "Far step",
-  "Find greater steed",
-  "Flame arrows",
+  "Erupting Earth",
+  "Far Step",
+  "Find Greater Steed",
+  "Flame Arrows",
   "Frostbite",
-  "Guardian of nature",
+  "Guardian of Nature",
   "Gust",
-  "Healing spirit",
-  "Holy weapon",
-  "Ice knife",
-  "Illusory dragon",
+  "Healing Spirit",
+  "Holy Weapon",
+  "Ice Knife",
+  "Illusory Dragon",
   "Immolation",
-  "Infernal calling",
+  "Infernal Calling",
   "Infestation",
-  "Investiture of flame",
-  "Investiture of ice",
-  "Investiture of stone",
-  "Investiture of wind",
+  "Investiture of Flame",
+  "Investiture of Ice",
+  "Investiture of Stone",
+  "Investiture of Wind",
   "Invulnerability",
-  "Life transference",
-  "Maddening darkness",
+  "Life Transference",
+  "Maddening Darkness",
   "Maelstrom",
-  "Magic stone",
-  "Mass polymorph",
-  "Maximilian's earthen grasp",
-  "Melf's minute meteors",
-  "Mental prison",
-  "Mighty fortress",
-  "Mind spike",
-  "Mold earth",
-  "Negative energy flood",
-  "Power word pain",
-  "Primal savagery",
-  "Primordial ward",
-  "Psychic scream",
+  "Magic Stone",
+  "Mass Polymorph",
+  "Maximilian's Earthen Grasp",
+  "Melf's Minute Meteors",
+  "Mental Prison",
+  "Mighty Fortress",
+  "Mind Spike",
+  "Mold Earth",
+  "Negative Energy Flood",
+  "Power Word Pain",
+  "Primal Savagery",
+  "Primordial Ward",
+  "Psychic Scream",
   "Pyrotechnics",
   "Scatter",
-  "Shadow blade",
-  "Shadow of moil",
-  "Shape water",
-  "Sickening radiance",
-  "Skill empowerment",
+  "Shadow Blade",
+  "Shadow of Moil",
+  "Shape Water",
+  "Sickening Radiance",
+  "Skill Empowerment",
   "Skywrite",
   "Snare",
-  "Snilloc's snowball swarm",
-  "Soul cage",
-  "Steel wind strike",
-  "Storm sphere",
-  "Summon greater demon",
-  "Summon lesser demons",
-  "Synaptic static",
-  "Temple of the gods",
-  "Tenser's transformation",
-  "Thunder step",
+  "Snilloc's Snowball Swarm",
+  "Soul Cage",
+  "Steel Wind Strike",
+  "Storm Sphere",
+  "Summon Greater Demon",
+  "Summon Lesser Demons",
+  "Synaptic Static",
+  "Temple of the Gods",
+  "Tenser's Transformation",
+  "Thunder Step",
   "Thunderclap",
-  "Tidal wave",
-  "Tiny servant",
-  "Toll the dead",
-  "Transmute rock",
-  "Vitriolic sphere",
-  "Wall of light",
-  "Wall of sand",
-  "Wall of water",
-  "Warding wind",
-  "Watery sphere",
+  "Tidal Wave",
+  "Tiny Servant",
+  "Toll the Dead",
+  "Transmute Rock",
+  "Vitriolic Sphere",
+  "Wall of Light",
+  "Wall of Sand",
+  "Wall of Water",
+  "Warding Wind",
+  "Watery Sphere",
   "Whirlwind",
-  "Word of radiance",
-  "Wrath of nature",
-  "Zephyr strike"
+  "Word of Radiance",
+  "Wrath of Nature",
+  "Zephyr Strike"
  ],
  "entries": [
   {
-   "name": "Abi-Dalzim's horrid wilting",
+   "name": "Abi-Dalzim's Horrid Wilting",
    "level": 8,
    "school": "necromancy",
    "castingTime": "1 action",
@@ -137,7 +137,7 @@
    }
   },
   {
-   "name": "Absorb elements",
+   "name": "Absorb Elements",
    "level": 1,
    "school": "abjuration",
    "castingTime": "1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage",
@@ -168,7 +168,7 @@
    "higherLevels": "Extra damage rises by 1d6 for each slot level above 1st."
   },
   {
-   "name": "Aganazzar's scorcher",
+   "name": "Aganazzar's Scorcher",
    "level": 2,
    "school": "evocation",
    "castingTime": "1 action",
@@ -206,7 +206,7 @@
    "higherLevels": "Damage rises by 1d8 for each slot level above 2nd."
   },
   {
-   "name": "Beast bond",
+   "name": "Beast Bond",
    "level": 1,
    "school": "divination",
    "castingTime": "1 action",
@@ -235,7 +235,7 @@
    }
   },
   {
-   "name": "Bones of the earth",
+   "name": "Bones of the Earth",
    "level": 6,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -337,7 +337,7 @@
    "higherLevels": "Target one extra willing creature for each slot level above 3rd. Each creature can benefit once per long rest."
   },
   {
-   "name": "Cause fear",
+   "name": "Cause Fear",
    "level": 1,
    "school": "necromancy",
    "castingTime": "1 action",
@@ -392,7 +392,7 @@
    }
   },
   {
-   "name": "Chaos bolt",
+   "name": "Chaos Bolt",
    "level": 1,
    "school": "evocation",
    "castingTime": "1 action",
@@ -421,7 +421,7 @@
    "higherLevels": "Damage to each target rises by 1d6 of the rolled type for each slot level above 1st."
   },
   {
-   "name": "Charm monster",
+   "name": "Charm Monster",
    "level": 4,
    "school": "enchantment",
    "castingTime": "1 action",
@@ -454,7 +454,7 @@
    "higherLevels": "Target one extra creature for each slot level above 4th."
   },
   {
-   "name": "Control flames",
+   "name": "Control Flames",
    "level": 0,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -479,7 +479,7 @@
    }
   },
   {
-   "name": "Control winds",
+   "name": "Control Winds",
    "level": 5,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -509,7 +509,7 @@
    }
   },
   {
-   "name": "Create bonfire",
+   "name": "Create Bonfire",
    "level": 0,
    "school": "conjuration",
    "castingTime": "1 action",
@@ -550,7 +550,7 @@
    }
   },
   {
-   "name": "Create homunculus",
+   "name": "Create Homunculus",
    "level": 6,
    "school": "transmutation",
    "castingTime": "1 hour",
@@ -574,7 +574,7 @@
    }
   },
   {
-   "name": "Crown of stars",
+   "name": "Crown of Stars",
    "level": 7,
    "school": "evocation",
    "castingTime": "1 action",
@@ -608,7 +608,7 @@
    "higherLevels": "Conjure two extra motes for each slot level above 7th."
   },
   {
-   "name": "Danse macabre",
+   "name": "Danse Macabre",
    "level": 5,
    "school": "necromancy",
    "castingTime": "1 action",
@@ -668,7 +668,7 @@
    }
   },
   {
-   "name": "Dragon's breath",
+   "name": "Dragon's Breath",
    "level": 2,
    "school": "transmutation",
    "castingTime": "1 bonus action",
@@ -700,7 +700,7 @@
    "higherLevels": "Damage rises by 1d6 for each slot level above 2nd."
   },
   {
-   "name": "Druid grove",
+   "name": "Druid Grove",
    "level": 6,
    "school": "abjuration",
    "castingTime": "10 minutes",
@@ -724,7 +724,7 @@
    }
   },
   {
-   "name": "Dust devil",
+   "name": "Dust Devil",
    "level": 2,
    "school": "conjuration",
    "castingTime": "1 action",
@@ -763,7 +763,7 @@
    "higherLevels": "Damage rises by 1d8 for each slot level above 2nd."
   },
   {
-   "name": "Earth tremor",
+   "name": "Earth Tremor",
    "level": 1,
    "school": "evocation",
    "castingTime": "1 action",
@@ -832,7 +832,7 @@
    }
   },
   {
-   "name": "Elemental bane",
+   "name": "Elemental Bane",
    "level": 4,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -860,7 +860,7 @@
    "higherLevels": "Target one extra creature within 30 feet of another for each slot level above 4th."
   },
   {
-   "name": "Enemies abound",
+   "name": "Enemies Abound",
    "level": 3,
    "school": "enchantment",
    "castingTime": "1 action",
@@ -929,7 +929,7 @@
    "higherLevels": "Damage rises by 1d8 for each slot level above 5th."
   },
   {
-   "name": "Erupting earth",
+   "name": "Erupting Earth",
    "level": 3,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -969,7 +969,7 @@
    "higherLevels": "Damage rises by 1d12 for each slot level above 3rd."
   },
   {
-   "name": "Far step",
+   "name": "Far Step",
    "level": 5,
    "school": "conjuration",
    "castingTime": "1 bonus action",
@@ -994,7 +994,7 @@
    }
   },
   {
-   "name": "Find greater steed",
+   "name": "Find Greater Steed",
    "level": 4,
    "school": "conjuration",
    "castingTime": "10 minutes",
@@ -1017,7 +1017,7 @@
    }
   },
   {
-   "name": "Flame arrows",
+   "name": "Flame Arrows",
    "level": 3,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -1092,7 +1092,7 @@
    }
   },
   {
-   "name": "Guardian of nature",
+   "name": "Guardian of Nature",
    "level": 4,
    "school": "transmutation",
    "castingTime": "1 bonus action",
@@ -1151,7 +1151,7 @@
    }
   },
   {
-   "name": "Healing spirit",
+   "name": "Healing Spirit",
    "level": 2,
    "school": "conjuration",
    "castingTime": "1 bonus action",
@@ -1181,7 +1181,7 @@
    "higherLevels": "Healing rises by 1d6 for each slot level above 2nd."
   },
   {
-   "name": "Holy weapon",
+   "name": "Holy Weapon",
    "level": 5,
    "school": "evocation",
    "castingTime": "1 bonus action",
@@ -1221,7 +1221,7 @@
    }
   },
   {
-   "name": "Ice knife",
+   "name": "Ice Knife",
    "level": 1,
    "school": "conjuration",
    "castingTime": "1 action",
@@ -1264,7 +1264,7 @@
    "higherLevels": "Cold burst damage rises by 1d6 for each slot level above 1st."
   },
   {
-   "name": "Illusory dragon",
+   "name": "Illusory Dragon",
    "level": 8,
    "school": "illusion",
    "castingTime": "1 action",
@@ -1330,7 +1330,7 @@
    }
   },
   {
-   "name": "Infernal calling",
+   "name": "Infernal Calling",
    "level": 5,
    "school": "conjuration",
    "castingTime": "1 minute",
@@ -1398,7 +1398,7 @@
    }
   },
   {
-   "name": "Investiture of flame",
+   "name": "Investiture of Flame",
    "level": 6,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -1437,7 +1437,7 @@
    }
   },
   {
-   "name": "Investiture of ice",
+   "name": "Investiture of Ice",
    "level": 6,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -1472,7 +1472,7 @@
    }
   },
   {
-   "name": "Investiture of stone",
+   "name": "Investiture of Stone",
    "level": 6,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -1504,7 +1504,7 @@
    }
   },
   {
-   "name": "Investiture of wind",
+   "name": "Investiture of Wind",
    "level": 6,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -1563,7 +1563,7 @@
    }
   },
   {
-   "name": "Life transference",
+   "name": "Life Transference",
    "level": 3,
    "school": "necromancy",
    "castingTime": "1 action",
@@ -1598,7 +1598,7 @@
    "higherLevels": "Damage rises by 1d8 for each slot level above 3rd, raising healing with it."
   },
   {
-   "name": "Maddening darkness",
+   "name": "Maddening Darkness",
    "level": 8,
    "school": "evocation",
    "castingTime": "1 action",
@@ -1665,7 +1665,7 @@
    }
   },
   {
-   "name": "Magic stone",
+   "name": "Magic Stone",
    "level": 0,
    "school": "transmutation",
    "castingTime": "1 bonus action",
@@ -1691,7 +1691,7 @@
    }
   },
   {
-   "name": "Mass polymorph",
+   "name": "Mass Polymorph",
    "level": 9,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -1719,7 +1719,7 @@
    }
   },
   {
-   "name": "Maximilian's earthen grasp",
+   "name": "Maximilian's Earthen Grasp",
    "level": 2,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -1757,7 +1757,7 @@
    }
   },
   {
-   "name": "Melf's minute meteors",
+   "name": "Melf's Minute Meteors",
    "level": 3,
    "school": "evocation",
    "castingTime": "1 action",
@@ -1792,7 +1792,7 @@
    "higherLevels": "Conjure two extra meteors for each slot level above 3rd."
   },
   {
-   "name": "Mental prison",
+   "name": "Mental Prison",
    "level": 6,
    "school": "illusion",
    "castingTime": "1 action",
@@ -1828,7 +1828,7 @@
    }
   },
   {
-   "name": "Mighty fortress",
+   "name": "Mighty Fortress",
    "level": 8,
    "school": "conjuration",
    "castingTime": "1 minute",
@@ -1852,7 +1852,7 @@
    }
   },
   {
-   "name": "Mind spike",
+   "name": "Mind Spike",
    "level": 2,
    "school": "divination",
    "castingTime": "1 action",
@@ -1891,7 +1891,7 @@
    "higherLevels": "Damage rises by 1d6 for each slot level above 2nd."
   },
   {
-   "name": "Mold earth",
+   "name": "Mold Earth",
    "level": 0,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -1916,7 +1916,7 @@
    }
   },
   {
-   "name": "Negative energy flood",
+   "name": "Negative Energy Flood",
    "level": 5,
    "school": "necromancy",
    "castingTime": "1 action",
@@ -1950,7 +1950,7 @@
    }
   },
   {
-   "name": "Power word pain",
+   "name": "Power Word Pain",
    "level": 7,
    "school": "enchantment",
    "castingTime": "1 action",
@@ -1977,7 +1977,7 @@
    }
   },
   {
-   "name": "Primal savagery",
+   "name": "Primal Savagery",
    "level": 0,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -2015,7 +2015,7 @@
    }
   },
   {
-   "name": "Primordial ward",
+   "name": "Primordial Ward",
    "level": 6,
    "school": "abjuration",
    "castingTime": "1 action",
@@ -2038,7 +2038,7 @@
    }
   },
   {
-   "name": "Psychic scream",
+   "name": "Psychic Scream",
    "level": 9,
    "school": "enchantment",
    "castingTime": "1 action",
@@ -2133,7 +2133,7 @@
    }
   },
   {
-   "name": "Shadow blade",
+   "name": "Shadow Blade",
    "level": 2,
    "school": "illusion",
    "castingTime": "1 bonus action",
@@ -2166,7 +2166,7 @@
    "higherLevels": "Blade deals 3d8 at 3rd-4th level, 4d8 at 5th-6th, and 5d8 at 7th level or higher."
   },
   {
-   "name": "Shadow of moil",
+   "name": "Shadow of Moil",
    "level": 4,
    "school": "necromancy",
    "castingTime": "1 action",
@@ -2197,7 +2197,7 @@
    }
   },
   {
-   "name": "Shape water",
+   "name": "Shape Water",
    "level": 0,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -2222,7 +2222,7 @@
    }
   },
   {
-   "name": "Sickening radiance",
+   "name": "Sickening Radiance",
    "level": 4,
    "school": "evocation",
    "castingTime": "1 action",
@@ -2259,7 +2259,7 @@
    }
   },
   {
-   "name": "Skill empowerment",
+   "name": "Skill Empowerment",
    "level": 5,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -2340,7 +2340,7 @@
    }
   },
   {
-   "name": "Snilloc's snowball swarm",
+   "name": "Snilloc's Snowball Swarm",
    "level": 2,
    "school": "evocation",
    "castingTime": "1 action",
@@ -2379,7 +2379,7 @@
    "higherLevels": "Damage rises by 1d6 for each slot level above 1st."
   },
   {
-   "name": "Soul cage",
+   "name": "Soul Cage",
    "level": 6,
    "school": "necromancy",
    "castingTime": "1 reaction, which you take when a humanoid you can see within 60 feet of you dies",
@@ -2406,7 +2406,7 @@
    }
   },
   {
-   "name": "Steel wind strike",
+   "name": "Steel Wind Strike",
    "level": 5,
    "school": "conjuration",
    "castingTime": "1 action",
@@ -2439,7 +2439,7 @@
    }
   },
   {
-   "name": "Storm sphere",
+   "name": "Storm Sphere",
    "level": 4,
    "school": "evocation",
    "castingTime": "1 action",
@@ -2481,7 +2481,7 @@
    "higherLevels": "Bolt and storm damage each rise by 1d6 for each slot level above 4th."
   },
   {
-   "name": "Summon greater demon",
+   "name": "Summon Greater Demon",
    "level": 4,
    "school": "conjuration",
    "castingTime": "1 action",
@@ -2509,7 +2509,7 @@
    "higherLevels": "Maximum demon challenge rating rises by 1 for each slot level above 4th."
   },
   {
-   "name": "Summon lesser demons",
+   "name": "Summon Lesser Demons",
    "level": 3,
    "school": "conjuration",
    "castingTime": "1 action",
@@ -2535,7 +2535,7 @@
    "higherLevels": "Summon twice as many demons with a 6th or 7th level slot, three times as many with an 8th or 9th."
   },
   {
-   "name": "Synaptic static",
+   "name": "Synaptic Static",
    "level": 5,
    "school": "enchantment",
    "castingTime": "1 action",
@@ -2571,7 +2571,7 @@
    }
   },
   {
-   "name": "Temple of the gods",
+   "name": "Temple of the Gods",
    "level": 7,
    "school": "conjuration",
    "castingTime": "1 hour",
@@ -2597,7 +2597,7 @@
    }
   },
   {
-   "name": "Tenser's transformation",
+   "name": "Tenser's Transformation",
    "level": 6,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -2632,7 +2632,7 @@
    }
   },
   {
-   "name": "Thunder step",
+   "name": "Thunder Step",
    "level": 3,
    "school": "conjuration",
    "castingTime": "1 action",
@@ -2712,7 +2712,7 @@
    }
   },
   {
-   "name": "Tidal wave",
+   "name": "Tidal Wave",
    "level": 3,
    "school": "conjuration",
    "castingTime": "1 action",
@@ -2750,7 +2750,7 @@
    }
   },
   {
-   "name": "Tiny servant",
+   "name": "Tiny Servant",
    "level": 3,
    "school": "transmutation",
    "castingTime": "1 minute",
@@ -2774,7 +2774,7 @@
    "higherLevels": "Animate two extra objects for each slot level above 3rd."
   },
   {
-   "name": "Toll the dead",
+   "name": "Toll the Dead",
    "level": 0,
    "school": "necromancy",
    "castingTime": "1 action",
@@ -2818,7 +2818,7 @@
    }
   },
   {
-   "name": "Transmute rock",
+   "name": "Transmute Rock",
    "level": 5,
    "school": "transmutation",
    "castingTime": "1 action",
@@ -2855,7 +2855,7 @@
    }
   },
   {
-   "name": "Vitriolic sphere",
+   "name": "Vitriolic Sphere",
    "level": 4,
    "school": "evocation",
    "castingTime": "1 action",
@@ -2897,7 +2897,7 @@
    "higherLevels": "Initial damage rises by 2d4 for each slot level above 4th."
   },
   {
-   "name": "Wall of light",
+   "name": "Wall of Light",
    "level": 5,
    "school": "evocation",
    "castingTime": "1 action",
@@ -2940,7 +2940,7 @@
    "higherLevels": "Damage and beam damage rise by 1d8 for each slot level above 4th."
   },
   {
-   "name": "Wall of sand",
+   "name": "Wall of Sand",
    "level": 3,
    "school": "evocation",
    "castingTime": "1 action",
@@ -2968,7 +2968,7 @@
    }
   },
   {
-   "name": "Wall of water",
+   "name": "Wall of Water",
    "level": 3,
    "school": "evocation",
    "castingTime": "1 action",
@@ -2996,7 +2996,7 @@
    }
   },
   {
-   "name": "Warding wind",
+   "name": "Warding Wind",
    "level": 2,
    "school": "evocation",
    "castingTime": "1 action",
@@ -3021,7 +3021,7 @@
    }
   },
   {
-   "name": "Watery sphere",
+   "name": "Watery Sphere",
    "level": 4,
    "school": "conjuration",
    "castingTime": "1 action",
@@ -3092,7 +3092,7 @@
    }
   },
   {
-   "name": "Word of radiance",
+   "name": "Word of Radiance",
    "level": 0,
    "school": "evocation",
    "castingTime": "1 action",
@@ -3131,7 +3131,7 @@
    }
   },
   {
-   "name": "Wrath of nature",
+   "name": "Wrath of Nature",
    "level": 5,
    "school": "evocation",
    "castingTime": "1 action",
@@ -3172,7 +3172,7 @@
    }
   },
   {
-   "name": "Zephyr strike",
+   "name": "Zephyr Strike",
    "level": 1,
    "school": "transmutation",
    "castingTime": "1 bonus action",

@@ -1864,7 +1864,16 @@
    "summary": "Your next ranged weapon hit bursts into thorns: the target and everyone within 5 feet save with Dexterity or take 1d10 piercing, halved on success.",
    "mechanics": {
     "save": "dex",
-    "saveEffect": "half damage"
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "1d10",
+      "type": "piercing"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d10"
+    }
    },
    "source": {
     "book": "player-s-handbook",

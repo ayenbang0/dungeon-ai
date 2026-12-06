@@ -14,7 +14,7 @@ const EXPLORE: [string, string][] = [
 const COMBAT: [string, string][] = [
   ["arrows, 1-9", "step one square, or attack the monster there"], ["a", "Attack (pick weapon, then target with up/down or Tab)"],
   ["c", "Cast a spell (targets, or aim an area with the cursor; [ ] picks the slot level)"], ["m", "Move with a cursor over the reachable squares"],
-  ["d / D / x", "Dodge / Dash / Disengage"], ["h", "Help an adjacent ally"], ["H", "Hide"], ["p", "drink or give a healing potion"],
+  ["d / D / x", "Dodge / Dash / Disengage"], ["f", "class features: Rage, Second Wind, Action Surge, Ki, Smite, Lay on Hands, Breath Weapon..."], ["h", "Help an adjacent ally"], ["H", "Hide"], ["p", "drink or give a healing potion"],
   ["s", "stand up from prone"], ["l", "light or snuff your light"], ["e", "end your turn"],
 ];
 const DICE: [string, string][] = [["space", "skip the current roll"], ["Esc / Enter", "skip all queued rolls"]];

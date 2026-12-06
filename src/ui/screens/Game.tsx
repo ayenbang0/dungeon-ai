@@ -13,6 +13,8 @@ import {
 import type { RollEvent } from "../../engine/combat.js";
 import { type Pos, distanceFeet, posKey } from "../../engine/environment.js";
 import { castSpell } from "../../engine/spellcast.js";
+import { featureRows, featureTargets, useFeature } from "../../engine/features.js";
+import { saveAbilityTargets } from "../../engine/abilities.js";
 import {
   type CombatReport, awaitingPlayer, combatPotion, endPlayerTurn, finishCombat, pcCombatant, pendingChoices, playerAct, runOtherTurn,
   startFloorCombat, startWanderingCombat,
@@ -195,7 +197,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
       return;
     }
     const p = pendingChoices(data, st);
-    setView(p.asi || p.subclass ? "levelup" : "main");
+    setView(p.asi || p.subclass || p.fightingStyle ? "levelup" : "main");
   }, [data, narrate, recordLegacy, svc.saveDir]);
 
   // ---------------------------------------------------------------- exploration actions
@@ -244,7 +246,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
     if (input === "S") { save(); say2("Game saved.", "green"); return true; }
     if (input === "L") {
       const p = pendingChoices(data, gs);
-      if (p.asi || p.subclass) setView("levelup"); else say2("No level-up choices waiting.");
+      if (p.asi || p.subclass || p.fightingStyle) setView("levelup"); else say2("No level-up choices waiting.");
       return true;
     }
     if (input === "q") { quit(); return true; }
@@ -341,6 +343,10 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
             setCmode({ kind: "cast-spell", index: 0 }); setPrompt(null); return;
           }
           case "m": setCmode({ kind: "move", cursor: { ...me.pos } }); setPrompt(null); return;
+          case "f": {
+            if (featureRows({ data, rng: undefined as never }, s, me).length === 0) { say2("You have no class features to use in a fight yet.", "yellow"); return; }
+            setCmode({ kind: "feature", index: 0 }); setPrompt(null); return;
+          }
           case "d": act((_cx, st, c) => dodge(st, c), "You focus on defence."); return;
           case "D": act((_cx, st, c) => dash(st, c), "You dash: extra movement this turn."); return;
           case "x": act((_cx, st, c) => disengage(st, c), "You disengage: no opportunity attacks this turn."); return;
@@ -473,6 +479,47 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
         }
         return;
       }
+      case "feature": {
+        if (key.escape) { back(); return; }
+        const list = featureRows({ data, rng: undefined as never }, s, me);
+        const ni = listKey(input, key, cmode.index, list.length);
+        if (ni !== null) { setCmode({ ...cmode, index: ni }); return; }
+        if (!key.return) return;
+        const row = list[cmode.index];
+        if (!row) return;
+        if (row.blocked) { say2(`${row.name}: ${row.blocked}`, "red"); return; }
+        if (row.target === "ally" || row.target === "foe") {
+          if (featureTargets(s, me, row.id).length === 0) { say2(row.target === "ally" ? "No ally in reach." : "No foe in reach.", "yellow"); return; }
+          setCmode({ kind: "feature-target", id: row.id, index: 0 }); setPrompt(null); return;
+        }
+        if (row.target === "point") {
+          const foe = s.combatants.filter((c) => c.side === "foes" && alive(c) && partySees(s, c)).sort((a, b) => distanceFeet(me.pos, a.pos) - distanceFeet(me.pos, b.pos))[0];
+          setCmode({ kind: "feature-point", id: row.id, cursor: foe ? { ...foe.pos } : { ...me.pos } }); setPrompt(null); return;
+        }
+        act((cx, st, c) => useFeature(cx, st, c, row.id));
+        return;
+      }
+      case "feature-target": {
+        if (key.escape) { setCmode({ kind: "feature", index: 0 }); return; }
+        const list = featureTargets(s, me, cmode.id);
+        const ni = key.tab ? (cmode.index + 1) % Math.max(1, list.length) : listKey(input, key, cmode.index, list.length);
+        if (ni !== null) { setCmode({ ...cmode, index: ni }); return; }
+        if (key.return) { const t = list[cmode.index]; const id = cmode.id; if (t) act((cx, st, c) => useFeature(cx, st, c, id, { targetId: t.id })); }
+        return;
+      }
+      case "feature-point": {
+        if (key.escape) { setCmode({ kind: "feature", index: 0 }); return; }
+        if (d) { setCmode({ ...cmode, cursor: moveCursor(s, cmode.cursor, d[0], d[1]) }); return; }
+        if (key.tab) {
+          const foes = s.combatants.filter((c) => c.side === "foes" && alive(c) && partySees(s, c));
+          const i = foes.findIndex((f) => f.pos.x === cmode.cursor.x && f.pos.y === cmode.cursor.y);
+          const nf = foes[(i + 1) % Math.max(1, foes.length)];
+          if (nf) setCmode({ ...cmode, cursor: { ...nf.pos } });
+          return;
+        }
+        if (key.return) { const id = cmode.id; const point = cmode.cursor; act((cx, st, c) => useFeature(cx, st, c, id, { point })); }
+        return;
+      }
       case "help-target": {
         if (key.escape) { back(); return; }
         const list = adjacentAllies(s, me, false);
@@ -539,6 +586,19 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
           if (sp) { pv = areaPreview(s, me, sp, cmode.cursor); for (const k of pv.cells) highlight.set(k, pv.error ? "gray" : "magenta"); }
           cursor = cmode.cursor;
         }
+        if (cmode.kind === "feature-target") {
+          const t = featureTargets(s, me, cmode.id)[cmode.index];
+          if (t) { cursor = t.pos; highlight.set(posKey(t.pos), t.side === me.side ? "cyan" : "red"); }
+        }
+        if (cmode.kind === "feature-point") {
+          const opt = me.attacks.find((a) => a.name === "Breath Weapon");
+          if (opt) {
+            try { const r = saveAbilityTargets(s, me, opt, cmode.cursor); pv = { cells: new Set(r.cells.map(posKey)), targets: r.targets, error: null }; }
+            catch (e) { pv = { cells: new Set(), targets: [], error: (e as Error).message }; }
+            for (const k of pv.cells) highlight.set(k, pv.error ? "gray" : "magenta");
+          }
+          cursor = cmode.cursor;
+        }
         if (cmode.kind === "potion-target" || cmode.kind === "help-target") {
           const t = adjacentAllies(s, me, cmode.kind === "potion-target")[cmode.index];
           if (t) cursor = t.pos;
@@ -577,7 +637,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
     if (inCombat) {
       if (!myTurn) return { text: s && !s.over ? `${currentActor(s).name} acts...` : "The fight is over.", color: "gray" };
       switch (cmode.kind) {
-        case "menu": return { text: "arrows step/attack  a attack  c cast  m move  d dodge  D dash  x disengage  h help  H hide  p potion  s stand  l light  e end turn", color: "gray" };
+        case "menu": return { text: "arrows step/attack  a attack  c cast  f features  m move  d dodge  D dash  x disengage  h help  H hide  p potion  s stand  l light  e end turn", color: "gray" };
         case "move": return { text: "Move: arrows pick a square, Enter go, Esc back", color: "cyan" };
         case "attack-option": return { text: "Attack: pick a weapon, Enter, Esc back", color: "cyan" };
         case "attack-target": return { text: "Target: up/down or Tab, Enter attack, Esc back", color: "cyan" };
@@ -585,7 +645,9 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
         case "cast-target": return { text: "Targets: up/down, Space add more, [ ] slot level, Enter cast, Esc back", color: "cyan" };
         case "cast-point": return { text: preview?.error ? preview.error : `Aim: arrows move, Tab next foe, [ ] slot level, Enter cast (${preview?.targets.length ?? 0} caught)`, color: preview?.error ? "red" : "cyan" };
         case "potion": return { text: "Potion: pick one, Enter, Esc back", color: "cyan" };
-        case "potion-target": case "help-target": return { text: "Who? up/down, Enter, Esc back", color: "cyan" };
+        case "potion-target": case "help-target": case "feature-target": return { text: "Who? up/down, Enter, Esc back", color: "cyan" };
+        case "feature": { const r = s && me ? featureRows({ data, rng: undefined as never }, s, me)[cmode.index] : undefined; return { text: r ? `${r.name}: ${r.detail}. Enter ${r.toggle ? "toggle" : "use"}, Esc back` : "Features: Esc back", color: "cyan" }; }
+        case "feature-point": return { text: preview?.error ? preview.error : `Aim: arrows move, Tab next foe, Enter breathe (${preview?.targets.length ?? 0} caught)`, color: preview?.error ? "red" : "cyan" };
       }
     }
     if (partyInDarkness(data, gs)) return { text: "It is pitch dark. Press l to light a torch.", color: "red" };
@@ -610,6 +672,9 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
       case "potion": return { title: "Potion", index: cmode.index, items: potionRows(data, pc(gs)).map((p) => ({ label: `${p.name} x${p.qty}`, hint: p.dice })) };
       case "potion-target": return { title: `${cmode.item} for`, index: cmode.index, items: adjacentAllies(s, me, true).map((c) => ({ label: c.name, hint: `${c.hp}/${c.maxHp}` })) };
       case "help-target": return { title: "Help", index: cmode.index, items: adjacentAllies(s, me, false).map((c) => ({ label: c.name })) };
+      case "feature": return { title: "Class features", index: cmode.index, items: featureRows(ctx, s, me).map((r) => ({ label: r.toggle ? `${r.name} [${r.on ? "on" : "off"}]` : r.name, hint: r.blocked ? shortReason(r.blocked) : r.cost === "free" ? "free" : r.cost, disabled: !!r.blocked })) };
+      case "feature-target": return { title: "Use on", index: cmode.index, items: featureTargets(s, me, cmode.id).map((c) => ({ label: c.name, hint: `${c.hp}/${c.maxHp}`, color: c.side === me.side ? "cyan" : "red" })) };
+      case "feature-point": return { title: "Breath Weapon", index: 0, items: (preview?.targets ?? []).map((t) => (partySees(s, t) ? { label: t.name, color: t.side === me.side ? "cyan" : "red", hint: t.side === me.side ? "ally!" : "" } : { label: "something unseen", color: "gray" })) };
       default: return null;
     }
   })();
@@ -623,7 +688,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
       {modeList ? (
         <Box flexDirection="column" marginTop={0}>
           <Text color="yellowBright" bold wrap="truncate">{clip(modeList.title, sideInner, g)}</Text>
-          <SelectList items={modeList.items} index={modeList.index} height={listRows} width={sideInner} g={g} active={cmode.kind !== "cast-point"} />
+          <SelectList items={modeList.items} index={modeList.index} height={listRows} width={sideInner} g={g} active={cmode.kind !== "cast-point" && cmode.kind !== "feature-point"} />
         </Box>
       ) : null}
     </CombatSide>

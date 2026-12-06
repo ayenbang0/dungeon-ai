@@ -25,6 +25,10 @@ export interface NewGameOptions {
   abilities: Record<Ability, number>;
   classSkills: string[];
   racialChoices?: Ability[];
+  /** Fighting Style for a class that adopts one at 1st level (suggested from the gear when omitted). */
+  fightingStyle?: string;
+  /** Draconic ancestry for a dragonborn (random when omitted). */
+  ancestry?: string;
   /** Campaign id from data/campaigns; random when omitted or unknown. */
   campaignId?: string;
   companions?: number;
@@ -32,7 +36,7 @@ export interface NewGameOptions {
 
 export function newGame(data: GameData, o: NewGameOptions): GameState {
   const rng = createRng(o.seed);
-  const hero = buildHero(data, rng, { id: "pc", name: o.name, raceName: o.raceName, className: o.className, backgroundName: o.backgroundName, abilities: o.abilities, classSkills: o.classSkills, racialChoices: o.racialChoices ?? [] });
+  const hero = buildHero(data, rng, { id: "pc", name: o.name, raceName: o.raceName, className: o.className, backgroundName: o.backgroundName, abilities: o.abilities, classSkills: o.classSkills, racialChoices: o.racialChoices ?? [], ...(o.fightingStyle ? { fightingStyle: o.fightingStyle } : {}), ...(o.ancestry ? { ancestry: o.ancestry } : {}) });
   const party = [hero];
   for (const [i, cls] of complementaryClasses(data, rng, [hero.className], o.companions ?? 2).entries()) {
     party.push(buildCompanion(data, rng, `c${i + 1}`, cls, party.map((p) => p.name)));

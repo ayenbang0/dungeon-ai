@@ -15,6 +15,8 @@ import {
 import { averageDice } from "./dice.js";
 import { type Pos, COVER_RANK, distanceFeet, posKey } from "./environment.js";
 import { castKind, castSpell, castableSpells, parseArea, resolveTargeting, scaledDamage } from "./spellcast.js";
+import { aiFeaturesAfter, aiFeaturesBefore, isTurned } from "./features.js";
+import { riderSpec, scaleRiderDice } from "./riders.js";
 import { abilityMod } from "./tables.js";
 
 /** One executable option for this turn with its estimated value (higher is better). */
@@ -65,7 +67,7 @@ function leadOption(c: Combatant, opt: AttackOption): AttackOption | undefined {
 
 /** Attack options usable at all this turn (recharged / uses left). */
 function weaponOptions(c: Combatant): AttackOption[] {
-  return c.attacks.filter((a) => (a.kind === "attack" || a.kind === "multiattack") && limitedUseBlock(c, a) === null && leadOption(c, a) !== undefined);
+  return c.attacks.filter((a) => (a.kind === "attack" || a.kind === "multiattack") && !a.offHand && limitedUseBlock(c, a) === null && leadOption(c, a) !== undefined);
 }
 
 /** Farthest distance from which any usable weapon option can strike. */
@@ -152,6 +154,28 @@ function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly 
     const concPenalty = spell.concentration && c.concentration ? 8 : 0;
     const cast = (req: { targetIds?: string[]; point?: Pos }): void => { castSpell(ctx, s, c, { spell: spell.name, ...(slot !== undefined ? { slotLevel: slot } : {}), ...req }); };
 
+    const rider = riderSpec(spell.name);
+    if (rider) {
+      // A "next weapon hit" spell is only worth casting right before a weapon attack this turn that it would ride on.
+      if (!c.turn.action || c.effects.some((e) => e.startsWith("rider:")) || (spell.concentration && c.concentration)) continue;
+      const fits = (o: AttackOption, f: Combatant): boolean => {
+        const d = distanceFeet(c.pos, f.pos);
+        const melee = o.melee && d <= o.reach;
+        if (rider.weapon === "melee") return melee;
+        if (rider.weapon === "ranged") return o.ranged && !melee && d <= o.rangeNormal;
+        return melee || (o.ranged && d <= o.rangeNormal);
+      };
+      const mark = foes.filter((f) => weaponOptions(c).some((o) => fits(o, f))).sort((a, b) => b.hp - a.hp)[0];
+      if (!mark || mark.hp < 12) continue;
+      const dice = scaleRiderDice(rider.dice ?? "0d6", rider.perSlot, spell.level, slotLevel, rider.maxDice);
+      // Burst riders hit everyone near the mark, friends included: count foes for and allies (and the caster) against.
+      const near = (x: Combatant): boolean => x.id !== mark.id && alive(x) && distanceFeet(x.pos, mark.pos) <= (rider.radius ?? 5);
+      const burst = rider.effect === "burst" || rider.effect === "lightning";
+      const extra = burst ? averageDice(dice) * (1 + foes.filter(near).length - 1.5 * [c, ...alliesOf(s, c)].filter(near).length) : averageDice(dice);
+      const v = extra * 0.65 + (rider.save ? 3 + spell.level * 2 : 0) - resourcePenalty;
+      if (v > 0) out.push({ score: 100 + v, label: `${spell.name} (next hit on ${mark.name})`, run: () => cast({}) });
+      continue;
+    }
     if (m.healing) {
       for (const a of [c, ...alliesOf(s, c)].filter((x) => alive(x) && x.hp < x.maxHp * 0.5)) {
         if (!legal(() => resolveTargeting(s, c, spell, { targetIds: [a.id] }))) continue;
@@ -268,6 +292,9 @@ export function playAiTurn(ctx: Ctx, s: CombatState): void {
   const foes = (): Combatant[] => enemiesOf(s, c).filter((e) => conscious(e) && canSee(s, c, e));
   const known = (): Combatant[] => enemiesOf(s, c).filter((e) => conscious(e));
   if (hasCondition(c, "prone") && c.turn.movement >= Math.floor(c.speed / 2) && known().some((e) => distanceFeet(c.pos, e.pos) <= 10)) standUp(s, c);
+  if (isTurned(c)) { flee(ctx, s, c); return; }
+  aiFeaturesBefore(ctx, s, c);
+  if (s.over) return;
   const act = (): boolean => {
     for (let guard = 0; guard < 4; guard++) {
       const best = bestCandidate(ctx, s, c, foes());
@@ -285,8 +312,20 @@ export function playAiTurn(ctx: Ctx, s: CombatState): void {
     if (advance(ctx, s, c, targets)) acted = act() || acted;
   }
   if (s.over) return;
+  aiFeaturesAfter(ctx, s, c, () => { acted = act() || acted; });
+  if (s.over) return;
   if (c.turn.action && !isIncapacitated(c) && known().some((e) => distanceFeet(c.pos, e.pos) <= 5)) dodge(s, c);
   else if (!acted && c.turn.action) log(s, `${c.name} bides their time.`, "info");
+}
+
+/** Turned undead: Dash and get as far as possible from the creature that turned it; no attacks. */
+function flee(ctx: Ctx, s: CombatState, c: Combatant): void {
+  const turner = s.combatants.find((x) => c.effects.includes(`turned@${x.id}`));
+  if (!turner) return;
+  if (c.turn.action) dash(s, c);
+  const far = standableCells(s, c).sort((a, b) => distanceFeet(b.pos, turner.pos) - distanceFeet(a.pos, turner.pos) || a.cost - b.cost)[0];
+  if (far && far.cost > 0 && distanceFeet(far.pos, turner.pos) > distanceFeet(c.pos, turner.pos)) moveTo(ctx, s, c, far.pos);
+  log(s, `${c.name} flees in terror.`, "condition");
 }
 
 /**

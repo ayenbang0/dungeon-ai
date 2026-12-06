@@ -4,6 +4,7 @@
  * the combat log into the run's messages and dice queue, and settles the aftermath (HP back onto characters, permadeath, XP and
  * level-ups, loot, the boss). The rules live in src/engine; this file only sequences them.
  */
+import { needsFightingStyle } from "../engine/featureRules.js";
 import type { Monster } from "../data/schema.js";
 import { type Character, addItem, gainXp, removeItem } from "../engine/character.js";
 import {
@@ -220,11 +221,11 @@ export function finishCombat(data: GameData, g: GameState): CombatReport {
 }
 
 /** Party members who still need the player's level-up choices (ASI or subclass). */
-export function pendingChoices(data: GameData, g: GameState): { asi: boolean; subclass: boolean } {
+export function pendingChoices(data: GameData, g: GameState): { asi: boolean; subclass: boolean; fightingStyle: boolean } {
   const hero = pc(g);
   const cls = data.classes.require(hero.className);
   const hasSubs = data.subclasses.list().some((s) => s.className.toLowerCase() === cls.name.toLowerCase());
-  return { asi: hero.pendingAsi > 0, subclass: hasSubs && !hero.subclassName && hero.level >= cls.subclassLevel };
+  return { asi: hero.pendingAsi > 0, subclass: hasSubs && !hero.subclassName && hero.level >= cls.subclassLevel, fightingStyle: needsFightingStyle(hero) };
 }
 
 export { conscious, currentActor };

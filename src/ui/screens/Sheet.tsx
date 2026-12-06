@@ -1,4 +1,5 @@
 /** Character sheet: abilities, saves, skills, defences, features and gear for each party member. */
+import { type FightingStyle, STYLE_TEXT, characterAncestry, featureLeft, featurePools } from "../../engine/featureRules.js";
 import { Box, Text } from "ink";
 import { type ReactNode, useState } from "react";
 import type { Ability } from "../../data/schema.js";
@@ -28,6 +29,10 @@ export function sheetRows(data: GameData, ch: Character): SheetRow[] {
   for (const f of cls?.features ?? []) if (f.level <= ch.level && ch.features.includes(f.name)) out.push({ group: "Class", name: `${f.name} (L${f.level})`, text: f.text });
   const sub = ch.subclassName ? data.subclasses.find(ch.subclassName) : undefined;
   for (const f of sub?.features ?? []) if (f.level <= ch.level) out.push({ group: "Subclass", name: `${f.name} (L${f.level})`, text: f.text });
+  if (ch.fightingStyle) out.push({ group: "Class", name: `Fighting style: ${ch.fightingStyle}`, text: STYLE_TEXT[ch.fightingStyle as FightingStyle] ?? ch.fightingStyle });
+  const anc = characterAncestry(data, ch);
+  if (anc) out.push({ group: "Race", name: `Ancestry: ${anc.dragon} dragon`, text: `Breath weapon: ${anc.damage} damage in a ${anc.shape === "line" ? "5 by 30 ft. line" : "15 ft. cone"}, ${anc.save.toUpperCase()} save for half. Resistance to ${anc.damage} damage.` });
+  for (const [name, pool] of Object.entries(featurePools(data, ch))) out.push({ group: "Class", name: `${name}: ${featureLeft(data, ch, name)}/${pool.max}`, text: `Uses left of ${name}. They come back after a ${pool.per} rest.` });
   const bg = data.backgrounds.find(ch.backgroundName);
   if (bg) out.push({ group: "Background", name: bg.feature.name, text: bg.feature.text });
   for (const name of ch.feats) { const f = data.feats.find(name); out.push({ group: "Feat", name, text: f ? [f.prerequisite ? `Prerequisite: ${f.prerequisite}.` : "", ...f.benefits].filter(Boolean).join(" ") : name }); }

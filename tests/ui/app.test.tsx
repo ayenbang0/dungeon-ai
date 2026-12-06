@@ -59,7 +59,7 @@ describe("Ink app", () => {
     await until(app.lastFrame, "What is your hero called");
     for (const ch of "Ash") { app.stdin.write(ch); await tick(20); }
     app.stdin.write(ENTER);
-    await until(app.lastFrame, "(2/10)");
+    await until(app.lastFrame, "New hero (2/");
     // race, class, background, method, scores
     for (let i = 0; i < 5; i++) { app.stdin.write(ENTER); await tick(80); }
     let f = app.lastFrame() ?? "";
@@ -70,7 +70,9 @@ describe("Ink app", () => {
     const need = Number(/Choose (\d+)/.exec(f)?.[1] ?? "2");
     for (let i = 0; i < need; i++) { app.stdin.write(" "); await tick(); app.stdin.write(DOWN); await tick(); }
     app.stdin.write(ENTER);
-    await until(app.lastFrame, "(9/10)");
+    // Fighting style / draconic ancestry steps appear only for some classes and races.
+    for (let i = 0; i < 3 && !(app.lastFrame() ?? "").includes("let fate choose"); i++) { await tick(80); if (!(app.lastFrame() ?? "").includes("let fate choose")) app.stdin.write(ENTER); }
+    await until(app.lastFrame, "let fate choose");
     app.stdin.write(ENTER);
     await until(app.lastFrame, "Press Enter to begin");
     app.stdin.write(ENTER);

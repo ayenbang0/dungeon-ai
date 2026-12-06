@@ -241,20 +241,20 @@ class Bot:
 def create(g, name="Vex"):
     assert g.wait_for("What is your hero", 60), "creation wizard did not open"
     g.send(*name, "enter")
-    assert g.wait_for("(2/10)", 5)
+    assert g.wait_for("New hero (2/", 5)
     # Human if present, else the first race
     for _ in range(80):
         if "› Human" in g.text():
             break
         g.send("down", delay=0.05)
     g.send("enter")
-    assert g.wait_for("(3/10)", 5)
+    assert g.wait_for("New hero (3/", 5)
     for _ in range(20):
         if "› Fighter" in g.text():
             break
         g.send("down", delay=0.05)
     g.send("enter")
-    assert g.wait_for("(4/10)", 5)
+    assert g.wait_for("New hero (4/", 5)
     g.send("enter")  # background
     g.send("enter")  # standard array
     assert g.wait_for("Space on two abilities", 5)
@@ -263,7 +263,11 @@ def create(g, name="Vex"):
         g.send("space", "down", "space", "enter")
     assert g.wait_for("skills (", 5), "skill step missing"
     g.send("space", "down", "space", "enter")
-    assert g.wait_for("(9/10)", 5)
+    # A Fighter adopts a fighting style; pick the first one offered.
+    assert g.wait_for("fighting style", 5), "fighting style step missing"
+    assert "Archery" in g.text()
+    g.send("enter")
+    assert g.wait_for("let fate choose", 5)
     g.send("enter")
     assert g.wait_for("Press Enter to begin", 5)
     g.send("enter", delay=1.0)

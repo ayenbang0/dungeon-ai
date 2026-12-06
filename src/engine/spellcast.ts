@@ -11,10 +11,11 @@ import type { Ability, Spell } from "../data/schema.js";
 import {
   type ActiveCondition, type AttackOption, type Combatant, type CombatState, type ConditionName, type Ctx, CONDITIONS, type DamagePart,
   addCondition, alive, applyDamage, attackModifiers, byId, canSee, coverFor, distance, endConcentration, healCombatant, isIncapacitated,
-  log, parseRangeFeet, rollAndApplyDamage, rollSave, assertTurn, type RollEvent,
+  log, parseRangeFeet, rollAndApplyDamage, rollSave, saveDamage, assertTurn, isRaging, type RollEvent,
 } from "./combat.js";
 import { type AreaShape, FEET_PER_CELL, type Pos, addLight, areaCells, hasLineOfSight, lightOf, paintArea, posKey, samePos, type TerrainKind, inBounds, setTerrain, terrainAt, COVER_AC } from "./environment.js";
 import { parseDice, roll, rollD20 } from "./dice.js";
+import { riderSpec, riderTag } from "./riders.js";
 import { abilityMod } from "./tables.js";
 
 export interface CastRequest {
@@ -295,6 +296,7 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
   need(!s.over, "combat is over");
   need(alive(caster), `${caster.name} is dead`);
   need(!isIncapacitated(caster), `${caster.name} cannot cast spells`);
+  need(!isRaging(caster), `${caster.name} cannot cast spells while raging`);
   need(caster.spells.some((n) => ctx.data.spells.find(n)?.name === spell.name), `${caster.name} does not know ${spell.name}`);
   if (kind === "action") need(caster.turn.action, "no action left");
   else if (kind === "bonus") need(caster.turn.bonus, "no bonus action left");
@@ -314,6 +316,15 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
   const upcast = slotUsed !== null && slotUsed > spell.level ? ` at level ${slotUsed}` : "";
   log(s, `${caster.name} casts ${spell.name}${upcast}.`, "spell");
   if (spell.concentration) caster.concentration = { spell: spell.name, targets: [] };
+  if (riderSpec(spell.name)) {
+    // A "next weapon hit" spell: nothing happens to anyone yet; the caster's next qualifying weapon attack carries it.
+    const dc = caster.spellDc ?? 8 + caster.proficiency + abilityMod(caster.abilities[caster.spellAbility ?? "cha"]);
+    caster.effects = caster.effects.filter((e) => !e.startsWith("rider:"));
+    caster.effects.push(riderTag(spell.name, slotLevel, dc));
+    if (spell.name.toLowerCase() === "zephyr strike") caster.turn.disengaged = true;
+    log(s, `${caster.name}'s next ${riderSpec(spell.name)?.weapon === "ranged" ? "ranged " : riderSpec(spell.name)?.weapon === "melee" ? "melee " : ""}weapon hit will carry ${spell.name}.`, "spell");
+    return { spell: spell.name, slotUsed, affected: [], narrativeOnly: false };
+  }
   const hostileTargets = targeting.targets;
   const affected: string[] = [];
   const m = spell.mechanics;
@@ -339,10 +350,10 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
     // Damage is rolled once per cast and shared by every target (5e: one roll for an area).
     const rolled = parts.map((p) => ({ type: p.type, total: roll(p.dice, ctx.rng) }));
     for (const t of hostileTargets) {
-      const r = rollSave(ctx, s, t, m.save as Ability, dc, { magic: true, coverFrom: targeting.area ? targeting.origin : undefined, label: `${t.name} ${(m.save as string).toUpperCase()} save vs ${spell.name}` });
+      const r = rollSave(ctx, s, t, m.save as Ability, dc, { magic: true, coverFrom: targeting.area ? targeting.origin : undefined, label: `${t.name} ${(m.save as string).toUpperCase()} save vs ${spell.name}`, against: [...(cond ? [cond] : []), ...rolled.map((d) => d.type)] });
       affected.push(t.id);
       for (const d of rolled) {
-        const amount = r.success ? (half ? Math.floor(d.total.total / 2) : 0) : d.total.total;
+        const amount = saveDamage(t, m.save as Ability, r.success, d.total.total, half);
         if (amount > 0) {
           const sides = parseDice(parts[rolled.indexOf(d)]?.dice ?? "1d1").sides;
           log(s, `${spell.name} deals ${amount} ${d.type} to ${t.name}.`, "damage", sides > 0 ? [{ kind: "damage", label: `${spell.name} ${d.type}`, sides, dice: [...d.total.rolls], kept: [...d.total.rolls], modifier: d.total.modifier, total: d.total.total, outcome: "info" }] : undefined);
@@ -399,7 +410,8 @@ export function castableSpells(ctx: Ctx, caster: Combatant): { name: string; lev
     let reason: string | undefined;
     try {
       const kind = castKind(sp);
-      if (kind === "action" && !caster.turn.action) reason = "no action";
+      if (isRaging(caster)) reason = "raging";
+      else if (kind === "action" && !caster.turn.action) reason = "no action";
       else if (kind === "bonus" && !caster.turn.bonus) reason = "no bonus action";
       else if (kind === "reaction" && !caster.turn.reaction) reason = "no reaction";
       else chooseResource(caster, sp, undefined);

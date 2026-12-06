@@ -23,13 +23,16 @@ export type CMode =
   | { kind: "cast-point"; spell: string; slot: number | undefined; cursor: Pos }
   | { kind: "potion"; index: number }
   | { kind: "potion-target"; item: string; index: number }
-  | { kind: "help-target"; index: number };
+  | { kind: "help-target"; index: number }
+  | { kind: "feature"; index: number }
+  | { kind: "feature-target"; id: string; index: number }
+  | { kind: "feature-point"; id: string; cursor: Pos };
 
 export const MENU: CMode = { kind: "menu" };
 
 /** Options the Attack action offers (multiattack first). */
 export function attackOptions(me: Combatant): AttackOption[] {
-  return [...me.attacks.filter((a) => a.kind === "multiattack"), ...me.attacks.filter((a) => a.kind === "attack")];
+  return [...me.attacks.filter((a) => a.kind === "multiattack"), ...me.attacks.filter((a) => a.kind === "attack" && !a.offHand)];
 }
 
 export interface TargetRow { c: Combatant; feet: number; blocked: string | null }

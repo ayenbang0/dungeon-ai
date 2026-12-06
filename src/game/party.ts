@@ -2,6 +2,7 @@
  * Building heroes from the book data: ability arrays, point buy, race/class/background lookups, starting kit, spells,
  * and AI companions whose classes round out the player's. One job: turn choices into ready-to-play Characters.
  */
+import { ancestryOptions, chooseAncestry, chooseFightingStyle, needsFightingStyle, suggestedFightingStyle } from "../engine/featureRules.js";
 import type { Ability, ClassDef, Race } from "../data/schema.js";
 import { ABILITIES } from "../data/schema.js";
 import { type Character, createCharacter, resolveRaceBonuses } from "../engine/character.js";
@@ -74,6 +75,10 @@ export interface HeroChoices {
   classSkills: string[];
   racialChoices?: Ability[];
   companion?: boolean;
+  /** Fighting Style (classes with one at 1st level); suggested from the equipped weapons when omitted. */
+  fightingStyle?: string;
+  /** Draconic ancestry (dragonborn); random when omitted. */
+  ancestry?: string;
 }
 
 /** Creates a level-1 hero with class and background gear equipped and spells chosen from the class list. */
@@ -83,6 +88,9 @@ export function buildHero(data: GameData, rng: Rng, c: HeroChoices): Character {
   openPacks(data, ch);
   autoEquip(data, ch);
   autoSpells(data, rng, ch);
+  if (needsFightingStyle(ch)) chooseFightingStyle(data, ch, c.fightingStyle ?? (suggestedFightingStyle(data, ch) as string));
+  const ancestries = ancestryOptions(data, ch.raceName);
+  if (ancestries.length > 0) chooseAncestry(data, ch, c.ancestry ?? rng.pick(ancestries).dragon);
   return ch;
 }
 
@@ -173,6 +181,7 @@ export function autoAdvance(data: GameData, rng: Rng, ch: Character): void {
   }
   autoSpells(data, rng, ch);
   autoEquip(data, ch);
+  if (needsFightingStyle(ch)) { const st = suggestedFightingStyle(data, ch); if (st) chooseFightingStyle(data, ch, st); }
 }
 
 /** Records a subclass and adds its features up to the character's level. Throws for a subclass of another class. */

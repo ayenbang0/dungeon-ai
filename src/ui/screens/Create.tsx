@@ -1,6 +1,6 @@
 /**
  * New-hero wizard: name, race, class, background, ability scores (standard array or point buy), racial picks, class skills,
- * campaign, then a review. Every option comes from the loaded book data; nothing is invented here.
+ * Fighting Style and Draconic Ancestry when the class or race has one at 1st level, campaign, then a review. Every option comes from the loaded book data; nothing is invented here.
  */
 import { Box, Text } from "ink";
 import { type ReactNode, useMemo, useState } from "react";
@@ -8,6 +8,7 @@ import { ABILITIES, type Ability } from "../../data/schema.js";
 import { resolveRaceBonuses } from "../../engine/character.js";
 import { createRng } from "../../engine/rng.js";
 import { abilityMod } from "../../engine/tables.js";
+import { type FightingStyle, STYLE_TEXT, ancestryOptions, fightingStyleOptions } from "../../engine/featureRules.js";
 import { newGame } from "../../game/newgame.js";
 import { classSkillPool, companionName, POINT_BUY_BUDGET, POINT_BUY_COST, pointBuySpent, raceMenu, racialChoiceCount, standardArrayFor, withRacialBonuses } from "../../game/party.js";
 import type { GameState } from "../../game/state.js";
@@ -15,7 +16,7 @@ import { useKeys, Frame, type ListItem, SelectList, TextInput, listKey, useScree
 import { useSvc } from "../services.js";
 import { bookShort, type Color, signed, wrap } from "../theme.js";
 
-type Step = "name" | "race" | "class" | "background" | "method" | "scores" | "racial" | "skills" | "campaign" | "review";
+type Step = "name" | "race" | "class" | "background" | "method" | "scores" | "racial" | "skills" | "style" | "ancestry" | "campaign" | "review";
 const NAMES: Record<Ability, string> = { str: "Strength", dex: "Dexterity", con: "Constitution", int: "Intelligence", wis: "Wisdom", cha: "Charisma" };
 const title = (s: string): string => s.replace(/\b\w/g, (m) => m.toUpperCase());
 
@@ -39,6 +40,8 @@ export function Create(props: { onDone: (gs: GameState) => void; onCancel: () =>
   const [picks, setPicks] = useState<Ability[]>([]);
   const [skills, setSkills] = useState<string[]>([]);
   const [campI, setCampI] = useState(0);
+  const [styleI, setStyleI] = useState(0);
+  const [ancI, setAncI] = useState(0);
   const [idx, setIdx] = useState(0);
   const [err, setErr] = useState<string | null>(null);
 
@@ -49,6 +52,11 @@ export function Create(props: { onDone: (gs: GameState) => void; onCancel: () =>
   const bgSkills = (bg?.skills ?? []).map((s) => s.toLowerCase());
   const pool = cls ? classSkillPool(cls).filter((s) => !bgSkills.includes(s.toLowerCase())) : [];
   const need = cls?.skillChoices.count ?? 0;
+  const styles: FightingStyle[] = cls && cls.features.some((f) => f.name === "Fighting Style" && f.level === 1) ? fightingStyleOptions(data, cls.name) : [];
+  const ancestries = race ? ancestryOptions(data, race.name) : [];
+  const ORDER: Step[] = (["name", "race", "class", "background", "method", "scores", "racial", "skills", "style", "ancestry", "campaign", "review"] as Step[])
+    .filter((x) => (x !== "racial" || choiceCount > 0) && (x !== "style" || styles.length > 0) && (x !== "ancestry" || ancestries.length > 0));
+  const after = (s: Step): Step => ORDER[ORDER.indexOf(s) + 1] as Step;
 
   const go = (s: Step, i = 0): void => { setStep(s); setIdx(i); setErr(null); };
   const next: Record<Step, () => void> = {
@@ -63,25 +71,27 @@ export function Create(props: { onDone: (gs: GameState) => void; onCancel: () =>
       if (choiceCount > 0) go("racial"); else { setSkills([]); go("skills"); }
     },
     racial: () => { if (picks.length !== choiceCount) { setErr(`Pick ${choiceCount} different abilities.`); return; } setSkills([]); go("skills"); },
-    skills: () => { if (skills.length !== need) { setErr(`Choose exactly ${need} skills.`); return; } go("campaign", campI); },
+    skills: () => { if (skills.length !== need) { setErr(`Choose exactly ${need} skills.`); return; } const n = after("skills"); go(n, n === "style" ? styleI : n === "ancestry" ? ancI : campI); },
+    style: () => { const n = after("style"); go(n, n === "ancestry" ? ancI : campI); },
+    ancestry: () => go("campaign", campI),
     campaign: () => go("review"),
     review: () => {
       if (!race || !cls || !bg || !scores) return;
       try {
         const gs = newGame(data, {
           seed: seed ?? `${Date.now()}`, name: name.trim() || companionName(rng, []), raceName: race.name, className: cls.name, backgroundName: bg.name,
-          abilities: scores, classSkills: skills, racialChoices: picks, ...(campI > 0 && campaigns[campI - 1] ? { campaignId: campaigns[campI - 1]?.id } : {}),
+          abilities: scores, classSkills: skills, racialChoices: picks,
+          ...(styles.length > 0 ? { fightingStyle: styles[styleI] } : {}), ...(ancestries.length > 0 ? { ancestry: ancestries[ancI]?.dragon } : {}),
+          ...(campI > 0 && campaigns[campI - 1] ? { campaignId: campaigns[campI - 1]?.id } : {}),
         });
         props.onDone(gs);
       } catch (e) { setErr((e as Error).message); }
     },
   };
-  const ORDER: Step[] = ["name", "race", "class", "background", "method", "scores", "racial", "skills", "campaign", "review"];
   const back = (): void => {
     if (step === "name") { props.onCancel(); return; }
-    let i = ORDER.indexOf(step) - 1;
-    if (ORDER[i] === "racial" && choiceCount === 0) i -= 1;
-    go(ORDER[i] as Step);
+    const prev = ORDER[ORDER.indexOf(step) - 1] as Step;
+    go(prev, prev === "style" ? styleI : prev === "ancestry" ? ancI : 0);
   };
 
   const listLen = (): number => {
@@ -92,6 +102,8 @@ export function Create(props: { onDone: (gs: GameState) => void; onCancel: () =>
       case "method": return 2;
       case "scores": case "racial": return ABILITIES.length;
       case "skills": return pool.length;
+      case "style": return styles.length;
+      case "ancestry": return ancestries.length;
       case "campaign": return campaigns.length + 1;
       default: return 0;
     }
@@ -108,6 +120,8 @@ export function Create(props: { onDone: (gs: GameState) => void; onCancel: () =>
       if (step === "background") setBgI(ni);
       if (step === "method") setMethod(ni === 0 ? "array" : "buy");
       if (step === "campaign") setCampI(ni);
+      if (step === "style") setStyleI(ni);
+      if (step === "ancestry") setAncI(ni);
       return;
     }
     const a = ABILITIES[idx] as Ability;
@@ -227,6 +241,22 @@ export function Create(props: { onDone: (gs: GameState) => void; onCancel: () =>
         </Box>
       </Box>
     );
+  } else if (step === "style" && cls) {
+    const st = styles[styleI];
+    body = (
+      <Box flexDirection="row">
+        <SelectList items={styles.map((x): ListItem => ({ label: x }))} index={idx} height={bodyH} width={listW} g={g} />
+        {detail([{ text: `${cls.name} fighting style`, color: "cyanBright", bold: true }, ...(st ? para(STYLE_TEXT[st]) : []), { text: "" }, { text: "You keep this style for good.", color: "gray" }])}
+      </Box>
+    );
+  } else if (step === "ancestry" && race) {
+    const a = ancestries[ancI];
+    body = (
+      <Box flexDirection="row">
+        <SelectList items={ancestries.map((x): ListItem => ({ label: x.dragon, hint: `${x.damage} ${x.shape}` }))} index={idx} height={bodyH} width={listW} g={g} />
+        {detail(a ? [{ text: `${a.dragon} dragon ancestry`, color: "cyanBright", bold: true }, ...para(`Breath weapon: ${a.damage} damage in a ${a.shape === "line" ? "5 by 30 ft. line" : "15 ft. cone"}, ${a.save.toUpperCase()} save for half. You resist ${a.damage} damage.`)] : [])}
+      </Box>
+    );
   } else if (step === "campaign") {
     const c = campI > 0 ? campaigns[campI - 1] : undefined;
     body = (
@@ -242,6 +272,8 @@ export function Create(props: { onDone: (gs: GameState) => void; onCancel: () =>
         <Text color="cyanBright" bold>{`${name.trim() || "(random name)"}, ${race.name} ${cls.name}, ${bg.name}`}</Text>
         <Text>{ABILITIES.map((a) => `${a.toUpperCase()} ${final[a]}`).join("  ")}</Text>
         <Text>{`Skills: ${[...skills, ...(bg.skills)].map(title).join(", ")}`}</Text>
+        {styles.length > 0 ? <Text>{`Fighting style: ${styles[styleI]}`}</Text> : null}
+        {ancestries.length > 0 ? <Text>{`Draconic ancestry: ${ancestries[ancI]?.dragon} (${ancestries[ancI]?.damage})`}</Text> : null}
         <Text>{`Campaign: ${campI > 0 ? campaigns[campI - 1]?.title ?? "random" : "random"}`}</Text>
         <Box marginTop={1}><Text color="gray">Two companions join you. Death is permanent: a fallen hero is gone, and the run ends when you fall.</Text></Box>
         <Text color="greenBright">Press Enter to begin the descent.</Text>

@@ -19,6 +19,16 @@ export const STYLE_TAG: Record<FightingStyle, string> = {
   Archery: "archery", Defense: "defense", Dueling: "dueling", "Great Weapon Fighting": "gwf", Protection: "protection", "Two-Weapon Fighting": "twf",
 };
 
+/** What each style does, in a line (PHB chapter 3, Fighting Style). */
+export const STYLE_TEXT: Record<FightingStyle, string> = {
+  Archery: "+2 to attack rolls with ranged weapons.",
+  Defense: "+1 AC while you wear armor.",
+  Dueling: "+2 damage with a melee weapon held in one hand and no other weapon.",
+  "Great Weapon Fighting": "Reroll 1s and 2s on the damage dice of a melee weapon you swing with both hands.",
+  Protection: "With a shield, use your reaction to give disadvantage to an attack on an ally next to you.",
+  "Two-Weapon Fighting": "Add your ability modifier to the damage of your off-hand attack.",
+};
+
 /** True when the character has the class/subclass feature `name` (also "Name (d8)" style variants). */
 export function hasFeature(ch: Character, name: string): boolean {
   const n = name.toLowerCase();
@@ -128,6 +138,14 @@ export function featurePools(data: GameData, ch: Character): Record<string, Pool
   return p;
 }
 
+/** Breath weapon of a dragonborn: damage dice by level (2d6, 3d6 at 6th, 4d6 at 11th, 5d6 at 16th), DC 8 + Con mod + proficiency. */
+export function breathWeapon(data: GameData, ch: Character): { ancestry: Ancestry; dice: string; dc: number } | undefined {
+  const a = characterAncestry(data, ch);
+  if (!a) return undefined;
+  const n = ch.level >= 16 ? 5 : ch.level >= 11 ? 4 : ch.level >= 6 ? 3 : 2;
+  return { ancestry: a, dice: `${n}d6`, dc: 8 + abilityMod(ch.abilities.con) + proficiencyBonus(ch.level) };
+}
+
 /** Uses left of a pool (0 when the character lacks it). */
 export function featureLeft(data: GameData, ch: Character, name: string): number {
   const pool = featurePools(data, ch)[name];
@@ -199,6 +217,7 @@ export function combatEffects(data: GameData, ch: Character): string[] {
   const L = ch.level;
   const prof = proficiencyBonus(L);
   if (ch.fightingStyle) e.push(`style:${STYLE_TAG[ch.fightingStyle as FightingStyle] ?? ch.fightingStyle.toLowerCase()}`);
+  if (hasFeature(ch, "Rage")) e.push(`rage-dmg:${Number(/(\d+)/.exec(tableValue(data, ch, "Rage Damage") ?? "")?.[1] ?? 2)}`);
   if (hasFeature(ch, "Sneak Attack")) e.push("sneak-attack", `sneak:${tableValue(data, ch, "Sneak Attack") ?? `${Math.ceil(L / 2)}d6`}`);
   if (hasFeature(ch, "Martial Arts")) e.push(`martial-arts:${tableValue(data, ch, "Martial Arts") ?? "d4"}`);
   if (hasFeature(ch, "Ki")) e.push(`ki-dc:${8 + prof + abilityMod(ch.abilities.wis)}`);
@@ -209,17 +228,18 @@ export function combatEffects(data: GameData, ch: Character): string[] {
   if (hasTrait(data, ch, "Lucky")) e.push("lucky");
   if (hasTrait(data, ch, "Brave")) e.push("brave");
   if (hasTrait(data, ch, "Fey Ancestry")) e.push("fey-ancestry");
-  if (hasTrait(data, ch, "Dwarven Resilience") || hasTrait(data, ch, "Stout Resilience")) e.push("poison-resilience");
+  if (["Dwarven Resilience", "Stout Resilience", "Duergar Resilience", "Warforged Resilience"].some((n) => hasTrait(data, ch, n))) e.push("poison-resilience");
   for (const [feat, tag] of [
     ["Uncanny Dodge", "uncanny-dodge"], ["Evasion", "evasion"], ["Danger Sense", "danger-sense"], ["Deflect Missiles", "deflect-missiles"],
     ["Divine Smite", "divine-smite"], ["Improved Divine Smite", "improved-smite"], ["Stunning Strike", "stunning-strike"], ["Relentless Rage", "relentless-rage"],
-    ["Feral Instinct", "feral-instinct"], ["Reckless Attack", "can-reckless"], ["Ki-Empowered Strikes", "ki-strikes"],
+    ["Feral Instinct", "feral-instinct"], ["Reckless Attack", "can-reckless"], ["Ki-Empowered Strikes", "ki-strikes"], ["Cunning Action", "cunning-action"],
   ] as const) if (hasFeature(ch, feat)) e.push(tag);
   if (hasFeature(ch, "Aura of Protection")) e.push(`aura-protection:${Math.max(1, abilityMod(ch.abilities.cha))}:${L >= 18 ? 30 : 10}`);
   if (hasFeature(ch, "Bardic Inspiration")) {
     const die = L >= 15 ? "d12" : L >= 10 ? "d10" : L >= 5 ? "d8" : "d6";
     e.push(`inspire:${die}`);
   }
+  if (ch.className === "Cleric" && hasFeature(ch, "Channel Divinity")) e.push("turn-undead");
   if (holdsShield(data, ch)) e.push("shield");
   if (heavyArmor(data, ch)) e.push("heavy-armor");
   return e;

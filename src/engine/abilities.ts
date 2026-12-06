@@ -5,7 +5,7 @@
 import type { Ability } from "../data/schema.js";
 import {
   type AttackOption, type Combatant, type CombatState, type Ctx, CONDITIONS, type ConditionName, addCondition, alive, applyDamage, assertTurn, byId,
-  conscious, isIncapacitated, isRechargeRoll, log, perDayCount, resolveAttack, rollSave,
+  conscious, isIncapacitated, isRechargeRoll, log, perDayCount, resolveAttack, rollSave, saveDamage,
 } from "./combat.js";
 import { parseDice, roll } from "./dice.js";
 import { type Pos, areaCells, distanceFeet, hasLineOfSight, inBounds, posKey, samePos } from "./environment.js";
@@ -80,9 +80,9 @@ export function useSaveAbility(ctx: Ctx, s: CombatState, c: Combatant, optionNam
   const conds = conditionsInText(o.extra ?? "");
   const repeats = /repeat/i.test(o.extra ?? "");
   for (const t of targets) {
-    const r = rollSave(ctx, s, t, sv.ability as Ability, sv.dc, { magic: o.magical, coverFrom: origin, label: `${t.name} ${sv.ability.toUpperCase()} save vs ${o.name}` });
+    const r = rollSave(ctx, s, t, sv.ability as Ability, sv.dc, { magic: o.magical, coverFrom: origin, label: `${t.name} ${sv.ability.toUpperCase()} save vs ${o.name}`, against: [...conds, ...rolled.map((d) => d.type)] });
     for (const d of rolled) {
-      const amount = r.success ? (sv.halfOnSave ? Math.floor(d.result.total / 2) : 0) : d.result.total;
+      const amount = saveDamage(t, sv.ability as Ability, r.success, d.result.total, sv.halfOnSave);
       if (amount <= 0) continue;
       const sides = parseDice(d.dice).sides;
       log(s, `${o.name} deals ${amount} ${d.type} to ${t.name}.`, "damage", sides > 0 ? [{ kind: "damage", label: `${o.name} ${d.type}`, sides, dice: [...d.result.rolls], kept: [...d.result.rolls], modifier: d.result.modifier, total: d.result.total, outcome: "info" }] : undefined);
