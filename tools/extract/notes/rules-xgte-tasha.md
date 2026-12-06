@@ -2,7 +2,7 @@
 
 Written: `data/rules/rules-xgte-tasha.json`, plus `tools/extract/rules-xgte-tasha.py` (re-runnable: `python3 tools/extract/rules-xgte-tasha.py`) and `tools/extract/summaries/rules-xgte-tasha.json` (own-words text, tags and hand tables keyed by entry id).
 
-Validator: `data/rules/rules-xgte-tasha.json: 161 entries, 167 expected, 6 missing`. The 6 missing names are the NOT DONE list below. They stay in `expected` on purpose.
+Validator: `data/rules/rules-xgte-tasha.json: 161 entries, 161 expected, 0 missing`. The 6 Tasha chapter 1 option sections listed under NOT DONE below were moved out of `expected` by the lead: rules-class-options.json covers them option by option.
 
 ## Counts
 

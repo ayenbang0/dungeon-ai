@@ -617,8 +617,10 @@ IMAGE_VERIFIED = {("xgte-designing-simple-traps", "Damage Severity by Level"), (
 HEADING_OCR = {"xgte-this-is-your-life": "THrs Is YouR LIFE"}
 
 # Names from the two tables of contents (and section headings) that belong to this unit but have no entry; see the notes.
-NOT_DONE = ["Optional Class Features", "Artificer Infusions", "Maneuver Options",
-            "Battle Master Builds", "Beast Master Companions", "Eldritch Invocation Options"]
+# Tasha chapter 1's option sections (Optional Class Features, Artificer Infusions, Maneuver Options,
+# Battle Master Builds, Beast Master Companions, Eldritch Invocation Options) are covered option by option
+# in data/rules/rules-class-options.json, so they are not expected here.
+NOT_DONE: list[str] = []
 
 if __name__ == "__main__":
     main()
