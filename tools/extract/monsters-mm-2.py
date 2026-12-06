@@ -1,749 +1,774 @@
-"""Extractor for unit monsters-mm-2: Monster Manual pages 91-175 (stat blocks).
+"""Extractor for unit monsters-mm-2: Monster Manual stat blocks on PDF pages 91-175
+(Ancient Blue Dragon through Griffon). monsters-mm-1 ends at PDF 90 (Black Dragon lair page) and
+monsters-mm-3 starts at PDF 176 (Grimlock), so the three slices meet with no gap or overlap.
 
-Slice rule: every stat block whose heading starts on PDF pages 91-175.
-93 blocks; independent count heuristic: 93 "Armor Class" lines on these pages.
-
-Method: one global stream of page blocks in (page, column, y) order.
-Header fields are parsed from [type line, next "Armor Class") spans (first
-match wins; continuation tails never contain header lines). Ability sections
-are located by authored anchor names in canonical order
-(traits, actions, reactions, legendary) searched forward from the Challenge
-line; a global disjointness assertion guarantees no two entries claim
-overlapping raw text. Lair sections are located by authored raw-phrase
-anchors (case-insensitive) inside [header, next lair header) ranges.
-Names/expected are an author-reviewed literal list, independent of parsing.
-Summaries (own-words condensed prose) come from summaries/monsters-mm-2.json.
+Method
+- Stream: every text block on pp. 91-175 whose font is stat-block sized (< 9.05 pt) or heading sized (>= 10.5 pt), in
+  (page, column, y) order. Body prose (9.05-10.5 pt) stays out of the stat stream (a check confirms no body block holds
+  stat-block keywords); the full stream feeds the dragon lair sections.
+- Segmentation: one stat block per "<Size> <type>, <alignment>" line (MANUAL_STARTS adds blocks whose type line is
+  missing from the text layer). Names come from the ordered list NAMES (book order); the count must equal both the
+  number of type lines and the independent number of "Armor Class" lines.
+- Header fields are parsed from the text layer and checked for internal consistency (ability score vs printed modifier,
+  HP dice average and CON bonus, hit die vs size, CR->XP, CR proficiency vs saves and skills, passive Perception).
+  Values the text layer gets wrong were read from rendered page images and are applied from "fixes" in the summaries
+  file (each listed in notes/monsters-mm-2.md).
+- Traits/actions/bonus actions/reactions/legendary actions: names and order are authored in
+  summaries/monsters-mm-2.json (checked against the page). Each name is located in the stream ("anchors" maps
+  OCR-garbled spellings), its raw slice runs to the next name, and mechanics (attack kind, to-hit, reach/range, damage
+  dice and type, save DC and ability, recharge, legendary cost) are parsed from that slice. Free text is the authored
+  own-words text; attack text without authored text is generated from the parsed mechanics plus the authored rider.
+  Typo guard: every number in authored text must occur in the raw slice, and a parsed save DC must occur in the text.
+- Spellcasting lists are authored (read from the page) and compared with what the text layer yields; differences
+  must be accepted explicitly per monster.
+- expected: index of stat blocks (PDF pp. 352-353), entries whose printed page is 90-174 (PDF = printed + 1).
+Run: python3 tools/extract/monsters-mm-2.py      CHECK=1 prints diagnostics and writes /tmp/mm2_check.json only.
 """
 import json
 import os
 import re
 import sys
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common
 
 BOOK = "monster-manual"
 UNIT = "monsters-mm-2"
 CATEGORY = "monsters"
-FIRST_PAGE = 91
-LAST_PAGE = 175
+FIRST_PAGE, LAST_PAGE = 91, 175
 
-# ---------------------------------------------------------------- ordered names
-# Authored from the MM Contents page + family sections (ancient/adult/young/
-# wyrmling per dragon color; full sections for the rest). Order = order of
-# "Armor Class" lines in reading order on pages 91-175.
-NAMES = [
-    "Ancient Blue Dragon", "Adult Blue Dragon", "Young Blue Dragon", "Blue Dragon Wyrmling",
-    "Ancient Green Dragon", "Adult Green Dragon", "Young Green Dragon", "Green Dragon Wyrmling",
-    "Ancient Red Dragon", "Adult Red Dragon", "Young Red Dragon", "Red Dragon Wyrmling",
-    "Ancient White Dragon", "Adult White Dragon", "Young White Dragon", "White Dragon Wyrmling",
-    "Ancient Brass Dragon", "Adult Brass Dragon", "Young Brass Dragon", "Brass Dragon Wyrmling",
-    "Ancient Bronze Dragon", "Adult Bronze Dragon", "Young Bronze Dragon", "Bronze Dragon Wyrmling",
-    "Ancient Copper Dragon", "Adult Copper Dragon", "Young Copper Dragon", "Copper Dragon Wyrmling",
-    "Ancient Gold Dragon", "Adult Gold Dragon", "Young Gold Dragon", "Gold Dragon Wyrmling",
-    "Ancient Silver Dragon", "Adult Silver Dragon", "Young Silver Dragon", "Silver Dragon Wyrmling",
-    "Dragon Turtle",
-    "Drider", "Dryad", "Duergar",
+DRAGON_COLORS = ["Blue", "Green", "Red", "White", "Brass", "Bronze", "Copper", "Gold", "Silver"]
+NAMES = []
+for _c in DRAGON_COLORS:
+    NAMES += ["Ancient %s Dragon" % _c, "Adult %s Dragon" % _c, "Young %s Dragon" % _c, "%s Dragon Wyrmling" % _c]
+NAMES += [
+    "Dragon Turtle", "Drider", "Dryad", "Duergar",
     "Air Elemental", "Earth Elemental", "Fire Elemental", "Water Elemental",
     "Drow", "Drow Elite Warrior", "Drow Mage", "Drow Priestess of Lolth",
     "Empyrean", "Ettercap", "Ettin", "Faerie Dragon", "Flameskull", "Flumph", "Fomorian",
-    "Gas Spore", "Shrieker", "Violet Fungus",
-    "Galeb Duhr", "Gargoyle",
-    "Dao", "Djinni", "Efreeti", "Marid",
-    "Ghost", "Ghast", "Ghoul",
+    "Gas Spore", "Shrieker", "Violet Fungus", "Galeb Duhr", "Gargoyle",
+    "Dao", "Djinni", "Efreeti", "Marid", "Ghost", "Ghast", "Ghoul",
     "Cloud Giant", "Fire Giant", "Frost Giant", "Hill Giant", "Stone Giant", "Storm Giant",
-    "Gibbering Mouther",
-    "Githyanki Warrior", "Githyanki Knight", "Githzerai Monk", "Githzerai Zerth",
-    "Gnoll", "Gnoll Pack Lord", "Gnoll Fang of Yeenoghu",
-    "Deep Gnome (Svirfneblin)",
-    "Goblin", "Goblin Boss",
-    "Clay Golem", "Flesh Golem", "Iron Golem", "Stone Golem",
+    "Gibbering Mouther", "Githyanki Warrior", "Githyanki Knight", "Githzerai Monk", "Githzerai Zerth",
+    "Gnoll", "Gnoll Pack Lord", "Gnoll Fang of Yeenoghu", "Deep Gnome (Svirfneblin)",
+    "Goblin", "Goblin Boss", "Clay Golem", "Flesh Golem", "Iron Golem", "Stone Golem",
     "Gorgon", "Grell", "Grick", "Grick Alpha", "Griffon",
 ]
+ALIASES = {"Deep Gnome (Svirfneblin)": ["Deep Gnome", "Svirfneblin"]}
 
-# Expected is the same author-reviewed list, declared separately so the
-# completeness check does not depend on the parsing code succeeding.
-EXPECTED = list(NAMES)
+# Stat blocks whose "<Size> <type>, <alignment>" line is missing from the text layer:
+# name -> (page, column, type line as printed on the page image).
+MANUAL_STARTS = {"Adult Red Dragon": (99, "L", "Huge dragon, chaotic evil"),
+                 "Young Red Dragon": (99, "R", "Large dragon, chaotic evil")}
 
-# Stat blocks whose size/type line is missing from the text layer. Type facts
-# verified against the printed book; see notes/monsters-mm-2.md.
-TYPE_FALLBACK = {
-    "Adult Red Dragon": ("huge", "dragon", [], "chaotic evil"),
-    "Young Red Dragon": ("large", "dragon", [], "chaotic evil"),
-    "Young Silver Dragon": ("large", "dragon", [], "lawful good"),
-}
+CR_XP = {"0": 10, "1/8": 25, "1/4": 50, "1/2": 100, "1": 200, "2": 450, "3": 700, "4": 1100, "5": 1800,
+         "6": 2300, "7": 2900, "8": 3900, "9": 5000, "10": 5900, "11": 7200, "12": 8400, "13": 10000,
+         "14": 11500, "15": 13000, "16": 15000, "17": 18000, "18": 20000, "19": 22000, "20": 25000,
+         "21": 33000, "22": 41000, "23": 50000, "24": 62000, "25": 75000, "26": 90000, "27": 105000,
+         "28": 120000, "29": 135000, "30": 155000}
+# XP printed in this Monster Manual for CR 20-24 (consistent across all stat blocks of that CR on these pages).
+MM_XP = {"20": 24500, "21": 27500, "22": 30000, "23": 32500, "24": 36500}
 
-# Single ability scores missing from the text layer (dropped blocks).
-# Verified against the printed book; see notes/monsters-mm-2.md.
-CHA_FALLBACK = {"Drider": 12}
-
-ALIASES = {"Deep Gnome (Svirfneblin)": ["Svirfneblin"]}
-
-# ---------------------------------------------------------------- normalize
+# ---------------------------------------------------------------- text normalisation (OCR repairs)
 SUBS = [
-    ("Perceptio n", "Perception"), ("Spel/casting", "Spellcasting"), ("Git h", "Gith"),
-    ("lnt +", "Int +"), ("lnt,", "Int,"), ("G ITHYANKI", "GITHYANKI"), ("KNIGH T", "KNIGHT"),
-    ("3JDay", "3/Day"), ("1JDay", "1/Day"), ("3fDay", "3/Day"), ("1fDay", "1/Day"),
-    ("3Jday", "3/Day"), ("1Jday", "1/Day"), ("3jday", "3/Day"), ("1jday", "1/Day"),
-    ("3fday", "3/day"), ("1fday", "1/day"), ("lfday", "1/day"),
-    ("1dl0", "1d10"), ("tnatural", "natural"), ("armo r", "armor"),
-    ("reacl:1", "reach"), ("darkvlsion", "darkvision"), ("speilcasting", "spellcasting"),
-    ("t.a r.ge", "Large"), ("DR.A:GON", "DRAGON"),
-    ("chaotiG", "chaotic"), ("neutrQ/", "neutral"), ("neutrQ", "neutral"),
-    ("un~ligned", "unaligned"), ("huma~oid", "humanoid"), ("el~menial", "elemental"),
-    ("monstrosi~y", "monstrosity"), ("gno/1", "gnoll"),
-    ("clragon", "dragon"), ("drag0n", "dragon"), ("dtagon", "dragon"), ("d ragan", "dragon"),
-    ("Au ran", "Auran"), ("lgnan", "Ignan"), ("Git h", "Gith"),
-    ("lnt ", "Int "), ("lnt +", "Int +"),
-    ("iosing", "losing"), ("At wi ll", "At will"),
-    ("non magical", "nonmagical"),
-    ("80f320", "80/320"),
-    ("(Recharge 5-6}", "(Recharge 5-6)"),
-    ("R EGIONAL EFFECT S", "REGIONAL EFFECTS"),
-    ("DkAGON", "DRAGON"),
-    ("5- 6", "5-6"),
+    ("’", "'"), ("‘", "'"), ("“", '"'), ("”", '"'), ("–", "-"), ("—", "-"),
+    ("‐", "-"), ("−", "-"), ("·", ""),
+    ("Perceptio n", "Perception"), ("Spel/casting", "Spellcasting"), ("Git h", "Gith"), ("(1Sd6)", "(15d6)"), ("c/oudki/1", "cloudkill"), ("anima/friendship", "animal friendship"),
+    ("lesserrestoratlon", "lesser restoration"), ("enlargejreduce", "enlarge/reduce"), ("feather fall,jly", "feather fall, fly"), ("blindnessjdeafness", "blindness/deafness"), ("reach ,.0 ft.", "reach 10 ft."), ("10 f.t.", "10 ft."),
+    ("3JDay", "3/Day"), ("1JDay", "1/Day"), ("3fDay", "3/Day"), ("1fDay", "1/Day"), ("2fDay", "2/Day"),
+    ("3Jday", "3/day"), ("1Jday", "1/day"), ("3jday", "3/day"), ("1jday", "1/day"), ("3fday", "3/day"),
+    ("1fday", "1/day"), ("lfday", "1/day"), ("lJday", "1/day"), ("lJDay", "1/Day"),
+    ("reacl:1", "reach"), ("darkvlsion", "darkvision"), ("Acti9ns", "Actions"), ("fail ed", "failed"),
+    ("non magical", "nonmagical"), ("(Recharge 5-6}", "(Recharge 5-6)"), ("5- 6", "5-6"),
+    ("bludgeon ing", "bludgeoning"), ("blind sight", "blindsight"),
+    ("t.a r.ge", "Large"), ("DR.A:GON", "DRAGON"), ("DkAGON", "DRAGON"), ("chaotiG", "chaotic"),
+    ("neutrQ/", "neutral"), ("neutrQ", "neutral"), ("un~ligned", "unaligned"), ("huma~oid", "humanoid"),
+    ("el~menial", "elemental"), ("monstrosi~y", "monstrosity"), ("gno/1", "gnoll"), ("clragon", "dragon"),
+    ("drag0n", "dragon"), ("dtagon", "dragon"), ("d ragan", "dragon"), ("Au ran", "Auran"), ("lgnan", "Ignan"),
+    ("R EGIONAL EFFECT S", "REGIONAL EFFECTS"), ("tnatural", "natural"), ("armo r", "armor"),
+    ("iosing", "losing"), ("At wi ll", "At will"), ("lnt ", "Int "), ("lnt,", "Int,"), ("darkvision GO ft", "darkvision 60 ft"),
 ]
 RE_SUBS = [
-    (r"(\d)[Jj](\d)", r"\1/\2"),          # 150J600 -> 150/600 (after JDay fixes)
-    (r"(\d)f(\d)", r"\1/\2"),             # 30f120 style (digits both sides only)
-    (r"\bll \(\+(\d+)\)", r"11 (+\1)"),   # WIS ll (+0)
-    (r"(passive Perception |Challenge )ll\b", r"\g<1>11"),  # passive Perception ll / Challenge ll -> 11
-    (r"(\d+d\d+)\s+(\d)", r"\1\2"),       # 2d1 0 -> 2d10
-    (r"1 ,(\d{3})", r"1,\1"),             # 1 ,800 -> 1,800
-    (r"(\d)\s+d\s*(\d)", r"\1d\2"),       # 1 d4 -> 1d4
-    (r"(\d)\s*ft\.", r"\1 ft."),          # 5ft./60ft. -> 5 ft.
+    (r"(\d)\s*[Jjf]\s*(\d)", r"\1/\2"),          # 80f320 / 150J600 -> 80/320
+    (r"\bl(?=d\d)", "1"),                         # ld10 -> 1d10
+    (r"\b[l1]\s*[fjJ/]\s*([dD])ay", r"1/\1ay"),     # lfday / 1fDay -> 1/day
+    (r"\b(\d)\s*[fjJ]\s*([dD])ay", r"\1/\2ay"),     # 3jDay -> 3/Day
+    (r"\blst level", "1st level"), (r"\blOth-level", "10th-level"),
+    (r"\b1 5-foot", "15-foot"),                   # Copper Dragon Wyrmling "1 5-foot cone"
+    (r"(\d)-\s+foot", r"\1-foot"),                # "90- foot cone"
+    (r"(\d)foot\b", r"\1-foot"),                   # "120foot line"
+    (r"(?<=\d)d\s*l(\d)", r"d1\1"),              # 2dl0 -> 2d10
+    (r"\bll\b", "11"), (r"\blO\b", "10"),
+    (r"\b(\d+)\s*d\s*(\d+)\s+(\d)\b(?=\s*[+)])", r"\1d\2\3"),  # 2d1 0 + -> 2d10 +
+    (r"(\d)\s*d\s+(\d)", r"\1d\2"),               # 1 d4 / 1d 4 -> 1d4
+    (r"\(\s*l\s+d\s*(\d)", r"(1d\1"),              # (l d8 -> (1d8
+    (r"\((\d+)\s+d\s*(\d)", r"(\1d\2"),             # (1 d4 -> (1d4
+    (r"(\d)\s*ft\.", r"\1 ft."),                 # 5ft. -> 5 ft.
+    (r"\+\s+(\d)", r"+\1"), (r"(?<=[( ])-\s+(\d)", r"-\1"),
+    (r"(\d) ,(\d{3})", r"\1,\2"),
+    (r"[ \t]+", " "),
+    (r"range 1 50/600", "range 150/600"),         # Gnoll Pack Lord longbow (checked on the page image)
+    (r"(?m)^languages ", "Languages "),
 ]
-CURVES = {"\u2019": "'", "\u2018": "'", "\u201c": '"', "\u201d": '"',
-          "\u2013": "-", "\u2014": "-", "\u2010": "-", "\u2212": "-"}
+
+
+def _ell_digits(m):
+    tok = m.group(1)
+    return tok.replace("l", "1") if "l" in tok else tok
 
 
 def normalize(t):
-    for a, b in CURVES.items():
-        t = t.replace(a, b)
     for a, b in SUBS:
         t = t.replace(a, b)
+    # OCR 'l' for '1' inside numbers: l3, lld8, (+l), ll
+    t = re.sub(r"(?<![A-Za-z])([0-9l]*[0-9][0-9l]*|l+(?=d\d)|l{1,2}(?=\s*\(|\)))(?!(?!d\d)[A-Za-z])", _ell_digits, t)
+    t = re.sub(r"(?<![A-Za-z])(l+)(?=d\d)", lambda m: "1" * len(m.group(1)), t)
     for pat, rep in RE_SUBS:
         t = re.sub(pat, rep, t)
-    # leftover single-l OCR for 1 before digits / in "(1d.."
-    t = re.sub(r"\bll(?=d?\d)", "11", t)
-    t = re.sub(r"\blO(?=\d)", "10", t)
-    t = re.sub(r"\bl(?=\d)", "1", t)
-    t = re.sub(r"\(l(?=\d)", "(1", t)
-    t = re.sub(r"\s+,", ",", t)
-    t = re.sub(r"[ \t]+", " ", t)
     return t
 
 
-SIZE_RE = r"(?:Tiny|Small|Medium|Large|Huge|Gargantuan)"
-TYPE_RE = r"(?:aberration|beast|celestial|construct|dragon|elemental|fey|fiend|giant|humanoid|monstrosity|ooze|plant|undead)"
-TYPE_LINE_RE = re.compile(
-    SIZE_RE + r",?\s+(" + TYPE_RE + r")(\s*\([^)]*\))?\s*,\s*([^\n]{1,90})")
+# ---------------------------------------------------------------- page stream
+_PAGES = None
 
 
-def parse_type_line(m):
-    size = m.group(0).split()[0].lower()
-    typ = m.group(1).lower()
-    tags = []
-    if m.group(2):
-        tags = [m.group(2).strip(" ()").lower()]
-    align = m.group(3).strip().rstrip(".").strip()
-    return size, typ, tags, align
-
-
-ABIL = {"str", "dex", "con", "int", "wis", "cha"}
-FULL_ABIL = {"strength": "str", "dexterity": "dex", "constitution": "con",
-             "intelligence": "int", "wisdom": "wis", "charisma": "cha"}
-
-
-def split_list(s):
-    parts = re.split(r";", s)
-    out = []
-    for p in parts:
-        p = p.strip().rstrip(".")
-        if not p:
-            continue
-        if re.search(r"from nonmagical|that aren|that are|from magical", p):
-            out.append(re.sub(r"^and ", "", p).strip())
-        else:
-            for q in p.split(","):
-                q = q.strip().rstrip(".")
-                q = re.sub(r"^and ", "", q).strip()
-                if q:
-                    out.append(q)
-    return out
-
-
-def parse_speed(s):
-    speed = {}
-    for part in s.split(","):
-        part = part.strip().rstrip(".")
-        if not part:
-            continue
-        if "hover" in part:
-            speed["hover"] = 1
-        m = re.search(r"(\d+)\s*ft", part)
-        if not m:
-            continue
-        v = int(m.group(1))
-        pl = part.lower()
-        if "fly" in pl:
-            speed["fly"] = v
-        elif "swim" in pl:
-            speed["swim"] = v
-        elif "climb" in pl:
-            speed["climb"] = v
-        elif "burrow" in pl:
-            speed["burrow"] = v
-        else:
-            speed["walk"] = v
-    return speed
-
-
-def parse_attack(raw):
-    m = re.search(r"(Melee or Ranged|Melee|Ranged)\s+(?:Weapon|Spell) Attack:\s*\+\s*(\d+)\s*to hit,\s*([^\n]*?)one target\.\s*Hit:\s*([^\n]*)", raw)
-    if not m:
-        return None, raw
-    kind = {"Melee": "melee", "Ranged": "ranged",
-            "Melee or Ranged": "melee-or-ranged"}[m.group(1)]
-    to_hit = int(m.group(2))
-    hdr, hit = m.group(3), m.group(4)
-    reach = range_ = None
-    mr = re.search(r"reach\s*([\d.]+)\s*ft", hdr)
-    if mr:
-        reach = ("%g ft." % float(mr.group(1)))
-    gr = re.search(r"range\s*([\d/]+)\s*ft", hdr)
-    if gr:
-        range_ = "%s ft." % gr.group(1)
-    damage = []
-    for dm in re.finditer(r"(\d+)\s*\(([\dd\s+\-]+)\)\s*([a-z]+) damage", hit):
-        dice = re.sub(r"\s+", "", dm.group(2))
-        if not re.match(r"^\d+(d\d+)?([+-]\d+)?$", dice):
-            raise ValueError("bad dice %r in %r" % (dice, raw[:80]))
-        damage.append({"dice": dice, "type": dm.group(3)})
-    if not damage:
-        raise ValueError("attack with no damage: %r" % raw[:120])
-    extra = None
-    tail = hit[hit.rfind("damage") + len("damage"):].strip(" .")
-    if tail:
-        extra = tail[:140]
-    atk = {"kind": kind, "toHit": to_hit, "damage": damage}
-    if reach:
-        atk["reach"] = reach
-    if range_:
-        atk["range"] = range_
-    if extra:
-        atk["extra"] = extra
-    return atk, raw
-
-
-def parse_save(raw):
-    m = re.search(r"DC (\d+) (\w+) saving throw", raw)
-    if not m:
-        return None
-    abil = m.group(2).lower()
-    abil = FULL_ABIL.get(abil, abil[:3])
-    if abil not in ABIL:
-        return None
-    out = {"ability": abil, "dc": int(m.group(1))}
-    tail = raw[m.end():].strip()
-    if tail.startswith("or"):
-        eff = tail.split(".")[0].strip()
-        if len(eff) > 100:
-            eff = eff[:100]
-        out["effect"] = eff
-    return out
-
-
-def parse_recharge(raw, name):
-    m = re.search(re.escape(name) + r"\s*\(([^)]*)\)", raw)
-    if not m:
-        return None
-    r = m.group(1).strip()
-    r = r.replace("Recharges after", "Recharge after")
-    if re.match(r"^(Recharge|Recharges)", r, re.I):
-        r = re.sub(r"^Recharges", "Recharge", r)
-        return r
-    if re.match(r"^\d/Day$", r):
-        n = r.split("/")[0]
-        return "%s/day" % n
-    return None
-
-
-def _innate_part(text):
-    """Parse an innate-spellcasting statline + at-will/per-day lists."""
-    flat = re.sub(r"\s+", " ", text)
-    m = re.search(r"innate " + STATLINE_RE, flat, re.I)
-    if not m:
-        return None
-    out = {"ability": m.group(1).lower()[:3], "dc": int(m.group(2))}
-    if m.group(3):
-        out["attackBonus"] = int(m.group(4)) if m.group(3) == "+" else -int(m.group(4))
-    at = []
-    for am in re.finditer(r"At will: (.*?)(?=\s*\d\s?/\s?[Dd]ay|\s*\d+(?:st|nd|rd|th) level|$)", flat):
-        at.extend(s.strip(" .") for s in am.group(1).split(",") if s.strip(" ."))
-    out["atWill"] = at
-    per = {}
-    for pm in re.finditer(r"(\d)\s?/\s?[Dd]ay(?: each)?: (.*?)(?=\s*\d\s?/\s?[Dd]ay|\s*\d+(?:st|nd|rd|th) level|$)", flat):
-        key = "%s/day" % pm.group(1)
-        per.setdefault(key, []).extend(s.strip(" .") for s in pm.group(2).split(",") if s.strip(" ."))
-    out["perDay"] = per
-    return out
-
-
-def _class_part(text):
-    """Parse a class-spellcaster block (slots, cantrips, statline)."""
-    m = re.search(r"(\d+)(?:st|nd|rd|th)-level spellcaster", text)
-    if not m:
-        return None
-    flat = re.sub(r"\s+", " ", text)
-    out = {"casterLevel": int(m.group(1))}
-    a = re.search(STATLINE_RE, flat)
-    if not a:
-        raise ValueError("class spellcasting without ability: %r" % text[:100])
-    out["ability"] = a.group(1).lower()[:3]
-    out["dc"] = int(a.group(2))
-    if a.group(3):
-        out["attackBonus"] = int(a.group(4)) if a.group(3) == "+" else -int(a.group(4))
-    at = []
-    for cm in re.finditer(r"\(at will\): (.*?)(?=\s*\d+(?:st|nd|rd|th) level|$)", flat):
-        at.extend(s.strip(" .") for s in cm.group(1).split(",") if s.strip(" ."))
-    out["atWill"] = at
-    by = {}
-    for sm in re.finditer(r"(\d+)(?:st|nd|rd|th) level \((\d+) slots?\): (.*?)(?=\s*\d+(?:st|nd|rd|th) level|$)", flat):
-        by[sm.group(1)] = {"slots": int(sm.group(2)),
-                           "spells": [s.strip(" .") for s in sm.group(3).split(",") if s.strip(" .")]}
-    out["bySlotLevel"] = by
-    return out
-
-
-def parse_spellcasting(text):
-    """Merge innate + class spellcasting; the class statline wins on conflicts."""
-    inn = _innate_part(text)
-    cls = _class_part(text)
-    if inn is None and cls is None:
-        return None
-    out = {}
-    if cls is not None:
-        out.update({k: v for k, v in cls.items() if k in ("ability", "dc", "attackBonus", "casterLevel")})
-    elif inn is not None:
-        out.update({k: v for k, v in inn.items() if k in ("ability", "dc", "attackBonus")})
-    at = (inn or {}).get("atWill", []) + (cls or {}).get("atWill", [])
-    if at:
-        out["atWill"] = at
-    per = (inn or {}).get("perDay", {})
-    if per:
-        out["perDay"] = per
-    by = (cls or {}).get("bySlotLevel", {})
-    if by:
-        out["bySlotLevel"] = by
-    return out
-
-
-def locate(name, text, start=0):
-    m = re.search(re.escape(name) + r"(?![A-Za-z])", text[start:])
-    if not m:
-        return None
-    return start + m.start()
-
-
-def locate_i(phrase, text, start=0):
-    m = re.search(re.escape(phrase), text[start:], re.I)
-    if not m:
-        return None
-    return start + m.start()
+def all_pages():
+    global _PAGES
+    if _PAGES is None:
+        _PAGES = {p["page"]: p for p in common.pages(BOOK)}
+    return _PAGES
 
 
 COL_ORDER = {"F": 0, "L": 1, "R": 2}
+# Pages where two stat blocks start in the left column and both run on into the right column:
+# page -> (y where the second block starts in the left column, y where its continuation starts in the right column).
+# Read from the page images (the right column's second part begins with the second block's first trait/action).
+SPLITS = {95: (519, 515), 102: (536, 530), 106: (494, 490), 109: (498, 495), 112: (492, 490)}
 
 
-def page_columns(pno):
-    """Blocks of one page as (col, y, text): F full-width, else L/R by center-x."""
-    pages = {p["page"]: p for p in common.pages(BOOK)}
-    p = pages[pno]
+# Stat-block lines the OCR gave a body-text font size (a stray glyph enlarged the line): (page, first 16 chars) -> kind.
+KIND_OVERRIDE = {(119, "J Cold Breath. T"): "S"}  # Silver Dragon Wyrmling's Cold Breath line
+
+
+# "VARIANT: ..." sidebars set in stat-block type: page -> (column, y from, y to). Their text would otherwise land inside
+# the neighbouring stat block (Drider spellcasting, drow magic gear, ettercap web garrote, genie powers).
+SIDEBARS = {121: ("R", 540, 800), 127: ("R", 565, 800), 132: ("R", 100, 245), 145: ("R", 135, 440)}
+
+
+# OCR blocks that merge text from both columns: (page, block start) -> [(marker, column, y), ...]; the block is cut at
+# each later marker and each piece is placed in the given column at the given y (read from the page image).
+BLOCK_SPLITS = {(171, "Slow (Recharge"): [("Slow (Recharge", "R", 624), ("Constitution saving throw, taking", "L", 699)]}
+BLOCK_SPLITS_END = {171: {"end": "half as much damage on a successful one."}}  # drop the decoration garbage after it
+
+
+def page_blocks(pno):
+    """Blocks of one page: col (F/L/R), y, x, size, kind (S stat / H heading / B body), normalised text."""
+    p = all_pages()[pno]
     mid = p["width"] / 2
     out = []
+    blocks = []
     for b in p["blocks"]:
-        t = normalize(" ".join(b["text"].split()))
-        if not t:
+        sp = next((v for (pg, head), v in BLOCK_SPLITS.items() if pg == pno and b["text"].startswith(head)), None)
+        if not sp:
+            blocks.append((b, None))
             continue
+        text = b["text"]
+        cuts = [text.index(m) for m, _, _ in sp[1:]] + [len(text)]
+        starts = [0] + cuts[:-1]
+        for (m, col, y), a, z in zip(sp, starts, cuts):
+            part = dict(b, text=text[a:z])
+            if m == sp[-1][0] and sp[-1][0] != sp[0][0] and "end" in BLOCK_SPLITS_END.get(pno, {}):
+                part["text"] = part["text"][:part["text"].index(BLOCK_SPLITS_END[pno]["end"]) + len(BLOCK_SPLITS_END[pno]["end"])]
+            blocks.append((part, (col, y)))
+    for b, forced in blocks:
         x0, y0, x1, y1 = b["bbox"]
-        cx = (x0 + x1) / 2
-        if x0 < mid - 40 and x1 > mid + 40:
-            col = "F"
-        elif cx < mid:
-            col = "L"
+        col = "F" if (x0 < mid - 40 and x1 > mid + 40) else ("L" if (x0 + x1) / 2 < mid else "R")
+        if forced:
+            col, y0 = forced
+        s = b["size"]
+        kind = "S" if s < 9.05 else ("H" if s >= 10.5 else "B")
+        kind = KIND_OVERRIDE.get((pno, b["text"][:16]), kind)
+        sb = SIDEBARS.get(pno)
+        if sb and col == sb[0] and sb[1] <= y0 < sb[2]:
+            kind = "V"  # variant-rule sidebar: not part of any stat block (read separately into the notes)
+        out.append({"page": pno, "col": col, "y": y0, "x": x0, "size": s, "kind": kind,
+                    "text": normalize(b["text"]).strip()})
+    out.sort(key=lambda b: (COL_ORDER[b["col"]], b["y"], b["x"]))
+    if pno in SPLITS:
+        # two stat blocks start in the left column and both continue in the right column:
+        # read L(first) -> R(top part) -> L(second) -> R(bottom part)
+        yl, yr = SPLITS[pno]
+        grp = lambda b: (0 if b["col"] == "F" else 1 if b["col"] == "L" and b["y"] < yl else
+                         2 if b["col"] == "R" and b["y"] < yr else 3 if b["col"] == "L" else 4)
+        out.sort(key=lambda b: (grp(b), b["y"], b["x"]))
+    return out
+
+
+def build_stream(kinds):
+    """Concatenated text of the blocks of the given kinds; returns (text, [(offset, block)])."""
+    text, index = "", []
+    for pno in range(FIRST_PAGE, LAST_PAGE + 1):
+        for b in page_blocks(pno):
+            if b["kind"] in kinds and b["text"]:
+                index.append((len(text), b))
+                text += b["text"] + "\n"
+    return text, index
+
+
+def block_at(index, off):
+    lo = None
+    for o, b in index:
+        if o <= off:
+            lo = b
         else:
-            col = "R"
-        out.append((col, (y0 + y1) / 2, t))
-    return out
+            break
+    return lo
 
 
-# entries whose type line is absent from the text layer: (page, col) of body start
-MANUAL_STARTS = {
-    "Adult Red Dragon": (99, "L"),
-    "Young Red Dragon": (99, "R"),
-}
+# ---------------------------------------------------------------- header parsing
+SIZE_RE = r"(Tiny|Small|Medium|Large|Huge|Gargantuan)"
+TYPE_RE = r"(aberration|beast|celestial|construct|dragon|elemental|fey|fiend|giant|humanoid|monstrosity|ooze|plant|undead)"
+TYPE_LINE_RE = re.compile(SIZE_RE + r",?\s+" + TYPE_RE + r"(\s*\([^)]*\))?\s*,\s*([^\n]{1,90})")
+
+LABELS = ["Armor Class", "Hit Points", "Speed", "Saving Throws", "Skills", "Damage Vulnerabilities",
+          "Damage Resistances", "Damage Immunities", "Condition Immunities", "Senses", "Languages", "Challenge",
+          "STR", "DEX", "CON", "INT", "WIS", "CHA"]
+ABILS = ["str", "dex", "con", "int", "wis", "cha"]
+ABIL_FULL = {"strength": "str", "dexterity": "dex", "constitution": "con", "intelligence": "int",
+             "wisdom": "wis", "charisma": "cha"}
+SKILL_ABIL = {"Acrobatics": "dex", "Animal Handling": "wis", "Arcana": "int", "Athletics": "str",
+              "Deception": "cha", "History": "int", "Insight": "wis", "Intimidation": "cha",
+              "Investigation": "int", "Medicine": "wis", "Nature": "int", "Perception": "wis",
+              "Performance": "cha", "Persuasion": "cha", "Religion": "int", "Sleight of Hand": "dex",
+              "Stealth": "dex", "Survival": "wis"}
 
 
-def detect_starts():
-    """One start per stat block: (page, col, y, blockIdx) in stream order."""
-    starts = []
-    for pno in range(FIRST_PAGE, LAST_PAGE + 1):
-        cols = page_columns(pno)
-        order = sorted(range(len(cols)), key=lambda k: (COL_ORDER[cols[k][0]], cols[k][1]))
-        for k in order:
-            col, y, t = cols[k]
-            m = TYPE_LINE_RE.search(t)
-            if m:
-                starts.append({"page": pno, "col": col, "y": y, "k": k,
-                               "type": m, "manual": False})
-    for mname, (pno, col) in MANUAL_STARTS.items():
-        cols = page_columns(pno)
-        ks = [k for k, (c, y, t) in enumerate(cols) if c == col]
-        k = min(ks, key=lambda k: cols[k][1])
-        starts.append({"page": pno, "col": col, "y": cols[k][1] - 0.5, "k": k,
-                       "type": None, "manual": True, "name": mname})
-    starts.sort(key=lambda s: (s["page"], COL_ORDER[s["col"]], s["y"]))
-    return starts
+def mod(score):
+    return (score - 10) // 2
 
 
-def build_stream():
-    """Global text in (page, col, y) order; offsets per block and AC offsets."""
-    order = []
-    for pno in range(FIRST_PAGE, LAST_PAGE + 1):
-        for k, (col, y, t) in enumerate(page_columns(pno)):
-            order.append((pno, COL_ORDER[col], y, k, t))
-    order.sort(key=lambda b: (b[0], b[1], b[2]))
-    text = ""
-    offs = {}
-    for pno, co, y, k, t in order:
-        offs[(pno, k)] = len(text)
-        text += t + "\n"
-    acs = [m.start() for m in re.finditer(r"Armor Class", text)]
-    return text, offs, acs
+def prof_for_cr(cr):
+    c = 1 if "/" in cr or cr == "0" else int(cr)
+    return 2 + max(0, (c - 1) // 4)
 
 
-LAIR_COLORS = ["black", "blue", "green", "red", "white",
-               "brass", "bronze", "copper", "gold", "silver"]
-LAIR_HEAD_RE = re.compile(
-    r"A\s+([A-Z][A-Z ]*?)\s+D[A-Z]AGON'?S\s+LAI\s?R", re.I)
-
-
-def extract_lairs(text):
-    """Raw lair ranges keyed to Ancient dragon names.
-
-    Each range runs from its LAIR ACTIONS / REGIONAL EFFECTS header to the
-    next lair header. The owning color comes from the "... DRAGON'S LAIR"
-    heading just before the section (tolerant of OCR spacing/case).
-    """
-    headers = [(m.start(), m.group(0)) for m in
-               re.finditer(r"LAIR ACTIONS|REGIONAL EFFECTS", text)]
+def label_values(span):
+    """{label: raw value text} for the header labels found in span (each value runs to the next label)."""
+    hits = []
+    for lab in LABELS:
+        rx = r"(?<![A-Za-z])" + re.escape(lab) + r"(?![A-Za-z])"
+        m = re.search(rx, span)
+        if m:
+            hits.append((m.start(), m.end(), lab))
+    hits.sort()
     out = {}
-    last_cm = None
-    for hi, (hpos, hkind) in enumerate(headers):
-        end = headers[hi + 1][0] if hi + 1 < len(headers) else len(text)
-        raw = text[hpos:end]
-        back = text[max(0, hpos - 4000):hpos]
-        cm = None
-        for m in LAIR_HEAD_RE.finditer(back):
-            w = re.sub(r"\s+", "", m.group(1)).lower()
-            if w in LAIR_COLORS:
-                cm = w
-            elif w == "old":
-                cm = "gold"  # OCR drops the G of GOLD
-        if cm is None:
-            m2 = re.search(r"legendary (\w+) dragon", back, re.I)
-            if m2 and m2.group(1).lower() in LAIR_COLORS:
-                cm = m2.group(1).lower()
-        if cm is None and hkind == "REGIONAL EFFECTS":
-            cm = last_cm  # its heading can sit outside the look-back window; same dragon as the preceding LAIR ACTIONS
-        if cm is None:
-            raise SystemExit("lair section with unknown color at offset %d: %r" % (hpos, back[-300:]))
-        last_cm = cm
-        target = "Ancient %s Dragon" % cm.capitalize()
-        key = "actions" if hkind == "LAIR ACTIONS" else "regionalEffects"
-        if key in out.get(target, {}):
-            raise SystemExit("duplicate lair %s for %s" % (key, target))
-        out.setdefault(target, {})[key] = raw
+    for i, (s, e, lab) in enumerate(hits):
+        nxt = hits[i + 1][0] if i + 1 < len(hits) else len(span)
+        out[lab] = span[e:nxt].strip()
     return out
 
 
-def parse_header_fields(name, span, manual_type):
-    """Mechanical header facts from a [type, next-AC) span (first match wins)."""
-    if manual_type is None:
-        size, typ, tags, align = TYPE_FALLBACK[name]
-    else:
-        size, typ, tags, align = parse_type_line(manual_type)
-
-    def grab(pat, what):
-        mm = re.search(pat, span, re.S)
-        if not mm:
-            raise SystemExit("%s: %s not found" % (name, what))
-        return mm
-
-    acm = grab(r"Armor Class (\d+)(?:\s*[\(\{]([^)\}]*)[\)\}])?", "AC")
-    hpm = grab(r"Hit Points (\d+)\s*\(([^)]*)\)", "HP")
-    dice = re.sub(r"\s+", "", hpm.group(2))
-    if not re.match(r"^\d+(d\d+)?([+-]\d+)?$", dice):
-        raise SystemExit("%s: bad hp dice %r" % (name, dice))
-    _stop = r"(?:STR |Saving|Skills|Damage|Condition|Senses|Languages|Challenge)"
-    spm = grab(r"[Ss]peed ([\s\S]*?)(?=" + _stop + r")", "Speed")
-    ab = {}
-    for _a in ["STR", "DEX", "CON", "INT", "WIS", "CHA"]:
-        _m = re.search(r"\b" + _a + r" (\d+)", span)
-        if not _m:
-            if _a == "CHA" and name in CHA_FALLBACK:
-                ab["cha"] = CHA_FALLBACK[name]
-                continue
-            raise SystemExit("%s: ability %s not found" % (name, _a))
-        ab[_a.lower()] = int(_m.group(1))
-    crm = grab(r"Challenge ([\d/]+)\s*\(([\d,]+) XP\)", "CR")
-    xp = int(crm.group(2).replace(",", ""))
-
-    sv, sk, vuln, res, imm, cimm, senses, langs = {}, {}, [], [], [], [], [], []
-    sm = re.search(r"Saving Throws ([\s\S]*?)(?=(?:Skills|Damage|Condition Immunities|Senses|Languages|Challenge))", span)
-    if sm:
-        for pm in re.finditer(r"([A-Za-z]{3})\s*([+-])\s*(\d+)", sm.group(1)):
-            k = pm.group(1).lower()
-            if k in ABIL:
-                sv[k] = int(pm.group(3)) if pm.group(2) == "+" else -int(pm.group(3))
-    km = re.search(r"Skills ([\s\S]*?)(?=(?:Damage|Senses|Languages|Challenge))", span)
-    if km:
-        for part in km.group(1).split(","):
-            pm = re.match(r"\s*(.+?)\s*([+-])\s*(\d+)\s*$", part)
-            if pm:
-                sk[pm.group(1).strip()] = int(pm.group(3)) if pm.group(2) == "+" else -int(pm.group(3))
-    for label, dest in [("Damage Vulnerabilities", vuln), ("Damage Resistances", res),
-                        ("Damage Immunities", imm)]:
-        dm = re.search(label + r" ([\s\S]*?)(?=(?:Damage|Senses|Languages|Challenge|Condition Immunities))", span)
-        if dm:
-            dest.extend(split_list(dm.group(1)))
-    cm = re.search(r"Condition Immunities ([\s\S]*?)(?=(?:Senses|Languages|Challenge))", span)
-    if cm:
-        cimm.extend(split_list(cm.group(1)))
-    sem = re.search(r"Senses ([\s\S]*?)(?=(?:Languages|Challenge))", span)
-    if sem:
-        senses = [s.strip() for s in sem.group(1).split(",") if s.strip()]
-    ppm = re.search(r"passive\s+Perception (\d+)", span)
-    if not ppm:
-        raise SystemExit("%s: no passive Perception" % name)
-    lm = re.search(r"Languages ([\s\S]*?)(?=Challenge)", span)
-    if lm:
-        l = lm.group(1).strip()
-        langs = [] if l == "-" else [s.strip().rstrip(".") for s in l.split(",") if s.strip()]
-    return {
-        "size": size, "type": typ, "tags": tags, "align": align,
-        "ac": {"value": int(acm.group(1)),
-               **({"note": acm.group(2).strip()} if acm.group(2) else {})},
-        "hp": {"average": int(hpm.group(1)), "dice": dice},
-        "speed": parse_speed(spm.group(1)),
-        "abilities": ab, "saves": sv, "skills": sk,
-        "vulnerabilities": vuln, "resistances": res, "immunities": imm,
-        "conditionImmunities": cimm, "senses": senses,
-        "passivePerception": int(ppm.group(1)), "languages": langs,
-        "cr": crm.group(1), "xp": xp, "cr_end_in_span": crm.end(),
-    }
-
-
-def build_abilities(name, slices, auth_order, secname):
-    """Parse one ability section from located (anchor, slice) pairs."""
+def split_list(s):
+    """Splits a damage/condition/language list on ';' and ','; a clause with 'from'/'that'/'but can't' stays whole."""
     out = []
-    for (aname, _pos, raw), want in zip(slices, auth_order):
-        txt = want
-        if isinstance(txt, dict):
-            txt = txt.get("text")
-        a = {"name": aname, "text": txt}
-        atk, _ = parse_attack(raw)
-        if atk:
-            a["attack"] = atk
-        sv2 = parse_save(raw)
-        if sv2:
-            a["save"] = sv2
-        rec = parse_recharge(raw, aname)
-        if rec:
-            a["recharge"] = rec
-        cm2 = re.search(r"\(Costs (\d+) Actions?\)", raw)
-        if cm2:
-            a["cost"] = int(cm2.group(1))
-        out.append(a)
+    for part in s.split(";"):
+        part = " ".join(part.split()).strip().rstrip(".")
+        if not part:
+            continue
+        if re.search(r"\bfrom\b|\bthat\b|but can't", part):
+            out.append(re.sub(r"^and ", "", part))
+        else:
+            for q in part.split(","):
+                q = re.sub(r"^and ", "", q.strip()).strip().rstrip(".")
+                if q:
+                    out.append(q)
+    return [" ".join(x.split()) for x in out]
+
+
+def parse_header(name, span, typeline):
+    errs = []
+    v = label_values(span)
+    m = TYPE_LINE_RE.search(typeline)
+    if not m:
+        raise SystemExit("%s: type line unreadable: %r" % (name, typeline))
+    e = {"size": m.group(1).lower(), "type": m.group(2).lower(),
+         "tags": [t.strip() for t in m.group(3).strip(" ()").split(",")] if m.group(3) else [],
+         "alignment": m.group(4).strip().rstrip(".").strip()}
+    am = re.match(r"(\d+)\s*(?:[({]\s*([^)}]*)[)}])?", v.get("Armor Class", ""))
+    e["ac"] = {"value": int(am.group(1))} if am else None
+    if am and am.group(2):
+        e["ac"]["note"] = " ".join(am.group(2).split())
+    hm = re.match(r"(\d+)\s*\(([^)]*)\)", v.get("Hit Points", ""))
+    e["hp"] = {"average": int(hm.group(1)), "dice": re.sub(r"\s+", "", hm.group(2))} if hm else None
+    sp = {}
+    for part in v.get("Speed", "").split(","):
+        pm = re.search(r"(\d+)\s*ft", part)
+        if not pm:
+            continue
+        kind = next((k for k in ("fly", "swim", "climb", "burrow") if k in part.lower()), "walk")
+        sp[kind] = int(pm.group(1))
+        if "hover" in part.lower():
+            sp["hover"] = 1
+    e["speed"] = sp
+    ab = {}
+    for a in ABILS:
+        m2 = re.match(r"\s*(\d+)\s*\.?\s*\(\s*([+-])?\s*(\d+)\s*\)", v.get(a.upper(), ""))
+        if m2:
+            ab[a] = int(m2.group(1))
+            pmod = int(m2.group(3)) * (-1 if m2.group(2) == "-" else 1)
+            if mod(ab[a]) != pmod:
+                errs.append("ability %s %d printed mod %+d" % (a, ab[a], pmod))
+        else:
+            errs.append("ability %s unreadable: %r" % (a, v.get(a.upper(), "")[:20]))
+    e["abilities"] = ab
+    sv = {}
+    for pm in re.finditer(r"([A-Za-z]{3})\s*([+-])\s*(\d+)", v.get("Saving Throws", "")):
+        if pm.group(1).lower() in ABILS:
+            sv[pm.group(1).lower()] = int(pm.group(3)) * (-1 if pm.group(2) == "-" else 1)
+    e["saves"] = sv
+    sk = {}
+    for pm in re.finditer(r"([A-Z][a-z]+(?: of [A-Z][a-z]+| [A-Z][a-z]+)?)\s*([+-])\s*(\d+)", v.get("Skills", "")):
+        sk[pm.group(1)] = int(pm.group(3)) * (-1 if pm.group(2) == "-" else 1)
+    e["skills"] = sk
+    e["vulnerabilities"] = split_list(v.get("Damage Vulnerabilities", ""))
+    e["resistances"] = split_list(v.get("Damage Resistances", ""))
+    e["immunities"] = split_list(v.get("Damage Immunities", ""))
+    e["conditionImmunities"] = split_list(v.get("Condition Immunities", ""))
+    sen = " ".join(v.get("Senses", "").split())
+    pp = re.search(r"passive Perception (\d+)", sen)
+    e["passivePerception"] = int(pp.group(1)) if pp else None
+    e["senses"] = [re.sub(r"\bft$", "ft.", s.strip().rstrip(".")) for s in sen[:pp.start() if pp else len(sen)].split(",") if s.strip()]
+    lang = re.sub(r",\s*(telepathy \d+ ft)\.?", r"; \1.", " ".join(v.get("Languages", "").split()))
+    e["languages"] = [] if lang in ("-", "") else split_list(lang)
+    cm = re.match(r"\s*([\d/]+)\s*\(([\d,]+)\s*XP\)", v.get("Challenge", ""))
+    e["cr"] = cm.group(1) if cm else None
+    e["xp"] = int(cm.group(2).replace(",", "")) if cm else None
+    return e, errs
+
+
+def check_header(e):
+    """Internal-consistency checks; returns a list of problems (empty = consistent)."""
+    errs = [("missing " + k) for k in ("ac", "hp", "cr", "xp", "passivePerception") if e.get(k) is None]
+    if errs:
+        return errs
+    if e["xp"] not in (CR_XP.get(e["cr"]), MM_XP.get(e["cr"])):
+        errs.append("CR %s vs XP %s" % (e["cr"], e["xp"]))
+    hm = re.match(r"^(\d+)d(\d+)([+-]\d+)?$", e["hp"]["dice"])
+    if not hm:
+        errs.append("bad hp dice %r" % e["hp"]["dice"])
+    else:
+        n, d, bonus = int(hm.group(1)), int(hm.group(2)), int(hm.group(3) or 0)
+        if n * (d + 1) // 2 + bonus != e["hp"]["average"]:
+            errs.append("hp avg %d vs %s" % (e["hp"]["average"], e["hp"]["dice"]))
+        if len(e["abilities"]) == 6 and bonus != n * mod(e["abilities"]["con"]):
+            errs.append("hp bonus %d vs %d x con mod" % (bonus, n))
+        hd = {"tiny": 4, "small": 6, "medium": 8, "large": 10, "huge": 12, "gargantuan": 20}[e["size"]]
+        if d != hd:
+            errs.append("hit die d%d vs size %s" % (d, e["size"]))
+    if len(e["abilities"]) == 6:
+        pb = prof_for_cr(e["cr"])
+        for a, val in e["saves"].items():
+            if val not in (mod(e["abilities"][a]) + pb, mod(e["abilities"][a]) + 2 * pb):
+                errs.append("save %s %+d vs mod %+d pb %d" % (a, val, mod(e["abilities"][a]), pb))
+        for s, val in e["skills"].items():
+            a = SKILL_ABIL.get(s)
+            if a is None:
+                errs.append("unknown skill %r" % s)
+            elif val not in (mod(e["abilities"][a]) + pb, mod(e["abilities"][a]) + 2 * pb):
+                errs.append("skill %s %+d vs mod %+d pb %d" % (s, val, mod(e["abilities"][a]), pb))
+        want_pp = 10 + e["skills"].get("Perception", mod(e["abilities"]["wis"]))
+        if want_pp != e["passivePerception"]:
+            errs.append("passive Perception %d vs %d" % (e["passivePerception"], want_pp))
+    return errs
+
+
+# ---------------------------------------------------------------- ability mechanics
+def dice_avg(d):
+    m = re.match(r"^(\d+)d(\d+)([+-]\d+)?$", d)
+    if not m:
+        return int(d)
+    return int(m.group(1)) * (int(m.group(2)) + 1) // 2 + int(m.group(3) or 0)
+
+
+def parse_attack(raw):
+    m = re.search(r"(Melee or Ranged|Melee|Ranged)\s+(Weapon|Spell)\s+Attack\s*:\s*([+-])\s*(\d+)\s*to\s*hit,?\s*"
+                  r"(.*?)Hit\s*:\s*(.*)", raw, re.S)
+    if not m:
+        return None
+    kind = {"Melee": "melee", "Ranged": "ranged", "Melee or Ranged": "melee-or-ranged"}[m.group(1)]
+    spell = m.group(2) == "Spell"
+    hdr, hit = " ".join(m.group(5).split()), " ".join(m.group(6).split())
+    atk = {"kind": kind, "toHit": int(m.group(4)) * (-1 if m.group(3) == "-" else 1)}
+    rm = re.search(r"reach (\d+) ft", hdr)
+    if rm:
+        atk["reach"] = "%s ft." % rm.group(1)
+    gm = re.search(r"range (\d+)(?:/(\d+))? ft", hdr)
+    if gm:
+        atk["range"] = "%s/%s ft." % (gm.group(1), gm.group(2)) if gm.group(2) else "%s ft." % gm.group(1)
+    first = re.split(r"\.\s+(?=[A-Z])", hit, maxsplit=1)[0]
+    first = re.split(r",\s*or\s", first, maxsplit=1)[0]  # "..., or 8 (1d10 + 3) slashing damage if used with two hands" is an alternative
+    dmg = []
+    for dm in re.finditer(r"(\d+)\s*\(\s*(\d+d\d+(?:\s*[+-]\s*\d+)?)\s*\)\s*([a-z]+)\s+damage", first):
+        dmg.append({"dice": re.sub(r"\s+", "", dm.group(2)), "type": dm.group(3), "avg": int(dm.group(1))})
+    atk["damage"] = dmg
+    atk["_hit"] = hit
+    atk["_spell"] = spell
+    return atk
+
+
+def parse_save(raw):
+    m = re.search(r"DC\s*(\d+)\s+(Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma)\s+saving\s+throw", raw)
+    if not m:
+        return None
+    return {"ability": ABIL_FULL[m.group(2).lower()], "dc": int(m.group(1))}
+
+
+def parse_name_paren(paren):
+    m = re.search(r"(Recharge[s]? [^)]*|\d/Day[^)]*)", paren)
+    if not m:
+        return None
+    r = m.group(1)
+    dm = re.match(r"(\d)/Day", r)
+    if dm:
+        return "%s/day" % dm.group(1)
+    rm = re.match(r"Recharge (\d(?:\s*-\s*\d)?)$", r.strip())
+    if rm:  # engine convention: a recharge roll is stored as "5-6" / "6"
+        return re.sub(r"\s+", "", rm.group(1))
+    return r.replace("Recharges after a", "Recharge after a").strip()
+
+
+# ---------------------------------------------------------------- spellcasting
+SPELL_HEAD = re.compile(r"(At will|\d/day(?: each)?|Cantrips? \(at will\)|\d+(?:st|nd|rd|th) level \(\d+ slots?\))\s*:", re.I)
+
+
+def parse_spellcasting(raw):
+    flat = " ".join(raw.split())
+    am = re.search(r"spe[il]{2}\s*casting ability is (Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma)", flat)
+    if not am:
+        return None
+    out = {"ability": ABIL_FULL[am.group(1).lower()]}
+    dm = re.search(r"(?:spell )?save DC (\d+)", flat)
+    if dm:
+        out["dc"] = int(dm.group(1))
+    tm = re.search(r"([+-]\d+) to hit wit[hn] spell attacks", flat)
+    if tm:
+        out["attackBonus"] = int(tm.group(1))
+    lm = re.search(r"(\d+)(?:st|nd|rd|th)-level spell\s*caster", flat)
+    if lm:
+        out["casterLevel"] = int(lm.group(1))
+    out.update({"atWill": [], "perDay": {}, "bySlotLevel": {}})
+    heads = list(SPELL_HEAD.finditer(flat))
+    for i, h in enumerate(heads):
+        body = flat[h.end(): heads[i + 1].start() if i + 1 < len(heads) else len(flat)]
+        names = [s.strip(" .*") for s in body.split(",") if s.strip(" .*")]
+        lab = h.group(1).lower()
+        if lab in ("at will", "cantrips (at will)", "cantrip (at will)"):
+            out["atWill"] += names
+        elif "/day" in lab:
+            out["perDay"].setdefault(lab.split(" ")[0], []).extend(names)
+        else:
+            sm = re.match(r"(\d+)\w\w level \((\d+) slots?\)", lab)
+            out["bySlotLevel"][sm.group(1)] = {"slots": int(sm.group(2)), "spells": names}
     return out
+
+
+def compare_spells(parsed, spec):
+    out = []
+    norm = lambda l: [re.sub(r"[^a-z ]", "", s.lower()).strip() for s in l]
+    for k in ("ability", "dc", "attackBonus", "casterLevel"):
+        if parsed.get(k) != spec.get(k):
+            out.append("%s %r vs %r" % (k, parsed.get(k), spec.get(k)))
+    if norm(parsed.get("atWill", [])) != norm(spec.get("atWill", [])):
+        out.append("atWill %r vs %r" % (parsed.get("atWill"), spec.get("atWill")))
+    for k in sorted(set(parsed.get("perDay", {})) | set(spec.get("perDay", {}))):
+        if norm(parsed.get("perDay", {}).get(k, [])) != norm(spec.get("perDay", {}).get(k, [])):
+            out.append("perDay %s %r vs %r" % (k, parsed.get("perDay", {}).get(k), spec.get("perDay", {}).get(k)))
+    for k in sorted(set(parsed.get("bySlotLevel", {})) | set(spec.get("bySlotLevel", {}))):
+        a, b = parsed.get("bySlotLevel", {}).get(k), spec.get("bySlotLevel", {}).get(k)
+        if not a or not b or a["slots"] != b["slots"] or norm(a["spells"]) != norm(b["spells"]):
+            out.append("slot %s %r vs %r" % (k, a, b))
+    return out
+
+
+# ---------------------------------------------------------------- dragon lairs
+def lair_sections(full_text):
+    """Raw LAIR ACTIONS / REGIONAL EFFECTS text per dragon colour (colour from the nearest preceding lair heading)."""
+    out = {}
+    heads = [(m.start(), m.group(1).upper()) for m in
+             re.finditer(r"(LAIR\s*A[Cc]TION[Ss]|REGIONAL\s*EFFECTS?)", full_text)]
+    colour = None
+    for i, (pos, kind) in enumerate(heads):
+        back = full_text[max(0, pos - 3000):pos]
+        for m in re.finditer(r"legendary (\w+) dragon's lair|A\s*(\w[\w ]*?)\s*D[A-Za-z]{2}GON'?S\s+LAI\s?R", back, re.I):
+            w = (m.group(1) or m.group(2) or "").replace(" ", "").lower()
+            w = "gold" if w == "old" else w
+            if w.capitalize() in DRAGON_COLORS:
+                colour = w
+        end = heads[i + 1][0] if i + 1 < len(heads) else len(full_text)
+        key = "actions" if kind.startswith("LAIR") else "regionalEffects"
+        out.setdefault(colour, {}).setdefault(key, full_text[pos:end])
+    return out
+
+
+# ---------------------------------------------------------------- expected names (book index)
+INDEX_NAME_FIX = {"Adult S ilver Dragon": "Adult Silver Dragon", "Copper Dragon Wyfmling": "Copper Dragon Wyrmling",
+                  "Draw Elite Warrior": "Drow Elite Warrior", "Draw Priestess of Lolth": "Drow Priestess of Lolth",
+                  "Githzcrai Monk": "Githzerai Monk", "Gnoll Fang ofYeenoghu": "Gnoll Fang of Yeenoghu",
+                  "Red Dragon \\.Vyrmlin g": "Red Dragon Wyrmling", "S tone Giant": "Stone Giant",
+                  "S torm Giant": "Storm Giant", "White Dragon Wyrmlin g": "White Dragon Wyrmling",
+                  "You ng Blue Dragon": "Young Blue Dragon", "You ng Bronze Dragon": "Young Bronze Dragon"}
+
+
+def expected_names():
+    """Entries of the book's 'Index of Stat Blocks' (PDF 352-353) whose printed page is 90-174 (= PDF 91-175)."""
+    P = all_pages()
+    t = "\n".join(b["text"] for pg in (352, 353) for b in P[pg]["blocks"])
+    out = []
+    for line in t.split("\n"):
+        m = re.match(r"^\s*(.+?)[,.]\s*([0-9IliSs][0-9IliSs ]{0,4})\s*$", line)
+        if not m:
+            continue
+        q = m.group(2).replace(" ", "").translate(str.maketrans("Ilis", "1115")).replace("S", "5")
+        if q.isdigit() and 90 <= int(q) <= 174:
+            out.append(INDEX_NAME_FIX.get(m.group(1).strip(), m.group(1).strip()))
+    return out
+
+
+# ---------------------------------------------------------------- main
+def num_tokens(s):
+    return set(re.findall(r"\d+", s))
+
+
+def attack_text(atk, spell=False):
+    kind = {"melee": "Melee", "ranged": "Ranged", "melee-or-ranged": "Melee or ranged"}[atk["kind"]]
+    where = [x for x in (("reach " + atk["reach"]) if atk.get("reach") else None,
+                         ("range " + atk["range"]) if atk.get("range") else None) if x]
+    dmg = " plus ".join("%s %s" % (d["dice"], d["type"]) for d in atk["damage"])
+    t = "%s %s attack, %+d to hit, %s. Hit: %s damage." % (kind, "spell" if spell else "weapon", atk["toHit"], " or ".join(w.rstrip(".") for w in where), dmg)
+    if atk.get("extra"):
+        t += " " + atk["extra"][0].upper() + atk["extra"][1:].rstrip(".") + "."
+    return t
 
 
 def main():
-    dump = os.environ.get("DUMP") == "1"
-    text, offs, acs = build_stream()
+    check = os.environ.get("CHECK") == "1"
+    stat_text, stat_index = build_stream("SH")
+    full_text, _ = build_stream("SHB")
+    body_text, _ = build_stream("B")
+    for kw in ("Armor Class", "Hit Points", "Weapon Attack", "Challenge"):
+        if kw in body_text:
+            raise SystemExit("body text holds stat keyword %r" % kw)
+    ac_count = len(re.findall(r"Armor\s*Cl", stat_text))
+    starts = [(m.start(), m.group(0)) for m in TYPE_LINE_RE.finditer(stat_text)]
+    for nm, (pno, col, typeline) in MANUAL_STARTS.items():
+        blocks = [(o, b) for o, b in stat_index if b["page"] == pno and b["col"] == col]
+        starts.append((min(blocks, key=lambda t: t[1]["y"])[0], typeline))
+    starts.sort()
+    if len(starts) != len(NAMES) or ac_count != len(NAMES):
+        for i, (o, t) in enumerate(starts):
+            b = block_at(stat_index, o)
+            print("START %3d p%d%s %s" % (i, b["page"], b["col"], t[:50]))
+        raise SystemExit("starts %d, AC lines %d, names %d" % (len(starts), ac_count, len(NAMES)))
 
-    # independent completeness count: Armor Class lines on our pages
-    if len(acs) != len(NAMES):
-        raise SystemExit("AC count %d != %d names" % (len(acs), len(NAMES)))
-
-    starts = detect_starts()
-    if len(starts) != len(NAMES):
-        raise SystemExit("start count %d != %d names" % (len(starts), len(NAMES)))
-    if dump:
-        for i, s in enumerate(starts):
-            tag = " MANUAL" if s["manual"] else ""
-            print("START %3d %-28s p%d %s y%.0f%s" % (i, NAMES[i], s["page"], s["col"], s["y"], tag))
-
-    # header spans: [type line, next entry's AC)
-    start_offs = [offs[(s["page"], s["k"])] for s in starts]
-    ac_of = []
-    for so in start_offs:
-        nxt = [a for a in acs if a > so]
-        if not nxt:
-            raise SystemExit("no AC after start offset %d" % so)
-        ac_of.append(nxt[0])
-    headers = []
+    S = common.load_summaries(UNIT)
+    monsters, fixes, anchors = S.get("monsters", {}), S.get("fixes", {}), S.get("anchors", {})
+    lairs_raw = lair_sections(full_text)
+    entries, problems = [], []
+    only = os.environ.get("ONLY")
     for i, name in enumerate(NAMES):
-        end = ac_of[i + 1] if i + 1 < len(NAMES) else len(text)
-        span = text[start_offs[i]:end]
-        h = parse_header_fields(name, span, None if starts[i]["manual"] else starts[i]["type"])
-        # re-anchor the CR match end as a global offset for ability search
-        crm = re.search(r"Challenge ([\d/]+)\s*\(([\d,]+) XP\)", span)
-        h["cr_end"] = start_offs[i] + crm.end()
-        headers.append(h)
-
-    lairs = extract_lairs(text)
-    if dump:
-        for target, sections in sorted(lairs.items()):
-            for key, raw in sections.items():
-                first = raw.split("\n")[0][:80]
-                print("LAIR %s %s len=%d :: %s" % (target, key, len(raw), first))
-
-    summaries = common.load_summaries(UNIT)
-    entries = []
-    claimed = []  # (pos, end, entryIdx, anchor) for disjointness
-    for i, name in enumerate(NAMES):
-        ssum = summaries.get(name, {})
-        sections = [("traits", ssum.get("traits", {})),
-                    ("actions", ssum.get("actions", {})),
-                    ("reactions", ssum.get("reactions", {})),
-                    ("legendary", ssum.get("legendary", {}))]
-        pos = headers[i]["cr_end"]
-        end_bound = ac_of[i + 1] if i + 1 < len(NAMES) else len(text)
-        slices = {}  # secname -> list of (anchor, pos, raw)
-        order_all = []
-        for secname, auth in sections:
-            lst = []
-            for aname in auth.keys():
-                p = locate(aname, text, pos)
-                if p is None:
-                    raise SystemExit("%s %s: anchor %r not found (from %d)" % (name, secname, aname, pos))
-                lst.append((aname, p))
-                claimed.append((p, p + len(aname), i, aname))
-                pos = p + len(aname)
-            slices[secname] = lst
-            order_all.extend(lst)
-        # slice each anchor to the next anchor (or next AC for the last)
-        raws = {}
-        for si, (aname, p) in enumerate(order_all):
-            nxt = order_all[si + 1][1] if si + 1 < len(order_all) else end_bound
-            raws[aname] = text[p:nxt]
-        sec_slices = {}
-        for secname, auth in sections:
-            sec_slices[secname] = [(aname, p, raws[aname]) for aname, p in slices[secname]]
-
-        traits = build_abilities(name, sec_slices["traits"], list(sections[0][1].values()), "trait")
-        actions = build_abilities(name, sec_slices["actions"], list(sections[1][1].values()), "action")
-        reactions = build_abilities(name, sec_slices["reactions"], list(sections[2][1].values()), "reaction")
-
-        legendary = None
-        if sections[3][1]:
-            first_leg = slices["legendary"][0][1]
-            leg_idx = [a for a, _ in order_all].index(slices["legendary"][0][0])
-            if leg_idx > 0:
-                pa, pp = order_all[leg_idx - 1]
-                prev_end = pp + len(pa)
+        if only and name not in only.split(","):
+            continue
+        so = starts[i][0]
+        eo = starts[i + 1][0] if i + 1 < len(starts) else len(stat_text)
+        seg = stat_text[so:eo]
+        page = block_at(stat_index, so)["page"]
+        cm = re.search(r"Challenge\s*[\d/]+\s*\([\d,]+\s*XP\)", seg)
+        if not cm:
+            problems.append("%s: no Challenge line" % name)
+            continue
+        h, errs = parse_header(name, seg[:cm.end()], starts[i][1])
+        fx = fixes.get(name, {})
+        for k, val in fx.items():
+            if k.startswith("_"):
+                continue
+            if k == "speed_replace":
+                h["speed"] = val
             else:
-                prev_end = headers[i]["cr_end"]
-            pm = re.search(r"can take (\d+) legendary actions", text[prev_end:first_leg])
-            if not pm:
-                raise SystemExit("%s: legendary perRound not found" % name)
-            legendary = {"perRound": int(pm.group(1)),
-                         "actions": build_abilities(name, sec_slices["legendary"],
-                                                    list(sections[3][1].values()), "legendary")}
-
-        lair = None
-        lraw = lairs.get(name, {})
-        lauth = ssum.get("lair", {})
-        if lraw or lauth:
-            lair = {"actions": [], "regionalEffects": []}
-            for key in ("actions", "regionalEffects"):
-                raw = lraw.get(key)
-                if raw is None:
-                    if lauth.get(key):
-                        raise SystemExit("%s lair: no raw %s" % (name, key))
+                h[k] = dict(h[k], **val) if k in ("abilities", "saves", "skills", "speed") else val
+        errs = [x for x in errs if not (x.startswith("ability ") and x.split()[1] in fx.get("abilities", {}))]
+        errs += check_header(h)
+        problems += ["%s: %s" % (name, x) for x in errs if x not in fx.get("_accept", [])]
+        body = seg[cm.end():]
+        e = {"name": name, "aliases": ALIASES.get(name, [])}
+        e.update(h)
+        e["source"] = {"book": BOOK, "page": page}
+        sm = monsters.get(name)
+        if sm is None:
+            problems.append("%s: no summaries entry" % name)
+            if check:
+                e["_body"] = body
+                entries.append(e)
+            continue
+        pos, located = 0, []
+        for sec in ("traits", "actions", "bonusActions", "reactions", "legendary"):
+            for spec in sm.get(sec, []):
+                anc = anchors.get("%s|%s" % (name, spec[0]), spec[0])
+                mm = re.search(re.escape(anc).replace(r"\ ", r"\s+") + r"\s*(\([^)]*\))?\s*\.", body[pos:])
+                if not mm:
+                    problems.append("%s: %s %r not found" % (name, sec, anc))
                     continue
-                want = lauth.get(key, [])
-                lpos = 0
-                for item in want:
-                    q = locate_i(item["anchor"], raw, lpos)
-                    if q is None:
-                        raise SystemExit("%s lair %s: anchor %r not found" % (name, key, item["anchor"]))
-                    lpos = q + len(item["anchor"])
-                    lair[key].append({"name": item["name"], "text": item["text"]})
-                if not want:
-                    raise SystemExit("%s lair: raw %s present but nothing authored" % (name, key))
+                located.append((sec, spec, pos + mm.start(), pos + mm.end(), mm.group(1) or ""))
+                pos += mm.end()
+        secs = {k: [] for k in ("traits", "actions", "bonusActions", "reactions", "legendary")}
+        sc_parsed = {}
+        for j, (sec, spec, st, ne, paren) in enumerate(located):
+            end = located[j + 1][2] if j + 1 < len(located) else len(body)
+            raw = re.split(r"\n\s*(?:LEGENDARY\s*ACT\s*IONS|REACTIONS|ACTIONS)\s*\n", body[ne:end], flags=re.I)[0]
+            raw = re.split(r"\n[A-Z][A-Za-z'.:]*[A-Z](?: [A-Z][A-Za-z'.:]*[A-Z]){0,6}\s*\n", "\n" + raw)[0]
+            raw = re.split(r"VARIANT\s*:", raw)[0]  # sidebars (variant rules) that the column order put inside a block
+            nm, txt = spec[0], spec[1]
+            opts = spec[2] if len(spec) > 2 else {}
+            disp = opts.get("display", nm)
+            a = {"name": disp}
+            rec = opts.get("recharge") or parse_name_paren(paren)
+            if rec:
+                a["recharge"] = rec
+            cost = re.search(r"Costs (\d) Actions", paren)
+            if cost:
+                a["cost"] = int(cost.group(1))
+            atk = parse_attack(raw) if sec != "traits" and not opts.get("noAttack") else None
+            if atk:
+                hit = atk.pop("_hit")
+                spell_atk = atk.pop("_spell")
+                for d in atk["damage"]:
+                    av = d.pop("avg")
+                    if dice_avg(d["dice"]) != av:
+                        problems.append("%s %s: damage avg %d vs %s" % (name, nm, av, d["dice"]))
+                atk.update(opts.get("attack", {}))
+                if not atk["damage"]:
+                    problems.append("%s %s: attack without damage: %r" % (name, nm, hit[:120]))
+                if opts.get("extra"):
+                    atk["extra"] = opts["extra"]
+                a["attack"] = atk
+                pb = prof_for_cr(e["cr"])
+                ok_hit = {pb + mod(v) for k, v in e["abilities"].items() if spell_atk or k in ("str", "dex")}
+                if atk["toHit"] not in ok_hit and "_hit %s %+d" % (nm, atk["toHit"]) not in fx.get("_accept", []):
+                    problems.append("%s %s: to-hit %+d not PB+STR/DEX (%s); accept as '_hit %s %+d'" % (name, nm, atk["toHit"], sorted(ok_hit), nm, atk["toHit"]))
+                if atk["kind"] != "ranged" and not atk.get("reach") or atk["kind"] != "melee" and not atk.get("range"):
+                    problems.append("%s %s: %s attack lacks reach/range" % (name, nm, atk["kind"]))
+            sv = parse_save(raw)
+            if sv and sec != "traits" and not opts.get("noSave"):
+                if opts.get("saveEffect"):
+                    sv["effect"] = opts["saveEffect"]
+                a["save"] = sv
+            if txt is None:
+                if not atk:
+                    problems.append("%s %s: no text" % (name, nm))
+                    continue
+                txt = attack_text(atk, spell_atk)
+            a["text"] = txt
+            bad = sorted(num_tokens(txt) - num_tokens(raw) - num_tokens(paren) - set(opts.get("nums", [])) - {"1"})
+            if bad:
+                problems.append("%s %s: text numbers %s not in raw slice" % (name, nm, bad))
+            if sv and "save" in a:
+                pb = prof_for_cr(e["cr"])
+                if sv["dc"] - 8 - pb not in {mod(v) for v in e["abilities"].values()} and "_dc %s %d" % (nm, sv["dc"]) not in fx.get("_accept", []):
+                    problems.append("%s %s: DC %d not 8+PB+any mod; accept as '_dc %s %d'" % (name, nm, sv["dc"], nm, sv["dc"]))
+            if sv and "save" in a and str(sv["dc"]) not in num_tokens(txt):
+                problems.append("%s %s: parsed DC %d not in text" % (name, nm, sv["dc"]))
+            if nm in ("Spellcasting", "Innate Spellcasting"):
+                for k2, v2 in (parse_spellcasting(raw) or {}).items():
+                    if isinstance(v2, list):
+                        sc_parsed.setdefault(k2, []).extend(v2)
+                    elif isinstance(v2, dict):
+                        sc_parsed.setdefault(k2, {}).update(v2)
+                    elif nm == "Spellcasting":  # the regular trait's ability / DC / bonus win over the innate one's
+                        sc_parsed[k2] = v2
+                    else:
+                        sc_parsed.setdefault(k2, v2)
+            if check:
+                a["_raw"] = " ".join(raw.split())[:700]
+            secs[sec].append(a)
+        e["traits"] = [{"name": a["name"], "text": a["text"]} for a in secs["traits"]]
+        e["actions"] = secs["actions"]
+        e["bonusActions"] = secs["bonusActions"]
+        e["reactions"] = secs["reactions"]
+        if secs["legendary"]:
+            lm = re.search(r"can take (\d) legendary actions", " ".join(body.split()))
+            if not lm:
+                problems.append("%s: legendary count not found" % name)
+            e["legendary"] = {"perRound": int(lm.group(1)) if lm else 0, "actions": secs["legendary"]}
+            if sm.get("legendaryIntro"):
+                e["legendary"]["intro"] = sm["legendaryIntro"]
+        if sm.get("spellcasting") or sc_parsed:
+            if not sm.get("spellcasting"):
+                problems.append("%s: spellcasting not authored; text layer gives %s" % (name, json.dumps(sc_parsed)))
+            else:
+                for d in compare_spells(sc_parsed, sm["spellcasting"]):
+                    if d not in sm.get("_spellAccept", []):
+                        problems.append("%s: spells differ from text layer: %s" % (name, d))
+                e["spellcasting"] = sm["spellcasting"]
+        if sm.get("summary"):
+            e["summary"] = sm["summary"]
+        else:
+            problems.append("%s: no summary" % name)
+        if sm.get("environments"):
+            e["environments"] = sm["environments"]
+        if name.split()[0] in ("Ancient", "Adult") and name.split()[1] in DRAGON_COLORS:
+            # the book's lair section is for "a legendary <colour> dragon", i.e. the adult and the ancient
+            lr = lairs_raw.get(name.split()[1].lower(), {})
+            la = S.get("lairs", {}).get(name.split()[1].lower())
+            if not lr or not la:
+                problems.append("%s: lair raw=%s authored=%s" % (name, bool(lr), bool(la)))
+            else:
+                lair = {"actions": [], "regionalEffects": []}
+                for key in ("actions", "regionalEffects"):
+                    rn = num_tokens(lr.get(key, ""))
+                    for item in la.get(key, []):
+                        bad = sorted(num_tokens(item[1]) - rn - {"1"})
+                        if bad:
+                            problems.append("%s lair %s %s: numbers %s not in raw" % (name, key, item[0], bad))
+                        lair[key].append({"name": item[0], "text": item[1]})
+                e["lair"] = lair
+                if check:
+                    e["_lairraw"] = {k: " ".join(v.split()) for k, v in lr.items()}
+        if check:
+            e["_body"] = body
+        entries.append(e)
 
-        spell = None
-        probe = " ".join(raw for sec in ("traits", "actions") for _, _, raw in sec_slices[sec])
-        if "spellcasting ability is" in probe.lower() or "innate spellcasting" in probe.lower():
-            spell = parse_spellcasting(probe)
+    # variant entries the book prints inside another stat block (e.g. a second challenge rating for older colours)
+    for vname, v in S.get("variants", {}).items():
+        base = next((x for x in entries if x["name"] == v["of"]), None)
+        if base is None:
+            if not only:
+                problems.append("variant %s: base %s missing" % (vname, v["of"]))
+            continue
+        ve = json.loads(json.dumps(base))
+        ve["name"], ve["aliases"] = vname, v.get("aliases", [])
+        for k, val in v.get("set", {}).items():
+            ve[k] = val
+        for tn, tt in v.get("traitText", {}).items():
+            hit = [t for t in ve["traits"] if t["name"] == tn]
+            if not hit:
+                problems.append("variant %s: no trait %s" % (vname, tn))
+            for t in hit:
+                t["text"] = tt
+        problems += ["variant %s: %s" % (vname, x) for x in check_header(ve)]
+        entries.append(ve)
 
-        h = headers[i]
-        entry = {
-            "name": name,
-            "size": h["size"], "type": h["type"], "alignment": h["align"],
-            "ac": h["ac"], "hp": h["hp"], "speed": h["speed"],
-            "abilities": h["abilities"],
-            "saves": h["saves"], "skills": h["skills"],
-            "vulnerabilities": h["vulnerabilities"], "resistances": h["resistances"],
-            "immunities": h["immunities"],
-            "conditionImmunities": h["conditionImmunities"],
-            "senses": h["senses"], "passivePerception": h["passivePerception"],
-            "languages": h["languages"],
-            "cr": h["cr"], "xp": h["xp"],
-            "traits": traits, "actions": actions,
-            "source": {"book": BOOK, "page": starts[i]["page"]},
-        }
-        if h["tags"]:
-            entry["tags"] = h["tags"]
-        if ALIASES.get(name):
-            entry["aliases"] = ALIASES[name]
-        if reactions:
-            entry["reactions"] = reactions
-        if legendary:
-            entry["legendary"] = legendary
-        if lair:
-            entry["lair"] = lair
-        if spell:
-            entry["spellcasting"] = spell
-        if ssum.get("summary"):
-            entry["summary"] = ssum["summary"]
-        if ssum.get("environments"):
-            entry["environments"] = ssum["environments"]
-        entries.append(entry)
-        if dump:
-            gaps = []
-            for si in range(len(order_all)):
-                a0 = order_all[si][1] + len(order_all[si][0])
-                a1 = order_all[si + 1][1] if si + 1 < len(order_all) else end_bound
-                if a1 - a0 > 600:
-                    gaps.append((order_all[si][0], a1 - a0, text[a0:a0 + 120].replace("\n", " | ")))
-            for g in gaps:
-                print("GAP %s after %r: %d chars :: %s" % (name, g[0], g[1], g[2]))
-
-    # global disjointness: no two entries may claim overlapping raw text
-    claimed.sort()
-    for a, b in zip(claimed, claimed[1:]):
-        if b[0] < a[1] and not (b[2] == a[2] and b[3] == a[3]):
-            raise SystemExit("overlap: %s %r vs %s %r" % (NAMES[a[2]], a[3], NAMES[b[2]], b[3]))
-
-    if dump:
-        print("dump ok: %d entries, %d expected" % (len(entries), len(EXPECTED)))
+    exp = expected_names()
+    missing = [n for n in exp if n not in NAMES]
+    if missing or len(set(exp)) != len(NAMES):
+        problems.append("index names not matched: %s (index %d, names %d)" % (missing, len(set(exp)), len(NAMES)))
+    for p in problems:
+        print("PROBLEM", p)
+    if check:
+        json.dump(entries, open(os.environ.get("CHECK_OUT", "/tmp/mm2_check.json"), "w"), indent=1)
+        print("check: %d entries, %d problems, AC lines %d, index names %d" % (len(entries), len(problems), ac_count, len(set(exp))))
         return
-
-    common.write_unit(CATEGORY, UNIT, [BOOK], EXPECTED, entries)
+    if problems:
+        raise SystemExit("%d problems; not writing" % len(problems))
+    common.write_unit(CATEGORY, UNIT, [BOOK], exp, entries)
 
 
 if __name__ == "__main__":
