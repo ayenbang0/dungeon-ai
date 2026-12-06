@@ -68,7 +68,7 @@ def foes(rows, allies):
     return out
 
 
-def bfs_step(rows, start, goal_fn, blocked=set()):
+def bfs_step(rows, start, goal_fn, blocked=set(), extra=set()):
     """First step (dx, dy) of a shortest 8-way path from start to any cell where goal_fn is true, over passable glyphs."""
     h = len(rows)
     seen = {start: None}
@@ -84,7 +84,7 @@ def bfs_step(rows, start, goal_fn, blocked=set()):
             if n in seen or not (0 <= n[1] < h and 0 <= n[0] < len(rows[n[1]])):
                 continue
             c = rows[n[1]][n[0]]
-            if goal_fn(n) or (c in PASSABLE and n not in blocked):
+            if goal_fn(n) or ((c in PASSABLE or n in extra) and n not in blocked):
                 seen[n] = p
                 q.append(n)
     return None
@@ -104,6 +104,14 @@ class Bot:
         self.descended = False
         self.depth0 = None
         self.steps = 0
+        self.allies = set()
+
+    def ally_set(self, t):
+        """Party initials, remembered from the exploration screen (the battle screen has no party panel)."""
+        got = party_initials(t)
+        if got:
+            self.allies |= got
+        return self.allies | got
 
     def text(self):
         return self.g.text()
@@ -131,7 +139,7 @@ class Bot:
         if not me:
             self.g.send("e", delay=0.4)
             return
-        allies = party_initials(t)
+        allies = self.ally_set(t)
         fs = foes(rows, allies)
         if not fs:
             self.g.send("e", delay=0.4)
@@ -154,7 +162,7 @@ class Bot:
             return
         fset = set(fs)
         step = bfs_step(rows, me, lambda p: p in fset)
-        if step and " 0 ft" not in t:
+        if step and " 0 ft" not in t and "cannot reach" not in t:
             log("approach", step)
             before = t
             self.g.send(DIRS[step], delay=0.4)
@@ -170,7 +178,7 @@ class Bot:
         me = find(rows, "@")
         if not me:
             return
-        allies = party_initials(t)
+        allies = self.ally_set(t)
         fs = [f for f in foes(rows, allies)]
         if fs and not self.won_fight:
             fset = set(fs)
@@ -184,7 +192,8 @@ class Bot:
             if max(abs(stairs[0] - me[0]), abs(stairs[1] - me[1])) == 0:
                 self.g.send(">", delay=1.0)
                 return
-            step = bfs_step(rows, me, lambda p: p == stairs)
+            mates = set(f for f in foes(rows, set()) if cell(rows, f) in allies)
+            step = bfs_step(rows, me, lambda p: p == stairs, extra=mates)
             if step:
                 log("to stairs", step)
                 self.g.send(DIRS[step], delay=0.3)
@@ -197,8 +206,9 @@ class Bot:
                 return False
             return any(cell(rows, (p[0] + d[0], p[1] + d[1])) == " " for d in DIRS)
 
+        # Outside combat the leader swaps places with a companion, so companions do not block the way.
         allyset = set(f for f in foes(rows, set()) if cell(rows, f) in allies)
-        step = bfs_step(rows, me, frontier, blocked=allyset)
+        step = bfs_step(rows, me, frontier, extra=allyset)
         if step:
             log("explore", step)
             self.g.send(DIRS[step], delay=0.3)
@@ -215,12 +225,12 @@ class Bot:
             if "Floor 2" in t.split("\n")[0] or "Battle - floor 2" in t.split("\n")[0]:
                 self.descended = True
                 return True
-            if "has fallen" in t or "Here ends" in t:
+            if "has fallen" in t or "Here ends" in t or "You have died" in t:
                 raise RuntimeError("the hero died before reaching floor 2")
             if self.handle_overlays(t):
                 continue
             if "─ Battle" in t.split("\n")[0]:
-                if "Vex's turn" in t and ("arrows step/attack" in t):
+                if "Vex's turn" in t:
                     self.combat_turn(t)
                 continue
             if "─ Floor" in t.split("\n")[0]:

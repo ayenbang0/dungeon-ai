@@ -40,6 +40,8 @@ export interface Character {
   inventory: InventoryEntry[];
   equipment: Equipment;
   attuned: string[];
+  /** Background mementos with no game rules (an insignia, a letter from a dead colleague), as the book lists them. */
+  keepsakes?: string[];
 }
 
 export interface CreationChoices {

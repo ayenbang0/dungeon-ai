@@ -2,6 +2,7 @@
 import { Box, Text } from "ink";
 import { type ReactNode, useState } from "react";
 import type { Ability } from "../../data/schema.js";
+import type { GameData } from "../../engine/data.js";
 import { type Character, armorClass, proficiency, resolveRaceBonuses, saveBonus, skillBonus } from "../../engine/character.js";
 import { characterSenses } from "../../engine/combat.js";
 import { SKILLS, XP_FOR_LEVEL, abilityMod } from "../../engine/tables.js";
@@ -11,6 +12,40 @@ import { clip, signed, wrap } from "../theme.js";
 import type { GameApi } from "./Game.js";
 
 const ABILITIES: Ability[] = ["str", "dex", "con", "int", "wis", "cha"];
+
+type Group = "Race" | "Class" | "Subclass" | "Background" | "Feat" | "Proficient" | "Keepsake";
+const GROUP_COLOR: Record<Group, string> = { Race: "yellow", Class: "cyan", Subclass: "cyanBright", Background: "magenta", Feat: "green", Proficient: "blue", Keepsake: "gray" };
+interface SheetRow { group: Group; name: string; text: string }
+
+/** Everything on a hero's sheet besides numbers, each with its book text: racial traits, class and subclass features
+ * gained so far, the background feature, feats, proficiencies, languages and keepsakes. */
+export function sheetRows(data: GameData, ch: Character): SheetRow[] {
+  const out: SheetRow[] = [];
+  const race = data.races.find(ch.raceName);
+  const parent = race?.parent ? data.races.find(race.parent) : undefined;
+  for (const r of [parent, race]) for (const t of r?.traits ?? []) if (!out.some((o) => o.group === "Race" && o.name === t.name)) out.push({ group: "Race", name: t.name, text: t.text });
+  const cls = data.classes.find(ch.className);
+  for (const f of cls?.features ?? []) if (f.level <= ch.level && ch.features.includes(f.name)) out.push({ group: "Class", name: `${f.name} (L${f.level})`, text: f.text });
+  const sub = ch.subclassName ? data.subclasses.find(ch.subclassName) : undefined;
+  for (const f of sub?.features ?? []) if (f.level <= ch.level) out.push({ group: "Subclass", name: `${f.name} (L${f.level})`, text: f.text });
+  const bg = data.backgrounds.find(ch.backgroundName);
+  if (bg) out.push({ group: "Background", name: bg.feature.name, text: bg.feature.text });
+  for (const name of ch.feats) { const f = data.feats.find(name); out.push({ group: "Feat", name, text: f ? [f.prerequisite ? `Prerequisite: ${f.prerequisite}.` : "", ...f.benefits].filter(Boolean).join(" ") : name }); }
+  const speeds = race ? Object.entries({ ...(parent?.speedOther ?? {}), ...race.speedOther }).map(([k, v]) => `${k} ${v} ft`) : [];
+  if (speeds.length) out.push({ group: "Race", name: `Speed: ${speeds.join(", ")}`, text: `Besides walking, this hero can move ${speeds.join(", ")}.` });
+  if (cls) {
+    if (cls.armorProficiencies.length) out.push({ group: "Proficient", name: `Armor: ${cls.armorProficiencies.join(", ")}`, text: `Armor training from the ${cls.name} class: ${cls.armorProficiencies.join(", ")}.` });
+    if (cls.weaponProficiencies.length) out.push({ group: "Proficient", name: `Weapons: ${cls.weaponProficiencies.join(", ")}`, text: `Weapon training from the ${cls.name} class: ${cls.weaponProficiencies.join(", ")}.` });
+  }
+  const tools = [...(cls?.toolProficiencies ?? []), ...(bg?.tools ?? [])];
+  if (tools.length) out.push({ group: "Proficient", name: `Tools: ${tools.join(", ")}`, text: `Tool proficiencies from class and background: ${tools.join(", ")}.` });
+  const extra = [...(parent?.proficiencies ?? []), ...(race?.proficiencies ?? [])];
+  if (extra.length) out.push({ group: "Proficient", name: `From race: ${extra.join(", ")}`, text: `Proficiencies from the ${ch.raceName} race: ${extra.join(", ")}.` });
+  const langs = [...new Set([...(parent?.languages ?? []), ...(race?.languages ?? [])])];
+  if (langs.length || bg?.languages) out.push({ group: "Proficient", name: `Languages: ${[...langs, ...(bg?.languages ? [bg.languages] : [])].join(", ")}`, text: `Languages: ${langs.join(", ")}${bg?.languages ? `; from the background: ${bg.languages}` : ""}.` });
+  for (const k of ch.keepsakes ?? []) out.push({ group: "Keepsake", name: k, text: `${k}. Carried from the ${ch.backgroundName} background; it has no rules of its own.` });
+  return out.length ? out : [{ group: "Class", name: "(none)", text: "" }];
+}
 
 export function Sheet(props: { api: GameApi }): ReactNode {
   const { api } = props;
@@ -24,7 +59,7 @@ export function Sheet(props: { api: GameApi }): ReactNode {
     if (key.escape || input === "c" || input === "C" || input === "q") { api.close(); return; }
     if (key.tab || key.rightArrow) { setWho((w) => (w + 1) % gs.party.length); setScroll(0); return; }
     if (key.leftArrow) { setWho((w) => (w - 1 + gs.party.length) % gs.party.length); setScroll(0); return; }
-    if (key.downArrow) setScroll((s) => s + 1);
+    if (key.downArrow) setScroll((s) => Math.min(s + 1, Math.max(0, sheetRows(data, ch).length - 1)));
     if (key.upArrow) setScroll((s) => Math.max(0, s - 1));
   });
   let speed = 30;
@@ -32,12 +67,15 @@ export function Sheet(props: { api: GameApi }): ReactNode {
   const senses = characterSenses(data, ch);
   const next = XP_FOR_LEVEL[ch.level];
   const colW = Math.floor((width - 4) / 3);
-  const features = ch.features.map((f) => `${g.bullet} ${f}`);
-  const featRoom = Math.max(3, height - 12);
-  const featLines = features.flatMap((f) => wrap(f, colW * 2 - 2));
-  const off = Math.min(scroll, Math.max(0, featLines.length - featRoom));
+  const rows = sheetRows(data, ch);
+  const sel = Math.min(scroll, rows.length - 1);
+  const detailW = Math.max(20, width - 4 - colW * 2);
+  const detail = rows[sel] ? wrap(rows[sel].text, detailW - 1) : [];
+  const detailRoom = Math.min(detail.length, Math.max(3, Math.floor((height - 10) / 2)));
+  const listRoom = Math.max(3, height - 11 - detailRoom);
+  const off = Math.max(0, Math.min(sel - Math.floor(listRoom / 2), rows.length - listRoom));
   return (
-    <Frame title={`${ch.name}${ch.companion ? " (companion)" : ""}`} g={g} width={width} height={height} footer={[["Tab", "next member"], ["up/down", "scroll features"], ["Esc", "back"]]}>
+    <Frame title={`${ch.name}${ch.companion ? " (companion)" : ""}`} g={g} width={width} height={height} footer={[["Tab", "next member"], ["up/down", "read traits and features"], ["Esc", "back"]]}>
       <Text wrap="truncate"><Text bold color="whiteBright">{`Level ${ch.level} ${ch.raceName} ${ch.className}${ch.subclassName ? ` (${ch.subclassName})` : ""}`}</Text><Text color="gray">{`  ${ch.backgroundName}  XP ${ch.xp}${next ? `/${next}` : ""}`}</Text></Text>
       <Text wrap="truncate"><Text color="green">{`HP ${ch.hp.current}/${ch.hp.max}${ch.hp.temp ? ` +${ch.hp.temp}` : ""}`}</Text><Text>{`  AC ${armorClass(data, ch)}  Speed ${speed} ft  Proficiency ${signed(proficiency(ch))}  Hit dice ${ch.hitDiceLeft}/${ch.level}`}</Text><Text color="gray">{senses.darkvision ? `  Darkvision ${senses.darkvision} ft` : ""}</Text></Text>
       <Box flexDirection="row" marginTop={1}>
@@ -59,9 +97,17 @@ export function Sheet(props: { api: GameApi }): ReactNode {
             return <Text key={s} color={prof ? "greenBright" : "gray"} wrap="truncate">{`${signed(skillBonus(ch, s)).padStart(3)} ${s}${prof ? "*" : ""}`}</Text>;
           })}
         </Box>
-        <Box flexDirection="column" width={colW}>
-          <Text bold color="cyanBright">{`Features (${features.length})`}</Text>
-          {featLines.slice(off, off + featRoom).map((l, i) => <Text key={`${i}`} wrap="truncate">{l}</Text>)}
+        <Box flexDirection="column" width={detailW}>
+          <Text bold color="cyanBright">{`Traits and features (${sel + 1}/${rows.length})`}</Text>
+          {rows.slice(off, off + listRoom).map((r, i) => {
+            const at = off + i;
+            return (
+              <Text key={`${at}`} wrap="truncate" color={at === sel ? "whiteBright" : undefined} inverse={at === sel}>
+                <Text color={at === sel ? undefined : GROUP_COLOR[r.group]}>{`${r.group.padEnd(10)}`}</Text>{clip(` ${r.name}`, detailW - 11, g)}
+              </Text>
+            );
+          })}
+          {detail.slice(0, detailRoom).map((l, i) => <Text key={`d${i}`} color="gray" wrap="truncate">{l}</Text>)}
         </Box>
       </Box>
     </Frame>
