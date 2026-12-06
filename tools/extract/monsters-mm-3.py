@@ -299,6 +299,8 @@ LORE_DROP = {"ugly inside and out"}
 # feeds the variant clone builders below.
 CUT_AT = {"Mind Flayer": "VARIANT", "Quaggoth": "VARIANT"}
 
+# Printed score the PDF text layer mangled (the modifier next to it is correct). Keyed by (monster, ability).
+ABILITY_OCR_FIXES = {("Otyugh", "str"): 16, ("Pentadrone", "cha"): 13}
 ABILITY_FULL = {"STR": "str", "DEX": "dex", "CON": "con", "INT": "int",
                 "WIS": "wis", "CHA": "cha"}
 
@@ -597,7 +599,9 @@ def parse_header_block(head: str, name: str):
     abil = {}
     if len(names) >= 6 and len(pairs) >= 6:
         for n, p in zip(names[:6], pairs[:6]):
-            abil[ABILITY_FULL[n]] = int(p[0])
+            abil[ABILITY_FULL[n]] = ABILITY_OCR_FIXES.get((name, ABILITY_FULL[n]), int(p[0]))
+            if not 1 <= abil[ABILITY_FULL[n]] <= 30 or (abil[ABILITY_FULL[n]] - 10) // 2 != int(p[2]) * (1 if p[1] == "+" else -1):
+                raise ValueError(f"ability score {abil[ABILITY_FULL[n]]} disagrees with printed modifier {p[1]}{p[2]} for {name}")
     if len(abil) != 6:
         raise ValueError(f"abilities failed for {name}: names={names} pairs={pairs}")
     out["abilities"] = abil

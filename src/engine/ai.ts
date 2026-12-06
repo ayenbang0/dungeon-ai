@@ -14,7 +14,7 @@ import {
 } from "./combat.js";
 import { averageDice } from "./dice.js";
 import { type Pos, COVER_RANK, distanceFeet, posKey } from "./environment.js";
-import { castKind, castSpell, parseArea, resolveTargeting, scaledDamage } from "./spellcast.js";
+import { canPayCast, castKind, castSpell, parseArea, resolveTargeting, scaledDamage } from "./spellcast.js";
 import { abilityMod } from "./tables.js";
 
 /** One executable option for this turn with its estimated value (higher is better). */
@@ -139,7 +139,7 @@ function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly 
     if (kind === "bonus" && c.flags.includes("levelled-spell")) continue;
     const slot = payingSlot(c, spell.level);
     if (slot === null) continue;
-    if (c.kind === "monster" && spell.level > 0 && !ctx.data.spells.find(name)) continue;
+    if (c.kind === "monster" && !canPayCast(c, spell)) continue;
     const slotLevel = slot ?? spell.level;
     const parts = scaledDamage(spell, slotLevel, c.level);
     const m = spell.mechanics;

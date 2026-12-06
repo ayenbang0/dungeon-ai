@@ -127,6 +127,11 @@ function chooseResource(caster: Combatant, spell: Spell, requestedSlot: number |
   return { kind: "slot", level };
 }
 
+/** True when `caster` could pay for `spell` right now (same rules `castSpell` enforces); spends nothing. */
+export function canPayCast(caster: Combatant, spell: Spell, requestedSlot?: number): boolean {
+  try { chooseResource(caster, spell, requestedSlot); return true; } catch (e) { if (e instanceof Error) return false; throw e; }
+}
+
 function spend(caster: Combatant, r: Resource): number | null {
   if (r.kind === "slot") { caster.slots[r.level - 1] = (caster.slots[r.level - 1] as number) - 1; return r.level; }
   if (r.kind === "day") caster.uses[r.key] = (caster.uses[r.key] as number) - 1;
