@@ -1791,122 +1791,122 @@
      [
       "1st",
       "+2",
-      "Expertise, Sneak Attack, Thieves' Cant",
-      "1d6"
+      "1d6",
+      "Expertise, Sneak Attack, Thieves' Cant"
      ],
      [
       "2nd",
       "+2",
-      "Cunning Action",
-      "1d6"
+      "1d6",
+      "Cunning Action"
      ],
      [
       "3rd",
       "+2",
-      "Roguish Archetype",
-      "2d6"
+      "2d6",
+      "Roguish Archetype"
      ],
      [
       "4th",
       "+2",
-      "Ability Score Improvement",
-      "2d6"
+      "2d6",
+      "Ability Score Improvement"
      ],
      [
       "5th",
       "+3",
-      "Uncanny Dodge",
-      "3d6"
+      "3d6",
+      "Uncanny Dodge"
      ],
      [
       "6th",
       "+3",
-      "Expertise",
-      "3d6"
+      "3d6",
+      "Expertise"
      ],
      [
       "7th",
       "+3",
-      "Evasion",
-      "4d6"
+      "4d6",
+      "Evasion"
      ],
      [
       "8th",
       "+3",
-      "Ability Score Improvement",
-      "4d6"
+      "4d6",
+      "Ability Score Improvement"
      ],
      [
       "9th",
       "+4",
-      "Roguish Archetype feature",
-      "5d6"
+      "5d6",
+      "Roguish Archetype feature"
      ],
      [
       "10th",
       "+4",
-      "Ability Score Improvement",
-      "5d6"
+      "5d6",
+      "Ability Score Improvement"
      ],
      [
       "11th",
       "+4",
-      "Reliable Talent",
-      "6d6"
+      "6d6",
+      "Reliable Talent"
      ],
      [
       "12th",
       "+4",
-      "Ability Score Improvement",
-      "6d6"
+      "6d6",
+      "Ability Score Improvement"
      ],
      [
       "13th",
       "+5",
-      "Roguish Archetype feature",
-      "7d6"
+      "7d6",
+      "Roguish Archetype feature"
      ],
      [
       "14th",
       "+5",
-      "Blindsense",
-      "7d6"
+      "7d6",
+      "Blindsense"
      ],
      [
       "15th",
       "+5",
-      "Slippery Mind",
-      "8d6"
+      "8d6",
+      "Slippery Mind"
      ],
      [
       "16th",
       "+5",
-      "Ability Score Improvement",
-      "8d6"
+      "8d6",
+      "Ability Score Improvement"
      ],
      [
       "17th",
       "+6",
-      "Roguish Archetype feature",
-      "9d6"
+      "9d6",
+      "Roguish Archetype feature"
      ],
      [
       "18th",
       "+6",
-      "Elusive",
-      "9d6"
+      "9d6",
+      "Elusive"
      ],
      [
       "19th",
       "+6",
-      "Ability Score Improvement",
-      "10d6"
+      "10d6",
+      "Ability Score Improvement"
      ],
      [
       "20th",
       "+6",
-      "Stroke of Luck",
-      "10d6"
+      "10d6",
+      "Stroke of Luck"
      ]
     ]
    },
@@ -2032,8 +2032,8 @@
      [
       "1st",
       "+2",
-      "Spellcasting, Sorcerous Origin",
       "—",
+      "Spellcasting, Sorcerous Origin",
       "4",
       "2",
       "2",
@@ -2049,8 +2049,8 @@
      [
       "2nd",
       "+2",
-      "Font of Magic",
       "2",
+      "Font of Magic",
       "4",
       "3",
       "3",
@@ -2066,8 +2066,8 @@
      [
       "3rd",
       "+2",
-      "Metamagic",
       "3",
+      "Metamagic",
       "4",
       "4",
       "4",
@@ -2083,8 +2083,8 @@
      [
       "4th",
       "+2",
-      "Ability Score Improvement",
       "4",
+      "Ability Score Improvement",
       "5",
       "5",
       "4",
@@ -2100,8 +2100,8 @@
      [
       "5th",
       "+3",
-      "Sorcerous Origin feature",
       "5",
+      "Sorcerous Origin feature",
       "5",
       "6",
       "4",
@@ -2117,8 +2117,8 @@
      [
       "6th",
       "+3",
-      "—",
       "6",
+      "—",
       "5",
       "7",
       "4",
@@ -2134,8 +2134,8 @@
      [
       "7th",
       "+3",
-      "—",
       "7",
+      "—",
       "5",
       "8",
       "4",
@@ -2151,8 +2151,8 @@
      [
       "8th",
       "+3",
-      "Ability Score Improvement",
       "8",
+      "Ability Score Improvement",
       "5",
       "9",
       "4",
@@ -2168,8 +2168,8 @@
      [
       "9th",
       "+4",
-      "—",
       "9",
+      "—",
       "5",
       "10",
       "4",
@@ -2185,8 +2185,8 @@
      [
       "10th",
       "+4",
-      "Metamagic",
       "10",
+      "Metamagic",
       "6",
       "11",
       "4",
@@ -2202,8 +2202,8 @@
      [
       "11th",
       "+4",
-      "—",
       "11",
+      "—",
       "6",
       "12",
       "4",
@@ -2219,8 +2219,8 @@
      [
       "12th",
       "+4",
-      "Ability Score Improvement",
       "12",
+      "Ability Score Improvement",
       "6",
       "12",
       "4",
@@ -2236,8 +2236,8 @@
      [
       "13th",
       "+5",
-      "—",
       "13",
+      "—",
       "6",
       "13",
       "4",
@@ -2253,8 +2253,8 @@
      [
       "14th",
       "+5",
-      "Sorcerous Origin feature",
       "14",
+      "Sorcerous Origin feature",
       "6",
       "13",
       "4",
@@ -2270,8 +2270,8 @@
      [
       "15th",
       "+5",
-      "—",
       "15",
+      "—",
       "6",
       "14",
       "4",
@@ -2287,8 +2287,8 @@
      [
       "16th",
       "+5",
-      "Ability Score Improvement",
       "16",
+      "Ability Score Improvement",
       "6",
       "14",
       "4",
@@ -2304,8 +2304,8 @@
      [
       "17th",
       "+6",
-      "Metamagic",
       "17",
+      "Metamagic",
       "6",
       "15",
       "4",
@@ -2321,8 +2321,8 @@
      [
       "18th",
       "+6",
-      "Sorcerous Origin feature",
       "18",
+      "Sorcerous Origin feature",
       "6",
       "15",
       "4",
@@ -2338,8 +2338,8 @@
      [
       "19th",
       "+6",
-      "Ability Score Improvement",
       "19",
+      "Ability Score Improvement",
       "6",
       "15",
       "4",
@@ -2355,8 +2355,8 @@
      [
       "20th",
       "+6",
-      "Sorcerous Restoration",
       "20",
+      "Sorcerous Restoration",
       "6",
       "15",
       "4",

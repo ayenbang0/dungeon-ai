@@ -42,6 +42,12 @@ export interface Character {
   attuned: string[];
   /** Background mementos with no game rules (an insignia, a letter from a dead colleague), as the book lists them. */
   keepsakes?: string[];
+  /** Fighting style adopted with the Fighting Style feature ("Defense", "Great Weapon Fighting"...). */
+  fightingStyle?: string;
+  /** Dragon type chosen for a Draconic Ancestry trait ("Red"). */
+  ancestry?: string;
+  /** Uses spent of limited-use features since their last refresh ("Rage": 1, "Ki": 3). */
+  featureUses?: Record<string, number>;
 }
 
 export interface CreationChoices {
@@ -230,7 +236,9 @@ export function armorClass(data: GameData, ch: Character): number {
   } else if (ch.className === "Barbarian") ac = 10 + dex + abilityMod(ch.abilities.con);
   else if (ch.className === "Monk" && shieldBonus === 0) ac = 10 + dex + abilityMod(ch.abilities.wis);
   else ac = 10 + dex;
-  return ac + shieldBonus;
+  // Fighting Style: Defense, +1 AC while wearing armor.
+  const defense = ch.fightingStyle === "Defense" && armor?.armor ? 1 : 0;
+  return ac + shieldBonus + defense;
 }
 
 /** Money helpers. Throws when funds are insufficient. */
@@ -293,10 +301,12 @@ export function shortRestHeal(ch: Character, dice: number, hitDie: number, rng: 
   return ch.hp.current - before;
 }
 
-/** Long rest: full HP, regain half (min 1) of max hit dice, all slots. */
+/** Long rest: full HP, regain half (min 1) of max hit dice, all slots and all feature uses. */
 export function longRest(ch: Character): void {
   ch.hp.current = ch.hp.max;
   ch.hp.temp = 0;
   ch.hitDiceLeft = Math.min(ch.level, ch.hitDiceLeft + Math.max(1, Math.floor(ch.level / 2)));
   ch.slotsUsed = new Array<number>(9).fill(0);
+  // Every limited-use class/race feature returns on a long rest.
+  delete ch.featureUses;
 }

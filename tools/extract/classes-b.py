@@ -140,9 +140,13 @@ PB = ["+2"] * 4 + ["+3"] * 4 + ["+4"] * 4 + ["+5"] * 4 + ["+6"] * 4
 
 def table(cols, feats, extra):
     """Build 20 rows: [ordinal, prof bonus, *feats-or-blank, *extra-cols]."""
+    # The Features cell goes where the book's table prints it (Rogue and Sorcerer show their resource column first).
+    fi = cols.index("Features")
     out = []
     for i in range(20):
-        out.append([ORD[i], PB[i], feats[i] if feats[i] else EM] + [str(v) for v in extra[i]])
+        cells = [str(v) for v in extra[i]]
+        cells.insert(fi - 2, feats[i] if feats[i] else EM)
+        out.append([ORD[i], PB[i]] + cells)
     return {"columns": cols, "rows": out}
 
 

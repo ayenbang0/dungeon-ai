@@ -10,6 +10,7 @@ import { type RollEvent, carriedLightKind, characterSenses, monsterCombatant, pa
 import type { GameData } from "../engine/data.js";
 import { parseDice, roll, rollD20 } from "../engine/dice.js";
 import { buildEncounter } from "../engine/encounters.js";
+import { arcaneRecovery, refreshFeatures, songOfRestDie } from "../engine/featureRules.js";
 import {
   type LightField, type LightKind, type LightSource, type Pos, type Viewer, LIGHT_RADII, TERRAIN, type TerrainKind, computeLightField,
   distanceFeet, parseSenses, perceives, posKey, setTerrain, terrainAt, visibleCells,
@@ -502,7 +503,8 @@ function wanderCheck(g: GameState, rng: Rng, label: string): boolean {
 }
 
 /**
- * Short rest (1 hour): each member spends hit dice until healed or out; warlock pact slots return. A 1-in-6 wandering check
+ * Short rest (1 hour): each member spends hit dice until healed or out (plus Song of Rest); warlock pact slots, short-rest
+ * features (Second Wind, Action Surge, Ki, Channel Divinity...) and Arcane Recovery return. A 1-in-6 wandering check
  * can interrupt it (no benefit; the caller starts the fight from `interrupted`).
  */
 export function shortRest(data: GameData, g: GameState): RestResult {
@@ -514,16 +516,29 @@ export function shortRest(data: GameData, g: GameState): RestResult {
       if (w.foes.length > 0) { say(g, "Footsteps! Something finds you before the rest is done.", "bad"); return { ok: false, interrupted: w }; }
     }
     passTime(data, g, 3600, { lightBurns: false });
+    const song = songOfRestDie(g.party);
     for (const ch of g.party) {
       const cls = data.classes.require(ch.className);
       let healed = 0;
+      let spent = false;
       while (ch.hp.current < ch.hp.max && ch.hitDiceLeft > 0) {
         const before = ch.hp.current;
         healed += shortRestHeal(ch, 1, cls.hitDie, rng);
+        spent = true;
         if (ch.hp.current === before && ch.hitDiceLeft === 0) break;
       }
+      // Song of Rest: a creature that spends hit dice while the bard performs regains an extra die of hit points.
+      if (song && spent && ch.hp.current < ch.hp.max) {
+        const extra = roll(song, rng).total;
+        const before = ch.hp.current;
+        ch.hp.current = Math.min(ch.hp.max, ch.hp.current + extra);
+        healed += ch.hp.current - before;
+      }
       if (cls.spellcasting?.kind === "pact") ch.slotsUsed = new Array<number>(9).fill(0);
+      refreshFeatures(data, ch, "short");
+      const recovered = arcaneRecovery(data, ch);
       if (healed > 0) say(g, `${ch.name} recovers ${healed} HP (${ch.hp.current}/${ch.hp.max}, ${ch.hitDiceLeft} hit dice left).`, "good");
+      if (recovered.length > 0) say(g, `${ch.name}'s Arcane Recovery restores spell slots: ${recovered.map((l) => `level ${l}`).join(", ")}.`, "good");
     }
     say(g, "You rest for an hour.", "info");
     g.turn += 1;

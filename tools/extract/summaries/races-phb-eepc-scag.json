@@ -89,8 +89,8 @@
  "Dragonborn": {
   "summary": "Proud draconic humanoids bound by clan honor, breathing elemental destruction and scorning failure.",
   "traits": {
-   "Draconic Ancestry": "Choose one dragon type from the Draconic Ancestry table; it sets your breath weapon's shape and damage type.",
-   "Breath Weapon": "As an action, exhale in a 15-foot cone or 5-by-30-foot line per your ancestry. Targets save (DC 8 + Con mod + proficiency) for 2d6 damage, half on success, rising to 5d6 by level. Recharges on a short or long rest.",
+   "Draconic Ancestry": "Choose a dragon type; it sets your breath weapon and resistance. Lines are 5 by 30 ft., cones 15 ft. Black: acid line, Dex. Blue: lightning line, Dex. Brass: fire line, Dex. Bronze: lightning line, Dex. Copper: acid line, Dex. Gold: fire cone, Dex. Green: poison cone, Con. Red: fire cone, Dex. Silver: cold cone, Con. White: cold cone, Con.",
+   "Breath Weapon": "As an action, exhale in a 15-foot cone or 5-by-30-foot line per your ancestry. Targets save (DC 8 + Con mod + proficiency) for 2d6 damage, half on success, rising to 3d6 at 6th level, 4d6 at 11th, and 5d6 at 16th. Recharges on a short or long rest.",
    "Damage Resistance": "You have resistance to the damage type of your draconic ancestry."
   }
  },
