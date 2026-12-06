@@ -6,7 +6,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import {
   type Background, type Campaign, type ClassDef, type Feat, type Item, type LoreEntry, type Monster, type Race,
-  type RuleSection, type Spell, type Subclass, CATEGORIES, type Category, entryNames, normalizeName, parseUnitFile,
+  type RuleSection, type Spell, type Subclass, CATEGORIES, ENTRY_SCHEMAS, type Category, entryNames, normalizeName, parseUnitFile,
 } from "../data/schema.js";
 
 export class NotFoundError extends Error {
@@ -130,7 +130,8 @@ export function loadGameData(dir: string): GameData {
       try { unit = parseUnitFile(json); } catch (e) { throw new Error(`invalid unit file ${path}: ${(e as Error).message}`); }
       if (unit.category !== cat) throw new Error(`${path}: category "${unit.category}" does not match folder "${cat}"`);
       const catalog = data[CATALOG_KEY[cat]] as Catalog<unknown>;
-      for (const e of unit.entries) catalog.add(e);
+      // Entries are re-parsed so schema defaults (empty lists, empty mechanics) exist at runtime, never undefined.
+      for (const e of unit.entries) catalog.add(ENTRY_SCHEMAS[cat].parse(e));
     }
   }
   return data;

@@ -285,7 +285,8 @@ export const Campaign = z.object({
 export type Campaign = z.infer<typeof Campaign>;
 
 // ---------------------------------------------------------------- unit files
-const entrySchemas = {
+/** Entry schema per category; parse entries through it so zod defaults ([] for missing lists) are applied. */
+export const ENTRY_SCHEMAS = {
   spells: Spell, monsters: Monster, items: Item, classes: ClassDef, subclasses: Subclass, races: Race,
   backgrounds: Background, feats: Feat, rules: RuleSection, lore: LoreEntry, campaigns: Campaign,
 } as const satisfies Record<Category, z.ZodType>;
@@ -298,7 +299,7 @@ export const UnitFile = z.object({
   expected: z.array(Name),
   entries: z.array(z.unknown()),
 }).superRefine((u, ctx) => {
-  const schema = entrySchemas[u.category];
+  const schema = ENTRY_SCHEMAS[u.category];
   u.entries.forEach((e, i) => {
     const r = schema.safeParse(e);
     if (!r.success) ctx.addIssue({ code: "custom", path: ["entries", i], message: `${u.category} entry ${i} invalid: ${r.error.message.slice(0, 400)}` });
