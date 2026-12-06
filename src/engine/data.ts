@@ -110,28 +110,56 @@ const CATALOG_KEY: Record<Category, keyof GameData> = {
   backgrounds: "backgrounds", feats: "feats", rules: "rules", lore: "lore", campaigns: "campaigns",
 };
 
+/** Options for loadGameData. `lenient` skips what does not parse (whole files or single entries) instead of throwing. */
+export interface LoadOptions {
+  lenient?: boolean;
+  /** Lenient mode appends one line per skipped file or entry here. */
+  warnings?: string[];
+}
+
 /**
  * Loads every `data/<category>/*.json` unit file (validated with the shared schema).
- * Pre: dir exists. Throws on any invalid file (never skips) and when a unit file's category does not match its folder.
- * Plain-JSON helper files `class-lists.json` and `subclass-spells.json` under data/spells are read into the spell-list tables.
+ * Pre: dir exists. Strict (default): throws on any invalid file and when a unit file's category does not match its folder.
+ * Lenient (the game): skips unreadable files and invalid entries, reporting each in `warnings`, so a half-written data file
+ * never stops play. Plain-JSON helper files `class-lists.json` and `subclass-spells.json` under data/spells are read into
+ * the spell-list tables.
  */
-export function loadGameData(dir: string): GameData {
+export function loadGameData(dir: string, opts: LoadOptions = {}): GameData {
   if (!existsSync(dir)) throw new Error(`data directory not found: ${dir}`);
+  const lenient = opts.lenient ?? false;
+  const warn = (m: string): void => { opts.warnings?.push(m); };
   const data = emptyGameData() as { -readonly [K in keyof GameData]: GameData[K] };
   for (const cat of CATEGORIES) {
     const catDir = join(dir, cat);
     if (!existsSync(catDir)) continue;
     for (const f of readdirSync(catDir).filter((x) => x.endsWith(".json")).sort()) {
       const path = join(catDir, f);
-      const json: unknown = JSON.parse(readFileSync(path, "utf8"));
+      let json: unknown;
+      try { json = JSON.parse(readFileSync(path, "utf8")); } catch (e) {
+        if (!lenient) throw new Error(`unreadable data file ${path}: ${(e as Error).message}`);
+        warn(`skipped ${cat}/${f}: not valid JSON`);
+        continue;
+      }
       if (cat === "spells" && f === "class-lists.json") { data.classSpellLists = json as ClassSpellLists; continue; }
       if (cat === "spells" && f === "subclass-spells.json") { data.subclassSpells = json as GameData["subclassSpells"]; continue; }
-      let unit;
-      try { unit = parseUnitFile(json); } catch (e) { throw new Error(`invalid unit file ${path}: ${(e as Error).message}`); }
-      if (unit.category !== cat) throw new Error(`${path}: category "${unit.category}" does not match folder "${cat}"`);
       const catalog = data[CATALOG_KEY[cat]] as Catalog<unknown>;
-      // Entries are re-parsed so schema defaults (empty lists, empty mechanics) exist at runtime, never undefined.
-      for (const e of unit.entries) catalog.add(ENTRY_SCHEMAS[cat].parse(e));
+      if (!lenient) {
+        let unit;
+        try { unit = parseUnitFile(json); } catch (e) { throw new Error(`invalid unit file ${path}: ${(e as Error).message}`); }
+        if (unit.category !== cat) throw new Error(`${path}: category "${unit.category}" does not match folder "${cat}"`);
+        // Entries are re-parsed so schema defaults (empty lists, empty mechanics) exist at runtime, never undefined.
+        for (const e of unit.entries) catalog.add(ENTRY_SCHEMAS[cat].parse(e));
+        continue;
+      }
+      const entries = (json as { entries?: unknown; category?: unknown } | null)?.entries;
+      if (!Array.isArray(entries) || (json as { category?: unknown }).category !== cat) { warn(`skipped ${cat}/${f}: not a ${cat} unit file`); continue; }
+      let bad = 0;
+      for (const e of entries) {
+        const r = ENTRY_SCHEMAS[cat].safeParse(e);
+        if (!r.success) { bad++; continue; }
+        try { catalog.add(r.data); } catch { bad++; }
+      }
+      if (bad > 0) warn(`skipped ${bad} invalid ${cat} entr${bad === 1 ? "y" : "ies"} in ${f}`);
     }
   }
   return data;

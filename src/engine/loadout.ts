@@ -145,8 +145,10 @@ const spellScore = (s: Spell): number => {
   return n;
 };
 
-function classList(data: GameData, cls: ClassDef, level: number): Spell[] {
-  const named = data.classSpellLists[cls.name]?.[String(level)];
+/** Spells of `level` on the class's list (the book's class spell list when extracted, else each spell's own class tags). */
+export function classList(data: GameData, cls: ClassDef, level: number): Spell[] {
+  const key = Object.keys(data.classSpellLists).find((k) => k.toLowerCase() === cls.name.toLowerCase());
+  const named = key ? data.classSpellLists[key]?.[String(level)] : undefined;
   if (named && named.length > 0) return named.map((n) => data.spells.find(n)).filter((s): s is Spell => s !== undefined);
   return data.spells.list().filter((s) => s.level === level && s.classes.some((c) => c.toLowerCase() === cls.name.toLowerCase()));
 }

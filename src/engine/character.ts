@@ -109,7 +109,8 @@ export function createCharacter(data: GameData, c: CreationChoices): Character {
   const race = resolveRaceBonuses(data, c.raceName);
   if (c.classSkills.length !== cls.skillChoices.count) throw new Error(`${cls.name} needs exactly ${cls.skillChoices.count} class skills, got ${c.classSkills.length}`);
   const allowed = new Set(cls.skillChoices.from.map((s) => s.toLowerCase()));
-  for (const s of c.classSkills) if (!allowed.has(s.toLowerCase()) && !allowed.has("any")) throw new Error(`skill "${s}" is not a ${cls.name} choice`);
+  const any = cls.skillChoices.from.some((s) => /^any\b/i.test(s));
+  for (const s of c.classSkills) if (!allowed.has(s.toLowerCase()) && !any) throw new Error(`skill "${s}" is not a ${cls.name} choice`);
   const abilities = { ...c.abilities };
   const choicesWanted = race.asi["choice"] ?? 0;
   const picks = c.racialChoices ?? [];
