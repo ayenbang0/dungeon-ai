@@ -4,7 +4,8 @@
   "description": "A 5e terminal roguelike with an AI game master and long-term memory.",
   "type": "module",
   "bin": {
-    "dungeon": "dist/cli.js"
+    "dungeon": "dist/cli.js",
+    "dungeon-ai": "dist/cli.js"
   },
   "files": [
     "dist",
