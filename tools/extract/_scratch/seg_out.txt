@@ -1,0 +1,233 @@
+#32 p168 c1 y505 n=12
+   LAST : 168 'other item it obtained elsewhere, employing it in combat \nif an opport'
+   NEXT : 168 'GOBLIN GANG POSSESSIO NS'
+#77 p169 c1 y404 n=13
+   LAST : 169 '168 \nCHAPTER·~ I CRF..\\llNGADV~~lUIHS'
+   NEXT : 169 'TREASURE \nThe iron strongbox under a desk contains funds Krenko \nwas g'
+#150 p171 c1 y408 n=21
+   LAST : 171 'the check succeeds, the rig regains ld6 hit points.'
+   NEXT : 172 'CONFRONTING KRENKO'
+#974 p190 c2 y354 n=15
+   LAST : 190 "C'HAVTf.R I, \nFRIENDS \\NO FOES \n189"
+   NEXT : 191 'FIREMANE ANGEL \nMedium celestial, chaotic good'
+#990 p191 c1 y309 n=16
+   LAST : 191 '190 \nCHAPTER 6 I FRIENDS \\);0 roi::s'
+   NEXT : 191 'FIREMANE NEVENA \nChastised by Aurelia after leading a successful assau'
+#1023 p192 c2 y219 n=21
+   LAST : 192 "I llAl'TER 1 \nI RIE~DS ANO fOFS \nIt)!"
+   NEXT : 193 'ARCHON OF THE'
+#1052 p193 c1 y354 n=22
+   LAST : 193 '< \n0'
+   NEXT : 194 'ARCLIGHT PHOENIX'
+#1081 p194 c1 y459 n=17
+   LAST : 194 "CHAl'IER6 \nFRIE'<DS\\:-.l)IOP \n•)~"
+   NEXT : 195 'CONCLAVE DRYAD \nThe lush forests that once grew on Ravnica are gone,'
+#1106 p195 c1 y442 n=21
+   LAST : 195 'J z \n"\' \n~'
+   NEXT : 196 'D EMONS \njust as angels arc incarnations of the ideals of justice,'
+#1140 p196 c2 y328 n=17
+   LAST : 196 "<.:llAl'nR 6 \nFRH:\\l)S ANU !OES \n19r;"
+   NEXT : 197 'MASTER OF CRUELTIES'
+#1163 p197 c2 y135 n=21
+   LAST : 198 'Huge fiend (demon), chaolic evil'
+   NEXT : 198 'Armor Class 17 (natural armor} \nHit Points 157 (15d12 + 60) \nSpeed 40 '
+#1184 p198 c1 y252 n=16
+   LAST : 198 'Claws. Melee Weapon Attack:+ 10 to hit, reach 10 ft., one target. \nHit'
+   NEXT : 198 'SIRE OF INSANITY'
+#1212 p199 c1 y382 n=25
+   LAST : 199 'the lich must make a DC 17 Constitution saving throw, taking \n21 (6d6)'
+   NEXT : 200 'FE LI DA R \nA felidar is a celestial creature whose nature'
+#1245 p200 c1 y506 n=19
+   LAST : 200 "l H>.Pfl R \n~RIE-~DS AND ~or \nl'Jl)"
+   NEXT : 201 'GIANTS'
+#1273 p201 c2 y433 n=11
+   LAST : 201 'Furious Defense. After a creature the giant can see is dealt dam-\nage '
+   NEXT : 202 'ORZHOV GIANT'
+#1291 p202 c2 y432 n=17
+   LAST : 203 'Large giant, lawful evil'
+   NEXT : 203 'Armor Class 18 (plate) \nHit Points 84 (8d10 + 40) \nSpeed 40 ft.'
+#1308 p203 c1 y404 n=15
+   LAST : 203 'Huge giant, chaotic neutral'
+   NEXT : 203 'Armor Class 20 (stone armor) \nHit Points 138 (12d12 + 60} \nSpeed 40 ft'
+#1323 p203 c2 y351 n=16
+   LAST : 203 'be knocked prone.'
+   NEXT : 204 'HORRORS \nTerrifying evils stalk, Hy, and scuttle in the dark corners'
+#1352 p204 c2 y374 n=17
+   LAST : 204 "t.:H\\PTFR G \nlRll~D'> ~:-;[) ro s \n20'j"
+   NEXT : 205 'CUSTOMIZING A HORROR'
+#1382 p206 c1 y258 n=17
+   LAST : 206 'Huge aberration, neutral evil'
+   NEXT : 206 'Armor Class 17 (natural armor)'
+#1399 p206 c2 y322 n=15
+   LAST : 206 'llAfT R'
+   NEXT : 207 'I NDENT U RED SPIRIT'
+#1420 p207 c2 y474 n=10
+   LAST : 208 'Medium elemental, chaotic neutral'
+   NEXT : 208 'Armor Class 13'
+#1430 p208 c1 y468 n=12
+   LAST : 208 "Eleme.ntal Nature. An lzzet weird doesn't require air, \nfood, drink, o"
+   NEXT : 208 'BLISTERCOIL WEIRD'
+#1460 p209 c2 y356 n=10
+   LAST : 209 'Arc Lightning. Ranged Spell Attack: +7 to hit, range 30 ft., one \ntarg'
+   NEXT : 210 'GALVANICE WEIRD \nMedium elemental, chaotic neutral'
+#1471 p210 c1 y424 n=11
+   LAST : 210 'Constitution saving throw or lose the ability to use reactions \nuntil '
+   NEXT : 210 'GALVANICE WEIRD'
+#1497 p211 c2 y490 n=26
+   LAST : 212 'CATEGORY 2 KRASIS \nLarge monstrosity, unaligned'
+   NEXT : 212 'Armor Class 15 (natural armor) \nHit Points 136 (16dl0 + 48) \nSpeed 40 '
+#1523 p212 c2 y491 n=11
+   LAST : 212 'Claws. Me/ee Weapon Attack: +7 to hit, reach 5 ft., one target. \nHit: '
+   NEXT : 213 'CATEGORY 3 KRASIS \nHuge monstrosity, unaligned'
+#1535 p213 c1 y442 n=14
+   LAST : 213 "212 \nC'H\\PllR6 \nl·Rti>:-.lJS\\NDfOf"
+   NEXT : 213 'MINOR ADAPTATIONS'
+#1561 p214 c2 y437 n=12
+   LAST : 214 'r.H\\PlLR6 tRn"nSA:-<nroE.s \n21~'
+   NEXT : 215 'KRAUL DEATH PRIEST'
+#1575 p215 c1 y265 n=18
+   LAST : 215 ':o I \nII \\f>I ER(. \nI IOI NllS \\JI;() I 01'
+   NEXT : 215 'NIGHTVEIL SPECTER'
+#1601 p216 c1 y244 n=18
+   LAST : 216 'Reap Memory (3/Day). The s pecter touches one incapacitated \ncreature '
+   NEXT : 216 'GLOAMWING \nLarge undead, neutral evil'
+#1620 p216 c2 y343 n=18
+   LAST : 216 "CHAl'1ER C. \nfRIF.NDS \\'llD l 01 S \n21')"
+   NEXT : 217 'NIVIX CYCLOPS'
+#1640 p217 c1 y68 n=20
+   LAST : 218 '11YBRl 0 f LIER'
+   NEXT : 218 'SIMIC HYBRIDS'
+#1665 p218 c1 y256 n=12
+   LAST : 218 'Hit: 7 (ld6 + 4) slashing damage.'
+   NEXT : 218 'HYBRID FLIER \nMedium humanoid (Simic hybrid), neutral good'
+#1678 p218 c1 y505 n=11
+   LAST : 218 'Spit Acid. Ranged Weapon Attack: +5 to hit, range 20/60 ft., one \ntarg'
+   NEXT : 218 'HYBRID POISONER \nMedium humanoid (Simic hybrid). neutral good'
+#1690 p218 c2 y400 n=11
+   LAST : 218 '<.;11\'\\l\'TlR b \nl\'RII\'"OS \\ND FOl.S \n217'
+   NEXT : 219 'HYBRID SHOCKER \nMedium humanoid (Simic hybrid), neutral good'
+#1702 p219 c1 y396 n=15
+   LAST : 219 '11vBRl0 SHOCKER'
+   NEXT : 219 'HYBRID SPY'
+#1719 p219 c2 y476 n=13
+   LAST : 219 'Shortsword. Melee Weapon Attack: +5 to hit, reach 5 ft., one \ntarget. '
+   NEXT : 220 'SKYJEK Roe \nThe aerial forces of the Boros Legion-skyknights who \nfly '
+#1736 p220 c2 y467 n=10
+   LAST : 220 "C:llAl'l l R 6 \nFRIE!\\ OS \\ND FO~S \n~r9"
+   NEXT : 221 'SKYSWIMMER \nS kyswimmers are enormous, predatory leviathans that'
+#1749 p221 c1 y532 n=18
+   LAST : 222 'WtNG£D T ... RULL'
+   NEXT : 222 'THRULLS \nWhen the Orzhov Syndicate rips a \nsoul from its body to creat'
+#1776 p222 c1 y491 n=12
+   LAST : 222 'Self-Sacrifice. When a creature within 5 feet of the thrull is hit \nby'
+   NEXT : 222 "WINGED T'HRULL"
+#1790 p222 c2 y454 n=15
+   LAST : 222 'l HAPTE.R & \nIRIE"\'()<; Ai\':D FOl-S \n221'
+   NEXT : 223 'UNDERCITY MEDUSA \nMedium monstrosity, neutral evil'
+#1806 p223 c1 y518 n=8
+   LAST : 223 "222 \nCHAPTER 6 I l'RlF.NDS ANI> FOES"
+   NEXT : 223 'UNDERCITY MEDUSA \nThe medusas of Ravnica, often called gorgons, are a'
+#1843 p224 c2 y260 n=20
+   LAST : 224 '( H \\f>fl Rb \nI Rn:-;o;; \\~l) I Ol·S \n22·~'
+   NEXT : 225 'MIND DRINKER VAMPIRE'
+#1873 p225 c2 y142 n=18
+   LAST : 225 'Mind Siphon (Recharge 5-6). The vampire targets a creature \nit can see'
+   NEXT : 226 'WURM'
+#1897 p226 c1 y507 n=23
+   LAST : 227 'Several other named guild members are highlighted \nin sidebars.'
+   NEXT : 227 'S OLDIER'
+#1923 p227 c1 y361 n=10
+   LAST : 227 'Longsword. Melee Weapon Attack: +3 to hit, reach 5 ft., one tar-\nget. '
+   NEXT : 227 'LAVINIA, STEWARD OF THE GUILDPACT \nArrester Lavinia, an Azorius arrest'
+#1963 p228 c1 y317 n=28
+   LAST : 228 "C II \\f'l IR G \nFRIESDS AND ~Of'"
+   NEXT : 229 'PRECOGNITIVE MAGE'
+#1997 p229 c1 y428 n=13
+   LAST : 229 'Medium humanoid (any race), lawful neutral'
+   NEXT : 229 'Armor Class 11 (14 with mage armor) \nHit Points 63 (l4d8) \nSpeed 30 ft'
+#2010 p229 c2 y344 n=28
+   LAST : 230 '*Appears in this chapter'
+   NEXT : 230 'W A RLEADER AURELIA'
+#2061 p231 c1 y376 n=27
+   LAST : 231 'v'
+   NEXT : 232 'FIREFIST \nMedium humanoid (any race), lawful good'
+#2089 p232 c1 y67 n=15
+   LAST : 232 'Guided Attack (Recharges after a Short or Long Rest). When \nthe firefi'
+   NEXT : 232 'FRONTLINE MEDIC'
+#2106 p232 c2 y66 n=11
+   LAST : 232 'range 20/60 ft., one target. Hit: S (ld6 + 2) piercing damage, or \n6 ('
+   NEXT : 232 'RECKONER'
+#2119 p232 c2 y387 n=21
+   LAST : 233 '*Appears in this chapter'
+   NEXT : 233 'L AZAV THE FACELESS'
+#2143 p233 c1 y419 n=14
+   LAST : 233 '1S TRAITS \nIdeal: "Knowledge. To know a thing is to have'
+   NEXT : 233 'LAZAV'
+#2178 p234 c1 y436 n=13
+   LAST : 234 'Medium humanoid (any race), neutral evil'
+   NEXT : 234 'Armor Class 13 (leather armor)'
+#2191 p234 c2 y379 n=37
+   LAST : 235 'Undead Nature. Jarad doesn"t require air, food, \ndrink, or sleep.'
+   NEXT : 235 "J ARAD'S TRAITS"
+#2237 p236 c1 y183 n=27
+   LAST : 236 "<, 11.AIYfFR 6 I FRIENDS ANO I 01':0."
+   NEXT : 237 'GOLGARI SHAMAN'
+#2268 p237 c1 y288 n=16
+   LAST : 237 "C'llAJ nR f> \nfkll 1\\llS \\ND I 01 c;"
+   NEXT : 237 'GOLGARI LAI RS'
+#2332 p239 c1 y370 n=25
+   LAST : 239 'rygmos can make a stomp attack against it.'
+   NEXT : 240 'AN ARCH'
+#2359 p240 c1 y64 n=12
+   LAST : 240 'target. Hit: 6 (ld8 + 2) piercing damage, or 7 (ldlO + 2) pierc· \ning '
+   NEXT : 240 'DRUID OF THE OLD WAYS \nMedium humanoid (any race), chaotic neutral'
+#2372 p240 c1 y356 n=13
+   LAST : 240 'Quarterstaff. Melee Weapon Attack: +3 to hit, reach 5 ft., one \ntarget'
+   NEXT : 240 'RUBBLEBELT STALKER \nMedium humanoid (any race), chaotic neutral'
+#2386 p240 c2 y63 n=13
+   LAST : 240 'Shortsword. Melee Attack: +4 to hit, reach 5 ft., one target. Hit: \n5 '
+   NEXT : 240 'DRUIO OF THE'
+#2426 p242 c1 y318 n=25
+   LAST : 242 'of 3rd level or lower.'
+   NEXT : 242 "CH \\PTER \nFRl£~US \\:\\D HH'"
+#2453 p243 c1 y93 n=8
+   LAST : 243 'Empowered Spell (3/Day). When the blastseeker rolls damage'
+   NEXT : 243 'COUNTERFLUX BLASTSEEKER \nMedium humanoid (any race). chaotic neutral'
+#2462 p243 c1 y311 n=7
+   LAST : 243 'Counterflux Overcast (Recharge 5-6). The blastseeker can cre-\nate an a'
+   NEXT : 243 'FLUX BLASTSEEKER \nMedium humanoid (any race), chaotic neutral'
+#2470 p243 c1 y551 n=27
+   LAST : 244 'Medium humanoid (any race), chaotic neutral'
+   NEXT : 244 'Armor Class 13'
+#2497 p244 c1 y309 n=21
+   LAST : 244 'Medium humanoid (any race), chaotic neutral'
+   NEXT : 244 'Armor Class 16 (breastplate)'
+#2518 p244 c2 y416 n=41
+   LAST : 245 'when you die, you will take it with you." \nFlaw: "Everyone has a price'
+   NEXT : 245 'T EYSA KARLOV'
+#2564 p246 c1 y284 n=51
+   LAST : 247 '~·A ppears in this chapter'
+   NEXT : 247 'RAKDOS'
+#2634 p248 c1 y368 n=32
+   LAST : 249 'R11KOOS Lll M POONf:R'
+   NEXT : 249 'BLOOD WITCH \nMedium humanoid (any race), chaolic evil'
+#2667 p249 c1 y299 n=15
+   LAST : 249 "( M \\f'l l!R 6 \nFR!l:::\\D~ A'\\!J ror s"
+   NEXT : 249 'RAKDOS LAMPOONER \nMedium humanoid (any race), chaotic evil'
+#2683 p249 c2 y472 n=9
+   LAST : 249 'Hit: 2 (ld4) bludgeoning damage.'
+   NEXT : 250 'RAKDOS PERFORMER \nMedium humanoid (any race), chaotic evil'
+#2693 p250 c1 y496 n=10
+   LAST : 250 'Performer Type. The performer is one of the following types: \nblade ju'
+   NEXT : 250 'B LADE JUGGLER A CTIO N S'
+#2760 p253 c1 y297 n=30
+   LAST : 253 "understand Druidic and obey Trostani's spoken commands, \nbut can't spe"
+   NEXT : 254 'HORN CALLER'
+#2792 p254 c1 y388 n=14
+   LAST : 254 '..'
+   NEXT : 254 'EMMARA T ANDRIS \nAn elf priest, Emmara Tandris is committed to pursuin'
+#2834 p256 c1 y361 n=28
+   LAST : 256 "UHAl'l ER b \nI f{(~;~DS A~D FOES"
+   NEXT : 257 'B IOMANCER \nMedium humanoid (any race), neutral good'
+#2863 p257 c1 y524 n=14
+   LAST : 257 'Scimitar. Melee Weapon Attack: +6 to hit, reach 5 ft., one tar· \nget. '

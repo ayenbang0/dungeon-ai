@@ -1,0 +1,708 @@
+{
+ "unit": "rules-phb-core",
+ "category": "rules",
+ "books": [
+  "player-s-handbook"
+ ],
+ "expected": [
+  "Ability Checks",
+  "Ability Scores and Modifiers",
+  "Advantage and Disadvantage",
+  "Beyond 1st Level",
+  "Character Details",
+  "Charisma",
+  "Constitution",
+  "Contests",
+  "Dexterity",
+  "Expenses",
+  "Feats",
+  "Group Checks",
+  "Inspiration",
+  "Intelligence",
+  "Multiclassing",
+  "Passive Checks",
+  "Proficiency Bonus",
+  "Saving Throws",
+  "Selling Treasure",
+  "Skills",
+  "Starting Equipment",
+  "Step-by-Step Characters",
+  "Strength",
+  "Using Ability Scores",
+  "Wealth",
+  "Wisdom",
+  "Working Together"
+ ],
+ "entries": [
+  {
+   "id": "ability-checks",
+   "title": "Ability Checks",
+   "tags": [
+    "checks",
+    "dc"
+   ],
+   "text": "When a creature attempts a non-attack action with a chance of failure, the DM calls for an ability check: roll a d20, add the ability modifier and any bonuses or penalties, and compare the total to the DC. Equal or higher succeeds. Add proficiency bonus when the check uses a skill you are proficient in.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 175
+   },
+   "also": []
+  },
+  {
+   "id": "ability-scores-and-modifiers",
+   "title": "Ability Scores and Modifiers",
+   "tags": [
+    "abilities",
+    "modifiers"
+   ],
+   "text": "An ability modifier is derived from the score: subtract 10 and divide by 2, rounding down. Modifiers run from -5 (score 1) to +10 (score 30).",
+   "tables": [
+    {
+     "name": "Ability Scores and Modifiers",
+     "columns": [
+      "Score",
+      "Modifier"
+     ],
+     "rows": [
+      [
+       "1",
+       "-5"
+      ],
+      [
+       "2-3",
+       "-4"
+      ],
+      [
+       "4-5",
+       "-3"
+      ],
+      [
+       "6-7",
+       "-2"
+      ],
+      [
+       "8-9",
+       "-1"
+      ],
+      [
+       "10-11",
+       "+0"
+      ],
+      [
+       "12-13",
+       "+1"
+      ],
+      [
+       "14-15",
+       "+2"
+      ],
+      [
+       "16-17",
+       "+3"
+      ],
+      [
+       "18-19",
+       "+4"
+      ],
+      [
+       "20-21",
+       "+5"
+      ],
+      [
+       "22-23",
+       "+6"
+      ],
+      [
+       "24-25",
+       "+7"
+      ],
+      [
+       "26-27",
+       "+8"
+      ],
+      [
+       "28-29",
+       "+9"
+      ],
+      [
+       "30",
+       "+10"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 174
+   },
+   "also": []
+  },
+  {
+   "id": "advantage-and-disadvantage",
+   "title": "Advantage and Disadvantage",
+   "tags": [
+    "d20",
+    "advantage"
+   ],
+   "text": "With advantage, roll two d20 and use the higher; with disadvantage, use the lower. Several sources granting advantage still give only one extra d20, and the same holds for disadvantage. If advantage and disadvantage both apply, neither applies and one d20 is rolled. A reroll effect such as Lucky lets you reroll one die of your choice.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 174
+   },
+   "also": []
+  },
+  {
+   "id": "beyond-1st-level",
+   "title": "Beyond 1st Level",
+   "tags": [
+    "advancement",
+    "experience"
+   ],
+   "text": "Characters advance by earning experience points (XP). The Character Advancement table lists the total XP needed for each level and the proficiency bonus at that level. Each new level adds the class's features and hit points; proficiency bonus depends only on total character level.",
+   "tables": [
+    {
+     "name": "Character Advancement",
+     "columns": [
+      "Experience Points",
+      "Level",
+      "Proficiency Bonus"
+     ],
+     "rows": [
+      [
+       "0",
+       "1",
+       "+2"
+      ],
+      [
+       "300",
+       "2",
+       "+2"
+      ],
+      [
+       "900",
+       "3",
+       "+2"
+      ],
+      [
+       "2,700",
+       "4",
+       "+2"
+      ],
+      [
+       "6,500",
+       "5",
+       "+3"
+      ],
+      [
+       "14,000",
+       "6",
+       "+3"
+      ],
+      [
+       "23,000",
+       "7",
+       "+3"
+      ],
+      [
+       "34,000",
+       "8",
+       "+3"
+      ],
+      [
+       "48,000",
+       "9",
+       "+4"
+      ],
+      [
+       "64,000",
+       "10",
+       "+4"
+      ],
+      [
+       "85,000",
+       "11",
+       "+4"
+      ],
+      [
+       "100,000",
+       "12",
+       "+4"
+      ],
+      [
+       "120,000",
+       "13",
+       "+5"
+      ],
+      [
+       "140,000",
+       "14",
+       "+5"
+      ],
+      [
+       "165,000",
+       "15",
+       "+5"
+      ],
+      [
+       "195,000",
+       "16",
+       "+5"
+      ],
+      [
+       "225,000",
+       "17",
+       "+6"
+      ],
+      [
+       "265,000",
+       "18",
+       "+6"
+      ],
+      [
+       "305,000",
+       "19",
+       "+6"
+      ],
+      [
+       "355,000",
+       "20",
+       "+6"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 15
+   },
+   "also": []
+  },
+  {
+   "id": "character-details",
+   "title": "Character Details",
+   "tags": [
+    "character",
+    "details"
+   ],
+   "text": "Choose a name, height, weight and sex that suit your character; race entries list sample names. Sex, gender expression and sexual orientation are not limited by race, and the DM decides what suits the campaign.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 122
+   },
+   "also": []
+  },
+  {
+   "id": "charisma",
+   "title": "Charisma",
+   "tags": [
+    "abilities",
+    "charisma"
+   ],
+   "text": "Charisma measures force of personality. Deception covers misleading others; Intimidation covers threats and hostile pressure; Performance covers entertaining an audience; Persuasion covers tact, social grace and good faith. Bards, paladins, sorcerers and warlocks use Charisma as their spellcasting ability, which sets spell save DCs.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 180
+   },
+   "also": []
+  },
+  {
+   "id": "constitution",
+   "title": "Constitution",
+   "tags": [
+    "abilities",
+    "constitution"
+   ],
+   "text": "Constitution measures health, stamina and vital force. No skills apply; checks model pushing past normal limits, such as holding breath, marching for hours, going without sleep or food. The Constitution modifier is added to each Hit Die roll for hit points; if it changes, hit point maximum is adjusted as though the new modifier applied from 1st level.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 178
+   },
+   "also": []
+  },
+  {
+   "id": "contests",
+   "title": "Contests",
+   "tags": [
+    "checks",
+    "contest"
+   ],
+   "text": "When two creatures' efforts oppose each other, both make ability checks with all applicable bonuses and penalties and compare totals instead of a DC. The higher total wins and the action succeeds or is prevented. A tie leaves the situation as it was before the contest.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 175
+   },
+   "also": []
+  },
+  {
+   "id": "dexterity",
+   "title": "Dexterity",
+   "tags": [
+    "abilities",
+    "dexterity"
+   ],
+   "text": "Dexterity measures agility, reflexes and balance. Acrobatics covers staying upright and stunts; Sleight of Hand covers legerdemain and pickpocketing; Stealth covers sneaking and hiding. Ranged attacks and damage add Dexterity; finesse melee weapons may use it. To hide, your Stealth total is contested by searchers' Wisdom (Perception); noise or being seen ends hiding. Initiative is a Dexterity check. Depending on armor, Dexterity may add to AC.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 177
+   },
+   "also": []
+  },
+  {
+   "id": "expenses",
+   "title": "Expenses",
+   "tags": [
+    "equipment",
+    "lifestyle"
+   ],
+   "text": "Lifestyle expenses cover housing, food, drink, necessities and equipment upkeep. At the start of each week or month, choose a lifestyle and pay its per-day price (multiply by 30 for a thirty-day month). Animal feed is priced per day as well.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 157
+   },
+   "also": []
+  },
+  {
+   "id": "feats",
+   "title": "Feats",
+   "tags": [
+    "feats"
+   ],
+   "text": "A feat is an optional choice instead of an Ability Score Improvement. Each feat can be taken once unless its description says otherwise, and you must meet any prerequisite when you take it. A feat that lowers a required ability score stops working until you meet it again.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 165
+   },
+   "also": []
+  },
+  {
+   "id": "group-checks",
+   "title": "Group Checks",
+   "tags": [
+    "checks",
+    "group"
+   ],
+   "text": "When a group attempts a task together, the DM may call for a group ability check: every member makes the same check. If at least half the group succeeds, the whole group succeeds; otherwise the group fails.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 176
+   },
+   "also": []
+  },
+  {
+   "id": "inspiration",
+   "title": "Inspiration",
+   "tags": [
+    "inspiration"
+   ],
+   "text": "The DM may award inspiration for playing your personality traits, ideal, bond or flaw in a way true to the character. You either have inspiration or you do not; it cannot be stockpiled. Spend it to gain advantage on one attack roll, saving throw or ability check. You may also give your inspiration to another player for good roleplaying.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 126
+   },
+   "also": []
+  },
+  {
+   "id": "intelligence",
+   "title": "Intelligence",
+   "tags": [
+    "abilities",
+    "intelligence"
+   ],
+   "text": "Intelligence measures reasoning, memory and recall. Arcana covers magic, magic items and planes; History covers past events and lost civilizations; Investigation covers deduction and searching for clues; Nature covers terrain, plants, animals and weather; Religion covers deities, rites and undead. Wizards use Intelligence as their spellcasting ability, which sets spell save DCs.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 178
+   },
+   "also": []
+  },
+  {
+   "id": "multiclassing",
+   "title": "Multiclassing",
+   "tags": [
+    "multiclass"
+   ],
+   "text": "To add a class you must meet the ability score prerequisites for both your current class and the new one. Hit Dice of the same type pool together. XP cost and proficiency bonus use total character level. A new class gives only its multiclass proficiencies. Spell slots pool full levels of bard, cleric, druid, sorcerer and wizard, half levels of paladin and ranger (rounded down), and a third of fighter or rogue levels for Eldritch Knight or Arcane Trickster. Warlock Pact Magic slots stay separate. Channel Divinity and Extra Attack do not stack across classes.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 163
+   },
+   "also": []
+  },
+  {
+   "id": "passive-checks",
+   "title": "Passive Checks",
+   "tags": [
+    "checks",
+    "passive"
+   ],
+   "text": "A passive check involves no die roll. Its total is 10 plus every modifier that normally applies to the check; add 5 with advantage and subtract 5 with disadvantage. Use it for repeated tasks or when the DM secretly checks whether characters notice something.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 176
+   },
+   "also": []
+  },
+  {
+   "id": "proficiency-bonus",
+   "title": "Proficiency Bonus",
+   "tags": [
+    "proficiency"
+   ],
+   "text": "The proficiency bonus is set by character level and is added to ability checks, saving throws and attack rolls in which you are proficient. It is added to any one roll only once, even if several rules grant it. If an effect doubles or halves it, the change applies once; a bonus that is zero stays zero when multiplied.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 174
+   },
+   "also": []
+  },
+  {
+   "id": "saving-throws",
+   "title": "Saving Throws",
+   "tags": [
+    "saving-throw"
+   ],
+   "text": "A saving throw resists a spell, trap, poison, disease or similar threat; you are forced to make it, not choose it. Roll a d20, add the relevant ability modifier and proficiency bonus if you are proficient in that save. Each class grants proficiency in at least two saves. The effect sets the DC; a spell's save DC uses the caster's spellcasting ability and proficiency bonus.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 180
+   },
+   "also": []
+  },
+  {
+   "id": "selling-treasure",
+   "title": "Selling Treasure",
+   "tags": [
+    "equipment",
+    "selling"
+   ],
+   "text": "You can sell treasure in a town when buyers are present. Undamaged weapons, armor and other equipment sell for half their listed cost. Magic items rarely sell for coin in ordinary markets. Gems, jewelry and art objects keep their full value and can be traded or used as currency.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 145
+   },
+   "also": []
+  },
+  {
+   "id": "skills",
+   "title": "Skills",
+   "tags": [
+    "skills"
+   ],
+   "text": "Each skill belongs to one ability score, and proficiency in a skill applies to checks that use it. No skills relate to Constitution. The DM may ask for a specific check such as Wisdom (Perception). Without proficiency, you make the plain ability check.",
+   "tables": [
+    {
+     "name": "Skills by Ability",
+     "columns": [
+      "Ability",
+      "Skills"
+     ],
+     "rows": [
+      [
+       "Strength",
+       "Athletics"
+      ],
+      [
+       "Dexterity",
+       "Acrobatics, Sleight of Hand, Stealth"
+      ],
+      [
+       "Constitution",
+       "-"
+      ],
+      [
+       "Intelligence",
+       "Arcana, History, Investigation, Nature, Religion"
+      ],
+      [
+       "Wisdom",
+       "Animal Handling, Insight, Medicine, Perception, Survival"
+      ],
+      [
+       "Charisma",
+       "Deception, Intimidation, Performance, Persuasion"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 175
+   },
+   "also": []
+  },
+  {
+   "id": "starting-equipment",
+   "title": "Starting Equipment",
+   "tags": [
+    "equipment"
+   ],
+   "text": "Your starting gear comes from your class and background. Alternatively, spend the starting gold listed for your class, from the Starting Wealth by Class table, on items in this chapter.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 144
+   },
+   "also": []
+  },
+  {
+   "id": "step-by-step-characters",
+   "title": "Step-by-Step Characters",
+   "tags": [
+    "characters",
+    "creation"
+   ],
+   "text": "Character creation runs in ordered steps: choose a race, choose a class, determine ability scores, describe the character, choose equipment, then come together with the party. Any record you use to track the character counts as a character sheet.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "strength",
+   "title": "Strength",
+   "tags": [
+    "abilities",
+    "strength"
+   ],
+   "text": "Strength measures bodily power. Strength checks cover lifting, pushing, breaking and forcing through spaces; Athletics covers climbing, jumping and swimming. Melee attack and damage rolls add the Strength modifier. Carrying capacity is Strength x 15 lb; you can push, drag or lift up to twice that (Strength x 30). Each size above Medium doubles these weights, and Tiny halves them. Encumbrance variant: over 5 x Strength drops speed by 10 ft; over 10 x Strength (up to capacity) drops speed by 20 ft and imposes disadvantage on Strength, Dexterity and Constitution checks, attacks and saves.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 176
+   },
+   "also": []
+  },
+  {
+   "id": "using-ability-scores",
+   "title": "Using Ability Scores",
+   "tags": [
+    "abilities"
+   ],
+   "text": "Six abilities (Strength, Dexterity, Constitution, Intelligence, Wisdom, Charisma) describe every creature. Ability checks, saving throws and attack rolls use them: roll a d20, add a modifier, compare to a target number. Adventurers usually score up to 20; monsters and divine beings can reach 30.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 174
+   },
+   "also": []
+  },
+  {
+   "id": "wealth",
+   "title": "Wealth",
+   "tags": [
+    "equipment",
+    "coins"
+   ],
+   "text": "Five coin types: copper (cp), silver (sp), electrum (ep), gold (gp) and platinum (pp), valued by the Standard Exchange Rates table. The gold piece is the standard measure of wealth. Most large wealth is in goods, land or rights, and big deals are measured in gold pieces without exchanging individual coins.",
+   "tables": [
+    {
+     "name": "Standard Exchange Rates",
+     "columns": [
+      "Coin",
+      "cp",
+      "sp",
+      "ep",
+      "gp",
+      "pp"
+     ],
+     "rows": [
+      [
+       "Copper (cp)",
+       "1",
+       "1/10",
+       "1/50",
+       "1/100",
+       "1/1,000"
+      ],
+      [
+       "Silver (sp)",
+       "10",
+       "1",
+       "1/5",
+       "1/10",
+       "1/100"
+      ],
+      [
+       "Electrum (ep)",
+       "50",
+       "5",
+       "1",
+       "1/2",
+       "1/20"
+      ],
+      [
+       "Gold (gp)",
+       "100",
+       "10",
+       "2",
+       "1",
+       "1/10"
+      ],
+      [
+       "Platinum (pp)",
+       "1,000",
+       "100",
+       "20",
+       "10",
+       "1"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 143
+   },
+   "also": []
+  },
+  {
+   "id": "wisdom",
+   "title": "Wisdom",
+   "tags": [
+    "abilities",
+    "wisdom"
+   ],
+   "text": "Wisdom measures perception and insight. Animal Handling covers calming and controlling animals; Insight reads intentions; Medicine covers stabilizing and diagnosing; Perception notices details, and searching for hidden doors or traps uses it; Survival covers tracking, hunting, navigation, weather and natural hazards. Other uses include gut feelings and discerning undead.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 179
+   },
+   "also": []
+  },
+  {
+   "id": "working-together",
+   "title": "Working Together",
+   "tags": [
+    "checks",
+    "help"
+   ],
+   "text": "Two or more characters can team up on one task. The leader, or the character with the highest relevant modifier, makes the check with advantage. A helper must be able to attempt the task alone, and the help must be productive. In combat, helping uses the Help action.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 176
+   },
+   "also": []
+  }
+ ]
+}

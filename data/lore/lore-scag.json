@@ -1,0 +1,4142 @@
+{
+ "unit": "lore-scag",
+ "category": "lore",
+ "books": [
+  "sword-coast-adventurer-s-guide"
+ ],
+ "expected": [
+  "Aglarond",
+  "Akadi",
+  "Alustriel Silverhand",
+  "Amaunator",
+  "Amn",
+  "Amphail",
+  "Asmodeus",
+  "Auril",
+  "Azuth",
+  "Baldur's Gate",
+  "Bane",
+  "Beshaba",
+  "Beyond the Trackless Sea",
+  "Bhaal",
+  "Blingdenstone",
+  "Boareskyr Bridge",
+  "Calimshan",
+  "Candlekeep",
+  "Chauntea",
+  "Chessenta",
+  "Chult",
+  "Citadel Adbar",
+  "Citadel Felbarr",
+  "Coin of the Realms",
+  "Cormyr",
+  "Cyric",
+  "Daggerford",
+  "Dagult Neverember",
+  "Dambrath",
+  "Darkhold",
+  "Deneir",
+  "Dhosun Silverscale",
+  "Divine Magic",
+  "Dragonspear Castle",
+  "Dwarfholds of the North",
+  "Eldath",
+  "Elfharrow",
+  "Elturel",
+  "Elturgard",
+  "Everbright",
+  "Evereska",
+  "Evermeet",
+  "Faerun",
+  "Forms of Worship",
+  "Fort Morninglord",
+  "Gauntlgrym",
+  "Gond",
+  "Gracklstugh",
+  "Grumbar",
+  "Gwaeron Windstrom",
+  "Halruaa",
+  "Hardbuckler",
+  "Hartsvale",
+  "Helm",
+  "Helm's Hold",
+  "Hoar",
+  "Icewind Dale",
+  "Ilmater",
+  "Impiltur",
+  "Independent Realms",
+  "Ironmaster",
+  "Island Kingdoms",
+  "Istishia",
+  "Jergal",
+  "Kara-Tur",
+  "Kelemvor",
+  "Khelben Blackstaff",
+  "King Grauman",
+  "King Jarant",
+  "Kossuth",
+  "Lady Morwen",
+  "Laeral Silverhand",
+  "Lathander",
+  "Leira",
+  "Lliira",
+  "Longsaddle",
+  "Lost Tribes of the Uthgardt",
+  "Loviatar",
+  "Luiren",
+  "Luskan",
+  "Magic in the Realms",
+  "Magic Items",
+  "Malar",
+  "Mantol-Derith",
+  "Marsh of Chelimber",
+  "Mask",
+  "Menzoberranzan",
+  "Mielikki",
+  "Milil",
+  "Mintarn",
+  "Mirabar",
+  "Mithral Hall",
+  "Mulhorand",
+  "Myrkul",
+  "Mystra",
+  "Mythals",
+  "Najara",
+  "Neverwinter",
+  "Note to the DM: Making the Realms Yours",
+  "Oghma",
+  "Orcs of Many-Arrows",
+  "Orlumbor",
+  "Peoples of the Underdark",
+  "Rashemen",
+  "Regions of the Realms",
+  "Religion in the Realms",
+  "Religious Institutions",
+  "Ruined Kingdoms of the North",
+  "Savras",
+  "Selune",
+  "Sembia",
+  "Shar",
+  "Silvanus",
+  "Silverymoon",
+  "Special Calendar Days",
+  "Sundabar",
+  "Sune",
+  "Supernatural Powers and Psionics",
+  "Szass Tam",
+  "Taern Hornblade",
+  "Talona",
+  "Talos",
+  "Tempus",
+  "Tethyr",
+  "Thavus Kreeg",
+  "Thay",
+  "The Afterlife",
+  "The Age of Humanity",
+  "The Cold Lands",
+  "The Crown Wars",
+  "The Dalelands",
+  "The Days of Thunder",
+  "The Descent of the Drow",
+  "The Drow Pantheon",
+  "The Dwarven Pantheon",
+  "The Elven Pantheon",
+  "The Emerald Enclave",
+  "The Faerunian Pantheon",
+  "The Fields of the Dead",
+  "The First Flowering",
+  "The First Sundering",
+  "The Forest of Wyrms",
+  "The Gods of Faerun",
+  "The Gods of Mulhorand",
+  "The Great Cities",
+  "The Halfling Pantheon",
+  "The Harpers",
+  "The High Forest",
+  "The High Moor",
+  "The Hordelands",
+  "The Lake of Steam",
+  "The Legend of Knucklebones, Skull Bowling, and the Empty Throne",
+  "The Legend of Tyche and Her Twin Daughters",
+  "The Lords' Alliance",
+  "The Moonsea",
+  "The Moonshaes",
+  "The Moonstars",
+  "The Northlander Isles",
+  "The Ogres of Hartsvale",
+  "The Order of the Gauntlet",
+  "The Pereghost",
+  "The Present Age",
+  "The Red Knight",
+  "The Return of Netheril",
+  "The Rise and Fall of Netheril",
+  "The Savage Frontier",
+  "The Second Sundering",
+  "The Serpent Hills",
+  "The Shifting of the Seasons",
+  "The Southern Isles",
+  "The Spellplague",
+  "The Sword Coast and the North",
+  "The Time of Troubles",
+  "The Trielta Hills",
+  "The Trollclaws",
+  "The Underdark",
+  "The Uthgardt",
+  "The Weave",
+  "The Western Heartlands",
+  "The Zhentarim",
+  "Thesk",
+  "Thornhold",
+  "Time in the Realms",
+  "Toril",
+  "Torm",
+  "Turmish",
+  "Tymanther",
+  "Tymora",
+  "Tyr",
+  "Ulder Ravengard",
+  "Umberlee",
+  "Unther",
+  "Uthgardt Lands",
+  "Valkur",
+  "Warlock's Crypt",
+  "Waterdeep",
+  "Waukeen",
+  "Weave-Affecting Magic",
+  "Westgate",
+  "Yartar",
+  "Zakhara"
+ ],
+ "entries": [
+  {
+   "id": "aglarond",
+   "name": "Aglarond",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Peninsula nation on the Inner Sea, wooded by the Yuirwood and poised for great change within a generation.",
+   "details": [
+    {
+     "name": "The Yuirwood",
+     "text": "Ancient star-elf woods defining the nation's character; its fey magic shapes Aglarond's identity."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "east",
+    "nation"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "akadi",
+   "name": "Akadi",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral goddess of air and movement; Tempest clerics honor her with the cloud.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 22
+   },
+   "also": []
+  },
+  {
+   "id": "alustriel-silverhand",
+   "name": "Alustriel Silverhand",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Long-ruling High Lady of Silverymoon, reported dead but rumored alive and working in secret.",
+   "details": [],
+   "tags": [
+    "npc",
+    "silverymoon"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 55
+   },
+   "also": []
+  },
+  {
+   "id": "amaunator",
+   "name": "Amaunator",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful sun god of law and light; Life and Light clerics bear his golden sun.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 25
+   },
+   "also": []
+  },
+  {
+   "id": "amn",
+   "name": "Amn",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Wealth-ruled southern nation where five families govern openly and arcane magic is outlawed.",
+   "details": [
+    {
+     "name": "Rule",
+     "text": "Five noble families rule openly; wealth is power and trade is cutthroat."
+    },
+    {
+     "name": "Magic law",
+     "text": "Arcane magic is illegal; only licensed divine casters operate openly."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "south",
+    "nation"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 10
+   },
+   "also": []
+  },
+  {
+   "id": "amphail",
+   "name": "Amphail",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Horse town of seven hundred souls under Lords' Alliance writ, playground of Waterdeep's wild young nobles.",
+   "details": [
+    {
+     "name": "Noble houses",
+     "text": "Amcathra, Ilzimmer, and Roaringhorn hold the coin; House Ammakyl owns the farms."
+    },
+    {
+     "name": "Warning",
+     "text": "Visitors are told to mind the highborn and ware silver saddles."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "town"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 44
+   },
+   "also": []
+  },
+  {
+   "id": "asmodeus",
+   "name": "Asmodeus",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful evil god of indulgence and tyranny's bargains; his clerics wield Knowledge and Trickery.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 25
+   },
+   "also": []
+  },
+  {
+   "id": "auril",
+   "name": "Auril",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral evil goddess of winter's cruelty; Nature and Tempest faithful dread her snowflake.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 26
+   },
+   "also": []
+  },
+  {
+   "id": "azuth",
+   "name": "Azuth",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful god of wizards and spellcraft; Arcana and Knowledge clerics show his fiery pointing hand.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 26
+   },
+   "also": []
+  },
+  {
+   "id": "baldur-s-gate",
+   "name": "Baldur's Gate",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Bustling Chionthar port haunted by Bhaal's return, split into noble Upper, foggy Lower, and lawless Outer cities.",
+   "details": [
+    {
+     "name": "Rule",
+     "text": "The Council of Four dukes votes law; one grand duke leads them."
+    },
+    {
+     "name": "Upper City",
+     "text": "Walled hill of patriar nobles policed by the Watch; Baldur's Gate arch names the city."
+    },
+    {
+     "name": "Lower City",
+     "text": "Foggy harbor wards of slate roofs and lanterns, once separately walled."
+    },
+    {
+     "name": "Outer City",
+     "text": "Lawless sprawl of tanners, smiths, a walled Calishite district, and Wyrm's Crossing tenements."
+    },
+    {
+     "name": "Powers",
+     "text": "Flaming Fist mercenaries keep the peace; the shadowy Guild rules the underworld."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "city"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 46
+   },
+   "also": []
+  },
+  {
+   "id": "bane",
+   "name": "Bane",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful evil god of tyranny; War clerics march behind his upright black hand.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 27
+   },
+   "also": []
+  },
+  {
+   "id": "beshaba",
+   "name": "Beshaba",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic evil lady of misfortune, Tyche's spiteful daughter; Trickery clerics fear her black antlers.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 27
+   },
+   "also": []
+  },
+  {
+   "id": "beyond-the-trackless-sea",
+   "name": "Beyond the Trackless Sea",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Untold unknown lands west past Evermeet; explorers have visited, few tales return.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "mystery"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 15
+   },
+   "also": []
+  },
+  {
+   "id": "bhaal",
+   "name": "Bhaal",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral evil god of murder reborn in Baldur's Gate in bloodshed; Death clerics wear his bloody skull.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 28
+   },
+   "also": []
+  },
+  {
+   "id": "blingdenstone",
+   "name": "Blingdenstone",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Hidden svirfneblin city of the Underdark, deep gnomes delving gems beneath the North.",
+   "details": [],
+   "tags": [
+    "underdark",
+    "gnomes"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 102
+   },
+   "also": []
+  },
+  {
+   "id": "boareskyr-bridge",
+   "name": "Boareskyr Bridge",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Fabled bridge over the Winding Water, crossing of armies and scene of old slaughters.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "bridge"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 74
+   },
+   "also": []
+  },
+  {
+   "id": "calimshan",
+   "name": "Calimshan",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic southern land of wealth and influence, once battleground of genies, praying for its Chosen's return.",
+   "details": [
+    {
+     "name": "Past",
+     "text": "Warring genies once ruled; freed human slaves rose beneath genasi masters."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "south",
+    "nation"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 10
+   },
+   "also": []
+  },
+  {
+   "id": "candlekeep",
+   "name": "Candlekeep",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Great cliffside library-fortress admitting only those bearing a worthy book as entry fee.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "library"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 75
+   },
+   "also": []
+  },
+  {
+   "id": "chauntea",
+   "name": "Chauntea",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral good goddess of grain and growers; Life clerics offer her sheaf of grain.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 28
+   },
+   "also": []
+  },
+  {
+   "id": "chessenta",
+   "name": "Chessenta",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Loose collection of city-states bound by shared culture and mutual defense, each with its own heroes.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "east"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "chult",
+   "name": "Chult",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Vast choking southern jungle hiding mineral wealth, deadly beasts, and the ruins of Mezro.",
+   "details": [
+    {
+     "name": "Wealth and peril",
+     "text": "Gemstones, ore, poisonous flora, and exotic plants draw fortune-seekers into deadly jungle."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "south",
+    "jungle"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 10
+   },
+   "also": []
+  },
+  {
+   "id": "citadel-adbar",
+   "name": "Citadel Adbar",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Shield dwarf stronghold of Delzoun's heirs, holding mountain passes against orcs and giants.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "dwarves",
+    "hold"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 60
+   },
+   "also": []
+  },
+  {
+   "id": "citadel-felbarr",
+   "name": "Citadel Felbarr",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Reclaimed dwarf citadel of the North, twin bulwark with Adbar over the orc-haunted mountains.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "dwarves",
+    "hold"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 61
+   },
+   "also": []
+  },
+  {
+   "id": "coin-of-the-realms",
+   "name": "Coin of the Realms",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Most great powers mint their own coins; travelers learn which currencies hold value abroad.",
+   "details": [
+    {
+     "name": "Noted coinages",
+     "text": "Amn, Cormyr, Sembia, Silverymoon moon coins, Waterdeep taols, and Balduran trade bars are widely honored."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "trade"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 14
+   },
+   "also": []
+  },
+  {
+   "id": "cormyr",
+   "name": "Cormyr",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Strong central nation seen as the model human kingdom, guarded fiercely by its proud people.",
+   "details": [
+    {
+     "name": "The Purple Dragons",
+     "text": "Loyal royal army embodying Cormyrean pride, honor, and duty to the Forest Kingdom."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "east",
+    "nation"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "cyric",
+   "name": "Cyric",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic evil god of lies who murdered Mystra; Trickery clerics preach beneath his jawless skull.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 28
+   },
+   "also": []
+  },
+  {
+   "id": "daggerford",
+   "name": "Daggerford",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Pastoral walled town on the Delimbiyr under Lady Morwen, guarded by citizen militia and guildmasters.",
+   "details": [
+    {
+     "name": "Rule",
+     "text": "Duchess Lady Morwen reigns; the secretive Council of Guilds runs daily affairs."
+    },
+    {
+     "name": "Defense",
+     "text": "Twenty years' mandatory militia service for every able-bodied citizen."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "town"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 48
+   },
+   "also": []
+  },
+  {
+   "id": "dagult-neverember",
+   "name": "Dagult Neverember",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Lord Protector of Neverwinter and former Open Lord of Waterdeep, holding a contested city.",
+   "details": [],
+   "tags": [
+    "npc",
+    "neverwinter"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 8
+   },
+   "also": []
+  },
+  {
+   "id": "dambrath",
+   "name": "Dambrath",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Warm coastal plain ruled by nomadic horse clans revering Silvanus, Malar, and others.",
+   "details": [
+    {
+     "name": "Hills of the Kings",
+     "text": "Sacred meeting site where clans gather twice yearly among preserved totem sculptures."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "south"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 11
+   },
+   "also": []
+  },
+  {
+   "id": "darkhold",
+   "name": "Darkhold",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Black Zhentarim fortress of the Far Hills with its dependent shepherd vale beneath the walls.",
+   "details": [
+    {
+     "name": "Castle",
+     "text": "Giant-built black fortress of the Far Hills, once dragon-held, lich-claimed, now Zhent-held."
+    },
+    {
+     "name": "Vale",
+     "text": "Shepherd village of a hundred souls living under the castle's profitable shadow."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "fortress"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 78
+   },
+   "also": []
+  },
+  {
+   "id": "deneir",
+   "name": "Deneir",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral good god of writing and glyphs; Arcana and Knowledge scribes light his candle-eye.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 29
+   },
+   "also": []
+  },
+  {
+   "id": "dhosun-silverscale",
+   "name": "Dhosun Silverscale",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Yuan-ti pureblood courtier of Najara, openly working to raise his serpent nation to glory.",
+   "details": [],
+   "tags": [
+    "npc",
+    "najara"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 90
+   },
+   "also": []
+  },
+  {
+   "id": "divine-magic",
+   "name": "Divine Magic",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Gods grant chosen mortals divine power directly; temples and sacred groves train those who show promise.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "religion",
+    "magic"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 24
+   },
+   "also": []
+  },
+  {
+   "id": "dragonspear-castle",
+   "name": "Dragonspear Castle",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Haunted shell of a crusaders' fortress amid the Fields of the Dead, lair of monsters and memory.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "ruin"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 84
+   },
+   "also": []
+  },
+  {
+   "id": "dwarfholds-of-the-north",
+   "name": "Dwarfholds of the North",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Heirs of fallen Delzoun: seven dwarfholds holding the mountains after the Silver Marches broke.",
+   "details": [
+    {
+     "name": "Survivors",
+     "text": "Adbar, Felbarr, Mithral Hall, Gauntlgrym, Ironmaster, Sundabar, and Thornhold endure."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "dwarves"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 59
+   },
+   "also": []
+  },
+  {
+   "id": "eldath",
+   "name": "Eldath",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral good goddess of quiet peace and still waters; Life and Nature faithful guard her falls.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 29
+   },
+   "also": []
+  },
+  {
+   "id": "elfharrow",
+   "name": "Elfharrow",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Blasted near-desert north and east of Halruaa's wall; its elves fiercely guard sparse herds.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "south",
+    "elves"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 11
+   },
+   "also": []
+  },
+  {
+   "id": "elturel",
+   "name": "Elturel",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Hill city on the Chionthar beneath the High Hall's tor, sleepless under the Companion's glare.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "city"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 82
+   },
+   "also": []
+  },
+  {
+   "id": "elturgard",
+   "name": "Elturgard",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Kingdom of Two Suns born of a miracle dawn, guarded by Hellriders beneath the Companion's light.",
+   "details": [
+    {
+     "name": "The Companion",
+     "text": "A second sun burning night and day above Elturel, bane of undead and comfort of the faithful."
+    },
+    {
+     "name": "Orders",
+     "text": "Hellrider cavalry patrol the roads; the Creed Resolute inquisitors guard the faith."
+    },
+    {
+     "name": "Towns",
+     "text": "Berdusk artisans and Scornubel, City of Caravans, anchor the Two Suns' trade."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "nation"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 80
+   },
+   "also": []
+  },
+  {
+   "id": "everbright",
+   "name": "Everbright",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Small folk village in the Greycloak Hills known for gem-cutting and quiet craft.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "village"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 51
+   },
+   "also": []
+  },
+  {
+   "id": "evereska",
+   "name": "Evereska",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Hidden elven refuge in the Shaeradim, last fair city of muted power and pride.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "elves"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 83
+   },
+   "also": []
+  },
+  {
+   "id": "evermeet",
+   "name": "Evermeet",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Green elven isle across the Trackless Sea, otherworldly haven no outsider truly knows.",
+   "details": [
+    {
+     "name": "Legend",
+     "text": "Every elf believes the isle is not of this world and never was."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "elves",
+    "isle"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 73
+   },
+   "also": []
+  },
+  {
+   "id": "faerun",
+   "name": "Faerun",
+   "kind": "setting",
+   "setting": "forgotten-realms",
+   "summary": "Vast central continent of Toril, split by the Inner Sea, home to the Sword Coast and ancient empires.",
+   "details": [
+    {
+     "name": "The Inner Sea",
+     "text": "The Sea of Fallen Stars divides the continent; lands beyond the North are older nations."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "continent"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 10
+   },
+   "also": []
+  },
+  {
+   "id": "forms-of-worship",
+   "name": "Forms of Worship",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Most folk honor many gods by need: a farmer prays to Chauntea for crops and Amaunator for sun.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "religion"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 20
+   },
+   "also": []
+  },
+  {
+   "id": "fort-morninglord",
+   "name": "Fort Morninglord",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Lathanderite border fort in Elturgard's service, dawn's shield against the wilds.",
+   "details": [],
+   "tags": [
+    "elturgard",
+    "fort"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 81
+   },
+   "also": []
+  },
+  {
+   "id": "gauntlgrym",
+   "name": "Gauntlgrym",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Fabled Delzoun city reclaimed from the Underdark, hoped-for forge-ally of Neverwinter.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "dwarves",
+    "city"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 62
+   },
+   "also": []
+  },
+  {
+   "id": "gond",
+   "name": "Gond",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral god of craft and invention; Knowledge clerics turn his toothed cog.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 29
+   },
+   "also": []
+  },
+  {
+   "id": "gracklstugh",
+   "name": "Gracklstugh",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Duergar City of Blades in the Underdark, forging arms and grudges beneath the stone.",
+   "details": [],
+   "tags": [
+    "underdark",
+    "duergar"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 100
+   },
+   "also": []
+  },
+  {
+   "id": "grumbar",
+   "name": "Grumbar",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral god of earth and unyielding stone; Knowledge clerics honor the mountain.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 22
+   },
+   "also": []
+  },
+  {
+   "id": "gwaeron-windstrom",
+   "name": "Gwaeron Windstrom",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral good god of trackers and rangers; his paw-and-star guides Knowledge and Nature faithful.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 30
+   },
+   "also": []
+  },
+  {
+   "id": "halruaa",
+   "name": "Halruaa",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Insular magic-mighty nation, once thought destroyed in the Spellplague, now largely restored.",
+   "details": [
+    {
+     "name": "Skyships",
+     "text": "Famed flying ships and waterborne vessels now spread out seeking trade and knowledge."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "south",
+    "magic"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 11
+   },
+   "also": []
+  },
+  {
+   "id": "hardbuckler",
+   "name": "Hardbuckler",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Walled gnome town at the Trielta Hills' edge, all single streets and three-deep cellars.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "gnomes",
+    "town"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 92
+   },
+   "also": []
+  },
+  {
+   "id": "hartsvale",
+   "name": "Hartsvale",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Fertile giant-haunted mountain vale where humans and giants keep an uneasy peace.",
+   "details": [
+    {
+     "name": "Rule",
+     "text": "House Hartwick, kin of giant-slayer Hartkiller; King Grauman sits the Alabaster Throne."
+    },
+    {
+     "name": "Accord",
+     "text": "Giants and humans share the vale; Castle Hartwick and Stagwick guard the Clear Whirl."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "vale",
+    "giants"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 85
+   },
+   "also": []
+  },
+  {
+   "id": "helm",
+   "name": "Helm",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful neutral watcher god; Life and Light sentinels never sleep beneath his staring eye.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 30
+   },
+   "also": []
+  },
+  {
+   "id": "helm-s-hold",
+   "name": "Helm's Hold",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Healing monastery-town near Neverwinter, tending the afflicted under Helm's eye.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "town"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 86
+   },
+   "also": []
+  },
+  {
+   "id": "hoar",
+   "name": "Hoar",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful god of retribution; the wronged speak his name and hear thunder thrice as his answer.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 30
+   },
+   "also": []
+  },
+  {
+   "id": "icewind-dale",
+   "name": "Icewind Dale",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Frozen northern dale of Ten-Towns, where Auril's Chosen once stirred war and fell.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "north",
+    "icewind"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 99
+   },
+   "also": []
+  },
+  {
+   "id": "ilmater",
+   "name": "Ilmater",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "The Crying God who would bear all suffering himself; his priests shelter the ill and scourge torturers.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 31
+   },
+   "also": []
+  },
+  {
+   "id": "impiltur",
+   "name": "Impiltur",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Human nation of dwarves and halflings regaining wealth as the Sea of Fallen Stars rises.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "east"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 13
+   },
+   "also": []
+  },
+  {
+   "id": "independent-realms",
+   "name": "Independent Realms",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Free places between alliances: libraries, keeps, and wild lands owing no lord allegiance.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "free-lands"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 74
+   },
+   "also": []
+  },
+  {
+   "id": "ironmaster",
+   "name": "Ironmaster",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Remote dwarven hold of miners and smiths clinging to the frozen northern peaks.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "dwarves",
+    "hold"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 63
+   },
+   "also": []
+  },
+  {
+   "id": "island-kingdoms",
+   "name": "Island Kingdoms",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Realms off Faerun's west coast, from nearby havens to far symbolic isles and southern pirate dens.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "isles"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 67
+   },
+   "also": []
+  },
+  {
+   "id": "istishia",
+   "name": "Istishia",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral god of water and the deeps; Tempest clerics honor the breaking wave.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 22
+   },
+   "also": []
+  },
+  {
+   "id": "jergal",
+   "name": "Jergal",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful scribe of the dead recording every ending; Knowledge and Death clerics keep his scroll-skull.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 31
+   },
+   "also": []
+  },
+  {
+   "id": "kara-tur",
+   "name": "Kara-Tur",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Far eastern continent past the Hordelands: empires of Shou Lung, Kozakura, and Wa, rich in spice and silk.",
+   "details": [],
+   "tags": [
+    "kara-tur",
+    "east"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 15
+   },
+   "also": []
+  },
+  {
+   "id": "kelemvor",
+   "name": "Kelemvor",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful god of the dead and clean judgment; Death clerics weigh souls on his skeletal scales.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 32
+   },
+   "also": []
+  },
+  {
+   "id": "khelben-blackstaff",
+   "name": "Khelben Blackstaff",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Late archmage who split the Harpers to found the harsher Moonstars with wife Laeral.",
+   "details": [],
+   "tags": [
+    "npc",
+    "harpers",
+    "mage"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   },
+   "also": []
+  },
+  {
+   "id": "king-grauman",
+   "name": "King Grauman",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Good King of Hartsvale on the Alabaster Throne, keeping peace between humans and giants.",
+   "details": [],
+   "tags": [
+    "npc",
+    "hartsvale"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 85
+   },
+   "also": []
+  },
+  {
+   "id": "king-jarant",
+   "name": "King Jarant",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Serpent king of Najara proclaiming sovereignty and sending ambassadors across the North.",
+   "details": [],
+   "tags": [
+    "npc",
+    "najara"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 90
+   },
+   "also": []
+  },
+  {
+   "id": "kossuth",
+   "name": "Kossuth",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral god of fire cleansing and craving; Light clerics bear the flame.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 22
+   },
+   "also": []
+  },
+  {
+   "id": "lady-morwen",
+   "name": "Lady Morwen",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Capable Duchess of Daggerford, less amiable but abler than her late brother Maldwyn.",
+   "details": [],
+   "tags": [
+    "npc",
+    "daggerford"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 48
+   },
+   "also": []
+  },
+  {
+   "id": "laeral-silverhand",
+   "name": "Laeral Silverhand",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Open Lord of Waterdeep and Chosen of Mystra, returned from seeming death to steady the city.",
+   "details": [],
+   "tags": [
+    "npc",
+    "waterdeep"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 8
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 56
+    }
+   ]
+  },
+  {
+   "id": "lathander",
+   "name": "Lathander",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral good god of dawn and new beginnings; Life and Light faithful greet his sunrise road.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 33
+   },
+   "also": []
+  },
+  {
+   "id": "leira",
+   "name": "Leira",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic goddess of illusion and mist; Trickery clerics vanish into her fogged triangle.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 33
+   },
+   "also": []
+  },
+  {
+   "id": "lliira",
+   "name": "Lliira",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic good goddess of joy and dance; Life clerics celebrate beneath her three stars.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 34
+   },
+   "also": []
+  },
+  {
+   "id": "longsaddle",
+   "name": "Longsaddle",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Sleepy ranching hamlet overshadowed by the wizard clan Harpell, whose magic breaks often and loudly.",
+   "details": [
+    {
+     "name": "The Harpells",
+     "text": "A sprawling clan of eccentric wizards whose mishaps shake the hamlet; their writ is final."
+    },
+    {
+     "name": "Trade",
+     "text": "Ranching country of Cadrasz, Emmert, and other families; the Gambling Golem fleeces travelers."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "village"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 49
+   },
+   "also": []
+  },
+  {
+   "id": "lost-tribes-of-the-uthgardt",
+   "name": "Lost Tribes of the Uthgardt",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Thunderbeast, Gray Wolf, Griffon, Red Pony, and Golden Eagle: tribes the North counts dead or lost.",
+   "details": [
+    {
+     "name": "Gone tribes",
+     "text": "Thunderbeast silent, Gray Wolf crusaded down, Griffon broken, Red Pony and Golden Eagle vanished."
+    }
+   ],
+   "tags": [
+    "uthgardt",
+    "tribes"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 95
+   },
+   "also": []
+  },
+  {
+   "id": "loviatar",
+   "name": "Loviatar",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful evil goddess of pain willingly borne; Death clerics kiss her barbed scourge.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 34
+   },
+   "also": []
+  },
+  {
+   "id": "luiren",
+   "name": "Luiren",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Long-lost halfling homeland, thought their race's birthplace, drowned in the Spellplague.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "south",
+    "halflings"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "luskan",
+   "name": "Luskan",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "City of Sails ruled by five pirate Ships and their High Captains, checked only by the Alliance.",
+   "details": [
+    {
+     "name": "The Ships",
+     "text": "Five pirate fellowships: Kurth holds docks, Baram fishes, Suljack raids, Taerl climbs, Rethnor guards."
+    },
+    {
+     "name": "Wards",
+     "text": "North Bank warehouses and Mirabar's compound; the Reach's homes south of the Mirar; isle forts."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "city",
+    "pirates"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 96
+   },
+   "also": []
+  },
+  {
+   "id": "magic-in-the-realms",
+   "name": "Magic in the Realms",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "From cantrips to High Magic, spellcraft suffuses life; blessings, healings, and raiseable heroes are expected.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "magic"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 19
+   },
+   "also": []
+  },
+  {
+   "id": "magic-items",
+   "name": "Magic Items",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Crafters knot the Weave's threads into objects that hold spells until called forth by any user.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "magic",
+    "items"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 19
+   },
+   "also": []
+  },
+  {
+   "id": "malar",
+   "name": "Malar",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic evil god of the blood hunt; Nature faithful fear his clawed paw.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 34
+   },
+   "also": []
+  },
+  {
+   "id": "mantol-derith",
+   "name": "Mantol-Derith",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Secret Underdark trade enclave where drow, duergar, and svirfneblin deal under truce.",
+   "details": [],
+   "tags": [
+    "underdark",
+    "trade"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 101
+   },
+   "also": []
+  },
+  {
+   "id": "marsh-of-chelimber",
+   "name": "Marsh of Chelimber",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Lizardfolk haunted marsh east of Najara, once Netherese and vampire-held, now serpent-claimed.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "marsh"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 90
+   },
+   "also": []
+  },
+  {
+   "id": "mask",
+   "name": "Mask",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic god of thieves and shadows; Trickery clerics hide behind his black mask.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 34
+   },
+   "also": []
+  },
+  {
+   "id": "menzoberranzan",
+   "name": "Menzoberranzan",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Infamous drow City of Spiders beneath the North, priestesses of Lolth ruling noble houses.",
+   "details": [],
+   "tags": [
+    "underdark",
+    "drow"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 102
+   },
+   "also": []
+  },
+  {
+   "id": "mielikki",
+   "name": "Mielikki",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral good goddess of forests and rangers; Nature clerics follow her unicorn's head.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 35
+   },
+   "also": []
+  },
+  {
+   "id": "milil",
+   "name": "Milil",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral good god of poetry and song; Light clerics sing to his leafy harp.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 35
+   },
+   "also": []
+  },
+  {
+   "id": "mintarn",
+   "name": "Mintarn",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Mercenary isle kingdom selling swords and ships to the highest Sword Coast bidder.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "isle"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 67
+   },
+   "also": []
+  },
+  {
+   "id": "mirabar",
+   "name": "Mirabar",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Rich mining city of the North, trading its ores through Luskan's harbor to the Sword Coast.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "city",
+    "trade"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 51
+   },
+   "also": []
+  },
+  {
+   "id": "mithral-hall",
+   "name": "Mithral Hall",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Legendary mithral mines and dwarven home reclaimed from darkness, jewel of the North.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "dwarves"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 64
+   },
+   "also": []
+  },
+  {
+   "id": "mulhorand",
+   "name": "Mulhorand",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Oldest living human empire, transformed when its gods manifested and stayed to rule.",
+   "details": [
+    {
+     "name": "Divine rulers",
+     "text": "Manifest demigods named Re, Anhur, Horus, Isis, Nephthys, Set, and Thoth rule directly."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "east",
+    "gods"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 13
+   },
+   "also": []
+  },
+  {
+   "id": "myrkul",
+   "name": "Myrkul",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral evil god of old death and decay; Death clerics whiten his skull.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 36
+   },
+   "also": []
+  },
+  {
+   "id": "mystra",
+   "name": "Mystra",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral good goddess of magic and keeper of the Weave; Arcana and Knowledge casters pray her stars.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 36
+   },
+   "also": []
+  },
+  {
+   "id": "mythals",
+   "name": "Mythals",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Vast living wards binding the Weave over places like Silverymoon; ruined ones warp magic unpredictably.",
+   "details": [
+    {
+     "name": "Nature",
+     "text": "Living webs of wards tied to a place that can grow, weaken, or fail catastrophically when damaged."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "magic",
+    "mythal"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 20
+   },
+   "also": []
+  },
+  {
+   "id": "najara",
+   "name": "Najara",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Serpent kingdom of yuan-ti rising around the Winding Water, preaching peace while taking slaves.",
+   "details": [
+    {
+     "name": "Court",
+     "text": "King Jarant's court in sunken Ss'khanaja: yuan-ti warlocks, green dragon Emerald Daughter, and Dhosun."
+    },
+    {
+     "name": "Trade",
+     "text": "An economy built on slavery; neighbors warned the serpents mean conquest, not peace."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "yuan-ti"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 89
+   },
+   "also": []
+  },
+  {
+   "id": "neverwinter",
+   "name": "Neverwinter",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Scarred Jewel of the North rebuilding under Neverember, torn between militias and mercenaries.",
+   "details": [
+    {
+     "name": "Lord Protector",
+     "text": "Dagult Neverember holds a contested rule as neighborhoods arm their own militias."
+    },
+    {
+     "name": "Hope",
+     "text": "With the Chasm closed and Gauntlgrym restored, craftfolk dream of the City of Skilled Hands again."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "city"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 52
+   },
+   "also": []
+  },
+  {
+   "id": "note-to-the-dm-making-the-realms-yours",
+   "name": "Note to the DM: Making the Realms Yours",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "The book's details are starting points; change threats and rulers to surprise players and fit events.",
+   "details": [],
+   "tags": [
+    "advice",
+    "dm"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 45
+   },
+   "also": []
+  },
+  {
+   "id": "oghma",
+   "name": "Oghma",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral god of knowledge and invention; his blank scroll inspires every bard and sage.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 36
+   },
+   "also": []
+  },
+  {
+   "id": "orcs-of-many-arrows",
+   "name": "Orcs of Many-Arrows",
+   "kind": "creature-lore",
+   "setting": "forgotten-realms",
+   "summary": "Orc kingdom whose war with the Silver Marches broke the alliance and bloodied the North.",
+   "details": [],
+   "tags": [
+    "orcs",
+    "many-arrows"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 9
+   },
+   "also": []
+  },
+  {
+   "id": "orlumbor",
+   "name": "Orlumbor",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Windy shipbuilding isle off the coast, famed for its vessels and sea-captains.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "isle"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 71
+   },
+   "also": []
+  },
+  {
+   "id": "peoples-of-the-underdark",
+   "name": "Peoples of the Underdark",
+   "kind": "culture",
+   "setting": "forgotten-realms",
+   "summary": "Deep gnomes, gray dwarves, and drow share the lightless deeps beneath the North in wary hatred.",
+   "details": [
+    {
+     "name": "Svirfneblin",
+     "text": "Deep gnomes of Blingdenstone, delvers and gem-cutters."
+    },
+    {
+     "name": "Duergar",
+     "text": "Gray dwarves of Gracklstugh, slavers and smiths."
+    },
+    {
+     "name": "Drow",
+     "text": "Dark elves of Menzoberranzan beneath Lolth's priestesses."
+    }
+   ],
+   "tags": [
+    "underdark",
+    "peoples"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 100
+   },
+   "also": []
+  },
+  {
+   "id": "rashemen",
+   "name": "Rashemen",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Harsh cold northern nation of hardy folk, long-standing enemy of its wicked neighbors.",
+   "details": [
+    {
+     "name": "Rule",
+     "text": "Fiercely traditional land guided by its Iron Lord, Mangan Uruk, and warrior stoicism."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "east",
+    "nation"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 13
+   },
+   "also": []
+  },
+  {
+   "id": "regions-of-the-realms",
+   "name": "Regions of the Realms",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Collective names like the Cold Lands and Old Empires group Faerun's nations; usage varies by speaker.",
+   "details": [
+    {
+     "name": "Named groupings",
+     "text": "Cold Lands, Heartlands, Lands of Intrigue (Empires of the Sands), and Old Empires are common shorthand."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "geography"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "religion-in-the-realms",
+   "name": "Religion in the Realms",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Common folk lean on gods more than wizards; overlapping pantheons color every culture's daily life.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "religion"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 20
+   },
+   "also": []
+  },
+  {
+   "id": "religious-institutions",
+   "name": "Religious Institutions",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Shrines, ordained priesthoods, and communion by prayer and song; rulers sometimes persecute rival faiths.",
+   "details": [
+    {
+     "name": "Shrines",
+     "text": "Modest roadside wells or chapels kept by locals and visited by traveling priests."
+    },
+    {
+     "name": "Priesthood",
+     "text": "A vocation taught by apprenticeship and sealed with ordination rites."
+    },
+    {
+     "name": "Persecution",
+     "text": "Tyrants may ban temples or outlaw worship of gods like Torm to choke rebellion."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "religion"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 21
+   },
+   "also": []
+  },
+  {
+   "id": "ruined-kingdoms-of-the-north",
+   "name": "Ruined Kingdoms of the North",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Today's North is built atop fallen kingdoms of elves, dwarves, and Netherese archmages.",
+   "details": [
+    {
+     "name": "Fallen realms",
+     "text": "Eaerlann, Illefarn, Athalantar, Phalorm, the Kingdom of Man, and Netheril lie beneath today's towns."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "history",
+    "ruins"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 49
+   },
+   "also": []
+  },
+  {
+   "id": "savras",
+   "name": "Savras",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful god of divination and truth-seeing fate; Arcana and Knowledge seers gaze into his many-eyed orb.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 37
+   },
+   "also": []
+  },
+  {
+   "id": "selune",
+   "name": "Selune",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic good moon goddess guiding sailors and wanderers; her star-ringed eyes watch the night.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 37
+   },
+   "also": []
+  },
+  {
+   "id": "sembia",
+   "name": "Sembia",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Mercantile power shaking off Netherese subjugation, fast becoming an economic force again.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "east",
+    "trade"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 13
+   },
+   "also": []
+  },
+  {
+   "id": "shar",
+   "name": "Shar",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral evil goddess of darkness and loss, Selune's twin; her black disk promises forgetting.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 37
+   },
+   "also": []
+  },
+  {
+   "id": "silvanus",
+   "name": "Silvanus",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral god of wild untamed nature; Nature clerics and druids guard his oak leaf.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 38
+   },
+   "also": []
+  },
+  {
+   "id": "silverymoon",
+   "name": "Silverymoon",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Gem of the North, city of wards and learning under its high mages, diminished yet defiant.",
+   "details": [
+    {
+     "name": "Rule",
+     "text": "High Mage Taern Hornblade governs; Lord Methrammar Aerasume holds the High Palace."
+    },
+    {
+     "name": "Defense",
+     "text": "Knights in Silver patrol; the city shelters Harpers despite recent war and Marches' fall."
+    },
+    {
+     "name": "Alustriel",
+     "text": "The long-ruling High Lady, reported dead, is rumored alive and active again."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "city",
+    "magic"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 54
+   },
+   "also": []
+  },
+  {
+   "id": "special-calendar-days",
+   "name": "Special Calendar Days",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Every faith keeps its own festivals, from Midwinter courts to Shieldmeet's quadrennial open council.",
+   "details": [
+    {
+     "name": "Festivals",
+     "text": "Midwinter, Greengrass, Midsummer, Shieldmeet every four years, Highharvestide, and Feast of the Moon."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "calendar"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 15
+   },
+   "also": []
+  },
+  {
+   "id": "sundabar",
+   "name": "Sundabar",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Fortified dwarf-human trade city guarding the passroads of the North.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "city"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 65
+   },
+   "also": []
+  },
+  {
+   "id": "sune",
+   "name": "Sune",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic good goddess of love and beauty; Life and Light faithful adore her shining face.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 38
+   },
+   "also": []
+  },
+  {
+   "id": "supernatural-powers-and-psionics",
+   "name": "Supernatural Powers and Psionics",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Inborn gifts, monk disciplines, and psionics work like magic but apart from the Weave's threads.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "magic",
+    "psionics"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 19
+   },
+   "also": []
+  },
+  {
+   "id": "szass-tam",
+   "name": "Szass Tam",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Ancient lich lord of Thay who raised undeath to a way of life and eyes the world beyond.",
+   "details": [],
+   "tags": [
+    "npc",
+    "thay",
+    "lich"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 14
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 160
+    }
+   ]
+  },
+  {
+   "id": "taern-hornblade",
+   "name": "Taern Hornblade",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "High Mage of Silverymoon and Alliance councilor, guiding the Gem through its diminishment.",
+   "details": [],
+   "tags": [
+    "npc",
+    "silverymoon"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 8
+   },
+   "also": []
+  },
+  {
+   "id": "talona",
+   "name": "Talona",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic evil goddess of poison and disease; Death clerics weep her three teardrops.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 39
+   },
+   "also": []
+  },
+  {
+   "id": "talos",
+   "name": "Talos",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic evil storm god of destruction; Tempest clerics shake at his three lightning bolts.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 39
+   },
+   "also": []
+  },
+  {
+   "id": "tempus",
+   "name": "Tempus",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Neutral god of war honored fairly by all sides; his flaming sword teaches that battle oppresses equally.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 39
+   },
+   "also": []
+  },
+  {
+   "id": "tethyr",
+   "name": "Tethyr",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Feudal southern realm under Queen Anais, seasoned by noble intrigue and royal murder.",
+   "details": [
+    {
+     "name": "Rule",
+     "text": "Feudal realm under Queen Anais in Darromar, commanding dukes who command counts."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "south",
+    "nation"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "thavus-kreeg",
+   "name": "Thavus Kreeg",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Priest of Torm serving as Elturgard's High Observer, hiring adventurers for the nation.",
+   "details": [],
+   "tags": [
+    "npc",
+    "elturgard"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 81
+   },
+   "also": []
+  },
+  {
+   "id": "thay",
+   "name": "Thay",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Ancient concentration of magical might ruled by the lich Szass Tam and his Red Wizards.",
+   "details": [
+    {
+     "name": "Szass Tam",
+     "text": "Ancient lich ruler who promoted undeath as existence with boundless possibility."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "east",
+    "magic"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 14
+   },
+   "also": []
+  },
+  {
+   "id": "the-afterlife",
+   "name": "The Afterlife",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "The dead are judged and claimed by gods; the faithless face grim fates, so funerals matter deeply.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "religion"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 21
+   },
+   "also": []
+  },
+  {
+   "id": "the-age-of-humanity",
+   "name": "The Age of Humanity",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "With elves and dwarves faded, humans spread across Faerun and raised Netheril and the great cities.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "history"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 17
+   },
+   "also": []
+  },
+  {
+   "id": "the-cold-lands",
+   "name": "The Cold Lands",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Damara, Narfell, Sossal, and Vaasa near the Great Glacier: harsh northern realms.",
+   "details": [
+    {
+     "name": "Usurper",
+     "text": "In Damara, King Yarin Frostmantle holds the Dragonbane throne amid grumbling tyranny."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "north"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "the-crown-wars",
+   "name": "The Crown Wars",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Thirteen millennia ago Aryvandaar and Miyeritar went to war; Ilythiir's dark elves unleashed demons.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "history",
+    "elves"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 17
+   },
+   "also": []
+  },
+  {
+   "id": "the-dalelands",
+   "name": "The Dalelands",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Independent human dales whose folk prize untroubled lives and reward those serving the common good.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "east"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 13
+   },
+   "also": []
+  },
+  {
+   "id": "the-days-of-thunder",
+   "name": "The Days of Thunder",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Tens of millennia past, reptilian, amphibian, and avian creator races built empires and warred.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "history"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 16
+   },
+   "also": []
+  },
+  {
+   "id": "the-descent-of-the-drow",
+   "name": "The Descent of the Drow",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Corellon cursed the dark elves for the Crown Wars, driving them from sunlight into the Underdark.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "history",
+    "drow"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 17
+   },
+   "also": []
+  },
+  {
+   "id": "the-drow-pantheon",
+   "name": "The Drow Pantheon",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Spider Queen Lolth dominates; exiles honor Eilistraee's moonlit song and Vhaeraun's thievery.",
+   "details": [
+    {
+     "name": "Gods named",
+     "text": "Eilistraee, Kiaransalee, Lolth, Selvetarm, and Vhaeraun."
+    }
+   ],
+   "tags": [
+    "drow",
+    "pantheon"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 24
+   },
+   "also": []
+  },
+  {
+   "id": "the-dwarven-pantheon",
+   "name": "The Dwarven Pantheon",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Moradin's clan of makers, guardians, and wanderers, shadowed by duergar gods of toil and conquest.",
+   "details": [
+    {
+     "name": "Gods named",
+     "text": "Moradin, Berronar, Clangeddin, Dugmaren, Dumathoin, Vergadain, and duergar powers Laduguer and Deep Duerra."
+    }
+   ],
+   "tags": [
+    "dwarves",
+    "pantheon"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 23
+   },
+   "also": []
+  },
+  {
+   "id": "the-elven-pantheon",
+   "name": "The Elven Pantheon",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Corellon's Seldarine of art, magic, and wild freedom, from archery to dreams and vengeance.",
+   "details": [
+    {
+     "name": "Gods named",
+     "text": "Corellon, Aerdrie, Angharradh, Deep Sashelas, Erevan, Fenmarel, Hanali, Labelas, Rillifane, Sehanine, Shevarash, Solonor."
+    }
+   ],
+   "tags": [
+    "elves",
+    "pantheon"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 24
+   },
+   "also": []
+  },
+  {
+   "id": "the-emerald-enclave",
+   "name": "The Emerald Enclave",
+   "kind": "faction",
+   "setting": "forgotten-realms",
+   "summary": "Loose confederation of druid circles founded in the Vilhon Reach, keeping the wilds balanced against civilization.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "faction",
+    "druids"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 128
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 148
+    }
+   ]
+  },
+  {
+   "id": "the-faerunian-pantheon",
+   "name": "The Faerunian Pantheon",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Nearly fifty human gods spanning every alignment and domain, tabled with symbols for clerics' choices.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "pantheon"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 22
+   },
+   "also": []
+  },
+  {
+   "id": "the-fields-of-the-dead",
+   "name": "The Fields of the Dead",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Battle-strewn plains south of the Winding Water where armies and adventurers lie unburied.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "battlefield"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 84
+   },
+   "also": []
+  },
+  {
+   "id": "the-first-flowering",
+   "name": "The First Flowering",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Elves and dwarves raised the first great nations and held them against orc hordes.",
+   "details": [
+    {
+     "name": "Elven nations",
+     "text": "Aryvandaar, Ardeep, and Ilythiir rose; Illefarn held the Sword Coast to the Spine."
+    },
+    {
+     "name": "Delzoun",
+     "text": "Dwarf clans united under their forge-founder from the Ice Mountains to the North."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "history"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 17
+   },
+   "also": []
+  },
+  {
+   "id": "the-first-sundering",
+   "name": "The First Sundering",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Hundreds of elf high mages joined to cast a world-shaping spell with terrible lasting cost.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "history",
+    "elves"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 17
+   },
+   "also": []
+  },
+  {
+   "id": "the-forest-of-wyrms",
+   "name": "The Forest of Wyrms",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Serpent-infested woodland west of Najara, drawing ophidian things to its ancient ruins.",
+   "details": [
+    {
+     "name": "Dangers",
+     "text": "Ruined Ss'thar'tiss'sun temple-city, the Cowled Serpents' shrine, and lich-haunted Thlohtzin."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "forest"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 91
+   },
+   "also": []
+  },
+  {
+   "id": "the-gods-of-faerun",
+   "name": "The Gods of Faerun",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "A crowded, city-like pantheon; humans also honor nonhuman gods and local powers beside it.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "religion",
+    "pantheon"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 24
+   },
+   "also": []
+  },
+  {
+   "id": "the-gods-of-mulhorand",
+   "name": "The Gods of Mulhorand",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Old Empire demigods, heirs of enslaved world-walkers who overthrew the Imaskari and stayed to rule.",
+   "details": [],
+   "tags": [
+    "mulhorand",
+    "gods"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 42
+   },
+   "also": []
+  },
+  {
+   "id": "the-great-cities",
+   "name": "The Great Cities",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "After Netheril fell, Sword Coast cities like Illusk rose along the Trade Way; Dalelands pact sealed peace.",
+   "details": [
+    {
+     "name": "Neverwinter",
+     "text": "Founded as Eigersstor in 87 DR on the River Raurin; Illusk and others rose along the Trade Way."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "history",
+    "cities"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 17
+   },
+   "also": []
+  },
+  {
+   "id": "the-halfling-pantheon",
+   "name": "The Halfling Pantheon",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Yondalla's hearth-loving family guarding home, harvest, luck, and the quiet dead.",
+   "details": [
+    {
+     "name": "Gods named",
+     "text": "Yondalla, Arvoreen, Brandobaris, Cyrrollalee, Sheela Peryroyl, Urogalan."
+    }
+   ],
+   "tags": [
+    "halflings",
+    "pantheon"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 24
+   },
+   "also": []
+  },
+  {
+   "id": "the-harpers",
+   "name": "The Harpers",
+   "kind": "faction",
+   "setting": "forgotten-realms",
+   "summary": "Millennia-old secret network of bards and agents working behind the scenes for good.",
+   "details": [
+    {
+     "name": "College of Fochlucan",
+     "text": "Reopened bardic college northeast of Silverymoon, allied with but separate from the Harpers."
+    },
+    {
+     "name": "The Moonstars",
+     "text": "Khelben and Laeral's harsher splinter order, now mostly gone after his death."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "faction"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 124
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 148
+    }
+   ]
+  },
+  {
+   "id": "the-high-forest",
+   "name": "The High Forest",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Ancient elven woodland heart of the North, sheltering Tree Ghosts, wild magic, and old ruins.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "forest"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 87
+   },
+   "also": []
+  },
+  {
+   "id": "the-high-moor",
+   "name": "The High Moor",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Bleak haunted uplands of lost kingdoms, crawling with monsters between the forests.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "moor"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 87
+   },
+   "also": []
+  },
+  {
+   "id": "the-hordelands",
+   "name": "The Hordelands",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Former Endless Wastes renamed for the vast Tuigan horde that once thundered across them.",
+   "details": [
+    {
+     "name": "The Golden Way",
+     "text": "Trade road running through the steppe into Kara-Tur; Thesk is its western terminus."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "east",
+    "steppe"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 13
+   },
+   "also": []
+  },
+  {
+   "id": "the-lake-of-steam",
+   "name": "The Lake of Steam",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Far southern inland sea tainted by volcanism, ringed by contested and exotic shores.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "south"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "the-legend-of-knucklebones-skull-bowling-and-the-empty-throne",
+   "name": "The Legend of Knucklebones, Skull Bowling, and the Empty Throne",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "A beloved Northland tale of dice, skulls, and a throne no claimant dares fill.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "legend"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 32
+   },
+   "also": []
+  },
+  {
+   "id": "the-legend-of-tyche-and-her-twin-daughters",
+   "name": "The Legend of Tyche and Her Twin Daughters",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Old tale of luck-goddess Tyche sundered into benign Tymora and spiteful Beshaba.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "legend",
+    "gods"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 41
+   },
+   "also": []
+  },
+  {
+   "id": "the-lords-alliance",
+   "name": "The Lords' Alliance",
+   "kind": "faction",
+   "setting": "forgotten-realms",
+   "summary": "A century-old pact of northern rulers keeping trade safe, Luskan checked, and cities cooperating.",
+   "details": [
+    {
+     "name": "Council",
+     "text": "Laeral Silverhand, Dagult Neverember, Taern Hornblade, and Ulder Ravengard sit among its lords."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "faction"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 44
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 148
+    }
+   ]
+  },
+  {
+   "id": "the-moonsea",
+   "name": "The Moonsea",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Shores of swift-rising trade cities, mercenaries, and the ruins of Zhentil Keep and the Citadel of the Raven.",
+   "details": [
+    {
+     "name": "Zhentil Keep",
+     "text": "Fallen Zhentarim stronghold whose ruins mark the Black Network's old grip on the region."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "east"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 13
+   },
+   "also": []
+  },
+  {
+   "id": "the-moonshaes",
+   "name": "The Moonshaes",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Mist-cloaked isles of the Ffolk and their Earthmother faith, assailed by Northlander raiders.",
+   "details": [
+    {
+     "name": "The Ffolk",
+     "text": "Native islanders revering the Earthmother at sacred moonwell pools."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "isles"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 68
+   },
+   "also": []
+  },
+  {
+   "id": "the-moonstars",
+   "name": "The Moonstars",
+   "kind": "organization",
+   "setting": "forgotten-realms",
+   "summary": "Khelben Blackstaff's pragmatic splinter of the Harpers, willing to use evil tools for good ends.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "faction"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 160
+    }
+   ]
+  },
+  {
+   "id": "the-northlander-isles",
+   "name": "The Northlander Isles",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Wind-scoured home isles of the Northlander raiders who harry the Sword Coast.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "isles"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 70
+   },
+   "also": []
+  },
+  {
+   "id": "the-ogres-of-hartsvale",
+   "name": "The Ogres of Hartsvale",
+   "kind": "creature-lore",
+   "setting": "forgotten-realms",
+   "summary": "Many ogre tribes infest Hartsvale's peaks, inexplicably thick even for the giant-haunted North.",
+   "details": [],
+   "tags": [
+    "ogres",
+    "hartsvale"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 85
+   },
+   "also": []
+  },
+  {
+   "id": "the-order-of-the-gauntlet",
+   "name": "The Order of the Gauntlet",
+   "kind": "faction",
+   "setting": "forgotten-realms",
+   "summary": "Young knightly order standing against evil much like the Harpers, but with open steel.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "faction"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 148
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 32
+    }
+   ]
+  },
+  {
+   "id": "the-pereghost",
+   "name": "The Pereghost",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Masked dark knight rebuilding the Zhentarim from Darkhold; even his agents whisper he endures.",
+   "details": [],
+   "tags": [
+    "npc",
+    "zhentarim"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 79
+   },
+   "also": []
+  },
+  {
+   "id": "the-present-age",
+   "name": "The Present Age",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Four and a half centuries since Waterdeep's Lords rose; the last 150 years shook the world thrice.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "history"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 18
+   },
+   "also": []
+  },
+  {
+   "id": "the-red-knight",
+   "name": "The Red Knight",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful goddess of strategy and clever war; War clerics study her star-eyed lance-piece.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 37
+   },
+   "also": []
+  },
+  {
+   "id": "the-return-of-netheril",
+   "name": "The Return of Netheril",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "In 1374 DR the floating city of Thultanthar, called Shade, returned from long exile.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "history",
+    "netheril"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 18
+   },
+   "also": []
+  },
+  {
+   "id": "the-rise-and-fall-of-netheril",
+   "name": "The Rise and Fall of Netheril",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Fishing villages became a three-thousand-year magical empire until Karsus's Folly destroyed it.",
+   "details": [
+    {
+     "name": "Karsus",
+     "text": "The mighty mage tried to seize the Weave and become a god; his failure killed the goddess of magic."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "history",
+    "netheril"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 17
+   },
+   "also": []
+  },
+  {
+   "id": "the-savage-frontier",
+   "name": "The Savage Frontier",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "The wilder half of the North beyond the settled Heartlands: ruins, monsters, and free towns.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "north",
+    "frontier"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 8
+   },
+   "also": []
+  },
+  {
+   "id": "the-second-sundering",
+   "name": "The Second Sundering",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "A century after the Spellplague, gods-touched Chosen rose, Abeir and Toril parted, and wars closed by 1489.",
+   "details": [
+    {
+     "name": "Chosen",
+     "text": "Mortals touched by gods gained strange powers; Bhaal was reborn in Baldur's Gate in 1482 DR."
+    },
+    {
+     "name": "Aftermath",
+     "text": "Quakes, plagues, and a lengthened 1487-88 ended with the Silver Marches disbanded in 1488."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "history"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 18
+   },
+   "also": []
+  },
+  {
+   "id": "the-serpent-hills",
+   "name": "The Serpent Hills",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Desolate red-clay hills and treacherous ravines between the High Moor and the Forest of Wyrms.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "hills"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 90
+   },
+   "also": []
+  },
+  {
+   "id": "the-shifting-of-the-seasons",
+   "name": "The Shifting of the Seasons",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "When Abeir and Toril parted in 1487-88 DR, solstices slipped; priests debate moving feast days.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "calendar"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 16
+   },
+   "also": []
+  },
+  {
+   "id": "the-southern-isles",
+   "name": "The Southern Isles",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Far southern isles of mystery: hidden Nimbral, drowned Lantan, and pirate-choked waters.",
+   "details": [
+    {
+     "name": "Nimbral",
+     "text": "Secretive isle of archmage illusionists that once vanished entirely."
+    },
+    {
+     "name": "Lantan",
+     "text": "Drowned isle of artifice, seen and gone by sailors' tales."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "isles"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 71
+   },
+   "also": []
+  },
+  {
+   "id": "the-spellplague",
+   "name": "The Spellplague",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "In 1385 DR Cyric and Shar murdered Mystra; blue fire reshaped nations and maddened spellcasters.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "history"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 18
+   },
+   "also": []
+  },
+  {
+   "id": "the-sword-coast-and-the-north",
+   "name": "The Sword Coast and the North",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Narrow coastal band along the Sea of Swords; the broader North spans everything north of Amn.",
+   "details": [
+    {
+     "name": "The Lords' Alliance",
+     "text": "Confederation of northern settlements keeping trade roads safe from larger powers."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "north"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 8
+   },
+   "also": []
+  },
+  {
+   "id": "the-time-of-troubles",
+   "name": "The Time of Troubles",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "In 1358 DR the gods were cast down to walk Faerun as mortals until the crisis passed.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "history",
+    "gods"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 18
+   },
+   "also": []
+  },
+  {
+   "id": "the-trielta-hills",
+   "name": "The Trielta Hills",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Rolling gnome and halfling hills hiding gold fevers that locals call brain-sickness.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "hills"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 91
+   },
+   "also": []
+  },
+  {
+   "id": "the-trollclaws",
+   "name": "The Trollclaws",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Jagged troll-haunted tors rising where the Evermoors drain toward the coast.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "trolls"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 84
+   },
+   "also": []
+  },
+  {
+   "id": "the-underdark",
+   "name": "The Underdark",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Lightless cavern-realm beneath Faerun holding drow, duergar, and deep-gnome cities.",
+   "details": [
+    {
+     "name": "Capture",
+     "text": "Slavers drag surfacers below; escape through Mantol-Derith's truce-light is the best hope."
+    },
+    {
+     "name": "Escape",
+     "text": "Escaped slaves fleeing upward face drow hunters, duergar patrols, and lightless hunger."
+    }
+   ],
+   "tags": [
+    "underdark"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 100
+   },
+   "also": []
+  },
+  {
+   "id": "the-uthgardt",
+   "name": "The Uthgardt",
+   "kind": "culture",
+   "setting": "forgotten-realms",
+   "summary": "Thunder-worshipping barbarian tribes of the North, children of hero Uthgar, hunting and raiding free.",
+   "details": [
+    {
+     "name": "Tribes",
+     "text": "Blue Bear, Black Lion, Red Tiger, Sky Pony, Tree Ghost, Great Worm, Black Raven, and Elk endure."
+    },
+    {
+     "name": "Ways",
+     "text": "Elk-and-rothe hunters turned raiders; ancestor mounds mark Uthgar's victories; magic is distrusted."
+    }
+   ],
+   "tags": [
+    "uthgardt",
+    "culture"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 93
+   },
+   "also": []
+  },
+  {
+   "id": "the-weave",
+   "name": "The Weave",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Unseen threads of magic running through all things; Mystra keeps and tends them.",
+   "details": [
+    {
+     "name": "Mystra",
+     "text": "The goddess is the Weave's keeper; all three incarnations tended its threads."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "magic",
+    "weave"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 19
+   },
+   "also": []
+  },
+  {
+   "id": "the-western-heartlands",
+   "name": "The Western Heartlands",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "The more settled eastern half of the North: city-states, farmlands, and trade roads.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "north"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 8
+   },
+   "also": []
+  },
+  {
+   "id": "the-zhentarim",
+   "name": "The Zhentarim",
+   "kind": "faction",
+   "setting": "forgotten-realms",
+   "summary": "The Black Network, broken then rebuilt under the Pereghost as reliable-seeming mercenaries with hidden fangs.",
+   "details": [
+    {
+     "name": "The Pereghost",
+     "text": "Masked dark knight whose loyalists rebuilt the network on sterling service."
+    },
+    {
+     "name": "Darkhold",
+     "text": "Their impregnable fortress with Storm Watch soldiers and giant-built gates."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "faction"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 79
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 148
+    }
+   ]
+  },
+  {
+   "id": "thesk",
+   "name": "Thesk",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Gateway to the East where the Golden Way begins; locals still bear marks of the old Tuigan war.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "east",
+    "trade"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 14
+   },
+   "also": []
+  },
+  {
+   "id": "thornhold",
+   "name": "Thornhold",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "grim fortress guarding the northern passes, heir to Delzoun's martial watch.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "fortress"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 66
+   },
+   "also": []
+  },
+  {
+   "id": "time-in-the-realms",
+   "name": "Time in the Realms",
+   "kind": "history",
+   "setting": "forgotten-realms",
+   "summary": "Nearly all Faerun uses Harptos's calendar: twelve months of thirty days plus feast days.",
+   "details": [
+    {
+     "name": "Calendar of Harptos",
+     "text": "365 days: twelve thirty-day months joined by five annual holidays."
+    },
+    {
+     "name": "Keeping Time from Day to Day",
+     "text": "Few track hours beyond morning or sunset; rare mismatched clocks serve only the rich."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "calendar"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 15
+   },
+   "also": []
+  },
+  {
+   "id": "toril",
+   "name": "Toril",
+   "kind": "setting",
+   "setting": "forgotten-realms",
+   "summary": "Vast world of immense peoples and deep history; most Sword Coast folk know little beyond Faerun.",
+   "details": [],
+   "tags": [
+    "toril",
+    "world"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 10
+   },
+   "also": []
+  },
+  {
+   "id": "torm",
+   "name": "Torm",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "The Loyal Fury, Tyr's good right hand; his fortress-temples shelter all who uphold duty.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 40
+   },
+   "also": []
+  },
+  {
+   "id": "turmish",
+   "name": "Turmish",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Nation of trading cities on the Sea of Fallen Stars' southern shore, led by merchant representatives.",
+   "details": [
+    {
+     "name": "Rule",
+     "text": "Nation of mercantile cities governed by its Assembly of Stars on the Inner Sea's south shore."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "east",
+    "trade"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 14
+   },
+   "also": []
+  },
+  {
+   "id": "tymanther",
+   "name": "Tymanther",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Dragonborn nation carved from old Unther's lands, holding firm martial traditions by two seas.",
+   "details": [
+    {
+     "name": "Dragonborn",
+     "text": "Martial dragonborn hold Alamber Sea and Ash Lake lands; many serve abroad as famed mercenaries."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "east",
+    "dragonborn"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 14
+   },
+   "also": []
+  },
+  {
+   "id": "tymora",
+   "name": "Tymora",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lady Luck, Tyche's kind daughter; gamblers and adventurers trust her face-up coin.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 40
+   },
+   "also": []
+  },
+  {
+   "id": "tyr",
+   "name": "Tyr",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Lawful god of justice and sacrifice; War clerics weigh oaths on his warhammer scales.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 41
+   },
+   "also": []
+  },
+  {
+   "id": "ulder-ravengard",
+   "name": "Ulder Ravengard",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Marshal of Baldur's Gate and Alliance councilor, lending the Flaming Fist's weight to the North.",
+   "details": [],
+   "tags": [
+    "npc",
+    "baldurs-gate"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 8
+   },
+   "also": []
+  },
+  {
+   "id": "umberlee",
+   "name": "Umberlee",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Cruel sea goddess; coastal shrines and sailors' flower offerings beg her to spare their ships.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 41
+   },
+   "also": []
+  },
+  {
+   "id": "unther",
+   "name": "Unther",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Ancient land returned from another world, now driven by Gilgeam's vow to crush Tymanther.",
+   "details": [
+    {
+     "name": "Gilgeam",
+     "text": "Returned god-king demanding full restoration of Unther's glory at Tymanther's expense."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "east"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 15
+   },
+   "also": []
+  },
+  {
+   "id": "uthgardt-lands",
+   "name": "Uthgardt Lands",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Hunting grounds claimed around each tribe's ancestral mound, rarely reaching south of the High Forest.",
+   "details": [],
+   "tags": [
+    "uthgardt",
+    "lands"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 93
+   },
+   "also": []
+  },
+  {
+   "id": "valkur",
+   "name": "Valkur",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Chaotic good Northlander god of sailors; Tempest and War crews pray his cloud and bolts.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 22
+   },
+   "also": []
+  },
+  {
+   "id": "warlock-s-crypt",
+   "name": "Warlock's Crypt",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "Fallen Netherese enclave of black towers where the Shadow King and his liches brood.",
+   "details": [
+    {
+     "name": "Defenses",
+     "text": "Undead of all kinds, rival liches, and layered spell-wards; the Shadow King keeps the heart."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "ruin",
+    "undead"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 95
+   },
+   "also": []
+  },
+  {
+   "id": "waterdeep",
+   "name": "Waterdeep",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "City of Splendors on its deep harbor, returned under Laeral Silverhand and mending after war.",
+   "details": [
+    {
+     "name": "Rule",
+     "text": "Open Lord Laeral Silverhand reigns with masked lords; noble houses scheme beneath them."
+    },
+    {
+     "name": "Wards",
+     "text": "Castle Ward holds power, Dock Ward holds trade, and each ward keeps its own character."
+    }
+   ],
+   "tags": [
+    "sword-coast",
+    "city"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 56
+   },
+   "also": []
+  },
+  {
+   "id": "waukeen",
+   "name": "Waukeen",
+   "kind": "deity",
+   "setting": "forgotten-realms",
+   "summary": "Our Lady of Gold, the Merchant's Friend; her guildhall-temples double as trade consortiums.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "deity"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 42
+   },
+   "also": []
+  },
+  {
+   "id": "weave-affecting-magic",
+   "name": "Weave-Affecting Magic",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Some spells perceive or unravel the Weave; dead-magic voids and wild-magic tangles dot the world.",
+   "details": [
+    {
+     "name": "Known effects",
+     "text": "Detect Magic reads the Weave; Dispel unravels it; antimagic, dead-magic, and wild-magic zones warp it."
+    }
+   ],
+   "tags": [
+    "faerun",
+    "magic"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 20
+   },
+   "also": []
+  },
+  {
+   "id": "westgate",
+   "name": "Westgate",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "Dismal city of shady employment and hired blades, a warning of where coin-ruled cities end.",
+   "details": [],
+   "tags": [
+    "faerun",
+    "east",
+    "city"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 15
+   },
+   "also": []
+  },
+  {
+   "id": "yartar",
+   "name": "Yartar",
+   "kind": "settlement",
+   "setting": "forgotten-realms",
+   "summary": "River town of the Dessarin valley, known for its fairs, mercenaries, and shield-maidens.",
+   "details": [],
+   "tags": [
+    "sword-coast",
+    "town"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 58
+   },
+   "also": []
+  },
+  {
+   "id": "zakhara",
+   "name": "Zakhara",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "Lands of Fate far south past Calimshan and Chult, girt by pirate-thick waters.",
+   "details": [],
+   "tags": [
+    "zakharra",
+    "south"
+   ],
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 15
+   },
+   "also": []
+  }
+ ]
+}

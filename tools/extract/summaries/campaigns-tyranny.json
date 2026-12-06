@@ -1,0 +1,2162 @@
+{
+ "hoard": {
+  "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+  "title": "Hoard of the Dragon Queen",
+  "levelRange": "1-8",
+  "premise": "The Cult of the Dragon, led by Wyrmspeaker Severin, raids and plunders the Sword Coast to build a vast treasure hoard for the dragon goddess Tiamat, whose return from the Nine Hells the cult seeks. The heroes chase the cult's stolen treasure from the burning town of Greenest, through a raiders' camp and hatchery, along a caravan road north, to a murky castle and a flying fortress in the clouds.",
+  "villains": [
+   {
+    "name": "Severin Silrajin",
+    "role": "Wyrmspeaker, cult leader",
+    "summary": "Calishite leader of the Cult of the Dragon who united its factions behind a plan to free Tiamat using five dragon masks and a colossal treasure hoard."
+   },
+   {
+    "name": "Rezmir the Black",
+    "role": "Black Wyrmspeaker",
+    "summary": "Black half-dragon wyrmspeaker who oversees the hoard's gathering and transport, wearing the Black Dragon Mask and commanding the flying castle Skyreach."
+   },
+   {
+    "name": "Rath Modar",
+    "role": "Red Wizard ally",
+    "summary": "Exiled Thayan illusionist whose Red Wizards supply the ritual magic Severin needs, hoping Tiamat will help them overthrow Szass Tam."
+   },
+   {
+    "name": "Lennithon",
+    "role": "Adult blue dragon",
+    "summary": "Blue dragon ally of the cult who aids the raid on Greenest and later guards Skyreach Castle."
+   },
+   {
+    "name": "Cyanwrath",
+    "role": "Half-dragon champion",
+    "summary": "Cruel blue half-dragon enforcer who duels heroes at Greenest and serves as Rezmir's strong right hand."
+   }
+  ],
+  "endings": [
+   "The heroes escape Skyreach with treasure and captives, or are stranded when it flies on; the cult carries the hoard toward the Well of Dragons.",
+   "If the castle is turned or crashed, the cult's treasure plan suffers a major setback, but Severin still has masks and prisoners enough to press toward Tiamat's return in the sequel."
+  ],
+  "chapters": [
+   {
+    "id": "hoard-greenest-in-flames",
+    "title": "Greenest in Flames",
+    "levelRange": "1-2",
+    "page": 7,
+    "summary": "The cult raids the town of Greenest at night, looting and burning while a blue dragon strafes from above. The heroes sneak in, rescue villagers, and discover the raiders seek treasure, not conquest.",
+    "plotBeats": [
+     "Heroes approach Greenest to find it burning under dragon attack and slip past patrols.",
+     "Governor Nighthill begs them to save townsfolk and offers reward for aid.",
+     "The keep sally port lets the party raid, rescue, and return behind the walls.",
+     "Prisoners and clues reveal the raiders are the Cult of the Dragon hunting treasure.",
+     "Cyanwrath the half-dragon challenges heroes to single combat over captives.",
+     "Mill defenders and the dragon Lennithon force hard choices about where to fight."
+    ],
+    "locations": [
+     {
+      "name": "Greenest",
+      "summary": "Small town under night raid, with keep, mill, temple, and stream; cultists loot valuables and take prisoners.",
+      "exits": [
+       "Raiders' Camp"
+      ],
+      "page": 7
+     },
+     {
+      "name": "Keep of Greenest",
+      "summary": "Fortified refuge where Governor Nighthill and Castellan Escobert organize defense and pay rewards.",
+      "exits": [
+       "Greenest"
+      ],
+      "page": 7
+     },
+     {
+      "name": "The Old Mill",
+      "summary": "Flour mill where cultists hole up with captives; a diversion can draw raiders away.",
+      "exits": [
+       "Greenest"
+      ],
+      "page": 7
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Governor Nighthill",
+      "role": "Town governor",
+      "location": "Keep of Greenest",
+      "summary": "Aging leader who hires the heroes, pays bounties for rescued villagers, and points them at the raiders' trail."
+     },
+     {
+      "name": "Castellan Escobert the Red",
+      "role": "Keep defender",
+      "location": "Keep of Greenest",
+      "summary": "Shield dwarf castellan who holds the keep and organizes sorties against the raiders."
+     },
+     {
+      "name": "Langdedrosa Cyanwrath",
+      "role": "Cult champion",
+      "location": "Greenest",
+      "summary": "Blue half-dragon who murders captives and offers single combat, fighting to test the heroes."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "hoard-e1-ambush",
+      "title": "Road Ambush",
+      "location": "Greenest",
+      "monsters": [
+       {
+        "name": "Cultist",
+        "count": 4
+       },
+       {
+        "name": "Guard",
+        "count": 2
+       }
+      ],
+      "summary": "Cultists and a guard ambush the party on the road into town, revealing cult involvement.",
+      "treasure": [],
+      "page": 7
+     },
+     {
+      "id": "hoard-e1-temple",
+      "title": "Sanctuary Rescue",
+      "location": "Greenest",
+      "monsters": [
+       {
+        "name": "Cultist",
+        "count": 6
+       },
+       {
+        "name": "Kobold",
+        "count": 8
+       }
+      ],
+      "summary": "Cultists batter the temple doors while townsfolk hide inside; heroes must break through and escort them out.",
+      "treasure": [],
+      "page": 7
+     },
+     {
+      "id": "hoard-e1-duel",
+      "title": "Cyanwrath's Challenge",
+      "location": "Greenest",
+      "monsters": [
+       {
+        "name": "Langdedrosa Cyanwrath",
+        "count": 1
+       }
+      ],
+      "summary": "Cyanwrath offers single combat for captives' lives, fighting until bloodied then withdrawing with contempt.",
+      "treasure": [],
+      "page": 7
+     }
+    ],
+    "quests": [
+     {
+      "name": "Save Greenest",
+      "giver": "Governor Nighthill",
+      "summary": "Rescue townsfolk from burning buildings, the temple, and the mill during the raid.",
+      "reward": "Gold per rescue plus quest XP"
+     }
+    ],
+    "keyItems": []
+   },
+   {
+    "id": "hoard-raiders-camp",
+    "title": "Raiders' Camp",
+    "levelRange": "2-3",
+    "page": 14,
+    "summary": "The heroes track the raiders to a hollow camp, scout its leaders and treasure cave, and learn the loot moves north to a hatchery.",
+    "plotBeats": [
+     "The party follows the raiders' trail south and finds a guarded hollow camp.",
+     "Scouts observe two guard towers, a command tent, and a treasure cave.",
+     "Leosin Erlanthar, a captured Harper monk, is found and can be freed.",
+     "Cult leaders Cyanwrath, Rezmir, and Frulam Mondath direct the camp.",
+     "The treasure is boxed for transport north to the hatchery near the Mere.",
+     "The camp breaks up as raiders march out with the loot."
+    ],
+    "locations": [
+     {
+      "name": "Raiders' Camp",
+      "summary": "Hollow holding a hundred cultists and kobolds, with guard towers, tents, and a treasure cave.",
+      "exits": [
+       "Dragon Hatchery"
+      ],
+      "page": 14
+     },
+     {
+      "name": "Treasure Cave",
+      "summary": "Guarded cave where the cult sorts loot, keeping only gold, gems, and valuables.",
+      "exits": [
+       "Raiders' Camp"
+      ],
+      "page": 14
+     },
+     {
+      "name": "Command Tent",
+      "summary": "Leaders' tent where Rezmir and Mondath plan and where Leosin is interrogated.",
+      "exits": [
+       "Raiders' Camp"
+      ],
+      "page": 14
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Leosin Erlanthar",
+      "role": "Harper monk captive",
+      "location": "Raiders' Camp",
+      "summary": "Half-elf monk spying on the cult who knows of the hatchery and becomes the party's patron."
+     },
+     {
+      "name": "Frulam Mondath",
+      "role": "Wyrmspeaker of the Green",
+      "location": "Raiders' Camp",
+      "summary": "Green wyrmspeaker commanding the raid logistics and the march north."
+     },
+     {
+      "name": "Azbara Jos",
+      "role": "Red Wizard",
+      "location": "Raiders' Camp",
+      "summary": "Thayan wizard assisting the cult with magic and teleportation."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "hoard-e2-scouts",
+      "title": "Camp Perimeter",
+      "location": "Raiders' Camp",
+      "monsters": [
+       {
+        "name": "Kobold",
+        "count": 6
+       },
+       {
+        "name": "Cultist",
+        "count": 4
+       }
+      ],
+      "summary": "Patrols and guard towers challenge sneaking heroes; alarms bring the whole camp running.",
+      "treasure": [],
+      "page": 14
+     },
+     {
+      "id": "hoard-e2-cave",
+      "title": "Treasure Cave Guard",
+      "location": "Treasure Cave",
+      "monsters": [
+       {
+        "name": "Guard Drake",
+        "count": 2
+       },
+       {
+        "name": "Cultist",
+        "count": 4
+       }
+      ],
+      "summary": "Drakes and cultists guard the sorted loot; heroes glimpse the hoard's scale.",
+      "treasure": [
+       "Looted coins and gems"
+      ],
+      "page": 14
+     },
+     {
+      "id": "hoard-e2-leaders",
+      "title": "Cult Leaders",
+      "location": "Command Tent",
+      "monsters": [
+       {
+        "name": "Langdedrosa Cyanwrath",
+        "count": 1
+       },
+       {
+        "name": "Frulam Mondath",
+        "count": 1
+       },
+       {
+        "name": "Guard",
+        "count": 4
+       }
+      ],
+      "summary": "If confronted, the camp's leaders fight hard while Rezmir observes from hiding.",
+      "treasure": [],
+      "page": 14
+     }
+    ],
+    "quests": [
+     {
+      "name": "Free Leosin",
+      "giver": "Leosin Erlanthar",
+      "summary": "Rescue the captive monk and learn where the stolen treasure is bound.",
+      "reward": "Harper alliance and hatchery intelligence"
+     }
+    ],
+    "keyItems": []
+   },
+   {
+    "id": "hoard-dragon-hatchery",
+    "title": "Dragon Hatchery",
+    "levelRange": "3",
+    "page": 21,
+    "summary": "Beneath an old tomb the cult breeds dragon eggs and slaughters captives. The heroes clear its caves, slay Cyanwrath, and collapse the hatchery.",
+    "plotBeats": [
+     "An abandoned camp above hides stairs down to the cult's cave hatchery.",
+     "Kobolds, drakes, and cultists guard fungus caves, barracks, and kennels.",
+     "Captured villagers await sacrifice on a black altar to Tiamat.",
+     "Cyanwrath retreats here and can be slain in the caves.",
+     "Dragon eggs in the hatchery chamber can be destroyed or stolen.",
+     "Collapsing the caves ends the cult's breeding program in the south."
+    ],
+    "locations": [
+     {
+      "name": "Dragon Hatchery caves",
+      "summary": "Cave complex with barracks, chapel, hatchery, and Cyanwrath's quarters beneath a tomb mound.",
+      "exits": [
+       "Raiders' Camp"
+      ],
+      "page": 21
+     },
+     {
+      "name": "Hatchery chamber",
+      "summary": "Warm cavern where dragon eggs incubate under kobold tenders.",
+      "exits": [
+       "Dragon Hatchery caves"
+      ],
+      "page": 21
+     },
+     {
+      "name": "Chapel of Tiamat",
+      "summary": "Dark altar room where captives are sacrificed and Mondath preaches.",
+      "exits": [
+       "Dragon Hatchery caves"
+      ],
+      "page": 21
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Mondath aide Dralmorrer",
+      "role": "Cult officer",
+      "location": "Dragon Hatchery caves",
+      "summary": "Dragonclaw officer running the hatchery guard and egg tenders."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "hoard-e3-guards",
+      "title": "Cave Barracks",
+      "location": "Dragon Hatchery caves",
+      "monsters": [
+       {
+        "name": "Cultist",
+        "count": 6
+       },
+       {
+        "name": "Kobold",
+        "count": 8
+       },
+       {
+        "name": "Guard Drake",
+        "count": 1
+       }
+      ],
+      "summary": "Barracks and kennels hold overlapping guards that reinforce each other if alerted.",
+      "treasure": [],
+      "page": 21
+     },
+     {
+      "id": "hoard-e3-cyanwrath",
+      "title": "Cyanwrath's Last Stand",
+      "location": "Dragon Hatchery caves",
+      "monsters": [
+       {
+        "name": "Langdedrosa Cyanwrath",
+        "count": 1
+       },
+       {
+        "name": "Berserker",
+        "count": 2
+       }
+      ],
+      "summary": "Cyanwrath fights to the death here, defending the hatchery with his berserkers.",
+      "treasure": [
+       "Cyanwrath's greatsword"
+      ],
+      "page": 21
+     },
+     {
+      "id": "hoard-e3-hatchery",
+      "title": "Egg Chamber",
+      "location": "Hatchery chamber",
+      "monsters": [
+       {
+        "name": "Kobold",
+        "count": 6
+       },
+       {
+        "name": "Ambush Drake",
+        "count": 2
+       }
+      ],
+      "summary": "Tenders and drakes defend the eggs; destroying them strikes the cult's future.",
+      "treasure": [],
+      "page": 21
+     }
+    ],
+    "quests": [
+     {
+      "name": "Destroy the Hatchery",
+      "giver": "Leosin Erlanthar",
+      "summary": "Clear the caves, free captives, and ruin the dragon eggs.",
+      "reward": "Level advancement and Harper support"
+     }
+    ],
+    "keyItems": [
+     {
+      "name": "Dragon eggs",
+      "summary": "Black dragon eggs the cult breeds; worth a fortune to the right buyer."
+     }
+    ]
+   },
+   {
+    "id": "hoard-on-the-road",
+    "title": "On the Road",
+    "levelRange": "4",
+    "page": 29,
+    "summary": "Disguised as guards, the heroes join a treasure caravan north to Baldur's Gate and beyond, spying on cult agents while surviving road perils.",
+    "plotBeats": [
+     "Leosin sends the party to infiltrate a cult treasure caravan heading north.",
+     "The caravan forms at Baldur's Gate under Council-loader scrutiny.",
+     "Fellow travelers include cult spies, Harpers, and suspicious merchants.",
+     "Road events test the party: raids, storms, stranded travelers, and stalkers.",
+     "Cult wagons carry hidden treasure the party must track, not seize.",
+     "The trail ends at a roadhouse depot where loot is consolidated."
+    ],
+    "locations": [
+     {
+      "name": "Baldur's Gate",
+      "summary": "Great city where the caravan musters; cult agents recruit guards and load wagons.",
+      "exits": [
+       "Trade Way north"
+      ],
+      "page": 29
+     },
+     {
+      "name": "Treasure caravan",
+      "summary": "Slow wagon train hiding cult gold in mundane freight, guarded by hired swords.",
+      "exits": [
+       "Roadhouse depot"
+      ],
+      "page": 29
+     },
+     {
+      "name": "Roadhouse depot",
+      "summary": " fortified? Fortified waystation where caravan treasure is unloaded for the swamp castle.",
+      "exits": [
+       "Castle Naerytar"
+      ],
+      "page": 29
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Azbara Jos",
+      "role": "Cult spymaster on the road",
+      "location": "Treasure caravan",
+      "summary": "Red Wizard traveling with the caravan under disguise, watching the treasure."
+     },
+     {
+      "name": "Jamna Gleamsilver",
+      "role": "Zhentarim spy",
+      "location": "Treasure caravan",
+      "summary": "Gnome agent who befriends the party and trades information for favors."
+     },
+     {
+      "name": "Leosin Erlanthar",
+      "role": "Harper handler",
+      "location": "Baldur's Gate",
+      "summary": "Briefs the party, then leaves them to work the caravan alone."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "hoard-e4-ambush",
+      "title": "Road Raiders",
+      "location": "Treasure caravan",
+      "monsters": [
+       {
+        "name": "Bandit",
+        "count": 6
+       },
+       {
+        "name": "Ogre",
+        "count": 1
+       }
+      ],
+      "summary": "Bandits and a hungry ogre hit the caravan; guards must hold the line.",
+      "treasure": [],
+      "page": 29
+     },
+     {
+      "id": "hoard-e4-stalkers",
+      "title": "Night Stalkers",
+      "location": "Treasure caravan",
+      "monsters": [
+       {
+        "name": "Gnoll",
+        "count": 5
+       }
+      ],
+      "summary": "Gnolls shadow the wagons and strike at night against stragglers.",
+      "treasure": [],
+      "page": 29
+     },
+     {
+      "id": "hoard-e4-spy",
+      "title": "Cult Enforcers",
+      "location": "Roadhouse depot",
+      "monsters": [
+       {
+        "name": "Cultist",
+        "count": 4
+       },
+       {
+        "name": "Veteran",
+        "count": 1
+       }
+      ],
+      "summary": "Cult enforcers at the depot silence anyone asking about the treasure.",
+      "treasure": [],
+      "page": 29
+     }
+    ],
+    "quests": [
+     {
+      "name": "Shadow the Treasure",
+      "giver": "Leosin Erlanthar",
+      "summary": "Ride with the caravan, identify cult agents, and follow the gold without blowing cover.",
+      "reward": "The roadhouse location and cult passwords"
+     }
+    ],
+    "keyItems": []
+   },
+   {
+    "id": "hoard-construction-ahead",
+    "title": "Construction Ahead",
+    "levelRange": "5",
+    "page": 40,
+    "summary": "The roadhouse depot forwards loot into the Mere of Dead Men. The heroes raid it, expose the operation, and follow the trail to Castle Naerytar.",
+    "plotBeats": [
+     "The depot receives caravan freight and repacks it for swamp transport.",
+     "Lizardfolk and bullywugs haul treasure through the mere.",
+     "The party maps guard routines, the strongroom, and the lizardfolk alliance.",
+     "A frontal or stealth assault seizes records naming Castle Naerytar.",
+     "Gristle Pete and his crew can be turned, bribed, or beaten.",
+     "Boats or guides secured here carry the party into the mere."
+    ],
+    "locations": [
+     {
+      "name": "Roadhouse depot",
+      "summary": "Walled waystation with courtyard, strongroom, and stables masking the cult's logistics.",
+      "exits": [
+       "Castle Naerytar"
+      ],
+      "page": 40
+     },
+     {
+      "name": "Mere of Dead Men",
+      "summary": "Flooded haunted swamp where lizardfolk serve the cult and will-o'-wisps hunt.",
+      "exits": [
+       "Castle Naerytar"
+      ],
+      "page": 40
+     },
+     {
+      "name": "Strongroom",
+      "summary": "Locked vault holding sorted treasure and shipping ledgers for the castle.",
+      "exits": [
+       "Roadhouse depot"
+      ],
+      "page": 40
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Gristle Pete",
+      "role": "Depot boss",
+      "location": "Roadhouse depot",
+      "summary": "Brutish cult contractor running the depot crew and the swamp shipments."
+     },
+     {
+      "name": "Snapjaw",
+      "role": "Lizardfolk chief",
+      "location": "Mere of Dead Men",
+      "summary": "Lizardfolk leader whose alliance with the cult can be broken or exploited."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "hoard-e5-courtyard",
+      "title": "Depot Courtyard",
+      "location": "Roadhouse depot",
+      "monsters": [
+       {
+        "name": "Guard",
+        "count": 6
+       },
+       {
+        "name": "Cultist",
+        "count": 4
+       }
+      ],
+      "summary": "Guards and cultists hold the yard; the alarm brings the crew from the bunks.",
+      "treasure": [
+       "Strongroom loot"
+      ],
+      "page": 40
+     },
+     {
+      "id": "hoard-e5-mere",
+      "title": "Mere Patrol",
+      "location": "Mere of Dead Men",
+      "monsters": [
+       {
+        "name": "Lizardfolk",
+        "count": 5
+       },
+       {
+        "name": "Bullywug",
+        "count": 4
+       }
+      ],
+      "summary": "Swamp patrols in canoes ambush boats, aided by fog and deep water.",
+      "treasure": [],
+      "page": 40
+     },
+     {
+      "id": "hoard-e5-wisps",
+      "title": "Will-o'-Wisps",
+      "location": "Mere of Dead Men",
+      "monsters": [
+       {
+        "name": "Will-o'-Wisp",
+        "count": 3
+       }
+      ],
+      "summary": "Hungry lights lure travelers into bogs and feed on the dying.",
+      "treasure": [],
+      "page": 40
+     }
+    ],
+    "quests": [
+     {
+      "name": "Raid the Roadhouse",
+      "giver": "Leosin Erlanthar",
+      "summary": "Seize the depot's records and learn where the treasure goes next.",
+      "reward": "Route to Castle Naerytar"
+     }
+    ],
+    "keyItems": [
+     {
+      "name": "Shipping ledgers",
+      "summary": "Records naming Castle Naerytar as the hoard's destination."
+     }
+    ]
+   },
+   {
+    "id": "hoard-castle-naerytar",
+    "title": "Castle Naerytar",
+    "levelRange": "5-6",
+    "page": 44,
+    "summary": "In a half-sunken mere castle the cult stockpiles treasure while bullywugs, lizardfolk, and Red Wizards scheme. The heroes loot, ally, and escape as teleportation scatters the hoard.",
+    "plotBeats": [
+     "The party infiltrates the crumbling castle by swamp, parley, or stealth.",
+     "Bullywug warlord Pharblex and lizardfolk plot against each other.",
+     "Rezmir and Azbara Jos ready the treasure for teleportation north.",
+     "Wyrmspeaker influence and faction bribes can turn the castle's tribes.",
+     "The treasure vault can be robbed before the teleport circle fires.",
+     "The castle floods or falls as the heroes escape with captives and clues."
+    ],
+    "locations": [
+     {
+      "name": "Castle Naerytar",
+      "summary": "Ruined mere castle with outer ward, towers, dungeons, and a teleportation circle.",
+      "exits": [
+       "Hunting Lodge"
+      ],
+      "page": 44
+     },
+     {
+      "name": "Teleportation circle",
+      "summary": "Red Wizard circle in the castle used to send treasure to the hunting lodge.",
+      "exits": [
+       "Hunting Lodge"
+      ],
+      "page": 44
+     },
+     {
+      "name": "Dungeons",
+      "summary": "Flooded cells holding lizardfolk prisoners and cult captives.",
+      "exits": [
+       "Castle Naerytar"
+      ],
+      "page": 44
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Rezmir the Black",
+      "role": "Black Wyrmspeaker",
+      "location": "Castle Naerytar",
+      "summary": "Half-dragon wyrmspeaker commanding the hoard transfer, ruthless and efficient."
+     },
+     {
+      "name": "Pharblex Spattergoo",
+      "role": "Bullywug warlord",
+      "location": "Castle Naerytar",
+      "summary": "Bloated bullywug king whose tribe guards the castle for cult gold."
+     },
+     {
+      "name": "Borngray",
+      "role": "Lizardfolk shaman",
+      "location": "Castle Naerytar",
+      "summary": "Lizardfolk mystic chafing under bullywug rule and open to rebellion."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "hoard-e6-ward",
+      "title": "Outer Ward",
+      "location": "Castle Naerytar",
+      "monsters": [
+       {
+        "name": "Bullywug",
+        "count": 8
+       },
+       {
+        "name": "Giant Frog",
+        "count": 2
+       }
+      ],
+      "summary": "Bullywug guards and croaking frogs hold the courtyard and towers.",
+      "treasure": [],
+      "page": 44
+     },
+     {
+      "id": "hoard-e6-guard",
+      "title": "Castle Guard",
+      "location": "Castle Naerytar",
+      "monsters": [
+       {
+        "name": "Lizardfolk",
+        "count": 6
+       },
+       {
+        "name": "Cultist",
+        "count": 4
+       }
+      ],
+      "summary": "Lizardfolk and cultists patrol the halls; drums summon reinforcements.",
+      "treasure": [],
+      "page": 44
+     },
+     {
+      "id": "hoard-e6-rezmir",
+      "title": "Rezmir's Guard",
+      "location": "Teleportation circle",
+      "monsters": [
+       {
+        "name": "Rezmir the Black",
+        "count": 1
+       },
+       {
+        "name": "Ogre",
+        "count": 2
+       }
+      ],
+      "summary": "Rezmir with ogre bodyguards covers the treasure's teleportation, then escapes.",
+      "treasure": [
+       "Teleporting hoard cache"
+      ],
+      "page": 44
+     }
+    ],
+    "quests": [
+     {
+      "name": "Turn the Tribes",
+      "giver": "Borngray",
+      "summary": "Aid the lizardfolk against Pharblex to throw the castle into chaos.",
+      "reward": "Safe passage and dungeon keys"
+     }
+    ],
+    "keyItems": []
+   },
+   {
+    "id": "hoard-hunting-lodge",
+    "title": "Hunting Lodge",
+    "levelRange": "6-7",
+    "page": 63,
+    "summary": "The treasure trail leads to a cult hunting lodge in the mountains, where Wyrmspeaker Talis offers a deal and the heroes learn of flying Skyreach Castle.",
+    "plotBeats": [
+     "The teleport trail ends at a remote lodge behind portal stones.",
+     "White Wyrmspeaker Talis the White hunts and schemes here with her guard.",
+     "Talis offers the party a bargain: kill her rivals for a share of power.",
+     "The lodge holds dragon lore, captives, and the portal key to Skyreach.",
+     "Kobolds, gargoyles, and perytons guard the grounds and roosts.",
+     "The party escapes through the portal as the lodge burns behind them."
+    ],
+    "locations": [
+     {
+      "name": "Hunting Lodge",
+      "summary": "Secluded mountain lodge with portal stones, kennels, trophy hall, and dungeons.",
+      "exits": [
+       "Skyreach Castle"
+      ],
+      "page": 63
+     },
+     {
+      "name": "Portal stones",
+      "summary": "Standing stones hiding a portal linked to Skyreach Castle in the clouds.",
+      "exits": [
+       "Skyreach Castle"
+      ],
+      "page": 63
+     },
+     {
+      "name": "Peryton roost",
+      "summary": "Cliff nests where the lodge's perytons roost and hunt.",
+      "exits": [
+       "Hunting Lodge"
+      ],
+      "page": 63
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Talis the White",
+      "role": "White Wyrmspeaker",
+      "location": "Hunting Lodge",
+      "summary": "Scheming wyrmspeaker who offers to betray Rezmir and share cult secrets for aid against her rivals."
+     },
+     {
+      "name": "The Black Stag",
+      "role": "Lodge warden",
+      "location": "Hunting Lodge",
+      "summary": "Cruel hunter commanding the lodge's guards and hounds."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "hoard-e7-grounds",
+      "title": "Lodge Grounds",
+      "location": "Hunting Lodge",
+      "monsters": [
+       {
+        "name": "Kobold",
+        "count": 6
+       },
+       {
+        "name": "Gargoyle",
+        "count": 2
+       }
+      ],
+      "summary": "Kobold servants and stone gargoyles patrol the lodge perimeter and gardens.",
+      "treasure": [],
+      "page": 63
+     },
+     {
+      "id": "hoard-e7-roost",
+      "title": "Peryton Roost",
+      "location": "Peryton roost",
+      "monsters": [
+       {
+        "name": "Peryton",
+        "count": 3
+       }
+      ],
+      "summary": "Hungry perytons dive on anyone crossing the cliffs near their nests.",
+      "treasure": [],
+      "page": 63
+     },
+     {
+      "id": "hoard-e7-guard",
+      "title": "Talis's Guard",
+      "location": "Hunting Lodge",
+      "monsters": [
+       {
+        "name": "Veteran",
+        "count": 4
+       },
+       {
+        "name": "Cultist",
+        "count": 4
+       }
+      ],
+      "summary": "The lodge garrison fights to protect Talis and the portal stones.",
+      "treasure": [
+       "Lodge treasury"
+      ],
+      "page": 63
+     }
+    ],
+    "quests": [
+     {
+      "name": "Talis's Bargain",
+      "giver": "Talis the White",
+      "summary": "Slay Rezmir's allies in exchange for cult secrets and safe passage to Skyreach.",
+      "reward": "Portal key and wyrmspeaker lore"
+     }
+    ],
+    "keyItems": [
+     {
+      "name": "Portal key",
+      "summary": "Attuned object that opens the lodge portal to Skyreach Castle."
+     }
+    ]
+   },
+   {
+    "id": "hoard-castle-in-the-clouds",
+    "title": "Castle in the Clouds",
+    "levelRange": "7-8",
+    "page": 73,
+    "summary": "Aboard the flying giant castle Skyreach, the heroes free captives, turn giants against the cult, and decide the fortress's fate over the Well of Dragons.",
+    "plotBeats": [
+     "The portal delivers the party into a cloud giant flying castle.",
+     "Stone giant prisoners and captive villagers toil under cult overseers.",
+     "The giant lord Blagothkus doubts the cult alliance.",
+     "The party can ally with giants, free captives, and sabotage the castle.",
+     "Rezmir makes her last stand with the Black Dragon Mask in the vault.",
+     "The castle crashes, is captured, or flies on as the hoard reaches its end."
+    ],
+    "locations": [
+     {
+      "name": "Skyreach Castle",
+      "summary": "Flying cloud-giant castle with towers, vaults, village, and a navigation sanctum.",
+      "exits": [
+       "Well of Dragons"
+      ],
+      "page": 73
+     },
+     {
+      "name": "Treasure vault",
+      "summary": "Vast vault where the cult's hoard and the Black Dragon Mask are kept.",
+      "exits": [
+       "Skyreach Castle"
+      ],
+      "page": 73
+     },
+     {
+      "name": "Village of Parnast",
+      "summary": "Captive village beneath the castle's shadow, forced to serve the cult.",
+      "exits": [
+       "Skyreach Castle"
+      ],
+      "page": 73
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Blagothkus",
+      "role": "Cloud giant lord",
+      "location": "Skyreach Castle",
+      "summary": "Castle's giant master, bound by oath to the cult but disgusted by Rezmir's arrogance."
+     },
+     {
+      "name": "Rezmir the Black",
+      "role": "Black Wyrmspeaker",
+      "location": "Treasure vault",
+      "summary": "Makes her final stand defending the hoard and the Black Dragon Mask."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "hoard-e8-village",
+      "title": "Parnast Watch",
+      "location": "Village of Parnast",
+      "monsters": [
+       {
+        "name": "Cultist",
+        "count": 6
+       },
+       {
+        "name": "Guard Drake",
+        "count": 1
+       }
+      ],
+      "summary": "Cult overseers and drakes keep the village cowed; freeing it sparks revolt.",
+      "treasure": [],
+      "page": 73
+     },
+     {
+      "id": "hoard-e8-towers",
+      "title": "Castle Towers",
+      "location": "Skyreach Castle",
+      "monsters": [
+       {
+        "name": "Ogre",
+        "count": 4
+       },
+       {
+        "name": "Stone Giant",
+        "count": 1
+       }
+      ],
+      "summary": "Ogres and a coerced stone giant hold the towers against intruders.",
+      "treasure": [],
+      "page": 73
+     },
+     {
+      "id": "hoard-e8-rezmir",
+      "title": "Rezmir's Last Stand",
+      "location": "Treasure vault",
+      "monsters": [
+       {
+        "name": "Rezmir the Black",
+        "count": 1
+       },
+       {
+        "name": "Red Wizard",
+        "count": 1
+       },
+       {
+        "name": "Veteran",
+        "count": 2
+       }
+      ],
+      "summary": "Rezmir fights to the death for the hoard, wielding the Black Dragon Mask's power.",
+      "treasure": [
+       "Black Dragon Mask",
+       "Hoard share"
+      ],
+      "page": 73
+     }
+    ],
+    "quests": [
+     {
+      "name": "Free Skyreach",
+      "giver": "Blagothkus",
+      "summary": "Turn the giants, free the captives, and seize or crash the flying castle.",
+      "reward": "The cult's hoard and the Black Dragon Mask"
+     }
+    ],
+    "keyItems": [
+     {
+      "name": "Black Dragon Mask",
+      "summary": "Wyrmspeaker artifact of draconic domination, claimedfromRezmir."
+     }
+    ]
+   }
+  ],
+  "rise": {}
+ },
+ "rise": {
+  "book": "tyranny-of-dragons-the-rise-of-tiamat",
+  "title": "The Rise of Tiamat",
+  "levelRange": "8-15",
+  "premise": "The Cult of the Dragon sounds the Draakhorn and moves openly toward summoning Tiamat at the Well of Dragons. The heroes become agents of the Council of Waterdeep, forging alliances with factions and metallic dragons, assassinating wyrmspeakers, stealing dragon masks, and leading the final assault on Tiamat's temple.",
+  "villains": [
+   {
+    "name": "Severin Silrajin",
+    "role": "Cult leader, Mask-bearer",
+    "summary": "Wears the assembled Mask of the Dragon Queen and leads the summoning ritual in the temple sanctuary, never leaving while it runs."
+   },
+   {
+    "name": "Rath Modar",
+    "role": "Red Wizard ritual leader",
+    "summary": "Commands the Thayan wizards whose chanting guides Tiamat from Avernus; takes over the defense when the temple is attacked."
+   },
+   {
+    "name": "Varram the White",
+    "role": "White Wyrmspeaker",
+    "summary": "Dwarf wyrmspeaker hiding in the Misty Forest with the White Dragon Mask, guarded by yuan-ti and drakes."
+   },
+   {
+    "name": "Neronvain the Green",
+    "role": "Green Wyrmspeaker",
+    "summary": "Half-elf wyrmspeaker in the Misty Forest with the Green Dragon Mask, served by elves, ettercaps, and a green dragon."
+   },
+   {
+    "name": "Tiamat",
+    "role": "The Dragon Queen",
+    "summary": "Five-headed goddess clawing her way from the Nine Hells; if fully summoned she can destroy entire parties, but disruptions weaken her."
+   }
+  ],
+  "endings": [
+   "Victory: Tiamat is banished back to Avernus, her temple falls, and the heroes must deal with scattered cultists, loose chromatic dragons, and the cult's hoard.",
+   "Defeat: Tiamat ascends, the age of mortals ends, and surviving heroes wage a desperate war to banish or destroy her."
+  ],
+  "chapters": [
+   {
+    "id": "rise-council-of-waterdeep",
+    "title": "Council of Waterdeep",
+    "levelRange": "8",
+    "page": 19,
+    "summary": "Summoned before the lords and faction leaders of the Sword Coast, the heroes report on the cult, set war policy over four council sessions, and earn allies for the final battle.",
+    "plotBeats": [
+     "The heroes arrive in Waterdeep as the Draakhorn sounds across the North.",
+     "The first session gathers the Lords' Alliance, Harpers, Order, Enclave, and Zhentarim.",
+     "A masked lord is murdered, proving cult spies reach Waterdeep itself.",
+     "Later sessions debate the hatchery, metallic dragons, and the final assault.",
+     "Each alliance won or lost shifts forces in the final battle scorecard.",
+     "The council dispatches the party on missions between sessions."
+    ],
+    "locations": [
+     {
+      "name": "Waterdeep",
+      "summary": "Great city hosting the council; cult spies and faction agents work every ward.",
+      "exits": [
+       "Sea of Moving Ice"
+      ],
+      "page": 19
+     },
+     {
+      "name": "Palace of Waterdeep",
+      "summary": "Masked Lords' seat where the council meets in closed, guarded sessions.",
+      "exits": [
+       "Waterdeep"
+      ],
+      "page": 19
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Laeral Silverhand",
+      "role": "Open Lord of Waterdeep",
+      "location": "Palace of Waterdeep",
+      "summary": "Presides over the council and weighs every alliance the heroes propose."
+     },
+     {
+      "name": "Dagult Neverember",
+      "role": "Lord of Neverwinter",
+      "location": "Palace of Waterdeep",
+      "summary": "Blusters for aggressive war and judges the party by bold action."
+     },
+     {
+      "name": "Remallia Haventree",
+      "role": "Harper leader",
+      "location": "Palace of Waterdeep",
+      "summary": "Speaks for the Harpers and feeds the party secret missions."
+     },
+     {
+      "name": "Rian Nightshade",
+      "role": "Zhentarim delegate",
+      "location": "Palace of Waterdeep",
+      "summary": "Offers ruthless aid for a price, testing the council's morals."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "rise-e1-spies",
+      "title": "Masked Lord Murder",
+      "location": "Palace of Waterdeep",
+      "monsters": [
+       {
+        "name": "Assassin",
+        "count": 2
+       },
+       {
+        "name": "Cultist",
+        "count": 3
+       }
+      ],
+      "summary": "Cult assassins murder a masked lord to rattle the council; the party must catch or expose them.",
+      "treasure": [],
+      "page": 19
+     },
+     {
+      "id": "rise-e1-thugs",
+      "title": "Dockside Ambush",
+      "location": "Waterdeep",
+      "monsters": [
+       {
+        "name": "Thug",
+        "count": 5
+       },
+       {
+        "name": "Spy",
+        "count": 1
+       }
+      ],
+      "summary": "Cult-hired thugs ambush the heroes between sessions to steal their intelligence.",
+      "treasure": [],
+      "page": 19
+     }
+    ],
+    "quests": [
+     {
+      "name": "Win the Council",
+      "giver": "Laeral Silverhand",
+      "summary": "Persuade each faction across four sessions to commit forces against the cult.",
+      "reward": "Faction assets for the final battle"
+     }
+    ],
+    "keyItems": []
+   },
+   {
+    "id": "rise-sea-of-moving-ice",
+    "title": "The Sea of Moving Ice",
+    "levelRange": "8-9",
+    "page": 25,
+    "summary": "Sailing the frozen north in an icebreaker ship, the heroes brave storms and beasts to storm the iceberg lair of the white dragon Arauthator and rescue the sage Maccath.",
+    "plotBeats": [
+     "The council sends the party north with the sage Maccath's lore and an icebreaker.",
+     "The voyage brings storms, icebergs, sahuagin, and dragon sightings.",
+     "Oyaviggaton island-hunters and wrecked ships mark the way to the iceberg.",
+     "Inside the ice caves, kobolds, ice toads, and trolls serve the dragon.",
+     "Maccath the Crimson trades her Hosttower lore for rescue from Arauthator.",
+     "Defeating or driving off the dragon earns the Arcane Brotherhood's alliance."
+    ],
+    "locations": [
+     {
+      "name": "Frostskimmr",
+      "summary": "Icebreaker ship carrying the party through shifting pack ice.",
+      "exits": [
+       "Oyaviggaton"
+      ],
+      "page": 25
+     },
+     {
+      "name": "Oyaviggaton",
+      "summary": "Hollow iceberg lair of Arauthator with ice caves, fog banks, and kobold warrens.",
+      "exits": [
+       "Frostskimmr"
+      ],
+      "page": 25
+     },
+     {
+      "name": "Arauthator's cavern",
+      "summary": "Vast icy vault where the ancient white dragon sleeps atop stolen magic.",
+      "exits": [
+       "Oyaviggaton"
+      ],
+      "page": 25
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Maccath the Crimson",
+      "role": "Arcane Brotherhood sage",
+      "location": "Oyaviggaton",
+      "summary": "Kidnapped scholar studying the Draakhorn; her rescue wins the Brotherhood's aid."
+     },
+     {
+      "name": "Arauthator",
+      "role": "Ancient white dragon",
+      "location": "Arauthator's cavern",
+      "summary": "Vain Old White Death, cult ally, who bargains before fighting to the death."
+     },
+     {
+      "name": "Marfulb",
+      "role": "Ice toad scholar",
+      "location": "Oyaviggaton",
+      "summary": "Arauthator's record-keeper who can be persuaded to share decades of draconic lore."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "rise-e2-voyage",
+      "title": "Frozen Voyage",
+      "location": "Frostskimmr",
+      "monsters": [
+       {
+        "name": "Sahuagin",
+        "count": 6
+       },
+       {
+        "name": "Ice Troll",
+        "count": 2
+       }
+      ],
+      "summary": "Storms drive sahuagin and trolls against the ship; falling overboard means freezing death.",
+      "treasure": [],
+      "page": 25
+     },
+     {
+      "id": "rise-e2-caves",
+      "title": "Ice Caves",
+      "location": "Oyaviggaton",
+      "monsters": [
+       {
+        "name": "Kobold",
+        "count": 9
+       },
+       {
+        "name": "Ice Toad",
+        "count": 4
+       }
+      ],
+      "summary": "Kobold packs and ice-toad wardens contest every fog-choked corridor.",
+      "treasure": [],
+      "page": 25
+     },
+     {
+      "id": "rise-e2-dragon",
+      "title": "Arauthator's Wrath",
+      "location": "Arauthator's cavern",
+      "monsters": [
+       {
+        "name": "Arauthator",
+        "count": 1
+       },
+       {
+        "name": "Ice Troll",
+        "count": 2
+       }
+      ],
+      "summary": "The ancient dragon dives from icy water and darkness, fighting until clearly beaten, then fleeing.",
+      "treasure": [
+       "Hoard of Arauthator",
+       "Maccath's lore cache"
+      ],
+      "page": 25
+     }
+    ],
+    "quests": [
+     {
+      "name": "Rescue Maccath",
+      "giver": "Council of Waterdeep",
+      "summary": "Free the Brotherhood sage and recover her stolen Hosttower lore.",
+      "reward": "Arcane Brotherhood alliance"
+     }
+    ],
+    "keyItems": []
+   },
+   {
+    "id": "rise-death-varram",
+    "title": "Death to the Wyrmspeakers: Varram the White",
+    "levelRange": "9-10",
+    "page": 39,
+    "summary": "Tracking the White Dragon Mask into the Misty Forest, the heroes brave a haunted tomb's talking statues and divination pool, then crush Varram's yuan-ti temple.",
+    "plotBeats": [
+     "The party hunts Varram, keeper of the White Dragon Mask, in the Misty Forest.",
+     "Diderius's tomb tests them with colossal talking statues and riddles.",
+     "A divination pool demands sacrifices for visions of the cult's plans.",
+     "Yuan-ti, lizardfolk, and devils hold the temple's layered chambers.",
+     "Varram is found beaten and captive, his mask already taken.",
+     "Diderius's lore and the trail to Neronvain reward the victors."
+    ],
+    "locations": [
+     {
+      "name": "Tomb of Diderius",
+      "summary": "Ancient tomb with talking statues, trapped halls, a divination pool, and dining crypts.",
+      "exits": [
+       "Yuan-ti temple"
+      ],
+      "page": 39
+     },
+     {
+      "name": "Yuan-ti temple",
+      "summary": "Serpent-folk stronghold with prison pens, hatchery, and a green-flamed high altar.",
+      "exits": [
+       "Misty Forest"
+      ],
+      "page": 39
+     },
+     {
+      "name": "Misty Forest",
+      "summary": "Haunted wood hiding Varram's stronghold and Chuth's green dragon lair nearby.",
+      "exits": [
+       "Tomb of Diderius"
+      ],
+      "page": 39
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Varram the White",
+      "role": "White Wyrmspeaker",
+      "location": "Yuan-ti temple",
+      "summary": "Dwarf wyrmspeaker found bound and broken, stripped of his mask by rivals."
+     },
+     {
+      "name": "Diderius",
+      "role": "Lich oracle",
+      "location": "Tomb of Diderius",
+      "summary": "Long-dead seer whose statues and pool dispense cryptic, costly wisdom."
+     },
+     {
+      "name": "Iskander",
+      "role": "Cult defector",
+      "location": "Misty Forest",
+      "summary": "Dragonsoul traditionalist who later steals a dragon mask for the party's cause."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "rise-e3-tomb",
+      "title": "Tomb Guardians",
+      "location": "Tomb of Diderius",
+      "monsters": [
+       {
+        "name": "Stone Golem",
+        "count": 1
+       },
+       {
+        "name": "Cultist",
+        "count": 4
+       }
+      ],
+      "summary": "Stone guardians and cult looters contest the tomb's trapped halls.",
+      "treasure": [
+       "Diderius's lore tablets"
+      ],
+      "page": 39
+     },
+     {
+      "id": "rise-e3-devils",
+      "title": "Temple Devils",
+      "location": "Yuan-ti temple",
+      "monsters": [
+       {
+        "name": "Bearded Devil",
+        "count": 3
+       },
+       {
+        "name": "Yuan-ti Malison",
+        "count": 2
+       }
+      ],
+      "summary": "Devils guard Varram's prisoners and demand proper tribute from intruders.",
+      "treasure": [],
+      "page": 39
+     },
+     {
+      "id": "rise-e3-altar",
+      "title": "High Altar",
+      "location": "Yuan-ti temple",
+      "monsters": [
+       {
+        "name": "Yuan-ti Abomination",
+        "count": 1
+       },
+       {
+        "name": "Yuan-ti Pureblood",
+        "count": 4
+       },
+       {
+        "name": "Lizardfolk",
+        "count": 4
+       }
+      ],
+      "summary": "The serpent clergy fight to the death around their altar and captive wyrmspeaker.",
+      "treasure": [
+       "White Dragon Mask leads"
+      ],
+      "page": 39
+     }
+    ],
+    "quests": [
+     {
+      "name": "Take the White Mask",
+      "giver": "Council of Waterdeep",
+      "summary": "Capture or kill Varram and seize the White Dragon Mask.",
+      "reward": "One mask denied to Severin"
+     }
+    ],
+    "keyItems": []
+   },
+   {
+    "id": "rise-death-neronvain",
+    "title": "Death to the Wyrmspeakers: Neronvain the Green",
+    "levelRange": "10-11",
+    "page": 49,
+    "summary": "Deeper in the Misty Forest, the heroes unmask the green wyrmspeaker Neronvain, survive Chuth's green dragon games, and claim the Green Dragon Mask.",
+    "plotBeats": [
+     "A druid's plea and elven scouts point to the green wyrmspeaker's domain.",
+     "Chuth the green dragon toys with intruders through fog and fey tricks.",
+     "Neronvain hunts the party with elven loyalists, ettercaps, and spiders.",
+     "The wyrmspeaker's lodge holds the Green Dragon Mask and war plans.",
+     "Chuth can be fought, fooled, or turned against the cult.",
+     "With both wyrmspeakers fallen, Severin's inner circle is broken."
+    ],
+    "locations": [
+     {
+      "name": "Neronvain's lodge",
+      "summary": "Forest stronghold with spider warrens, elf barracks, and a trapped sanctum.",
+      "exits": [
+       "Misty Forest"
+      ],
+      "page": 49
+     },
+     {
+      "name": "Chuth's lair",
+      "summary": "Miasma-choked dragon den where Chuth tests visitors with riddles and fear.",
+      "exits": [
+       "Misty Forest"
+      ],
+      "page": 49
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Neronvain",
+      "role": "Green Wyrmspeaker",
+      "location": "Neronvain's lodge",
+      "summary": "Half-elf wyrmspeaker and lost heir of the Misty Forest, utterly devoted to Severin."
+     },
+     {
+      "name": "Chuth",
+      "role": "Green dragon",
+      "location": "Chuth's lair",
+      "summary": "Cunning dragon ally who prefers games and bargains to open battle."
+     },
+     {
+      "name": "King Melandrach",
+      "role": "Elf king",
+      "location": "Misty Forest",
+      "summary": "Shamed father of Neronvain who aids the heroes to end his son's treason."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "rise-e4-woods",
+      "title": "Forest Ambush",
+      "location": "Misty Forest",
+      "monsters": [
+       {
+        "name": "Ettercap",
+        "count": 3
+       },
+       {
+        "name": "Giant Spider",
+        "count": 4
+       }
+      ],
+      "summary": "Ettercaps and spiders drop from the canopy on scouts and stragglers.",
+      "treasure": [],
+      "page": 49
+     },
+     {
+      "id": "rise-e4-lodge",
+      "title": "Lodge Assault",
+      "location": "Neronvain's lodge",
+      "monsters": [
+       {
+        "name": "Neronvain",
+        "count": 1
+       },
+       {
+        "name": "Elf Scout",
+        "count": 4
+       },
+       {
+        "name": "Ettercap",
+        "count": 2
+       }
+      ],
+      "summary": "Neronvain and his household fight room by room for the mask.",
+      "treasure": [
+       "Green Dragon Mask"
+      ],
+      "page": 49
+     },
+     {
+      "id": "rise-e4-chuth",
+      "title": "Chuth's Game",
+      "location": "Chuth's lair",
+      "monsters": [
+       {
+        "name": "Chuth",
+        "count": 1
+       }
+      ],
+      "summary": "The green dragon battles with breath and fear, fleeing if clearly outmatched.",
+      "treasure": [
+       "Chuth's tribute hoard"
+      ],
+      "page": 49
+     }
+    ],
+    "quests": [
+     {
+      "name": "Take the Green Mask",
+      "giver": "King Melandrach",
+      "summary": "Stop Neronvain and recover the Green Dragon Mask.",
+      "reward": "Elven alliance and the mask"
+     }
+    ],
+    "keyItems": [
+     {
+      "name": "Green Dragon Mask",
+      "summary": "Wyrmspeaker artifact seized from Neronvain's lodge."
+     }
+    ]
+   },
+   {
+    "id": "rise-cult-strikes-back",
+    "title": "The Cult Strikes Back",
+    "levelRange": "11",
+    "page": 55,
+    "summary": "Between council sessions the cult assassinates, kidnaps, and terrorizes the heroes' allies in three escalating strikes the party must survive and answer.",
+    "plotBeats": [
+     "The cult marks the heroes for death after the wyrmspeaker losses.",
+     "The first strike hits soft targets: homes, allies, and faction houses.",
+     "The second strike ambushes the party directly with dragons and mages.",
+     "The third strike is an all-out assassination attempt on the heroes.",
+     "Clever parties set traps, use body doubles, and strike back at cult cells.",
+     "Surviving all three proves the heroes are legends worth following."
+    ],
+    "locations": [
+     {
+      "name": "Faction safehouse",
+      "summary": "Harper or Alliance refuge that becomes a battleground when the cult finds it.",
+      "exits": [
+       "Waterdeep"
+      ],
+      "page": 55
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Severin Silrajin",
+      "role": "Cult mastermind",
+      "location": "Well of Dragons",
+      "summary": "Orders the strikes from afar, escalating as each attempt fails."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "rise-e5-first",
+      "title": "First Strike",
+      "location": "Faction safehouse",
+      "monsters": [
+       {
+        "name": "Assassin",
+        "count": 3
+       },
+       {
+        "name": "Cultist",
+        "count": 4
+       }
+      ],
+      "summary": "Assassins strike at night against allies and holdings, then melt away.",
+      "treasure": [],
+      "page": 55
+     },
+     {
+      "id": "rise-e5-second",
+      "title": "Second Strike",
+      "location": "Waterdeep",
+      "monsters": [
+       {
+        "name": "Young Blue Dragon",
+        "count": 1
+       },
+       {
+        "name": "Mage",
+        "count": 1
+       },
+       {
+        "name": "Veteran",
+        "count": 3
+       }
+      ],
+      "summary": "A dragon and mage-led team ambushes the party in the open.",
+      "treasure": [],
+      "page": 55
+     },
+     {
+      "id": "rise-e5-third",
+      "title": "Third Strike",
+      "location": "Waterdeep",
+      "monsters": [
+       {
+        "name": "Assassin",
+        "count": 2
+       },
+       {
+        "name": "Yugoloth",
+        "count": 1
+       },
+       {
+        "name": "Cultist",
+        "count": 6
+       }
+      ],
+      "summary": "Everything the cult can spare hits at once, including fiendish muscle.",
+      "treasure": [],
+      "page": 55
+     }
+    ],
+    "quests": [
+     {
+      "name": "Survive the Vengeance",
+      "giver": "Laeral Silverhand",
+      "summary": "Endure three cult strikes and protect the alliance's people.",
+      "reward": "Renown and faction aid"
+     }
+    ],
+    "keyItems": []
+   },
+   {
+    "id": "rise-metallic-dragons",
+    "title": "Metallic Dragons, Arise",
+    "levelRange": "11-12",
+    "page": 59,
+    "summary": "The heroes travel to the Nether Mountains to persuade an ancient gold dragon's council of metallic dragons to join the war against Tiamat.",
+    "plotBeats": [
+     "The Draakhorn's echoes draw metallic dragons to a secret council.",
+     "Protanther the gold convenes representatives of all five metallic kinds.",
+     "Each dragon demands proof, tribute, or a heroic deed before pledging.",
+     "The party debates proud wyrms who distrust humanoid wars.",
+     "Success wins dragon allies who cancel out the cult's chromatics.",
+     "Failure leaves the final battle's skies to the enemy."
+    ],
+    "locations": [
+     {
+      "name": "Nether Mountains",
+      "summary": "Remote peaks where the metallic council meets beyond mortal eyes.",
+      "exits": [
+       "Waterdeep"
+      ],
+      "page": 59
+     },
+     {
+      "name": "Council aerie",
+      "summary": "Vast mountain hollow where ancient dragons debate the fate of the world.",
+      "exits": [
+       "Nether Mountains"
+      ],
+      "page": 59
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Protanther",
+      "role": "Ancient gold dragon",
+      "location": "Council aerie",
+      "summary": "Convener of the council who believes metallics must fight Tiamat directly."
+     },
+     {
+      "name": "Otaaryliakkarnos",
+      "role": "Silver dragon envoy",
+      "location": "Council aerie",
+      "summary": "Skeptical silver who ferries the party and reports the outcome to Waterdeep."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "rise-e6-test",
+      "title": "Dragon's Test",
+      "location": "Council aerie",
+      "monsters": [
+       {
+        "name": "Young Red Dragon",
+        "count": 1
+       }
+      ],
+      "summary": "To prove mortal courage, the party faces a captured chromatic before the council.",
+      "treasure": [],
+      "page": 59
+     }
+    ],
+    "quests": [
+     {
+      "name": "Win the Metallics",
+      "giver": "Protanther",
+      "summary": "Convince the five dragon representatives to join the war.",
+      "reward": "Metallic dragon allies"
+     }
+    ],
+    "keyItems": []
+   },
+   {
+    "id": "rise-xonthals-tower",
+    "title": "Xonthal's Tower",
+    "levelRange": "12-13",
+    "page": 63,
+    "summary": "In a mad wizard's maze and teleporting tower, the heroes rescue the defector Iskander, dodge an efreeti's bargains, and seize a dragon mask from cult traditionalists.",
+    "plotBeats": [
+     "The defector Iskander flees into Xonthal's trapped hedge maze with a mask.",
+     "A sundial, shifting paths, and a gorgon guard the maze's heart.",
+     "Inside, teleport circles link the tower's circular, space-bent levels.",
+     "Xonthal's paper swarms, elementals, and wards test every room.",
+     "The efreeti Taraz the Fair bargains lies for freedom from his salt circle.",
+     "Iskander dies of his wounds holding a false Blue Dragon Mask as Lennithon attacks."
+    ],
+    "locations": [
+     {
+      "name": "Hedge maze",
+      "summary": "Shifting maze with a sundial crossing, gorgon warden, and teleport exits.",
+      "exits": [
+       "Xonthal's Tower"
+      ],
+      "page": 63
+     },
+     {
+      "name": "Xonthal's Tower",
+      "summary": "Space-warped tower of circular rooms, teleport circles, library, and time chamber.",
+      "exits": [
+       "Hedge maze"
+      ],
+      "page": 63
+     },
+     {
+      "name": "Time Chamber",
+      "summary": "Hourglass vault where Iskander dies clutching the false mask.",
+      "exits": [
+       "Xonthal's Tower"
+      ],
+      "page": 63
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Iskander",
+      "role": "Cult defector",
+      "location": "Time Chamber",
+      "summary": "Dragonsoul who stole a mask to expose Severin, dying before he can tell all."
+     },
+     {
+      "name": "Jorgen Pawl",
+      "role": "Traditionalist leader",
+      "location": "Xonthal's Tower",
+      "summary": "Dracolich loyalist examining the mask, loyal to the cult despite opposing Severin."
+     },
+     {
+      "name": "Taraz the Fair",
+      "role": "Bound efreeti",
+      "location": "Xonthal's Tower",
+      "summary": "Imprisoned efreeti weaving lies to trick the party into breaking his salt ward."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "rise-e7-maze",
+      "title": "Maze Warden",
+      "location": "Hedge maze",
+      "monsters": [
+       {
+        "name": "Gorgon",
+        "count": 1
+       },
+       {
+        "name": "Cultist",
+        "count": 4
+       }
+      ],
+      "summary": "The maze's gorgon petrifies wanderers while cultists hunt Iskander.",
+      "treasure": [
+       "Maze diamonds"
+      ],
+      "page": 63
+     },
+     {
+      "id": "rise-e7-tower",
+      "title": "Tower Cultists",
+      "location": "Xonthal's Tower",
+      "monsters": [
+       {
+        "name": "Cultist",
+        "count": 6
+       },
+       {
+        "name": "Elemental",
+        "count": 2
+       }
+      ],
+      "summary": "Traditionalist cultists and Xonthal's bound elementals hold the teleport levels.",
+      "treasure": [
+       "Xonthal's library (50000 gp)"
+      ],
+      "page": 63
+     },
+     {
+      "id": "rise-e7-dragon",
+      "title": "Lennithon's Revenge",
+      "location": "Hedge maze",
+      "monsters": [
+       {
+        "name": "Lennithon",
+        "count": 1
+       }
+      ],
+      "summary": "The adult blue dragon summoned by Jorgen strafes the village until bloodied, then flees.",
+      "treasure": [],
+      "page": 63
+     }
+    ],
+    "quests": [
+     {
+      "name": "Seize the Mask",
+      "giver": "Council of Waterdeep",
+      "summary": "Rescue Iskander and take his stolen dragon mask.",
+      "reward": "A dragon mask (later revealed false)"
+     }
+    ],
+    "keyItems": [
+     {
+      "name": "False Blue Dragon Mask",
+      "summary": "Forged mask that alarms the council with fears of spies."
+     },
+     {
+      "name": "Teleport diamonds",
+      "summary": "Gems letting bearers teleport 30 feet as a bonus action."
+     }
+    ]
+   },
+   {
+    "id": "rise-mission-to-thay",
+    "title": "Mission to Thay",
+    "levelRange": "13-14",
+    "page": 76,
+    "summary": "Smuggled into the dread land of Thay, the heroes court the lich Szass Tam's rebels to break Severin's Red Wizard alliance before the final ritual.",
+    "plotBeats": [
+     "The Harpers smuggle the party into Thay under false identities.",
+     "Thayan politics pit Szass Tam's loyalists against Rath Modar's exiles.",
+     "The rebels demand proof the heroes can hurt the cult before committing.",
+     "Undead patrols, zulkirs, and spies dog every meeting.",
+     "A rebel alliance or stolen ritual lore is the prize of the mission.",
+     "Each hero returns with a protective finger-bone charm and a level."
+    ],
+    "locations": [
+     {
+      "name": "Thay",
+      "summary": "Land of undeath and scheming zulkirs where open war means death.",
+      "exits": [
+       "Bezantur"
+      ],
+      "page": 76
+     },
+     {
+      "name": "Bezantur",
+      "summary": "Port city of spies and slavers where the party makes rebel contact.",
+      "exits": [
+       "Thay"
+      ],
+      "page": 76
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Rath Modar",
+      "role": "Exiled Red Wizard",
+      "location": "Well of Dragons",
+      "summary": "Severin's Thayan ally, whose defection the party hopes to force or exploit."
+     },
+     {
+      "name": "Szass Tam",
+      "role": "Lich lord of Thay",
+      "location": "Thay",
+      "summary": "Undead tyrant who would destroy the rebels and the party alike if crossed."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "rise-e8-patrol",
+      "title": "Undead Patrol",
+      "location": "Thay",
+      "monsters": [
+       {
+        "name": "Wight",
+        "count": 2
+       },
+       {
+        "name": "Zombie",
+        "count": 8
+       }
+      ],
+      "summary": "Thayan patrols of wights and zombies challenge papers and probe minds.",
+      "treasure": [],
+      "page": 76
+     },
+     {
+      "id": "rise-e8-agents",
+      "title": "Loyalist Agents",
+      "location": "Bezantur",
+      "monsters": [
+       {
+        "name": "Mage",
+        "count": 2
+       },
+       {
+        "name": "Assassin",
+        "count": 2
+       }
+      ],
+      "summary": "Szass Tam's agents ambush the party's rebel meetings.",
+      "treasure": [],
+      "page": 76
+     }
+    ],
+    "quests": [
+     {
+      "name": "Break the Alliance",
+      "giver": "Harpers",
+      "summary": "Turn Thayan rebels against Rath Modar or steal his ritual secrets.",
+      "reward": "Thayan aid and protective charms"
+     }
+    ],
+    "keyItems": [
+     {
+      "name": "Finger-bone charm",
+      "summary": "Bone scroll of protection from undead, spent by snapping."
+     }
+    ]
+   },
+   {
+    "id": "rise-tiamats-return",
+    "title": "Tiamat's Return",
+    "levelRange": "14-15",
+    "page": 79,
+    "summary": "At the volcanic Well of Dragons the heroes infiltrate lava-tube warrens, disrupt the Red Wizards' ten-round ritual inside Tiamat's risen temple, and face the Dragon Queen herself.",
+    "plotBeats": [
+     "Faction armies and metallic dragons engage the cult across the caldera.",
+     "The party scouts lava-tube entrances, including an unguarded forgotten tunnel.",
+     "Warrens hold treasure vaults, prisoner pens, the Draakhorn, and Naergoth's tomb-watch.",
+     "Inside the temple, Red Wizards must chant ten focused rounds to free Tiamat.",
+     "Severin, masked and levitating, anchors the ritual in the sanctuary.",
+     "Tiamat manifests head by head; every prior disruption weakens her until banished."
+    ],
+    "locations": [
+     {
+      "name": "Well of Dragons",
+      "summary": "Volcanic caldera ringed by armies, warrens, and the risen Temple of Tiamat.",
+      "exits": [
+       "Temple of Tiamat"
+      ],
+      "page": 79
+     },
+     {
+      "name": "Lava-tube warrens",
+      "summary": "Tunnel barracks with treasure vaults, prisoner pens, and the Draakhorn chamber.",
+      "exits": [
+       "Well of Dragons",
+       "Temple of Tiamat"
+      ],
+      "page": 79
+     },
+     {
+      "name": "Temple of Tiamat",
+      "summary": "Five-spired cathedral of bone and hell-stone where the summoning ritual runs.",
+      "exits": [
+       "Lava-tube warrens"
+      ],
+      "page": 79
+     }
+    ],
+    "npcs": [
+     {
+      "name": "Severin Silrajin",
+      "role": "Ritual anchor",
+      "location": "Temple of Tiamat",
+      "summary": "Levitating in the sanctuary wearing the Mask of the Dragon Queen; the ritual continues through him even dead."
+     },
+     {
+      "name": "Rath Modar",
+      "role": "Ritual leader",
+      "location": "Temple of Tiamat",
+      "summary": "Leads the Red Wizards' chanting, then leads the defense when attacked."
+     },
+     {
+      "name": "Naergoth Bladelord",
+      "role": "Wight warden",
+      "location": "Lava-tube warrens",
+      "summary": "Ancient wight commander, sidelined by Severin, who may parley or warn intruders."
+     }
+    ],
+    "encounters": [
+     {
+      "id": "rise-e9-entrances",
+      "title": "Tunnel Entrances",
+      "location": "Lava-tube warrens",
+      "monsters": [
+       {
+        "name": "Dragonwing",
+        "count": 3
+       },
+       {
+        "name": "Dragonclaw",
+        "count": 3
+       },
+       {
+        "name": "Guard Drake",
+        "count": 2
+       }
+      ],
+      "summary": "Cult troops and drakes hold the north and east lava-tube mouths.",
+      "treasure": [],
+      "page": 79
+     },
+     {
+      "id": "rise-e9-vault",
+      "title": "Main Treasure Chamber",
+      "location": "Lava-tube warrens",
+      "monsters": [
+       {
+        "name": "Dragonfang",
+        "count": 1
+       },
+       {
+        "name": "Flesh Golem",
+        "count": 2
+       },
+       {
+        "name": "Guard Drake",
+        "count": 4
+       }
+      ],
+      "summary": "A dragonfang and golems guard the mountain of stolen Sword Coast gold.",
+      "treasure": [
+       "Cult hoard"
+      ],
+      "page": 79
+     },
+     {
+      "id": "rise-e9-draakhorn",
+      "title": "The Draakhorn",
+      "location": "Lava-tube warrens",
+      "monsters": [
+       {
+        "name": "Air Elemental",
+        "count": 1
+       },
+       {
+        "name": "Stone Golem",
+        "count": 1
+       }
+      ],
+      "summary": "An air elemental sounds the great horn under a stone golem's guard; silencing it shakes cult morale.",
+      "treasure": [],
+      "page": 79
+     },
+     {
+      "id": "rise-e9-temple",
+      "title": "Facing Tiamat",
+      "location": "Temple of Tiamat",
+      "monsters": [
+       {
+        "name": "Tiamat",
+        "count": 1
+       },
+       {
+        "name": "Severin Silrajin",
+        "count": 1
+       },
+       {
+        "name": "Rath Modar",
+        "count": 1
+       }
+      ],
+      "summary": "The ritual completes head by head unless stopped; a weakened Tiamat is still a godlike foe.",
+      "treasure": [
+       "Mask of the Dragon Queen"
+      ],
+      "page": 79
+     }
+    ],
+    "quests": [
+     {
+      "name": "Thwart the Dragon Queen",
+      "giver": "Council of Waterdeep",
+      "summary": "Stop the sacrifices, break the ritual, and banish Tiamat to Avernus.",
+      "reward": "The saved Sword Coast"
+     }
+    ],
+    "keyItems": [
+     {
+      "name": "Mask of the Dragon Queen",
+      "summary": "Combined five-mask artifact anchoring the ritual; removing it ends the summoning."
+     }
+    ]
+   }
+  ]
+ }
+}

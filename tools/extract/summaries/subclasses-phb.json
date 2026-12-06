@@ -1,0 +1,428 @@
+{
+ "Path of the Berserker": {
+  "features": {
+   "Frenzy": "When you rage, you can choose to frenzy. For the rage's duration, you make one extra melee weapon attack as a bonus action on each of your turns after this one. When the rage ends, you suffer one level of exhaustion.",
+   "Intimidating Presence": "As an action, menace one creature you can see within 30 feet that can see or hear you. It must pass a Wisdom save (DC 8 + proficiency + Charisma) or be frightened of you until the end of your next turn; you can extend it each turn with your action. It ends early if the target ends a turn out of sight or over 60 feet away. Success grants 24-hour immunity.",
+   "Mindless Rage": "While raging you cannot be charmed or frightened. If you are already charmed or frightened when you enter a rage, that effect is suspended for the rage's duration.",
+   "Retaliation": "When you take damage from a creature within 5 feet of you, you can use your reaction to make a melee weapon attack against that creature."
+  },
+  "summary": "Barbarians who channel rage into pure violence, heedless of personal safety. They strike relentlessly, shrug off fear, menace foes, and retaliate when struck."
+ },
+ "Path of the Totem Warrior": {
+  "features": {
+   "Aspect of the Beast": "Gain a gift from a totem animal, the same as your Totem Spirit or different. Bear doubles your carrying capacity and grants advantage on Strength checks to push, pull, lift, or break. Eagle grants mile-long keen sight and negates dim-light disadvantage on Wisdom (Perception). Wolf lets you track at a fast pace and sneak at a normal pace.",
+   "Spirit Seeker": "Your path attunes you to beasts. You can cast beast sense and speak with animals, but only as rituals.",
+   "Spirit Walker": "You can cast commune with nature as a ritual. A spiritual version of one of your chosen animals appears to deliver the answers.",
+   "Totem Spirit": "Choose a bear, eagle, or wolf spirit and craft a physical totem object. While raging you gain its gift. Bear grants resistance to all damage except psychic. Eagle makes others' opportunity attacks against you disadvantaged and lets you Dash as a bonus action while unarmored. Wolf gives your allies advantage on melee attacks against hostile creatures within 5 feet of you. Your totem beast may reflect your homeland.",
+   "Totemic Attunement": "Gain a gift from a totem animal of your choice. Bear imposes disadvantage on attacks by nearby hostile creatures against targets other than you unless they cannot see, hear, or be frightened. Eagle grants a flying speed equal to your walk, falling if you end your turn airborne. Wolf lets you use a bonus action to knock a Large or smaller creature prone when you hit it with a melee attack."
+  },
+  "summary": "Barbarians who walk a spiritual journey with a totem animal guide, gaining beast-like resilience, senses, and communion with nature. They choose or mix bear, eagle, and wolf gifts at several levels."
+ },
+ "College of Lore": {
+  "features": {
+   "Additional Magical Secrets": "Learn two spells of your choice from any class, of a level you can cast or cantrips. They count as bard spells for you but not against your number of bard spells known.",
+   "Bonus Proficiencies": "Gain proficiency with any three skills of your choice.",
+   "Cutting Words": "When a creature you can see within 60 feet makes an attack roll, ability check, or damage roll, use your reaction to expend Bardic Inspiration and subtract the die result. Decide after the roll but before the outcome is known. Targets immune to charm or unable to hear you are unaffected.",
+   "Peerless Skill": "When you make an ability check, expend Bardic Inspiration and add the die to the roll. You may decide after rolling but before learning the outcome."
+  },
+  "summary": "Bards who hoard lore from books and ballads, exposing lies and pomposity. They master extra skills, turn mockery into a weapon, steal spells from any class, and bend luck itself."
+ },
+ "College of Valor": {
+  "features": {
+   "Battle Magic": "When you use your action to cast a bard spell, make one weapon attack as a bonus action.",
+   "Bonus Proficiencies": "Gain proficiency with medium armor, shields, and martial weapons.",
+   "Combat Inspiration": "A creature holding your Bardic Inspiration die can add it to a weapon damage roll just made, or roll it as a reaction when attacked and add the result to AC against that attack, after seeing the roll but before knowing a hit.",
+   "Extra Attack": "When you take the Attack action, attack twice instead of once."
+  },
+  "summary": "Dashing warrior-skalds who keep heroic sagas alive in mead halls and on battlefields, inspiring allies to match the heroes of old through armor, arms, and battle magic."
+ },
+ "Knowledge Domain": {
+  "features": {
+   "Blessings of Knowledge": "Learn two languages of your choice and gain proficiency in two of Arcana, History, Nature, or Religion, with doubled proficiency bonus on checks using those skills.",
+   "Channel Divinity: Knowledge of the Ages": "As an action, gain proficiency with one skill or tool of your choice for 10 minutes.",
+   "Channel Divinity: Read Thoughts": "As an action, force one creature you can see within 60 feet to make a Wisdom save. On failure you read its surface thoughts for 1 minute while within 60 feet; you can end the effect with your action to cast suggestion without a slot, which it fails automatically. Success grants immunity until your next long rest.",
+   "Potent Spellcasting": "Add your Wisdom modifier to damage dealt by any cleric cantrip.",
+   "Visions of the Past": "Meditate at least 1 minute to receive dreamlike visions of an object's owners or of events in a 50-foot cube around you, going back days equal to your Wisdom score, learning one owner or event per minute while concentrating. Usable again after a short or long rest."
+  },
+  "summary": "Scholar-clerics of learning gods such as Oghma and Aureon who gather lore in libraries and expose hidden truths. Experts in recall and interrogation who eventually read the past itself."
+ },
+ "Life Domain": {
+  "features": {
+   "Blessed Healer": "When you cast a 1st-level or higher healing spell on another creature, you also regain hit points equal to 2 + the spell's level.",
+   "Bonus Proficiency": "Gain proficiency with heavy armor.",
+   "Channel Divinity: Preserve Life": "As an action, channel healing equal to five times your cleric level among creatures within 30 feet, restoring none above half its maximum. Cannot target undead or constructs.",
+   "Disciple of Life": "Whenever you use a 1st-level or higher spell to restore hit points, the target regains extra hit points equal to 2 + the spell's level.",
+   "Divine Strike": "Once per turn when you hit with a weapon attack, deal an extra 1d8 radiant damage, rising to 2d8 at 14th level.",
+   "Supreme Healing": "When you roll dice to restore hit points with a spell, use the highest possible result on every die."
+  },
+  "summary": "Clerics of vitality, healing, and harvest gods like Chauntea and Lathar who mend the wounded, smite with radiant power, and at their peak heal with perfect rolls."
+ },
+ "Light Domain": {
+  "features": {
+   "Bonus Cantrip": "You learn the light cantrip if you do not already know it.",
+   "Channel Divinity: Radiance of the Dawn": "As an action, dispel magical darkness within 30 feet and force each hostile creature there to make a Constitution save, taking 2d10 + cleric level radiant damage on failure or half on success. Creatures with total cover are unaffected.",
+   "Corona of Light": "As an action, radiate sunlight for 1 minute: bright light 60 feet plus dim 30 feet beyond, and enemies in bright light have disadvantage on saves against spells dealing fire or radiant damage. Dismiss with an action.",
+   "Improved Flare": "You can also use Warding Flare when a creature you can see within 30 feet attacks someone other than you.",
+   "Potent Spellcasting": "Add your Wisdom modifier to damage dealt by any cleric cantrip.",
+   "Warding Flare": "When attacked by a creature you can see within 30 feet, use your reaction to impose disadvantage on the attack roll with a flare of light. Attackers immune to blindness are unaffected. Uses equal your Wisdom modifier (minimum 1), regained on a long rest."
+  },
+  "summary": "Clerics of sun, fire, and dawn gods like Lathander and Pelor who burn back darkness, rebuke attackers with flares, and blaze with sunlight."
+ },
+ "Nature Domain": {
+  "features": {
+   "Acolyte of Nature": "Learn one druid cantrip of your choice and gain proficiency in Animal Handling, Nature, or Survival.",
+   "Bonus Proficiency": "Gain proficiency with heavy armor.",
+   "Channel Divinity: Charm Animals and Plants": "As an action, force each beast or plant you can see within 30 feet to make a Wisdom save or be charmed by you for 1 minute or until it takes damage, becoming friendly to you and your chosen creatures.",
+   "Dampen Elements": "When you or a creature within 30 feet takes acid, cold, fire, lightning, or thunder damage, use your reaction to grant resistance against that instance.",
+   "Divine Strike": "Once per turn, add 1d8 cold, fire, or lightning damage (your choice) to a weapon hit, rising to 2d8 at 14th level.",
+   "Master of Nature": "As a bonus action, verbally command creatures charmed by your Charm Animals and Plants, directing their next turn."
+  },
+  "summary": "Champions of nature gods like Silvanus and Eldath who hunt those who despoil the wilds, charm beasts and plants, and resist the elements."
+ },
+ "Tempest Domain": {
+  "features": {
+   "Bonus Proficiencies": "Gain proficiency with martial weapons and heavy armor.",
+   "Channel Divinity: Destructive Wrath": "When you roll lightning or thunder damage, spend Channel Divinity to deal maximum damage instead of rolling.",
+   "Divine Strike": "Once per turn, add 1d8 thunder damage to a weapon hit, rising to 2d8 at 14th level.",
+   "Stormborn": "Gain a flying speed equal to your walking speed whenever you are outdoors.",
+   "Thunderbolt Strike": "When you deal lightning damage to a Large or smaller creature, push it up to 10 feet away from you.",
+   "Wrath of the Storm": "When a creature within 5 feet that you can see hits you, use your reaction to force a Dexterity save: 2d8 lightning or thunder damage (your choice) on failure, half on success. Uses equal your Wisdom modifier (minimum 1), regained on a long rest."
+  },
+  "summary": "Herald-priests of storm gods like Talos and Thor who answer defiance with thunder, rebuke attackers, maximize lightning, and finally take wing."
+ },
+ "Trickery Domain": {
+  "features": {
+   "Blessing of the Trickster": "Touch a willing creature other than yourself to grant advantage on Dexterity (Stealth) checks for 1 hour or until you use this feature again.",
+   "Channel Divinity: Cloak of Shadows": "As an action, turn invisible until the end of your next turn, ending early if you attack or cast.",
+   "Channel Divinity: Invoke Duplicity": "As an action, create a perfect illusory duplicate within 30 feet lasting 1 minute with concentration. As a bonus action move it 30 feet (within 120 feet of you). You can cast spells as if from its space, and you have advantage on attacks against creatures within 5 feet of both you and the illusion.",
+   "Divine Strike": "Once per turn, add 1d8 poison damage to a weapon hit, rising to 2d8 at 14th level.",
+   "Improved Duplicity": "Invoke Duplicity creates up to four duplicates, and your bonus action can move any number of them 30 feet each within 120 feet."
+  },
+  "summary": "Agent-provocateurs of mischief gods like Tymora and Loki who bless allies with stealth, fight through illusory doubles, and vanish from sight."
+ },
+ "War Domain": {
+  "features": {
+   "Avatar of Battle": "Gain resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons.",
+   "Bonus Proficiencies": "Gain proficiency with martial weapons and heavy armor.",
+   "Channel Divinity: Guided Strike": "When you make an attack roll, add +10 after seeing the roll but before knowing the outcome.",
+   "Channel Divinity: War God's Blessing": "When a creature within 30 feet makes an attack roll, use your reaction to grant +10, decided after the roll but before the outcome.",
+   "Divine Strike": "Once per turn, add 1d8 damage of the weapon's own type to a weapon hit, rising to 2d8 at 14th level.",
+   "War Priest": "When you take the Attack action, make one weapon attack as a bonus action. Uses equal your Wisdom modifier (minimum 1), regained on a long rest."
+  },
+  "summary": "Chaplains of war gods like Tempus and Bane who lead from the front, strike with guided precision, and become nearly immune to mundane steel."
+ },
+ "Battle Master": {
+  "features": {
+   "Combat Superiority": "Learn three maneuvers, two more at 7th, 10th, and 15th level, swapping one known maneuver each time you learn more; only one maneuver per attack. You hold four d8 superiority dice, regained on a short or long rest, gaining one more die at 7th and 15th. Maneuver save DC equals 8 + proficiency + Strength or Dexterity modifier (your choice).",
+   "Commander's Strike": "When you take the Attack action, forgo one attack and spend a die as a bonus action to let an ally who can see or hear you attack with its reaction, adding the die to its damage.",
+   "Disarming Attack": "On a weapon hit, spend a die to add it to damage and force a Strength save or the target drops one held object at its feet.",
+   "Distracting Strike": "On a weapon hit, spend a die to add it to damage; the next attack against the target by someone else before your next turn has advantage.",
+   "Evasive Footwork": "When you move, spend a die and add the roll to your AC until you stop moving.",
+   "Feinting Attack": "Spend a die and use a bonus action to feint at a creature within 5 feet, gaining advantage on your next attack against it; add the die to damage on a hit.",
+   "Goading Attack": "On a weapon hit, spend a die to add it to damage and force a Wisdom save or the target has disadvantage on attacks against anyone but you until your next turn ends.",
+   "Improved Combat Superiority": "Superiority dice become d10s, then d12s at 18th level.",
+   "Know Your Enemy": "After observing or interacting with a creature for 1 minute outside combat, learn whether it is inferior, equal, or superior to you in two chosen traits: Strength, Dexterity, Constitution, Armor Class, current hit points, total class levels, or fighter levels.",
+   "Lunging Attack": "When you make a melee weapon attack, spend a die to extend reach by 5 feet and add the die to damage on a hit.",
+   "Maneuvering Attack": "On a weapon hit, spend a die to add it to damage and let an ally who can see or hear you move up to half its speed as a reaction without provoking opportunity attacks from your target.",
+   "Menacing Attack": "On a weapon hit, spend a die to add it to damage and force a Wisdom save or the target is frightened of you until your next turn ends.",
+   "Parry": "When damaged by a melee attack, use your reaction and spend a die to reduce the damage by the die roll plus your Dexterity modifier.",
+   "Precision Attack": "When you make a weapon attack roll, spend a die to add it to the roll, before or after rolling but before effects apply.",
+   "Pushing Attack": "On a weapon hit, spend a die to add it to damage and force a Large or smaller target to make a Strength save or be pushed 15 feet away.",
+   "Rally": "Use a bonus action and spend a die to grant an ally who can see or hear you temporary hit points equal to the die roll plus your Charisma modifier.",
+   "Relentless": "When you roll initiative with no superiority dice left, regain one.",
+   "Riposte": "When a creature misses you with a melee attack, use your reaction and spend a die to attack it, adding the die to damage on a hit.",
+   "Student of War": "Gain proficiency with one type of artisan's tools.",
+   "Sweeping Attack": "On a melee weapon hit, spend a die to also damage another creature within 5 feet of the target and within your reach, if your original roll would hit it, for the die's damage of the same type.",
+   "Trip Attack": "On a weapon hit, spend a die to add it to damage and force a Large or smaller target to make a Strength save or fall prone."
+  },
+  "summary": "Tacticians trained in generations of martial technique who spend superiority dice on maneuvers, study foes, and fight on when spent."
+ },
+ "Champion": {
+  "features": {
+   "Additional Fighting Style": "Choose a second Fighting Style option.",
+   "Improved Critical": "Weapon attacks critically hit on 19 or 20.",
+   "Remarkable Athlete": "Add half your proficiency bonus rounded up to Strength, Dexterity, or Constitution checks lacking proficiency, and extend running long jumps by your Strength modifier in feet.",
+   "Superior Critical": "Weapon attacks critically hit on 18, 19, or 20.",
+   "Survivor": "At the start of each turn with half hit points or fewer, but not zero, regain 5 + Constitution modifier hit points."
+  },
+  "summary": "Paragons of raw physical perfection whose every blow lands true. Simple, relentless, and nearly unkillable."
+ },
+ "Circle of the Land": {
+  "features": {
+   "Bonus Cantrip": "Learn one additional druid cantrip of your choice.",
+   "Circle Spells": "Your homeland (arctic, coast, desert, forest, grassland, mountain, swamp, or Underdark) grants bonus prepared spells at 3rd, 5th, 7th, and 9th level that do not count against your prepared total; off-list spells count as druid spells for you.",
+   "Land's Stride": "Move through nonmagical difficult terrain freely and through nonmagical plants without harm, with advantage on saves against magically manipulated movement-impeding plants.",
+   "Natural Recovery": "During a short rest, recover expended spell slots totaling half your druid level rounded up, none 6th level or higher. Usable again after a long rest.",
+   "Nature's Sanctuary": "When a beast or plant attacks you, it must pass a Wisdom save against your spell save DC or pick another target or miss automatically; success grants 24-hour immunity, and the attacker senses the effect first.",
+   "Nature's Ward": "Cannot be charmed or frightened by elementals or fey, and gain immunity to poison and disease."
+  },
+  "summary": "Mystic keepers of sacred groves and the Old Faith whose magic mirrors their homeland's terrain. They recover spells in meditation, stride unhindered, and turn beasts aside."
+ },
+ "Circle of the Moon": {
+  "features": {
+   "Circle Forms": "Wild Shape ignores the Beast Shapes max-CR column up to CR 1, then up to one-third your druid level rounded down from 6th level, still honoring other limits.",
+   "Combat Wild Shape": "Use Wild Shape as a bonus action, and spend a spell slot as a bonus action while transformed to regain 1d8 hit points per slot level.",
+   "Elemental Wild Shape": "Expend two Wild Shape uses at once to become an air, earth, fire, or water elemental.",
+   "Primal Strike": "Your beast-form attacks count as magical against resistance and immunity.",
+   "Thousand Forms": "Cast alter self at will."
+  },
+  "summary": "Fierce shapechanging guardians who gather under the full moon, taking ever deadlier beast and elemental forms and shrugging off blows with spell-fueled healing."
+ },
+ "Eldritch Knight": {
+  "features": {
+   "Arcane Charge": "When you use Action Surge, teleport up to 30 feet to an unoccupied space you can see before or after the extra action.",
+   "Eldritch Strike": "A creature hit by your weapon attack has disadvantage on its next save against your spells before your next turn ends.",
+   "Improved War Magic": "When you use your action to cast any spell, make one weapon attack as a bonus action.",
+   "Spellcasting": "Cast wizard spells with Intelligence from the wizard list, starting with two cantrips (a third at 10th) and three 1st-level spells, two from abjuration or evocation. Learn more per the table, always abjuration or evocation except the free picks at 8th, 14th, and 20th; swap one known spell per fighter level. Slots refresh on a long rest.",
+   "War Magic": "When you use your action to cast a cantrip, make one weapon attack as a bonus action.",
+   "Weapon Bond": "Over an hour (such as a short rest), bond up to two weapons: you cannot be disarmed while conscious, and can summon a bonded weapon on the same plane to your hand as a bonus action. Bonding a third breaks an old bond."
+  },
+  "summary": "Warrior-mages blending swordplay with abjuration and evocation, bonding weapons, striking through spells, and charging across the battlefield."
+ },
+ "Oath of Devotion": {
+  "features": {
+   "Aura of Devotion": "You and friendly creatures within 10 feet (30 at 18th) cannot be charmed while you are conscious.",
+   "Channel Divinity: Sacred Weapon": "As an action, imbue a held weapon for 1 minute: add your Charisma modifier (minimum +1) to its attack rolls, shed bright light 20 feet plus dim 20 feet, and count as magical. Ends if you drop it, fall unconscious, or end it on your turn.",
+   "Channel Divinity: Turn the Unholy": "As an action, force each fiend or undead that can see or hear you within 30 feet to make a Wisdom save or be turned for 1 minute or until damaged, fleeing and limited to Dash, escape, or Dodge.",
+   "Holy Nimbus": "As an action, blaze for 1 minute: bright light 30 feet plus dim 30 feet beyond, 10 radiant damage to enemies starting in the bright light, and advantage on saves against fiend or undead spells. Usable again after a long rest.",
+   "Purity of Spirit": "You are permanently under protection from evil and good."
+  },
+  "summary": "White knights of justice and virtue who hold angels as their ideal, turning the unholy, shielding allies from charm, and blazing with holy light."
+ },
+ "Oath of the Ancients": {
+  "features": {
+   "Aura of Warding": "You and allies within 10 feet (30 at 18th) have resistance to spell damage.",
+   "Channel Divinity: Nature's Wrath": "As an action, snare a visible creature within 10 feet with spectral vines: it must pass Strength or Dexterity (its choice) or be restrained, repeating the save at each turn's end to break free.",
+   "Channel Divinity: Turn the Faithless": "As an action, force each fey or fiend within 30 feet that can hear you to make a Wisdom save or be turned for 1 minute or until damaged, its true form revealed while turned.",
+   "Elder Champion": "As an action, transform for 1 minute: regain 10 hit points each turn, cast 1-action paladin spells as bonus actions, and impose disadvantage on saves against your spells and Channel Divinity within 10 feet. Usable again after a long rest.",
+   "Undying Sentinel": "When reduced to 0 without dying outright, drop to 1 instead; usable again after a long rest. You also stop aging and cannot age magically."
+  },
+  "summary": "Fey knights and green wardens who defend beauty and life itself, resisting spells, cheating death, and blooming into elder champions."
+ },
+ "Oath of Vengeance": {
+  "features": {
+   "Avenging Angel": "As an action, assume avenging form for 1 hour: 60-foot fly speed and a 30-foot aura of menace whose unresisted entrants or lingerers must pass a Wisdom save or be frightened for 1 minute or until damaged, granting advantage to attacks against them. Usable again after a long rest.",
+   "Channel Divinity: Abjure Enemy": "As an action, denounce one visible creature within 60 feet: Wisdom save or frightened with 0 speed for 1 minute or until damaged; success halves speed instead for the same duration. Fiends and undead roll with disadvantage; the immune are unaffected.",
+   "Channel Divinity: Vow of Enmity": "As a bonus action, swear enmity against a visible creature within 10 feet, gaining advantage on attacks against it for 1 minute or until it drops to 0 or falls unconscious.",
+   "Relentless Avenger": "When your opportunity attack hits, move up to half your speed as part of the same reaction without provoking opportunity attacks.",
+   "Soul of Vengeance": "When a creature under your Vow of Enmity attacks, use your reaction to make a melee weapon attack against it if in range."
+  },
+  "summary": "Avengers who swear to punish the wicked by any means, abjuring enemies, hunting the fleeing, and rising as angels of retribution."
+ },
+ "Way of Shadow": {
+  "features": {
+   "Cloak of Shadows": "In dim light or darkness, use your action to turn invisible until you attack, cast, or enter bright light.",
+   "Opportunist": "When a creature within 5 feet of you is hit by someone else's attack, use your reaction to make a melee attack against it.",
+   "Shadow Arts": "Spend 2 ki as an action to cast darkness, darkvision, pass without trace, or silence without material components; you also learn minor illusion if you lack it.",
+   "Shadow Step": "In dim light or darkness, teleport as a bonus action up to 60 feet to an unoccupied space you can see in dim light or darkness, gaining advantage on your first melee attack before the turn ends."
+  },
+  "summary": "Infiltrators serving clans or the highest bidder, striking from darkness with borrowed shadow magic."
+ },
+ "Way of the Four Elements": {
+  "features": {
+   "Breath of Winter": "Spend 6 ki to cast cone of cold.",
+   "Clench of the North Wind": "Spend 3 ki to cast hold person.",
+   "Disciple of the Elements": "Learn Elemental Attunement plus one other discipline of your choice, another at 6th, 11th, and 17th level, swapping one old discipline per new one. Spell disciplines follow normal casting without material components; from 5th level you may raise a discipline spell's level by spending extra ki, capped per the Spells and Ki Points table (3 ki at 5th-8th up to 6 ki at 17th-20th).",
+   "Elemental Attunement": "As an action, shape nearby elements for one of four parlor effects: a harmless sensory display, lighting or snuffing a candle or campfire, warming or chilling a pound of nonliving matter for an hour, or sculpting a 1-foot cube of element for a minute.",
+   "Eternal Mountain Defense": "Spend 5 ki to cast stoneskin on yourself.",
+   "Fangs of the Fire Snake": "When you take the Attack action, spend 1 ki to stretch fiery tendrils from fists and feet, adding 10 feet of reach for the action and turn; hits deal fire instead of bludgeoning, and you may spend 1 ki on a hit for +1d10 fire.",
+   "Fist of Four Thunders": "Spend 2 ki to cast thunderwave.",
+   "Fist of Unbroken Air": "As an action, spend 2 ki to blast a creature within 30 feet: Strength save or 3d10 bludgeoning plus 1d10 per extra ki, pushed 20 feet and knocked prone; half damage and no push on success.",
+   "Flames of the Phoenix": "Spend 4 ki to cast fireball.",
+   "Gong of the Summit": "Spend 3 ki to cast shatter.",
+   "Mist Stance": "Spend 4 ki to cast gaseous form on yourself.",
+   "Ride the Wind": "Spend 4 ki to cast fly on yourself.",
+   "River of Hungry Flame": "Spend 5 ki to cast wall of fire.",
+   "Rush of the Gale Spirits": "Spend 2 ki to cast gust of wind.",
+   "Shape the Flowing River": "As an action, spend 1 ki to freeze, melt, or reshape ice or water in a 30-foot area within 120 feet for up to half the area's dimension, never trapping or harming creatures.",
+   "Sweeping Cinder Strike": "Spend 2 ki to cast burning hands.",
+   "Water Whip": "As a bonus action, spend 2 ki to lash a visible creature within 30 feet: Dexterity save or 3d10 bludgeoning plus 1d10 per extra ki, knocking prone or pulling 25 feet closer; half damage and no move on success.",
+   "Wave of Rolling Earth": "Spend 6 ki to cast wall of stone."
+  },
+  "summary": "Ascetics who bend air, earth, fire, and water with ki, learning elemental disciplines instead of new techniques."
+ },
+ "Way of the Open Hand": {
+  "features": {
+   "Open Hand Technique": "Creatures hit by your Flurry of Blows suffer one effect: fail a Dexterity save and fall prone, fail a Strength save and be pushed 15 feet, or lose reactions until your next turn ends.",
+   "Quivering Palm": "When you hit with an unarmed strike, spend 3 ki to start imperceptible vibrations lasting your monk level in days. As an action on the same plane, end them to force a Constitution save: death or 0 hit points on failure, 10d10 necrotic on success. One victim at a time.",
+   "Tranquility": "After a long rest, gain sanctuary until your next long rest begins (DC 8 + Wisdom + proficiency), ending early as normal.",
+   "Wholeness of Body": "As an action, regain hit points equal to three times your monk level. Usable again after a long rest."
+  },
+  "summary": "Ultimate martial artists who turn every flurry into trips and pushes, knit their own wounds, and kill with a touch."
+ },
+ "Arcane Trickster": {
+  "features": {
+   "Mage Hand Legerdemain": "Your mage hand turns invisible and can stow or retrieve objects on others, pick locks and disarm traps at range, unnoticed on a contested Sleight of Hand versus Perception; control it with Cunning Action's bonus action.",
+   "Magical Ambush": "Hidden casters impose disadvantage on saves against their spells cast that turn.",
+   "Spell Thief": "When a spell targets you or includes you, use your reaction to force the caster to save against your spell save DC: on failure negate it against you and cast it yourself within 8 hours using your slots if of a level you can cast, while the thief cannot cast it for 8 hours. Usable again after a long rest.",
+   "Spellcasting": "Cast Intelligence-based wizard spells: three cantrips including mage hand (a fourth at 10th) and three 1st-level spells, two from enchantment or illusion. Learn more per the table, always enchantment or illusion except free picks at 8th, 14th, and 20th; swap one per rogue level. Slots refresh on a long rest.",
+   "Versatile Trickster": "As a bonus action, distract a creature within 5 feet of your spectral hand to gain advantage on attacks against it until the turn ends."
+  },
+  "summary": "Roguish mages blending pickpocket grace with enchantment and illusion, ambushing through spells and stealing enemy magic itself."
+ },
+ "Assassin": {
+  "features": {
+   "Assassinate": "Gain advantage on attacks against creatures that have not yet acted, and score critical hits against surprised creatures.",
+   "Bonus Proficiencies": "Gain proficiency with the disguise kit and poisoner's kit.",
+   "Death Strike": "When you hit a surprised creature, force a Constitution save (DC 8 + Dexterity + proficiency) or double your attack's damage.",
+   "Impostor": "After three hours studying speech, handwriting, and mannerisms, mimic a person indistinguishably to casual observers, with advantage on Charisma (Deception) to sustain the ruse against the suspicious.",
+   "Infiltration Expertise": "Spend 7 days and 25 gp to build a false identity no one else owns; while disguised as it, others believe you unless given obvious reason not to."
+  },
+  "summary": "Killers, spies, and bounty hunters who strike from false faces, murder the surprised, and wear other people's lives."
+ },
+ "Beast Master": {
+  "features": {
+   "Bestial Fury": "Your companion attacks twice when commanded to take the Attack action.",
+   "Exceptional Training": "On turns your companion does not attack, use a bonus action to command it to Dash, Disengage, Dodge, or Help.",
+   "Ranger's Companion": "Gain a Medium or smaller beast of CR 1/4 or lower; add your proficiency bonus to its AC, attack and damage rolls, and proficient saves and skills, with hit points equal to its normal maximum or four times your ranger level. It acts on your initiative, moving freely, but attacks, dashes, disengages, dodges, or helps only on your verbal command using your action (you gain one personal attack alongside it once you have Extra Attack). Replace a fallen companion over 8 bonded hours.",
+   "Share Spells": "Spells you cast on yourself also affect your companion within 30 feet."
+  },
+  "summary": "Rangers bonded in friendship with a beast companion, fighting as one until spells and fury are shared."
+ },
+ "Draconic Bloodline": {
+  "features": {
+   "Dragon Ancestor": "Choose a draconic ancestor (black/acid, blue/lightning, brass/fire, bronze/lightning, copper/acid, gold/fire, green/poison, red/fire, silver/cold, white/cold). You speak, read, and write Draconic and double proficiency on Charisma checks with dragons.",
+   "Dragon Wings": "Sprout wings as a bonus action for flight at your walking speed, dismissed the same way; incompatible armor and clothing may be destroyed.",
+   "Draconic Presence": "Spend 5 sorcery points as an action to radiate awe or fear for 1 minute with concentration: hostile creatures starting in the 60-foot aura must pass a Wisdom save or be charmed or frightened until it ends, with 24-hour immunity on success.",
+   "Draconic Resilience": "Gain 1 extra maximum hit point per sorcerer level, and unarmored AC of 13 + Dexterity as dragon-like scales emerge.",
+   "Elemental Affinity": "Add your Charisma modifier to damage of spells matching your ancestry, and spend 1 sorcery point to gain resistance to that type for 1 hour."
+  },
+  "summary": "Sorcerers carrying a dragon ancestor's blood, growing scales, wings, and elemental command."
+ },
+ "Hunter": {
+  "features": {
+   "Defensive Tactics": "Choose Escape the Horde (opportunity attacks against you have disadvantage), Multiattack Defense (+4 AC against further attacks from a creature that hit you until the turn ends), or Steel Will (advantage on saves against being frightened).",
+   "Hunter's Prey": "Choose Colossus Slayer (once per turn, +1d8 against a wounded target), Giant Killer (use your reaction to strike a Large or larger creature within 5 feet that hits or misses you), or Horde Breaker (once per turn, attack a second creature within 5 feet of your first target and in range).",
+   "Multiattack": "Choose Volley (attack any number of creatures within 10 feet of a point in range, with ammunition for each) or Whirlwind Attack (attack any number of creatures within 5 feet of you), rolling separately per target.",
+   "Superior Hunter's Defense": "Choose Evasion (no damage on passed Dexterity saves for half, half on failure), Stand Against the Tide (redirect a missed melee attack against you onto another creature), or Uncanny Dodge (halve one visible attack's damage as a reaction)."
+  },
+  "summary": "Bulwark rangers standing between civilization and the wilds, tailoring prey lore, defenses, volleys, and evasions to whatever horrors they face."
+ },
+ "School of Abjuration": {
+  "features": {
+   "Abjuration Savant": "Halve the gold and time to copy abjuration spells into your spellbook.",
+   "Arcane Ward": "When you cast a 1st-level or higher abjuration spell, raise a ward lasting until a long rest with hit points equal to twice your wizard level plus Intelligence, absorbing your damage first and recharging by twice each later abjuration spell's level. Create it only once per rest cycle.",
+   "Improved Abjuration": "Add your proficiency bonus to ability checks made to cast abjuration spells such as counterspell or dispel magic.",
+   "Projected Ward": "Use your reaction to extend your Arcane Ward over a visible creature within 30 feet taking damage.",
+   "Spell Resistance": "Gain advantage on saves against spells and resistance to spell damage."
+  },
+  "summary": "Wardens who block, banish, and protect, sheltering themselves and allies behind arcane wards."
+ },
+ "School of Conjuration": {
+  "features": {
+   "Benign Transposition": "As an action, teleport up to 30 feet to a visible unoccupied space, or swap places with a willing Small or Medium creature there. Recharge with a long rest or any 1st-level or higher conjuration spell.",
+   "Conjuration Savant": "Halve the gold and time to copy conjuration spells into your spellbook.",
+   "Durable Summons": "Beings you summon or create with conjuration spells gain 30 temporary hit points.",
+   "Focused Conjuration": "Damage cannot break your concentration on conjuration spells.",
+   "Minor Conjuration": "As an action, conjure a seen, nonmagical object up to 3 feet and 10 pounds in hand or within 10 feet; it glows dimly for 5 feet and vanishes after an hour, on damage, or on reuse."
+  },
+  "summary": "Summoners pulling objects and creatures from thin air, then stepping across space themselves."
+ },
+ "School of Divination": {
+  "features": {
+   "Divination Savant": "Halve the gold and time to copy divination spells into your spellbook.",
+   "Expert Divination": "Casting a 2nd-level or higher divination spell with a slot refunds one lower-level expended slot up to 5th level.",
+   "Greater Portent": "Roll three foretelling dice instead of two.",
+   "Portent": "After each long rest, roll two d20s and record them; before any visible attack, save, or check is rolled, substitute one foretelling roll, each usable once and expiring on your next rest.",
+   "The Third Eye": "As an action, gain until rest or incapacitation one of: 60-foot darkvision, sight into the Ethereal Plane within 60 feet, reading any language, or seeing invisible creatures and objects within 10 feet."
+  },
+  "summary": "Seers parting time's veil, dictating foretold dice and mastering discernment."
+ },
+ "School of Enchantment": {
+  "features": {
+   "Alter Memories": "Victims of your charming enchantments need not know they were charmed; once per spell you can force an Intelligence save or erase 1 + Charisma modifier hours (minimum 1) of the charmed interval, within the spell's duration.",
+   "Enchantment Savant": "Halve the gold and time to copy enchantment spells into your spellbook.",
+   "Hypnotic Gaze": "As an action, charm a visible creature within 5 feet that can see or hear you (Wisdom negates), dropping its speed to 0 and incapacitating it in a daze until your next turn ends; maintain it each turn with your action while staying within 5 feet, perceptible, and harmless. Immunity after resisting or enduring until a long rest.",
+   "Instinctive Charm": "When a visible attacker within 30 feet attacks you and another target is in range, use your reaction to force a Wisdom save or redirect the attack to the nearest other creature; success grants immunity until a long rest. Mindless-to-charm creatures are immune; decide before knowing the hit.",
+   "Split Enchantment": "Single-target enchantment spells of 1st level or higher can target a second creature."
+  },
+  "summary": "Beguilers entrancing the violent into peace or the unwilling into service."
+ },
+ "School of Evocation": {
+  "features": {
+   "Empowered Evocation": "Add your Intelligence modifier to damage of wizard evocation spells.",
+   "Evocation Savant": "Halve the gold and time to copy evocation spells into your spellbook.",
+   "Overchannel": "Deal maximum damage with a damaging wizard spell of 5th level or lower; the first use per rest is free, then each reuse before a long rest costs 2d12 necrotic per spell level (plus 1d12 per prior reuse), ignoring resistance and immunity.",
+   "Potent Cantrip": "Creatures that save against your damaging cantrips still take half damage with no extra effect.",
+   "Sculpt Spells": "Your evocation spells spare 1 + spell level visible creatures: they save automatically and take no damage on a would-be half-damage save."
+  },
+  "summary": "Artillery mages sculpting cold, flame, and lightning around their friends."
+ },
+ "School of Illusion": {
+  "features": {
+   "Illusion Savant": "Halve the gold and time to copy illusion spells into your spellbook.",
+   "Illusory Reality": "As a bonus action during an ongoing 1st-level or higher illusion spell, make one inanimate nonmagical illusory object real for 1 minute; it cannot directly harm anyone.",
+   "Illusory Self": "When attacked, use your reaction to interpose a duplicate that takes the hit, then dissipates. Recharge on a short or long rest.",
+   "Improved Minor Illusion": "Learn minor illusion (or another wizard cantrip if known) outside your cantrip count; one casting creates both sound and image.",
+   "Malleable Illusions": "As an action, reshape a visible illusion spell of 1 minute or longer within its normal parameters."
+  },
+  "summary": "Weavers of sense-defying phantasms, making the impossible briefly real."
+ },
+ "School of Necromancy": {
+  "features": {
+   "Command Undead": "As an action, force a visible undead within 60 feet to make a Charisma save or serve you until you command another; Intelligence 8+ rolls with advantage, and Intelligence 12+ retries hourly.",
+   "Grim Harvest": "Once per turn when your 1st-level or higher spell kills, regain hit points equal to twice the spell's level, or thrice for necromancy spells; constructs and undead yield nothing.",
+   "Inured to Undeath": "Gain resistance to necrotic damage and immunity to maximum hit point reduction.",
+   "Necromancy Savant": "Halve the gold and time to copy necromancy spells into your spellbook.",
+   "Undead Thralls": "Add animate dead to your spellbook; castings raise one extra corpse, and undead you create with necromancy gain bonus maximum hit points equal to your wizard level plus your proficiency bonus to weapon damage."
+  },
+  "summary": "Scholars of life, death, and undeath who harvest the slain and command the risen."
+ },
+ "School of Transmutation": {
+  "features": {
+   "Master Transmuter": "As an action, destroy your carried stone (remade after a long rest) for one effect: transmute a 5-foot nonmagical object over 10 minutes, cleanse and fully heal a touched creature of curses, disease, and poison, cast raise dead slot-free on a touch, or de-age a willing creature by 3d10 years to a minimum of 13 without extending life.",
+   "Minor Alchemy": "Over 10 minutes per cubic foot, transform wood, stone (not gems), iron, copper, or silver into another of those materials, reverting after an hour or lost concentration.",
+   "Shapechanger": "Add polymorph to your spellbook; cast it slot-free on yourself as a CR 1 or lower beast, recharging on a short or long rest.",
+   "Transmuter's Stone": "Spend 8 hours to craft a stone granting its holder your choice of 60-foot darkvision, +10 speed unencumbered, Constitution save proficiency, or acid, cold, fire, lightning, or thunder resistance; change the benefit when you cast a 1st-level or higher transmutation spell while carrying it. One stone at a time.",
+   "Transmutation Savant": "Halve the gold and time to copy transmutation spells into your spellbook."
+  },
+  "summary": "Reality-smiths transmuting matter, flesh, age, and death itself."
+ },
+ "Thief": {
+  "features": {
+   "Fast Hands": "Use Cunning Action's bonus action for Dexterity (Sleight of Hand), thieves' tools to pick locks or disarm traps, or the Use an Object action.",
+   "Second-Story Work": "Climbing costs no extra movement, and running jumps extend by your Dexterity modifier in feet.",
+   "Supreme Sneak": "Gain advantage on Dexterity (Stealth) checks when moving no more than half your speed that turn.",
+   "Thief's Reflexes": "Take two turns in the first round of combat at your initiative and initiative minus 10; not while surprised.",
+   "Use Magic Device": "Ignore all class, race, and level requirements for magic items."
+  },
+  "summary": "Burglary artists and relic hunters who climb like cats, fade into crowds, and wield any magic item ever made."
+ },
+ "The Archfey": {
+  "features": {
+   "Beguiling Defenses": "Become immune to charm; when a creature tries to charm you, use your reaction to force a Wisdom save or be charmed by you for 1 minute or until damaged.",
+   "Dark Delirium": "As an action, force a visible creature within 60 feet to make a Wisdom save or be charmed or frightened for 1 minute with your maintained concentration, perceiving only you and an illusory misty realm of your design; ends early on damage. Usable again after a short or long rest.",
+   "Fey Presence": "As an action, force creatures in a 10-foot cube from you to make a Wisdom save or be charmed or frightened (your choice) until your next turn ends. Usable again after a short or long rest.",
+   "Misty Escape": "When you take damage, use your reaction to turn invisible and teleport up to 60 feet to a visible unoccupied space, staying invisible until your next turn starts or you attack or cast. Usable again after a short or long rest."
+  },
+  "summary": "Warlocks bound to capricious lords of Faerie like Titania or the Queen of Air and Darkness, beguiling minds and slipping away in mist."
+ },
+ "The Fiend": {
+  "features": {
+   "Dark One's Blessing": "Dropping a hostile creature to 0 grants temporary hit points equal to your Charisma modifier plus warlock level (minimum 1).",
+   "Dark One's Own Luck": "After rolling an ability check or save, add 1d10 before effects resolve. Usable again after a short or long rest.",
+   "Fiendish Resilience": "After a short or long rest, choose a damage type to resist until you change it; magical and silver weapons bypass it.",
+   "Hurl Through Hell": "When you hit with an attack, banish the target through the lower planes until your next turn ends, returning to its space or nearby; non-fiends suffer 10d10 psychic damage. Usable again after a long rest."
+  },
+  "summary": "Warlocks pacted with archdevils and demon lords like Asmodeus or Orcus, feeding on kills, twisting fate, and hurling foes through Hell itself."
+ },
+ "The Great Old One": {
+  "features": {
+   "Awakened Mind": "Speak telepathically to any creature you can see within 30 feet that understands at least one language, no shared tongue needed.",
+   "Create Thrall": "Touch an incapacitated humanoid to charm it indefinitely until remove curse, the condition ends, or you charm another; speak telepathically with it across the same plane.",
+   "Entropic Ward": "When attacked, use your reaction to impose disadvantage; if it misses, your next attack against that creature before your next turn ends has advantage. Usable again after a short or long rest.",
+   "Thought Shield": "Your thoughts cannot be read without permission; you resist psychic damage and reflect it back equally onto the dealer."
+  },
+  "summary": "Warlocks drinking alien lore from entities like Tharizdun or Cthulhu, shielded in thought and enthroning thralls."
+ },
+ "Wild Magic": {
+  "features": {
+   "Bend Luck": "When a visible creature rolls an attack, check, or save, spend 2 sorcery points as a reaction to add or subtract 1d4 after the roll but before its effects.",
+   "Controlled Chaos": "When you roll on the Wild Magic Surge table, roll twice and use either result.",
+   "Spell Bombardment": "Once per turn when damaging with a spell, reroll one die showing its maximum and add the new roll.",
+   "Tides of Chaos": "Gain advantage on one attack roll, ability check, or save; recharge by long rest, or earlier when the DM calls a surge for you after a 1st-level or higher spell.",
+   "Wild Magic Surge": "After casting a 1st-level or higher sorcerer spell, the DM may have you roll d20; a 1 triggers a random Wild Magic Surge table effect."
+  },
+  "summary": "Sorcerers touched by raw chaos from Limbo, the Far Realm, or fey blessing, surfing surges of random magic."
+ }
+}

@@ -1,0 +1,672 @@
+{
+ "premise": {
+  "lmop": "Gundren Rockseeker hires the party to escort a supply wagon to Phandalin, but Cragmaw goblins ambush the road and seize Gundren. The rescue trail exposes the Redbrand gang, a drow schemer called the Black Spider, and the lost Forge of Spells in Wave Echo Cave.",
+  "wsc": "A talking sheep crashes the party's rest, begging for help: a prank gone wrong left the wizard Finethir Shinebright polymorphed into a sheep. The trail leads to a forest tower where the half-elf Ahmed Noke abuses a damaged wand of true polymorph."
+ },
+ "endings": {
+  "lmop": [
+   "Defeat Nezznar at the Forge of Spells and rescue the surviving Rockseekers; the brothers reclaim the mine and grant the party a ten percent share of its profits.",
+   "If Nezznar escapes or the forge guardians endure, the mine stays perilous while the Redbrands' masters regroup and Phandalin remains under threat.",
+   "The party may settle in Phandalin, restore Tresendar Manor, or ride on; either way the town welcomes them as heroes."
+  ],
+  "wsc": [
+   "Spend the wand's last charge (or stronger magic) to restore Shinebright, who rewards the party from his remaining means.",
+   "If Shinebright dies or stays a sheep, Noke's transformed victims remain trapped and the empty tower waits for looters.",
+   "Botching the damaged wand can fuse a user into a gibbering mouther forever, ending that story badly."
+  ]
+ },
+ "chapters": {
+  "p1-goblin-arrows": {
+   "summary": "Escorting Gundren's wagon to Phandalin, the party is ambushed by Cragmaw goblins, finds Gundren and Sildar taken, and storms the Cragmaw Hideout caverns to rescue Sildar and learn of Cragmaw Castle.",
+   "plotBeats": [
+    "Take Gundren's escort job in Neverwinter and ride the Triboar Trail with the supply wagon.",
+    "Survive the goblin ambush and find Gundren and Sildar missing from the scene.",
+    "Follow the goblin trail, dodge its snare and pit traps, and reach the cave mouth.",
+    "Fight through the hideout dens and free Sildar from Klarg's chamber.",
+    "Learn Gundren was dragged to Cragmaw Castle and Sildar offers escort work."
+   ]
+  },
+  "p2-phandalin": {
+   "summary": "The frontier town of Phandalin cowers under the Redbrand gang. The party explores, gathers quests and rumors, and clears the Redbrand Hideout beneath Tresendar Manor, unmasking Glasstaff as the missing Iarno.",
+   "plotBeats": [
+    "Arrive in Phandalin, deliver the supplies, and hear rumors of Redbrands and missing folk.",
+    "Meet townsfolk, collect side quests, and locate the Redbrands' slot canyon trail.",
+    "Descend into the hideout cellars and free Mirna's family and other captives.",
+    "Face the nothic, the bugbear barracks, and Glasstaff in his laboratory.",
+    "Expose Iarno Albrek and carry the Spider's orders and map toward Cragmaw Castle."
+   ]
+  },
+  "p3-spiders-web": {
+   "summary": "The wilderness around Phandalin holds the keys to Cragmaw Castle: a banshee's lore, a besieged druid, a dragon-haunted ruin, quarrelsome orcs, and cultists courting a young green dragon.",
+   "plotBeats": [
+    "Ask Sister Garaele's favor and parley with Agatha the banshee for the castle's site.",
+    "Call on druid Reidoth, or bargain with Hamun Kost and his zombies, for directions.",
+    "Brave Thundertree's blights, spiders, and zombies while cultists court Venomfang.",
+    "Drive Brughor's orcs and Gog the ogre from Wyvern Tor.",
+    "Storm Cragmaw Castle, slay King Grol, and seize Gundren's map to Wave Echo Cave."
+   ]
+  },
+  "p4-wave-echo-cave": {
+   "summary": "Inside the long-lost Wave Echo Cave the party dodges stirges, ghouls, and a flameskull, frees Nundro, and confronts Nezznar the Black Spider and his minions at the Forge of Spells.",
+   "plotBeats": [
+    "Enter the mine past stirges, an ochre jelly, and undead miners.",
+    "Search the barracks, smelter, and wizards' quarters for Nundro and old treasures.",
+    "Face the spectator guarding the Forge of Spells and Nezznar's doppelganger agent.",
+    "Slay or drive off the Black Spider and his giant spiders in the temple.",
+    "Reunite the Rockseekers, divide the spoils, and conclude the adventure."
+   ]
+  },
+  "wsc-baaad-news": {
+   "summary": "A frantic sheep carrying a scroll of speak with animals bursts into the party's rest, bleating for help and insisting this is no ordinary beast.",
+   "plotBeats": [
+    "The party's rare downtime is interrupted by a panicked, scroll-laden sheep.",
+    "Magic reveals the sheep talks and desperately needs heroes.",
+    "Shinebright pleads his case before trouble arrives."
+   ]
+  },
+  "wsc-shepherds-crooks": {
+   "summary": "The half-orc enforcer Guz storms in with wolves and a hidden brown bear to drag the sheep back to Master Noke, and the street erupts into battle.",
+   "plotBeats": [
+    "Guz the half-orc demands the sheep back for Master Noke.",
+    "Wolves and a polymorphed brown bear spring from hiding.",
+    "Defeat or drive off Noke's retrieval crew."
+   ]
+  },
+  "wsc-after-dust": {
+   "summary": "With the crew beaten, the sheep introduces himself as the wizard Finethir Shinebright and explains the prank, the botched duel, and the tower where Noke keeps his stolen wand.",
+   "plotBeats": [
+    "The sheep reveals he is the wizard Finethir Shinebright.",
+    "He recounts the apprenticeship rivalry and the polymorph duel gone wrong.",
+    "He begs escort to Noke's tower to steal back a cure."
+   ]
+  },
+  "wsc-house-woods": {
+   "summary": "Noke's warded tower in the woods is guarded by giant apes, a bear in the outhouse, and magical alarms; inside, the half-elf abuses a damaged wand of true polymorph.",
+   "plotBeats": [
+    "Sneak or smash past the ape guards and tower alarms.",
+    "Confront the half-elf Ahmed Noke and his polymorphed lackeys.",
+    "Seize the damaged wand before its last charge runs out."
+   ]
+  },
+  "wsc-ewe-clever": {
+   "summary": "Clever parties can lure Noke out of his tower with a sheep-baited ambush or trickery instead of a frontal assault on his guards.",
+   "plotBeats": [
+    "Scout the tower and learn Noke rarely leaves it.",
+    "Stage bait, disguise, or trickery to draw Noke outside.",
+    "Spring the ambush on the wizard away from his guards."
+   ]
+  },
+  "wsc-big-choices": {
+   "summary": "Holding a one-charge, malfunctioning wand of true polymorph, the party must choose who it restores: Shinebright, the transformed guards, or themselves.",
+   "plotBeats": [
+    "Take stock of the wand's single remaining charge.",
+    "Weigh Shinebright's plea against the guards' and Noke's fates.",
+    "Risk the wand's backlash: failure by more than five triggers a deadly explosion."
+   ]
+  },
+  "wsc-not-like-this": {
+   "summary": "A stealthy party can lift the wand from the sleeping Noke, but the damaged relic is volatile and demands warning before anyone dares use it.",
+   "plotBeats": [
+    "Creep into the tower while Noke sleeps.",
+    "Lift the modified wand without waking him.",
+    "Heed the wand's strange sparks before spending its last charge."
+   ]
+  }
+ },
+ "locations": {
+  "p1-goblin-arrows::Triboar Trail Ambush Site": "Dead horses and a rockfall mark where Cragmaw goblins spring their roadside ambush on the escort wagon, then drag captives up a hidden trail.",
+  "p1-goblin-arrows::Cragmaw Trail": "A concealed goblin path climbs to the hideout, guarded by a snare (DC 10 Perception/Thieves' tools) and a camouflaged pit (DC 10/15, 1d6 fall).",
+  "p1-goblin-arrows::Cragmaw Hideout — Cave Mouth": "A stream-fed cave mouth with dense thickets; two goblin lookouts watch the trail from a blind while wolves kennel nearby.",
+  "p1-goblin-arrows::Cragmaw Hideout — Goblin Den": "A narrow fissure opens into a crowded den where six goblins lounge around cookfires, reachable by chimney or steep passage.",
+  "p1-goblin-arrows::Cragmaw Hideout — Twin Pools Cave": "Twin pools dammed by goblins hide the passage onward; three goblins guard the dam-top while Sildar lies dying nearby.",
+  "p1-goblin-arrows::Cragmaw Hideout — Klarg's Cave": "The bugbear chief Klarg lairs here with his wolf Ripper, two goblin servants, stolen goods, and a prisoner ready for questions.",
+  "p2-phandalin::Stonehill Inn": "Toblen's cozy inn is Phandalin's gossip hub; rooms cost 5 sp and the common room always holds rumor-bearers.",
+  "p2-phandalin::Barthen's Provisions": "Elmar Barthen's trading post receives Gundren's supplies; his clerks Ander and Thistle know local talk.",
+  "p2-phandalin::Edermath Orchard": "Retired adventurer Daran Edermath tends apples here and wants Old Owl Well cleared of its undead.",
+  "p2-phandalin::Lionshield Coster": "Sharp-tongued Linene Graywind runs the coster station and wants the Cragmaw raiders punished; she buys goblin ears at 10 gp a pair.",
+  "p2-phandalin::Phandalin Miner's Exchange": "Halia Thornton weighs and buys ore here while quietly serving the Zhentarim; she offers bounties on the Redbrand leader.",
+  "p2-phandalin::Alderleaf Farm": "Qelline Alderleaf's farm is worked by her son Carp, who saw the secret tunnel to the Redbrand hideout.",
+  "p2-phandalin::Shrine of Luck": "Sister Garaele tends Tymora's shrine and asks a favor: put a question to Agatha the banshee in exchange for healing potions.",
+  "p2-phandalin::Townmaster's Hall": "Pompous Harbin Wester hides behind the townmaster's desk, offering 100 gp each for orc trouble and goblin trouble handled.",
+  "p2-phandalin::Sleeping Giant": "Grista's shuttered taphouse is the Redbrands' drinking den, where four ruffians bully anyone asking questions.",
+  "p2-phandalin::Tresendar Manor Ruins": "A ruined manor whose cellars hide the Redbrand base; a hidden stair behind the old kitchen leads down.",
+  "p2-phandalin::Redbrand Hideout — Cellar": "A landing above a cistern where two ruffians gamble; a secret door and pit trap guard the inner halls.",
+  "p2-phandalin::Redbrand Hideout — Barracks": "Bunks and a conjured fireball trap (DC 10/15, 2d10 fire) shelter three ruffians; captives' gear lies in sacks.",
+  "p2-phandalin::Redbrand Hideout — Tresendar Crypts": "Dusty family crypts where three skeletons rise among sarcophagi; two sarcophagi hide signet rings.",
+  "p2-phandalin::Redbrand Hideout — Slave Pens": "Two ruffians guard Mirna's family and other captives in locked cells; the cells open with the guards' keys.",
+  "p2-phandalin::Redbrand Hideout — Crevasse": "A rift bridged by planks where the nothic peeks from below, trading secrets for food before it attacks.",
+  "p2-phandalin::Redbrand Hideout — Bugbear Barracks": "Three bugbears and the goblin Droop lounge here; Mosk carries an armory key and a jeweled eye patch.",
+  "p2-phandalin::Redbrand Hideout — Common Room": "A pillared hall where four ruffians dice; a secret door leads to Glasstaff's laboratory.",
+  "p2-phandalin::Redbrand Hideout — Glasstaff's Quarters": "Iarno's laboratory-workshop holds his correspondence, loot, a trapped chest, and his escape route.",
+  "p3-spiders-web::Agatha's Lair": "A vine-choked clearing where the banshee Agatha answers one question for a suitable gift, vanity, or leverage.",
+  "p3-spiders-web::Old Owl Well": "A ruined watchtower camp where Hamun Kost and twelve zombies dig for old magic; Kost will trade parley for scouting work.",
+  "p3-spiders-web::Thundertree": "An ash-choked ruin of a logging town haunted by twig blights, zombies, spiders, cultists, and the dragon Venomfang.",
+  "p3-spiders-web::Venomfang's Tower": "A crumbling tower where the young green dragon Venomfang naps on looted treasure and loves flattery before treachery.",
+  "p3-spiders-web::Reidoth's Cottage": "The druid Reidoth hides here in Thundertree and can point the way to Cragmaw Castle for a dragon dealt with.",
+  "p3-spiders-web::Wyvern Tor": "A goblin-scouted crag where Brughor's seven orcs and the ogre Gog squat among old giant nests and stolen goods.",
+  "p3-spiders-web::Cragmaw Castle — Gatehouse": "A ruined gate where a rotting owlbear head warns visitors; twin archer posts flank the entry.",
+  "p3-spiders-web::Cragmaw Castle — Ruined Barracks": "A collapsed hall where three goblins gamble; an altar to Maglubiyet hides nothing but dust.",
+  "p3-spiders-web::Cragmaw Castle — Banquet Hall": "A long hall where Yegg leads seven goblin feasters; bedding and cookpots crowd the corners.",
+  "p3-spiders-web::Cragmaw Castle — Dark Hall": "A lightless corridor where a grick lurks; a fallen statue's jeweled eyes glint in the dark.",
+  "p3-spiders-web::Cragmaw Castle — Goblin Shrine": "A chapel reeking of burnt offerings where Lhupo and two goblins tend stolen silver rites.",
+  "p3-spiders-web::Cragmaw Castle — Owlbear Tower": "A barricaded tower room holding a chained owlbear; the previous tenants left coins and scrolls.",
+  "p3-spiders-web::Cragmaw Castle — King's Quarters": "King Grol's guarded chamber where he feasts with Snarl the wolf and Vyerith the disguised doppelganger.",
+  "p4-wave-echo-cave::Mine Tunnels": "Worked passages where an ochre jelly oozes; old rails and picks hint at the rich veins nearby.",
+  "p4-wave-echo-cave::Old Entrance": "A collapsed mine mouth draped in stirge nests; ten stirges drop on torch-bearing intruders.",
+  "p4-wave-echo-cave::Old Guardroom": "A barricaded guard post where nine skeletons rise from armored dead; a brazier still holds cold coals.",
+  "p4-wave-echo-cave::South Barracks": "A bunkroom of old bones where three ghouls gnaw; dwarven remains mark the mine's last stand.",
+  "p4-wave-echo-cave::Great Cavern": "A vast cavern where seven ghouls pick over dead adventurers; a fissure drops to dark water.",
+  "p4-wave-echo-cave::Dark Pool": "A still black pool whose drowned keeper's corpse wears a wand; the water poisons the unwary (DC 11, 3d6).",
+  "p4-wave-echo-cave::North Barracks": "A dusty dormitory where five bugbears dice; their sacks hold coppers and a surprising potion of vitality.",
+  "p4-wave-echo-cave::Smelter Cavern": "A scorched smelter where eight zombies labor under a circling flameskull; the forge-magic lingers in the air.",
+  "p4-wave-echo-cave::Wizards' Quarters": "A looted study haunted by Mormesk the wraith, who bargains safe passage for help against Nezznar.",
+  "p4-wave-echo-cave::Forge of Spells": "The fabled forge pulses with wild magic; a bound spectator demands the password or a worthy fight.",
+  "p4-wave-echo-cave::Collapsed Cavern": "A rubble-choked dig where three bugbears and Vhalak the doppelganger work prisoners, Nundro among them.",
+  "p4-wave-echo-cave::Temple of Dumathoin": "A pillared shrine where Nezznar and four giant spiders weave the final ambush around the forge's door.",
+  "wsc-baaad-news::Village Street": "The quiet lane where the party rests when a bleating sheep with a tied-on scroll stampedes into their midst.",
+  "wsc-shepherds-crooks::Village Street Ambush": "The same street becomes a battlefield as Guz and hidden beasts close in on the sheep.",
+  "wsc-after-dust::Village Street Aftermath": "The quiet street after the fight, where explanations finally fit between breaths and the sheep tells all.",
+  "wsc-house-woods::Forest Trail": "A winding woodland path to Noke's tower, watched by ape guards and a bear-filled outhouse.",
+  "wsc-house-woods::Noke's Tower": "A ramshackle wizard's tower wrapped in alarms, transmuted guards, and Noke's stolen menagerie of failures.",
+  "wsc-ewe-clever::Woods Ambush Site": "A chosen clearing where bait, bleats, and trickery can pull Noke away from his tower guards.",
+  "wsc-big-choices::Noke's Tower Aftermath": "The ransacked tower after Noke falls, its loot, prisoners, and one ticking magical decision remaining.",
+  "wsc-not-like-this::Noke's Bedchamber": "The sleeping wizard's cluttered bedroom, where the modified wand lies within a thief's reach.",
+  "p3-spiders-web::Cragmaw Castle — Guard Barracks": "A barred-door barracks where two hobgoblin guards keep watch over the inner doors, challenging intruders with military precision."
+ },
+ "npcs": {
+  "Gundren Rockseeker": {
+   "role": "Quest patron",
+   "location": "Neverwinter / Cragmaw Castle",
+   "summary": "A cheerful dwarf prospector who found Wave Echo Cave's entrance. Captured by goblins, then by Grol, he pays 10 gp per escort, 25 gp per rescue, and a tenth share of the mine.",
+   "stat": "Commoner"
+  },
+  "Sildar Hallwinter": {
+   "role": "Ally and quest giver",
+   "location": "Cragmaw Hideout / Phandalin",
+   "summary": "A wounded human warrior of the Lords' Alliance escorting Gundren. Freed from Klarg's cave, he offers 50 gp escort work and bounties for Iarno and the castle.",
+   "stat": "Guard"
+  },
+  "Klarg": {
+   "role": "Bugbear chief",
+   "location": "Cragmaw Hideout — Klarg's Cave",
+   "summary": "A hulking bugbear leading the hideout goblins through fear. He keeps stolen Lionshield goods and answers to King Grol.",
+   "stat": "Bugbear"
+  },
+  "Yeemik": {
+   "role": "Goblin schemer",
+   "location": "Cragmaw Hideout — Goblin Den",
+   "summary": "A small goblin who offers Sildar's life for Klarg's death, then betrays the party if his coup fails.",
+   "stat": "Goblin"
+  },
+  "Droop": {
+   "role": "Goblin prisoner",
+   "location": "Redbrand Hideout — Bugbear Barracks",
+   "summary": "A cowardly goblin servant bullied by bugbears; freed, he serves gratefully and knows the hideout's layout.",
+   "stat": "Goblin"
+  },
+  "Toblen Stonehill": {
+   "role": "Innkeeper",
+   "location": "Stonehill Inn",
+   "summary": "A friendly, worried innkeeper whose common room spreads every rumor in Phandalin for the price of a meal.",
+   "stat": "Commoner"
+  },
+  "Elmar Barthen": {
+   "role": "Trader",
+   "location": "Barthen's Provisions",
+   "summary": "A lean, honest provisioner owed Gundren's supplies; he and his clerks trade gear and gossip freely.",
+   "stat": "Commoner"
+  },
+  "Ander and Thistle": {
+   "role": "Clerks",
+   "location": "Barthen's Provisions",
+   "summary": "Barthen's two young clerks, eager for news and quick to point strangers toward the inn and shrine.",
+   "stat": "Commoner"
+  },
+  "Daran Edermath": {
+   "role": "Retired adventurer",
+   "location": "Edermath Orchard",
+   "summary": "A half-elven ex-adventurer growing apples; secretly a Harper, he wants Old Owl Well cleansed and pays in kind.",
+   "stat": "Veteran"
+  },
+  "Linene Graywind": {
+   "role": "Coster master",
+   "location": "Lionshield Coster",
+   "summary": "A sharp-tongued merchant who hates the raiders; she pays 10 gp per goblin-ear pair and sells arms to the trustworthy.",
+   "stat": "Commoner"
+  },
+  "Halia Thornton": {
+   "role": "Guildmaster and Zhentarim agent",
+   "location": "Phandalin Miner's Exchange",
+   "summary": "An ambitious calculating woman building the Exchange into Phandalin's power; she posts a 100 gp bounty on Glasstaff.",
+   "stat": "Spy"
+  },
+  "Qelline Alderleaf": {
+   "role": "Farmer",
+   "location": "Alderleaf Farm",
+   "summary": "A kind halfling farmer whose son Carp found the Redbrands' tunnel; she begs the party to find the druid Reidoth.",
+   "stat": "Commoner"
+  },
+  "Carp Alderleaf": {
+   "role": "Farm boy",
+   "location": "Alderleaf Farm",
+   "summary": "A curious lad who watched Redbrands use a secret tunnel; he can lead the party to its hidden entrance.",
+   "stat": "Commoner"
+  },
+  "Sister Garaele": {
+   "role": "Cleric of Tymora",
+   "location": "Shrine of Luck",
+   "summary": "A young elven priestess and Harper who trades three healing potions for one question put to Agatha.",
+   "stat": "Priest"
+  },
+  "Harbin Wester": {
+   "role": "Townmaster",
+   "location": "Townmaster's Hall",
+   "summary": "A pompous, frightened banker-turned-townmaster hiding from the Redbrands; he offers 100 gp bounties on orcs and ruffians.",
+   "stat": "Noble"
+  },
+  "Iarno Albrek": {
+   "role": "Redbrand leader (Glasstaff)",
+   "location": "Redbrand Hideout — Glasstaff's Quarters",
+   "summary": "A slick human wizard sent by the Lords' Alliance who turned traitor, took the name Glasstaff, and built the Redbrand gang.",
+   "stat": "Evil Mage"
+  },
+  "Grista": {
+   "role": "Redbrand tough",
+   "location": "Sleeping Giant",
+   "summary": "A surly woman running the Redbrands' taphouse; she sics four ruffians on nosy strangers.",
+   "stat": "Redbrand Ruffian"
+  },
+  "Mirna Dendrar": {
+   "role": "Captive",
+   "location": "Redbrand Hideout — Slave Pens",
+   "summary": "A desperate mother held with her children Nars and Nilsa; she promises a 200 gp emerald necklace for her heirloom's return.",
+   "stat": "Commoner"
+  },
+  "Nars Dendrar": {
+   "role": "Captive child",
+   "location": "Redbrand Hideout — Slave Pens",
+   "summary": "A brave boy kept in the slave pens who keeps his sister's spirits up through the dark.",
+   "stat": "Commoner"
+  },
+  "Nilsa Dendrar": {
+   "role": "Captive child",
+   "location": "Redbrand Hideout — Slave Pens",
+   "summary": "A frightened little girl held with her family; her wooden doll is all she has left.",
+   "stat": "Commoner"
+  },
+  "Thel Dendrar": {
+   "role": "Slain captive",
+   "location": "Redbrand Hideout — Tresendar Crypts",
+   "summary": "Mirna's husband, murdered by the Redbrands; his body lies cold in the crypts.",
+   "stat": "Commoner"
+  },
+  "Mosk": {
+   "role": "Bugbear",
+   "location": "Redbrand Hideout — Bugbear Barracks",
+   "summary": "A bugbear bruiser holding the armory key and a jeweled eye patch worth 50 gp.",
+   "stat": "Bugbear"
+  },
+  "Narth": {
+   "role": "Prospector",
+   "location": "Stonehill Inn",
+   "summary": "A taciturn old prospector who drinks at the inn and mutters about the mine's old days.",
+   "stat": "Commoner"
+  },
+  "Elsa": {
+   "role": "Barmaid",
+   "location": "Stonehill Inn",
+   "summary": "Toblen's sharp-eared barmaid who hears everything and repeats the best of it.",
+   "stat": "Commoner"
+  },
+  "Lanar": {
+   "role": "Miner",
+   "location": "Stonehill Inn",
+   "summary": "A grim miner who complains about Redbrand extortion to anyone buying a round.",
+   "stat": "Commoner"
+  },
+  "Trilena": {
+   "role": "Villager",
+   "location": "Stonehill Inn",
+   "summary": "A worried villager whose gossip points toward the ruined manor's strange traffic.",
+   "stat": "Commoner"
+  },
+  "Pip": {
+   "role": "Farmhand",
+   "location": "Stonehill Inn",
+   "summary": "A young farmhand full of wild theories about Glasstaff's true face.",
+   "stat": "Commoner"
+  },
+  "Freda": {
+   "role": "Weaver",
+   "location": "Stonehill Inn",
+   "summary": "A weaver who sews and shares word of missing townsfolk taken in the night.",
+   "stat": "Commoner"
+  },
+  "Agatha": {
+   "role": "Banshee sage",
+   "location": "Agatha's Lair",
+   "summary": "A vain, sorrowful banshee who answers one question for flattery, a gift, or knowledge of her past.",
+   "stat": "Banshee"
+  },
+  "Reidoth": {
+   "role": "Druid guide",
+   "location": "Reidoth's Cottage",
+   "summary": "A reclusive apple-loving druid of the Emerald Enclave hiding in Thundertree; he knows Cragmaw Castle's site.",
+   "stat": "Druid"
+  },
+  "Hamun Kost": {
+   "role": "Undead prospector",
+   "location": "Old Owl Well",
+   "summary": "A charming Thayan mage digging with zombie labor; he parleys, trades a ring of protection, and reports to the Redbrands.",
+   "stat": "Evil Mage"
+  },
+  "Favric": {
+   "role": "Dragon cultist",
+   "location": "Thundertree",
+   "summary": "A zealous cultist preaching Tiamat's return who courts Venomfang with flattery and three diamonds.",
+   "stat": "Cultist"
+  },
+  "Brughor Axe-Biter": {
+   "role": "Orc leader",
+   "location": "Wyvern Tor",
+   "summary": "A savage Many-Arrows scout more interested in murder than scouting; his band extorts the whole region.",
+   "stat": "Orc"
+  },
+  "Gog": {
+   "role": "Ogre ally",
+   "location": "Wyvern Tor",
+   "summary": "A dim, hungry ogre following Brughor for easy meals; he smashes whatever his master points at.",
+   "stat": "Ogre"
+  },
+  "King Grol": {
+   "role": "Bugbear king",
+   "location": "Cragmaw Castle — King's Quarters",
+   "summary": "A fierce, aging bugbear ruling the Cragmaws by terror; he holds Gundren and bargains with the Black Spider.",
+   "stat": "Bugbear"
+  },
+  "Vyerith": {
+   "role": "Doppelganger envoy",
+   "location": "Cragmaw Castle — King's Quarters",
+   "summary": "A sly doppelganger posing as a drow messenger; she carries the Black Spider's orders and watches Grol.",
+   "stat": "Doppelganger"
+  },
+  "Vhalak": {
+   "role": "Doppelganger overseer",
+   "location": "Wave Echo Cave — Collapsed Cavern",
+   "summary": "A patient doppelganger working Nundro's crew to death while posing as a fellow prisoner.",
+   "stat": "Doppelganger"
+  },
+  "Targor Bloodsword": {
+   "role": "Hobgoblin captain",
+   "location": "Triboar Trail (war band)",
+   "summary": "A disciplined hobgoblin leading four warriors and two wolves back to a castle that no longer answers.",
+   "stat": "Hobgoblin"
+  },
+  "Yegg": {
+   "role": "Goblin feaster",
+   "location": "Cragmaw Castle — Banquet Hall",
+   "summary": "A loud goblin ruling the banquet cookpots; his gang gorges while the castle crumbles.",
+   "stat": "Goblin"
+  },
+  "Lhupo": {
+   "role": "Goblin priest",
+   "location": "Cragmaw Castle — Goblin Shrine",
+   "summary": "A sniveling goblin tending stolen temple silver and demanding tribute from passersby.",
+   "stat": "Goblin"
+  },
+  "Ripper": {
+   "role": "Klarg's wolf",
+   "location": "Cragmaw Hideout — Klarg's Cave",
+   "summary": "Klarg's vicious chained wolf, unleashed the moment strangers enter his master's cave.",
+   "stat": "Wolf"
+  },
+  "Snarl": {
+   "role": "Grol's wolf",
+   "location": "Cragmaw Castle — King's Quarters",
+   "summary": "King Grol's battle-scarred wolf, fed on prisoners and fiercely loyal to its master.",
+   "stat": "Wolf"
+  },
+  "Nundro Rockseeker": {
+   "role": "Captive brother",
+   "location": "Wave Echo Cave — Collapsed Cavern",
+   "summary": "The youngest Rockseeker, beaten but alive in the dig crew; rescued, he tags along and knows the forge's worth.",
+   "stat": "Commoner"
+  },
+  "Tharden Rockseeker": {
+   "role": "Slain brother",
+   "location": "Wave Echo Cave (dead)",
+   "summary": "The middle Rockseeker brother, slain by the Black Spider's minions before the party arrives.",
+   "stat": "Commoner"
+  },
+  "Mormesk": {
+   "role": "Wraith guardian",
+   "location": "Wave Echo Cave — Wizards' Quarters",
+   "summary": "A hateful wraith haunting the old wizards' rooms; he trades safe passage and lore for strikes against Nezznar.",
+   "stat": "Wraith"
+  },
+  "Finethir Shinebright": {
+   "role": "Polymorphed wizard",
+   "location": "Village Street",
+   "summary": "A flamboyant young wizard trapped in a sheep's body by his own duel; he begs escort to Noke's tower for a cure.",
+   "stat": "Pony"
+  },
+  "Guz": {
+   "role": "Half-orc enforcer",
+   "location": "Village Street",
+   "summary": "Noke's swaggering half-orc bruiser with a greatsword, sent to drag the talking sheep home by force.",
+   "stat": "Berserker"
+  },
+  "Ahmed Noke": {
+   "role": "Rogue apprentice",
+   "location": "Noke's Tower",
+   "summary": "A bitter half-elven ex-apprentice abusing a damaged wand of true polymorph to build a menagerie of servants.",
+   "stat": "Mage"
+  }
+ },
+ "encounters": {
+  "e-ambush": "Four goblins with a rockfall trap spring from the woods at the dead horses, loosing arrows before closing with scimitars.",
+  "e-blind": "Two goblin lookouts in the thicket blind challenge the party and raise the alarm if not silenced fast.",
+  "e-kennel": "Three chained wolves in the kennel hollow bay at intruders; freed or fought, they guard the cave mouth.",
+  "e-overpass": "A single goblin sentry on the overpass bridge drops rocks and arrows on climbers below.",
+  "e-den": "Six goblins feast around cookfires in the low den; Yeemik offers to trade Sildar for Klarg's head.",
+  "e-pools": "Three goblins hold the dam-top between the twin pools while Sildar lies dying in the nearby cave.",
+  "e-klarg": "Klarg, his wolf Ripper, and two goblin servants defend the chief's cave and its stolen Lionshield loot.",
+  "e-sleeping-giant": "Four drunken ruffians harass strangers in Grista's taphouse and fight rather than back down.",
+  "e-barracks": "Three ruffians bunk among trapped beds and stolen goods; one flees to warn Glasstaff if pressed.",
+  "e-crypts": "Three skeletons rise from the Tresendar dead to defend their sarcophagi and hidden signet rings.",
+  "e-pens": "Two ruffians guard the locked slave pens where Mirna's family and other captives wait for rescue.",
+  "e-crevasse": "The nothic peers from its rift, trading secrets for food, then demands the party's flesh with its rotting gaze.",
+  "e-guard-barracks": "Three bugbears and the cowering Droop hold the guardroom; Mosk's corpse carries the armory key.",
+  "e-common": "Four ruffians dicing in the pillared hall fight to the death, guarding the secret door to Glasstaff.",
+  "e-glasstaff": "Iarno the Evil Mage hurls spells from behind his staff and rat familiar, fleeing through a secret exit if beaten.",
+  "e-owl-well": "Hamun Kost and twelve zombies defend their dig; Kost parleys first and fights only if cornered.",
+  "e-thundertree-1": "Two twig blights rustle from the westernmost cottage's weeds, needling lone scouts.",
+  "e-thundertree-2": "Six twig blights swarm from the ruined cottages, drawn by movement and torchlight.",
+  "e-brown-horse": "Four ash-grey zombies shamble from the Brown Horse tavern's ruins, hungry for the living.",
+  "e-spiders": "Two giant spiders drop from the ruined store's rafters onto anyone touching their dusty goods.",
+  "e-venomfang": "The young green dragon Venomfang toys with flatterers, then poisons and devours those who bore him.",
+  "e-smithy": "Two zombies in rusted mail clank from the old smithy, still guarding their forgotten posts.",
+  "e-garrison": "Five zombies rise from the collapsed garrison barracks, surrounding anyone who lingers.",
+  "e-weaver": "Six twig blights burst from the weaver's cottage loom-frames at the first torch or footstep.",
+  "e-farmhouse": "Eight twig blights infest the blighted farmhouse, firing needles from every broken window.",
+  "e-cultists": "Six dragon cultists under Favric preach and fight for Venomfang, offering diamonds to their scaled god.",
+  "e-wyvern": "Brughor's seven orcs and the ogre Gog hold Wyvern Tor's crag, eating travelers and watching the trail.",
+  "e-castle-archers": "Four goblin archers split between twin ruined posts loose arrows on anyone crossing the courtyard.",
+  "e-castle-barracks": "Three gambling goblins in the ruined barracks fight over their dice and Maglubiyet's dusty altar.",
+  "e-castle-hobgoblins": "Four disciplined hobgoblins hold the barracks hall in formation, refusing to break or flee.",
+  "e-castle-banquet": "Yegg and seven gorging goblins hurl food, then weapons, at anyone interrupting their feast.",
+  "e-castle-grick": "A lone grick coils in the dark hall's shadows, striking with tentacles and beak at passing lights.",
+  "e-castle-shrine": "Lhupo and two goblin acolytes defend their stolen silver shrine with fanatical shrieks.",
+  "e-castle-owlbear": "A chained owlbear roars in its barricaded tower, attacking anything that lifts its heavy bar.",
+  "e-castle-guard": "Two hobgoblin guards watch the inner doors, challenging intruders with military precision.",
+  "e-castle-king": "King Grol, Snarl the wolf, and the disguised Vyerith defend the king's chamber and Gundren's map.",
+  "e-warband": "Targor's returning war band of four hobgoblins and two wolves meets the party on the trail home.",
+  "e-wec-jelly": "An ochre jelly oozes through the worked tunnels, dissolving picks, rails, and careless prospectors.",
+  "e-wec-entry": "Ten stirges drop from the old entrance's dark, latching onto torch-bearers to drain their blood.",
+  "e-wec-guardroom": "Nine skeletons in corroded mail rise from the old guardroom's bunks at the first torchlight.",
+  "e-wec-barracks": "Three ghouls squat gnawing old bones in the south barracks, paralyzing the curious with their claws.",
+  "e-wec-great": "Seven ghouls pick over dead adventurers in the great cavern, swarming any living light.",
+  "e-wec-north": "Five bugbears dicing in the north barracks shrug off interruptions with surprising stealth and cruelty.",
+  "e-wec-smelter": "Eight zombies shovel phantom ore under a circling flameskull whose fire rays punish intruders.",
+  "e-wec-wraith": "Mormesk the wraith drains life in the wizards' quarters, bargaining passage for vengeance on Nezznar.",
+  "e-wec-forge": "A bound spectator demands the forge's password, attacking with eye rays any who answer wrongly.",
+  "e-wec-collapsed": "Three bugbears and Vhalak the doppelganger work Nundro's prisoner crew to death in the rubble.",
+  "e-wec-temple": "Nezznar and four giant spiders spring the final ambush in Dumathoin's pillared temple.",
+  "w-guz": "Guz, three wolves, and a hidden brown bear surround the sheep in the street, demanding surrender.",
+  "w-tower": "Three giant apes and a bathroom brown bear guard Noke's warded tower and its alarmed approach.",
+  "w-noke": "Ahmed Noke hurls polymorphs from his balcony, then his malfunctioning wand fuses him into a gibbering mouther.",
+  "w-backfire": "If the party gambles the damaged wand and fails badly, the victim melts into a gibbering mouther forever."
+ },
+ "quests": {
+  "p1-goblin-arrows::Deliver the Supplies": {
+   "giver": "Gundren Rockseeker",
+   "summary": "Escort the provision wagon safely from Neverwinter to Barthen's in Phandalin.",
+   "reward": "10 gp each"
+  },
+  "p1-goblin-arrows::Rescue Gundren and Sildar": {
+   "giver": "Sildar Hallwinter",
+   "summary": "Track the ambushers up the hidden trail and free Gundren and Sildar from goblin hands.",
+   "reward": "50 gp escort, 500 gp for the castle"
+  },
+  "p1-goblin-arrows::Clear the Hideout": {
+   "giver": "Sildar Hallwinter",
+   "summary": "Storm Klarg's caverns and learn where the captives were taken.",
+   "reward": "Yeemik's bargain"
+  },
+  "p2-phandalin::Find Iarno Albrek": {
+   "giver": "Sildar Hallwinter",
+   "summary": "Locate the missing Lords' Alliance agent last seen in Phandalin two months past.",
+   "reward": "200 gp"
+  },
+  "p2-phandalin::Find Cragmaw Castle": {
+   "giver": "Sildar Hallwinter",
+   "summary": "Discover the goblins' fortress and rescue Gundren from King Grol.",
+   "reward": "500 gp"
+  },
+  "p2-phandalin::Deal with the Redbrands": {
+   "giver": "Harbin Wester",
+   "summary": "Drive the Redbrand gang from Phandalin and end their extortion.",
+   "reward": "100 gp"
+  },
+  "p2-phandalin::Old Owl Trouble": {
+   "giver": "Daran Edermath",
+   "summary": "Scout Old Owl Well and deal with Hamun Kost's undead diggers.",
+   "reward": "information and aid"
+  },
+  "p2-phandalin::Halia's Job": {
+   "giver": "Halia Thornton",
+   "summary": "Eliminate the Redbrand leader Glasstaff for the Miner's Exchange.",
+   "reward": "100 gp"
+  },
+  "p2-phandalin::The Banshee's Bargain": {
+   "giver": "Sister Garaele",
+   "summary": "Carry a question to Agatha the banshee and return her answer.",
+   "reward": "3 potions of healing"
+  },
+  "p2-phandalin::Reidoth the Druid": {
+   "giver": "Qelline Alderleaf",
+   "summary": "Find the druid Reidoth near Thundertree and learn what troubles the woods.",
+   "reward": "safe passage"
+  },
+  "p2-phandalin::Mirna's Heirloom": {
+   "giver": "Mirna Dendrar",
+   "summary": "Recover her stolen family necklace from the Redbrands' loot.",
+   "reward": "the 200 gp emerald necklace"
+  },
+  "p3-spiders-web::Rescue Gundren": {
+   "giver": "Gundren Rockseeker",
+   "summary": "Free Gundren from Cragmaw Castle and recover his map to the cave.",
+   "reward": "25 gp each plus a tenth share of the mine"
+  },
+  "p3-spiders-web::Orc Trouble": {
+   "giver": "Harbin Wester",
+   "summary": "Drive Brughor's orc band from Wyvern Tor.",
+   "reward": "100 gp"
+  },
+  "p3-spiders-web::Chase Off Venomfang": {
+   "giver": "Reidoth",
+   "summary": "Lure or drive the young green dragon from Thundertree.",
+   "reward": "directions to the castle"
+  },
+  "p3-spiders-web::Agatha's Answer": {
+   "giver": "Sister Garaele",
+   "summary": "Learn Cragmaw Castle's location from the banshee's lore.",
+   "reward": "3 potions of healing"
+  },
+  "p4-wave-echo-cave::Rescue Nundro": {
+   "giver": "Nundro Rockseeker",
+   "summary": "Find the youngest Rockseeker alive in the dig crew and bring him out.",
+   "reward": "200 XP"
+  },
+  "p4-wave-echo-cave::Reclaim the Forge": {
+   "giver": "Gundren Rockseeker",
+   "summary": "Clear Nezznar and his minions from the Forge of Spells.",
+   "reward": "a tenth share of the mine"
+  },
+  "wsc-after-dust::Cure the Sheep": {
+   "giver": "Finethir Shinebright",
+   "summary": "Escort the wizard-sheep to Noke's tower and restore his true form.",
+   "reward": "his remaining gold and gratitude"
+  },
+  "wsc-big-choices::Spend the Last Charge": {
+   "giver": "Finethir Shinebright",
+   "summary": "Choose who the wand's final charge restores among the transformed victims.",
+   "reward": "a wizard's favor"
+  }
+ },
+ "keyItems": {
+  "p1-goblin-arrows::Gundren's Map": "A worn map marking the secret route to Wave Echo Cave; Grol and then Nezznar kill to possess it.",
+  "p2-phandalin::Spider's Orders": "Iarno's intercepted letter revealing the Black Spider's hunt for the cave and his agents.",
+  "p2-phandalin::Talon": "A +1 longsword hidden in the crevasse hoard, light and eager against the cave's undead.",
+  "p2-phandalin::Staff of Defense": "Glasstaff's guarded staff, granting armor and shields of force to its wielder.",
+  "p2-phandalin::Scroll of Fireball": "A blazing battle-scroll in Glasstaff's chest, able to end a crowded fight at once.",
+  "p3-spiders-web::Ring of Protection": "Hamun Kost's traded ring, warding its wearer with quiet magical defense.",
+  "p3-spiders-web::Hew": "An enchanted battleaxe in Venomfang's hoard that bites deepest into unarmored flesh.",
+  "p3-spiders-web::Potion of Flying": "Favric's cultist prize, granting ten minutes of soaring flight to its drinker.",
+  "p4-wave-echo-cave::Lightbringer": "A glowing +1 mace from the forge vault, banishing darkness and undead alike.",
+  "p4-wave-echo-cave::Dragonguard": "An ancient dragon-slaying breastplate kept where the forge's guardians fell.",
+  "p4-wave-echo-cave::Wand of Magic Missiles": "The drowned keeper's wand in the dark pool, still humming with unerring bolts.",
+  "p4-wave-echo-cave::Gauntlets of Ogre Power": "Ogre-strength gauntlets in the collapsed dig, prized by every strong arm.",
+  "p4-wave-echo-cave::Spider Staff": "Nezznar's venomous staff of spider command, the Black Spider's signature weapon.",
+  "wsc-baaad-news::Scroll of Speak with Animals": "The scroll tied to Shinebright's fleece that lets the party hear his bleating plea.",
+  "wsc-house-woods::Wand of True Polymorph": "Noke's damaged wand with one charge left, able to restore a victim or melt one forever."
+ },
+ "villains": {
+  "Nezznar the Black Spider": {
+   "role": "Drow mastermind",
+   "location": "Wave Echo Cave — Temple of Dumathoin",
+   "summary": "A cunning drow hunting the Forge of Spells through proxies; he murders Rockseekers and turns allies into spiders.",
+   "stat": "Drow Mage"
+  },
+  "Iarno Albrek": {
+   "role": "Traitor wizard",
+   "location": "Redbrand Hideout — Glasstaff's Quarters",
+   "summary": "A Lords' Alliance agent turned Redbrand lord, ruling Phandalin by fear for the Spider's coin.",
+   "stat": "Evil Mage"
+  },
+  "King Grol": {
+   "role": "Bugbear king",
+   "location": "Cragmaw Castle — King's Quarters",
+   "summary": "A brutal bugbear chief selling Gundren to the highest bidder while his castle rots around him.",
+   "stat": "Bugbear"
+  },
+  "Klarg": {
+   "role": "Bugbear chief",
+   "location": "Cragmaw Hideout — Klarg's Cave",
+   "summary": "A savage cave-lord waylaying the Triboar road and titheing loot to King Grol.",
+   "stat": "Bugbear"
+  },
+  "Venomfang": {
+   "role": "Young green dragon",
+   "location": "Thundertree — Venomfang's Tower",
+   "summary": "A vain, deceitful dragon napping on Thundertree's loot and toying with cultists and heroes alike.",
+   "stat": "Young Green Dragon"
+  },
+  "Ahmed Noke": {
+   "role": "Rogue apprentice",
+   "location": "Noke's Tower",
+   "summary": "A spiteful half-elf abusing stolen polymorph magic to humiliate his old rival and build a beast menagerie.",
+   "stat": "Mage"
+  }
+ }
+}

@@ -1,0 +1,3019 @@
+{
+ "unit": "campaigns-toa",
+ "category": "campaigns",
+ "books": [
+  "tomb-of-annihilation"
+ ],
+ "expected": [
+  "Appendix B: Random Encounters",
+  "Appendix C: Discoveries",
+  "Chapter 1: Port Nyanzaru",
+  "Chapter 2: The Land of Chult",
+  "Chapter 3: Dwellers of the Forbidden City",
+  "Chapter 4: Fane of the Night Serpent",
+  "Chapter 5: Tomb of the Nine Gods",
+  "Introduction",
+  "Level 1: Rotten Halls",
+  "Level 2: Dungeon of Deception",
+  "Level 3: Vault of Reflection",
+  "Level 4: Chambers of Horror",
+  "Level 5: Gears of Hate",
+  "Level 6: Cradle of the Death God",
+  "Tomb of Annihilation"
+ ],
+ "entries": [
+  {
+   "id": "tomb-of-annihilation",
+   "title": "Tomb of Annihilation",
+   "book": "tomb-of-annihilation",
+   "levelRange": "1-11",
+   "premise": "Every soul of the dead is trapped in Acererak's Soulmonger beneath Omu, and everyone ever raised from death is withering away. The dying archmage Syndra Silvane teleports the party to Chult to find the hidden city, brave the yuan-ti and the tomb, and smash the engine before the atropal becomes a god.",
+   "chapters": [
+    {
+     "id": "introduction",
+     "title": "Introduction",
+     "summary": "A worldwide death curse traps every dead soul in the Soulmonger and withers anyone ever raised from death. The dying archmage Syndra Silvane hires the party, briefs them on Chult and its rumors, and teleports them to Port Nyanzaru.",
+     "plotBeats": [
+      "Hear street talk in Baldur's Gate of victims wasting away, then accept Syndra Silvane's summons.",
+      "Learn from the death-cursed archmage that her hit point maximum falls by 1 every midnight.",
+      "Take 50 gp each for expenses, a promise of a magic item each, and an incomplete map of Chult.",
+      "Teleport with Syndra to Port Nyanzaru and begin the expedition from chapter 1."
+     ],
+     "locations": [
+      {
+       "name": "Baldur's Gate",
+       "summary": "Sword Coast city where Syndra Silvane recruits the party. Her villa briefing and teleport launch the expedition.",
+       "exits": [
+        "Syndra Silvane's Villa"
+       ],
+       "page": 9
+      },
+      {
+       "name": "Syndra Silvane's Villa",
+       "summary": "Grand townhouse of the dying archmage. She briefs the party, pays 50 gp each, and casts the teleport that starts the expedition.",
+       "exits": [
+        "Port Nyanzaru"
+       ],
+       "page": 9
+      }
+     ],
+     "npcs": [
+      {
+       "name": "Syndra Silvane",
+       "role": "Archmage patron dying of the curse",
+       "summary": "Retired adventurer whose raised life is draining away. She pays 50 gp each up front and a magic item each on success.",
+       "location": "Baldur's Gate",
+       "monsterStatBlock": "Syndra Silvane"
+      }
+     ],
+     "encounters": [],
+     "quests": [],
+     "keyItems": [
+      {
+       "name": "Syndra's Map of Chult",
+       "summary": "Incomplete player map of the peninsula marking Port Nyanzaru, Omu's region, and known rivers. Blank hexes hide the real journey."
+      }
+     ],
+     "page": 5,
+     "levelRange": "1st"
+    },
+    {
+     "id": "ch1-port-nyanzaru",
+     "title": "Chapter 1: Port Nyanzaru",
+     "summary": "Port Nyanzaru, Chult's only true city, ruled by seven merchant princes behind walls within walls. The party explores its wards, temples, bazaars, and dinosaur races, runs ten side quests, and hires one of twelve guides before heading inland.",
+     "plotBeats": [
+      "Arrive by Syndra's teleport in the Harbor Ward and take rooms at the Thundering Lizard or Kaya's House of Repose.",
+      "Gather rumors from hunters, guides, and sailors, and sift truth from the Chult Rumors table.",
+      "Buy canoes, rain catchers, insect repellent, and yklwas from the merchant princes' monopolies.",
+      "Hire a licensed guide for 5 gp per day with 30 days paid up front, bargaining down with Persuasion.",
+      "Take side quests from city patrons, then leave by river, gate, or dinosaur-back expedition."
+     ],
+     "locations": [
+      {
+       "name": "Harbor Ward",
+       "summary": "Waterfront district of docks, warehouses, and taverns where Syndra's teleport arrives. Zindar's office and the dry dock sit here.",
+       "exits": [
+        "Grand Souk",
+        "Royal Docks"
+       ],
+       "page": 17
+      },
+      {
+       "name": "Old City",
+       "summary": "Original pyramid ruins outside the main wall, now crowded slums. Its refuse pit breeds ghouls that hunt the garbage at night.",
+       "exits": [
+        "Beggar's Palaces",
+        "Malar's Throat"
+       ],
+       "page": 19
+      },
+      {
+       "name": "Beggar's Palaces",
+       "summary": "Roofless tenements in the Old City where the poor sleep rough. K'lahu the bookie works debtors here and hires muscle for collections.",
+       "exits": [
+        "Executioner's Run"
+       ],
+       "page": 19
+      },
+      {
+       "name": "Executioner's Run",
+       "summary": "A flooded pit arena where criminals fight velociraptors for the crowd. Taban owes 500 gp here, and Draza faces the raptors on a false theft charge.",
+       "exits": [
+        "Goldenthrone"
+       ],
+       "page": 19
+      },
+      {
+       "name": "Goldenthrone",
+       "summary": "Audience hall of the merchant princes atop Throne Hill. Omala begs Kwayothe's forgiveness here while assassins watch from the crowd.",
+       "exits": [
+        "Temple of Savras"
+       ],
+       "page": 21
+      },
+      {
+       "name": "Temple of Savras",
+       "summary": "Walled temple of divination on Temple Hill. Grandfather Zitembe and his acolytes dream true visions of Red Wizards in the Aldani Basin.",
+       "exits": [
+        "Grand Souk"
+       ],
+       "page": 21
+      },
+      {
+       "name": "Grand Souk",
+       "summary": "Covered market of the Merchants' Ward selling gear, tej, canoes, and charms. Rokah the Zhent spy recruits escorts among its stalls.",
+       "exits": [
+        "Royal Docks"
+       ],
+       "page": 21
+      },
+      {
+       "name": "Royal Docks",
+       "summary": "Quays where cargo ships and pirate catches unload under the harbormaster's watch. Dockhands here know which crews are smuggling.",
+       "exits": [
+        "Harbormaster's Office"
+       ],
+       "page": 23
+      },
+      {
+       "name": "Harbormaster's Office",
+       "summary": "Zindar's half-dragon-run office by the royal docks. Guides pin their hiring boards here, and pirate bounties of 2,000 gp per ship are posted.",
+       "exits": [
+        "Grand Coliseum"
+       ],
+       "page": 23
+      },
+      {
+       "name": "Grand Coliseum",
+       "summary": "Dinosaur racecourse winding around the harbor and hills. Three races run weekly, and bookies take bets from 1 copper to 500 gp.",
+       "exits": [
+        "Hall of Gold"
+       ],
+       "page": 24
+      },
+      {
+       "name": "Hall of Gold",
+       "summary": "Gilded temple-mint atop Mount Sibasa where coin is weighed and blessed. Moneychangers fund expeditions for a share of returns.",
+       "exits": [
+        "Red Bazaar"
+       ],
+       "page": 24
+      },
+      {
+       "name": "Red Bazaar",
+       "summary": "Open-air market of the harbor district for cloth, dye, and black-market dancing monkey fruit. Omala bought his fateful fruit here.",
+       "exits": [
+        "Fish Market"
+       ],
+       "page": 24
+      },
+      {
+       "name": "Fish Market",
+       "summary": "Bustling dockside market of seafood, fruit, and gossip. Sailors here know pirate movements and river conditions up the Soshenstar.",
+       "exits": [
+        "Dinosaur Pens"
+       ],
+       "page": 24
+      },
+      {
+       "name": "Dinosaur Pens",
+       "summary": "Holding pens for racing stock near the harbor. Beasts for sale range from 100 gp flying monkeys to 500 gp triceratops, all painted for race day.",
+       "exits": [
+        "Tiryki Anchorage"
+       ],
+       "page": 25
+      },
+      {
+       "name": "Malar's Throat",
+       "summary": "Ravine slum of rope bridges and thieves outside the walls. The Zhentarim meet contacts here, and Tymora's blockhouse shelters flood victims.",
+       "exits": [
+        "Tiryki Anchorage"
+       ],
+       "page": 25
+      },
+      {
+       "name": "Tiryki Anchorage",
+       "summary": "River-folk shanties southeast of the walls where explorers gather. River Mist and Flask of Wine meet clients only here or in Malar's Throat.",
+       "exits": [
+        "Merchant Prince's Villa"
+       ],
+       "page": 25
+      },
+      {
+       "name": "Temple of Gond",
+       "summary": "Boxy stone temple of craft behind the markets. Gondsmen repair expedition gear and buy strange mechanisms from returning delvers.",
+       "exits": [
+        "Grand Souk"
+       ],
+       "page": 22
+      },
+      {
+       "name": "Merchant Prince's Villa",
+       "summary": "Wakanga O'tamu's walled villa with sitting rooms, grand hall, and garden. He sells lore, potions, and scrolls, and quietly shelters Harpers.",
+       "exits": [
+        "Jungle"
+       ],
+       "page": 29
+      }
+     ],
+     "npcs": [
+      {
+       "name": "Ekene-Afa",
+       "role": "Merchant prince dealing in weapons and gear",
+       "summary": "Monopolist of canoes, shields, rain catchers, and yklwas. Blunt and practical, she outfits expeditions at fixed prices.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Ifan Talro'a",
+       "role": "Merchant prince dealing in beasts",
+       "summary": "Sole seller of dinosaurs and trained mounts. His pens supply racers, pack beasts, and war stock at negotiable prices.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Jessamine",
+       "role": "Merchant prince dealing in poison",
+       "summary": "Bandaged assassin-broker dying of the curse with 58 hit points left. She sells sanctioned murders and backs curse-breakers.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Jobal",
+       "role": "Merchant prince dealing in guides",
+       "summary": "Ex-guide monopolist who takes a cut of every hire. Unregistered guides face his beatings, blinding, or beheading.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Kwayothe",
+       "role": "Merchant prince dealing in fruit and wine",
+       "summary": "Trader in tej, perfume, and insect repellent who also runs the Ytepka. She trades Omala's life for Shago's murder.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Wakanga O'tamu",
+       "role": "Merchant prince dealing in magic",
+       "summary": "Dandy mage and Syndra's old friend who monopolizes potions and scrolls. He quietly shelters Harpers in his villa.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Zhanthi",
+       "role": "Merchant prince dealing in gems",
+       "summary": "Jewel and cloth monopolist of miserly habit. Her vaults fund expeditions that promise gemstone returns.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Zindar",
+       "role": "Half-dragon harbormaster",
+       "summary": "Lawful harbormaster secretly of the Ytepka. He posts 2,000 gp bounties per pirate ship plus 500 gp per captain.",
+       "location": "Port Nyanzaru",
+       "monsterStatBlock": "Zindar"
+      },
+      {
+       "name": "Grandfather Zitembe",
+       "role": "Priest of Savras",
+       "summary": "Aging seer of Temple Hill whose acolyte Inete dreams of Red Wizards in the Aldani Basin. He loans visions, not soldiers.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Volothamp Geddarm",
+       "role": "Famous traveling author",
+       "summary": "Boastful Volo sells his 50 gp monster guide in inns and villas. His facts are shaky but his stories open doors.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Azaka Stormfang",
+       "role": "Weretiger guide",
+       "summary": "Secret lycanthrope tracker who conceals her nature. She knows jungle trails and the way to Firefinger, charging standard rates.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Eku",
+       "role": "Disguised couatl guide",
+       "summary": "Celestial serpent posing as a middle-aged woman. She serves only good parties, knows Omu's location, and burns to destroy Nanny Pu'pu.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Faroul",
+       "role": "Incompetent human fortune hunter",
+       "summary": "Spoiled dandy down on his luck, traveling with Gondolo. He hires out as a guide but flees real danger.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Gondolo",
+       "role": "Halfling fortune hunter",
+       "summary": "Faroul's carousing companion with 13 hit points. Cheerful and useless in a fight, but he knows tavern gossip.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Hew Hackinstone",
+       "role": "Shield dwarf guide",
+       "summary": "Gruff prospector who speaks to dwarves first and others later. He swings the maul Skullbash and knows every mine.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Musharib",
+       "role": "Albino dwarf guide",
+       "summary": "Four-foot scout in dinosaur-bone armor with the maul Skullbash. He seeks his lost Hrakhamar kin and hates goblinoids.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Qawasha",
+       "role": "Chultan druid guide",
+       "summary": "Emerald Enclave tracker who leads parties through undead lands on purpose. He travels with Weed and demands charter papers.",
+       "location": "Fort Beluarian"
+      },
+      {
+       "name": "Kupalue",
+       "role": "Vegepygmy companion called Weed",
+       "summary": "Qawasha's three-foot fungal follower who speaks in sign. He sniffs out chwinga camps and undead spoor.",
+       "location": "Fort Beluarian"
+      },
+      {
+       "name": "River Mist",
+       "role": "Tabaxi guide in league with the Zhentarim",
+       "summary": "One-eyed huntress most at home in deep jungle. She meets clients only in Malar's Throat and keeps Zhent secrets.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Flask of Wine",
+       "role": "Tabaxi guide in league with the Zhentarim",
+       "summary": "Laconic sibling of River Mist who echoes her last words. He keeps clients quiet and reports to Zhent handlers.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Salida",
+       "role": "Yuan-ti guide secretly serving Ras Nsi",
+       "summary": "Charming pureblood who sells expeditions into yuan-ti ambushes. She reports every party's strength to Omu.",
+       "location": "Port Nyanzaru"
+      },
+      {
+       "name": "Shago",
+       "role": "Human gladiator guide",
+       "summary": "Kwayothe's marked man working the fort. He guides well and knows nothing of the death warrant on his head.",
+       "location": "Fort Beluarian"
+      }
+     ],
+     "encounters": [
+      {
+       "id": "e1-debt-showdown",
+       "title": "Debt Collection",
+       "location": "Executioner's Run",
+       "monsters": [
+        {
+         "name": "Gladiator",
+         "count": 1
+        },
+        {
+         "name": "Thug",
+         "count": 1
+        }
+       ],
+       "summary": "K'lahu corners Taban over his 500 gp debt. The gladiator fights until beaten to 20 hit points, then surrenders a gem pouch and offers to join.",
+       "treasure": [
+        "pouch of ten 50 gp gemstones"
+       ],
+       "page": 18
+      },
+      {
+       "id": "e1-execution-run",
+       "title": "Executioner's Run",
+       "location": "Executioner's Run",
+       "monsters": [
+        {
+         "name": "Velociraptor",
+         "count": 2
+        }
+       ],
+       "summary": "Falsely accused Draza is thrown to the arena raptors while gamblers jeer. Interference turns the whole crowd hostile within rounds.",
+       "treasure": [],
+       "page": 19
+      },
+      {
+       "id": "e1-refuse-ghouls",
+       "title": "Refuse Pit Ghouls",
+       "location": "Old City",
+       "monsters": [
+        {
+         "name": "Ghoul",
+         "count": 3
+        }
+       ],
+       "summary": "Ghouls prowl the sinkhole pit after dark, hunting garbage and the occasional beggar. They drag fresh corpses into the rancid water.",
+       "treasure": [],
+       "page": 21
+      },
+      {
+       "id": "e1-bookie-thugs",
+       "title": "Crossed Bookies",
+       "location": "Tiryki Anchorage",
+       "monsters": [
+        {
+         "name": "Thug",
+         "count": 4
+        }
+       ],
+       "summary": "Unpaid gambling debts bring Jobal's collectors with legbreaker thugs. They demand coin, break knees, and never forget a face.",
+       "treasure": [],
+       "page": 34
+      }
+     ],
+     "quests": [
+      {
+       "name": "Collect a Debt",
+       "summary": "Back bookie K'lahu against gladiator Taban, who pays only after being beaten to 20 hit points.",
+       "giver": "K'lahu",
+       "reward": "10 percent of 500 gp plus Taban as a follower"
+      },
+      {
+       "name": "Create a Distraction at Fort Beluarian",
+       "summary": "Escort a Zhent spy to the fort, stage a distraction while he ransacks the commander's quarters, and meet the tabaxi guides.",
+       "giver": "Rokah",
+       "reward": "50 gp charter fee plus guide fees"
+      },
+      {
+       "name": "Escort a Priest to Camp Vengeance",
+       "summary": "Deliver the half-orc priest and her dispatches up the Soshenstar to the besieged Gauntlet camp.",
+       "giver": "Undril Silvertusk",
+       "reward": "Undril's influence with Breakbone"
+      },
+      {
+       "name": "Explore the Aldani Basin",
+       "summary": "Guard the acolyte while she checks her visions of a Red Wizard base in the lobsterfolk marshes.",
+       "giver": "Inete",
+       "reward": "Temple of Savras favor"
+      },
+      {
+       "name": "Find Artus Cimber",
+       "summary": "Track the explorer and his quiet reptilian friend into the jungle, while Xandala conceals her hunt for his ring.",
+       "giver": "Xandala",
+       "reward": "Xandala's false gratitude"
+      },
+      {
+       "name": "Help a Dyeing Man",
+       "summary": "Escort the black-market dyer to Goldenthrone and choose whether to murder Shago for his pardon.",
+       "giver": "Omala",
+       "reward": "None, only Kwayothe's terms"
+      },
+      {
+       "name": "Help the Lords' Alliance",
+       "summary": "Map Nangalore and Orolunga exactly, pass an augury authenticity test, and trade the chart for a vessel.",
+       "giver": "Lerek Dashlynd",
+       "reward": "A sailing ship in 10 days"
+      },
+      {
+       "name": "Hunt Pirates",
+       "summary": "Capture the Dragonfang, Emerald Eye, and Stirge and bring ships and captains alive into port.",
+       "giver": "Zindar",
+       "reward": "2,000 gp per ship plus 500 gp per captain"
+      },
+      {
+       "name": "Save an Innocent Man",
+       "summary": "Help Draza survive the velociraptor run from the sidelines without turning the crowd.",
+       "giver": "Belym",
+       "reward": "25 silver pieces"
+      },
+      {
+       "name": "Seek Wisdom at Orolunga",
+       "summary": "Follow the entranced acolyte's whisper east of Mbala to the oracle who can point at the Soulmonger.",
+       "giver": "Eshek",
+       "reward": "Direction to the guardian naga"
+      }
+     ],
+     "keyItems": [
+      {
+       "name": "Charter of Exploration",
+       "summary": "50 gp Flaming Fist license required for jungle expeditions. Charterless parties face fines, seizure, and forced labor at Fort Beluarian."
+      },
+      {
+       "name": "Insect Repellent",
+       "summary": "Incense blocks (1 sp, 8 hours) or salve gourds (1 gp, 20 applications) that repel normal insects in a 20-foot radius."
+      },
+      {
+       "name": "Rain Catcher",
+       "summary": "1 gp folding tarp-and-frame that catches 2 gallons per inch of rain and holds 8. Every expedition needs several."
+      },
+      {
+       "name": "Yklwa",
+       "summary": "1 gp Chultan shaft weapon dealing 1d8 piercing, thrown at range 10/30. Ekene-Afa controls all legal sales."
+      }
+     ],
+     "page": 16,
+     "levelRange": "1st and higher"
+    },
+    {
+     "id": "ch2-land-of-chult",
+     "title": "Chapter 2: The Land of Chult",
+     "summary": "A full hexcrawl across the peninsula: rivers, gorges, undead-haunted ruins, pirate anchorages, a crashed airship, dwarf mines, and hidden holy sites. Travel, navigation, weather, disease, and foraging rules carry the party from 1st toward 6th level.",
+     "plotBeats": [
+      "Appoint a navigator each day and test Wisdom Survival against DC 10 on coasts and lakes or DC 15 in jungle.",
+      "Advance one 10-mile hex per day on foot, more by canoe, and reroll direction with a d6 whenever lost.",
+      "Drink 2 gallons of water daily or test DC 15 Constitution against dehydration, and watch for mad monkey mist, shivering sickness, and throat leeches.",
+      "Check random encounters three times daily and apply undead-territory columns near ruins and old battlefields.",
+      "Follow rumors and guides toward Omu, gathering the history of Mezro, Ubtao, and Ras Nsi along the way."
+     ],
+     "locations": [
+      {
+       "name": "Bay of Chult",
+       "summary": "Bottleneck strait all shipping must cross. Aremag the dragon turtle surfaces to demand tribute, taking 100 gp or more before waving ships through.",
+       "exits": [
+        "Fort Beluarian"
+       ],
+       "page": 43
+      },
+      {
+       "name": "Camp Righteous",
+       "summary": "Burned riverside camp with two intact rowboats. Artus Cimber sometimes searches its ruins for leftover expedition gear.",
+       "exits": [
+        "Heart of Ubtao"
+       ],
+       "page": 44
+      },
+      {
+       "name": "Camp Vengeance",
+       "summary": "Order of the Gauntlet stockade on the Soshenstar, besieged by undead. Breakbone's flogging discipline and Undril's dispatches arrive here.",
+       "exits": [
+        "Mbala"
+       ],
+       "page": 48
+      },
+      {
+       "name": "Dungrunglung",
+       "summary": "Grung village of hovel domes around a spirit shrine. Its frogfolk ambush intruders with poisoned weapons and froghemoth allies.",
+       "exits": [
+        "Lake Luo"
+       ],
+       "page": 50
+      },
+      {
+       "name": "Firefinger",
+       "summary": "A 200-foot stone spire crawling with pterafolk. Its ledges hold eggs and loot, but the terror folk spot climbers from a mile away.",
+       "exits": [
+        "Kir Sabal"
+       ],
+       "page": 53
+      },
+      {
+       "name": "Fort Beluarian",
+       "summary": "Flaming Fist fort on the bay demanding 50 gp exploration charters. Liara Portyr commands here, and Qawasha waits for hire.",
+       "exits": [
+        "Bay of Chult"
+       ],
+       "page": 55
+      },
+      {
+       "name": "Heart of Ubtao",
+       "summary": "A floating earthmote of ancient ruins above the jungle, visible for 50 miles on clear days. Valindra's Red Wizards spy on it for a secret entrance.",
+       "exits": [
+        "Aldani Basin"
+       ],
+       "page": 60
+      },
+      {
+       "name": "Hrakhamar",
+       "summary": "Abandoned dwarf forge in the mountains. Albino dwarf warriors defend its smelters, treasury, and smoke-filled caverns.",
+       "exits": [
+        "Wyrmheart Mine"
+       ],
+       "page": 61
+      },
+      {
+       "name": "Jahaka Anchorage",
+       "summary": "Pirate haven in Jahaka Bay ruled by three captains. Prisoners wait in shore cages, and the navy of Port Nyanzaru wants the captains alive.",
+       "exits": [
+        "Jahaka Bay"
+       ],
+       "page": 65
+      },
+      {
+       "name": "Kir Sabal",
+       "summary": "Aarakocra monastery on a cliff above the Olung. Asharra shelters the orphaned prince and princess Mwaxanare and Na.",
+       "exits": [
+        "Orolunga"
+       ],
+       "page": 69
+      },
+      {
+       "name": "Mbala",
+       "summary": "Village of empty huts whose people were eaten by Nanny Pu'pu. The green hag poses as a wise woman and offers deadly bargains.",
+       "exits": [
+        "Orolunga"
+       ],
+       "page": 73
+      },
+      {
+       "name": "Mezro",
+       "summary": "Ruined capital of Chult, possibly illusion, possibly returned. Paladins of a fallen order and dinosaur-riding hunters cross its empty plazas.",
+       "exits": [
+        "Orolunga"
+       ],
+       "page": 75
+      },
+      {
+       "name": "Nangalore",
+       "summary": "Overgrown garden palace of the medusa queen Zalkore. Terraces, spirit domes, and a flooded garden hide her petrified court.",
+       "exits": [
+        "Lake Luo"
+       ],
+       "page": 77
+      },
+      {
+       "name": "Orolunga",
+       "summary": "Ziggurat ruin in the deep jungle holding Saja N'baza, an ancient guardian naga whose oracle answers one question per seeker.",
+       "exits": [
+        "Mbala"
+       ],
+       "page": 81
+      },
+      {
+       "name": "Valley of Lost Honor",
+       "summary": "Ash-choked rift of the firenewt legions beyond the Gorge of Blades. Tzindelor the young red dragon hunts its charred floor.",
+       "exits": [
+        "Wyrmheart Mine"
+       ],
+       "page": 84
+      },
+      {
+       "name": "Wyrmheart Mine",
+       "summary": "Dwarf-claimed mine now nested by Tzindelor. Kobold crews haul ore under the dragon while the Hrakhamar dwarves plot reclamation.",
+       "exits": [
+        "Hrakhamar"
+       ],
+       "page": 86
+      },
+      {
+       "name": "Ataaz Muhahah",
+       "summary": "The laughing gorge spanned by the vine-hung Monkey Bridge. A stone golem guards its gem-eyed statue, and a 20-foot gap must be jumped or swung.",
+       "exits": [
+        "Orolunga"
+       ],
+       "page": 42
+      },
+      {
+       "name": "Aldani Basin",
+       "summary": "Marshy headwaters of the Soshenstar and Tath, feeding ground of dinosaurs and biting swarms. Lobsterfolk watch from hidden lakes, and Red Wizards hide nearby.",
+       "exits": [
+        "Heart of Ubtao"
+       ],
+       "page": 42
+      },
+      {
+       "name": "Yellyark",
+       "summary": "Batiri goblin village built to launch from bent trees. Queen Grabstab rules from her guarded hut with Vorn's control amulet.",
+       "exits": [
+        "Omu"
+       ],
+       "page": 90
+      }
+     ],
+     "npcs": [
+      {
+       "name": "Niles Breakbone",
+       "role": "Gauntlet commander under siege",
+       "summary": "Flail-wielding zealot losing his camp to undead and doubt. He flogs deserters and begs supplies from every arrival.",
+       "location": "Camp Vengeance"
+      },
+      {
+       "name": "Liara Portyr",
+       "role": "Commander of the Flaming Fist fort",
+       "summary": "Hard-nosed half-dragon officer who sells 50 gp charters. She blackmails charterless explorers and hunts pirates.",
+       "location": "Fort Beluarian"
+      },
+      {
+       "name": "Asharra",
+       "role": "Aarakocra elder sheltering royalty",
+       "summary": "Leader of the cliff monastery who guards Mwaxanare and Na. She trades shelter for help against pterafolk and gargoyles.",
+       "location": "Kir Sabal"
+      },
+      {
+       "name": "Nanny Pu'pu",
+       "role": "Green hag posing as wise woman",
+       "summary": "Child-eater who tricked Mbala into the grave. She offers resurrection bargains that damn whoever accepts.",
+       "location": "Mbala"
+      },
+      {
+       "name": "Saja N'baza",
+       "role": "Guardian naga oracle",
+       "summary": "Ancient seer of the ruined ziggurat who answers one true question per seeker, then demands a worthy quest.",
+       "location": "Orolunga"
+      },
+      {
+       "name": "Zalkore",
+       "role": "Medusa queen of the garden palace",
+       "summary": "Vain exile who petrified her own court. She parleys through mirrors and murders visitors who meet her gaze.",
+       "location": "Nangalore"
+      },
+      {
+       "name": "Artus Cimber",
+       "role": "Human explorer wearing the Ring of Winter",
+       "summary": "Centenarian hero hiding from frost giants and Red Wizards. He aids parties fighting the Soulmonger but never reveals the ring unless fully trusted.",
+       "location": "Land of Chult"
+      },
+      {
+       "name": "Dragonbait",
+       "role": "Saurial paladin aiding Artus Cimber",
+       "summary": "Honorable reptilian knight who smells of honeysuckle. He never speaks but fights beside Artus and judges the party's honor.",
+       "location": "Land of Chult"
+      },
+      {
+       "name": "Valindra Shadowmantle",
+       "role": "Elven lich serving Szass Tam",
+       "summary": "Thayan necromancer hunting the Soulmonger to steal or destroy it. She commands Red Wizard patrols across the jungle.",
+       "location": "Heart of Ubtao",
+       "monsterStatBlock": "Valindra Shadowmantle"
+      },
+      {
+       "name": "Undril Silvertusk",
+       "role": "Half-orc priest of Torm",
+       "summary": "Gauntlet courier carrying dispatches to Breakbone. She intercedes for parties that earn her respect on the trail.",
+       "location": "Camp Vengeance"
+      },
+      {
+       "name": "Queen Grabstab",
+       "role": "Goblin boss ruling the Batiri",
+       "summary": "Cunning queen of the launching village. Her bronze-and-adamantine medallion controls the shield guardian Vorn.",
+       "location": "Yellyark"
+      }
+     ],
+     "encounters": [
+      {
+       "id": "e2-aremag-toll",
+       "title": "Aremag's Toll",
+       "location": "Bay of Chult",
+       "monsters": [
+        {
+         "name": "Dragon Turtle",
+         "count": 1
+        }
+       ],
+       "summary": "The blind-eyed dragon turtle rises before the harbor mouth and demands tribute. A DC 15 Persuasion check haggles, but shortchanging brings steam and tail slaps.",
+       "treasure": [],
+       "page": 43
+      },
+      {
+       "id": "e2-monkey-golem",
+       "title": "Monkey Bridge Golem",
+       "location": "Ataaz Muhahah",
+       "monsters": [
+        {
+         "name": "Stone Golem",
+         "count": 1
+        }
+       ],
+       "summary": "The bridge statue animates when anyone pries its eye gems or defiles the shrine. It shoves victims off the span with advantage.",
+       "treasure": [],
+       "page": 43
+      },
+      {
+       "id": "e2-camp-siege",
+       "title": "Camp Vengeance Siege",
+       "location": "Camp Vengeance",
+       "monsters": [
+        {
+         "name": "Zombie",
+         "count": 6
+        },
+        {
+         "name": "Ghoul",
+         "count": 2
+        }
+       ],
+       "summary": "Undead waves crash against Camp Vengeance's palisade nightly. Breakbone's exhausted gauntlets hold the line with boiling oil and flails.",
+       "treasure": [],
+       "page": 48
+      },
+      {
+       "id": "e2-firefinger-rookery",
+       "title": "Firefinger Rookery",
+       "location": "Firefinger",
+       "monsters": [
+        {
+         "name": "Pterafolk",
+         "count": 6
+        }
+       ],
+       "summary": "Pterafolk dive from the spire's ledges the moment climbers show. They snatch the isolated and drop them onto the rocks below.",
+       "treasure": [],
+       "page": 53
+      },
+      {
+       "id": "e2-wyrmheart-dragon",
+       "title": "Tzindelor's Mine",
+       "location": "Wyrmheart Mine",
+       "monsters": [
+        {
+         "name": "Young Red Dragon",
+         "count": 1
+        },
+        {
+         "name": "Kobold",
+         "count": 4
+        }
+       ],
+       "summary": "Tzindelor drops from the caldera onto the mine camp, strafing with fire while kobold crews hurl ore and javelins from cover.",
+       "treasure": [],
+       "page": 86
+      },
+      {
+       "id": "e2-mbala-hag",
+       "title": "Nanny Pu'pu's Feast",
+       "location": "Mbala",
+       "monsters": [
+        {
+         "name": "Green Hag",
+         "count": 1
+        },
+        {
+         "name": "Pterafolk",
+         "count": 2
+        }
+       ],
+       "summary": "The kindly wise woman drops her mask once the party sleeps, calling pterafolk allies to pin escape routes while she claws the strongest.",
+       "treasure": [],
+       "page": 73
+      },
+      {
+       "id": "e2-dungrunglung-grungs",
+       "title": "Grung Hovel Ambush",
+       "location": "Dungrunglung",
+       "monsters": [
+        {
+         "name": "Grung",
+         "count": 6
+        }
+       ],
+       "summary": "Poisoned arrows fall from the hovel domes as grung hunters encircle the party. Survivors are dragged to the spirit shrine for judgment.",
+       "treasure": [],
+       "page": 50
+      },
+      {
+       "id": "e2-yellyark-launch",
+       "title": "Yellyark Launch",
+       "location": "Yellyark",
+       "monsters": [
+        {
+         "name": "Goblin",
+         "count": 8
+        },
+        {
+         "name": "Goblin Boss",
+         "count": 1
+        }
+       ],
+       "summary": "Batiri warriors cut the anchor vine and launch their whole village onto the party. Ant swarms burst from smashed hills to finish the stunned.",
+       "treasure": [
+        "bronze and adamantine medallion (Vorn's control amulet)"
+       ],
+       "page": 90
+      },
+      {
+       "id": "e2-heart-spies",
+       "title": "Heart of Ubtao Spies",
+       "location": "Heart of Ubtao",
+       "monsters": [
+        {
+         "name": "Mage",
+         "count": 2
+        },
+        {
+         "name": "Guard",
+         "count": 2
+        }
+       ],
+       "summary": "Red Wizard mages and guards camp under the floating island, mapping a secret entrance. They charm or kill witnesses to protect Szass Tam's prize.",
+       "treasure": [],
+       "page": 60
+      },
+      {
+       "id": "e2-nangalore-queen",
+       "title": "Zalkore's Garden",
+       "location": "Nangalore",
+       "monsters": [
+        {
+         "name": "Medusa",
+         "count": 1
+        }
+       ],
+       "summary": "Zalkore receives visitors through mirrors in her ruined palace. One direct glance at her face turns flesh to stone.",
+       "treasure": [],
+       "page": 79
+      },
+      {
+       "id": "e2-jahaka-raid",
+       "title": "Jahaka Pirate Raid",
+       "location": "Jahaka Anchorage",
+       "monsters": [
+        {
+         "name": "Bandit",
+         "count": 6
+        },
+        {
+         "name": "Bandit Captain",
+         "count": 1
+        }
+       ],
+       "summary": "Pirate crews swarm from beached cutters at dusk. Captains call for surrender first, then take prisoners for the shore cages.",
+       "treasure": [],
+       "page": 65
+      }
+     ],
+     "quests": [
+      {
+       "name": "End the Death Curse",
+       "summary": "Cross Chult, find Omu, destroy the Soulmonger, and return before Syndra's hit point maximum reaches zero.",
+       "giver": "Syndra Silvane",
+       "reward": "A rare or uncommon magic item each"
+      },
+      {
+       "name": "Defend Camp Vengeance",
+       "summary": "Hold the stockade's palisade against nightly undead waves and restore the commander's crumbling authority.",
+       "giver": "Niles Breakbone",
+       "reward": "Gauntlet alliance and supplies"
+      },
+      {
+       "name": "Expose the Red Wizards",
+       "summary": "Confirm Inete's visions of the Thayan base near the Aldani Basin and report to Valindra's hunters.",
+       "giver": "Grandfather Zitembe",
+       "reward": "Savras blessings and intelligence"
+      }
+     ],
+     "keyItems": [
+      {
+       "name": "Ring of Winter",
+       "summary": "Sentient chaotic evil artifact ring on Artus Cimber's hand. It defies divination, craves destruction, and melts only on the Summer Queen's finger."
+      }
+     ],
+     "page": 38,
+     "levelRange": "1st-6th"
+    },
+    {
+     "id": "ch3-forbidden-city",
+     "title": "Chapter 3: Dwellers of the Forbidden City",
+     "summary": "Omu, the forbidden city, hides in a cliff basin of lava rifts, flooded swamps, and shattered palaces. Nine shrines each guard a puzzle cube that unlocks the Tomb of the Nine Gods, while gargoyles, Red Wizards, yuan-ti agents, and a tyrannosaurus stalk the ruins.",
+     "plotBeats": [
+      "Reach cliff-ringed Omu through jungle, river gorge, or waterfall routes while dodging gargoyles and undead patrols.",
+      "Explore the ruined streets and find the nine trickster-god shrines scattered across the basin.",
+      "Solve each shrine's trial to win its puzzle cube, racing Red Wizards and yuan-ti doing the same.",
+      "Brave the amphitheater, bazaar, and palace ruins where the King of Feathers hunts.",
+      "Carry the cubes to the tomb mouth or follow the palace tunnels toward the stolen cube."
+     ],
+     "locations": [
+      {
+       "name": "City Entrance",
+       "summary": "River gorge mouth into the basin, watched by gargoyle perches. Guides lose the trail here without a DC 15 Survival check.",
+       "exits": [
+        "Walled Compound"
+       ],
+       "page": 96
+      },
+      {
+       "name": "Walled Compound",
+       "summary": "Red Wizard dig house behind thorn walls. Guards, scouts, and mages catalogue cubes while Orvex copies glyphs.",
+       "exits": [
+        "Kubazan's Shrine"
+       ],
+       "page": 97
+      },
+      {
+       "name": "Kubazan's Shrine",
+       "summary": "Frog-hemmed shrine of the wild god. Its trial rewards the fearless with a puzzle cube and a froghemoth's attention.",
+       "exits": [
+        "Great Rift"
+       ],
+       "page": 98
+      },
+      {
+       "name": "Great Rift",
+       "summary": "Lava-filled chasm splitting Omu, crossed by a single narrow bridge. Heat and sulfur test Constitution every hour.",
+       "exits": [
+        "Adventurers' Camp"
+       ],
+       "page": 101
+      },
+      {
+       "name": "Adventurers' Camp",
+       "summary": "Ransacked camp of the Company of the Yellow Banner. Ghasts pick its tents, and its dead hold a map to the Eye of Zaltec.",
+       "exits": [
+        "Wongo's Shrine"
+       ],
+       "page": 104
+      },
+      {
+       "name": "Wongo's Shrine",
+       "summary": "Deranged shrine of the violent god. Su-monsters nest in its rafters and drop onto cube-seekers.",
+       "exits": [
+        "Amphitheater"
+       ],
+       "page": 106
+      },
+      {
+       "name": "Amphitheater",
+       "summary": "Cracked performance ring where Omuans once cheered sacrifices. Kobold scavengers and lurking predators use its tunnels now.",
+       "exits": [
+        "Ruined Bazaar"
+       ],
+       "page": 107
+      },
+      {
+       "name": "Ruined Bazaar",
+       "summary": "Toppled market stalls where the King of Feathers hunts. Kobold gangs strip corpses between the tyrannosaurus's visits.",
+       "exits": [
+        "Royal Palace"
+       ],
+       "page": 107
+      },
+      {
+       "name": "Nangnang's Shrine",
+       "summary": "Grung-patrolled shrine of the cruel child-goddess. Her wraiths guard the cube, and her traps punish the greedy.",
+       "exits": [
+        "Obo'laka's Shrine"
+       ],
+       "page": 109
+      },
+      {
+       "name": "Obo'laka's Shrine",
+       "summary": "Zorbo-haunted shrine of the cautious goddess, including the chamber of sacraments where Voj stands petrified.",
+       "exits": [
+        "Papazotl's Shrine"
+       ],
+       "page": 110
+      },
+      {
+       "name": "Papazotl's Shrine",
+       "summary": "Eblis-flocked shrine of the conniving god. Its riddle trial trades insults for the cube.",
+       "exits": [
+        "Royal Palace"
+       ],
+       "page": 108
+      },
+      {
+       "name": "Royal Palace",
+       "summary": "Bat-clouded ruin above the Fane. Two descents lead down: a muddy cart tunnel and a hidden stair.",
+       "exits": [
+        "Fane of the Night Serpent"
+       ],
+       "page": 111
+      }
+     ],
+     "npcs": [
+      {
+       "name": "Orvex Ocrammas",
+       "role": "Scribe working for the Red Wizards",
+       "summary": "Timid Thayan clerk abandoned at the walled compound. He trades copied glyphs and passwords for rescue.",
+       "location": "Omu"
+      },
+      {
+       "name": "Bag of Nails",
+       "role": "Tabaxi hunter seeking the Navel of the Moon",
+       "summary": "Unhinged ruin-stalker hunting a legendary relic. He knows Omu's dangers and trades warnings for food and company.",
+       "location": "Omu"
+      },
+      {
+       "name": "Yorb",
+       "role": "Grung chief in the ruins",
+       "summary": "Ambitious frogfolk leader squatting near the bazaar. He trades safe passage for tribute and hates the Red Wizards.",
+       "location": "Omu"
+      },
+      {
+       "name": "Zagmira",
+       "role": "Red Wizard leader in Omu",
+       "summary": "Ruthless Thayan in charge of the cube hunt. Voj and Orvex answer to her, and she tortures captives for shrine lore.",
+       "location": "Omu"
+      }
+     ],
+     "encounters": [
+      {
+       "id": "e3-entrance-gargoyles",
+       "title": "Cliff Gargoyles",
+       "location": "City Entrance",
+       "monsters": [
+        {
+         "name": "Gargoyle",
+         "count": 4
+        }
+       ],
+       "summary": "Stone shapes on the gorge cliffs unfold into shrieking gargoyles. Two carry a net to snatch spellcasters first.",
+       "treasure": [],
+       "page": 96
+      },
+      {
+       "id": "e3-compound-wizards",
+       "title": "Red Wizard Compound",
+       "location": "Walled Compound",
+       "monsters": [
+        {
+         "name": "Mage",
+         "count": 2
+        },
+        {
+         "name": "Guard",
+         "count": 4
+        }
+       ],
+       "summary": "Red Wizard mages direct guard patrols and scout spies from the thorn-walled dig house. Orvex hides among them, waiting for rescue.",
+       "treasure": [],
+       "page": 97
+      },
+      {
+       "id": "e3-kubazan-froghemoth",
+       "title": "Kubazan's Shrine",
+       "location": "Kubazan's Shrine",
+       "monsters": [
+        {
+         "name": "Froghemoth",
+         "count": 1
+        }
+       ],
+       "summary": "The shrine pool erupts as the froghemoth guardian surfaces. Its tentacles grab the cube-bearer while grung acolytes chant.",
+       "treasure": [
+        "puzzle cube"
+       ],
+       "page": 98
+      },
+      {
+       "id": "e3-adventurers-ghasts",
+       "title": "Fallen Banner",
+       "location": "Adventurers' Camp",
+       "monsters": [
+        {
+         "name": "Ghast",
+         "count": 2
+        },
+        {
+         "name": "Ghoul",
+         "count": 4
+        }
+       ],
+       "summary": "The Yellow Banner's last camp crawls with the ghasts its members became. Their tents still hold a map toward the Eye of Zaltec.",
+       "treasure": [],
+       "page": 104
+      },
+      {
+       "id": "e3-bazaar-tyrant",
+       "title": "King of Feathers",
+       "location": "Ruined Bazaar",
+       "monsters": [
+        {
+         "name": "Tyrannosaurus Rex",
+         "count": 1
+        }
+       ],
+       "summary": "The feathered tyrannosaurus crashes through the market stalls with a roar. Kobold scavengers trail it, looting whatever it tramples.",
+       "treasure": [],
+       "page": 107
+      },
+      {
+       "id": "e3-kobold-scavengers",
+       "title": "Kobold War Party",
+       "location": "Ruined Bazaar",
+       "monsters": [
+        {
+         "name": "Kobold",
+         "count": 4
+        },
+        {
+         "name": "Kobold Inventor",
+         "count": 1
+        }
+       ],
+       "summary": "Kobold gangs led by an inventor sweep the bazaar with fire pots and slings. Their traps pin the slow for the tyrannosaurus.",
+       "treasure": [],
+       "page": 107
+      },
+      {
+       "id": "e3-nangnang-wraiths",
+       "title": "Nangnang's Wraiths",
+       "location": "Nangnang's Shrine",
+       "monsters": [
+        {
+         "name": "Wraith",
+         "count": 2
+        }
+       ],
+       "summary": "The child-goddess's wraiths rise from her shrine floor when the cube is touched. They age whatever they strike and retreat through stone.",
+       "treasure": [
+        "puzzle cube"
+       ],
+       "page": 109
+      },
+      {
+       "id": "e3-obolaka-chamber",
+       "title": "Chamber of Sacraments",
+       "location": "Obo'laka's Shrine",
+       "monsters": [
+        {
+         "name": "Mage",
+         "count": 1
+        }
+       ],
+       "summary": "Voj the petrified Red Wizard stands mid-gesture in the mosaic chamber. Touching his puzzle cube forces a DC 15 Constitution save against petrification.",
+       "treasure": [
+        "immovable rod",
+        "3 tiger eye gemstones (10 gp each)",
+        "spellbook"
+       ],
+       "page": 111
+      }
+     ],
+     "quests": [
+      {
+       "name": "Recover the Nine Puzzle Cubes",
+       "summary": "Solve all nine shrine trials across Omu while beating Red Wizards and yuan-ti to each cube.",
+       "giver": "Eku",
+       "reward": "Eku's guidance and blessing"
+      },
+      {
+       "name": "Open the Tomb of the Nine Gods",
+       "summary": "Set all nine recovered cubes into the tomb mouth and descend past the gallery of dead gods.",
+       "giver": "Syndra Silvane",
+       "reward": "The way to the Soulmonger"
+      }
+     ],
+     "keyItems": [
+      {
+       "name": "Omu Puzzle Cube",
+       "summary": "One of nine spirit-bound cubes won from shrine trials. All nine unlock the tomb; Ras Nsi stole Kubazan's."
+      }
+     ],
+     "page": 92,
+     "levelRange": "5th-8th"
+    },
+    {
+     "id": "ch4-fane-night-serpent",
+     "title": "Chapter 4: Fane of the Night Serpent",
+     "summary": "The yuan-ti temple under Omu's palace, where Ras Nsi plots to loose Dendar the Night Serpent and end the world. Warped priests, broodguards, and a pet hydra protect the stolen puzzle cube, while the dying warlord and his ambitious high priest circle each other.",
+     "plotBeats": [
+      "Enter the temple beneath Omu's royal palace through the main gate or the hidden underground river.",
+      "Sneak or fight past_columned halls, barracks, and priest quarters while Ras Nsi's roster hunts intruders.",
+      "Decide what to do about Fenthaza, who schemes to overthrow the weakening Ras Nsi.",
+      "Confront Ras Nsi in the Fane and reclaim the stolen puzzle cube.",
+      "Free the slaves and escape by rowboat along the underground river past the hydra's pool."
+     ],
+     "locations": [
+      {
+       "name": "Main Gate",
+       "summary": "Northern tunnel mouth with cart tracks. Yuan-ti broodguards challenge arrivals and demand passwords in Draconic.",
+       "exits": [
+        "Hall of War"
+       ],
+       "page": 115
+      },
+      {
+       "name": "Hall of War",
+       "summary": "Drill hall of abominations and malisons planning the apocalypse. Battle maps mark Omu, Port Nyanzaru, and Mezro.",
+       "exits": [
+        "Hall of Serpents"
+       ],
+       "page": 117
+      },
+      {
+       "name": "Hall of Serpents",
+       "summary": "Columned gallery of carved coils where purebloods drill. Its pits hide constrictors trained to grapple intruders.",
+       "exits": [
+        "The Fane"
+       ],
+       "page": 117
+      },
+      {
+       "name": "Fenthaza's Quarters",
+       "summary": "High priest's chambers of maps and poisons. Fenthaza plots Ras Nsi's fall here and tests visitors with flattery and threats.",
+       "exits": [
+        "The Fane"
+       ],
+       "page": 118
+      },
+      {
+       "name": "The Fane",
+       "summary": "Sunken cathedral to Dendar with a blood altar and oracle pool. Ras Nsi preaches the Night Serpent's coming here.",
+       "exits": [
+        "Ras Nsi's Lair"
+       ],
+       "page": 120
+      },
+      {
+       "name": "Ras Nsi's Lair",
+       "summary": "Warlord's sanctum behind the throne room. The dying malison studies the death curse beside his froghemoth pool.",
+       "exits": [
+        "Underground River"
+       ],
+       "page": 122
+      },
+      {
+       "name": "Snake Pit",
+       "summary": "Breeding pit of giant constrictors. Keepers drop hog-tied prisoners in as live training meals.",
+       "exits": [
+        "Yuan-ti Nests"
+       ],
+       "page": 123
+      },
+      {
+       "name": "Yuan-ti Nests",
+       "summary": "Crowded barracks pits of pureblood families. Off-duty yuan-ti gamble with shell dice and gossip about Fenthaza.",
+       "exits": [
+        "Underground River"
+       ],
+       "page": 124
+      },
+      {
+       "name": "Venom Distillery",
+       "summary": "Alchemy lab of yuan-ti poison crafters. Vats of serpent venom and antidotes line the walls beside caged test beasts.",
+       "exits": [
+        "Harem"
+       ],
+       "page": 123
+      },
+      {
+       "name": "Harem",
+       "summary": "Guarded chambers of Ras Nsi's consorts and prisoners. Chained doppelgangers and charmed guards hide escape routes.",
+       "exits": [
+        "The Fane"
+       ],
+       "page": 121
+      },
+      {
+       "name": "Hydra's Lair",
+       "summary": "Flooded grotto west of the river bank. Ras Nsi's pet hydra surfaces when the rowboat bell rings, within 1d6 rounds.",
+       "exits": [
+        "Underground River"
+       ],
+       "page": 125
+      },
+      {
+       "name": "Underground River",
+       "summary": "Dark water linking the temple's sections, 5 to 30 feet deep. Two rowboats shuttle guards, slaves, and sacrifices.",
+       "exits": [
+        "Jungles"
+       ],
+       "page": 125
+      }
+     ],
+     "npcs": [
+      {
+       "name": "Ras Nsi",
+       "role": "Yuan-ti warlord and fallen paladin",
+       "summary": "Once Chult's protector, now a malison plotting Dendar's return. The death curse withers him daily, and Acererak has already betrayed him.",
+       "location": "Fane of the Night Serpent",
+       "monsterStatBlock": "Ras Nsi"
+      },
+      {
+       "name": "Fenthaza",
+       "role": "Yuan-ti high priest scheming for power",
+       "summary": "Cruel nightmare speaker second only to Ras Nsi. She feeds the party truths about his weakness to recruit them for a coup.",
+       "location": "Fane of the Night Serpent"
+      }
+     ],
+     "encounters": [
+      {
+       "id": "e4-gate-guards",
+       "title": "Main Gate Guards",
+       "location": "Main Gate",
+       "monsters": [
+        {
+         "name": "Yuan-ti Abomination",
+         "count": 1
+        },
+        {
+         "name": "Yuan-ti Pureblood",
+         "count": 4
+        }
+       ],
+       "summary": "Broodguards at the muddy tunnel mouth halt arrivals in Draconic. Wrong answers bring the whole gatehouse down on the party.",
+       "treasure": [],
+       "page": 115
+      },
+      {
+       "id": "e4-war-council",
+       "title": "Hall of War",
+       "location": "Hall of War",
+       "monsters": [
+        {
+         "name": "Yuan-ti Malison",
+         "count": 2
+        },
+        {
+         "name": "Yuan-ti Pureblood",
+         "count": 4
+        }
+       ],
+       "summary": "Malisons and purebloods drill around battle maps of the peninsula. Champions flog stragglers while priests chant Dendar's name.",
+       "treasure": [],
+       "page": 117
+      },
+      {
+       "id": "e4-fane-conclave",
+       "title": "Ras Nsi's Fane",
+       "location": "The Fane",
+       "monsters": [
+        {
+         "name": "Yuan-ti Malison",
+         "count": 3
+        },
+        {
+         "name": "Yuan-ti Broodguard",
+         "count": 4
+        }
+       ],
+       "summary": "Ras Nsi preaches Dendar's coming from the blood altar, flanked by malisons and broodguards. Fenthaza watches for a moment to betray him.",
+       "treasure": [
+        "stolen puzzle cube"
+       ],
+       "page": 120
+      },
+      {
+       "id": "e4-hydra-feeding",
+       "title": "Hydra's Lair",
+       "location": "Hydra's Lair",
+       "monsters": [
+        {
+         "name": "Hydra",
+         "count": 1
+        }
+       ],
+       "summary": "The rowboat bell rings and the water churns. Within 1d6 rounds the warlord's pet hydra surfaces to take its hog-tied offering.",
+       "treasure": [],
+       "page": 125
+      },
+      {
+       "id": "e4-snake-pit",
+       "title": "Snake Pit",
+       "location": "Snake Pit",
+       "monsters": [
+        {
+         "name": "Giant Constrictor Snake",
+         "count": 3
+        }
+       ],
+       "summary": "Keepers goad three constrictors into a frenzy and drive the party toward the pit edge with prods and nets.",
+       "treasure": [],
+       "page": 123
+      },
+      {
+       "id": "e4-nests-swarm",
+       "title": "Yuan-ti Nests",
+       "location": "Yuan-ti Nests",
+       "monsters": [
+        {
+         "name": "Yuan-ti Pureblood",
+         "count": 6
+        }
+       ],
+       "summary": "Thousands of nesting purebloods pour from the breeding pits at an alarm. They transform into snakes and vanish if clearly beaten.",
+       "treasure": [],
+       "page": 124
+      }
+     ],
+     "quests": [
+      {
+       "name": "Recover the Stolen Cube",
+       "summary": "Steal back Kubazan's cube from the temple vault and escape down the underground river.",
+       "giver": "Eku",
+       "reward": "A complete set of nine cubes"
+      },
+      {
+       "name": "End Ras Nsi",
+       "summary": "Slay the warlord in his Fane or turn Fenthaza's coup into his downfall.",
+       "giver": "The people of Chult",
+       "reward": "Omu freed from the serpent cult"
+      }
+     ],
+     "keyItems": [],
+     "page": 112,
+     "levelRange": "7th-9th"
+    },
+    {
+     "id": "ch5-tomb-nine-gods",
+     "title": "Chapter 5: Tomb of the Nine Gods",
+     "summary": "Acererak's death trap beneath Omu: a lying entrance, a gallery honoring nine murdered gods, bound trickster spirits that possess humanoids touching their vessels, and magic warped so teleportation and divination mostly fail.",
+     "plotBeats": [
+      "Study the entrance obelisk, whose clues point at the true entrance, the devil faces, and three named tombs.",
+      "Probe the false entrance, then commit to the true entrance past the three watching gargoyles.",
+      "Survive the gallery of the nine dead gods and submit to or resist their possessing spirits.",
+      "Descend the grand staircase as tomb dwarves reset traps behind the party.",
+      "Collect five wandering skeleton keys and learn the wards that block most escape magic."
+     ],
+     "locations": [
+      {
+       "name": "Tomb Entrance",
+       "summary": "Obelisk clearing before the tomb mouth. Three stone gargoyles watch from ledges and dive at vandals.",
+       "exits": [
+        "False Entrance"
+       ],
+       "page": 131
+      },
+      {
+       "name": "False Entrance",
+       "summary": "Trapped hallway of acid and falling blocks that punishes the impatient. Its obelisk clues secretly describe the real way.",
+       "exits": [
+        "True Entrance"
+       ],
+       "page": 132
+      },
+      {
+       "name": "True Entrance",
+       "summary": "The real tomb mouth, reached only by passing the false entrance's traps. Gallery and devil-face guardians lie beyond.",
+       "exits": [
+        "Gallery of Tricksters"
+       ],
+       "page": 132
+      },
+      {
+       "name": "Gallery of Tricksters",
+       "summary": "Hall of nine god-statues with a warning from Acererak. Touching vessels here invites possession on a failed DC 16 Charisma save.",
+       "exits": [
+        "Grand Staircase"
+       ],
+       "page": 132
+      },
+      {
+       "name": "Devil Face",
+       "summary": "Carved devil mouth in a side passage. Reaching inside triggers a shadow demon's grapple, dispelled only by DC 16 magic.",
+       "exits": [
+        "Grand Staircase"
+       ],
+       "page": 134
+      },
+      {
+       "name": "Grand Staircase",
+       "summary": "Vast descent past the bronze and stone plaques that clue levels two and three. Tomb dwarves patrol its landings.",
+       "exits": [
+        "Level 1: Rotten Halls"
+       ],
+       "page": 135
+      }
+     ],
+     "npcs": [
+      {
+       "name": "Withers",
+       "role": "Wight majordomo of the tomb",
+       "summary": "Acererak's record-keeper with Intelligence 16. He directs tomb dwarves, resets traps, and replaces destroyed zombies within a day.",
+       "location": "Tomb of the Nine Gods",
+       "monsterStatBlock": "Withers"
+      }
+     ],
+     "encounters": [
+      {
+       "id": "e5-gargoyle-obelisk",
+       "title": "Obelisk Gargoyles",
+       "location": "Tomb Entrance",
+       "monsters": [
+        {
+         "name": "Gargoyle",
+         "count": 3
+        }
+       ],
+       "summary": "Three stone gargoyles unfold from the entrance ledges when anyone strikes the obelisk or attacks first. They fight until one side breaks.",
+       "treasure": [],
+       "page": 131
+      },
+      {
+       "id": "e5-shadow-devil",
+       "title": "Devil Face Demon",
+       "location": "Devil Face",
+       "monsters": [
+        {
+         "name": "Shadow Demon",
+         "count": 1
+        }
+       ],
+       "summary": "Reaching into the devil face wakes its shadow demon with advantage. Dispel its darkness with DC 16 magic or it flees to hunt later.",
+       "treasure": [],
+       "page": 134
+      }
+     ],
+     "quests": [
+      {
+       "name": "Destroy the Soulmonger",
+       "summary": "Descend all six levels, gather five skeleton keys, and smash Acererak's engine in the cradle.",
+       "giver": "Syndra Silvane",
+       "reward": "The death curse ended"
+      }
+     ],
+     "keyItems": [
+      {
+       "name": "Skeleton Key",
+       "summary": "One of five animated skeleton keys wandering the upper tomb. All five open the skeleton gate to the cradle."
+      },
+      {
+       "name": "Trickster Vessel",
+       "summary": "Magic item binding one of nine dead gods. Touching it invites possession on a failed DC 16 Charisma save."
+      }
+     ],
+     "page": 126,
+     "levelRange": "9th and higher"
+    },
+    {
+     "id": "tomb-level-1-rotten-halls",
+     "title": "Level 1: Rotten Halls",
+     "summary": "The Rotten Halls hold flooded tombs of three trickster gods, wight tomb dwarves in paper masks, a crushing propeller corridor, and Wongo's mummified su-monster clutching a mace of terror.",
+     "plotBeats": [
+      "Work the magic fountain and read the obelisk clues for Obo'laka, Moa, and Wongo.",
+      "Open Obo'laka's sarcophagus while masked tomb dwarves stir at any disturbance.",
+      "Risk the gas pocket and trapped chest for supplies and tools.",
+      "Ride out the wind tunnel's adamantine propeller with Acrobatics or timing.",
+      "Claim Wongo's mace of terror from its mummified guardian and test the gravity ring and devil pit."
+     ],
+     "locations": [
+      {
+       "name": "Magic Fountain",
+       "summary": "Glowing font whose waters randomly bless or poison drinkers. The obelisk names it as the tomb's first test.",
+       "exits": [
+        "Obo'laka's Tomb"
+       ],
+       "page": 136
+      },
+      {
+       "name": "Obo'laka's Tomb",
+       "summary": "Sarcophagus hall of masked wight guards. Donning a mask lets intruders lift the 13-DC lid unmolested.",
+       "exits": [
+        "Gas Pocket"
+       ],
+       "page": 136
+      },
+      {
+       "name": "Gas Pocket",
+       "summary": "Methane-filled cave behind a tight squeeze. Open flame sets off a 4d10 fireball that reseals within a day.",
+       "exits": [
+        "Trapped Chest"
+       ],
+       "page": 137
+      },
+      {
+       "name": "Trapped Chest",
+       "summary": "Band-bound coffer of supplies and thieves' tools. Its needle and gas traps punish lockpickers.",
+       "exits": [
+        "Stone Skull"
+       ],
+       "page": 137
+      },
+      {
+       "name": "Stone Skull",
+       "summary": "Carved skull chamber whose niches pour mummified spider swarms onto attackers.",
+       "exits": [
+        "Moa's Tomb"
+       ],
+       "page": 138
+      },
+      {
+       "name": "Moa's Tomb",
+       "summary": "Staff-vault of the truthful god. Touching the staff invites Moa's spirit, which forces blunt honesty on its host.",
+       "exits": [
+        "Wind Tunnel"
+       ],
+       "page": 138
+      },
+      {
+       "name": "Wind Tunnel",
+       "summary": "Corridor of carved birds blocked by an adamantine propeller. The floor is a pressure plate, crossed only by DC 20 Acrobatics.",
+       "exits": [
+        "Wongo's Tomb"
+       ],
+       "page": 139
+      },
+      {
+       "name": "Wongo's Tomb",
+       "summary": "Crystal sarcophagus of the deranged god's mummified su-monster. It rises with a mace of terror that dusts outside the tomb.",
+       "exits": [
+        "Devil Pit"
+       ],
+       "page": 139
+      },
+      {
+       "name": "Devil Pit",
+       "summary": "Smoke-filled shaft where the plaque's clues point. Winged shapes circle below, and the walls weep hot tar.",
+       "exits": [
+        "Gravity Ring"
+       ],
+       "page": 140
+      },
+      {
+       "name": "Gravity Ring",
+       "summary": "Spinning stone torus that reverses down without warning. Falling explorers strike the far wall for heavy bludgeoning.",
+       "exits": [
+        "Level 2"
+       ],
+       "page": 140
+      },
+      {
+       "name": "Underground Waterfall",
+       "summary": "Roaring falls linking the upper halls to the lake below. Anything slipping over drops to the base of the falls.",
+       "exits": [
+        "Underground Lake"
+       ],
+       "page": 140
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "e6-wight-crypt",
+       "title": "Sarcophagus Wights",
+       "location": "Obo'laka's Tomb",
+       "monsters": [
+        {
+         "name": "Wight",
+         "count": 3
+        }
+       ],
+       "summary": "The masked wights rise from Obo'laka's sarcophagus when the disk-eyes spot humanoids. Masks and a DC 13 Strength check open the lid safely.",
+       "treasure": [],
+       "page": 137
+      },
+      {
+       "id": "e6-skull-spiders",
+       "title": "Stone Skull Swarms",
+       "location": "Stone Skull",
+       "monsters": [
+        {
+         "name": "Swarm of Insects",
+         "count": 2
+        }
+       ],
+       "summary": "Disturbing the stone skull's niches releases mummified spider swarms. They pour out the next round and strip flesh from bone.",
+       "treasure": [],
+       "page": 138
+      },
+      {
+       "id": "e6-mummy-wongo",
+       "title": "Wongo's Mummy",
+       "location": "Wongo's Tomb",
+       "monsters": [
+        {
+         "name": "Su-monster",
+         "count": 1
+        }
+       ],
+       "summary": "The crystal sarcophagus shatters to reveal Wongo's mummified su-monster. It triggers its mace of terror first, then tears survivors apart.",
+       "treasure": [
+        "mace of terror"
+       ],
+       "page": 140
+      }
+     ],
+     "quests": [],
+     "keyItems": [
+      {
+       "name": "Mace of Terror",
+       "summary": "Wongo's mace that unleashes waves of terror. It crumbles to dust if carried from the tomb."
+      }
+     ],
+     "page": 130,
+     "levelRange": "9th and higher"
+    },
+    {
+     "id": "tomb-level-2-dungeon-deception",
+     "title": "Level 2: Dungeon of Deception",
+     "summary": "The Dungeon of Deception centers on a mirror demiplane that copies the tomb, plus chained-zombie doors, a bound dao, Nangnang's scrying pool, and the wight majordomo Withers directing five tomb-dwarf artificers.",
+     "plotBeats": [
+      "Circle the mirrored corridor and realize the planar gate duplicates the tomb as it stood a year ago.",
+      "Lift the zombie door with combined Strength 33 or turn its chained dead.",
+      "Face Papazotl's shrine and bargain with or battle the captive dao in the bottled genie.",
+      "Dodge Nangnang's traps and scry from her pool, then climb the spiral stair.",
+      "Storm Withers's forge-office, where five wight tomb dwarves build traps and reset the dungeon's dead."
+     ],
+     "locations": [
+      {
+       "name": "False Tomb",
+       "summary": "Mirror-tomb corridor identical to the real dungeon a year ago. Objects taken here fade, and death here still traps the soul.",
+       "exits": [
+        "Zombie Door"
+       ],
+       "page": 142
+      },
+      {
+       "name": "Zombie Door",
+       "summary": "Nine-foot door worked by three chained zombies. Turn them and they flee inward, heaving the 1,000-pound slab open.",
+       "exits": [
+        "Papazotl's Tomb"
+       ],
+       "page": 143
+      },
+      {
+       "name": "Papazotl's Tomb",
+       "summary": "Shrine-tomb of the conniving god with a partitioned sarcophagus. Three buttons rust metal, freeze flesh for 10d8 cold, or reveal the mummy.",
+       "exits": [
+        "Bottled Genie"
+       ],
+       "page": 143
+      },
+      {
+       "name": "Bottled Genie",
+       "summary": "Sealed den of a captive dao. Breaking its circle frees a resentful genie wearing 1,250 gp sapphire cords and dueling-dragon armbands.",
+       "exits": [
+        "Nangnang's Tomb"
+       ],
+       "page": 144
+      },
+      {
+       "name": "Nangnang's Tomb",
+       "summary": "Flooded tomb of the child-goddess with a scrying pool font. Her spirit possesses the curious through her jeweled relics.",
+       "exits": [
+        "Spiral Staircase"
+       ],
+       "page": 144
+      },
+      {
+       "name": "Spiral Staircase",
+       "summary": "Corkscrew descent guarded by a plate-clad flesh golem. Its landings connect the mirror tomb to the forge level.",
+       "exits": [
+        "Forge of the Tomb Dwarves"
+       ],
+       "page": 145
+      },
+      {
+       "name": "Forge of the Tomb Dwarves",
+       "summary": "Workshop of five masked wight artificers tending pistons and blood vats. Raided tool benches yield full sets of artisan's gear.",
+       "exits": [
+        "Withers's Office"
+       ],
+       "page": 143
+      },
+      {
+       "name": "Withers's Office",
+       "summary": "The wight majordomo's ledger room. Withers, Intelligence 16, tracks every trap and replaces destroyed zombies within a day.",
+       "exits": [
+        "Level 3"
+       ],
+       "page": 146
+      }
+     ],
+     "npcs": [
+      {
+       "name": "Withers",
+       "role": "Wight majordomo of the tomb",
+       "summary": "Acererak's record-keeper with Intelligence 16. He directs tomb dwarves, resets traps, and replaces destroyed zombies within a day.",
+       "location": "Tomb of the Nine Gods",
+       "monsterStatBlock": "Withers"
+      }
+     ],
+     "encounters": [
+      {
+       "id": "e7-zombie-door",
+       "title": "Zombie Door",
+       "location": "Zombie Door",
+       "monsters": [
+        {
+         "name": "Zombie",
+         "count": 3
+        }
+       ],
+       "summary": "Three chained zombies gnash behind the peepholes. Turn them and they bolt inward, dragging the 1,000-pound slab up with them.",
+       "treasure": [],
+       "page": 143
+      },
+      {
+       "id": "e7-forge-dwarves",
+       "title": "Forge of the Tomb Dwarves",
+       "location": "Forge of the Tomb Dwarves",
+       "monsters": [
+        {
+         "name": "Wight",
+         "count": 5
+        }
+       ],
+       "summary": "Five masked wight smiths work the blood-vatted forge. If driven off, 1d4 of their kin prowl back within a day to reset the traps.",
+       "treasure": [],
+       "page": 143
+      },
+      {
+       "id": "e7-dao-bottle",
+       "title": "Bottled Genie",
+       "location": "Bottled Genie",
+       "monsters": [
+        {
+         "name": "Dao",
+         "count": 1
+        }
+       ],
+       "summary": "Breaking the salt circle frees the furious dao. It bargains with gems and slaves, or crushes whoever disturbed its prison.",
+       "treasure": [
+        "two sapphire cords (1,250 gp each)",
+        "two platinum armbands (750 gp each)",
+        "topaz gemstone"
+       ],
+       "page": 144
+      },
+      {
+       "id": "e7-plate-guardian",
+       "title": "Plate-clad Guardian",
+       "location": "Spiral Staircase",
+       "monsters": [
+        {
+         "name": "Flesh Golem",
+         "count": 1
+        }
+       ],
+       "summary": "A plate-armored flesh golem blocks the spiral stair landing. It pounds intruders silently and never leaves its post.",
+       "treasure": [],
+       "page": 145
+      }
+     ],
+     "quests": [],
+     "keyItems": [
+      {
+       "name": "Devlin's Journal",
+       "summary": "Ink-stained log of the Yellow Banner's last delve. Its hints decode the mirror tomb and the forge's reset cycle."
+      }
+     ],
+     "page": 141,
+     "levelRange": "9th and higher"
+    },
+    {
+     "id": "tomb-level-3-vault-reflection",
+     "title": "Level 3: Vault of Reflection",
+     "summary": "The Vault of Reflection is a maze of mirrors, rotating crawlways, a lethal hieroglyphic floor, and revolving rooms, ending in flesh and clay golems, froghemoth pools, fear veils, and a beholder's vault.",
+     "plotBeats": [
+      "Don the jackal mask to scry, then pass the iron barrier into mirrored halls.",
+      "Crawl rotating passages that reorient the party without warning.",
+      "Solve I'jin's hieroglyphic floor tile by tile while sphinx statues summon devouring locusts.",
+      "Rest in the respite chamber, then ride the revolving rooms to the golem pit.",
+      "Survive the golden skull's curse, Kubazan's froghemoths, fear veils, and the beholder vault."
+     ],
+     "locations": [
+      {
+       "name": "Jackal Mask",
+       "summary": "Scrying alcove wearing a golden jackal visage. Speaking through it reveals distant tomb chambers once per day.",
+       "exits": [
+        "Iron Barrier"
+       ],
+       "page": 147
+      },
+      {
+       "name": "Iron Barrier",
+       "summary": "Portcullis of rusted bars blocking the mirrored halls. Its winch needs combined Strength or rusted hinges.",
+       "exits": [
+        "Reflected Hall"
+       ],
+       "page": 148
+      },
+      {
+       "name": "Reflected Hall",
+       "summary": "Mirror corridor that inverts left and right. Its alcoves hide ambushers behind curtains of falling water.",
+       "exits": [
+        "Rotating Crawlways"
+       ],
+       "page": 148
+      },
+      {
+       "name": "Rotating Crawlways",
+       "summary": "Tight tubes that rotate the party between levels. Each turn risks dumping crawlers into the golem pit.",
+       "exits": [
+        "Chamber of Opposition"
+       ],
+       "page": 149
+      },
+      {
+       "name": "Chamber of Opposition",
+       "summary": "Dueling hall that duplicates each intruder as a hostile opposite. The copies fight until destroyed and drop nothing.",
+       "exits": [
+        "I'jin's Tomb"
+       ],
+       "page": 149
+      },
+      {
+       "name": "I'jin's Tomb",
+       "summary": "Hieroglyphic floor of the fickle goddess. Wrong tiles summon devouring locusts for 8d10 piercing per round.",
+       "exits": [
+        "Chamber of Respite"
+       ],
+       "page": 150
+      },
+      {
+       "name": "Chamber of Respite",
+       "summary": "Safe rest room hidden behind the crawlways. Its magic bars scrying and lets one long rest pass undisturbed.",
+       "exits": [
+        "Revolving Room Trap"
+       ],
+       "page": 152
+      },
+      {
+       "name": "Revolving Room Trap",
+       "summary": "Chamber that spins explorers into new orientations. Its control room resets the drum within a day via tomb dwarves.",
+       "exits": [
+        "Golem Pit"
+       ],
+       "page": 153
+      },
+      {
+       "name": "Golem Pit",
+       "summary": "Sunken foundry of a flesh golem and clay golem pair. They rise together when the pit's pressure seal breaks.",
+       "exits": [
+        "Tomb Guardians"
+       ],
+       "page": 154
+      },
+      {
+       "name": "Tomb Guardians",
+       "summary": "Barracks of plate-armored flesh golems and giant crocodile pools. They guard the approach to the golden skull.",
+       "exits": [
+        "Kubazan's Tomb"
+       ],
+       "page": 155
+      },
+      {
+       "name": "Kubazan's Tomb",
+       "summary": "Flooded vault of the wild god. Froghemoths surge from its pools when the sarcophagus seal cracks.",
+       "exits": [
+        "Veils of Fear"
+       ],
+       "page": 155
+      },
+      {
+       "name": "Veils of Fear",
+       "summary": "Curtained passage of phantasmal terrors. Failing saves leaves explorers frightened and aged by wraith touch.",
+       "exits": [
+        "Vault of the Beholder"
+       ],
+       "page": 156
+      },
+      {
+       "name": "Vault of the Beholder",
+       "summary": "Octagonal vault of a beholder tyrant's remains. Its eyestalk mosaic still fires stolen rays at the greedy.",
+       "exits": [
+        "Level 4"
+       ],
+       "page": 157
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "e8-clay-pit",
+       "title": "Golem Pit",
+       "location": "Golem Pit",
+       "monsters": [
+        {
+         "name": "Flesh Golem",
+         "count": 1
+        },
+        {
+         "name": "Clay Golem",
+         "count": 1
+        }
+       ],
+       "summary": "The golem pit's seal cracks and a clay golem lumbers out beside its flesh twin. Both crush intruders without pausing.",
+       "treasure": [],
+       "page": 154
+      },
+      {
+       "id": "e8-froghemoth-pools",
+       "title": "Flooded Vault",
+       "location": "Kubazan's Tomb",
+       "monsters": [
+        {
+         "name": "Froghemoth",
+         "count": 1
+        }
+       ],
+       "summary": "Sarcophagus runoff floods the vault floor and froghemoths surge up. Their tentacles drag victims underwater to drown.",
+       "treasure": [],
+       "page": 156
+      },
+      {
+       "id": "e8-veil-wraiths",
+       "title": "Veils of Fear",
+       "location": "Veils of Fear",
+       "monsters": [
+        {
+         "name": "Wraith",
+         "count": 2
+        }
+       ],
+       "summary": "Phantasmal veils part to reveal waiting wraiths. Their touch drains life and ages survivors while fear scatters the party.",
+       "treasure": [],
+       "page": 156
+      },
+      {
+       "id": "e8-beholder-vault",
+       "title": "Vault of the Beholder",
+       "location": "Vault of the Beholder",
+       "monsters": [
+        {
+         "name": "Beholder",
+         "count": 1
+        }
+       ],
+       "summary": "The vault's eyestalk mosaic wakes when treasure is touched. Stolen beholder rays sweep the chamber until the thieves drop.",
+       "treasure": [],
+       "page": 157
+      }
+     ],
+     "quests": [],
+     "keyItems": [],
+     "page": 147,
+     "levelRange": "9th and higher"
+    },
+    {
+     "id": "tomb-level-4-chambers-horror",
+     "title": "Level 4: Chambers of Horror",
+     "summary": "The Chambers of Horror mix elemental cells, a death maze, a prisoner-swapping mirror, a ghast throne room, a tyrannosaurus zombie crypt, and a rolling boulder deathtrap.",
+     "plotBeats": [
+      "Brave elemental cells of fire, water, earth, and air for hidden rewards.",
+      "Map the maze of death past devil faces to the black opal crown's alcove.",
+      "Resist the mirror of life trapping that swaps prisoners with viewers.",
+      "Parley or fight through the ghast-guarded throne room and the sun queen's tyrannosaur crypt.",
+      "Outrun the rolling granite doom and open Unkh's tomb for its skeleton key."
+     ],
+     "locations": [
+      {
+       "name": "Elemental Cells",
+       "summary": "Four cells of fire, water, earth, and air. Each holds a bound elemental reward for whoever masters its hazard.",
+       "exits": [
+        "Gargoyle Guardians"
+       ],
+       "page": 159
+      },
+      {
+       "name": "Gargoyle Guardians",
+       "summary": "Perch hall of four-armed sentries. The gargoyles animate when intruders touch the central plinth.",
+       "exits": [
+        "Maze of Death"
+       ],
+       "page": 158
+      },
+      {
+       "name": "Maze of Death",
+       "summary": "Green devil-face maze hiding the black opal crown. Kamadans and animated armor patrol its shifting slabs.",
+       "exits": [
+        "Mirror of Life Trapping"
+       ],
+       "page": 162
+      },
+      {
+       "name": "Mirror of Life Trapping",
+       "summary": "Tall mirror that swaps a viewer with one of twelve trapped prisoners. Only destroying the glass frees them all.",
+       "exits": [
+        "Ghastly Door"
+       ],
+       "page": 164
+      },
+      {
+       "name": "Ghastly Door",
+       "summary": "Gnashing portal flanked by ghast sentries. Its knock riddle must be answered before the throne room opens.",
+       "exits": [
+        "Throne Room"
+       ],
+       "page": 164
+      },
+      {
+       "name": "Throne Room",
+       "summary": "Collapsed court of ghast ushers and a champion's shade. Its dais hides the passage to the sun queen.",
+       "exits": [
+        "Crypt of the Sun Queen"
+       ],
+       "page": 165
+      },
+      {
+       "name": "Crypt of the Sun Queen",
+       "summary": "Gilded burial hall of Omu's last queen. Her tyrannosaurus zombie pet rises from the floor to defend the sarcophagus.",
+       "exits": [
+        "Rolling Doom"
+       ],
+       "page": 165
+      },
+      {
+       "name": "Rolling Doom",
+       "summary": "Sloped hall of a granite ball, acid pit, and treasure chest lure. The ball resets by tomb-dwarf winch.",
+       "exits": [
+        "Shagambi's Tomb"
+       ],
+       "page": 167
+      },
+      {
+       "name": "Shagambi's Tomb",
+       "summary": "Verdant tomb of the virtuous goddess. Her spirit rewards merciful hosts and punishes cruelty to captives.",
+       "exits": [
+        "Unkh's Tomb"
+       ],
+       "page": 161
+      },
+      {
+       "name": "Unkh's Tomb",
+       "summary": "Indecisive goddess's vault of skeletons and indecision gas. Her key waits for whoever chooses while others dither.",
+       "exits": [
+        "Level 5"
+       ],
+       "page": 167
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "e9-gargoyle-sentries",
+       "title": "Gargoyle Sentries",
+       "location": "Gargoyle Guardians",
+       "monsters": [
+        {
+         "name": "Gargoyle",
+         "count": 3
+        }
+       ],
+       "summary": "Four-armed gargoyles unfold from the perch hall when the plinth is touched. They hurl intruders into the elemental cells.",
+       "treasure": [],
+       "page": 158
+      },
+      {
+       "id": "e9-death-maze",
+       "title": "Maze of Death",
+       "location": "Maze of Death",
+       "monsters": [
+        {
+         "name": "Kamadan",
+         "count": 1
+        },
+        {
+         "name": "Animated Armor",
+         "count": 2
+        }
+       ],
+       "summary": "Kamadan ambushers and animated armor patrol the devil-face maze around the black opal crown. The slabs shift behind the party.",
+       "treasure": [],
+       "page": 162
+      },
+      {
+       "id": "e9-throne-ghasts",
+       "title": "Throne Room",
+       "location": "Throne Room",
+       "monsters": [
+        {
+         "name": "Ghast",
+         "count": 1
+        },
+        {
+         "name": "Ghoul",
+         "count": 4
+        }
+       ],
+       "summary": "Ghast ushers rise from the collapsed court's benches as the champion's shade demands obeisance. Refusal means a feeding rush.",
+       "treasure": [],
+       "page": 165
+      },
+      {
+       "id": "e9-crypt-tyrant",
+       "title": "Crypt of the Sun Queen",
+       "location": "Crypt of the Sun Queen",
+       "monsters": [
+        {
+         "name": "Tyrannosaurus Zombie",
+         "count": 1
+        }
+       ],
+       "summary": "The sun queen's floor splits and her tyrannosaurus zombie claws free. It tramples the living while skeletal courtiers swarm.",
+       "treasure": [],
+       "page": 165
+      },
+      {
+       "id": "e9-unkh-skeletons",
+       "title": "Unkh's Tomb",
+       "location": "Unkh's Tomb",
+       "monsters": [
+        {
+         "name": "Skeleton",
+         "count": 4
+        }
+       ],
+       "summary": "Skeletons indecisively guard the indecisive goddess's vault. They attack, halt, and attack again as Unkh's spirit dithers.",
+       "treasure": [],
+       "page": 167
+      }
+     ],
+     "quests": [],
+     "keyItems": [],
+     "page": 158,
+     "levelRange": "9th and higher"
+    },
+    {
+     "id": "tomb-level-5-gears-hate",
+     "title": "Level 5: Gears of Hate",
+     "summary": "The Gears of Hate are Acererak's engine room: clockwork deathtraps, flesh-dissolving cogs, a control room rotating whole chambers, a stone juggernaut, and the great Mechanus chain driving the Soulmonger above.",
+     "plotBeats": [
+      "Read the grandfather clock whose hands manipulate time and age in the room.",
+      "Drain or dodge the rot, acid, and blood cogs while tomb dwarves dangle from the ceiling.",
+      "Operate the control room to rotate the dungeon's machinery.",
+      "Face the stone juggernaut guarding the Eye of Zaltec on a sloped, crumbling floor.",
+      "Cross the underground lake and golden mastodon hall to the Mechanus chain that feeds the Soulmonger."
+     ],
+     "locations": [
+      {
+       "name": "Grandfather Clock",
+       "summary": "Clockwork room whose hands age or youth whoever lingers. Each hour chimes with necromantic backlash.",
+       "exits": [
+        "Oubliette"
+       ],
+       "page": 169
+      },
+      {
+       "name": "Oubliette",
+       "summary": "Forgotten shaft prison dropping the unwary. Its walls resist climbing without gear or magic.",
+       "exits": [
+        "Cog of Rot"
+       ],
+       "page": 169
+      },
+      {
+       "name": "Cog of Rot",
+       "summary": "Compost garden chamber drawing lake water. Aligning its doors with the gas room raises three shambling mounds.",
+       "exits": [
+        "Cog of Acid"
+       ],
+       "page": 170
+      },
+      {
+       "name": "Cog of Acid",
+       "summary": "Riveted iron chamber of acidic spray. Its cog turns with the control room and dissolves the careless.",
+       "exits": [
+        "Cog of Blood"
+       ],
+       "page": 170
+      },
+      {
+       "name": "Cog of Blood",
+       "summary": "Flesh-caked chamber that drinks from the wounded. Blood on its gears summons guardians from below.",
+       "exits": [
+        "Control Room"
+       ],
+       "page": 170
+      },
+      {
+       "name": "Control Room",
+       "summary": "Gear-house of levers that rotate tomb chambers. Tomb dwarves in harnesses dangle from the ceiling on maintenance.",
+       "exits": [
+        "Stone Juggernaut"
+       ],
+       "page": 171
+      },
+      {
+       "name": "Stone Juggernaut",
+       "summary": "Sloped hall of the rolling stone colossus guarding the Eye of Zaltec. Broken statues mark past victims.",
+       "exits": [
+        "Gas-Filled Room"
+       ],
+       "page": 173
+      },
+      {
+       "name": "Gas-Filled Room",
+       "summary": "Explosive vapor chamber feeding the garden's mounds. A single spark turns it into a fireball.",
+       "exits": [
+        "Underground Lake"
+       ],
+       "page": 174
+      },
+      {
+       "name": "Underground Lake",
+       "summary": "Black water cavern of giant crabs beneath the falls. The current is mild but the depths hide drowned guardians.",
+       "exits": [
+        "Hall of the Golden Mastodon"
+       ],
+       "page": 175
+      },
+      {
+       "name": "Hall of the Golden Mastodon",
+       "summary": "Gilded hall of a life-sized mastodon statue. Its tusks frame the descent to the chain cavern.",
+       "exits": [
+        "Hall of Decay"
+       ],
+       "page": 176
+      },
+      {
+       "name": "Hall of Decay",
+       "summary": "Rotting chapel where erinyes parley. Its altar trades healing for service to the Nine Gods' murderer.",
+       "exits": [
+        "Mechanus Chain"
+       ],
+       "page": 177
+      },
+      {
+       "name": "Mechanus Chain",
+       "summary": "Vast cavern of the Soulmonger's drive chain. Wight mechanics swing in harnesses, ignoring all but attackers.",
+       "exits": [
+        "Armillary Sphere"
+       ],
+       "page": 178
+      },
+      {
+       "name": "Armillary Sphere",
+       "summary": "Brass orrery room granting one wish through its chair. The mechanism demands a terrible price in return.",
+       "exits": [
+        "Level 6"
+       ],
+       "page": 178
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "e10-gear-crew",
+       "title": "Chain Maintenance",
+       "location": "Mechanus Chain",
+       "monsters": [
+        {
+         "name": "Wight",
+         "count": 3
+        }
+       ],
+       "summary": "Leather-harnessed tomb dwarves dangle from the cavern ceiling servicing the great chain. They ignore visitors unless attacked, then answer with crossbows.",
+       "treasure": [],
+       "page": 178
+      },
+      {
+       "id": "e10-cog-rot",
+       "title": "Cog of Rot",
+       "location": "Cog of Rot",
+       "monsters": [
+        {
+         "name": "Otyugh",
+         "count": 1
+        }
+       ],
+       "summary": "Green slime drips from the ceiling onto the first intruder, and yellow mold on a skeleton corpse bursts into deadly spores when touched.",
+       "treasure": [],
+       "page": 170
+      },
+      {
+       "id": "e10-juggernaut",
+       "title": "Stone Juggernaut",
+       "location": "Stone Juggernaut",
+       "monsters": [
+        {
+         "name": "Stone Juggernaut",
+         "count": 1
+        }
+       ],
+       "summary": "A rolling stone colossus crushes everything on the sloped floor before the Eye of Zaltec. Broken statues mark where past thieves died.",
+       "treasure": [
+        "Eye of Zaltec"
+       ],
+       "page": 173
+      },
+      {
+       "id": "e10-lake-crabs",
+       "title": "Underground Lake",
+       "location": "Underground Lake",
+       "monsters": [
+        {
+         "name": "Giant Crab",
+         "count": 3
+        }
+       ],
+       "summary": "Giant crabs swarm from the black water the moment torches near the shore. They drag the wounded under while the current stays mild.",
+       "treasure": [],
+       "page": 175
+      },
+      {
+       "id": "e10-mechanus-devil",
+       "title": "Chain Warden",
+       "location": "Mechanus Chain",
+       "monsters": [
+        {
+         "name": "Horned Devil",
+         "count": 1
+        }
+       ],
+       "summary": "A horned devil oversees the chain's infernal engine from the cavern gallery. It offers a bargain first and impales refusers.",
+       "treasure": [],
+       "page": 178
+      }
+     ],
+     "quests": [],
+     "keyItems": [
+      {
+       "name": "Eye of Zaltec",
+       "summary": "Fabled relic behind the stone juggernaut in area 62. One of four lure-treasures Acererak planted."
+      }
+     ],
+     "page": 168,
+     "levelRange": "9th and higher"
+    },
+    {
+     "id": "tomb-level-6-cradle-death-god",
+     "title": "Level 6: Cradle of the Death God",
+     "summary": "The Cradle of the Death God holds the Soulmonger and its nursing atropal behind five trials and five skeleton keys. The Sewn Sisters bargain or betray, an arcanaloth librarian knows too much, and Acererak arrives to punish thieves.",
+     "plotBeats": [
+      "Bargain with or battle the three night hags of the Sewn Sisters for the nursery gate.",
+      "Clear the five elemental trials to open the skeleton gate's keyholes.",
+      "Spend the five wandering skeleton keys to unseal the death god's nursery.",
+      "Destroy the Soulmonger while the atropal fights back, then face Acererak himself.",
+      "Escape through the ebon pool's black obelisk or die in the collapsing cradle."
+     ],
+     "locations": [
+      {
+       "name": "Lair of the Sewn Sisters",
+       "summary": "Smoke-filled hag coven hall with cauldron, cages, and galleries. The three hags parley from the Border Ethereal.",
+       "exits": [
+        "Trial of the Triangle"
+       ],
+       "page": 179
+      },
+      {
+       "name": "Trial of the Triangle",
+       "summary": "First trial vault of reflected light. Solving its prisms opens the gate's first keyhole.",
+       "exits": [
+        "Trial of the Square"
+       ],
+       "page": 182
+      },
+      {
+       "name": "Trial of the Square",
+       "summary": "Trial vault of weight and measure. Its mechanisms test cooperation under crushing force.",
+       "exits": [
+        "Trial of the Pentagon"
+       ],
+       "page": 182
+      },
+      {
+       "name": "Trial of the Pentagon",
+       "summary": "Trial vault of poison and stone where Mister Threadneedle waits. Its solution opens the gate's third keyhole.",
+       "exits": [
+        "Trial of the Hexagon"
+       ],
+       "page": 183
+      },
+      {
+       "name": "Trial of the Hexagon",
+       "summary": "Trial chamber whose keyhole opens on success. Wereboar zealots defend its puzzleworks.",
+       "exits": [
+        "Trial of the Octagon"
+       ],
+       "page": 184
+      },
+      {
+       "name": "Trial of the Octagon",
+       "summary": "Final trial vault of clockwork and shadow. Passing it earns the last keyhole for the skeleton gate.",
+       "exits": [
+        "Death God's Nursery"
+       ],
+       "page": 185
+      },
+      {
+       "name": "Death God's Nursery",
+       "summary": "Womb-chamber of the Soulmonger and its atropal. Destroying the engine here ends the curse and enrages Acererak.",
+       "exits": [
+        "Chapel of Hate"
+       ],
+       "page": 185
+      },
+      {
+       "name": "Chapel of Hate",
+       "summary": "Blood-red chapel of the atropal's cult. Nightmare speakers chant here to hasten the death god's birth.",
+       "exits": [
+        "Hall of Finality"
+       ],
+       "page": 187
+      },
+      {
+       "name": "Hall of Finality",
+       "summary": "Purple-trailed hall of secret doors and glyphs. The red trail's arch hides a lethal warding trap.",
+       "exits": [
+        "Red Library"
+       ],
+       "page": 188
+      },
+      {
+       "name": "Red Library",
+       "summary": "Dust-drowned archive guarded by an arcanaloth under alter self. Its shelves hold 200 histories and three spell scrolls.",
+       "exits": [
+        "Ebon Pool"
+       ],
+       "page": 189
+      },
+      {
+       "name": "Ebon Pool",
+       "summary": "Black ooze pool that destroys submerged objects. A black marble raises an obelisk that teleports users to the tomb mouth.",
+       "exits": [
+        "Tomb Entrance"
+       ],
+       "page": 190
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "e11-sewn-sisters",
+       "title": "Lair of the Sewn Sisters",
+       "location": "Lair of the Sewn Sisters",
+       "monsters": [
+        {
+         "name": "Night Hag",
+         "count": 3
+        }
+       ],
+       "summary": "Three hags rock around a cauldron behind the skeleton gate. They surface from the Ethereal to steal keys, and bargain for one survivor's life if two fall.",
+       "treasure": [],
+       "page": 179
+      },
+      {
+       "id": "e11-trial-hexagon",
+       "title": "Trial of the Hexagon",
+       "location": "Trial of the Hexagon",
+       "monsters": [
+        {
+         "name": "Wereboar",
+         "count": 4
+        }
+       ],
+       "summary": "Wereboar zealots of the death god defend the hexagon trial's gears. They fight to the death and sound bone horns for the hags.",
+       "treasure": [],
+       "page": 184
+      },
+      {
+       "id": "e11-atropal",
+       "title": "Death God's Nursery",
+       "location": "Death God's Nursery",
+       "monsters": [
+        {
+         "name": "Atropal",
+         "count": 1
+        }
+       ],
+       "summary": "The undead godling floats above its cradle, wailing and hurling necrotic death. Every soul it devours brings its apotheosis closer.",
+       "treasure": [],
+       "page": 185
+      },
+      {
+       "id": "e11-acererak",
+       "title": "Acererak's Wrath",
+       "location": "Chapel of Hate",
+       "monsters": [
+        {
+         "name": "Lich",
+         "count": 1
+        }
+       ],
+       "summary": "If the Soulmonger falls, the archlich himself steps through flame to punish the thieves. His sphere and staff end the unprepared in rounds.",
+       "treasure": [],
+       "page": 187
+      },
+      {
+       "id": "e11-library",
+       "title": "Red Library",
+       "location": "Red Library",
+       "monsters": [
+        {
+         "name": "Arcanaloth",
+         "count": 1
+        }
+       ],
+       "summary": "A spectacled old scholar in the stacks is an arcanaloth in alter self. Speak its true name Ygga Raxyg and it freezes for a minute.",
+       "treasure": [
+        "three spell scrolls"
+       ],
+       "page": 189
+      }
+     ],
+     "quests": [
+      {
+       "name": "Destroy the Soulmonger",
+       "summary": "Break the nursery engine while the atropal defends itself, then survive the archlich's arrival.",
+       "giver": "The souls of the dead",
+       "reward": "The curse ends; Acererak's wrath"
+      }
+     ],
+     "keyItems": [
+      {
+       "name": "Soulmonger",
+       "summary": "Acererak's soul-trapping engine nursing the atropal. Its destruction ends the death curse worldwide."
+      },
+      {
+       "name": "Black Marble",
+       "summary": "Smooth stones carried by the hags' prisoners. Tossed into the ebon pool, one raises a teleport obelisk to the tomb mouth."
+      }
+     ],
+     "page": 183,
+     "levelRange": "9th and higher"
+    },
+    {
+     "id": "appendix-b-random-encounters",
+     "title": "Appendix B: Random Encounters",
+     "summary": "The system for random meetings in Port Nyanzaru, the wilds, and Omu. The city and Omu use small tables, while the wilderness uses a large percentile table keyed by terrain and by lesser or greater undead presence, with full write-ups for every result.",
+     "plotBeats": [
+      "Roll a d20 three times each game day, morning, afternoon, and night; an encounter happens on a 16 or higher.",
+      "Roll percentile dice on the table matching the terrain and undead density, then run the detailed entry.",
+      "Roll once on the Treasure Drops table when an entry says so, and track rations spent fleeing or fighting.",
+      "Keep to one or two random encounters per session so the story keeps moving."
+     ],
+     "locations": [
+      {
+       "name": "Port Nyanzaru Streets",
+       "summary": "Markets, bridges, and racetrack crowds. Pickpockets, debt collectors, and escaped dinosaurs enliven city days.",
+       "exits": [
+        "Jungle Wilds"
+       ],
+       "page": 194
+      },
+      {
+       "name": "Jungle Wilds",
+       "summary": "Deep rainforest hexes between landmarks. Roll on the jungle column, using the undead-territory columns near old battlefields and ruins.",
+       "exits": [
+        "Omu Ruins"
+       ],
+       "page": 195
+      },
+      {
+       "name": "Omu Ruins",
+       "summary": "Broken streets and swamps of the forbidden city. Crocodiles, apes, and yuan-ti patrols stalk the plazas between shrines.",
+       "exits": [
+        "Omu Palace Ruins"
+       ],
+       "page": 205
+      },
+      {
+       "name": "Omu Palace Ruins",
+       "summary": "Flooded palace district around the royal ruin and Fane entrances. Gargoyles, wolf spiders, and kobold scavengers hunt here.",
+       "exits": [
+        "Jungle Wilds"
+       ],
+       "page": 205
+      }
+     ],
+     "npcs": [],
+     "encounters": [
+      {
+       "id": "eb-dwarf-ambush",
+       "title": "Albino Dwarf Ambush",
+       "location": "Jungle Wilds",
+       "monsters": [
+        {
+         "name": "Albino Dwarf Warrior",
+         "count": 5
+        }
+       ],
+       "summary": "Albino dwarf warriors burst from hidden burrows, clubbing victims unconscious to rob them. Dwarvish words or peace signs stop them.",
+       "treasure": [],
+       "page": 197
+      },
+      {
+       "id": "eb-vine-assassins",
+       "title": "Assassin Vines",
+       "location": "Jungle Wilds",
+       "monsters": [
+        {
+         "name": "Assassin Vine",
+         "count": 2
+        }
+       ],
+       "summary": "Vines tighten around ankles before the assassin plants strike. Hacking free takes a full round while constriction crushes.",
+       "treasure": [],
+       "page": 197
+      },
+      {
+       "id": "eb-cannibal-feast",
+       "title": "Cannibal Feast",
+       "location": "Jungle Wilds",
+       "monsters": [
+        {
+         "name": "Tribal Warrior",
+         "count": 10
+        }
+       ],
+       "summary": "Tribal warriors feed on zombie remains by day, or creep into camp at night past a DC 10 Perception watch. They paint blue triangles to Ras Nsi.",
+       "treasure": [],
+       "page": 198
+      },
+      {
+       "id": "eb-chwinga-prank",
+       "title": "Chwinga Prank",
+       "location": "Jungle Wilds",
+       "monsters": [
+        {
+         "name": "Chwinga",
+         "count": 1
+        }
+       ],
+       "summary": "A curious chwinga steals from packs and leaves shells, nuts, or a 10 gp gem. Only DC 17 Perception spots the trade.",
+       "treasure": [],
+       "page": 198
+      },
+      {
+       "id": "eb-yuan-ti-patrol",
+       "title": "Yuan-ti Patrol",
+       "location": "Jungle Wilds",
+       "monsters": [
+        {
+         "name": "Yuan-ti Pureblood",
+         "count": 4
+        }
+       ],
+       "summary": "Purebloods shadow the party at distance, gathering intelligence for Ras Nsi. Near Omu, malisons replace them and test the party.",
+       "treasure": [],
+       "page": 205
+      },
+      {
+       "id": "eb-zombie-horde",
+       "title": "Zombie Horde",
+       "location": "Jungle Wilds",
+       "monsters": [
+        {
+         "name": "Zombie",
+         "count": 8
+        }
+       ],
+       "summary": "The dead shamble from the treeline in tens, herded by a wight commander. Turning breaks the herd into fleeing knots.",
+       "treasure": [],
+       "page": 196
+      },
+      {
+       "id": "eb-frost-giant-party",
+       "title": "Frost Giant Hunters",
+       "location": "Jungle Wilds",
+       "monsters": [
+        {
+         "name": "Frost Giant",
+         "count": 2
+        }
+       ],
+       "summary": "Frost giants hunting the Ring of Winter stride through camp with winter wolves. They interrogate, then crush, anyone evasive.",
+       "treasure": [],
+       "page": 198
+      },
+      {
+       "id": "eb-shambling-mound",
+       "title": "Shambling Mound",
+       "location": "Jungle Wilds",
+       "monsters": [
+        {
+         "name": "Shambling Mound",
+         "count": 1
+        }
+       ],
+       "summary": "The mound rises from storm mulch across the trail. Lightning heals it, so torches and steel must do the work.",
+       "treasure": [],
+       "page": 199
+      },
+      {
+       "id": "eb-gargoyle-omu",
+       "title": "Omu Gargoyles",
+       "location": "Omu Ruins",
+       "monsters": [
+        {
+         "name": "Gargoyle",
+         "count": 3
+        }
+       ],
+       "summary": "Cliff gargoyles over Omu dive in pairs with a net between them. They carry off the lightest victim first.",
+       "treasure": [],
+       "page": 205
+      },
+      {
+       "id": "eb-king-feathers",
+       "title": "King of Feathers",
+       "location": "Omu Ruins",
+       "monsters": [
+        {
+         "name": "Tyrannosaurus Rex",
+         "count": 1
+        }
+       ],
+       "summary": "The crested tyrannosaurus bursts from the swamp with a feathered roar. Everything smaller flees before its charge.",
+       "treasure": [],
+       "page": 205
+      }
+     ],
+     "quests": [],
+     "keyItems": [],
+     "page": 194
+    },
+    {
+     "id": "appendix-c-discoveries",
+     "title": "Appendix C: Discoveries",
+     "summary": "Eight useful or dangerous Chultan plants and fungi plus six magic items found across the adventure, from dancing monkey fruit that forces a comic dance to the artifact Ring of Winter and the teleporting Amulet of the Black Skull.",
+     "plotBeats": [
+      "Let Nature-proficient characters recognize flora on sight and recall uses with a DC 15 Intelligence check, with advantage for Chult natives.",
+      "Sell or buy flora in Port Nyanzaru at the listed prices, from 1 gp wukka nuts to 50 gp ryath root.",
+      "Seed the six magic items through the adventure: the amulet and lantern in the tomb, the ring with Artus, the mask, armor, and staff as hidden rewards.",
+      "Apply the black skull transformation table whenever the amulet teleports a living wearer."
+     ],
+     "locations": [
+      {
+       "name": "Dancing Monkey Grove",
+       "summary": "Hidden clearings where the grinning fruit grows. Eating it raw forces a DC 14 Constitution save or a minute of helpless dancing.",
+       "exits": [
+        "Menga Thicket"
+       ],
+       "page": 206
+      },
+      {
+       "name": "Menga Thicket",
+       "summary": "Humid hollows of broad-leaf bushes. An ounce of dried leaves, brewed and drunk, restores 1 hit point.",
+       "exits": [
+        "Ryath Root Hollow"
+       ],
+       "page": 206
+      },
+      {
+       "name": "Ryath Root Hollow",
+       "summary": "Shaded ravines where the bitter root hides. Chewed with care, it steadies nerves against fear, but too much poisons.",
+       "exits": [
+        "Sinda Berry Bushes"
+       ],
+       "page": 206
+      },
+      {
+       "name": "Sinda Berry Bushes",
+       "summary": "Thorny riverside bushes bearing clusters of ten berries. Eating them sates hunger and steadies the stomach for a day.",
+       "exits": [
+        "Wild Root Patch"
+       ],
+       "page": 206
+      },
+      {
+       "name": "Wild Root Patch",
+       "summary": "Tough jungle tubers that must be boiled twice. Properly cooked, they feed a family; raw, they poison.",
+       "exits": [
+        "Wukka Nut Trees"
+       ],
+       "page": 206
+      },
+      {
+       "name": "Wukka Nut Trees",
+       "summary": "Tall canopy trees dropping hard-shelled nuts at 1 gp each. Their oil burns bright and their meat travels well.",
+       "exits": [
+        "Yahcha Stand"
+       ],
+       "page": 206
+      },
+      {
+       "name": "Yahcha Stand",
+       "summary": "Palm-like groves whose fronds weave watertight baskets. Its sap ferments into a mild seasonal drink.",
+       "exits": [
+        "Zabou Garden"
+       ],
+       "page": 206
+      },
+      {
+       "name": "Zabou Garden",
+       "summary": "Terraced clearings of the sweet zabou melon, prized at 10 gp. Its rind poultices draw venom from bites.",
+       "exits": [
+        "Jungle Wilds"
+       ],
+       "page": 206
+      }
+     ],
+     "npcs": [],
+     "encounters": [],
+     "quests": [],
+     "keyItems": [
+      {
+       "name": "Amulet of the Black Skull",
+       "summary": "Obsidian skull with 6 charges for 100-foot teleports that ignore tomb wards. Living users test DC 16 Constitution or roll a random transformation."
+      },
+      {
+       "name": "Ghost Lantern",
+       "summary": "Lantern that reveals and commands lingering spirits. Its light steadies seances inside the tomb's dead-magic zones."
+      },
+      {
+       "name": "Mask of the Beast",
+       "summary": "Wooden beast mask with 3 charges of animal friendship, renewed at dawn. It calms dinosaurs, jaculis, and eblis."
+      },
+      {
+       "name": "Scorpion Armor",
+       "summary": "Cursed chitin plate granting +5 initiative and heat resistance. Donning or doffing deals 10d10+45 poison unless only a wish cleanses it."
+      },
+      {
+       "name": "Staff of the Forgotten One",
+       "summary": "Bone staff of a destroyed archmage, attuned by sorcerers, warlocks, and wizards. Its buried spells anchor the tomb's wards."
+      }
+     ],
+     "page": 206
+    }
+   ],
+   "villains": [
+    {
+     "name": "Acererak",
+     "role": "Archlich creator of the Soulmonger",
+     "summary": "Planar lich feeding an atropal toward godhood inside his trapped tomb. He appears in person only if the Soulmonger is threatened."
+    },
+    {
+     "name": "Ras Nsi",
+     "role": "Yuan-ti warlord of the Fane",
+     "summary": "Fallen paladin turned malison, dying of the curse while preaching Dendar's apocalypse. His stolen cube and temple guard the tomb's doorstep."
+    },
+    {
+     "name": "The Sewn Sisters",
+     "role": "Night hag coven guarding the atropal",
+     "summary": "Three hags nursing the death god in the cradle. They bargain from the Border Ethereal, steal skeleton keys, and devour trespassers."
+    }
+   ],
+   "endings": [
+    "Smashing the Soulmonger frees every trapped soul and ends the curse. Grateful powers grant the party land, titles, and favors across Faerun.",
+    "If the atropal survives, nihilistic cultists feed it dark souls until it ascends. Chult becomes the birthplace of an evil god.",
+    "If the party slays the atropal, Acererak marks them for death. His wrath follows them across planes and adventures."
+   ]
+  }
+ ]
+}

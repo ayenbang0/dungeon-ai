@@ -1,0 +1,1446 @@
+{
+ "Path of the Ancestral Guardian": {
+  "class": "Barbarian",
+  "page": 10,
+  "summary": "Calls on honored ancestor spirits while raging to shield allies. The spirits harass one foe you strike, punishing it for attacking anyone but you, and later retaliate outright.",
+  "features": [
+   [
+    3,
+    "Ancestral Protectors",
+    "While raging, the first creature you hit each turn draws your ancestor spirits. Until your next turn it has disadvantage on attacks against anyone but you, and creatures it hits other than you resist that attack's damage. Ends early if your rage ends."
+   ],
+   [
+    6,
+    "Spirit Shield",
+    "While raging, when an ally within 30 feet takes damage, use your reaction to reduce it by 2d6. The reduction grows to 3d6 at 10th level and 4d6 at 14th level."
+   ],
+   [
+    10,
+    "Consult the Spirits",
+    " commune with your ancestors to cast augury or clairvoyance without slot or components; clairvoyance summons a spirit instead of a sensor. Wisdom is your spellcasting ability. Recharges on a short or long rest."
+   ],
+   [
+    14,
+    "Vengeful Ancestors",
+    "Your spirits strike back: when Spirit Shield absorbs damage, the attacker suffers force damage equal to the amount prevented."
+   ]
+  ],
+  "spells": []
+ },
+ "Path of the Storm Herald": {
+  "class": "Barbarian",
+  "page": 11,
+  "summary": "Wraps your rage in a storm aura tied to desert, sea, or tundra. Each environment grants passive resistances and active bursts, growing from a crackling shroud into battlefield-wide devastation.",
+  "features": [
+   [
+    3,
+    "Storm Aura",
+    "While raging you radiate a 10-foot aura. When you enter rage and as a bonus action each turn, trigger an effect by chosen environment (changeable on level-up): desert deals scaling fire to others in aura; sea blasts one creature with scaling lightning; tundra grants scaling temporary hit points. Save DC is 8 plus proficiency plus Constitution."
+   ],
+   [
+    6,
+    "Storm Soul",
+    "You adapt to your storm: desert gives fire resistance plus heat immunity and lets you ignite flammables by touch; sea gives lightning resistance, water breathing, and 30-foot swim speed; tundra gives cold resistance, cold-weather immunity, and lets you freeze a 5-foot water cube by touch."
+   ],
+   [
+    10,
+    "Shielding Storm",
+    "Allies of your choice share the damage resistance from Storm Soul while they stand inside your Storm Aura."
+   ],
+   [
+    14,
+    "Raging Storm",
+    "Your aura lashes out: desert lets you burn attackers who hit you; sea lets you knock down creatures you hit in the aura; tundra lets you freeze a visible creature's speed to 0 until your next turn."
+   ]
+  ],
+  "spells": []
+ },
+ "Path of the Zealot": {
+  "class": "Barbarian",
+  "page": 12,
+  "summary": "A holy berserker whose rage channels divine wrath. Hits burn with radiant or necrotic power, death itself hesitates to claim you, and your war cry drives allies into a frenzy.",
+  "features": [
+   [
+    3,
+    "Divine Fury",
+    "While raging, the first creature you hit each turn with a weapon takes extra damage equal to 1d6 plus half your barbarian level, in radiant or necrotic damage chosen when you gain this feature."
+   ],
+   [
+    3,
+    "Warrior of the Gods",
+    "Your soul is bound for endless battle: spells that restore you to life need no material components when their only effect is returning you from death."
+   ],
+   [
+    6,
+    "Fanatical Focus",
+    "Divine power steadies you: reroll one failed saving throw made while raging and keep the new result. Usable once per rage."
+   ],
+   [
+    10,
+    "Zealous Presence",
+    "As a bonus action, unleash a divine battle cry; up to ten hearers of your choice within 60 feet gain advantage on attacks and saves until your next turn. Recharges on a long rest."
+   ],
+   [
+    14,
+    "Rage Beyond Death",
+    "While raging, dropping to 0 hit points never knocks you unconscious; you keep making death saves normally but only die to failed saves after your rage ends if still at 0."
+   ]
+  ],
+  "spells": []
+ },
+ "College of Glamour": {
+  "class": "Bard",
+  "page": 15,
+  "summary": "Fey-trained performer whose beauty and song enthrall crowds. You drape allies in protective glamour, charm audiences into devotion, and wear a mantle of unearthly majesty no blade wishes to strike.",
+  "features": [
+   [
+    3,
+    "Mantle of Inspiration",
+    "As a bonus action, spend Bardic Inspiration to wreathe yourself in fey allure: a number of visible creatures within 60 feet up to your Charisma modifier gain temporary hit points scaling with bard level, and each may use its reaction to move its speed without provoking opportunity attacks."
+   ],
+   [
+    3,
+    "Enthralling Performance",
+    "Perform for at least 1 minute, then charm up to Charisma-modifier humanoids who watched it all for 1 hour unless they save; victims idolize you and hinder your foes without violence. Recharges on a short or long rest."
+   ],
+   [
+    6,
+    "Mantle of Majesty",
+    "As a bonus action, cast command and take a beautiful fey guise for 1 minute; recast command as a bonus action each turn, and charmed creatures auto-fail. Recharges on a long rest."
+   ],
+   [
+    14,
+    "Unbreakable Majesty",
+    "Your looks turn permanently otherworldly. As a bonus action for 1 minute, the first attack each turn against you forces a Charisma save or the attacker must pick a new target; success still gives it disadvantage on saves against your spells next turn. Recharges on a short or long rest."
+   ]
+  ],
+  "spells": []
+ },
+ "College of Swords": {
+  "class": "Bard",
+  "page": 16,
+  "summary": "A blade-dancer who turns swordplay into spectacle. You duel with a chosen fighting style, spend inspiration on flourishing strikes, and fight as well as any warrior while never dropping character.",
+  "features": [
+   [
+    3,
+    "Bonus Proficiencies",
+    "Gain proficiency with medium armor and the scimitar; any simple or martial melee weapon you know can serve as your bard spellcasting focus."
+   ],
+   [
+    3,
+    "Fighting Style",
+    "Adopt Dueling for plus 2 damage with a lone one-handed melee weapon, or Two-Weapon Fighting to add your ability modifier to the off-hand strike."
+   ],
+   [
+    3,
+    "Blade Flourish",
+    "When you take the Attack action your speed rises by 10 feet, and one hit per turn can carry a flourish fueled by Bardic Inspiration: defensive adds the die to damage and your AC; slashing splashes the die onto a nearby foe; mobile pushes the target and lets you reposition with your reaction."
+   ],
+   [
+    6,
+    "Extra Attack",
+    "You attack twice instead of once whenever you take the Attack action."
+   ],
+   [
+    14,
+    "Master's Flourish",
+    "Your flourishes turn effortless: substitute a d6 for the Bardic Inspiration die instead of spending one."
+   ]
+  ],
+  "spells": []
+ },
+ "College of Whispers": {
+  "class": "Bard",
+  "page": 17,
+  "summary": "A wolf among bards who weaponizes secrets. Your blades cut minds as well as flesh, a whispered word plants terror, stolen shadows lend you the faces of the dead, and your darkest lore enslaves the fearful.",
+  "features": [
+   [
+    3,
+    "Psychic Blades",
+    "Once per turn when you hit with a weapon, spend Bardic Inspiration to add psychic damage that scales with bard level, from 2d6 up to 8d6."
+   ],
+   [
+    3,
+    "Words of Terror",
+    "Speak privately with a humanoid for a minute to frighten it of you or another for an hour unless it saves. Recharges on a short or long rest."
+   ],
+   [
+    6,
+    "Mantle of Whispers",
+    "Capture the shadow of a humanoid that dies within 30 feet, then wear its healthy appearance for an hour along with its casual memories. You gain plus 5 to pass as them. Recharges on a short or long rest."
+   ],
+   [
+    14,
+    "Shadow Lore",
+    "Whisper to one creature within 30 feet that shares a language; on a failed save it is charmed for 8 hours, convinced you know its most shameful secret and obeying your non-suicidal orders. Recharges on a long rest."
+   ]
+  ],
+  "spells": []
+ },
+ "Forge Domain": {
+  "class": "Cleric",
+  "page": 19,
+  "summary": "Priest of the forge-gods who blesses steel, conjures metalwork from prayer, and strides the battlefield in heavy plate wreathed against fire.",
+  "features": [
+   [
+    1,
+    "Domain Spells",
+    "You always have the Forge domain spells prepared; they do not count against your prepared total."
+   ],
+   [
+    1,
+    "Bonus Proficiencies",
+    "Gain proficiency with heavy armor and smith's tools."
+   ],
+   [
+    1,
+    "Blessing of the Forge",
+    "At the end of a long rest, touch one nonmagical suit of armor or weapon to make it magic until your next long rest or death: plus 1 to AC for armor, or plus 1 to attack and damage for weapons."
+   ],
+   [
+    2,
+    "Channel Divinity: Artisan's Blessing",
+    "Perform an hour-long ritual to craft a metal-containing nonmagical item worth up to 100 gold from equal-value metal, including weapons, armor, ammunition, tools, or a duplicate of an item you hold."
+   ],
+   [
+    6,
+    "Soul of the Forge",
+    "Gain fire resistance, and while wearing heavy armor gain plus 1 to AC."
+   ],
+   [
+    8,
+    "Divine Strike",
+    "Once per turn when you hit with a weapon, deal an extra 1d8 fire damage, rising to 2d8 at 14th level."
+   ],
+   [
+    17,
+    "Saint of Forge and Fire",
+    "Gain fire immunity, and while wearing heavy armor resist nonmagical bludgeoning, piercing, and slashing."
+   ]
+  ],
+  "spells": [
+   [
+    1,
+    [
+     "identify",
+     "searing smite"
+    ]
+   ],
+   [
+    3,
+    [
+     "heat metal",
+     "magic weapon"
+    ]
+   ],
+   [
+    5,
+    [
+     "elemental weapon",
+     "protection from energy"
+    ]
+   ],
+   [
+    7,
+    [
+     "fabricate",
+     "wall of fire"
+    ]
+   ],
+   [
+    9,
+    [
+     "animate objects",
+     "creation"
+    ]
+   ]
+  ]
+ },
+ "Grave Domain": {
+  "class": "Cleric",
+  "page": 20,
+  "summary": "Warden of the line between life and death who shelters the dying, senses the undead, and marks one foe for the grave so allies' blows land with fatal weight.",
+  "features": [
+   [
+    1,
+    "Domain Spells",
+    "You always have the Grave domain spells prepared; they do not count against your prepared total."
+   ],
+   [
+    1,
+    "Circle of Mortality",
+    "Healing spells on creatures at 0 hit points use the highest possible roll for every die; you learn spare the dying as a bonus-action spell with 30-foot range that does not count against cantrips known."
+   ],
+   [
+    1,
+    "Eyes of the Grave",
+    "As an action, sense undead within 60 feet not behind total cover until the end of your next turn. Usable Wisdom-modifier times per long rest."
+   ],
+   [
+    2,
+    "Channel Divinity: Path to the Grave",
+    "As an action, curse a creature within 30 feet until the end of your next turn: the next attack that hits it deals double vulnerability damage, then the curse ends."
+   ],
+   [
+    6,
+    "Sentinel at Death's Door",
+    "As a reaction, turn a critical hit on you or a creature within 30 feet into a normal hit. Usable Wisdom-modifier times per long rest."
+   ],
+   [
+    8,
+    "Potent Spellcasting",
+    "Add your Wisdom modifier to damage dealt by any cleric cantrip."
+   ],
+   [
+    17,
+    "Keeper of Souls",
+    "When a visible enemy within 60 feet dies, you or an ally within 60 feet regains hit points equal to its Hit Dice, provided you are not incapacitated. Once per turn."
+   ]
+  ],
+  "spells": [
+   [
+    1,
+    [
+     "bane",
+     "false life"
+    ]
+   ],
+   [
+    3,
+    [
+     "gentle repose",
+     "ray of enfeeblement"
+    ]
+   ],
+   [
+    5,
+    [
+     "revivify",
+     "vampiric touch"
+    ]
+   ],
+   [
+    7,
+    [
+     "blight",
+     "death ward"
+    ]
+   ],
+   [
+    9,
+    [
+     "antilife shell",
+     "raise dead"
+    ]
+   ]
+  ]
+ },
+ "Circle of Dreams": {
+  "class": "Druid",
+  "page": 23,
+  "summary": "Fey-touched guardian whose Summer Court magic mends wounds from afar, veils camps in protective gloom, and walks dream-paths between distant resting places.",
+  "features": [
+   [
+    2,
+    "Balm of the Summer Court",
+    "Hold a pool of d6s equal to your druid level; as a bonus action, spend up to half your level in dice to heal a creature within 120 feet for the total plus 1 temporary hit point per die. Dice return on a long rest."
+   ],
+   [
+    6,
+    "Hearth of Moonlight and Shadow",
+    "During a rest, anchor a 30-foot invisible sphere that grants allies plus 5 to Stealth and Perception and hides camp light from outside. Ends if you leave it or the rest ends."
+   ],
+   [
+    10,
+    "Hidden Paths",
+    "As a bonus action teleport yourself up to 60 feet, or use an action to teleport one willing touched creature up to 30 feet. Usable Wisdom-modifier times per long rest."
+   ],
+   [
+    14,
+    "Walker in Dreams",
+    "After a short rest, cast dream as messenger, scrying, or a special teleportation circle back to your last long-rest site, without slot or components. Recharges on a long rest."
+   ]
+  ],
+  "spells": [
+   [
+    14,
+    [
+     "dream",
+     "scrying",
+     "teleportation circle"
+    ]
+   ]
+  ]
+ },
+ "Circle of the Shepherd": {
+  "class": "Druid",
+  "page": 24,
+  "summary": "Shepherd of beasts and fey who speaks with animals, plants a mobile spirit totem that shields or sharpens allies, hardens every summoned creature, and calls a loyal pack when death closes in.",
+  "features": [
+   [
+    2,
+    "Speech of the Woods",
+    "Learn Sylvan; beasts understand your speech and you can decipher their noises, though this alone does not make them friendly."
+   ],
+   [
+    2,
+    "Spirit Totem",
+    "As a bonus action summon an incorporeal spirit within 60 feet with a 30-foot aura lasting 1 minute, movable 60 feet as a bonus action: bear grants temporary hit points and Strength resilience; hawk grants attack advantage via reaction and keen Perception; unicorn aids detection and spreads your healing. Recharges on a short or long rest."
+   ],
+   [
+    6,
+    "Mighty Summoner",
+    "Beasts and fey you conjure gain 2 extra hit points per Hit Die, and their natural weapons count as magical."
+   ],
+   [
+    10,
+    "Guardian Spirit",
+    "Beasts and fey you summoned that end their turn in your Spirit Totem aura regain hit points equal to half your druid level."
+   ],
+   [
+    14,
+    "Faithful Summons",
+    "When reduced to 0 hit points or incapacitated unwillingly, immediately gain conjure animals at 9th level summoning four beasts of challenge 2 or lower that guard you for 1 hour without concentration. Recharges on a long rest."
+   ]
+  ],
+  "spells": []
+ },
+ "Arcane Archer": {
+  "class": "Fighter",
+  "page": 29,
+  "summary": "Elven archer who weaves spellcraft into every shaft. You bend missed shots onto new targets, enchant your arrows, and choose from eight signature shots that banish, beguile, burst, and bind.",
+  "features": [
+   [
+    3,
+    "Arcane Archer Lore",
+    "Gain proficiency in Arcana or Nature, plus the prestidigitation or druidcraft cantrip."
+   ],
+   [
+    3,
+    "Arcane Shot",
+    "Learn two shot options, growing to six by 18th level with stronger effects. Once per turn when a magic arrow from a shortbow or longbow hits, apply one option. Two uses per short or long rest. Save DC is 8 plus proficiency plus Intelligence."
+   ],
+   [
+    3,
+    "Banishing Arrow",
+    "On hit, force a Charisma save or the target is banished to the Feywild, incapacitated until the end of its next turn. At 18th level it also takes 2d6 force."
+   ],
+   [
+    3,
+    "Beguiling Arrow",
+    "Deal an extra 2d6 psychic damage, rising to 4d6 at 18th; on a failed Wisdom save the target is charmed by an ally of your choice until your next turn."
+   ],
+   [
+    3,
+    "Bursting Arrow",
+    "Detonate force that deals 2d6 damage, rising to 4d6 at 18th, to the target and everything within 10 feet."
+   ],
+   [
+    3,
+    "Enfeebling Arrow",
+    "Deal an extra 2d6 necrotic damage, rising to 4d6 at 18th; on a failed Constitution save the target's weapon damage is halved until your next turn."
+   ],
+   [
+    3,
+    "Grasping Arrow",
+    "Deal an extra 2d6 poison plus slowing brambles that deal 2d6 slashing whenever the target moves; both rise to 4d6 at 18th. Removable with an Athletics check against your save DC."
+   ],
+   [
+    3,
+    "Piercing Arrow",
+    "Fire a 30-foot line instead of an attack roll; creatures save for half of the arrow's damage plus 1d6 piercing, rising to 2d6 at 18th."
+   ],
+   [
+    3,
+    "Seeking Arrow",
+    "Redirect at a creature seen in the last minute without an attack roll, ignoring cover; it takes arrow damage plus 1d6 force, rising to 2d6 at 18th, and you learn its location on a failed save."
+   ],
+   [
+    3,
+    "Shadow Arrow",
+    "Deal an extra 2d6 psychic damage, rising to 4d6 at 18th; on a failed Wisdom save the target cannot see beyond 5 feet until your next turn."
+   ],
+   [
+    7,
+    "Magic Arrow",
+    "Every nonmagical arrow you fire from a shortbow or longbow counts as magical against resistance and immunity."
+   ],
+   [
+    7,
+    "Curving Shot",
+    "When a magic arrow misses, use a bonus action to reroll the attack against a different target within 60 feet of the original."
+   ],
+   [
+    15,
+    "Ever-Ready Shot",
+    "If you roll initiative with no Arcane Shot uses left, regain one."
+   ]
+  ],
+  "spells": []
+ },
+ "Cavalier": {
+  "class": "Fighter",
+  "page": 31,
+  "summary": "A mounted guardian and master of the challenge. You mark foes that dare strike your allies, punish them with brutal reprisals, and hold the line where others break.",
+  "features": [
+   [
+    3,
+    "Bonus Proficiency",
+    "Gain proficiency in Animal Handling, History, Insight, Performance, or Persuasion, or learn one language of your choice."
+   ],
+   [
+    3,
+    "Born to the Saddle",
+    "Gain advantage on saves against falling from your mount, land on your feet from drops of 10 feet or less, and mount or dismount for only 5 feet of movement."
+   ],
+   [
+    3,
+    "Unwavering Mark",
+    "When you hit with a melee attack, mark the foe until your next turn; it has disadvantage on attacks against others while within 5 feet of you. If it harms another, make a bonus-action retaliatory strike with advantage dealing extra damage equal to half your fighter level, usable Strength-modifier times per long rest."
+   ],
+   [
+    7,
+    "Warding Maneuver",
+    "As a reaction when you or a creature within 5 feet is hit, add 1d8 to the target's AC and grant resistance to the attack's damage if it still hits. Usable Constitution-modifier times per long rest."
+   ],
+   [
+    10,
+    "Hold the Line",
+    "Creatures provoke opportunity attacks from you by moving just 5 feet in reach, and creatures you hit with opportunity attacks stop moving until the end of the turn."
+   ],
+   [
+    15,
+    "Ferocious Charger",
+    "Once per turn after moving 10 feet straight and hitting, force a Strength save or knock the target prone."
+   ],
+   [
+    18,
+    "Vigilant Defender",
+    "Gain a special reaction usable once on every other creature's turn, usable only for opportunity attacks."
+   ]
+  ],
+  "spells": []
+ },
+ "Samurai": {
+  "class": "Fighter",
+  "page": 32,
+  "summary": "An unbreakable warrior-poet whose fighting spirit turns desperate moments into triumph. Courtly grace, relentless focus, and a refusal to fall make every duel a legend.",
+  "features": [
+   [
+    3,
+    "Bonus Proficiency",
+    "Gain proficiency in History, Insight, Performance, or Persuasion, or learn one language of your choice."
+   ],
+   [
+    3,
+    "Fighting Spirit",
+    "As a bonus action gain advantage on weapon attacks until the end of the turn plus temporary hit points scaling from 5 to 15 with fighter level. Three uses per long rest."
+   ],
+   [
+    7,
+    "Elegant Courtier",
+    "Add your Wisdom modifier to Persuasion checks, and gain proficiency in Wisdom saves or in Intelligence or Charisma saves if already proficient."
+   ],
+   [
+    10,
+    "Tireless Spirit",
+    "When you roll initiative with no Fighting Spirit uses left, regain one."
+   ],
+   [
+    15,
+    "Rapid Strike",
+    "When you have advantage on an attack, forgo it to make an extra weapon attack against the same target as part of the same action. Once per turn."
+   ],
+   [
+    18,
+    "Strength Before Death",
+    "When damage would drop you to 0, use your reaction to stay up and take an immediate extra turn; you fall unconscious when it ends if still at 0. Recharges on a long rest."
+   ]
+  ],
+  "spells": []
+ },
+ "Way of the Drunken Master": {
+  "class": "Monk",
+  "page": 34,
+  "summary": "A staggering brawler whose apparent clumsiness hides precision. You slip from grapples, redirect missed blows onto bystanders, fight through bad luck, and explode into a flurry against crowds.",
+  "features": [
+   [
+    3,
+    "Bonus Proficiencies",
+    "Gain Performance proficiency and brewer's supplies proficiency if you lack them."
+   ],
+   [
+    3,
+    "Drunken Technique",
+    "Whenever you use Flurry of Blows, gain the Disengage benefit and plus 10 speed until the end of the turn."
+   ],
+   [
+    6,
+    "Tipsy Sway",
+    "Stand from prone for 5 feet of movement, and when a creature misses you in melee spend 1 ki as a reaction to redirect the hit to another creature within 5 feet."
+   ],
+   [
+    11,
+    "Drunkard's Luck",
+    "When you roll with disadvantage, spend 2 ki to cancel it for that ability check, attack, or save."
+   ],
+   [
+    17,
+    "Intoxicated Frenzy",
+    "When you use Flurry of Blows, make up to three extra flurry attacks, each against a different creature, for up to five total."
+   ]
+  ],
+  "spells": []
+ },
+ "Way of the Kensei": {
+  "class": "Monk",
+  "page": 35,
+  "summary": "A weapon-master who treats blades as brushes. Your chosen kensei weapons become extensions of your body: magical, precise, sharpenable with ki, and unfailingly accurate.",
+  "features": [
+   [
+    3,
+    "Path of the Kensei",
+    "Choose one melee and one ranged simple or martial weapon without heavy or special properties as kensei weapons and monk weapons for you, gaining proficiency; add more at 6th, 11th, and 17th. Gain Agile Parry for plus 2 AC after an unarmed strike, Kensei's Shot for extra martial-arts damage on ranged hits, and calligrapher's or painter's supplies proficiency."
+   ],
+   [
+    6,
+    "One with the Blade",
+    "Your kensei weapons count as magical, and once per turn spend 1 ki when you hit to deal extra damage equal to your Martial Arts die."
+   ],
+   [
+    11,
+    "Sharpen the Blade",
+    "As a bonus action spend up to 3 ki to grant one touched kensei weapon a matching bonus to attack and damage for 1 minute."
+   ],
+   [
+    17,
+    "Unerring Accuracy",
+    "Once per turn, reroll a missed attack made with a monk weapon."
+   ]
+  ],
+  "spells": []
+ },
+ "Way of the Sun Soul": {
+  "class": "Monk",
+  "page": 36,
+  "summary": "A living lantern who hurls soul-light as searing bolts, breathes waves of flame, detonates orbs of radiance, and wears dawn itself as armor.",
+  "features": [
+   [
+    3,
+    "Radiant Sun Bolt",
+    "Gain a 30-foot ranged spell attack using Dexterity that deals radiant damage on a d4 scaling with Martial Arts; when you Attack with it you may spend 1 ki to fire twice as a bonus action."
+   ],
+   [
+    6,
+    "Searing Arc Strike",
+    "After taking the Attack action, spend 2 ki to cast burning hands as a bonus action, with extra ki raising its level up to half your monk level."
+   ],
+   [
+    11,
+    "Searing Sunburst",
+    "As an action hurl light to a point within 150 feet; creatures in a 20-foot sphere save or take 2d6 radiant damage, plus 2d6 per extra ki up to 3."
+   ],
+   [
+    17,
+    "Sun Shield",
+    "Shed bright light 30 feet and dim light 30 more, toggled as a bonus action; as a reaction deal radiant damage equal to 5 plus Wisdom modifier to anyone who hits you in melee."
+   ]
+  ],
+  "spells": []
+ },
+ "Oath of Conquest": {
+  "class": "Paladin",
+  "page": 38,
+  "summary": "An iron-fisted conqueror who shatters hope before bodies. Your dreadful presence freezes the frightened in place to wither, and at your peak you become an unstoppable avatar of domination.",
+  "features": [
+   [
+    3,
+    "Oath Spells",
+    "You always have your oath spells prepared; they do not count against your prepared total."
+   ],
+   [
+    3,
+    "Conquering Presence",
+    "As an action force chosen creatures within 30 feet to save or be frightened of you for 1 minute, repeating the save each turn."
+   ],
+   [
+    3,
+    "Guided Strike",
+    "When you make an attack roll, add plus 10 after seeing the roll but before knowing the outcome."
+   ],
+   [
+    7,
+    "Aura of Conquest",
+    "While conscious, frightened creatures within 10 feet have speed 0 and take psychic damage equal to half your paladin level when starting their turn there. Range grows to 30 feet at 18th level."
+   ],
+   [
+    15,
+    "Scornful Rebuke",
+    "Any attacker that hits you while you are conscious takes psychic damage equal to your Charisma modifier."
+   ],
+   [
+    20,
+    "Invincible Conqueror",
+    "As an action for 1 minute gain resistance to all damage, one extra attack when you Attack, and critical hits on 19 or 20. Recharges on a long rest."
+   ]
+  ],
+  "spells": [
+   [
+    3,
+    [
+     "armor of agathys",
+     "command"
+    ]
+   ],
+   [
+    5,
+    [
+     "hold person",
+     "spiritual weapon"
+    ]
+   ],
+   [
+    9,
+    [
+     "bestow curse",
+     "fear"
+    ]
+   ],
+   [
+    13,
+    [
+     "dominate beast",
+     "stoneskin"
+    ]
+   ],
+   [
+    17,
+    [
+     "cloudkill",
+     "dominate person"
+    ]
+   ]
+  ]
+ },
+ "Oath of Redemption": {
+  "class": "Paladin",
+  "page": 39,
+  "summary": "A redeemer who answers violence with mercy until mercy runs out. You shield others with your own body, punish cruelty with its own force, and finally walk as an untouchable avatar of peace.",
+  "features": [
+   [
+    3,
+    "Oath Spells",
+    "You always have your oath spells prepared; they do not count against your prepared total."
+   ],
+   [
+    3,
+    "Emissary of Peace",
+    "As a bonus action gain plus 5 to Persuasion checks for 10 minutes."
+   ],
+   [
+    3,
+    "Rebuke the Violent",
+    "As a reaction when an attacker within 30 feet harms another creature, force a Wisdom save or suffer radiant damage equal to the damage dealt, half on success."
+   ],
+   [
+    7,
+    "Aura of the Guardian",
+    "As a reaction when a creature within 10 feet takes damage, take that damage yourself instead; it cannot be reduced or transferred with riders. Range grows to 30 feet at 18th level."
+   ],
+   [
+    15,
+    "Protective Spirit",
+    "If you end your turn below half hit points while conscious and in combat, regain 1d6 plus half your paladin level in hit points."
+   ],
+   [
+    20,
+    "Emissary of Redemption",
+    "Gain resistance to all damage from other creatures; attackers take radiant damage equal to half the damage they deal you. Either benefit ends against a creature you attack, cast on, or harm until a long rest."
+   ]
+  ],
+  "spells": [
+   [
+    3,
+    [
+     "sanctuary",
+     "sleep"
+    ]
+   ],
+   [
+    5,
+    [
+     "calm emotions",
+     "hold person"
+    ]
+   ],
+   [
+    9,
+    [
+     "counterspell",
+     "hypnotic pattern"
+    ]
+   ],
+   [
+    13,
+    [
+     "Otiluke's resilient sphere",
+     "stoneskin"
+    ]
+   ],
+   [
+    17,
+    [
+     "hold monster",
+     "wall of force"
+    ]
+   ]
+  ]
+ },
+ "Gloom Stalker": {
+  "class": "Ranger",
+  "page": 42,
+  "summary": "An ambush predator born of darkness. You strike first from shadow, vanish from darkvision itself, and turn every miss and every incoming blow into another chance to kill.",
+  "features": [
+   [
+    3,
+    "Gloom Stalker Magic",
+    "You learn bonus ranger spells at levels 3, 5, 9, 13, and 17 that do not count against spells known."
+   ],
+   [
+    3,
+    "Dread Ambusher",
+    "Add your Wisdom modifier to initiative; on your first turn speed rises by 10 feet, and one Attack-action attack that turn deals an extra 1d8 damage on a hit."
+   ],
+   [
+    3,
+    "Umbral Sight",
+    "Gain 60-foot darkvision or extend existing darkvision by 30 feet; in darkness you are invisible to creatures relying on darkvision to see you."
+   ],
+   [
+    7,
+    "Iron Mind",
+    "Gain Wisdom saving throw proficiency, or Intelligence or Charisma saves if already proficient."
+   ],
+   [
+    11,
+    "Stalker's Flurry",
+    "Once per turn when you miss with a weapon attack, make another weapon attack as part of the same action."
+   ],
+   [
+    15,
+    "Shadowy Dodge",
+    "When attacked without advantage, use your reaction to impose disadvantage before the outcome is known."
+   ]
+  ],
+  "spells": [
+   [
+    3,
+    [
+     "disguise self"
+    ]
+   ],
+   [
+    5,
+    [
+     "rope trick"
+    ]
+   ],
+   [
+    9,
+    [
+     "fear"
+    ]
+   ],
+   [
+    13,
+    [
+     "greater invisibility"
+    ]
+   ],
+   [
+    17,
+    [
+     "seeming"
+    ]
+   ]
+  ]
+ },
+ "Horizon Walker": {
+  "class": "Ranger",
+  "page": 43,
+  "summary": "A planar warden who hunts across worlds. You sense nearby portals, turn strikes into force that tears across planes, step through the Ethereal, and slip between blows.",
+  "features": [
+   [
+    3,
+    "Horizon Walker Magic",
+    "You learn bonus ranger spells at levels 3, 5, 9, 13, and 17 that do not count against spells known."
+   ],
+   [
+    3,
+    "Detect Portal",
+    "As an action sense the distance and direction of the nearest planar portal within 1 mile. Recharges on a short or long rest."
+   ],
+   [
+    3,
+    "Planar Warrior",
+    "As a bonus action mark a creature within 30 feet; your next weapon hit that turn converts all its damage to force and adds 1d8, rising to 2d8 at 11th level."
+   ],
+   [
+    7,
+    "Ethereal Step",
+    "As a bonus action cast etherealness without a slot, ending at the end of the current turn. Recharges on a short or long rest."
+   ],
+   [
+    11,
+    "Distant Strike",
+    "Teleport up to 10 feet before each attack when you Attack; attacking at least two different creatures grants one extra attack against a third."
+   ],
+   [
+    15,
+    "Spectral Defense",
+    "As a reaction when damaged by an attack, gain resistance to all of that attack's damage this turn."
+   ]
+  ],
+  "spells": [
+   [
+    3,
+    [
+     "protection from evil and good"
+    ]
+   ],
+   [
+    5,
+    [
+     "misty step"
+    ]
+   ],
+   [
+    9,
+    [
+     "haste"
+    ]
+   ],
+   [
+    13,
+    [
+     "banishment"
+    ]
+   ],
+   [
+    17,
+    [
+     "teleportation circle"
+    ]
+   ]
+  ]
+ },
+ "Monster Slayer": {
+  "class": "Ranger",
+  "page": 44,
+  "summary": "A hunter of vampires, fiends, and wicked spellcasters. You read a foe's resistances at a glance, mark prey that bleeds under your focus, and unravel hostile magic before it lands.",
+  "features": [
+   [
+    3,
+    "Monster Slayer Magic",
+    "You learn bonus ranger spells at levels 3, 5, 9, 13, and 17 that do not count against spells known."
+   ],
+   [
+    3,
+    "Hunter's Sense",
+    "As an action study a creature within 60 feet to learn its damage immunities, resistances, and vulnerabilities. Usable Wisdom-modifier times per long rest."
+   ],
+   [
+    3,
+    "Slayer's Prey",
+    "As a bonus action mark a creature within 60 feet; the first weapon hit each turn deals an extra 1d6 until a rest or until you mark another."
+   ],
+   [
+    7,
+    "Supernatural Defense",
+    "Add 1d6 to saves forced by your prey and to checks escaping its grapple."
+   ],
+   [
+    11,
+    "Magic-User's Nemesis",
+    "As a reaction when a creature within 60 feet casts or teleports, force a Wisdom save or the effect is wasted. Recharges on a short or long rest."
+   ],
+   [
+    15,
+    "Slayer's Counter",
+    "When your prey forces a save, first make a weapon attack against it as a reaction; a hit makes your save automatically succeed."
+   ]
+  ],
+  "spells": [
+   [
+    3,
+    [
+     "protection from evil and good"
+    ]
+   ],
+   [
+    5,
+    [
+     "zone of truth"
+    ]
+   ],
+   [
+    9,
+    [
+     "magic circle"
+    ]
+   ],
+   [
+    13,
+    [
+     "banishment"
+    ]
+   ],
+   [
+    17,
+    [
+     "hold monster"
+    ]
+   ]
+  ]
+ },
+ "Inquisitive": {
+  "class": "Rogue",
+  "page": 46,
+  "summary": "A detective-rogue who reads lies, bodies, and battlefields. You duel with insight instead of stealth, shrug off deception, and dissect a marked foe's weakest point for devastating precision.",
+  "features": [
+   [
+    3,
+    "Ear for Deceit",
+    "When discerning lies with Insight, treat d20 rolls of 7 or lower as 8."
+   ],
+   [
+    3,
+    "Eye for Detail",
+    "Use a bonus action to make a Perception check to spot hidden creatures or an Investigation check to decipher clues."
+   ],
+   [
+    3,
+    "Insightful Fighting",
+    "As a bonus action contest your Insight against a visible creature's Deception; success lets you Sneak Attack it for 1 minute without advantage, or until you target another."
+   ],
+   [
+    9,
+    "Steady Eye",
+    "Gain advantage on Perception or Investigation checks when you move no more than half your speed that turn."
+   ],
+   [
+    13,
+    "Unerring Eye",
+    "As an action sense illusions, shapechangers, and sense-deceiving magic within 30 feet unless blinded or deafened. Usable Wisdom-modifier times per long rest."
+   ],
+   [
+    17,
+    "Eye for Weakness",
+    "Your Sneak Attack against a creature under your Insightful Fighting deals an extra 3d6 damage."
+   ]
+  ],
+  "spells": []
+ },
+ "Mastermind": {
+  "class": "Rogue",
+  "page": 47,
+  "summary": "A courtier-spy whose tongue is the deadliest weapon. You forge identities, direct allies' blades from across the room, read rivals' capabilities, and turn attacks onto your own pawns.",
+  "features": [
+   [
+    3,
+    "Master of Intrigue",
+    "Gain disguise kit, forgery kit, and one gaming set proficiency plus two languages; you can flawlessly mimic speech patterns heard for a minute."
+   ],
+   [
+    3,
+    "Master of Tactics",
+    "Use the Help action as a bonus action, and aid allies' attacks on targets within 30 feet that can see or hear you."
+   ],
+   [
+    9,
+    "Insightful Manipulator",
+    "After a minute observing or interacting with a creature outside combat, learn whether two chosen ability scores or class levels are inferior, equal, or superior to yours."
+   ],
+   [
+    13,
+    "Misdirection",
+    "As a reaction when attacked while a nearby creature grants you cover, redirect the attack to that creature."
+   ],
+   [
+    17,
+    "Soul of Deceit",
+    "Your thoughts cannot be read unless you allow it and you may feed false thoughts; magic always reports you as truthful and cannot compel your truth."
+   ]
+  ],
+  "spells": []
+ },
+ "Scout": {
+  "class": "Rogue",
+  "page": 48,
+  "summary": "A wilderness skirmisher who ranges ahead of the party. You slip from enemies' reach, read the wild like a book, strike first in every ambush, and land a second deadly blow in one breath.",
+  "features": [
+   [
+    3,
+    "Skirmisher",
+    "As a reaction when an enemy ends its turn within 5 feet, move up to half your speed without provoking opportunity attacks."
+   ],
+   [
+    3,
+    "Survivalist",
+    "Gain Nature and Survival proficiency, doubled by expertise."
+   ],
+   [
+    9,
+    "Superior Mobility",
+    "Your walking speed and any climb or swim speed increase by 10 feet."
+   ],
+   [
+    13,
+    "Ambush Master",
+    "Gain advantage on initiative; the first creature you hit in a combat grants advantage on attacks against it until your next turn."
+   ],
+   [
+    17,
+    "Sudden Strike",
+    "When you Attack, make one extra attack as a bonus action that can Sneak Attack a different target than your first."
+   ]
+  ],
+  "spells": []
+ },
+ "Swashbuckler": {
+  "class": "Rogue",
+  "page": 48,
+  "summary": "A duelist who fights like a performance: darting untouched through melee, dueling single foes without hiding, charming enemies into helplessness or friendship, and turning failure into triumph.",
+  "features": [
+   [
+    3,
+    "Fancy Footwork",
+    "During your turn, any creature you make a melee attack against cannot make opportunity attacks against you for the rest of the turn."
+   ],
+   [
+    3,
+    "Rakish Audacity",
+    "Add your Charisma modifier to initiative; you can Sneak Attack a creature within 5 feet with no other creatures near you, without advantage."
+   ],
+   [
+    9,
+    "Panache",
+    "As an action contest Persuasion against a hearer's Insight: hostiles suffer disadvantage attacking others and cannot make opportunity attacks against others for 1 minute, while non-hostiles are charmed as a friendly acquaintance."
+   ],
+   [
+    13,
+    "Elegant Maneuver",
+    "Use a bonus action to gain advantage on your next Acrobatics or Athletics check this turn."
+   ],
+   [
+    17,
+    "Master Duelist",
+    "When you miss an attack, reroll it with advantage. Recharges on a short or long rest."
+   ]
+  ],
+  "spells": []
+ },
+ "Divine Soul": {
+  "class": "Sorcerer",
+  "page": 51,
+  "summary": "A sorcerer with heaven in the blood. You cast from the cleric list, cheat fate with divine favor, empower others' healing, sprout alignment-marked wings, and rise from near-death whole.",
+  "features": [
+   [
+    1,
+    "Divine Magic",
+    "Learn sorcerer spells and cantrips from the cleric list, plus one affinity spell by moral outlook that does not count against spells known."
+   ],
+   [
+    1,
+    "Favored by the Gods",
+    "When you fail a save or miss an attack, add 2d4 to the roll. Recharges on a short or long rest."
+   ],
+   [
+    6,
+    "Empowered Healing",
+    "Once per turn when you or an ally within 5 feet rolls healing from a spell, spend 1 sorcery point to reroll any of those dice, unless incapacitated."
+   ],
+   [
+    14,
+    "Otherworldly Wings",
+    "As a bonus action manifest spectral wings matching your affinity for a 30-foot fly speed until dismissed, incapacitation, or death."
+   ],
+   [
+    18,
+    "Unearthly Recovery",
+    "As a bonus action below half hit points, regain hit points equal to half your maximum. Recharges on a long rest."
+   ]
+  ],
+  "spells": [
+   [
+    1,
+    [
+     "cure wounds",
+     "inflict wounds",
+     "bless",
+     "bane",
+     "protection from evil and good"
+    ]
+   ]
+  ]
+ },
+ "Shadow Magic": {
+  "class": "Sorcerer",
+  "page": 51,
+  "summary": "A child of the Shadowfell balanced between life and death. You see through magical darkness, refuse killing blows, loose a relentless shadow hound, walk between shadows, and become living night.",
+  "features": [
+   [
+    1,
+    "Eyes of the Dark",
+    "Gain 120-foot darkvision; at 3rd level learn darkness without counting against spells known, castable with 2 sorcery points or a slot, see-through when cast with points."
+   ],
+   [
+    1,
+    "Strength of the Grave",
+    "When damage drops you to 0, save Charisma against DC 5 plus damage taken to fall to 1 instead; fails automatically against radiant damage or critical hits. Recharges on a long rest."
+   ],
+   [
+    6,
+    "Hound of Ill Omen",
+    "As a bonus action spend 3 sorcery points to summon a shadowy dire-wolf-like hound that hunts one target, gives it disadvantage on saves against your spells while close, and vanishes when slain, its quarry falls, or after 5 minutes."
+   ],
+   [
+    14,
+    "Shadow Walk",
+    "In dim light or darkness, teleport up to 120 feet to another dim or dark spot you can see as a bonus action."
+   ],
+   [
+    18,
+    "Umbral Form",
+    "As a bonus action spend 6 sorcery points to become shadow for 1 minute: resist all damage but force and radiant, and pass through creatures and objects at the cost of 5 force damage for ending inside one."
+   ]
+  ],
+  "spells": [
+   [
+    3,
+    [
+     "darkness"
+    ]
+   ]
+  ]
+ },
+ "Storm Sorcery": {
+  "class": "Sorcerer",
+  "page": 52,
+  "summary": "A living thunderstorm who speaks the language of air, rides gusts after every spell, shocks crowds that close in, and finally claims immunity to lightning with wings of wind.",
+  "features": [
+   [
+    1,
+    "Wind Speaker",
+    "Speak, read, and write Primordial and be understood across its Aquan, Auran, Ignan, and Terran dialects."
+   ],
+   [
+    1,
+    "Tempestuous Magic",
+    "Immediately before or after casting a 1st-level or higher spell, fly up to 10 feet as a bonus action without provoking opportunity attacks."
+   ],
+   [
+    6,
+    "Heart of the Storm",
+    "Resist lightning and thunder; whenever you cast a damaging lightning or thunder spell of 1st level or higher, chosen creatures within 10 feet take lightning or thunder damage equal to half your sorcerer level."
+   ],
+   [
+    6,
+    "Storm Guide",
+    "Calm rain in a 20-foot sphere around you with an action, or steer ambient wind in a 100-foot sphere with a bonus action each round without changing its speed."
+   ],
+   [
+    14,
+    "Storm's Fury",
+    "As a reaction when hit in melee, deal lightning damage equal to your sorcerer level and force a Strength save or hurl the attacker up to 20 feet away."
+   ],
+   [
+    18,
+    "Wind Soul",
+    "Gain immunity to lightning and thunder plus a 60-foot magical fly speed; as an action drop to 30 feet for an hour to grant 30-foot flight to allies numbering 3 plus Charisma modifier. Recharges on a short or long rest."
+   ]
+  ],
+  "spells": []
+ },
+ "The Celestial": {
+  "class": "Warlock",
+  "page": 55,
+  "summary": "A warlock bound to a being of the Upper Planes. Holy light knits wounds through your hands, your fire burns with radiance, rest wraps allies in protection, and death itself cannot hold you.",
+  "features": [
+   [
+    1,
+    "Expanded Spell List",
+    "Choose warlock spells from the Celestial expanded list when you learn them."
+   ],
+   [
+    1,
+    "Bonus Cantrips",
+    "Learn light and sacred flame as warlock cantrips that do not count against cantrips known."
+   ],
+   [
+    1,
+    "Healing Light",
+    "Hold a pool of d6s equal to 1 plus warlock level; as a bonus action heal a visible creature within 60 feet, spending up to Charisma-modifier dice at once. Pool returns on a long rest."
+   ],
+   [
+    6,
+    "Radiant Soul",
+    "Resist radiant damage; when you cast a spell dealing radiant or fire damage, add Charisma to one damage roll against one target."
+   ],
+   [
+    10,
+    "Celestial Resilience",
+    "After a short or long rest gain temporary hit points equal to warlock level plus Charisma, and grant up to five visible creatures temporary hit points equal to half your level plus Charisma."
+   ],
+   [
+    14,
+    "Searing Vengeance",
+    "When making a death save at your turn's start, instead rise with half your maximum hit points, deal 2d8 plus Charisma radiant damage to chosen creatures within 30 feet, and blind them until the turn ends. Recharges on a long rest."
+   ]
+  ],
+  "spells": [
+   [
+    1,
+    [
+     "cure wounds",
+     "guiding bolt"
+    ]
+   ],
+   [
+    2,
+    [
+     "flaming sphere",
+     "lesser restoration"
+    ]
+   ],
+   [
+    3,
+    [
+     "daylight",
+     "revivify"
+    ]
+   ],
+   [
+    4,
+    [
+     "guardian of faith",
+     "wall of fire"
+    ]
+   ],
+   [
+    5,
+    [
+     "flame strike",
+     "greater restoration"
+    ]
+   ]
+  ]
+ },
+ "The Hexblade": {
+  "class": "Warlock",
+  "page": 56,
+  "summary": "A warlock of a shadowy sentient weapon. Your curse dooms a foe to your blade, any weapon becomes an extension of your will, the slain rise as your specters, and hexes slide from corpse to corpse.",
+  "features": [
+   [
+    1,
+    "Expanded Spell List",
+    "Choose warlock spells from the Hexblade expanded list when you learn them."
+   ],
+   [
+    1,
+    "Hexblade's Curse",
+    "As a bonus action curse a creature within 30 feet for 1 minute: add proficiency to your damage against it, crit on 19 or 20, and regain hit points equal to warlock level plus Charisma when it dies. Recharges on a short or long rest."
+   ],
+   [
+    1,
+    "Hex Warrior",
+    "Gain medium armor, shield, and martial weapon proficiency; after a long rest bind one proficient non-two-handed weapon to attack and damage with Charisma, extending to all pact weapons with Pact of the Blade."
+   ],
+   [
+    6,
+    "Accursed Specter",
+    "When you slay a humanoid, raise its spirit as a specter servant with bonus temporary hit points and Charisma to its attacks until your next long rest. Recharges on a long rest."
+   ],
+   [
+    10,
+    "Armor of Hexes",
+    "As a reaction when your cursed target attacks you, roll a d6; on 4 or higher the attack misses regardless of its roll."
+   ],
+   [
+    14,
+    "Master of Hexes",
+    "When your cursed target dies, transfer the curse to another creature within 30 feet without regaining hit points."
+   ]
+  ],
+  "spells": [
+   [
+    1,
+    [
+     "shield",
+     "wrathful smite"
+    ]
+   ],
+   [
+    2,
+    [
+     "blur",
+     "branding smite"
+    ]
+   ],
+   [
+    3,
+    [
+     "blink",
+     "elemental weapon"
+    ]
+   ],
+   [
+    4,
+    [
+     "phantasmal killer",
+     "staggering smite"
+    ]
+   ],
+   [
+    5,
+    [
+     "banishing smite",
+     "cone of cold"
+    ]
+   ]
+  ]
+ },
+ "War Magic": {
+  "class": "Wizard",
+  "page": 60,
+  "summary": "A battle-mage blending evocation and abjuration. You swat aside blows with woven wards, act on unmatched tactical speed, hoard stolen countermagic to supercharge your blasts, and turn every deflection into a deadly arc.",
+  "features": [
+   [
+    2,
+    "Arcane Deflection",
+    "As a reaction when hit or failing a save, gain plus 2 AC against the attack or plus 4 to the save; afterwards cast only cantrips until the end of your next turn."
+   ],
+   [
+    2,
+    "Tactical Wit",
+    "Add your Intelligence modifier to initiative rolls."
+   ],
+   [
+    6,
+    "Power Surge",
+    "Store up to Intelligence-modifier surges, refilled to one each long rest and stolen via successful dispel magic or counterspell; spend one once per turn to add force damage equal to half your wizard level to a damaging wizard spell."
+   ],
+   [
+    10,
+    "Durable Magic",
+    "While concentrating on a spell, gain plus 2 to AC and all saving throws."
+   ],
+   [
+    14,
+    "Deflecting Shroud",
+    "When you use Arcane Deflection, blast up to three visible creatures within 60 feet for force damage equal to half your wizard level."
+   ]
+  ],
+  "spells": []
+ }
+}

@@ -1,0 +1,411 @@
+{
+ "unit": "rules-setting-books",
+ "category": "rules",
+ "books": [
+  "sword-coast-adventurer-s-guide",
+  "elemental-evil-player-s-companion",
+  "volo-s-guide-to-monsters",
+  "mordenkainen-s-tome-of-foes",
+  "guildmasters-guide-to-ravnica",
+  "wayfinders-guide-to-eberron",
+  "the-tortle-package",
+  "ancestral-weapons-final-v1-2"
+ ],
+ "expected": [
+  "Ancestral Weapons Overview",
+  "Ancestral Weapons Step-by-Step",
+  "Bonds and Contacts",
+  "Buying Upgrades",
+  "Dragonmark Appearance",
+  "Guild Membership",
+  "Guild Spells",
+  "Intuition Dice",
+  "Losing Renown",
+  "Random Encounters",
+  "Renown",
+  "Spirit Points",
+  "Starting Contacts",
+  "The Guildless",
+  "The Powers of the Mark"
+ ],
+ "entries": [
+  {
+   "id": "ancestral-weapons-overview",
+   "title": "Ancestral Weapons Overview",
+   "tags": [
+    "ancestral-weapons"
+   ],
+   "text": "Ancestral weapons are always magical, even with no upgrades unlocked. Their powers come from the ancestors, and the weapon works as a mundane weapon of its type if the bearer brings shame to the family, until the ancestors deem the wielder worthy again. Any character can wield one, but a found or gifted ancestral weapon works as a mundane weapon for a bearer who is not linked to it by blood.",
+   "tables": [],
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 5
+   },
+   "also": []
+  },
+  {
+   "id": "ancestral-weapon-campaign-steps",
+   "title": "Ancestral Weapons Step-by-Step",
+   "tags": [
+    "ancestral-weapons"
+   ],
+   "text": "Starting: the DM chooses the weapon type and starting spirit points, from 0 up to character level +2, then the player buys starting upgrades. During play: the DM sets points earned, not exceeding character level +2, then upgrades are bought by player or DM, and unspent points are stored.",
+   "tables": [],
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 6
+   },
+   "also": []
+  },
+  {
+   "id": "bonds-and-contacts",
+   "title": "Bonds and Contacts",
+   "tags": [
+    "ravnica",
+    "contacts"
+   ],
+   "text": "Guild membership gives the character contacts inside and outside the guild. Contacts are people the character knows; they are not automatically bonds. A contact can become a bond if it inspires or motivates the character, and can count as a flaw if it is a weakness.",
+   "tables": [],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 30
+   },
+   "also": []
+  },
+  {
+   "id": "buying-upgrades",
+   "title": "Buying Upgrades",
+   "tags": [
+    "ancestral-weapons"
+   ],
+   "text": "An upgrade costs the spirit points shown in its description. The DM may assign an upgrade directly instead of granting the points. Some upgrades require a class, spellcasting ability or weapon type, and if the requirement is not met the upgrade cannot be applied. Upgrades already present on a gifted weapon have no effect until its requirements are met.",
+   "tables": [],
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 6
+   },
+   "also": []
+  },
+  {
+   "id": "eberron-dragonmark-appearance",
+   "title": "Dragonmark Appearance",
+   "tags": [
+    "eberron",
+    "dragonmark",
+    "appearance"
+   ],
+   "text": "There are twelve known dragonmarks. A mark can appear on any part of the body, is painted in blue and purple, and may shimmer or move. It warms and may glow when used, without giving useful light. A mark cannot be removed; if its limb is cut away it reappears elsewhere on the body. All marks start with the same appearance, but a mark can grow in size and complexity through the Greater Dragonmark feat or class abilities. A quirk can be rolled on the table below for a unique detail.",
+   "tables": [
+    {
+     "name": "Dragonmark Quirks",
+     "columns": [
+      "1d6",
+      "Quirk"
+     ],
+     "rows": [
+      [
+       "1",
+       "Your dragonmark is unusually small or remarkably large."
+      ],
+      [
+       "2",
+       "Your dragonmark slowly moves around your body."
+      ],
+      [
+       "3",
+       "Your dragonmark glows dramatically when you use it."
+      ],
+      [
+       "4",
+       "Your dragonmark tingles when you're near someone with the same mark."
+      ],
+      [
+       "5",
+       "Your dragonmark tickles when you use it."
+      ],
+      [
+       "6",
+       "Your dragonmark is an unusual color but a normal shape."
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "wayfinders-guide-to-eberron",
+    "page": 92
+   },
+   "also": []
+  },
+  {
+   "id": "guild-membership",
+   "title": "Guild Membership",
+   "tags": [
+    "ravnica",
+    "guilds"
+   ],
+   "text": "A character's guild membership is set by choosing that guild's background from Chapter 2. The assumption is that a character stays with the chosen guild for life, so the guild shapes current play more than most backgrounds do. Guild backgrounds grant proficiencies, languages, equipment, suggested traits, contacts, suggested alignment, race and class, and guild spells.",
+   "tables": [],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 30
+   },
+   "also": []
+  },
+  {
+   "id": "guild-spells",
+   "title": "Guild Spells",
+   "tags": [
+    "ravnica",
+    "spells"
+   ],
+   "text": "Each guild lists guild spells that reflect its magical style. If the character has the Spellcasting or Pact Magic class feature, those guild spells are added to that class's spell list.",
+   "tables": [],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 30
+   },
+   "also": []
+  },
+  {
+   "id": "eberron-intuition-dice",
+   "title": "Intuition Dice",
+   "tags": [
+    "eberron",
+    "dragonmark",
+    "dice"
+   ],
+   "text": "A dragonmark trait lets you roll an Intuition die (d4 by default) on an ability check with a particular skill or tool, and add the result to the check. You need not be proficient to gain this. Feats, magic items and other features can raise the die one size (d4 to d6, d8, d10), to a maximum of d10. Only one Intuition die is rolled per check. If you gain Intuition dice from several sources, raise one die by one size per extra source and roll that die. Example: a trait and a feat both granting Dexterity (Stealth) give a d6; three sources give a d8.",
+   "tables": [],
+   "source": {
+    "book": "wayfinders-guide-to-eberron",
+    "page": 91
+   },
+   "also": []
+  },
+  {
+   "id": "losing-renown",
+   "title": "Losing Renown",
+   "tags": [
+    "ravnica",
+    "renown"
+   ],
+   "text": "Serious offences against the guild or its members can cost renown, at the DM's discretion. Renown cannot drop below 0. If renown falls below the threshold for a rank or privilege, that benefit is lost. Regaining renown does not automatically restore a lost position, which may be harder to win back.",
+   "tables": [],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 32
+   },
+   "also": []
+  },
+  {
+   "id": "tortle-random-encounters",
+   "title": "Random Encounters",
+   "tags": [
+    "tortle",
+    "encounters",
+    "random"
+   ],
+   "text": "Roll a d20 three times per day (morning, afternoon, evening or night). A random encounter occurs on an 18 or higher. Roll a d100 on the Snout of Omgar Encounters table for the terrain (land or water). Encounters are not tailored to level; give hostile creatures a chance to flee, hide or negotiate.",
+   "tables": [
+    {
+     "name": "Snout of Omgar Encounters",
+     "columns": [
+      "Encounter",
+      "Land",
+      "Water"
+     ],
+     "rows": [
+      [
+       "Almiraj",
+       "01–05",
+       "—"
+      ],
+      [
+       "Axe beaks",
+       "06–10",
+       "—"
+      ],
+      [
+       "Baboons",
+       "11–15",
+       "—"
+      ],
+      [
+       "Blood hawks",
+       "16–20",
+       "—"
+      ],
+      [
+       "Cannibals",
+       "21–25",
+       "01–15"
+      ],
+      [
+       "Chwinga",
+       "26–30",
+       "—"
+      ],
+      [
+       "Dimetrodons",
+       "31–35",
+       "—"
+      ],
+      [
+       "Dolphins",
+       "—",
+       "16–30"
+      ],
+      [
+       "Eblis",
+       "36–40",
+       "—"
+      ],
+      [
+       "Flail snail",
+       "41–45",
+       "—"
+      ],
+      [
+       "Flying snakes",
+       "46–50",
+       "31–40"
+      ],
+      [
+       "Geonids",
+       "51–55",
+       "—"
+      ],
+      [
+       "Giant lizards",
+       "56–60",
+       "—"
+      ],
+      [
+       "Giant snapping turtle",
+       "61–65",
+       "41–50"
+      ],
+      [
+       "Jaculis",
+       "66–70",
+       "—"
+      ],
+      [
+       "Marine decapus",
+       "—",
+       "51–60"
+      ],
+      [
+       "Plesiosaurus",
+       "—",
+       "61–75"
+      ],
+      [
+       "Pteranodons",
+       "71–75",
+       "76–85"
+      ],
+      [
+       "Reef sharks",
+       "—",
+       "86–00"
+      ],
+      [
+       "Stirges",
+       "76–80",
+       "—"
+      ],
+      [
+       "Topis",
+       "81–85",
+       "—"
+      ],
+      [
+       "Tortle",
+       "86–00",
+       "—"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "the-tortle-package",
+    "page": 5
+   },
+   "also": []
+  },
+  {
+   "id": "renown",
+   "title": "Renown",
+   "tags": [
+    "ravnica",
+    "renown"
+   ],
+   "text": "A character's standing in a guild is its renown score, which starts at 1 for a starting character. Renown rises by 1 for advancing guild interests that members know about. Completing an adventuring mission for the guild raises renown by 2. Non-adventuring work also counts: after renown times 10 days of such work, renown rises by 1. The DM may also grant renown in a guild the character does not belong to, but no formal rank can be gained there.",
+   "tables": [],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 31
+   },
+   "also": []
+  },
+  {
+   "id": "spirit-points",
+   "title": "Spirit Points",
+   "tags": [
+    "ancestral-weapons"
+   ],
+   "text": "Spirit Points are the currency for upgrades. They are earned at roughly 1 per character level, and are usually granted in amounts from 1 to 5. A character should never hold more than character level +2 points. Points are granted for heroic or, depending on alignment, evil deeds. When the weapon reaches its 20th spirit point it gains an extra 5. Unspent points can be stored.",
+   "tables": [],
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 5
+   },
+   "also": []
+  },
+  {
+   "id": "starting-contacts",
+   "title": "Starting Contacts",
+   "tags": [
+    "ravnica",
+    "contacts"
+   ],
+   "text": "A new character starts with three contacts: an ally in the character's guild, a rival in that guild, and one ally or rival from another guild. The character rolls twice on the guild's Contacts table, then once on the table of other guilds' contacts. Instead of the last roll, the character may gain a third contact from its own guild. House Dimir is an exception.",
+   "tables": [],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 31
+   },
+   "also": []
+  },
+  {
+   "id": "the-guildless",
+   "title": "The Guildless",
+   "tags": [
+    "ravnica"
+   ],
+   "text": "Characters may choose not to join any guild and play as guildless. Guildless citizens are common in rural districts and in trades the guilds do not regulate. A guildless character may still hold contacts and fill roles that are not managed by any guild.",
+   "tables": [],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 30
+   },
+   "also": []
+  },
+  {
+   "id": "eberron-powers-of-the-mark",
+   "title": "The Powers of the Mark",
+   "tags": [
+    "eberron",
+    "dragonmark"
+   ],
+   "text": "Each dragonmark grants abilities reflecting its inherent power, usually including an Intuition die. Many marks grant limited magic, and houses use dragonmark focus items to channel it. Dragonmarked races get fixed traits, but class abilities can be explained as coming from the mark (for example, a bard with the Mark of Shadow drawing illusions from the mark). Such descriptions are flavour only and never change mechanics. A mark-based cleric may treat the mark as the source of divine magic, and a warlock may treat the mark as the fiendish patron. A crystal arcane focus can serve as a makeshift holy symbol.",
+   "tables": [],
+   "source": {
+    "book": "wayfinders-guide-to-eberron",
+    "page": 91
+   },
+   "also": []
+  }
+ ]
+}

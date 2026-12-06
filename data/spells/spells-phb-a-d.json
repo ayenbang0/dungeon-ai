@@ -1,0 +1,3371 @@
+{
+ "unit": "spells-phb-a-d",
+ "category": "spells",
+ "books": [
+  "player-s-handbook"
+ ],
+ "expected": [
+  "Acid Splash",
+  "Aid",
+  "Alarm",
+  "Alter Self",
+  "Animal Friendship",
+  "Animal Messenger",
+  "Animal Shapes",
+  "Animate Dead",
+  "Animate Objects",
+  "Antilife Shell",
+  "Antimagic Field",
+  "Antipathy/Sympathy",
+  "Arcane Eye",
+  "Arcane Gate",
+  "Arcane Lock",
+  "Armor of Agathys",
+  "Arms of Hadar",
+  "Astral Projection",
+  "Augury",
+  "Aura of Life",
+  "Aura of Purity",
+  "Aura of Vitality",
+  "Awaken",
+  "Bane",
+  "Banishing Smite",
+  "Banishment",
+  "Barkskin",
+  "Beacon of Hope",
+  "Beast Sense",
+  "Bestow Curse",
+  "Bigby's Hand",
+  "Blade Barrier",
+  "Blade Ward",
+  "Bless",
+  "Blight",
+  "Blinding Smite",
+  "Blindness/Deafness",
+  "Blink",
+  "Blur",
+  "Branding Smite",
+  "Burning Hands",
+  "Call Lightning",
+  "Calm Emotions",
+  "Chain Lightning",
+  "Charm Person",
+  "Chill Touch",
+  "Chromatic Orb",
+  "Circle of Death",
+  "Circle of Power",
+  "Clairvoyance",
+  "Clone",
+  "Cloud of Daggers",
+  "Cloudkill",
+  "Color Spray",
+  "Command",
+  "Commune",
+  "Commune with Nature",
+  "Compelled Duel",
+  "Comprehend Languages",
+  "Compulsion",
+  "Cone of Cold",
+  "Confusion",
+  "Conjure Animals",
+  "Conjure Barrage",
+  "Conjure Celestial",
+  "Conjure Elemental",
+  "Conjure Fey",
+  "Conjure Minor Elementals",
+  "Conjure Volley",
+  "Conjure Woodland Beings",
+  "Contact Other Plane",
+  "Contagion",
+  "Contingency",
+  "Continual Flame",
+  "Control Water",
+  "Control Weather",
+  "Cordon of Arrows",
+  "Counterspell",
+  "Create Food and Water",
+  "Create or Destroy Water",
+  "Create Undead",
+  "Creation",
+  "Crown of Madness",
+  "Crusader's Mantle",
+  "Cure Wounds",
+  "Dancing Lights",
+  "Darkness",
+  "Darkvision",
+  "Daylight",
+  "Death Ward",
+  "Delayed Blast Fireball",
+  "Demiplane",
+  "Destructive Wave",
+  "Detect Evil and Good",
+  "Detect Magic",
+  "Detect Poison and Disease",
+  "Detect Thoughts",
+  "Dimension Door",
+  "Disguise Self",
+  "Disintegrate",
+  "Dispel Evil and Good",
+  "Dispel Magic",
+  "Dissonant Whispers",
+  "Divination",
+  "Divine Favor",
+  "Divine Word",
+  "Dominate Beast",
+  "Dominate Monster",
+  "Dominate Person",
+  "Drawmij's Instant Summons",
+  "Dream",
+  "Druidcraft"
+ ],
+ "entries": [
+  {
+   "name": "Acid Splash",
+   "level": 0,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Hurl acid at one foe in range, or two standing close; Dexterity save or take acid damage. Damage grows at higher caster level.",
+   "mechanics": {
+    "save": "dex",
+    "damage": [
+     {
+      "dice": "1d6",
+      "type": "acid"
+     }
+    ],
+    "scaling": {
+     "cantripTiers": [
+      "1d6",
+      "2d6",
+      "3d6",
+      "4d6"
+     ]
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 212
+   },
+   "higherLevels": "Damage rises to 2d6 at 5th level, 3d6 at 11th, 4d6 at 17th."
+  },
+  {
+   "name": "Aid",
+   "level": 2,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a tiny strip of while clOlh"
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Paladin"
+   ],
+   "summary": "Bolster up to three allies: current and maximum hit points rise by 5 for 8 hours.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 212
+   },
+   "higherLevels": "The increase grows by 5 for each slot above 2nd."
+  },
+  {
+   "name": "Alarm",
+   "level": 1,
+   "school": "abjuration",
+   "castingTime": "1 minute",
+   "ritual": true,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a tiny bell and a piece of fine silver wire"
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Ranger",
+    "Wizard"
+   ],
+   "summary": "Ward a door, window, or 20-foot area for 8 hours. You choose mental or audible alert; named creatures never trigger it.",
+   "mechanics": {
+    "area": "20-foot cube"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 212
+   }
+  },
+  {
+   "name": "Alter Self",
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration.",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Reshape your body while concentrating: breathe underwater with a swim speed, change appearance, or grow fangs and claws. Swap options with an action.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 212
+   }
+  },
+  {
+   "name": "Animal Friendship",
+   "level": 1,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a morsel of food"
+   },
+   "duration": "24 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Charm a beast of low intelligence that sees and hears you for a day. The charm ends if the beast is harmed.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "charmed"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 213
+   },
+   "higherLevels": "One extra beast for each slot above 1st."
+  },
+  {
+   "name": "Animal Messenger",
+   "level": 2,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a morsel of food"
+   },
+   "duration": "24 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Send a Tiny beast as a courier to a place you have visited, carrying a short spoken message. It travels toward the target for up to a day.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 213
+   }
+  },
+  {
+   "name": "Animal Shapes",
+   "level": 8,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 24 hours",
+   "concentration": true,
+   "classes": [
+    "Druid"
+   ],
+   "summary": "Turn willing creatures you see into beasts of challenge 4 or lower, choosing new forms with your action. Lasts a day with concentration.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 213
+   }
+  },
+  {
+   "name": "Animate Dead",
+   "level": 3,
+   "school": "necromancy",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "10 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a drop of blood, a piece of flesh, and a pinch of bone dust"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Wizard"
+   ],
+   "summary": "Raise bones or a corpse as a skeleton or zombie servant. Command your creations with a bonus action; recast to keep control.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 213
+   },
+   "higherLevels": "Animate or retain two more undead for each slot above 3rd."
+  },
+  {
+   "name": "Animate Objects",
+   "level": 5,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Bring up to ten loose objects to life as constructs that obey your bonus-action commands while you concentrate.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 214
+   },
+   "higherLevels": "Four more objects for each slot above 5th."
+  },
+  {
+   "name": "Antilife Shell",
+   "level": 5,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (IO-foot radius)",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid"
+   ],
+   "summary": "A 10-foot barrier moves with you, blocking living creatures from passing while letting undead, constructs, spells, and long weapons through.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 214
+   }
+  },
+  {
+   "name": "Antimagic Field",
+   "level": 8,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (IO-foot-radius sphere)",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of powdered iron or iron filings"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Wizard"
+   ],
+   "summary": "A 10-foot sphere around you suppresses all magic: spells fail, summoned beings vanish, items turn mundane. It moves with you while you concentrate.",
+   "mechanics": {
+    "area": "10-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 214
+   }
+  },
+  {
+   "name": "Antipathy/Sympathy",
+   "level": 8,
+   "school": "enchantment",
+   "castingTime": "1 hour",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "either a lump of alum soaked in vinegar for the antipathy effeet or a drop of honey for the sympathy effeet"
+   },
+   "duration": "10 days",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "Invest a target with an aura that attracts or repels a chosen kind of creature for 10 days; victims save or obey the pull.",
+   "mechanics": {
+    "save": "wis",
+    "area": "200-foot cube",
+    "conditions": [
+     "frightened"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 215
+   }
+  },
+  {
+   "name": "Arcane Eye",
+   "level": 4,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of bat fur"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Create an invisible scrying eye with darkvision; move it with your action and see through it for up to an hour of concentration.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 215
+   }
+  },
+  {
+   "name": "Arcane Gate",
+   "level": 6,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "500 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Open two linked teleportation rings up to 500 feet apart; creatures stepping into one emerge from the other while you concentrate.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 215
+   }
+  },
+  {
+   "name": "Arcane Lock",
+   "level": 2,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "gold dust worth at least 25 gp, which the spell consumes"
+   },
+   "duration": "Until dispelled",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Magically lock a door or container until dispelled; you choose who may pass and can set a bypass password. Knock suppresses it briefly.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 216
+   }
+  },
+  {
+   "name": "Armor of Agathys",
+   "level": 1,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a cup of water"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Warlock"
+   ],
+   "summary": "Gain 5 temporary hit points for an hour; attackers who hit you in melee take 5 cold damage while the ward lasts.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "5",
+      "type": "cold"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "5"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 216
+   },
+   "higherLevels": "Ward and damage both rise by 5 for each slot above 1st."
+  },
+  {
+   "name": "Arms of Hadar",
+   "level": 1,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (10-foot radius)",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Warlock"
+   ],
+   "summary": "Dark tendrils lash creatures within 10 feet; Strength save or take necrotic damage and lose reactions until next turn, half on success.",
+   "mechanics": {
+    "save": "str",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "2d6",
+      "type": "necrotic"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 216
+   },
+   "higherLevels": "Damage rises by 1d6 for each slot above 1st."
+  },
+  {
+   "name": "Astral Projection",
+   "level": 9,
+   "school": "necromancy",
+   "castingTime": "1 hour",
+   "ritual": false,
+   "range": "10 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "for each creature you affeet with this spell, you must provide one jacinth worth at least 1,000 gp and one ornately carved bar of silver worth at least 100 gp, ali of which the spell consumes"
+   },
+   "duration": "Special",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Project yourself and companions as astral bodies, leaving material forms in suspended animation until the cord is cut or you return.",
+   "mechanics": {
+    "conditions": [
+     "unconscious"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 216
+   }
+  },
+  {
+   "name": "Augury",
+   "level": 2,
+   "school": "divination",
+   "castingTime": "1 minute",
+   "ritual": true,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "specially marked sticks, bones, or similar tokens worth at least 25 gp"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Receive a weal-or-woe omen about a course of action planned within 30 minutes; unclear futures read as nothing.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 216
+   }
+  },
+  {
+   "name": "Aura of Life",
+   "level": 4,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (30-foot radius)",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "A 30-foot aura grants necrotic resistance, protects hit point maximums, and revives fallen allies at 1 hit point on their turns.",
+   "mechanics": {
+    "area": "30-foot radius"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 217
+   }
+  },
+  {
+   "name": "Aura of Purity",
+   "level": 4,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (30-foot radius)",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "A 30-foot aura purifies the air and grants poison resistance plus saving help against several debilitating conditions while you concentrate.",
+   "mechanics": {
+    "area": "30-foot radius"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 217
+   }
+  },
+  {
+   "name": "Aura of Vitality",
+   "level": 3,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (30-foot radius)",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "Sustain a 30-foot healing aura; spend a bonus action each round to restore hit points to a creature inside while concentrating.",
+   "mechanics": {
+    "healing": "2d6",
+    "area": "30-foot radius"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 217
+   }
+  },
+  {
+   "name": "Awaken",
+   "level": 5,
+   "school": "transmutation",
+   "castingTime": "8 hours",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "an agate worth at least 1,000 gp, which the spell consumes"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid"
+   ],
+   "summary": "Grant a beast or plant humanlike intelligence and speech; it stays friendly if you treat it well. Costs a precious agate, consumed.",
+   "mechanics": {
+    "conditions": [
+     "charmed"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 217
+   }
+  },
+  {
+   "name": "Bane",
+   "level": 1,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a drop of blood"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Cleric"
+   ],
+   "summary": "Curse up to three foes to subtract 1d4 from attacks and saving throws while you concentrate.",
+   "mechanics": {
+    "save": "cha"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 217
+   },
+   "higherLevels": "One more target for each slot above 1st."
+  },
+  {
+   "name": "Banishing Smite",
+   "level": 5,
+   "school": "abjuration",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "Charge a weapon strike with force damage; a weakened target you hit is banished to its home plane while you concentrate.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "5d10",
+      "type": "force"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 217
+   }
+  },
+  {
+   "name": "Banishment",
+   "level": 4,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "an item distastefuI to the target"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Paladin",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Exile a creature you see; outsiders vanish for a minute while natives leave entirely. Dropped concentration returns them.",
+   "mechanics": {
+    "save": "cha"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 218
+   },
+   "higherLevels": "One more target for each slot above 4th."
+  },
+  {
+   "name": "Barkskin",
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a handfuI of oak bark"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Toughen a willing creature so its armor class cannot drop below 16 while you concentrate.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 218
+   }
+  },
+  {
+   "name": "Beacon of Hope",
+   "level": 3,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Bless allies with advantage on death and Wisdom saves, and let them recover full hit points from healing dice while you concentrate.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 218
+   }
+  },
+  {
+   "name": "Beast Sense",
+   "level": 2,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "Touch",
+   "components": {
+    "v": false,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Touch a willing beast and see and hear through its senses for up to an hour while concentrating.",
+   "mechanics": {
+    "conditions": [
+     "blinded",
+     "deafened"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 218
+   }
+  },
+  {
+   "name": "Bestow Curse",
+   "level": 3,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Wizard"
+   ],
+   "summary": "Lay a curse on a foe: crippled ability, wasted actions, or your own strikes empowered against it. Wisdom save resists.",
+   "mechanics": {
+    "save": "wis",
+    "damage": [
+     {
+      "dice": "1d8",
+      "type": "necrotic"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 219
+   },
+   "higherLevels": "Longer durations at higher slots, lasting until dispelled with a 9th-level slot."
+  },
+  {
+   "name": "Bigby's Hand",
+   "level": 5,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "an eggshell and a snakeskin glove"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Conjure a Huge force hand you direct with a bonus action to strike, shove, grapple, or shield allies while concentrating.",
+   "mechanics": {
+    "attack": "melee",
+    "damage": [
+     {
+      "dice": "4d8",
+      "type": "force"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "2d8"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 219
+   },
+   "higherLevels": "More damage and toughness for each slot above 5th."
+  },
+  {
+   "name": "Blade Barrier",
+   "level": 6,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Raise a long wall of whirling blades; crossing creatures take slashing damage, halved on a Dexterity save. Lasts 10 minutes concentrating.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "6d10",
+      "type": "slashing"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 219
+   }
+  },
+  {
+   "name": "Blade Ward",
+   "level": 0,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 round",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Take a warding stance: bludgeoning, piercing, and slashing damage against you is halved until your next turn ends.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 219
+   }
+  },
+  {
+   "name": "Bless",
+   "level": 1,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a sprinkling of holy water"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Paladin"
+   ],
+   "summary": "Bless three allies to add 1d4 to attack rolls and saving throws while you concentrate.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 220
+   },
+   "higherLevels": "One more target for each slot above 1st."
+  },
+  {
+   "name": "Blight",
+   "level": 4,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Drain a creature for necrotic damage, worse against plants; Constitution save halves it.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "8d8",
+      "type": "necrotic"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 220
+   },
+   "higherLevels": "Damage rises by 1d8 for each slot above 4th."
+  },
+  {
+   "name": "Blinding Smite",
+   "level": 3,
+   "school": "evocation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "Charge a strike with radiant damage that can blind the foe; Constitution save resists the blindness while you concentrate.",
+   "mechanics": {
+    "save": "con",
+    "damage": [
+     {
+      "dice": "3d8",
+      "type": "radiant"
+     }
+    ],
+    "conditions": [
+     "blinded"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 220
+   }
+  },
+  {
+   "name": "Blindness/Deafness",
+   "level": 2,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Blind or deafen a foe until it saves at the end of one of its turns.",
+   "mechanics": {
+    "save": "con",
+    "conditions": [
+     "blinded",
+     "deafened"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 220
+   },
+   "higherLevels": "One more target for each slot above 2nd."
+  },
+  {
+   "name": "Blink",
+   "level": 3,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Flicker to the Ethereal Plane at each of your turns' ends and return nearby; attacks against you often miss outright.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 220
+   }
+  },
+  {
+   "name": "Blur",
+   "level": 2,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Warp your outline so attackers strike with disadvantage while you concentrate.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 220
+   }
+  },
+  {
+   "name": "Branding Smite",
+   "level": 2,
+   "school": "evocation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration,",
+   "concentration": true,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "Strike with radiant damage that outlines an invisible foe and stops it hiding while you concentrate.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 220
+   }
+  },
+  {
+   "name": "Burning Hands",
+   "level": 1,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (15-foot cone)",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Hurl a 15-foot cone of flame; Dexterity save halves the fire damage.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "3d6",
+      "type": "fire"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 221
+   },
+   "higherLevels": "Damage rises by 1d6 for each slot above 1st."
+  },
+  {
+   "name": "Call Lightning",
+   "level": 3,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration,",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Call bolts from a storm cloud onto points you see; Dexterity save halves lightning damage. Call a new bolt each round while concentrating.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "3d10",
+      "type": "lightning"
+     }
+    ],
+    "area": "60-foot radius"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 221
+   },
+   "higherLevels": "Damage rises by 1d10 for each slot above 3rd."
+  },
+  {
+   "name": "Calm Emotions",
+   "level": 2,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration. up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Cleric"
+   ],
+   "summary": "Soothe strong feelings in a group, ending charm and fear or turning foes indifferent. Targets may fail willingly; Charisma save resists.",
+   "mechanics": {
+    "save": "cha",
+    "area": "20-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 222
+   }
+  },
+  {
+   "name": "Chain Lightning",
+   "level": 6,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of fur; a piece of amber. glass. or a crystal rod; and three silver pins"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Hurl lightning that arcs from one target to three more nearby; Dexterity save halves the damage.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "10d8",
+      "type": "lightning"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 222
+   },
+   "higherLevels": "One more arc target for each slot above 6th."
+  },
+  {
+   "name": "Charm Person",
+   "level": 1,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Charm a humanoid that fails its Wisdom save; it sees you as a friend until you harm it. It knows it was charmed afterward.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "charmed"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 222
+   },
+   "higherLevels": "One more target for each slot above 1st."
+  },
+  {
+   "name": "Chill Touch",
+   "level": 0,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 round",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A ghostly hand strikes with a ranged spell attack for necrotic damage, blocks healing, and gives undead attack disadvantage.",
+   "mechanics": {
+    "attack": "ranged",
+    "damage": [
+     {
+      "dice": "1d8",
+      "type": "necrotic"
+     }
+    ],
+    "scaling": {
+     "cantripTiers": [
+      "1d8",
+      "2d8",
+      "3d8",
+      "4d8"
+     ]
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 222
+   },
+   "higherLevels": "Damage grows to 2d8 at 5th level, 3d8 at 11th, 4d8 at 17th."
+  },
+  {
+   "name": "Chromatic Orb",
+   "level": 1,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a diamond worth at least 50 gp"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Hurl an orb of chosen energy with a ranged spell attack for heavy damage. Casting needs a diamond.",
+   "mechanics": {
+    "attack": "ranged"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 222
+   },
+   "higherLevels": "Damage rises by 1d8 for each slot above 1st."
+  },
+  {
+   "name": "Circle of Death",
+   "level": 6,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "the powder of a crushed black pearl worth at least 500 gp"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Burst negative energy through a huge sphere; Constitution save halves necrotic damage.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "8d6",
+      "type": "necrotic"
+     }
+    ],
+    "area": "60-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 222
+   },
+   "higherLevels": "Damage rises by 2d6 for each slot above 6th."
+  },
+  {
+   "name": "Circle of Power",
+   "level": 5,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (30-foot radius)",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration. up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "A 30-foot aura shields allies from hostile magic: advantage on spell saves, and successful half-damage saves take none while concentrating.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 222
+   }
+  },
+  {
+   "name": "Clairvoyance",
+   "level": 3,
+   "school": "divination",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "1 mile",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a focus worth at least 100 gp, either a jeweled horn for hearing or a glass eye for seeing"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Plant an invisible sensor miles away to see or hear through for up to 10 minutes concentrating. Needs a focus worth gold.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 223
+   }
+  },
+  {
+   "name": "Clone",
+   "level": 8,
+   "school": "necromancy",
+   "castingTime": "1 hour",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a diamond worth at least 1,000 gp and at least 1 cubic inch of flesh of the creature that is to be cloned, which the spell consumes, and a vessel worth at least 2,000 gp that has a sealable lid and is large enough to hold a Medium creature, such as a huge urn, coffin, mud-filled cyst in the ground, or crystal container filled with salt water"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Grow an inert duplicate body in a sealed vessel over 120 days as a safeguard; your soul moves there on death. Costly gems and vessel required.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 223
+   }
+  },
+  {
+   "name": "Cloud of Daggers",
+   "level": 2,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a sliver of glass"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Fill a 5-foot cube with spinning daggers; creatures inside take slashing damage while you concentrate.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "4d4",
+      "type": "slashing"
+     }
+    ],
+    "area": "5-foot cube",
+    "scaling": {
+     "perSlotLevelDice": "2d4"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 223
+   },
+   "higherLevels": "Damage rises by 2d4 for each slot above 2nd."
+  },
+  {
+   "name": "Cloudkill",
+   "level": 5,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A 20-foot poisonous fog drifts and heavily obscures; Constitution save halves poison damage each exposure while concentrating.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "5d8",
+      "type": "poison"
+     }
+    ],
+    "area": "20-foot-radius sphere",
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 223
+   },
+   "higherLevels": "Damage rises by 1d8 for each slot above 5th."
+  },
+  {
+   "name": "Color Spray",
+   "level": 1,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (15-foot cone)",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of powder or sand that is colored red, yellow, and blue"
+   },
+   "duration": "I round",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Flash dazzling light in a 15-foot cone; the weakest creatures in the rolled hit-point total are blinded.",
+   "mechanics": {
+    "area": "15-foot cone",
+    "conditions": [
+     "blinded",
+     "unconscious"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 223
+   }
+  },
+  {
+   "name": "Command",
+   "level": 1,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "1 round",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Paladin"
+   ],
+   "summary": "Speak a one-word order a creature must obey or resist with Wisdom; undead and self-harm orders fail.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "prone"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 224
+   },
+   "higherLevels": "One more target for each slot above 1st."
+  },
+  {
+   "name": "Commune",
+   "level": 5,
+   "school": "divination",
+   "castingTime": "1 minute",
+   "ritual": true,
+   "range": "SeIf",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "incense and a vial of holy or unholy water"
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Ask your deity up to three yes-or-no questions and receive true answers within a minute.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 224
+   }
+  },
+  {
+   "name": "Commune with Nature",
+   "level": 5,
+   "school": "divination",
+   "castingTime": "1 minute",
+   "ritual": true,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Become one with the wilds and learn three facts about the surrounding lands, waters, and inhabitants.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 225
+   }
+  },
+  {
+   "name": "Compelled Duel",
+   "level": 1,
+   "school": "enchantment",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "Compel a foe to face you: disadvantage against others and a Wisdom save to move away. Ends if you strike others.",
+   "mechanics": {
+    "save": "wis"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 225
+   }
+  },
+  {
+   "name": "Comprehend Languages",
+   "level": 1,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of soot and salt"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Understand any spoken tongue and read writing you touch for an hour; hidden secrets stay hidden.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 225
+   }
+  },
+  {
+   "name": "Compulsion",
+   "level": 4,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard"
+   ],
+   "summary": "Drive chosen creatures that hear you to march in a direction you dictate with bonus actions while concentrating. Wisdom save resists.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "charmed"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 225
+   }
+  },
+  {
+   "name": "Cone of Cold",
+   "level": 5,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (60-foot cone)",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a small crystal or glass cone"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Blast a 60-foot cone of cold; Constitution save halves damage, and the slain freeze solid.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "8d8",
+      "type": "cold"
+     }
+    ],
+    "area": "60-foot cone",
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 225
+   },
+   "higherLevels": "Damage rises by 1d8 for each slot above 5th."
+  },
+  {
+   "name": "Confusion",
+   "level": 4,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "three nut shells"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Twist minds in a sphere; victims act randomly or stand snarling each turn. Wisdom save resists.",
+   "mechanics": {
+    "save": "wis",
+    "area": "10-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 225
+   }
+  },
+  {
+   "name": "Conjure Animals",
+   "level": 3,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concenlration,",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Summon fey spirits as beasts of chosen number and strength to fight beside you while concentrating.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 226
+   },
+   "higherLevels": "Twice as many with a 5th-level slot, three times with 7th, four times with 9th."
+  },
+  {
+   "name": "Conjure Barrage",
+   "level": 3,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (60-foot cone)",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "one piece of ammunition or a thrown weapon"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Ranger"
+   ],
+   "summary": "Flourish a weapon to loose a 60-foot cone of duplicates; Dexterity save halves damage of the weapon's type.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "area": "60-foot cone"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 226
+   }
+  },
+  {
+   "name": "Conjure Celestial",
+   "level": 7,
+   "school": "conjuration",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Summon a celestial of challenge 4 or lower that obeys your orders while concentrating up to an hour.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 226
+   }
+  },
+  {
+   "name": "Conjure Elemental",
+   "level": 5,
+   "school": "conjuration",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "burning incense for air, soft day for earth, sulfur and phosphorus for fire, or water and sand for water"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "Call an elemental of challenge 5 or lower from matching matter; it serves while you concentrate, turning wild if control lapses.",
+   "mechanics": {
+    "area": "10-foot cube"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 226
+   },
+   "higherLevels": "Challenge rises by 1 for each slot above 5th."
+  },
+  {
+   "name": "Conjure Fey",
+   "level": 6,
+   "school": "conjuration",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Warlock"
+   ],
+   "summary": "Summon a fey creature that obeys commands not against its nature while concentrating.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 227
+   },
+   "higherLevels": "Challenge rises by 1 for each slot above 6th."
+  },
+  {
+   "name": "Conjure Minor Elementals",
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "Summon elementals of chosen number and strength to fight for you while concentrating.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 227
+   },
+   "higherLevels": "Twice as many with a 6th-level slot, three times with 8th."
+  },
+  {
+   "name": "Conjure Volley",
+   "level": 5,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "one piece of ammunition or one thrown weapon"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Ranger"
+   ],
+   "summary": "Rain hundreds of weapon duplicates in a wide cylinder; Dexterity save halves damage of the weapon's type.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "area": "40-foot-radius, 20-foot-tall cylinder"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 227
+   }
+  },
+  {
+   "name": "Conjure Woodland Beings",
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "one holly berry per creature summoned"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Summon fey of chosen number and strength to aid you while concentrating.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 227
+   },
+   "higherLevels": "Twice as many with a 6th-level slot, three times with 8th."
+  },
+  {
+   "name": "Contact Other Plane",
+   "level": 5,
+   "school": "divination",
+   "castingTime": "1 minute",
+   "ritual": true,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Question an extraplanar mind up to five times; failing the Intellect save brings psychic damage and madness.",
+   "mechanics": {
+    "save": "int",
+    "damage": [
+     {
+      "dice": "6d6",
+      "type": "psychic"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 227
+   }
+  },
+  {
+   "name": "Contagion",
+   "level": 5,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "7 days",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "Infect with a chosen disease by touch; repeated failed Constitution saves lock it in for a week, three successes purge it.",
+   "mechanics": {
+    "save": "con",
+    "conditions": [
+     "blinded",
+     "stunned"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 228
+   }
+  },
+  {
+   "name": "Contingency",
+   "level": 6,
+   "school": "evocation",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a statuette of yourself carved from ivory and decorated with gems worth at least 1,500 gp"
+   },
+   "duration": "10 days",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Store a low-level spell on yourself with a trigger; it casts itself when the circumstance occurs. Lasts 10 days.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 228
+   }
+  },
+  {
+   "name": "Continual Flame",
+   "level": 2,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "ruby dust worth 50 gp, which the spell consumes"
+   },
+   "duration": "Until dispelled",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Wizard"
+   ],
+   "summary": "Kindle a heatless, oxygen-free flame on an object that burns until dispelled. Consumes ruby dust.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 228
+   }
+  },
+  {
+   "name": "Control Water",
+   "level": 4,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "300 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a drop ofwater and a pinch of dust"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "Shape water in a huge cube: flood shores, part seas, redirect flow, or hurl a crushing wave while concentrating.",
+   "mechanics": {
+    "save": "str",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "2d8",
+      "type": "bludgeoning"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 228
+   }
+  },
+  {
+   "name": "Control Weather",
+   "level": 8,
+   "school": "transmutation",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "Self (5-mile radius)",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "burning incense and bits of earth and wood mixed in water"
+   },
+   "duration": "Concentration, up to 8 hours",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "Seize the weather for miles, shifting precipitation, temperature, and wind over minutes while concentrating outdoors.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 229
+   }
+  },
+  {
+   "name": "Cordon of Arrows",
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "5 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "four or more arrows or bolts"
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Ranger"
+   ],
+   "summary": "Enchant buried ammunition to strike intruders for piercing damage, Dexterity save avoids. Ends when spent.",
+   "mechanics": {
+    "save": "dex",
+    "damage": [
+     {
+      "dice": "1d6",
+      "type": "piercing"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 229
+   }
+  },
+  {
+   "name": "Counterspell",
+   "level": 3,
+   "school": "abjuration",
+   "castingTime": "1 reaction, which you take when you see a creature within 60 feet of you casting a spell",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": false,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Interrupt a seen spellcaster as a reaction; higher magic demands a spellcasting check.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 229
+   },
+   "higherLevels": "Stops spells of its level or lower without a check."
+  },
+  {
+   "name": "Create Food and Water",
+   "level": 3,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Paladin"
+   ],
+   "summary": "Conjure bland food and clean water to feed over a dozen people for a day.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 230
+   }
+  },
+  {
+   "name": "Create or Destroy Water",
+   "level": 1,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a drop of water if creating water or a few grains of sand if destroying it"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "Create or destroy up to 10 gallons, or shape rain and fog in a cube.",
+   "mechanics": {
+    "area": "30-foot cube"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 230
+   },
+   "higherLevels": "10 more gallons for each slot above 1st."
+  },
+  {
+   "name": "Create Undead",
+   "level": 6,
+   "school": "necromancy",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "10 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "one clay pot filled with grave dirt. one clay pot filled with brackish water, and one 150 gp black onyx stone for each corpse"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Raise corpses as ghouls at night under your command; stronger vessels with higher slots.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 230
+   },
+   "higherLevels": "Raise ghasts with a 7th-level slot, wights with 8th, mummies with 9th."
+  },
+  {
+   "name": "Creation",
+   "level": 5,
+   "school": "illusion",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a tiny piece of matter of the same type of the item you plan to create"
+   },
+   "duration": "Special",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Weave shadow into a seen object up to a 5-foot cube; rarer materials fade faster.",
+   "mechanics": {
+    "area": "5-foot cube"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 230
+   }
+  },
+  {
+   "name": "Crown of Madness",
+   "level": 2,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Charm a humanoid to strike a chosen foe each turn while you keep concentrating. Wisdom save resists.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "charmed"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 230
+   }
+  },
+  {
+   "name": "Crusader's Mantle",
+   "level": 3,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "Radiate holy power so allies nearby deal extra radiant damage with weapon hits while concentrating.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "1d4",
+      "type": "radiant"
+     }
+    ],
+    "area": "30-foot radius"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 231
+   }
+  },
+  {
+   "name": "Cure Wounds",
+   "level": 1,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Paladin",
+    "Ranger"
+   ],
+   "summary": "Touch to restore hit points; useless on undead and constructs.",
+   "mechanics": {
+    "healing": "1d8",
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 231
+   },
+   "higherLevels": "Healing rises by 1d8 for each slot above 1st."
+  },
+  {
+   "name": "Dancing Lights",
+   "level": 0,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of phosphorus or wychwood, or a glowworm"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Shape up to four torch-bright lights you can move 60 feet with a bonus action while concentrating. Linked lights stay close.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 231
+   }
+  },
+  {
+   "name": "Darkness",
+   "level": 2,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false,
+    "m": "bat fur and a drop of pitch or piece of coal"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Fill a 15-foot sphere with magical darkness that darkvision cannot pierce; cover the source to block it while concentrating.",
+   "mechanics": {
+    "area": "15-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 231
+   }
+  },
+  {
+   "name": "Darkvision",
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "either a pinch of dried carrot or an agate"
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Ranger",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Grant a touched creature darkvision out to 60 feet for 8 hours.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 231
+   }
+  },
+  {
+   "name": "Daylight",
+   "level": 3,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid",
+    "Paladin",
+    "Ranger",
+    "Sorcerer"
+   ],
+   "summary": "Kindle a 60-foot sphere of true light that moves with its object and dispels magical darkness of equal level.",
+   "mechanics": {
+    "area": "60-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 231
+   }
+  },
+  {
+   "name": "Death Ward",
+   "level": 4,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Paladin"
+   ],
+   "summary": "Ward a creature for 8 hours: the first drop to zero hit points becomes 1 instead, and instant death is negated.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 231
+   }
+  },
+  {
+   "name": "Delayed Blast Fireball",
+   "level": 7,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a tiny ball of bal guano and sulfur"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Grow a glowing bead that stores power while you concentrate, then bursts for gathered fire damage; Dexterity save halves.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "area": "20-foot-radius sphere",
+    "damage": [
+     {
+      "dice": "12d6",
+      "type": "fire"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 231
+   },
+   "higherLevels": "Base damage rises by 1d6 for each slot above 7th."
+  },
+  {
+   "name": "Demiplane",
+   "level": 8,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": false,
+    "s": true
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Open a shadowy door to a furnished 30-foot room that traps contents when it closes; recast to revisit the same plane.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 232
+   }
+  },
+  {
+   "name": "Destructive Wave",
+   "level": 5,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (30-foot radius)",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "Strike the ground with divine force: chosen foes nearby take thunder plus radiant or necrotic damage and fall prone on failed Constitution saves.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "5d6",
+      "type": "radiant"
+     },
+     {
+      "dice": "5d6",
+      "type": "necrotic"
+     },
+     {
+      "dice": "5d6",
+      "type": "thunder"
+     }
+    ],
+    "conditions": [
+     "prone"
+    ],
+    "area": "30-foot radius"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 232
+   }
+  },
+  {
+   "name": "Detect Evil and Good",
+   "level": 1,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Paladin"
+   ],
+   "summary": "Sense aberrations, celestials, elementals, fey, fiends, undead, and consecrated ground within 30 feet through most barriers while concentrating.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 232
+   }
+  },
+  {
+   "name": "Detect Magic",
+   "level": 1,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Paladin",
+    "Ranger",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Sense nearby magic and, with effort, see auras and learn schools through most barriers while concentrating.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 232
+   }
+  },
+  {
+   "name": "Detect Poison and Disease",
+   "level": 1,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a yew leaf"
+   },
+   "duration": "Concenlration,",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid",
+    "Paladin",
+    "Ranger"
+   ],
+   "summary": "Sense and identify poisons, poisonous creatures, and diseases within 30 feet through most barriers while concentrating.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 232
+   }
+  },
+  {
+   "name": "Detect Thoughts",
+   "level": 2,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a copper piece"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Read surface thoughts of a speaking creature nearby, or probe deeper with contested effort; deep probes risk discovery while concentrating.",
+   "mechanics": {
+    "save": "wis"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 232
+   }
+  },
+  {
+   "name": "Dimension Door",
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "500 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Teleport yourself and carried gear anywhere in range you can see or describe, bringing one willing companion.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "4d6",
+      "type": "force"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 234
+   }
+  },
+  {
+   "name": "Disguise Self",
+   "level": 1,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Reshape your appearance and garb for an hour; touch and inspection pierce the illusion.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 234
+   }
+  },
+  {
+   "name": "Disintegrate",
+   "level": 6,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a lodestone and a pinch of dust"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Fire a green ray for heavy force damage; Dexterity save avoids, and victims dropped to zero turn to dust.",
+   "mechanics": {
+    "save": "dex",
+    "damage": [
+     {
+      "dice": "10d6+40",
+      "type": "force"
+     }
+    ],
+    "area": "10-foot cube",
+    "scaling": {
+     "perSlotLevelDice": "3d6"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 234
+   }
+  },
+  {
+   "name": "Dispel Evil and Good",
+   "level": 5,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "holy water or powdered silver and iron"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Paladin"
+   ],
+   "summary": "Shield yourself from fey, undead, and planar foes while concentrating, or end the spell to break their hold on an ally.",
+   "mechanics": {
+    "attack": "melee",
+    "save": "cha"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 234
+   }
+  },
+  {
+   "name": "Dispel Magic",
+   "level": 3,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Paladin",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "End spells on a target outright, or test your skill against higher magic.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 235
+   },
+   "higherLevels": "Automatically ends spells of its level or lower."
+  },
+  {
+   "name": "Dissonant Whispers",
+   "level": 1,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard"
+   ],
+   "summary": "Whisper pain only one foe hears: Wisdom save or take psychic damage and flee at full speed; deafened foes resist.",
+   "mechanics": {
+    "save": "wis",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "3d6",
+      "type": "psychic"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 235
+   },
+   "higherLevels": "Damage rises by 1d6 for each slot above 1st."
+  },
+  {
+   "name": "Divination",
+   "level": 4,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "incense and a sacrificial offering appropriate to your religion, together worth at least 25 gp, which the spell consumes"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Burn an offering to ask one question about the coming week and receive a truthful, if cryptic, reply. Consumes the offering.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 235
+   }
+  },
+  {
+   "name": "Divine Favor",
+   "level": 1,
+   "school": "evocation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "Bless your weapon strikes with extra radiant damage while concentrating.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "1d4",
+      "type": "radiant"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 235
+   }
+  },
+  {
+   "name": "Divine Word",
+   "level": 7,
+   "school": "evocation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Speak creation's word: hearers suffer worse banes the fewer hit points they hold, down to instant death. Exiles weak planar foes.",
+   "mechanics": {
+    "save": "cha",
+    "conditions": [
+     "blinded",
+     "deafened",
+     "stunned"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 235
+   }
+  },
+  {
+   "name": "Dominate Beast",
+   "level": 4,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer"
+   ],
+   "summary": "Charm a beast and command it telepathically while concentrating; fighting it grants advantage to resist.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "charmed"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 235
+   }
+  },
+  {
+   "name": "Dominate Monster",
+   "level": 8,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Charm any creature and command it telepathically while concentrating up to an hour; fighting it grants advantage to resist.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "charmed"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 236
+   }
+  },
+  {
+   "name": "Dominate Person",
+   "level": 5,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Charm a humanoid and command it telepathically while concentrating; fighting it grants advantage to resist.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "charmed"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 236
+   }
+  },
+  {
+   "name": "Drawmij's Instant Summons",
+   "level": 6,
+   "school": "conjuration",
+   "castingTime": "1 minute",
+   "ritual": true,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a sapphire worth 1,000 gp"
+   },
+   "duration": "Until dispelled",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Mark an item and attune a sapphire to it; crush the gem later to summon the item to your hand across any distance.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 236
+   }
+  },
+  {
+   "name": "Dream",
+   "level": 5,
+   "school": "illusion",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "Special",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a handful of sand, a dab of ink, and a writing quill plucked from a sleeping bird"
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Enter a known sleeper's dreams as a messenger, shaping events or turning them to nightmare over 8 hours.",
+   "mechanics": {
+    "save": "wis",
+    "damage": [
+     {
+      "dice": "3d6",
+      "type": "psychic"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 237
+   }
+  },
+  {
+   "name": "Druidcraft",
+   "level": 0,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid"
+   ],
+   "summary": "Work minor nature wonders within range: foretell tomorrow's weather, bloom plants, or craft tiny harmless sensations.",
+   "mechanics": {
+    "area": "5-foot cube"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 237
+   }
+  }
+ ]
+}

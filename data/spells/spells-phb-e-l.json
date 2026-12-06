@@ -1,0 +1,3063 @@
+{
+ "unit": "spells-phb-e-l",
+ "category": "spells",
+ "books": [
+  "player-s-handbook"
+ ],
+ "expected": [
+  "Earthquake",
+  "Eldritch Blast",
+  "Elemental Weapon",
+  "Enhance Ability",
+  "Enlarge/Reduce",
+  "Ensnaring Strike",
+  "Entangle",
+  "Enthrall",
+  "Etherealness",
+  "Evard's Black Tentacles",
+  "Expeditious Retreat",
+  "Eyebite",
+  "Fabricate",
+  "Faerie Fire",
+  "False Life",
+  "Fear",
+  "Feather Fall",
+  "Feeblemind",
+  "Feign Death",
+  "Find Familiar",
+  "Find Steed",
+  "Find the Path",
+  "Find Traps",
+  "Finger of Death",
+  "Fire Bolt",
+  "Fire Shield",
+  "Fire Storm",
+  "Fireball",
+  "Flame Blade",
+  "Flame Strike",
+  "Flaming Sphere",
+  "Flesh To Stone",
+  "Fly",
+  "Fog Cloud",
+  "Forbiddance",
+  "Forcecage",
+  "Foresight",
+  "Freedom of Movement",
+  "Friends",
+  "Gaseous Form",
+  "Gate",
+  "Geas",
+  "Gentle Repose",
+  "Giant Insect",
+  "Glibness",
+  "Globe of Invulnerability",
+  "Glyph of Warding",
+  "Goodberry",
+  "Grasping Vine",
+  "Grease",
+  "Greater Invisibility",
+  "Greater Restoration",
+  "Guardian of Faith",
+  "Guards and Wards",
+  "Guidance",
+  "Guiding Bolt",
+  "Gust of Wind",
+  "Hail of Thorns",
+  "Hallow",
+  "Hallucinatory Terrain",
+  "Harm",
+  "Haste",
+  "Heal",
+  "Healing Word",
+  "Heat Metal",
+  "Hellish Rebuke",
+  "Heroes' Feast",
+  "Heroism",
+  "Hex",
+  "Hold Monster",
+  "Hold Person",
+  "Holy Aura",
+  "Hunger of Hadar",
+  "Hunter's Mark",
+  "Hypnotic Pattern",
+  "Ice Storm",
+  "Identify",
+  "Illusory Script",
+  "Imprisonment",
+  "Incendiary Cloud",
+  "Inflict Wounds",
+  "Insect Plague",
+  "Invisibility",
+  "Jump",
+  "Knock",
+  "Legend Lore",
+  "Leomund's Secret Chest",
+  "Leomund's Tiny Hut",
+  "Lesser Restoration",
+  "Levitate",
+  "Light",
+  "Lightning Arrow",
+  "Lightning Bolt",
+  "Locate Animals or Plants",
+  "Locate Creature",
+  "Locate Object",
+  "Longstrider"
+ ],
+ "entries": [
+  {
+   "name": "Earthquake",
+   "level": 8,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "500 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of dirt, a piece of rock, and a lump of clay"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "You shake a 100-foot-radius patch of ground you can see for up to a minute. The area becomes difficult terrain; concentrating creatures risk losing focus, and creatures on the ground must keep Dexterity saves or fall prone while structures can collapse.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "5d6",
+      "type": "bludgeoning"
+     }
+    ],
+    "area": "100-foot-radius circle",
+    "conditions": [
+     "prone"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 237
+   }
+  },
+  {
+   "name": "Eldritch Blast",
+   "level": 0,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Warlock"
+   ],
+   "summary": "You hurl a beam of crackling force at a creature in range. Make a ranged spell attack; on a hit it deals 1d10 force damage.",
+   "mechanics": {
+    "attack": "ranged",
+    "damage": [
+     {
+      "dice": "1d10",
+      "type": "force"
+     }
+    ],
+    "scaling": {
+     "cantripTiers": [
+      "1d10",
+      "1d10",
+      "1d10"
+     ]
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 238
+   },
+   "higherLevels": "The spell fires two beams at 5th level, three at 11th, and four at 17th."
+  },
+  {
+   "name": "Elemental Weapon",
+   "level": 3,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "A nonmagical weapon you touch becomes magical for up to an hour, gaining +1 to attack rolls and 1d4 extra damage of one chosen type: acid, cold, fire, lightning, or thunder.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 238
+   },
+   "higherLevels": "A 5th-6th level slot grants +2 to hit and 2d4 extra damage; 7th or higher grants +3 and 3d4."
+  },
+  {
+   "name": "Enhance Ability",
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "fur ar a feather from a beast"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Sorcerer"
+   ],
+   "summary": "You touch a creature and grant one animal-inspired vigor for up to an hour: advantage on checks of one ability, plus a rider such as 2d6 temporary hit points, doubled carrying, safe short falls, or doubled breath and no need to eat.",
+   "mechanics": {
+    "conditions": [
+     "incapacitated"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 238
+   },
+   "higherLevels": "You can target one more creature for each slot level above 2nd."
+  },
+  {
+   "name": "Enlarge/Reduce",
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of powdered iron"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A creature or loose object you can see grows to twice its size or shrinks to half for up to a minute. Growing adds a size category, advantage on Strength checks and saves, and 1d4 extra weapon damage; shrinking halves weight and imposes disadvantage on Strength checks.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "negates"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 238
+   }
+  },
+  {
+   "name": "Ensnaring Strike",
+   "level": 1,
+   "school": "conjuration",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Ranger"
+   ],
+   "summary": "The next weapon hit before the spell ends sprouts restraining vines. The target saves with Strength or is restrained, taking 1d6 piercing at the start of its turns until it or an ally breaks free against your save DC.",
+   "mechanics": {
+    "save": "str",
+    "damage": [
+     {
+      "dice": "1d6",
+      "type": "piercing"
+     }
+    ],
+    "conditions": [
+     "restrained"
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 238
+   },
+   "higherLevels": "The piercing damage rises by 1d6 for each slot level above 1st."
+  },
+  {
+   "name": "Entangle",
+   "level": 1,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Weeds erupt in a 20-foot square, making difficult terrain for up to a minute. Creatures inside save with Strength or are restrained until they break free against your save DC, after which the plants wilt.",
+   "mechanics": {
+    "save": "str",
+    "area": "20-foot square starting on ground",
+    "conditions": [
+     "restrained"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 239
+   }
+  },
+  {
+   "name": "Enthrall",
+   "level": 2,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Warlock"
+   ],
+   "summary": "You spin distracting words at creatures of your choice in range that can hear you. Those failing a Wisdom save have disadvantage noticing anyone but you while they hear you; the spell ends if you are silenced or incapacitated.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "charmed",
+     "incapacitated"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 239
+   }
+  },
+  {
+   "name": "Etherealness",
+   "level": 7,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Up to 8 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "You slip into the Border Ethereal for up to 8 hours, moving freely up or down at extra cost. You see the old plane in gray within 60 feet but can only affect, and be affected by, fellow Ethereal travelers.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 239
+   }
+  },
+  {
+   "name": "Evard's Black Tentacles",
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a piece of tentacle from a giant octopus or a giant squid"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Squirming tentacles fill a 20-foot square for up to a minute, making difficult terrain. Creatures entering or starting there save with Dexterity or take 3d6 bludgeoning and are restrained; the restrained can break out with Strength or Dexterity against your save DC.",
+   "mechanics": {
+    "save": "dex",
+    "damage": [
+     {
+      "dice": "3d6",
+      "type": "bludgeoning"
+     }
+    ],
+    "area": "20-foot square",
+    "conditions": [
+     "restrained"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 239
+   }
+  },
+  {
+   "name": "Expeditious Retreat",
+   "level": 1,
+   "school": "transmutation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "You move at a blurring pace for up to 10 minutes: when you cast it and each turn after, you can Dash as a bonus action.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 239
+   }
+  },
+  {
+   "name": "Eyebite",
+   "level": 6,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Your eyes become dread voids for up to a minute. Each turn you force one creature you see within 60 feet to save with Wisdom or suffer your choice of magical sleep, fear of you, or sickness; a creature that saves is immune to this casting.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "frightened",
+     "unconscious"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 239
+   }
+  },
+  {
+   "name": "Fabricate",
+   "level": 4,
+   "school": "transmutation",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "You turn raw materials you can see into a finished product of the same stuff: a Large or smaller object, or a Medium one when working metal, stone, or minerals. Quality follows the materials, and creatures or magic items cannot be made.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 240
+   }
+  },
+  {
+   "name": "Faerie Fire",
+   "level": 1,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Druid"
+   ],
+   "summary": "Light outlines every object in a 20-foot cube, and creatures there that fail a Dexterity save glow too. Attacks against lit targets have advantage while visible, and they gain no benefit from invisibility.",
+   "mechanics": {
+    "save": "dex",
+    "area": "20-foot cube",
+    "conditions": [
+     "invisible"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 240
+   }
+  },
+  {
+   "name": "False Life",
+   "level": 1,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a small amount of alcohol or distilled spirits"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Necromantic vigor grants you 1d4 + 4 temporary hit points for an hour.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 240
+   },
+   "higherLevels": "You gain 5 more temporary hit points for each slot level above 1st."
+  },
+  {
+   "name": "Fear",
+   "level": 3,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (30-foot cone)",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a white feather or the heart of a hen"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "You project pure dread in a 30-foot cone. Creatures failing a Wisdom save drop what they hold and flee by the safest route, Dashing while they see you; one that ends a turn out of your sight may save again to shake it off.",
+   "mechanics": {
+    "save": "wis",
+    "area": "30-foot cone",
+    "conditions": [
+     "frightened"
+    ],
+    "saveEffect": "negates"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 240
+   }
+  },
+  {
+   "name": "Feather Fall",
+   "level": 1,
+   "school": "transmutation",
+   "castingTime": "1 reaction, which you take when you or a creature within 60 feet of You falls",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false,
+    "m": "a sma 11feat her or piece of down"
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "As a reaction to falling, you slow up to five creatures within 60 feet to a gentle 60 feet per round. Any that lands before the minute ends takes no falling damage and lands on its feet.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 240
+   }
+  },
+  {
+   "name": "Feeblemind",
+   "level": 8,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a handful of clay,crystal, glass, or mineral spheres"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "You blast one mind you can see: 4d6 psychic damage plus an Intelligence save, or its Intellect and personality collapse to 1 with no speech, spells, or comprehension. It may retry the save every 30 days, and only powerful healing ends it early.",
+   "mechanics": {
+    "save": "int",
+    "damage": [
+     {
+      "dice": "4d6",
+      "type": "psychic"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 240
+   }
+  },
+  {
+   "name": "Feign Death",
+   "level": 3,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of graveyard dirt"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "A willing touch turns deathlike for an hour: it seems dead to eyes and divination, is blinded and still, resists all but psychic damage, and ongoing disease or poison is held in check until the spell ends.",
+   "mechanics": {
+    "conditions": [
+     "blinded",
+     "incapacitated"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 241
+   }
+  },
+  {
+   "name": "Find Familiar",
+   "level": 1,
+   "school": "conjuration",
+   "castingTime": "1 hour",
+   "ritual": true,
+   "range": "10 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "10 gp worth af charcaal, incense, and herbs that must be consumed by fire in a brass brazier"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "An hour-long rite conjures a loyal spirit in a beast form of your choice that serves, scouts through its senses, and can deliver your touch spells, though it cannot attack. Costly incense and herbs burn away in a brass brazier.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 241
+   }
+  },
+  {
+   "name": "Find Steed",
+   "level": 2,
+   "school": "conjuration",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Paladin"
+   ],
+   "summary": "Ten minutes of calling bind an unusually loyal celestial, fey, or fiend steed to your service until dismissed. It fights beside you, understands a language you speak, and returns to you across distance.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 241
+   }
+  },
+  {
+   "name": "Find the Path",
+   "level": 6,
+   "school": "divination",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a set of divinatory tools-such as bones, ivory sticks, cards, teeth, or carved runes- worth 100 gp and an object from the location you wish to find"
+   },
+   "duration": "Concentration, up to 1 day",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "You learn the shortest direct route to a familiar fixed place on your plane, sensing distance and direction for up to a day. Moving targets, vague goals, and other planes defeat the spell.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 241
+   }
+  },
+  {
+   "name": "Find Traps",
+   "level": 2,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "You instantly sense deliberately set harmful traps within 120 feet in your sight, learning the general nature of each danger but not its exact place; natural hazards do not register.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 242
+   }
+  },
+  {
+   "name": "Finger of Death",
+   "level": 7,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Negative energy grips a creature you see: 7d8 + 30 necrotic damage, halved on a successful Constitution save. A humanoid slain this way rises on your next turn as a zombie bound to your verbal orders.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "7d8+30",
+      "type": "necrotic"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 242
+   }
+  },
+  {
+   "name": "Fire Bolt",
+   "level": 0,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "You hurl a mote of flame with a ranged spell attack; on a hit it deals 1d10 fire and can set unattended flammables alight.",
+   "mechanics": {
+    "attack": "ranged"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 243
+   },
+   "higherLevels": "Damage grows to 2d10 at 5th level, 3d10 at 11th, and 4d10 at 17th."
+  },
+  {
+   "name": "Fire Shield",
+   "level": 4,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of phosphorus or a /irefly"
+   },
+   "duration": "10 minutes",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Wispy flames wreath you for 10 minutes as a warm shield resisting cold or a chill shield resisting fire. Any melee attacker within 5 feet that hits you takes 2d8 matching fire or cold damage.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "2d8",
+      "type": "fire"
+     },
+     {
+      "dice": "2d8",
+      "type": "cold"
+     }
+    ],
+    "area": "10-foot radius and dim light for an additional 10 feet"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 243
+   }
+  },
+  {
+   "name": "Fire Storm",
+   "level": 7,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid",
+    "Sorcerer"
+   ],
+   "summary": "Roaring flame fills up to ten connected 10-foot cubes you arrange in range. Creatures inside save with Dexterity or take 7d10 fire, halved on success; you may spare the plant life.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "7d10",
+      "type": "fire"
+     }
+    ],
+    "area": "up to ten 10-foot cubes"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 243
+   }
+  },
+  {
+   "name": "Fireball",
+   "level": 3,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a tiny ball of bat guano and sulfur"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A streak bursts into flame at a point you choose: creatures in a 20-foot-radius sphere save with Dexterity or take 8d6 fire, halved on success. Flames curl around corners and ignite exposed flammables.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "8d6",
+      "type": "fire"
+     }
+    ],
+    "area": "20-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 242
+   },
+   "higherLevels": "Damage rises by 1d6 for each slot level above 3rd."
+  },
+  {
+   "name": "Flame Blade",
+   "level": 2,
+   "school": "evocation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "leaf of sumae"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Druid"
+   ],
+   "summary": "A fiery scimitar fills your free hand for up to 10 minutes. You can strike with it as a melee spell attack for 3d6 fire, and resummon it with a bonus action if dropped.",
+   "mechanics": {
+    "attack": "melee",
+    "damage": [
+     {
+      "dice": "3d6",
+      "type": "fire"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 243
+   },
+   "higherLevels": "Damage rises by 1d6 for every two slot levels above 2nd."
+  },
+  {
+   "name": "Flame Strike",
+   "level": 5,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "pineh of sulfur"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "A divine column engulfs a 10-foot-radius, 40-foot-high cylinder: Dexterity save or take 4d6 fire plus 4d6 radiant, halved on success.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "4d6",
+      "type": "fire"
+     },
+     {
+      "dice": "4d6",
+      "type": "radiant"
+     }
+    ],
+    "area": "10-foot-radius 40-foot-high cylinder"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 243
+   },
+   "higherLevels": "Using a 6th-level or higher slot adds 1d6 to the fire or the radiant share for each level above 5th."
+  },
+  {
+   "name": "Flaming Sphere",
+   "level": 2,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of tallow, a pineh of brimstone, and a dusting of powdered iran"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "A 5-foot sphere of fire rolls where you direct for up to a minute. Creatures ending near it or rammed by it save with Dexterity or take 2d6 fire, halved on success; you slide it 30 feet as a bonus action.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "2d6",
+      "type": "fire"
+     }
+    ],
+    "area": "5-foot-diameter sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 243
+   },
+   "higherLevels": "Damage rises by 1d6 for each slot level above 2nd."
+  },
+  {
+   "name": "Flesh To Stone",
+   "level": 6,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of lime, water, and earth"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "You test one flesh creature against Constitution: failure restrains it as stone creeps over it, with repeated saves each turn. Three failures petrify it for the spell's duration; three successes end the spell.",
+   "mechanics": {
+    "save": "con",
+    "conditions": [
+     "petrified",
+     "restrained"
+    ],
+    "saveEffect": "negates"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 244
+   }
+  },
+  {
+   "name": "Fly",
+   "level": 3,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a wing feather from any blrd"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A willing creature you touch gains a 60-foot flying speed for up to 10 minutes, falling only if still aloft and helpless when the magic ends.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 244
+   },
+   "higherLevels": "Each slot level above 3rd lets you lift one more creature."
+  },
+  {
+   "name": "Fog Cloud",
+   "level": 1,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A 20-foot-radius sphere of thick fog centers where you choose for up to an hour, heavily obscuring all inside until a fair wind scatters it.",
+   "mechanics": {
+    "area": "20-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 244
+   },
+   "higherLevels": "The fog's radius grows by 20 feet for each slot level above 1st."
+  },
+  {
+   "name": "Forbiddance",
+   "level": 6,
+   "school": "abjuration",
+   "castingTime": "10 minutes",
+   "ritual": true,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a sprinkling of holy water, rare incense, and powdered ruby worth at least 1,000 gp"
+   },
+   "duration": "1 day",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "A day-long rite seals up to 40,000 square feet against teleportation and planar entry for a day, and chosen foes among celestials, elementals, fey, fiends, or undead take 5d10 radiant or necrotic on entering unless they speak your password. Repeated daily for a month, the ward becomes permanent.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "5d10",
+      "type": "radiant"
+     },
+     {
+      "dice": "5d10",
+      "type": "necrotic"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 244
+   }
+  },
+  {
+   "name": "Forcecage",
+   "level": 7,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "100 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "ruby dllst worth 1,500 gp"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "An invisible prison of force traps everything fully inside for an hour: a barred cage up to 20 feet across, or a sealed 10-foot box that bars matter and spells both ways. Only teleportation, planar travel, or a disintegrating effect reliably escapes it, and the ruby dust is consumed.",
+   "mechanics": {
+    "save": "cha",
+    "conditions": [
+     "invisible"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 244
+   }
+  },
+  {
+   "name": "Foresight",
+   "level": 9,
+   "school": "divination",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a hummingbird feather"
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "One minute of casting grants a willing creature eight hours of near-prescience. It cannot be surprised, rolls attacks, checks, and saves with advantage, and foes attack it with disadvantage.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 245
+   }
+  },
+  {
+   "name": "Freedom of Movement",
+   "level": 4,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a leather strap, bound around the arm or a similar appendage"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "For an hour a willing creature ignores difficult terrain, cannot have its speed cut or be paralyzed or restrained by magic, slips free of mundane bonds with a few feet of effort, and moves and fights freely underwater.",
+   "mechanics": {
+    "conditions": [
+     "grappled",
+     "paralyzed",
+     "restrained"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 245
+   }
+  },
+  {
+   "name": "Friends",
+   "level": 0,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": false,
+    "s": true,
+    "m": "a small amount of makeup applied to the face as this spell is cast"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "For up to a minute you press advantage on Charisma checks against one non-hostile creature of your choice; when the charm fades it knows you used magic and turns hostile.",
+   "mechanics": {
+    "conditions": [
+     "prone"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 245
+   }
+  },
+  {
+   "name": "Gaseous Form",
+   "level": 3,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of gauze and a wisp of smoke"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A willing creature melts into mist for up to an hour: flying slowly, slipping through cracks, resisting mundane harm, and holding advantage on Strength, Dexterity, and Constitution saves, but unable to attack or cast.",
+   "mechanics": {
+    "save": "con",
+    "conditions": [
+     "incapacitated",
+     "stunned"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 245
+   }
+  },
+  {
+   "name": "Gate",
+   "level": 9,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a diamond worth at least 5.000 gp"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "You open a 5- to 20-foot portal to another plane for up to a minute, usable only front-to-front and barred by gods from their domains. Speaking a true name yanks that creature to your side, though it owes you no obedience.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 245
+   }
+  },
+  {
+   "name": "Geas",
+   "level": 5,
+   "school": "enchantment",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "30 days",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Paladin",
+    "Wizard"
+   ],
+   "summary": "A minute of command lays a month-long charm on an understanding creature that fails a Wisdom save: each day it defies you it suffers 5d10 psychic damage. Suicidal orders break the spell, as do remove curse, greater restoration, or wish.",
+   "mechanics": {
+    "save": "wis",
+    "saveEffect": "negates",
+    "damage": [
+     {
+      "dice": "5d10",
+      "type": "psychic"
+     }
+    ],
+    "conditions": [
+     "charmed"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 245
+   },
+   "higherLevels": "Damage rises by 1d10 per slot above 5th, to at most 10d10."
+  },
+  {
+   "name": "Gentle Repose",
+   "level": 2,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of salt and one copper piece placed on each of the corpse's eyes, which must remain there for the duration"
+   },
+   "duration": "10 days",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Wizard"
+   ],
+   "summary": "Your touch holds a corpse undecayed and safe from undeath for 10 days, and that time does not count against the limits of spells that raise the dead.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 246
+   }
+  },
+  {
+   "name": "Giant Insect",
+   "level": 4,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Druid"
+   ],
+   "summary": "You swell up to ten centipedes, three spiders, five wasps, or one scorpion into giant obedient warriors for up to 10 minutes, directing them with your words until they fall or you release them.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 246
+   }
+  },
+  {
+   "name": "Glibness",
+   "level": 8,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Warlock"
+   ],
+   "summary": "For an hour every Charisma check you make can use a 15 on the die, and any magic probing your honesty reports that you speak truth.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 246
+   }
+  },
+  {
+   "name": "Globe of Invulnerability",
+   "level": 6,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (10-foot radius)",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a glass or crystal bead that shatters when the spell ends"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A shimmering 10-foot barrier hovers around you for up to a minute, and spells of 5th level or lower cast from outside cannot touch anyone or anything inside.",
+   "mechanics": {
+    "area": "10-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 246
+   },
+   "higherLevels": "Each slot level above 6th lets the barrier stop spells one level higher."
+  },
+  {
+   "name": "Glyph of Warding",
+   "level": 3,
+   "school": "abjuration",
+   "castingTime": "1 hour",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "incense and powdered diamond worth at least 200 gp. which the spell consumes"
+   },
+   "duration": "Until dispelled or triggered",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Wizard"
+   ],
+   "summary": "An hour of inscribing hides a triggered ward on a surface or inside an object, lasting until dispelled or sprung. It erupts for 5d8 elemental damage in a 20-foot sphere or unleashes a stored spell of 3rd level or lower on whoever trips it.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "5d8",
+      "type": "acid"
+     },
+     {
+      "dice": "5d8",
+      "type": "cold"
+     },
+     {
+      "dice": "5d8",
+      "type": "fire"
+     },
+     {
+      "dice": "5d8",
+      "type": "lightning"
+     },
+     {
+      "dice": "5d8",
+      "type": "thunder"
+     }
+    ],
+    "conditions": [
+     "invisible"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 246
+   },
+   "higherLevels": "Explosive damage rises by 1d8 per slot above 3rd, and a spell glyph can hold a spell up to the slot's own level."
+  },
+  {
+   "name": "Goodberry",
+   "level": 1,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a sprig of mistleloe"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Ten magic berries bloom in your hand: each restores 1 hit point and feeds a creature for a day, but the magic fades after 24 hours.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 247
+   }
+  },
+  {
+   "name": "Grasping Vine",
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "A bonus action conjures a lashing vine within 30 feet for up to a minute. On casting and each turn after you can whip it at a creature near it, dragging it 20 feet closer on a failed Dexterity save.",
+   "mechanics": {
+    "save": "dex"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 247
+   }
+  },
+  {
+   "name": "Grease",
+   "level": 1,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bil of pork rind or butter"
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Slick grease coats a 10-foot square for a minute, making difficult ground where creatures must save with Dexterity or fall prone, again whenever they enter or end a turn there.",
+   "mechanics": {
+    "save": "dex",
+    "conditions": [
+     "prone"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 247
+   }
+  },
+  {
+   "name": "Greater Invisibility",
+   "level": 4,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "You or a touched creature vanishes completely for up to a minute, staying unseen even while attacking or casting.",
+   "mechanics": {
+    "conditions": [
+     "invisible"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 247
+   }
+  },
+  {
+   "name": "Greater Restoration",
+   "level": 5,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "diamond dusl worlh aI leasl 100 gp, which the spell consumes"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "A touch ends a major affliction: one charm or petrification, curse, ability-score or hit-point reduction, or drop of a carrier to 0 hit points cures exhaustion.",
+   "mechanics": {
+    "conditions": [
+     "charmed"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 247
+   }
+  },
+  {
+   "name": "Guardian of Faith",
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "A spectral guardian with sword and shield hovers for 8 hours. The first hostile creature each turn to close within 10 feet saves with Dexterity or takes 20 radiant damage, halved on success; the guardian dissolves after dealing 60 damage total.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "20",
+      "type": "radiant"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 247
+   }
+  },
+  {
+   "name": "Guards and Wards",
+   "level": 6,
+   "school": "abjuration",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "burning incense, a small measure of brimstone and oil, a knotled string, a small amount of umber hulk blood, and a small silver rod worth at least 10 gp"
+   },
+   "duration": "24 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "Ten minutes of warding seals up to 2,500 square feet of stronghold for a day: fogged corridors that mislead, locked and disguised doors, webbed stairs, plus your pick of lights, whispering mouths, stinking vapors, wind, or a suggestion trap. A spoken password grants immunity, and year-long casting makes it permanent.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 249
+   }
+  },
+  {
+   "name": "Guidance",
+   "level": 0,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "A touch of foresight lets one willing creature add a d4 to a single ability check within the next minute.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 249
+   }
+  },
+  {
+   "name": "Guiding Bolt",
+   "level": 1,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 round",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "A bolt of light streaks to a foe with a ranged spell attack for 4d6 radiant, and the next attack against that glimmering target before your next turn ends has advantage.",
+   "mechanics": {
+    "attack": "ranged",
+    "damage": [
+     {
+      "dice": "4d6",
+      "type": "radiant"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 249
+   },
+   "higherLevels": "Damage rises by 1d6 for each slot level above 1st."
+  },
+  {
+   "name": "Gust of Wind",
+   "level": 2,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (60-foot line)",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a legume seed"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A 60-foot line of gale blasts from you for up to a minute, hurling creatures that fail Strength saves 15 feet back, doubling the cost of approaching steps, and scattering vapors and open flames.",
+   "mechanics": {
+    "save": "str",
+    "saveEffect": "negates"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 249
+   }
+  },
+  {
+   "name": "Hail of Thorns",
+   "level": 1,
+   "school": "conjuration",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Ranger"
+   ],
+   "summary": "Your next ranged weapon hit bursts into thorns: the target and everyone within 5 feet save with Dexterity or take 1d10 piercing, halved on success.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 250
+   },
+   "higherLevels": "Damage rises by 1d10 per slot above 1st, to at most 6d10."
+  },
+  {
+   "name": "Hallow",
+   "level": 5,
+   "school": "evocation",
+   "castingTime": "24 hours",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "herbs, oils, and incense worth at least 1,000 gp, which the spell consumes"
+   },
+   "duration": "Until dispelled",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "A day of rites hallows a 60-foot radius until dispelled, barring celestials, elementals, fey, fiends, and undead and shielding minds inside from their charm, fear, and possession. You may also lay a lasting blessing or blight upon the ground.",
+   "mechanics": {
+    "save": "cha",
+    "conditions": [
+     "frightened"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 250
+   }
+  },
+  {
+   "name": "Hallucinatory Terrain",
+   "level": 4,
+   "school": "illusion",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "300 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a stone, a twig, and a bit of green plant"
+   },
+   "duration": "24 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Ten minutes of weaving make a 150-foot cube of wild land look, sound, and smell like another natural terrain for a day. Touch and close study can betray it, since the ground itself never changes.",
+   "mechanics": {
+    "area": "150-foot cube"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 250
+   }
+  },
+  {
+   "name": "Harm",
+   "level": 6,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "Disease grips a creature you see: 14d6 necrotic on a failed Constitution save, halved on success, never dropping it below 1 hit point. Failure also shrinks its hit-point maximum by the damage taken for an hour.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "14d6",
+      "type": "necrotic"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 250
+   }
+  },
+  {
+   "name": "Haste",
+   "level": 3,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a shaving of licorice root"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A willing creature doubles its speed, gains +2 AC and advantage on Dexterity saves, and takes an extra limited action each turn for up to a minute. When the rush ends it stands drained and helpless until its next turn.",
+   "mechanics": {
+    "save": "dex"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 251
+   }
+  },
+  {
+   "name": "Heal",
+   "level": 6,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "Living flesh you see knits for 70 hit points, and blindness, deafness, and disease fall away. Constructs and undead gain nothing.",
+   "mechanics": {
+    "healing": "70"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 251
+   },
+   "higherLevels": "Healing grows by 10 for each slot level above 6th."
+  },
+  {
+   "name": "Healing Word",
+   "level": 1,
+   "school": "evocation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "A bonus-action prayer restores 1d4 plus your magic's strength to a creature you see, though never to the undead or constructs.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 251
+   },
+   "higherLevels": "Healing grows by 1d4 for each slot level above 1st."
+  },
+  {
+   "name": "Heat Metal",
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a piece of iron and a flame"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Druid"
+   ],
+   "summary": "A metal object you see glows red-hot: 2d8 fire to whoever touches it, repeated with your bonus action each turn. A holder that takes the burns saves with Constitution or drops it, else strikes and labors with disadvantage.",
+   "mechanics": {
+    "save": "con",
+    "damage": [
+     {
+      "dice": "2d8",
+      "type": "fire"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 251
+   }
+  },
+  {
+   "name": "Hellish Rebuke",
+   "level": 1,
+   "school": "evocation",
+   "castingTime": "1 reaction, which you take in response to being damaged by a creature within 60 feet of you that you can see",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Warlock"
+   ],
+   "summary": "As a reaction to taking harm, you wreathe your attacker in flame: Dexterity save or 2d10 fire, halved on success.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "2d10",
+      "type": "fire"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d10"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 251
+   },
+   "higherLevels": "Damage rises by 1d10 for each slot level above 1st."
+  },
+  {
+   "name": "Heroes' Feast",
+   "level": 6,
+   "school": "conjuration",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a gem-encrusted bowl worth at least 1,000 gp, which the spell consumes"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric",
+    "Druid"
+   ],
+   "summary": "Ten minutes and a precious bowl conjure an hour-long feast for twelve. Diners are cured of poison and disease, immune to poison and fear, hold advantage on Wisdom saves, and gain 2d10 to their maximum and current vigor for a day.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "frightened"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 251
+   }
+  },
+  {
+   "name": "Heroism",
+   "level": 1,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Paladin"
+   ],
+   "summary": "A willing touch fills a creature with courage for up to a minute: it cannot be frightened and gains your magic's strength in temporary vigor at the start of each of its turns.",
+   "mechanics": {
+    "conditions": [
+     "frightened"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 251
+   },
+   "higherLevels": "Each slot level above 1st lets you hearten one more creature."
+  },
+  {
+   "name": "Hex",
+   "level": 1,
+   "school": "enchantment",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "the petrified eye of a newt"
+   },
+   "duration": "Concentration. up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Warlock"
+   ],
+   "summary": "You curse a creature you see for up to an hour: your hits deal 1d6 extra necrotic, and it holds disadvantage on checks with one ability of your choice. If it falls, you can shift the curse to a new foe.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 252
+   },
+   "higherLevels": "A 3rd-4th level slot stretches the curse to 8 hours; 5th or higher stretches it to a full day."
+  },
+  {
+   "name": "Hold Monster",
+   "level": 5,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a small. straight piece of iron"
+   },
+   "duration": "Concentration. up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A creature you see must save with Wisdom or stand paralyzed, though the unliving are immune. It may retry the save at the end of each of its turns.",
+   "mechanics": {
+    "save": "wis",
+    "saveEffect": "negates",
+    "conditions": [
+     "paralyzed"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 252
+   },
+   "higherLevels": "Each slot level above 5th lets you grip one more creature within 30 feet of another."
+  },
+  {
+   "name": "Hold Person",
+   "level": 2,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a small, straight piece of iron"
+   },
+   "duration": "Concentration. up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A humanoid you see must save with Wisdom or stand paralyzed, retrying the save at the end of each of its turns.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "paralyzed"
+    ],
+    "saveEffect": "negates"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 252
+   },
+   "higherLevels": "Each slot level above 2nd lets you grip one more humanoid within 30 feet of another."
+  },
+  {
+   "name": "Holy Aura",
+   "level": 8,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a tiny reliquary worth at least 1,000 gp containing a sacred relic, such as a scrap of cloth from a saint's robe or a piece of parchment from a religious text"
+   },
+   "duration": "Concentration. up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Radiance wraps chosen creatures around you for up to a minute: advantage on all saves and disadvantage to their attackers. A fiend or undead that lands a melee blow must save with Constitution or be blinded until the light fades.",
+   "mechanics": {
+    "save": "con",
+    "area": "30-foot radius",
+    "conditions": [
+     "blinded"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 252
+   }
+  },
+  {
+   "name": "Hunger of Hadar",
+   "level": 3,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pickled octopus tentacle"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Warlock"
+   ],
+   "summary": "You open a 20-foot sphere of lightless, whispering cold that blinds all fully inside and tangles movement. Creatures starting there take 2d6 cold, and those ending there save with Dexterity or suffer 2d6 acid from unseen tentacles.",
+   "mechanics": {
+    "save": "dex",
+    "damage": [
+     {
+      "dice": "2d6",
+      "type": "cold"
+     },
+     {
+      "dice": "2d6",
+      "type": "acid"
+     }
+    ],
+    "area": "20-foot-radius sphere",
+    "conditions": [
+     "blinded"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 252
+   }
+  },
+  {
+   "name": "Hunter's Mark",
+   "level": 1,
+   "school": "divination",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Ranger"
+   ],
+   "summary": "You mark quarry you see for up to an hour: your weapon hits deal 1d6 extra damage and you track it with advantage. If it falls, you can shift the mark to new prey.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 252
+   },
+   "higherLevels": "A 3rd-4th level slot stretches the mark to 8 hours; 5th or higher stretches it to a full day."
+  },
+  {
+   "name": "Hypnotic Pattern",
+   "level": 3,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": false,
+    "s": true,
+    "m": "a glowing stick of incense or a crystal viaI filled with phosphorescent material"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Colors twist through a 30-foot cube, and all who see them save with Wisdom or stand charmed, helpless, and still. Pain or a comrade's shaking hand breaks the trance.",
+   "mechanics": {
+    "save": "wis",
+    "area": "30-foot cube",
+    "conditions": [
+     "charmed",
+     "incapacitated"
+    ],
+    "saveEffect": "negates"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 253
+   }
+  },
+  {
+   "name": "Ice Storm",
+   "level": 4,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "300 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of dust and a few drops of water"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Hail pounds a 20-foot-radius, 40-foot-high cylinder: Dexterity save or 2d8 bludgeoning plus 4d6 cold, halved on success, and the ground stays treacherous until your next turn ends.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "2d8",
+      "type": "bludgeoning"
+     },
+     {
+      "dice": "4d6",
+      "type": "cold"
+     }
+    ],
+    "area": "20-foot-radius 40-foot-high cylinder",
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 253
+   },
+   "higherLevels": "The bludgeoning share rises by 1d8 for each slot level above 4th."
+  },
+  {
+   "name": "Identify",
+   "level": 1,
+   "school": "divination",
+   "castingTime": "1 minute",
+   "ritual": true,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pearl worth at least 100 gp and an owl feather"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "A minute of handling reveals a touched object's magic: its powers, use, attunement, charges, and any spells upon it or that made it. Touched creatures likewise betray what magic currently grips them.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 253
+   }
+  },
+  {
+   "name": "Illusory Script",
+   "level": 1,
+   "school": "illusion",
+   "castingTime": "1 minute",
+   "ritual": true,
+   "range": "Touch",
+   "components": {
+    "v": false,
+    "s": true,
+    "m": "a lead-based ink worlh alleast 10 gp, which the spell consumes"
+   },
+   "duration": "10 days",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "You ink a page with a ten-day illusion: chosen readers see your true hand and meaning while all others see gibberish or a false message you plant. Dispelling exposes the real words beneath.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 253
+   }
+  },
+  {
+   "name": "Imprisonment",
+   "level": 9,
+   "school": "abjuration",
+   "castingTime": "1 minute",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a vellum depiclion or a carved staluette in lhe likeness of the larget, and a special componenllhal varies according lo lhe version of lhe spell you choose, worth at least 500 gp per Hit Die of lhe target"
+   },
+   "duration": "Until dispelled",
+   "concentration": false,
+   "classes": [
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A costly effigy binds a creature you see that fails a Wisdom save until dispelled: it neither eats, breathes, nor ages, and no divination can find it. You choose the prison's shape, from deep burial to gem-bound slumber.",
+   "mechanics": {
+    "save": "wis",
+    "conditions": [
+     "restrained"
+    ],
+    "saveEffect": "negates"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 253
+   }
+  },
+  {
+   "name": "Incendiary Cloud",
+   "level": 8,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A 20-foot sphere of ember-shot smoke chokes the field for up to a minute, heavily obscuring all within. Creatures appearing, entering, or ending there save with Dexterity or take 10d8 fire, halved on success, as the cloud crawls away from you.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "area": "20-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 254
+   }
+  },
+  {
+   "name": "Inflict Wounds",
+   "level": 1,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Cleric"
+   ],
+   "summary": "Your touch channels rot through a melee spell attack for 3d10 necrotic on a hit.",
+   "mechanics": {
+    "attack": "melee",
+    "damage": [
+     {
+      "dice": "3d10",
+      "type": "necrotic"
+     }
+    ],
+    "scaling": {
+     "perSlotLevelDice": "1d10"
+    }
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 254
+   },
+   "higherLevels": "Damage rises by 1d10 for each slot level above 1st."
+  },
+  {
+   "name": "Insect Plague",
+   "level": 5,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "300 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a few grains of sugar, some kernels of grain, and a smear of fat"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Druid",
+    "Sorcerer"
+   ],
+   "summary": "Locusts swarm a 20-foot sphere for up to 10 minutes, lightly veiling and tangling it. Creatures appearing, entering, or ending there save with Constitution or take 4d10 piercing, halved on success.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "4d10",
+      "type": "piercing"
+     }
+    ],
+    "area": "20-foot-radius sphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 255
+   },
+   "higherLevels": "Damage rises by 1d10 for each slot level above 5th."
+  },
+  {
+   "name": "Invisibility",
+   "level": 2,
+   "school": "illusion",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "an eyelash encased in gum arabic"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A touch turns a creature unseen with all it wears for up to an hour, until it attacks or casts.",
+   "mechanics": {
+    "conditions": [
+     "invisible"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 255
+   },
+   "higherLevels": "Each slot level above 2nd lets you vanish one more creature."
+  },
+  {
+   "name": "Jump",
+   "level": 1,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a grasshopper's hind leg"
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Ranger",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A touch triples one creature's jumping reach for a minute.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 255
+   }
+  },
+  {
+   "name": "Knock",
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "You spring open a stuck, barred, or locked object you see, one lock at a time, and suppress an arcane lock for 10 minutes, but the spell booms a knock heard 300 feet away.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 255
+   }
+  },
+  {
+   "name": "Legend Lore",
+   "level": 5,
+   "school": "divination",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "incense worth at least 250 gp, which the spell consumes, and four ivory strips worth at least 50 gp each"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Wizard"
+   ],
+   "summary": "Ten minutes and burnt offerings draw up the significant tales of a legendary person, place, or thing you name; the more you already know, the truer and deeper the telling, though it may speak in riddles.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 255
+   }
+  },
+  {
+   "name": "Leomund's Secret Chest",
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "an exquisite chest, 3 feet by 2 feet by 2 feet, constructed from rare materiaIs worth at least 5,000 gp, and a Tiny replica made from the same materiais worth at least 50 gp"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "You stash a fitted chest and its goods on the Ethereal Plane, recalling it to an empty patch beside you or banishing it again with a touch on its tiny replica.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 255
+   }
+  },
+  {
+   "name": "Leomund's Tiny Hut",
+   "level": 3,
+   "school": "evocation",
+   "castingTime": "1 minute",
+   "ritual": true,
+   "range": "Self (10-foot-radius hemisphere)",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a small crystal bead"
+   },
+   "duration": "8 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Wizard"
+   ],
+   "summary": "A minute of ritual raises an immobile dome of force for 8 hours sheltering you and nine companions; those inside pass freely while all else, including spells, is barred. Leaving ends the spell for you.",
+   "mechanics": {
+    "area": "10-foot-radius hemisphere"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 256
+   }
+  },
+  {
+   "name": "Lesser Restoration",
+   "level": 2,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Paladin",
+    "Ranger"
+   ],
+   "summary": "A touch ends one disease or one blinding, deafening, paralyzing, or poisoning affliction.",
+   "mechanics": {
+    "conditions": [
+     "blinded",
+     "deafened",
+     "paralyzed",
+     "poisoned"
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 256
+   }
+  },
+  {
+   "name": "Levitate",
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "either a small leather loop or a pieee of golden wire bent into a eup shape with a long shank on one end"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A creature or smallish object you see floats up to 20 feet and hangs for up to 10 minutes, drifting only by pushing off solid things while you may raise or lower it on your turn. The unwilling resist with Constitution.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "negates"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 256
+   }
+  },
+  {
+   "name": "Light",
+   "level": 0,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": false,
+    "m": "a firelly or phosphorescent moss"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "An object you touch glows for an hour, bright for 20 feet and dim for 20 more, in any color you like; cover it to hide the shine. A hostile bearer may save with Dexterity to refuse the mark.",
+   "mechanics": {
+    "save": "dex",
+    "area": "20-foot radius and dim light for an additional 20 feet",
+    "saveEffect": "negates"
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 256
+   }
+  },
+  {
+   "name": "Lightning Arrow",
+   "level": 3,
+   "school": "transmutation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Ranger"
+   ],
+   "summary": "Your next ranged weapon shot becomes lightning: the target takes 4d8 instead of its normal harm, halved on a miss, and all within 10 feet save with Dexterity or take 2d8 lightning, halved on success.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "4d8",
+      "type": "lightning"
+     },
+     {
+      "dice": "2d8",
+      "type": "lightning"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 256
+   },
+   "higherLevels": "Both the strike and the splash gain 1d8 for each slot level above 3rd."
+  },
+  {
+   "name": "Lightning Bolt",
+   "level": 3,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (100-foot line)",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of fur and a rod of amber, erystal, or glass"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Lightning rakes a 100-foot line: Dexterity save or 8d6 lightning, halved on success, and exposed flammables catch fire.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "8d6",
+      "type": "lightning"
+     }
+    ]
+   },
+   "source": {
+    "book": "player-s-handbook",
+    "page": 256
+   },
+   "higherLevels": "Damage rises by 1d6 for each slot level above 3rd."
+  },
+  {
+   "name": "Locate Animals or Plants",
+   "level": 2,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": true,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit af fur from a bloodhound"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "You learn the direction and distance to the nearest beast or plant of a named kind within 5 miles, if any walks or grows there.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 257
+   }
+  },
+  {
+   "name": "Locate Creature",
+   "level": 4,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of fur fram a bloodhound"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Paladin",
+    "Ranger",
+    "Wizard"
+   ],
+   "summary": "You sense the direction and travel of a familiar creature or the nearest of a known kind within 1,000 feet for up to an hour, unless it wears a new shape, hides behind running water, or has left your plane.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 257
+   }
+  },
+  {
+   "name": "Locate Object",
+   "level": 2,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a farked twig"
+   },
+   "duration": "Cancentration, up to 10 minutes",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Paladin",
+    "Ranger",
+    "Wizard"
+   ],
+   "summary": "You sense the direction and travel of a familiar object or the nearest of a known kind within 1,000 feet for up to 10 minutes, unless lead bars the path.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 257
+   }
+  },
+  {
+   "name": "Longstrider",
+   "level": 1,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of dirt"
+   },
+   "duration": "1 hour",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Ranger",
+    "Wizard"
+   ],
+   "summary": "A touch lends a creature 10 extra feet of speed for an hour.",
+   "mechanics": {},
+   "source": {
+    "book": "player-s-handbook",
+    "page": 257
+   },
+   "higherLevels": "Each slot level above 1st lets you quicken one more creature."
+  }
+ ]
+}

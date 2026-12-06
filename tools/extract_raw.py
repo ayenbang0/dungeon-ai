@@ -1,10 +1,10 @@
 """Dump every source PDF to raw/<slug>/pages.jsonl (one JSON object per page, with text blocks
 carrying bbox/font-size/bold) and raw/<slug>/text.txt (page-delimited plain text).
-Contract: reads games/DnD-Books-main (read-only); writes only under games/dungeon-gm/raw/.
+Contract: reads ./sources (a copy of the 19 source PDFs, read-only); writes only under ./raw/.
 Raises if any page yields no text (would require OCR)."""
 import pymupdf, glob, os, json, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-SRC = os.path.abspath(os.path.join(ROOT, "..", "DnD-Books-main"))
+SRC = os.path.join(ROOT, "sources")
 def slug(path):
     s = os.path.splitext(os.path.basename(path))[0]
     s = re.sub(r"^D&D 5E - ", "", s)

@@ -1,0 +1,24 @@
+{
+ "status": "PARTIAL. Verified against raw/waterdeep-dragon-heist pages 6-8 and 61-75 only. All other sections are NOT yet extracted. See tools/extract/notes/campaigns-dragon-heist.md.",
+ "page_convention": "Contents numbers are printed page numbers; PDF page = printed + 1 (verified: Chapter 1 heading is on PDF 22, printed 21).",
+ "premise": "A treasure hunt for half a million gold dragons hidden in a dwarf-built vault in Waterdeep. A magic-proof vault is guarded by Aurinax, an adult gold dragon. The Stone of Golorr, an aboleth transformed into an object, knows the vault's location. Volo's missing-friend quest opens the hunt, and the party races rival villains for the gold.",
+ "premise_pages": [6, 7],
+ "villains": [
+  {"name": "Xanathar", "role": "Beholder crime lord; main villain when spring is chosen.", "chapter": "Ch. 5: Spring Madness"},
+  {"name": "Cassalanter family", "role": "Asmodeus-worshiping noble family; main villain when summer is chosen.", "chapter": "Ch. 6: Hell of a Summer"},
+  {"name": "Jarlaxle Baenre", "role": "Drow swashbuckler (Bregan D'aerthe); main villain when autumn is chosen.", "chapter": "Ch. 7: Maestro's Fall"},
+  {"name": "Manshoon", "role": "Clone of a Zhentarim founder; main villain when winter is chosen.", "chapter": "Ch. 8: Winter Wizardry"}
+ ],
+ "encounters": {
+  "enc-1-alley": {
+   "title": "Encounter 1: Alley",
+   "page": 62,
+   "seasons": {
+    "spring": {"monsters": [["kobold", 8], ["bugbear", 1], ["intellect devourer", 1]], "summary": "Eight kobolds disguised as children in troll masks attack with the bugbear Morga, who waits halfway down the alley, and a hidden intellect devourer. Five squares contain bear traps (DC 10 Dex save, 3 (1d6) slashing damage, restrained)."},
+    "summer": {"monsters": [["bearded devil", 1], ["imp", 3]], "summary": "A hire-coach stands in the alley with Willifort, a doppelganger posing as an elderly tiefling. A bearded devil disguised as a bodyguard and three invisible imps guard it."},
+    "winter": {"monsters": [["bugbear", 5]], "summary": "Five bugbears climb out of a sewer grate in a dead-end side alley and attack during the blizzard. Zhent safe-house occupants Avareen Windrivver and Zorbog Jyarkoth fight nearby."}
+   },
+   "pages": [62, 63, 64, 65]
+  }
+ }
+}

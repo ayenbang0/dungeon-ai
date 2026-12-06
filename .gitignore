@@ -3,3 +3,5 @@ raw/
 dist/
 *.tgz
 .env
+raw/_img/
+raw/_img/

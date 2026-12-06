@@ -1,0 +1,1955 @@
+{
+ "unit": "subclasses-tasha",
+ "category": "subclasses",
+ "books": [
+  "tasha-s-cauldron-of-everything"
+ ],
+ "expected": [
+  "Aberrant Mind",
+  "Alchemist",
+  "Armorer",
+  "Artillerist",
+  "Battle Smith",
+  "Bladesinging",
+  "Circle of Spores",
+  "Circle of Stars",
+  "Circle of Wildfire",
+  "Clockwork Soul",
+  "College of Creation",
+  "College of Eloquence",
+  "Fey Wanderer",
+  "Oath of Glory",
+  "Oath of the Watchers",
+  "Order Domain",
+  "Order of Scribes",
+  "Path of the Beast",
+  "Path of Wild Magic",
+  "Peace Domain",
+  "Phantom",
+  "Psi Warrior",
+  "Rune Knight",
+  "Soulknife",
+  "Swarmkeeper",
+  "The Fathomless",
+  "The Genie",
+  "Twilight Domain",
+  "Way of Mercy",
+  "Way of the Astral Self"
+ ],
+ "entries": [
+  {
+   "name": "Aberrant Mind",
+   "className": "Sorcerer",
+   "summary": "Aberrant Minds channel alien psionic influence, speaking mind to mind, casting mind-magic on sorcery points without words or gestures, resisting psychic assaults, warping their flesh, and imploding space itself.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 67
+   },
+   "features": [
+    {
+     "level": 1,
+     "name": "Psionic Spells",
+     "text": "You learn listed spells at 1st, 3rd, 5th, 7th, and 9th level that count as sorcerer spells without counting against known spells; on each sorcerer level, swap one for another divination or enchantment spell from the sorcerer, warlock, or wizard list."
+    },
+    {
+     "level": 1,
+     "name": "Telepathic Speech",
+     "text": "As a bonus action, link minds with a creature you see within 30 feet to speak telepathically across miles equal to your Charisma modifier for sorcerer-level minutes, ending early on incapacitation, death, or a new link."
+    },
+    {
+     "level": 6,
+     "name": "Psionic Sorcery",
+     "text": "Cast your Psionic Spells with sorcery points equal to the spell's level instead of a slot, requiring no verbal, somatic, or unconsumed material components."
+    },
+    {
+     "level": 6,
+     "name": "Psychic Defenses",
+     "text": "You resist psychic damage and have advantage on saves against being charmed or frightened."
+    },
+    {
+     "level": 14,
+     "name": "Revelation in Flesh",
+     "text": "As a bonus action, spend sorcery points to transform for 10 minutes, gaining per point: sight of invisible creatures within 60 feet, hovering flight at walking speed, doubled swim speed with water breathing, or oozing through 1-inch gaps and escaping grapples for 5 feet of movement."
+    },
+    {
+     "level": 18,
+     "name": "Warping Implosion",
+     "text": "As an action, teleport to an unoccupied space within 120 feet; creatures within 30 feet of your departure save on Strength or take 3d10 force damage (half on success) and are dragged adjacent. Once per long rest or for 5 sorcery points."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "arms of hadar",
+      "dissonant whispers",
+      "mind sliver"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "calm emotions",
+      "detect thoughts"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "hunger of hadar",
+      "sending"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "evard's black tentacles",
+      "summon aberration"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "rary's telepathic bond",
+      "telekinesis"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Alchemist",
+   "className": "Artificer",
+   "summary": "Alchemists mix reagents into elixirs that heal, hasten, protect, embolden, or transform drinkers. They empower healing and acid, fire, necrotic, or poison spells, share restorative reagents, and ultimately resist poisons while casting greater restoration and heal through their supplies.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 15
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Tool Proficiency",
+     "text": "You gain proficiency with alchemist's supplies. If you already have it, you gain proficiency with another type of artisan's tools of your choice instead."
+    },
+    {
+     "level": 3,
+     "name": "Alchemist Spells",
+     "text": "You always have your specialist spells prepared once you reach the listed artificer level. They count as artificer spells for you but don't count against the number you can prepare."
+    },
+    {
+     "level": 3,
+     "name": "Experimental Elixir",
+     "text": "After a long rest you produce one random elixir in a touched flask: heal 2d4 plus Intelligence modifier, plus 10 feet speed for 1 hour, plus 1 AC for 10 minutes, add a d4 to attacks and saves for 1 minute, 10-foot flight for 10 minutes, or an alter self transformation for 10 minutes. You can brew extras by spending spell slots of 1st level or higher and choosing effects; you make two at 6th level and three at 15th. Elixirs last until drunk or your next long rest."
+    },
+    {
+     "level": 5,
+     "name": "Alchemical Savant",
+     "text": "When you cast a spell using alchemist's supplies as its focus, add your Intelligence modifier to one roll that restores hit points or deals acid, fire, necrotic, or poison damage."
+    },
+    {
+     "level": 9,
+     "name": "Restorative Reagents",
+     "text": "Drinkers of your elixirs gain 2d6 plus Intelligence modifier temporary hit points. You can cast lesser restoration without a slot or preparation using your supplies, a number of times equal to your Intelligence modifier per long rest."
+    },
+    {
+     "level": 15,
+     "name": "Chemical Mastery",
+     "text": "You gain resistance to acid and poison damage and immunity to the poisoned condition. Using your supplies as a focus, you can cast greater restoration and heal each without a slot, preparation, or material components, once per long rest per spell."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "healing word",
+      "ray of sickness"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "flaming sphere",
+      "melf's acid arrow"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "gaseous form",
+      "mass healing word"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "blight",
+      "death ward"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "cloudkill",
+      "raise dead"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Armorer",
+   "className": "Artificer",
+   "summary": "Armorers fuse magic into a suit of Arcane Armor that becomes a second skin, choosing a front-line Guardian model with thunder gauntlets or a stealthy Infiltrator model with a lightning launcher, striking twice and perfecting the armor's defenses.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 16
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Tools of the Trade",
+     "text": "You gain proficiency with heavy armor and smith's tools, or another artisan's tools if you already have that proficiency."
+    },
+    {
+     "level": 3,
+     "name": "Armorer Spells",
+     "text": "You always have your specialist spells prepared once you reach the listed level. They count as artificer spells but don't count against your prepared number."
+    },
+    {
+     "level": 3,
+     "name": "Arcane Armor",
+     "text": "As an action with smith's tools in hand, you turn worn armor into Arcane Armor: it loses Strength requirements for you, serves as your spellcasting focus, can't be removed against your will, covers your whole body with a retractable helmet, replaces missing limbs, and is donned or doffed as an action until you wear other armor or die."
+    },
+    {
+     "level": 3,
+     "name": "Armor Model",
+     "text": "When you finish a short or long rest with smith's tools, choose Guardian or Infiltrator. Your attacks with the model's weapon use Intelligence for attack and damage. Guardian gauntlets deal 1d8 thunder, impose disadvantage on targets attacking others, and grant temporary hit points equal to your level as a bonus action. Infiltrator gains a 90/300-foot lightning launcher dealing 1d6 lightning plus 1d6 once per turn, plus 5 feet speed, and advantage on Stealth."
+    },
+    {
+     "level": 5,
+     "name": "Extra Attack",
+     "text": "You can attack twice instead of once when you take the Attack action."
+    },
+    {
+     "level": 9,
+     "name": "Armor Modifications",
+     "text": "Your Arcane Armor counts as four separate items for infusions (chest, boots, helmet, weapon), each bearing one infusion, and you can infuse two additional items that must be part of the armor."
+    },
+    {
+     "level": 15,
+     "name": "Perfected Armor",
+     "text": "Guardian: when a Huge or smaller creature ends its turn within 30 feet, use your reaction to pull it up to 30 feet toward you on a failed Strength save, and attack it in melee if it lands within 5 feet. Infiltrator: targets hit by your launcher glimmer until your next turn, shedding dim light, attacking you with disadvantage, and granting advantage to the next attack against them, which deals an extra 1d6 lightning. Each usable proficiency bonus times per long rest."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "magic missile",
+      "thunderwave"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "mirror image",
+      "shatter"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "hypnotic pattern",
+      "lightning bolt"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "fire shield",
+      "greater invisibility"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "passwall",
+      "wall of force"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Artillerist",
+   "className": "Artificer",
+   "summary": "Artillerists conjure magical cannons that breathe flame, hurl force, or shield allies, channel destructive spells through arcane firearms, and turn their emplacements into fortified, explosive bastions.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 18
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Tool Proficiency",
+     "text": "You gain proficiency with woodcarver's tools, or another artisan's tools if you already have it."
+    },
+    {
+     "level": 3,
+     "name": "Artillerist Spells",
+     "text": "You always have your specialist spells prepared once you reach the listed level. They count as artificer spells but don't count against your prepared number."
+    },
+    {
+     "level": 3,
+     "name": "Eldritch Cannon",
+     "text": "Using woodcarver's or smith's tools, you create a Small or Tiny cannon with AC 18 and hit points equal to five times your level, immune to poison and psychic damage, lasting 1 hour. Choose Flamethrower (15-foot cone, 2d8 fire, Dexterity save), Force Ballista (120-foot ranged spell attack, 2d8 force plus 5-foot push), or Protector (1d8 plus Intelligence temporary hit points to itself and chosen creatures within 10 feet). As a bonus action within 60 feet you activate it and move it 15 feet if legged. One cannon at a time; recreating costs a long rest or a spell slot."
+    },
+    {
+     "level": 5,
+     "name": "Arcane Firearm",
+     "text": "After a long rest you carve sigils into a wand, staff, or rod, making it your spellcasting focus. When you cast an artificer spell through it, roll a d8 and add the result to one damage roll."
+    },
+    {
+     "level": 9,
+     "name": "Explosive Cannon",
+     "text": "Your cannon's damage rolls gain 1d8. As an action within 60 feet, you can detonate it, destroying it and dealing 3d8 force damage (Dexterity save for half) to creatures within 20 feet."
+    },
+    {
+     "level": 15,
+     "name": "Fortified Position",
+     "text": "You and allies within 10 feet of your cannon have half cover. You can maintain two cannons at once, creating and activating both with the same action and bonus action."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "shield",
+      "thunderwave"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "scorching ray",
+      "shatter"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "fireball",
+      "wind wall"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "ice storm",
+      "wall of fire"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "cone of cold",
+      "wall of force"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Battle Smith",
+   "className": "Artificer",
+   "summary": "Battle Smiths blend protection and repair, fighting with magically guided weapons beside a loyal steel defender, channeling arcane jolts that wound foes or heal allies.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 19
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Tool Proficiency",
+     "text": "You gain proficiency with smith's tools, or another artisan's tools if you already have it."
+    },
+    {
+     "level": 3,
+     "name": "Battle Smith Spells",
+     "text": "You always have your specialist spells prepared once you reach the listed level. They count as artificer spells but don't count against your prepared number."
+    },
+    {
+     "level": 3,
+     "name": "Battle Ready",
+     "text": "You gain proficiency with martial weapons. When you attack with a magic weapon, you can use Intelligence instead of Strength or Dexterity for attack and damage rolls."
+    },
+    {
+     "level": 3,
+     "name": "Steel Defender",
+     "text": "You build a Medium construct companion with Armor Class 15, hit points equal to twice your Intelligence modifier plus five times your level, speed 40 feet, darkvision, and immunity to poison, charm, and exhaustion. It shares your initiative, Dodges unless you command it as a bonus action, strikes for 1d8 plus proficiency bonus force damage, repairs 2d8 plus bonus, and imposes disadvantage on attacks against others nearby. Mend it with mending, revive it within an hour using a spell slot, or rebuild it over a long rest."
+    },
+    {
+     "level": 5,
+     "name": "Extra Attack",
+     "text": "You can attack twice instead of once when you take the Attack action."
+    },
+    {
+     "level": 9,
+     "name": "Arcane Jolt",
+     "text": "When you or your defender hits with a qualifying strike, add 2d6 force damage or heal a creature you see within 30 feet of the target for 2d6, a number of times equal to your Intelligence modifier per long rest, at most once per turn."
+    },
+    {
+     "level": 15,
+     "name": "Improved Defender",
+     "text": "Your Arcane Jolt improves to 4d6, your defender gains plus 2 Armor Class, and attackers triggering its Deflect Attack take 1d4 plus Intelligence modifier force damage."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "heroism",
+      "shield"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "branding smite",
+      "warding bond"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "aura of vitality",
+      "conjure barrage"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "aura of purity",
+      "fire shield"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "banishing smite",
+      "mass cure wounds"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Bladesinging",
+   "className": "Wizard",
+   "summary": "Bladesingers dance an elven tradition of sword and spell, singing bladesongs that hasten and shield them, striking twice with cantrip-infused steel, turning magic into armor, and crowning strikes with intellect.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 76
+   },
+   "features": [
+    {
+     "level": 2,
+     "name": "Training in War and Song",
+     "text": "You gain proficiency with light armor, one one-handed melee weapon of your choice, and Performance if you lack it."
+    },
+    {
+     "level": 2,
+     "name": "Bladesong",
+     "text": "As a bonus action (unarmored or in light armor, no shield, no two-handed attacks), begin a 1-minute Bladesong: add Intelligence to AC and Constitution saves to hold concentration, gain 10 feet of speed, and advantage on Acrobatics. Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 6,
+     "name": "Extra Attack",
+     "text": "Attack twice with the Attack action, casting a cantrip in place of one attack."
+    },
+    {
+     "level": 10,
+     "name": "Song of Defense",
+     "text": "While Bladesong lasts, use your reaction when damaged to spend a spell slot and reduce the damage by five times the slot's level."
+    },
+    {
+     "level": 14,
+     "name": "Song of Victory",
+     "text": "While Bladesong lasts, add your Intelligence modifier to melee weapon damage."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  },
+  {
+   "name": "Circle of Spores",
+   "className": "Druid",
+   "summary": "Spore druids find beauty in decay, withering foes with halos of necrotic spores, awakening symbiotic power, raising fallen bodies as zombies, seeding deadly spore clouds, and becoming immune to rot's ravages.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 37
+   },
+   "features": [
+    {
+     "level": 2,
+     "name": "Circle Spells",
+     "text": "You learn chill touch, and gain listed spells at 3rd, 5th, 7th, and 9th level, always prepared without counting against your daily number; they count as druid spells."
+    },
+    {
+     "level": 2,
+     "name": "Halo of Spores",
+     "text": "As a reaction when a creature you see enters or starts its turn within 10 feet, deal 1d4 necrotic damage (Constitution save negates), rising to 1d6 at 6th, 1d8 at 10th, and 1d10 at 14th."
+    },
+    {
+     "level": 2,
+     "name": "Symbiotic Entity",
+     "text": "As an action, spend Wild Shape to gain 4 temporary hit points per druid level for 10 minutes; your Halo damage rolls twice and your melee attacks deal an extra 1d6 necrotic damage while any remain."
+    },
+    {
+     "level": 6,
+     "name": "Fungal Infestation",
+     "text": "As a reaction when a Small or Medium beast or humanoid dies within 10 feet, animate it as a zombie with 1 hit point for 1 hour under your mental command. Usable Wisdom modifier times per long rest."
+    },
+    {
+     "level": 10,
+     "name": "Spreading Spores",
+     "text": "As a bonus action while Symbiotic Entity lasts, seed a 10-foot cube within 30 feet for 1 minute; creatures entering or starting turns there take your Halo damage (Constitution save), once per turn, while your reaction Halo is suppressed."
+    },
+    {
+     "level": 14,
+     "name": "Fungal Body",
+     "text": "You can't be blinded, deafened, frightened, or poisoned, and critical hits against you become normal hits unless you're incapacitated."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 2,
+     "spells": [
+      "chill touch"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "blindness/deafness",
+      "gentle repose"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "animate dead",
+      "gaseous form"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "blight",
+      "confusion"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "cloudkill",
+      "contagion"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Circle of Stars",
+   "className": "Druid",
+   "summary": "Star druids read the heavens through living star charts, donning archer, chalice, or dragon constellations, consulting omens each dawn, and growing ever more celestial.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 39
+   },
+   "features": [
+    {
+     "level": 2,
+     "name": "Star Map",
+     "text": "You craft a Tiny star-chart focus granting the guidance cantrip and prepared guiding bolt castable without a slot proficiency bonus times per long rest; replace a lost map with a 1-hour ceremony."
+    },
+    {
+     "level": 2,
+     "name": "Starry Form",
+     "text": "As a bonus action, spend Wild Shape to shine for 10 minutes with bright light 10 feet and dim light 10 more. Choose Archer (bonus-action 1d8 plus Wisdom radiant bolt at 60 feet), Chalice (healing spells also restore 1d8 plus Wisdom to you or an ally within 30 feet), or Dragon (treat Intelligence, Wisdom, and concentration checks of 9 or lower as 10)."
+    },
+    {
+     "level": 6,
+     "name": "Cosmic Omen",
+     "text": "After each long rest, roll a die: on even, use your reaction to add a d6 to an ally's attack, save, or check within 30 feet; on odd, subtract a d6 from a foe's. Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 10,
+     "name": "Twinkling Constellations",
+     "text": "Your Archer and Chalice dice become 2d8, Dragon grants 20-foot hovering flight, and you can switch constellations at the start of each turn in Starry Form."
+    },
+    {
+     "level": 14,
+     "name": "Full of Stars",
+     "text": "While in Starry Form you resist bludgeoning, piercing, and slashing damage."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 2,
+     "spells": [
+      "guidance",
+      "guiding bolt"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Circle of Wildfire",
+   "className": "Druid",
+   "summary": "Wildfire druids bond with a primal spirit of destruction and renewal, summoning it from their own wild shape, empowering fire and healing through it, harvesting death for flames, and cheating death itself.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 40
+   },
+   "features": [
+    {
+     "level": 2,
+     "name": "Circle Spells",
+     "text": "You always have your circle spells prepared once you reach the listed druid level, without counting against your daily number; they count as druid spells."
+    },
+    {
+     "level": 2,
+     "name": "Summon Wildfire Spirit",
+     "text": "As an action, spend Wild Shape to summon your spirit within 30 feet; creatures within 10 feet take 2d6 fire (Dexterity save). The spirit shares your initiative, Dodges unless commanded as a bonus action, and lasts 1 hour. It has AC 13, hit points equal to 5 plus five times your level, 30-foot flight, a 1d6 plus proficiency flame seed, and a teleport that carries allies and burns leavers."
+    },
+    {
+     "level": 6,
+     "name": "Enhanced Bond",
+     "text": "While your spirit is present, add a d8 to one fire-damage or healing roll of spells you cast, and your non-self spells can originate from the spirit."
+    },
+    {
+     "level": 10,
+     "name": "Cauterizing Flames",
+     "text": "When a Small or larger creature dies within 30 feet of you or your spirit, its space sprouts a spectral flame for 1 minute; as a reaction when a creature you see enters it, heal or burn for 2d10 plus Wisdom modifier. Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 14,
+     "name": "Blazing Revival",
+     "text": "If your spirit is within 120 feet when you drop to 0 hit points, it drops to 0 instead while you regain half your hit points and stand. Once per long rest."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 2,
+     "spells": [
+      "burning hands",
+      "cure wounds"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "flaming sphere",
+      "scorching ray"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "plant growth",
+      "revivify"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "aura of life",
+      "fire shield"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "flame strike",
+      "mass cure wounds"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Clockwork Soul",
+   "className": "Sorcerer",
+   "summary": "Clockwork Souls embody Mechanus's order, canceling advantage and disadvantage, shielding allies with bastions of law, entering trances of perfect equilibrium, and summoning cavalcades that heal, repair, and unmake magic.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 69
+   },
+   "features": [
+    {
+     "level": 1,
+     "name": "Clockwork Magic",
+     "text": "You learn listed spells at 1st, 3rd, 5th, 7th, and 9th level that count as sorcerer spells without counting against known spells; on each sorcerer level, swap one for another abjuration or transmutation spell from the sorcerer, warlock, or wizard list. Your castings manifest clockwork signs."
+    },
+    {
+     "level": 1,
+     "name": "Restore Balance",
+     "text": "When a creature you see within 60 feet would roll with advantage or disadvantage, use your reaction to cancel both. Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 6,
+     "name": "Bastion of Law",
+     "text": "As an action, spend 1 to 5 sorcery points to ward yourself or a creature within 30 feet until your next long rest; the ward holds that many d8s, rolled to reduce damage taken."
+    },
+    {
+     "level": 14,
+     "name": "Trance of Order",
+     "text": "As a bonus action, enter a 1-minute trance: attacks against you can't have advantage, and you treat your attack, check, and save rolls of 9 or lower as 10. Once per long rest or for 5 sorcery points."
+    },
+    {
+     "level": 18,
+     "name": "Clockwork Cavalcade",
+     "text": "As an action, fill a 30-foot cube with order spirits that restore up to 100 hit points among chosen creatures, repair damaged objects, and end chosen spells of 6th level or lower. Once per long rest or for 7 sorcery points."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "alarm",
+      "protection from evil and good"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "aid",
+      "lesser restoration"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "dispel magic",
+      "protection from energy"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "freedom of movement",
+      "summon construct"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "greater restoration",
+      "wall of force"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "College of Creation",
+   "className": "Bard",
+   "summary": "Bards of Creation channel the Song of Creation, inspiring through motes of potential, conjuring items from music, animating dancing objects, and multiplying their crafted wonders.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 29
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Mote of Potential",
+     "text": "When you grant Bardic Inspiration, a mote orbits the creature until the die is spent. Spending it on an ability check lets the creature reroll the die; on an attack, the mote bursts for thunder damage equal to the roll (Constitution save) to the target and chosen nearby foes; on a save, the creature gains temporary hit points equal to the roll plus Charisma."
+    },
+    {
+     "level": 3,
+     "name": "Performance of Creation",
+     "text": "As an action, create one nonmagical Medium or smaller item worth up to 20 times your bard level within 10 feet, lasting proficiency bonus hours. Usable once per long rest or by spending a 2nd-level slot; only one item at a time. Size grows to Large at 6th and Huge at 14th."
+    },
+    {
+     "level": 6,
+     "name": "Animating Performance",
+     "text": "As an action, animate a Large or smaller nonmagical item within 30 feet into a Dancing Item (AC 16, hit points 10 plus five times your level, 30-foot fly, 1d10 plus proficiency force slam, aura altering speeds) that serves for 1 hour. Command it with your Bardic Inspiration bonus action. Usable once per long rest or with a 3rd-level slot."
+    },
+    {
+     "level": 14,
+     "name": "Creative Crescendo",
+     "text": "Your Performance of Creation yields Charisma modifier items at once (only one at maximum size) with no gold limit."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  },
+  {
+   "name": "College of Eloquence",
+   "className": "Bard",
+   "summary": "Eloquence bards are orators without peer, never stumbling over persuasion, rattling foes with unsettling words, preserving inspiration through failure, speaking to any creature, and spreading success to others.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 30
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Silver Tongue",
+     "text": "Treat d20 rolls of 9 or lower as 10 on Charisma (Persuasion) and Charisma (Deception) checks."
+    },
+    {
+     "level": 3,
+     "name": "Unsettling Words",
+     "text": "As a bonus action, spend Bardic Inspiration to roll the die; a creature within 60 feet subtracts the result from its next saving throw before your next turn."
+    },
+    {
+     "level": 6,
+     "name": "Unfailing Inspiration",
+     "text": "Creatures that fail while using your Bardic Inspiration keep the die."
+    },
+    {
+     "level": 6,
+     "name": "Universal Speech",
+     "text": "As an action, make your speech understood by up to Charisma modifier creatures within 60 feet for 1 hour. Usable once per long rest or with any spell slot."
+    },
+    {
+     "level": 14,
+     "name": "Infectious Inspiration",
+     "text": "When a creature within 60 feet succeeds using your Bardic Inspiration die, use your reaction to pass a fresh die to another hearing creature without spending a use, up to Charisma modifier times per long rest."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  },
+  {
+   "name": "Fey Wanderer",
+   "className": "Ranger",
+   "summary": "Fey Wanderers blend mortal skill with fey mirth, scarring minds with dreadful strikes, charming with otherworldly grace, twisting fear back on its source, and vanishing through the mists.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 59
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Dreadful Strikes",
+     "text": "Your weapon hits deal an extra 1d4 psychic damage once per turn, rising to 1d6 at 11th level."
+    },
+    {
+     "level": 3,
+     "name": "Fey Wanderer Magic",
+     "text": "You learn listed spells at 3rd, 5th, 9th, 13th, and 17th level that count as ranger spells without counting against known spells, plus a fey blessing quirk."
+    },
+    {
+     "level": 3,
+     "name": "Otherworldly Glamour",
+     "text": "Add your Wisdom modifier (minimum 1) to Charisma checks, and gain proficiency in Deception, Performance, or Persuasion."
+    },
+    {
+     "level": 7,
+     "name": "Beguiling Twist",
+     "text": "You have advantage against charm and fright. When you or a creature you see within 120 feet succeeds against being charmed or frightened, force another creature within 120 feet to save or be charmed or frightened by you for 1 minute, repeating the save each turn."
+    },
+    {
+     "level": 11,
+     "name": "Fey Reinforcements",
+     "text": "You know summon fey without a material component and can cast it once per long rest without a slot; castings you start can drop concentration for a 1-minute duration."
+    },
+    {
+     "level": 15,
+     "name": "Misty Wanderer",
+     "text": "Cast misty step without a slot Wisdom modifier times per long rest, bringing one willing creature within 5 feet along to beside your destination."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "charm person"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "misty step"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "dispel magic"
+     ]
+    },
+    {
+     "level": 11,
+     "spells": [
+      "summon fey"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "dimension door"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "mislead"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Oath of Glory",
+   "className": "Paladin",
+   "summary": "Paladins of Glory chase legend through heroic deeds, blessed with athletic prowess, inspiring smites, auras of speed, defenses turned to counterattacks, and living legend itself.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 54
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Tenets of Glory",
+     "text": "Strive to be known by deeds, not words; face hardships with courage and hearten allies; hone the body like raw stone; discipline the soul against failings that dim your glory."
+    },
+    {
+     "level": 3,
+     "name": "Oath Spells",
+     "text": "You always have your oath spells prepared at the listed paladin levels."
+    },
+    {
+     "level": 3,
+     "name": "Channel Divinity",
+     "text": "Peerless Athlete: as a bonus action, gain 10 minutes of advantage on Athletics and Acrobatics, doubled carrying capacity, and 10 extra feet of jumping. Inspiring Smite: after a Divine Smite, distribute 2d8 plus paladin level temporary hit points among creatures within 30 feet as a bonus action."
+    },
+    {
+     "level": 7,
+     "name": "Aura of Alacrity",
+     "text": "Your walking speed rises by 10 feet; unincapacitated allies starting within 5 feet of you (10 feet at 18th level) gain 10 feet until end of turn."
+    },
+    {
+     "level": 15,
+     "name": "Glorious Defense",
+     "text": "When you or a creature you see within 10 feet is hit, add your Charisma modifier to its AC as a reaction, possibly turning the hit; if it misses, make a weapon attack against the attacker in range. Usable Charisma modifier times per long rest."
+    },
+    {
+     "level": 20,
+     "name": "Living Legend",
+     "text": "As a bonus action, gain 1 minute of advantage on Charisma checks, turn one missed weapon attack per turn into a hit, and reroll one failed save as a reaction. Recharges on a long rest or with a 5th-level slot."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "guiding bolt",
+      "heroism"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "enhance ability",
+      "magic weapon"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "haste",
+      "protection from energy"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "compulsion",
+      "freedom of movement"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "commune",
+      "flame strike"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Oath of the Watchers",
+   "className": "Paladin",
+   "summary": "Watchers stand sentinel against extraplanar threats, warding minds, banishing outsiders, quickening allies' reflexes, rebuking enchanters, and bulwarking mortal realms with truesight.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 55
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Tenets of the Watchers",
+     "text": "Stay ever alert to extraplanar corruption; accept no gifts from fiends or their agents; keep blade and mind sharp against the terrors beyond the stars."
+    },
+    {
+     "level": 3,
+     "name": "Oath Spells",
+     "text": "You always have your oath spells prepared at the listed paladin levels."
+    },
+    {
+     "level": 3,
+     "name": "Channel Divinity",
+     "text": "Watcher's Will: as an action, grant yourself and up to Charisma modifier creatures within 30 feet advantage on Intelligence, Wisdom, and Charisma saves for 1 minute. Abjure the Extraplanar: as an action, force aberrations, celestials, elementals, fey, and fiends within 30 feet that hear you to save or be turned for 1 minute or until damaged."
+    },
+    {
+     "level": 7,
+     "name": "Aura of the Sentinel",
+     "text": "You and chosen creatures within 10 feet (30 feet at 18th) add your proficiency bonus to initiative."
+    },
+    {
+     "level": 15,
+     "name": "Vigilant Rebuke",
+     "text": "When you or a creature you see within 30 feet succeeds on an Intelligence, Wisdom, or Charisma save, use your reaction to deal 2d8 plus Charisma force damage to the save's source."
+    },
+    {
+     "level": 20,
+     "name": "Mortal Bulwark",
+     "text": "As a bonus action, gain 1 minute of 120-foot truesight, advantage against aberrations, celestials, elementals, fey, and fiends, and the power to banish hit extraplanar creatures to their home plane (Charisma save; immune 24 hours on success). Recharges on a long rest or with a 5th-level slot."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "alarm",
+      "detect magic"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "moonbeam",
+      "see invisibility"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "counterspell",
+      "nondetection"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "aura of purity",
+      "banishment"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "hold monster",
+      "scrying"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Order Domain",
+   "className": "Cleric",
+   "summary": "Clerics of Order uphold law and hierarchy, armoring heavily, voicing commands that let allies strike, charming crowds into obedience, quickening enchantments, and marking foes for allied wrath.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 32
+   },
+   "features": [
+    {
+     "level": 1,
+     "name": "Domain Spells",
+     "text": "You always have your domain spells prepared at the listed cleric levels."
+    },
+    {
+     "level": 1,
+     "name": "Bonus Proficiencies",
+     "text": "You gain heavy armor proficiency and proficiency in Intimidation or Persuasion."
+    },
+    {
+     "level": 1,
+     "name": "Voice of Authority",
+     "text": "When you target an ally with a spell using a 1st-level or higher slot, that ally can use its reaction to make one weapon attack against a creature you choose."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Order's Demand",
+     "text": "As an action, present your holy symbol; each chosen creature within 30 feet that sees or hears you must pass a Wisdom save or be charmed until the end of your next turn, dropping held items on a failed save, with the charm ending early if the creature takes damage."
+    },
+    {
+     "level": 6,
+     "name": "Embodiment of the Law",
+     "text": "When you cast an enchantment spell with a normal casting time of 1 action, you can cast it as a bonus action instead, up to Wisdom modifier times per long rest."
+    },
+    {
+     "level": 8,
+     "name": "Divine Strike",
+     "text": "Once per turn when you hit with a weapon attack, deal an extra 1d8 psychic damage, increasing to 2d8 at 14th level."
+    },
+    {
+     "level": 17,
+     "name": "Order's Wrath",
+     "text": "When your Divine Strike damages a creature, curse it until your next turn; the next ally to hit it deals an extra 2d8 psychic damage. Once per turn."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "command",
+      "heroism"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "hold person",
+      "zone of truth"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "mass healing word",
+      "slow"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "compulsion",
+      "locate creature"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "commune",
+      "dominate person"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Order of Scribes",
+   "className": "Wizard",
+   "summary": "Scribes awaken their spellbooks into sentient companions, writing with spectral quills, swapping damage types, hastening rituals, casting through manifested minds, scribing empowered scrolls, and cheating death with words.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 77
+   },
+   "features": [
+    {
+     "level": 2,
+     "name": "Wizardly Quill",
+     "text": "As a bonus action, conjure an inkless quill that writes in any color, copies spells into your book in 2 minutes per level, and erases its writing within 5 feet as a bonus action. Only one exists; it dies with you."
+    },
+    {
+     "level": 2,
+     "name": "Awakened Spellbook",
+     "text": "Your spellbook awakens: use it as a focus; when casting with a slot, swap the damage type for one appearing in another spell of the same slot level in your book; cast one ritual at normal speed per long rest. Rehouse its mind into a new book over a short rest."
+    },
+    {
+     "level": 6,
+     "name": "Manifest Mind",
+     "text": "As a bonus action, manifest the book's mind as a floating spectral tome within 60 feet (dim light 10 feet, 60-foot darkvision, telepathic senses) that you can cast through proficiency bonus times per day, moving it 30 feet as a bonus action. It vanishes beyond 300 feet, on dispel magic, or with the book's destruction, and returns after a long rest or with any spell slot."
+    },
+    {
+     "level": 10,
+     "name": "Master Scrivener",
+     "text": "After each long rest, scribe one 1st- or 2nd-level 1-action spell from your book onto a scroll as one level higher, castable only by you before your next long rest. Scroll-crafting with your quill costs half the gold and time."
+    },
+    {
+     "level": 14,
+     "name": "One with the Word",
+     "text": "While carrying your book, you have advantage on Arcana checks. When damaged while its mind manifests, dismiss it as a reaction to negate all damage, at the cost of losing spells totaling at least 3d6 levels (unavailable for 1d6 long rests; dropping to 0 if the book lacks enough). Once per long rest."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  },
+  {
+   "name": "Path of the Beast",
+   "className": "Barbarian",
+   "summary": "Barbarians of the Beast unleash an inner monster while raging, growing fangs, claws, or a tail, adapting their body to land, water, or cliffs, cursing foes with rabid fury, and sharing the hunt's ferocity.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 25
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Form of the Beast",
+     "text": "When you rage, manifest one natural weapon: a 1d8 piercing bite that heals you for your proficiency bonus once per turn while below half hit points, twin 1d6 slashing claws granting one extra claw attack per Attack action, or a 1d8 piercing reach tail that can add a d8 to your AC against one attack as a reaction."
+    },
+    {
+     "level": 6,
+     "name": "Bestial Soul",
+     "text": "Your natural weapons count as magical. After a short or long rest, choose a swimming speed with water breathing, a climbing speed including ceilings without checks, or extended jumps adding an Athletics check's total in feet once per turn, lasting until your next rest."
+    },
+    {
+     "level": 10,
+     "name": "Infectious Fury",
+     "text": "When your natural weapons hit during rage, force a Wisdom save (DC 8 plus Constitution plus proficiency) or the target attacks a creature of your choice as a reaction or takes 2d12 psychic damage. Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 14,
+     "name": "Call the Hunt",
+     "text": "When you rage, grant up to your Constitution modifier willing creatures within 30 feet a once-per-turn bonus d6 damage on a damaging hit until your rage ends, and gain 5 temporary hit points per accepting creature. Usable proficiency bonus times per long rest."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  },
+  {
+   "name": "Path of Wild Magic",
+   "className": "Barbarian",
+   "summary": "These barbarians surrender to rampant magic, sensing nearby spells and items, erupting with random surges when they rage, bolstering allies with wild boons, lashing back when hurt, and finally choosing their surges.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 26
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Magic Awareness",
+     "text": "As an action, learn the location and school of every spell and magic item within 60 feet not behind total cover until your next turn. Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 3,
+     "name": "Wild Surge",
+     "text": "When you enter rage, roll a d8: necrotic tendrils with temporary hit points, teleport up to 30 feet, an exploding spirit dealing 1d6 force, a thrown returning force weapon, 1d6 force retribution, plus 1 AC for you and nearby allies, difficult terrain around you, or a blinding 1d6 radiant bolt. Save DC equals 8 plus Constitution plus proficiency; repeatable effects usable each turn as a bonus action while raging."
+    },
+    {
+     "level": 6,
+     "name": "Bolstering Magic",
+     "text": "As an action, touch a creature to grant 10 minutes of adding a d3 to attacks and checks, or restore one expended spell slot of 3rd level or lower (once per creature until a long rest). Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 10,
+     "name": "Unstable Backlash",
+     "text": "When you take damage or fail a save while raging, use your reaction to roll on the Wild Magic table and replace your current effect."
+    },
+    {
+     "level": 14,
+     "name": "Controlled Surge",
+     "text": "When you roll on the Wild Magic table, roll twice and choose; if both dice match, choose any effect."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  },
+  {
+   "name": "Peace Domain",
+   "className": "Cleric",
+   "summary": "Clerics of Peace bind communities together, forging empathic bonds that bolster rolls, racing across battlefields to heal, intercepting harm through teleportation, and widening their protective circle.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 33
+   },
+   "features": [
+    {
+     "level": 1,
+     "name": "Domain Spells",
+     "text": "You always have your domain spells prepared at the listed cleric levels."
+    },
+    {
+     "level": 1,
+     "name": "Implement of Peace",
+     "text": "You gain proficiency in Insight, Performance, or Persuasion."
+    },
+    {
+     "level": 1,
+     "name": "Emboldening Bond",
+     "text": "As an action, bond up to proficiency bonus willing creatures within 30 feet for 10 minutes; while within 30 feet of another bonded creature, each can add a d4 to one attack, check, or save per turn. Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Balm of Peace",
+     "text": "As an action, move up to your speed without provoking opportunity attacks, restoring 2d6 plus Wisdom modifier hit points to each creature you move within 5 feet of, once per creature per use."
+    },
+    {
+     "level": 6,
+     "name": "Protective Bond",
+     "text": "When a bonded creature takes damage, another bonded creature within 30 feet can use its reaction to teleport beside it and take the damage instead."
+    },
+    {
+     "level": 8,
+     "name": "Potent Spellcasting",
+     "text": "Add your Wisdom modifier to damage dealt by your cleric cantrips."
+    },
+    {
+     "level": 17,
+     "name": "Expansive Bond",
+     "text": "Your bonds reach 60 feet, and creatures intercepting damage through Protective Bond gain resistance to it."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "heroism",
+      "sanctuary"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "aid",
+      "warding bond"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "beacon of hope",
+      "sending"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "aura of purity",
+      "otiluke's resilient sphere"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "greater restoration",
+      "rary's telepathic bond"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Phantom",
+   "className": "Rogue",
+   "summary": "Phantoms traffic with the dead, borrowing skills from ghosts, echoing sneak attacks onto second victims, bottling soul trinkets, walking as ghosts, and befriending death itself.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 63
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Whispers of the Dead",
+     "text": "After a short or long rest, gain one skill or tool proficiency you lack from lingering spirits until you choose another."
+    },
+    {
+     "level": 3,
+     "name": "Wails from the Grave",
+     "text": "After dealing Sneak Attack damage, target a second creature within 30 feet of the first to take necrotic damage equal to half your Sneak Attack dice (rounded up). Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 9,
+     "name": "Tokens of the Departed",
+     "text": "As a reaction when a creature you see dies within 30 feet, capture a soul trinket (maximum proficiency bonus). While carrying one, you have advantage on death and Constitution saves; you can destroy one to reuse Wails for free or to question the spirit it came from."
+    },
+    {
+     "level": 13,
+     "name": "Ghost Walk",
+     "text": "As a bonus action, become spectral for 10 minutes: 10-foot hovering flight, attackers have disadvantage, and you pass through creatures and objects (taking 1d10 force for ending inside one). Recharges on a long rest or by destroying a trinket."
+    },
+    {
+     "level": 17,
+     "name": "Death's Friend",
+     "text": "Your Wails from the Grave strikes both the original and second target, and you gain a soul trinket after each long rest if you hold none."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  },
+  {
+   "name": "Psi Warrior",
+   "className": "Fighter",
+   "summary": "Psi Warriors wield telekinetic might: shielding allies, striking with psionic force, moving objects with thought, leaping on mind power, shrugging off mental assaults, and mastering telekinesis.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 43
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Psionic Power",
+     "text": "You hold Psionic Energy dice (d6, rising to d8 at 5th, d10 at 11th, d12 at 17th) equal to twice your proficiency bonus, regained on a long rest with one free recovery per short rest as a bonus action. Spend them to shield (Protective Field: reaction, reduce damage by die plus Intelligence within 30 feet), strike (Psionic Strike: once per turn add die plus Intelligence force damage within 30 feet), or move (Telekinetic Movement: action, shift a Large or smaller object or willing creature 30 feet)."
+    },
+    {
+     "level": 7,
+     "name": "Telekinetic Adept",
+     "text": "You gain Psi-Powered Leap (bonus action: fly at twice walking speed until end of turn) and Telekinetic Thrust (failed Strength save against your Psionic Strike knocks prone or moves 10 feet). Each reusable by spending a die after the free use."
+    },
+    {
+     "level": 10,
+     "name": "Guarded Mind",
+     "text": "You resist psychic damage and can spend a die to end charm and fright on yourself when you start your turn afflicted."
+    },
+    {
+     "level": 15,
+     "name": "Bulwark of Force",
+     "text": "As a bonus action, grant up to Intelligence modifier creatures within 30 feet half cover for 1 minute or until you're incapacitated; reusable with a die after the free use, once per long rest."
+    },
+    {
+     "level": 18,
+     "name": "Telekinetic Master",
+     "text": "You can cast telekinesis without components (Intelligence), attacking once with a weapon as a bonus action each turn you concentrate; reusable with a die after the free use, once per long rest."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  },
+  {
+   "name": "Rune Knight",
+   "className": "Fighter",
+   "summary": "Rune Knights carve giantish runes into their gear, swell with giants' might, turn blades aside with runic shields, grow ever taller, and invoke each rune twice over.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 45
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Bonus Proficiencies",
+     "text": "You gain proficiency with smith's tools and learn to speak, read, and write Giant."
+    },
+    {
+     "level": 3,
+     "name": "Rune Carver",
+     "text": "You learn two runes of your choice (three at 7th, four at 10th, five at 15th), swappable on level-up, and inscribe one per known rune onto worn or held gear each long rest. Each rune grants a passive benefit and an active invocation recharging on a short or long rest (save DC 8 plus proficiency plus Constitution)."
+    },
+    {
+     "level": 3,
+     "name": "Giant's Might",
+     "text": "As a bonus action, grow to Large for 1 minute with advantage on Strength checks and saves and an extra 1d6 damage once per turn. Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 3,
+     "name": "Cloud Rune",
+     "text": "While bearing it, you have advantage on Dexterity (Sleight of Hand) and Charisma (Deception) checks. As a reaction when you or a creature within 30 feet is hit, transfer the attack to another creature within 30 feet."
+    },
+    {
+     "level": 3,
+     "name": "Fire Rune",
+     "text": "While bearing it, double your proficiency bonus for tool checks. When you hit with a weapon attack, deal an extra 2d6 fire and force a Strength save or restrain for 1 minute with 2d6 fire at each of its turns, repeating the save each turn."
+    },
+    {
+     "level": 3,
+     "name": "Frost Rune",
+     "text": "While bearing it, you have advantage on Wisdom (Animal Handling) and Charisma (Intimidation) checks. As a bonus action, gain plus 2 to Strength and Constitution ability checks and saves for 10 minutes."
+    },
+    {
+     "level": 3,
+     "name": "Stone Rune",
+     "text": "While bearing it, you have advantage on Wisdom (Insight) checks and 120-foot darkvision. As a reaction when a creature within 30 feet ends its turn, force a Wisdom save or charm and incapacitate it for 1 minute in a stupor, repeating the save each turn."
+    },
+    {
+     "level": 7,
+     "name": "Runic Shield",
+     "text": "When an ally within 60 feet is hit, use your reaction to force a reroll. Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 7,
+     "name": "Hill Rune",
+     "text": "While bearing it, you have advantage against poison and resistance to poison damage. As a bonus action, gain resistance to bludgeoning, piercing, and slashing damage for 1 minute."
+    },
+    {
+     "level": 7,
+     "name": "Storm Rune",
+     "text": "While bearing it, you have advantage on Intelligence (Arcana) checks and can't be surprised while conscious. As a bonus action, enter a 1-minute prophetic state letting you grant advantage or disadvantage as a reaction to attacks, saves, or checks within 60 feet."
+    },
+    {
+     "level": 10,
+     "name": "Great Stature",
+     "text": "You permanently grow 3d4 inches taller, and your Giant's Might bonus damage becomes 1d8."
+    },
+    {
+     "level": 15,
+     "name": "Master of Runes",
+     "text": "You can invoke each known rune twice, regaining uses on a short or long rest."
+    },
+    {
+     "level": 18,
+     "name": "Runic Juggernaut",
+     "text": "Your Giant's Might damage becomes 1d10, you can grow to Huge, and gain 5 feet of reach while Huge."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  },
+  {
+   "name": "Soulknife",
+   "className": "Rogue",
+   "summary": "Soulknives manifest psychic blades from pure thought, bolstering skills, whispering telepathically, homing their strikes, teleporting along thrown blades, veiling themselves, and rending minds.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 64
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Psionic Power",
+     "text": "You hold Psionic Energy dice (d6, rising to d8 at 5th, d10 at 11th, d12 at 17th) equal to twice your proficiency bonus, regained on a long rest with one free recovery per rest as a bonus action. Spend them to salvage failed proficient checks (Psi-Bolstered Knack, die spent only on success) or to link telepathic speech for hours across a mile with up to proficiency bonus creatures (Psychic Whispers, first use per long rest free)."
+    },
+    {
+     "level": 3,
+     "name": "Psychic Blades",
+     "text": "When you attack, manifest a finesse thrown psychic blade (60-foot range) dealing 1d6 plus ability modifier psychic damage, vanishing after the strike; with a free hand, throw a second as a bonus action for 1d4."
+    },
+    {
+     "level": 9,
+     "name": "Soul Blades",
+     "text": "Homing Strikes lets you add a die to a missed Psychic Blade attack, hitting if the bonus connects. Psychic Teleportation lets you spend a die as a bonus action to hurl a blade up to 10 feet per number rolled and teleport to its space."
+    },
+    {
+     "level": 13,
+     "name": "Psychic Veil",
+     "text": "As an action, turn invisible with your gear for 1 hour until you dismiss it, deal damage, or force a save. Recharges on a long rest or with a die."
+    },
+    {
+     "level": 17,
+     "name": "Rend Mind",
+     "text": "When your Psychic Blades deal Sneak Attack damage, force a Wisdom save (DC 8 plus proficiency plus Dexterity) or stun for 1 minute, repeating each turn. Recharges on a long rest or with three dice."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  },
+  {
+   "name": "Swarmkeeper",
+   "className": "Ranger",
+   "summary": "Swarmkeepers bond with nature spirits that batter, drag, and shield them in battle, eventually lifting them skyward, striking harder, and scattering them from harm.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 60
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Gathered Swarm",
+     "text": "A spirit swarm shares your space. Once per turn after you hit with an attack, deal 1d6 piercing, force a Strength save or move the target 15 feet horizontally, or move yourself 5 feet horizontally."
+    },
+    {
+     "level": 3,
+     "name": "Swarmkeeper Magic",
+     "text": "You learn mage hand (taking your swarm's form) plus listed spells at 3rd, 5th, 9th, 13th, and 17th level that count as ranger spells without counting against known spells."
+    },
+    {
+     "level": 7,
+     "name": "Writhing Tide",
+     "text": "As a bonus action, gain 10-foot hovering flight for 1 minute or until incapacitated. Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 11,
+     "name": "Mighty Swarm",
+     "text": "Your swarm damage rises to 1d8, failed-save targets can also be knocked prone, and self-moves grant half cover until your next turn."
+    },
+    {
+     "level": 15,
+     "name": "Swarming Dispersal",
+     "text": "When you take damage, use your reaction to resist it and teleport up to 30 feet away into an unoccupied space you see. Usable proficiency bonus times per long rest."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "faerie fire",
+      "mage hand"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "web"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "gaseous form"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "arcane eye"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "insect plague"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "The Fathomless",
+   "className": "Warlock",
+   "summary": "The Fathomless drags warlocks into lightless depths, lending spectral tentacles, watery breath, cold resilience, guarding coils, grasping darkness, and drowning teleportation.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 72
+   },
+   "features": [
+    {
+     "level": 1,
+     "name": "Expanded Spell List",
+     "text": "Your patron adds listed spells to the warlock spell list for you."
+    },
+    {
+     "level": 1,
+     "name": "Tentacle of the Deeps",
+     "text": "As a bonus action, summon a 10-foot spectral tentacle within 60 feet for 1 minute; on creation and as later bonus actions (moving it 30 feet), make a melee spell attack within 10 feet of it for 1d8 cold (2d8 at 10th) and reduce speed by 10 feet until your next turn. Usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 1,
+     "name": "Gift of the Sea",
+     "text": "You gain a 40-foot swimming speed and can breathe underwater."
+    },
+    {
+     "level": 6,
+     "name": "Oceanic Soul",
+     "text": "You resist cold damage, and submerged creatures that are fully underwater can understand your speech and be understood."
+    },
+    {
+     "level": 6,
+     "name": "Guardian Coil",
+     "text": "When you or a creature you see within 10 feet of your tentacle takes damage, use your reaction to reduce it by 1d8 (2d8 at 10th level)."
+    },
+    {
+     "level": 10,
+     "name": "Grasping Tentacles",
+     "text": "You learn Evard's black tentacles as a warlock spell without counting against known spells, castable once per long rest without a slot; casting it grants temporary hit points equal to your warlock level and unbreakable concentration from damage."
+    },
+    {
+     "level": 14,
+     "name": "Fathomless Plunge",
+     "text": "As an action, teleport yourself and up to five willing creatures within 30 feet to a seen body of water up to 1 mile away, appearing within 30 feet of each other in or beside it. Once per short or long rest."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "create or destroy water",
+      "thunderwave"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "gust of wind",
+      "silence"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "lightning bolt",
+      "sleet storm"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "control water",
+      "summon elemental"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "bigby's hand",
+      "cone of cold"
+     ]
+    },
+    {
+     "level": 10,
+     "spells": [
+      "evard's black tentacles"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "The Genie",
+   "className": "Warlock",
+   "summary": "Genies bargain power through noble patrons of earth, air, fire, or water, housing warlocks in elemental vessels, wrathfully striking, gifting flight, sheltering allies, and granting limited wishes.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 73
+   },
+   "features": [
+    {
+     "level": 1,
+     "name": "Expanded Spell List",
+     "text": "Your patron adds listed spells to the warlock spell list: common genie spells plus extra spells of your kind (dao, djinni, efreeti, or marid)."
+    },
+    {
+     "level": 1,
+     "name": "Genie's Vessel",
+     "text": "Your patron gifts a Tiny vessel (AC equal to your spell save DC, hit points equal to warlock level plus proficiency, immune to poison and psychic) serving as your focus. Touching it, you can vanish inside a comfortable extradimensional chamber for up to twice-proficiency hours (re-enter per long rest), and once per turn add proficiency bonus elemental damage (bludgeoning, thunder, fire, or cold by kind) to a hit. Destroyed or lost vessels return through a 1-hour ceremony."
+    },
+    {
+     "level": 6,
+     "name": "Elemental Gift",
+     "text": "You resist your kind's damage type (bludgeoning, thunder, fire, or cold). As a bonus action, gain 30-foot hovering flight for 10 minutes, usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 10,
+     "name": "Sanctuary Vessel",
+     "text": "Up to five willing creatures within 30 feet can enter your vessel with you; eject any as a bonus action. Ten minutes inside grants a short rest, adding your proficiency bonus to Hit Dice healing."
+    },
+    {
+     "level": 14,
+     "name": "Limited Wish",
+     "text": "As an action, ask your vessel for any 6th-level-or-lower spell with a 1-action casting time from any list, cast without requirements or costly components. Usable again after 1d4 long rests."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "detect evil and good",
+      "sanctuary",
+      "thunderwave",
+      "burning hands",
+      "fog cloud"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "phantasmal force",
+      "spike growth",
+      "blur",
+      "scorching ray",
+      "gust of wind"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "create food and water",
+      "meld into stone",
+      "wind wall",
+      "fireball",
+      "sleet storm"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "phantasmal killer",
+      "stone shape",
+      "greater invisibility",
+      "fire shield",
+      "control water"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "creation",
+      "wall of stone",
+      "seeming",
+      "flame strike",
+      "cone of cold"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "wish"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Twilight Domain",
+   "className": "Cleric",
+   "summary": "Clerics of Twilight guard the night's rest, piercing darkness, gifting vigilance, sheltering allies in twilight sanctuaries, walking on night winds, and shrouding their wards in shadow.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 35
+   },
+   "features": [
+    {
+     "level": 1,
+     "name": "Domain Spells",
+     "text": "You always have your domain spells prepared at the listed cleric levels."
+    },
+    {
+     "level": 1,
+     "name": "Bonus Proficiencies",
+     "text": "You gain proficiency with martial weapons and heavy armor."
+    },
+    {
+     "level": 1,
+     "name": "Eyes of Night",
+     "text": "You gain 300-foot darkvision, seeing dim light as bright and darkness as dim. As an action, share it with up to Wisdom modifier willing creatures within 10 feet for 1 hour, once per long rest or with any spell slot."
+    },
+    {
+     "level": 1,
+     "name": "Vigilant Blessing",
+     "text": "As an action, grant a touched creature advantage on its next initiative roll, ending if you use this feature again."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Twilight Sanctuary",
+     "text": "As an action, radiate a 30-foot sphere of dim light for 1 minute that moves with you. Each creature ending its turn inside gains 1d6 plus cleric level temporary hit points or ends one charm or fright on itself."
+    },
+    {
+     "level": 6,
+     "name": "Steps of Night",
+     "text": "As a bonus action in dim light or darkness, gain a flying speed equal to your walking speed for 1 minute, usable proficiency bonus times per long rest."
+    },
+    {
+     "level": 8,
+     "name": "Divine Strike",
+     "text": "Once per turn when you hit with a weapon attack, deal an extra 1d8 radiant damage, increasing to 2d8 at 14th level."
+    },
+    {
+     "level": 17,
+     "name": "Twilight Shroud",
+     "text": "You and allies have half cover while inside your Twilight Sanctuary sphere."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "faerie fire",
+      "sleep"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "moonbeam",
+      "see invisibility"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "aura of vitality",
+      "leomund's tiny hut"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "aura of life",
+      "greater invisibility"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "circle of power",
+      "mislead"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "name": "Way of Mercy",
+   "className": "Monk",
+   "summary": "Mercy monks wander as masked physicians, mending with a touch, striking with necrotic ki, curing ailments or poisoning foes, weaving healing into flurries, and finally raising the recent dead.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 50
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Implements of Mercy",
+     "text": "You gain proficiency in Insight, Medicine, and herbalism kits, plus a distinctive mask."
+    },
+    {
+     "level": 3,
+     "name": "Hand of Healing",
+     "text": "As an action, spend 1 ki to heal a touched creature for a Martial Arts die plus Wisdom modifier; you can substitute one Flurry of Blows strike for this healing without spending ki."
+    },
+    {
+     "level": 3,
+     "name": "Hand of Harm",
+     "text": "When you hit with an unarmed strike, spend 1 ki to deal extra necrotic damage equal to a Martial Arts die plus Wisdom modifier, once per turn."
+    },
+    {
+     "level": 6,
+     "name": "Physician's Touch",
+     "text": "Your Hand of Healing also ends one disease, blindness, deafness, paralysis, poisoning, or stun; your Hand of Harm also poisons until the end of your next turn."
+    },
+    {
+     "level": 11,
+     "name": "Flurry of Healing and Harm",
+     "text": "When you use Flurry of Blows, replace each strike with Hand of Healing for free, or apply Hand of Harm without ki (still once per turn)."
+    },
+    {
+     "level": 17,
+     "name": "Hand of Ultimate Mercy",
+     "text": "As an action, touch a corpse dead under 24 hours and spend 5 ki to restore it with 4d10 plus Wisdom hit points, cleansing blindness, deafness, paralysis, poison, and stun. Once per long rest."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  },
+  {
+   "name": "Way of the Astral Self",
+   "className": "Monk",
+   "summary": "These monks manifest their true selves as spectral arms, visage, and body, striking with Wisdom, speaking across distances, deflecting energy, and awakening full astral might.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 51
+   },
+   "features": [
+    {
+     "level": 3,
+     "name": "Arms of the Astral Self",
+     "text": "As a bonus action, spend 1 ki to summon spectral arms for 10 minutes, dealing 2 Martial Arts dice force damage to chosen creatures within 10 feet (Dexterity save). While present, use Wisdom for Strength checks and saves, make unarmed strikes through the arms with 5 extra feet of reach dealing force damage using Wisdom."
+    },
+    {
+     "level": 6,
+     "name": "Visage of the Astral Self",
+     "text": "As a bonus action (or with Arms), spend 1 ki to manifest a spectral mask for 10 minutes granting 120-foot darkvision through darkness, advantage on Insight and Intimidation, and private or far-reaching speech within 60 feet or 600 feet."
+    },
+    {
+     "level": 11,
+     "name": "Body of the Astral Self",
+     "text": "With arms and visage present, gain a spectral body: use your reaction to reduce acid, cold, fire, force, lightning, or thunder damage by 1d10 plus Wisdom, and deal extra Martial Arts die damage once per turn with your astral arms."
+    },
+    {
+     "level": 17,
+     "name": "Awakened Astral Self",
+     "text": "As a bonus action, spend 5 ki to summon arms, visage, and body awakened for 10 minutes: plus 2 Armor Class, and Extra Attack strikes three times with astral arms."
+    }
+   ],
+   "grantedSpells": [],
+   "also": []
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+=== PDF 181 ===
+<4.9|44,34> ti~  / ;; i  / r r ;<  / :0 5¥5£  / NEOGI  / Small aberration, tawful evil
+<7.9|44,80> Armor Class JS (natural armor)  / Hit Points 33 (6d6 + 12)  / Speed 30 ~-, climb 30 ft.
+<8.4|52,119> STR  / 6 (-2)  / DEX  / 16 (+3)  / CON  / 14 (+2)
+<7.7|44,152> Skills Intimidation +4, Perception +3  / Senses darkvision 60 ft., passive Perception 13
+<7.7|44,172> Languages Common, Deep Speech, Undercommon  / Challenge 3 (700 XP)
+<8.9|45,208> Mental Fortitude. The neogi has advantage on saving throws  / against being charmed or frightened, and magic can't put the  / neogi to sleep.
+<8.9|45,246> Spider Climb. The neogi can climb difficult surfaces, includ- / ing upside down on ceilings, without needing to make an  / ability check.
+<8.5|45,286> ACTIONS
+<8.9|45,300> Multiattack. The neogi makes two attacks: one with its bite  / and one with its claws.
+<8.8|45,326> Bite. Melee Weapon Attack: +5 to hit, reach 5 ft., one target.  / Hit: 6 (ldG + 3) piercing damage plus 14 (4d6) poison damage,  / and the target must succeed on a DC 12 Constitution saving  / throw or become poisoned for l minute. A target can repeat  / the saving throw at the end of each of its turns, ending the ef- / fect on itself on a success.
+<8.8|45,397> Claws. Melee Weapon Attack: +5 to hit, reach 5 ft., one target.  / Hit: 8 (2d4 + 3) slashing damage.
+<8.7|45,424> Enslave (Recharges after a Short or Long Rest). The neogi  / targets one creature it can see within 30 feet ofit. The target  / must succeed on a DC 14 Wisdom saving throw or be magically  / charmed by the neogi for l day, or until the neogi dies or is
+<8.2|45,466> more than l mile from the target. The charmed target obeys  / the neogi's commands and can't take reactions, and the neogi  / and the target can communicate telepathically with each other  / at a distance of up to l mile. Whenever the charmed target  / takes damage, it can repeat the saving throw, ending the effect  / on itself on a success.
+<9.3|46,543> Outside the obligations of a servant to its master,  / neogi are willing to engage in any activity that profits  / them, and they are as devious as devils when doing so.  / Neogi buy and sell, but they pose a grave risk to poten- / tial patrons that might instead be easily enslaved, so  / their customers generally consist of desperate or evil  / individuals, or creatures that are formidable enough  / to treat with the neogi as equals. Neogi traders might  / set up shop in a planar bazaar, on the edge of a drow  / city, or near a mind flayer enclave. In other locations,  / the natives are more likely to join together to destroy a  / neogi caravan than to allow it safe conduct and trading  / privileges.
+<8.6|164,32> .,. •s:sw;;a
+<6.1|287,32> E-- / ..:- / - -5£ s  / ;~  / ts¥%1#,. - =< A  / NEOGI MASTER  / Medium aberration, lawful evil
+<7.9|293,79> Armor Class 15 (natural armor)  / Hit Points 71 (l3d6 + 26)  / Speed 30 ft., climb 30 ft.
+<8.4|301,119> STR  / 6 (-2)  / DEX  / 16 (+3)
+<8.2|235,120> CHA  / 15 (+2)
+<7.8|374,120> CON  / 14 (+2)  / INT  / 16 (+3)  / WIS  / 12 (+l)  / CHA  / 18 (+4)
+<7.8|163,121> INT  / 13 (+1)  / WIS  / 12 (+ 1)
+<7.8|293,151> Saving Throws Wis +3
+<7.8|293,162> Skills Arcana +5, Deception +6, Intimidation +6, Perception +3,
+<8.2|293,172> Persuasion +6  / Senses darkvision 120 ft. (penetrates magical darkness),
+<8.2|294,192> passive Perception 13  / Languages Common, Deep Speech, Undercommon,
+<8.2|293,211> telepathy 30 ft.  / Challenge4 (l,lOOXP)
+<8.9|294,248> Mental Fortitude. The neogi has advantage on saving throws  / against being charmed or frightened, and magic can't put the  / neogi to sleep.
+<8.9|294,286> Spel/casting. The neogi is a 7th-level spellcaster. Its spellcast- / ing ability is Charisma (spell save DC 14, +6 to hit with spell  / attacks). It regains its expended spell slots when it finishes a  / short or long rest. It knows the following warlock spe(ls:
+<8.2|294,332> Cantrips (at will): eldritch blast (range 300 ft., +4 bonus to each
+<8.2|294,343> damage roll), guidance, mage hand, minor illusion, prestidigita- / tion, vicious mockery  / 1st-4th level (24th-level slots): arms of Hadar, counterspe/1,  / dimension door, fear, hold person, hunger of Hadar, invisibility,  / unseen servant
+<8.9|294,398> Spider Climb. The neogi can climb difficult surfaces, includ- / ing upside down on ceilings, without needing to make an  / ability check.
+<8.5|294,439> ACTIONS
+<8.9|294,453> Multiattack. The neogi makes two attacks: one with its bite  / and one with its claws.
+<8.8|294,480> Bite. Melee Weapon Attack: +5 to hit, reach 5 ft., one target.  / Hit: 6 (ldG + 3) piercing damage plus 14 (4d6) poison damage,  / and the target must succeed on a DC 12 Constitution saving  / throw or become poisoned for l minute. A target can repeat  / the saving throw at the end of each of its turns, ending the ef- / fect on itself on a success.
+<8.8|294,549> Claws. Melee Weapon Attack: +5 to hit, reach 5 ft., one target.  / Hit: 8 (2d4 + 3) piercing damage.
+<8.7|294,576> Enslave (Recharges after a Short or Long Rest). The neogi  / targets one creature it can see within 30 feet of it. The target  / must succeed on a DC 14 Wisdom saving throw or be magically  / charmed by the neogi for l day, or until the neogi dies or is
+<8.2|294,618> more than l mile from the target. The charmed target obeys  / the neogi's commands and can't take reactions, and the neogi  / and the target can communicate telepathically with each other  / at a distance of up to 1 mile. Whenever the charmed target  / takes damage, it can repeat the saving throw, ending the effect  / on itself on a success.
+<5.7|288,682> Et¥ - - / f# . h! ,, 'f  / t:  / ;;s ?½2§  / e  / :a
+=== PDF 182 ===
+<14.3|32,35> NEOTHELID  / A slime-covered worm of immense size, a neothelid is  / the result of the mind flayer reproductive cycle gone  / horribly wrong. On rare occasions, an illithid colony col- / lapses, typically after an external assault, and the elder  / brain is killed. When that happens, the colony's tadpoles  / are suddenly freed from their fate. They no longer serve  / as food, and in turn are no longer fed by their caretak- / ers. Driven by hunger, they turn to devouring one an- / other. Only one tadpole survives out of the thousands in  / the colony's pool, and it emerges as a neothelid.
+<9.5|32,163> Abhorrent to Illithids. Among the strongest taboos in  / illithid society is the idea of allowing a mature tadpole to  / survive without implanting it into a donor brain. Under  / normal circumstances, any tadpole that grows larger  / than a few inches in length is killed by the elder brain  / to be food for it or for less mature tadpoles. Any tadpole  / that survives beyond that state is perceived as a threat  / to the colony, and the mind flayers organize hunting  / parties to exterminate the abomination. Lacking enough  / intelligence to be detected by an elder brain's power to  / sense thoughts, neothelids warrant such precautions.
+<9.6|32,284> Sava;e Behemoth. As a feral thing, a neothelid  / knows nothing beyond the predatory existence it has  / lived so far and struggles to comprehend its new psionic  / abilities. Neothelids prowl subterranean passages in  / search of more brains to sate their constant hunger,  / growing ever more vicious. These creatures can spray  / tissue-dissolving enzymes from their tentacle ducts,  / reducing victims to a puddle of slime and leaving only  / the pulsing brain unharmed. They have no knowledge of  / their link to illithids, so they're just as likely to prey on  / mind flayers as on anything else.
+<11.9|281,46> NEOTHELID  / Gargantuan aberration, chaotic evil
+<8.0|281,80> Armor Class 16 (natural armor)  / Hit Points 325 (2ld20 + 105)  / Speed 30 ft.
+<7.8|286,121> STR  / 27 (+8)  / DEX  / 7 (-2)  / CON  / 21 (+5)  / INT  / 3 (-4)
+<7.8|281,152> Saving Throws Int + 1, Wis +8, Cha +6
+<7.8|281,162> Senses blindsight 120 ft., passive Perception 13  / Languages- / Challenge 13 (10,000 XP)
+<9.0|281,208> Creature Sense. The neothelid is aware of the presence of crea- / tures within 1 mile ofit that have an Intelligence score of 4 or  / higher. It knows the distance and direction to each creature,  / as well as each creature's Intelligence score, but can't sense  / anything else about it. A creature protected by a mind blank  / spell, a nondetection spell, or similar magic can't be perceived  / in this manner.
+<8.9|281,288> Innate Spel/casting (Psionics). The neothelid's innate spellcast- / ing ability is Wisdom (spell save DC 16). It can innately cast the  / following spells, requiring no components:
+<8.3|281,325> At will: levitate  / 1/day each: confusion,feeblemind, telekinesis
+<7.3|281,350> Magic Resistance. The neothelid has advantage on saving  / throws against spells and other magical effects.
+<8.9|282,380> ACTIONS
+<8.9|281,394> Tentacles. Me/ee Weapon Attack: + 13 to hit, reach 15 ft., one  / target. Hit: 21 (3d8 + 8) bludgeoning damage plus 13 (3d8)
+<8.5|282,415> psychic damage. If the target is a Large or smaller creature, it  / must succeed on a DC 18 Strength saving throw or be swal- / lowed by the neothelid. A swallowed creature is blinded and  / restrained, it has total cover against attacks and other effects  / outside the neothelid, and it takes 35 (10d6) acid damage at  / the start of each of the neothelid's turns.
+<8.5|282,478> If the neothelid takes 30 damage or more on a single turn  / from a creature inside it, the neothelid must succeed on a DC  / 18 Constitution saving throw at the end of that turn or regurgi- / tate all swallowed creatures, which fall prone in a space within  / 10 feet of the neothelid. If the neothelid dies, a swallowed  / creature is no longer restrained by it and can escape from the  / corpse by using 20 feet of movement, exiting prone.
+<8.9|282,558> Acid Breath (Recharge 5-6). The neothelid exhales acid in a 60- / foot cone. Each creature in that area must make a DC 18 Dex- / terity saving throw, taking 35 (10d6) acid damage on a failed  / save, or half as much damage on a successful one.
+<8.1|472,121> CHA  / 12 (+1)
+<8.0|434,121> WIS  / 16 (+3)
+=== PDF 183 ===
+<12.5|47,273> NILBOG  / Small humanoid (goblinoid), chaotic evil
+<8.1|47,307> Armor Class 13 (leather armor)  / Hit Points 7 (2d6)  / Speed 30ft.
+<8.1|127,348> CON  / 10 (+O)  / INT  / 10 (+0)  / WIS  / 8 (-1)
+<7.7|55,349> STR  / 8 (-1)  / DEX  / 14 (+2)
+<7.9|47,379> Skills Stealth +6
+<7.8|47,389> Senses darkvision 60 ft., passive Perception 9  / Languages Common, Goblin  / Challenge l (200 XP)
+<9.0|48,436> Innate Spellcasting. The nilbog's innate spellcasting ability is  / Charisma (spell save DC 12). It can innately cast the following  / spells, requiring no material components:
+<8.2|47,473> At will: mage hand, Tasha's hideous laughter, vicious mockery  / 1/day: confusion
+<9.0|48,498> Nilbogism. Any creature that attempts to damage the nilbog  / must first succeed on a DC 12 Charisma saving throw or be  / charmed until the end of the creature's next turn. A creature  / charmed in this way must use its action praising the nilbog.
+<8.2|48,540> The nil bog can't regain hit points, including through magical  / healing, except through its Reversal of Fortune reaction.
+<9.0|48,567> Nimble Escape. The nilbog can take the Disengage or Hide ac- / tion as a bonus action on each of its turns.
+<8.5|48,597> ACTIONS
+<8.6|48,611> Fool's Scepter. Melee Weapon Attack: +4 to hit, reach 5 ft., one  / target. Hit: 5 (ld6 + 2) bludgeoning damage.
+<9.0|48,638> Shortbow. Ranged Weapon Attack: +4 to hit, range 80/320 ft.,  / one target. Hit: 5 (ld6 + 2) piercing damage.
+<8.3|49,668> REACTIONS
+<9.0|48,682> Reversal of Fortune. In response to another creature dealing  / damage to the nilbog, the nilbog reduces the damage to O and  / regains ld6 hit points.
+<14.1|294,46> NILBOG  / When Maglubiyet conquered the goblin gods, he in- / tended to leave only Khurgorbaeyag alive as a harsh  / overseer who would keep the goblins under heel. But the  / goblins' pantheon included a trickster deity who was de- / termined to get the last laugh. Although its essence was  / shattered by Maglubiyet, this trickster god survives in  / splintered form as a possessing spirit that arises when  / goblinoids form a host, causing disorder in the ranks un- / less it is appeased. Goblins have no name for this deity  / and dare not give it one, lest Maglubiyet use its name to  / ensnare and crush it as he did their other deities. They  / call the possessing spirit, and the goblin possessed by  / it, a nilbog ("goblin" spelled backward), and they revel in  / the fear that a nilbog sows among the ranks of the bug- / bears and hobgoblins in the host.
+<9.4|295,228> Goblins' Revenge. When goblinoids form a host, there  / is a chance that a goblin will become possessed by a  / nil bog, particularly if the goblin has been mistreated by  / its betters. This possession turns the goblin into a wise- / cracking, impish creature fearless of reprisal. It gives  / the goblin strange powers that drive others to do the op- / posite of what they desire. Attacking a goblin possessed  / by a nilbog is foolhardy, and killing the creature just  / prompts the spirit to possess another goblin. The only  / way to keep a nilbog from wreaking havoc is to treat it  / well and give it respect and praise.
+<8.2|237,348> CHA  / 15 (+2)
+<9.4|295,350> No joking Matter. The possible presence of a nilbog  / in a host has given rise to a practice among goblinoids  / that each host include at least one goblin jester. This  / jester is allowed to go anywhere and do whatever it
+<9.4|296,394> pleases. The position of jester is a much sought-after  / one among the goblins, because even if the jester is obvi- / ously not a nilbog, hobgoblins and bugbears indulge its  / manic behavior.
+<7.3|305,454> NILBOCilSM  / A nil bog is an invisible spirit that possesses only goblins.  / Bereft of a host, the spirit has a flying speed of 30 feet and  / can't speak or be attacked. The only action it can take is to  / attempt to possess a goblin within 5 feet of it.
+<8.1|305,505> A goblin targeted by the spirit must succeed on a DC  / 15 Charisma saving throw or become possessed. While  / possessed by the spirit, the goblin's alignment becomes  / chaotic evil, its Charisma becomes 15 (unless it was al-
+<8.2|304,545> ready higher), and it gains the nilbog's Innate Spellcasting  / and Nilbogism traits, as well as its Reversal of Fortune  / reaction. If the save succeeds, the spirit can't possess that  / goblin for 24 hours. If its host is killed or the possession is  / ended by a spell such as hallow, magic circle, or protection  / from evil and good, the spirit searches for another goblin
+<8.5|305,605> to possess. The spirit can leave its host at any time, but  / it won't do so willingly unless it knows there's another  / potential host nearby. A goblin stripped of its nil bog spirit  / reverts to its normal statistics and loses the traits it gained  / while possessed.
+=== PDF 184 ===
+<14.8|27,47> 0RCS  / To the common folk of the world, an ore is an ore. They  / know that any one of these savages can tear an ordinary  / person to pieces, so no further distinction is necessary.
+<9.4|27,98> Ores know better. Different groups of ores exist within  / a tribe, the actions of each dictated by the deity they pay  / homage to. To complement the various kinds of warriors  / that spill forth to ravage the countryside, each tribe has  / members that remain deep inside the lair, seldom if ever  / seeing what lies outside the darkness of their den.
+<9.6|27,164> In addition, ores have special relationships with two  / creatures that are sometimes found in their company:  / the aurochs, a great bull that serves as a mount for  / warriors that revere Bahgtru, and the tanarukk, a  / demon-ore crossbreed that is so depraved and destruc- / tive that even ores seek to kill it. The aurochs is de- / scribed in appendix A. The tanarukk is described below.
+<10.9|28,251> ORC BLADE OF ILNEVAL
+<9.4|27,267> Ilneval is Gruumsh's battle captain, a devious strategist  / who directs Gruumsh's soldiers with boldness. Among  / ores, warriors that venerate Ilneval emulate their deity.  / Such ores learn to command their fellows in ways that  / are unpredictable but help to ensure victory.
+<6.5|21,325> F  / - / # - / I' 5  / s:--s;s: :  / §i  / 4  / A  / 0RC BLADE OF ILNEVAL  / Medium humanoid (ore), chaotic evil
+<8.1|28,371> Armor Class 18 (chain mail, shield)
+<8.4|28,381> Hit Points 60 (8d8 + 24)  / Speed 30 ft.
+<7.6|34,412> STR  / 17 (+3)  / DEX  / 11 (+O)
+<8.0|109,413> CON  / 17 (+3)  / INT  / 10 (+O)  / WIS  / 12 (+l)
+<7.8|28,444> Saving Throws Wis +3
+<7.8|28,454> Skills Perception +3, Insight +3, Intimidation +4  / Senses darkvision 60 ft., passive Perception 13  / Languages Common, Ore  / Challenge 4 (1,100 XP)
+<9.0|28,510> Aggressive. As a bonus action, the ore can move up to its speed  / toward a hostile creature that it can see.
+<8.4|28,537> Foe Smiter of llnevaf. The ore deals an extra die of damage  / when it hits with a longsword attack (included in the attack).
+<8.8|28,567> ACTIONS
+<9.2|28,581> Muftiattack. The ore makes two melee attacks with its long- / sword or two ranged attacks with its javelins. If llneval's Com- / mand is available to use, the ore can use it after these attacks.
+<9.1|29,619> Longsword. Mefee Weapon Attack: +5 to hit, reach 5 ft., one tar- / get. Hit: 12 (2d8 + 3) slashing damage, or 14 (2dl0 + 3) slash- / ing damage when used with two hands.
+<9.2|27,656> Javelin. Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or
+<8.4|29,667> range 30/120 ft., one target. Hit: 6 (ld6 + 3) piercing damage.
+<9.2|29,684> llneva/'s Command (Recharge .f-6). Up to three allied ores  / within 120 feet of this ore that can hear it can use their reac- / tions to each make one weapon attack.
+<6.2|45,715> %  / ri™E  / e  / &
+<4.4|277,365> 0 - / , : 4  / Q  / f  / 6459&4 (  / C  / 0RC CLAW OF LUTHIC  / Medium humanoid (ore), chaotic evil
+<8.4|277,410> Armor Class 14 (hide armor)  / Hit Points 45 (6d8 + 18)  / Speed 30ft.
+<8.3|218,412> CHA  / 14 (+2)
+<7.6|283,451> STR  / 14 (+2)  / DEX  / 15 (+2)  / CON  / 16 (+3)  / INT  / 10 (+O)  / WIS  / 15 (+2)
+<7.7|277,483> Skills Intimidation +2, Medicine +4, Survival +4  / Senses darkvision 60 ft., passive Perception 12
+<7.6|277,502> Languages Common, Ore  / Challenge 2 (450 XP)
+<9.0|277,539> Aggressive. As a bonus action, the ore can move up to its speed  / toward a hostile creature that it can see.
+<9.0|277,566> Speflcasting. The ore is a 5th-level spellcaster. Its spellcasting  / ability is Wisdom (spell save DC 12, +4 to hit with spell at- / tacks). The ore has the following cleric spells prepared:
+<8.4|277,603> Cantrips (at will): guidance, mending, resistance, thaumaturgy  / 1st level (4 slots): bane, cure wounds, guiding bolt  / 2nd level (3 slots): augury, warding bond  / 3rd level (2 slots): bestow curse, create food and water
+<8.4|277,653> ACTIONS
+<9.0|277,667> Muftiattack. The ore makes two claw attacks, or four claw at- / tacks if it has fewer than half of its hit points remaining.
+<8.8|278,694> Claw. Melee Weapon Attack: +4 to hit, reach 5 ft., one target.  / Hit: 6 (ld8 + 2) slashing damage.
+<8.3|467,451> CHA  / 11 (+O)
+=== PDF 185 ===
+<12.0|45,392> ORO HAND OF YURTRUS  / Medium humanoid (ore), chaotic evil
+<8.0|44,426> Armor Class 12 (hide armor)  / Hit Points 30 (4d8 + 12)  / Speed 30 ft.
+<8.7|51,466> STR  / 12 (+l)  / DEX  / 11 (+O)  / CON  / 16 (+3)  / INT  / 11 (+O)  / WIS  / 14 (+2)  / CHA  / 9 (-1)
+<7.8|45,498> Skills Arcana +2, Intimidation +l, Medicine +4, Religion +2  / Senses darkvision 60 ft., passive Perception 12  / Languages understands Common and Ore but can't speak  / Challenge 2 (450 XP) '
+<9.0|45,554> Aggressive. As a bonus action, the ore can move up to its speed  / toward a hostile creature that it can see.
+<9.0|45,581> Spel/casting. The ore is a 4th-level spellcaster. Its spellcasting  / ability is Wisdom (spell save DC 12, +4 to hit with spell at- / tacks). It requires no verbal components to cast its spells. The  / ore has the following cleric spells prepared:
+<8.6|45,629> Cantrips (at-will): guidance, mending, resistance, thaumaturgy  / l st level (4 slots): bane, detect magic, inflict wounds, protection
+<8.9|45,649> from evil and good  / 2nd level (3 slots): blindness/deafness, silence
+<8.5|45,679> A CTIONS
+<8.6|45,693> Touch of the White Hand. Melee Weapon Attack: +3 to hit,  / reach 5 ft., one target. Hit: 9 (2d8) necrotic damage.
+<5.5|61,714> $  / -&1w'21  / de ea fH  / - e
+<9.6|292,68> The wisest among these leaders gain Ilneval's favor  / and rise to become known as blades, tactical experts  / who advise their chief in matters of war. Blades lead  / from the front, wading into combat fearlessly while bark-
+<9.3|292,112> ing orders at lesser soldiers. A blade knows how to use  / orcish ferocity to best advantage, and helps the ordinary  / warriors to work together against their adversaries.
+<11.6|293,155> 0RC CLAW OF LUTHIC
+<9.3|292,171> Luthic is Gruumsh's wife and the paragon of maternity  / to all ores. She is the Cave Mother, a fierce dweller in  / the darkness who raises new broods of ores to be vi- / cious and strong. Her symbol is the cave bear, and ore  / females raise such bears alongside ore whelps. Females  / particularly attracted to Luthic grow long nails and  / lacquer them, learning to use these claws as weapons  / much as Luthic uses her own.
+<9.3|292,259> Ore females devoted to Luthic are in charge of forti- / fying and maintaining an ore stronghold. They help to  / guarantee the survival of the tribe, and most are skilled  / in the healing arts. The most powerful among Luthic's  / disciples are the claws of Luthic, which can use the  / Cave Mother's magic to heal, protect, and curse.
+<5.9|286,323> f&- - *  / r:-55#S#  / - §.  / S  / I# ¥  / ORO NURTURED ONE OF YURTRUS  / Medium humanoid (ore), chaotic evil
+<8.0|293,375> Armor Class 9  / Hit Points 30 (4d8 + 12)  / Speed 30 ft.
+<8.7|299,415> STR  / 15 (+2)  / DEX  / 8 (-1)  / CON  / 16 (+3)  / INT  / 7 (-2)  / WIS  / 11 (+O)
+<7.8|293,446> Senses darkvision 60 ft., passive Perception 10  / Languages Common, Ore  / Challenge 1/2 (100 XP)
+<9.0|293,494> Aggressive. As a bonus action, the ore can move up to its speed  / toward a hostile creature that it can see.
+<9.0|293,520> Corrupted Carrier. When the ore is reduced to O hit points, it  / explodes, and any creature within 10 feet ofit must make a DC  / 13 Constitution saving throw. On a failed save, the creature  / takes 14 (4d6) poison damage and becomes poisoned. On a  / success, the creature takes half as much damage and isn't poi- / soned. A creature poisoned by this effect can repeat the save  / at the end of each of its turn, ending the effect on itself on a  / success. While poisoned by this effect, a creature can't regain  / hit points.
+<9.0|294,621> Nurtured One of Yurtrus. The ore has advantage on saving  / throws against poison and disease.
+<8.7|293,651> ACTIONS
+<9.0|293,665> Claws. Melee Weapon Attack: +4 to hit, reach 5 ft., one target.
+<8.6|294,676> Hit: 4 (ld4 + 2) slashing damage plus 2 (ld4) necrotic damage.
+<9.0|287,692> Corrupted Vengeance. The ore reduces itself to O hit points,  / triggering its Corrupted Carrier trait.  / e  / =· } : i  / - / rlmP%4'# 1:  / ¥#
+<8.1|486,416> CHA  / 7 (- 2)
+=== PDF 186 ===
+<11.3|30,533> 0RC HAND OF YURTRUS
+<9.3|29,550> Yurtrus is the ore god of death and disease. He is a hor- / rifying abomination covered in rot and infection, except  / for his perfect, smooth white hands.
+<9.3|29,582> Ore priests that oversee the line between life and  / death are known by the others in the tribe as hands of  / Yurtrus. They dwell on the fringes of an ore lair, usually  / communing with other ores through the auspices of  / those who follow Luthic. The hands of Yurtrus wear  / pale gloves made of the bleached skin of other human- / oids (preferably elves), symbolizing their connection  / with Yurtrus, and are sometimes called "white hands"  / as a result.
+<9.3|30,682> Every ore knows that the hands ofYurtrus are the  / tribe's gateway to the ancestors. Ores who die having  / served the tribe well go on to rituals meant to send them  / to Gruumsh's realm.
+<9.3|277,49> As befits followers of a god who doesn't speak, hands  / of Yurtrus remove their tongues to emulate their deity,  / for a reason similar to why an eye of Gruumsh puts out  / one of its eyes.
+<10.9|278,102> ORC NURTURED ONE OF YURTRUS
+<9.3|277,119> When plague strikes a tribe, the hands of Yurtrus isolate  / the sick. The priest~ then minister to those who can be  / saved but not healed. The hands cultivate the sickness  / of these nurtured ones, turning them into instruments  / of defense and weapons of war. When ores go to battle,  / a band of nurtured ones might charge in first-to give  / themselves up while softening up the enemy by spread- / ing Yurtrus's vile blessing in its ranks.
+<11.0|278,216> ORC RED FANG OF SHARGAAS
+<9.5|277,233> Shargaas is the ore deity of deep darkness and sneak- / iness, a murderous god who hates anything that lives  / that isn't an ore. Ores consider Shargaas to be a divinity  / suited to pariahs and weaklings, all of them unfit for
+<13.1|278,293> ORO RED FANG OF SHARGAAS  / Medium humanoid (ore), chaotic evil
+<8.0|278,327> Armor Class 15 (studded leather)  / Hit Points 52 (8d8 + 16)  / Speed 30 ft.
+<7.6|284,368> STR  / 11 (+O)  / DEX  / 16 (+3)  / CON  / 15 (+2)  / INT  / 9 (-1)  / WIS  / 11 (+O)
+<7.8|278,399> Skills Intimidation +l, Perception +2, Stealth +5  / Senses darkvision 60 ft., passive Perception 12
+<7.8|278,419> Languages Common, Ore  / Challenge 3 (700 XP)
+<8.8|278,456> Cunning Action. On each of its turns, the ore can use a bonus  / action to take the Dash, Disengage, or Hide action.
+<8.9|278,483> Hand of Shargaas. The ore deals an 2 extra dice of dam- / age when it hits a target with a weapon attack (included in  / its attacks).
+<8.9|278,520> Shargaas's Sight. Magical darkness doesn't impede the ore's  / darkvision.
+<8.8|278,548> Slayer. In the first round of a combat, the ore has advantage on  / attack rolls against any creature that hasn't taken a turn yet. If  / the ore hits a creature that round who was surprised, the hit is  / automatically a critical hit.
+<8.2|278,599> ACT ION S
+<8.9|279,613> Multiattack. The ore makes two scimitar or dart attacks.
+<8.9|279,628> Scimitar. Melee Weapon Attack: +S to hit, reach 5 ft., one tar- / get. Hit: 13 (3d6 + 3) slashing damage.
+<8.9|279,656> Dart. Ranged Weapon Attack: +5 to hit, range 20/60 ft., one tar- / get. Hit: 10 (3d4 + 3) piercing damage.
+<8.1|279,683> Veil of Shargaas (Recharges ofter a Short or Long Rest). The ore  / casts darkness without any components. Wisdom is its spell- / casting ability.
+<6.5|347,715> :, ™?  / e: ;a &&s  / ¥2
+<7.0|417,741> CHAPTER 3
+<8.2|470,368> CHA  / 9 (-1)
+=== PDF 187 ===
+<9.4|47,422> true roles in tribal life. These outsiders live in the most  / remote, deepest parts of the tribe's domain.
+<9.3|47,444> The elite among Shargaas's followers are the assas- / sins and thieves that follow the cult of the Red Fang.  / They perform assassinations, stealthy raids, and other  / covert operations on the tribe's behalf. They rely on  / a mix of intense training and magic granted to them  / by Shargaas.
+<9.3|47,510> Most Red Fang enclaves keep and nurture giant bats,  / creatures that are sacred to Shargaas. Red Fangs ride  / these bats into battle or on secret raids and assassina- / tion missions into enemy territory.
+<11.4|47,562> TANARUKK
+<9.4|47,580> When demonic corruption taints a tribe's leadership,  / ores might turn to abyssal magic to make tanarukks.  / Evil humans who control ores also use such power to  / bolster their followers' strength.
+<9.4|47,624> The demon lord Baphomet gladly shares the secret  / of creating tanarukks with those who entreat him for  / power. The process corrupts an unborn ore of the tribe,  / transforming it at birth into a creature much more sav- / age than an ore.
+<9.3|48,679> Although tanarukks are fearsome fighters, they are a  / threat to their allies off the battlefield. Within the tribe's  / lair, a tanarukk is destructive and volatile, and best kept  / imprisoned. Sooner or later, a free tanarukk rampages
+<9.3|295,223> through the tribe, attempting to take over by force.  / Most such coups fail, but at great cost to the tribe. If a  / tanarukk does seize the leadership of a tribe, reckless  / war is the course it inevitably chooses.
+<9.4|295,267> If a tanarukk manages to breed, its blood taints nu- / merous subsequent generations, so its female descen- / dants randomly produce tanarukks. Rather than risk  / raising a natural-born tanarukk, most tribes slay such  / abominations.
+<6.2|289,327> t4 - . - 4  / \!  / ½  / oZSAS#  / ¥  / •ssms+  / TANARUKK
+<8.6|296,352> Medium fiend (demon, ore), chaotic evil
+<7.8|295,373> Armor Class 14 (natural armor)
+<8.0|295,382> Hit Points 95 (10d8 + 50)  / Speed 30 ft.
+<7.6|301,413> STR  / 18 (+4)  / DEX  / 13 (+l)  / CON  / 20 (+5)  / INT  / 9 (-1)
+<7.6|296,445> Skills Intimidation +2, Perception +2  / Damage Resistances fire, poison
+<7.6|296,464> Senses darkvision 60 ft., passive Perception 12  / Languages Abyssal, Common, Ore  / Challenge 5 (1,800 XP)
+<8.9|296,511> Aggressive. As a bonus action, the tanarukk can move up to its  / speed toward a hostile creature that it can see.
+<8.7|296,538> Magic Resistance. The tanarukk has advantage on saving  / throws against spells and other magical effects.
+<8.5|296,568> ACTION S
+<8.9|296,582> Multiattack. The tanarukk makes two attacks: one with its bite  / and one with its greatsword.
+<8.9|296,609> Bite. Melee Weapon Attack: +7 to hit, reach 5 ft., one target.  / Hit: 8 (ld8 + 4) piercing damage.
+<8.9|296,637> Greatsword. Me/ee Weapon Attack: +7 to hit, reach 5 ft., one  / target. Hit: 11 (2d6 + 4) slashing damage.
+<8.3|297,667> REACTION S
+<8.9|296,681> Unbridled Fury. In response to being hit by a melee attack, the  / tanarukk can make one melee weapon attack with advantage  / against the attacker.
+<12.2|314,712> -, ·- / « / P-rl?  / #t •*  / w
+<8.0|451,414> WIS  / 9 (-1)
+<7.8|488,414> CHA  / 9 (-1)
+=== PDF 188 ===
+<14.5|28,156> QUICKLING  / Quicklings rocket through haunting, twisted forests  / where the unseelie fey hold sway, both in the Feywild  / and in the world. Racing faster than the eye can track,  / each appears as little more than a blurry wavering  / in the air.
+<9.3|28,229> A quick.ling is a small, slender fey, similar to a min- / iature elf with sharp, feral features. Its cold, cruel eyes  / gleam like jewels.
+<9.5|28,263> Live Fast, Die Youn;. Quicklings owe their exis- / tence-and their plight- to the Queen of Air and Dark- / ness, the dread ruler of the Gloaming Court. Once a  / race of lazy and egotistical fey, the creatures that would  / become the quicklings were late in answering the  / queen's summons one time too many. To hasten their  / pace and teach them to mind her will, the queen shrank  / their stature and sped up their intern'al clocks. The  / queen's curse gave quicklings their amazing speed but  / also accelerated their passage through life-no quick- / ling lives longer than fifteen years.
+<9.1|28,384> Too Fast for Words. The mortal realm is a ponderous  / place to a quickling's eye: a hurricane creeps gradually  / across the sky, a torrent of rain drifts earthward like  / lazy snowflakes, lightning crawls in a meandering path  / from cloud to cloud. The slow and boring world seems  / to be populated by torpid creatures whose deep, mooing  / speech lacks meaning.
+<9.3|29,461> To other creatures, a quick.ling seems blindingly fast,  / vanishing into an indistinct blur as it moves. Its cruel  / laughter is a burst of rapid staccato sounds, its speech a  / shrill squeal. Only when a quick.ling deliberately slows  / down, which it prefers not to do, can other beings prop- / erly see, hear, and comprehend it. Never truly at rest,  / a "stationary" quickling constantly paces and shifts in  / place, as though it can't wait to be off again.
+<9.5|29,549> Mischief, Not Murder. Quicklings have a capricious  / nature that goes well with their energy level: they think  / as fast as they run, and they are always up to something.  / A quick.ling spends most of its time perpetrating acts of  / mischief on slower creatures. One rarely passes up an  / opportunity to tie a person's bootlaces together, move  / the stool a creature is about to sit on, or unbuckle a sad- / dle while no one's looking.
+<9.3|29,637> Tricks of that sort are hardly the limit of their artful  / malice, however. They don't commit outright murder,  / but quicklings can ruin lives in plenty of other ways:  / stealing an important letter, swiping coins collected for  / the poor, planting a stolen item in someone's bag. Quick- / lings enjoy causing suffering that transcends mere mis- / chief, especially when the blame for their actions falls  / on other creatures and creates discord.
+<6.4|378,82> THEV RACE T .. EMSELVES TO OEATH,
+<5.9|380,94> AND SCHEME AS FAST AS T .. EV R\IN.  / •
+<12.2|278,412> QUICKLING  / Tiny fey, chaotic evil
+<7.9|277,446> Armor Class 16
+<7.9|278,455> Hit Points 10 (3d4 + 3)  / Speed 120 ft.
+<8.6|285,486> STR  / 4 (-3)  / DEX  / 23 (+6)  / CON  / 13 (+1)  / INT  / 10 (+O)  / WIS  / 12 (+1)
+<7.7|278,518> Skills Acrobatics +8, Sleight of Hand +8, Stealth +8,
+<7.9|278,528> Perception +S  / Senses darkvision 60 ft., passive Perception 15
+<7.7|278,548> Languages Common, Sylvan  / Challenge 1 (200 XP)
+<8.9|278,585> Blurred Movement. Attack rolls against the quickling have dis- / advantage unless the quickling is incapacitated or restrained.
+<8.7|278,612> Evasion. If the quickling is subjected to an effect that allows it  / to make a Dexterity saving throw to take only half damage, it in- / stead takes no damage if it succeeds on the saving throw, and  / only half damage if it fails.
+<8.6|278,662> ACTIONS
+<8.9|278,677> Multiattack. The quickling makes three dagger attacks.
+<8.9|278,692> Dagger. Melee or Ranged Weapon Attack: +8 to hit, reach 5 ft.  / or range 20/60 ft., one target. Hit: 8 (ld4 + 6) piercing damage.
+<4.8|347,717> ·- / :;:q_ C:  / C  / ##ff  / s<FS?
+<6.1|464,100> - / CLMINSTER \,;;J
+<8.3|470,487> CHA  / 7 (-2)
+=== PDF 189 ===
+<15.8|44,29> REDCAP  / A redcap is a homicidal fey creature born of blood lust.  / Redcaps, although small, have formidable strength,  / which they use to hunt and kill without hesitation  / or regret.
+<9.7|43,94> Blood Lust Personified. In the Feywild, or  / where that plane touches the world at a fey  / crossing, if a sentient creature acts on an in- / tense desire for bloodshed, one or more red- / caps might appear where the blood of a slain  / person soaks the ground. At first, new red- / caps look like tiny bloodstained mushrooms  / just pushing their caps out of the soil. When
+<9.3|44,182> moonlight shines on one of these caps, a  / creature that looks like a wizened and un- / dersized gnome with a hunched back and  / a sinewy frame springs from the earth. The  / creature has a pointed leather cap, pants of  / similar material, heavy iron boots, and a heavy  / bladed weapon. From the moment it awakens, a  / redcap desires only murder and carnage, and it sets  / out to satisfy these cravings.
+<9.3|44,281> Redcaps lack subtlety. They live for direct confronta- / tion and the mayhem of mortal combat. Even if a red- / cap wanted to be stealthy, its iron boots force it to take  / ponderous, thunderous steps. When a redcap is near to  / potential prey, though, it can close the distance quickly  / and get in a vicious swing of its weapon before the tar- / get can react.
+<9.8|44,358> Steeped in Slaughter. To sustain its unnatural exis- / tence, a redcap has to soak its hat in the fresh blood of  / its victims. When a redcap is born, its hat is coated with  / wet blood, and it knows that if the blood isn't replen- / ished at least once every three days, the redcap vanishes  / as if it had never been. A redcap's desire to slay is rooted  / in its will to survive.
+<9.6|44,436> Bloodthirsty Mercenaries. Redcaps don't usually op- / erate in groups, but in some circumstances they might  / be fond in the employ of hags and dark mages that know  / methods to call redcaps out of the Feywild and put them  / to work as grisly servants.
+<9.3|45,491> Also, some redcaps can sense the being whose mur- / derous acts led to their birth. A redcap might use this  / innate connection to find its creator and make that crea- / ture its first victim. Others seek out their maker to enjoy  / proximity to a kindred spirit. An individual responsible  / for the creation of multiple redcaps at the same site  / could attract the entire group to serve as cohorts, emu- / lating that creature's murderous handiwork.
+<9.5|45,579> In any case, if a redcap works with another being, the  / redcap demands to be paid in victims. A patron who  / tries to stifle a redcap's natural and necessary urge for  / blood risks becoming the redcap's next target.
+<13.4|293,367> REDCAP  / Small fey, chaotic evil
+<8.5|292,402> Armor Class 13 (natural armor)  / Hit Points 45 (6d6 + 24)  / Speed 25 ft.
+<7.6|298,443> STR  / 18 (+4)  / DEX  / 13 (+l)  / CON  / 18 (+4)
+<7.9|410,444> INT  / 10 (+O)  / WIS  / 12 (+l)
+<7.9|293,475> Skills Athletics +6, Perception +3
+<7.8|293,485> Senses darkvision 60 ft., passive Perception 13  / Languages Common, Sylvan  / Challenge 3 (700 XP)
+<8.4|293,532> Iron Boots. While moving, the redcap has disadvantage on Dex·  / terity (Stealth) checks.
+<8.8|293,558> Outsize Strength. While grappling, the redcap is considered  / to be Medium. Also, wielding a heavy weapon doesn't impose  / disadvantage on its attack rolls.
+<8.4|293,599> ACTIONS
+<8.8|293,613> Multiattack. The redcap makes three attacks with its  / wicked sickle.
+<8.8|293,640> Wicked Sickle. Melee Weapon Attack: +6 to hit, reach 5 ft., one  / target. Hit: 9 (2d4 + 4) slashing damage.
+<8.9|293,667> lronbound Pursuit. The redcap moves up to its speed to a crea- / ture it can see and kicks with its iron boots. The target must  / succeed on a DC 14 Dexterity saving throw or take 20 (3dl0 +  / 4) bludgeoning damage and be knocked prone.
+<8.9|177,671> Aa subtle u a  / Inn~ battleau.
+<9.4|228,691> -Volo
+<8.1|486,444> CHA  / 9 (-1)

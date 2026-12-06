@@ -1,0 +1,821 @@
+{
+ "Lantern of Revealing": {
+  "summary": "Hooded lantern that burns 6 hours on a pint of oil. Its bright light exposes invisible creatures and objects.",
+  "properties": [
+   {
+    "name": "Revealing light",
+    "text": "Invisible creatures and objects are visible in its 30-foot bright light, plus 30 feet of dim light."
+   },
+   {
+    "name": "Hood",
+    "text": "Lower the hood as an action to cut output to dim light in a 5-foot radius."
+   }
+  ]
+ },
+ "Luck Blade": {
+  "summary": "Legendary attuned sword granting +1 to attacks, damage, and saves, one free reroll per dawn, and a few wishes.",
+  "properties": [
+   {
+    "name": "Luck",
+    "text": "Reroll one attack, check, or save per dawn with no action; keep the second result."
+   },
+   {
+    "name": "Wish charges",
+    "text": "Holds 1d4 - 1 charges; spend 1 as an action to cast wish. At most one wish between dawns; the property dies with the last charge."
+   }
+  ],
+  "bonus": 1
+ },
+ "Mace of Disruption": {
+  "summary": "Attuned mace that deals extra radiant damage to fiends and undead and can destroy weakened ones outright.",
+  "properties": [
+   {
+    "name": "Disruption",
+    "text": "+2d6 radiant to fiends and undead; at 25 HP or fewer the target must pass DC 15 Wisdom or be destroyed, else frightened of you until your next turn ends."
+   },
+   {
+    "name": "Light",
+    "text": "Held, it sheds 20 feet of bright light plus 20 feet dim."
+   }
+  ]
+ },
+ "Mace of Smiting": {
+  "summary": "Plain +1 mace that hits constructs far harder and can smash weakened constructs apart.",
+  "properties": [
+   {
+    "name": "Construct bane",
+    "text": "Attack and damage bonus rises to +3 against constructs. A natural 20 deals +7 bludgeoning (+14 to constructs); a construct at 25 HP or fewer is destroyed."
+   }
+  ],
+  "bonus": 1
+ },
+ "Mace of Terror": {
+  "summary": "Attuned mace with 3 charges for a 30-foot wave of supernatural fear that hampers movement and reactions.",
+  "properties": [
+   {
+    "name": "Wave of terror",
+    "text": "Spend 1 charge as an action; chosen creatures in 30 feet save DC 15 Wisdom or flee you for 1 minute, unable to approach within 30 feet or take reactions, repeating the save each turn."
+   }
+  ],
+  "charges": {
+   "max": 3,
+   "recharge": "1d3 expended charges daily at dawn"
+  }
+ },
+ "Mantle of Spell Resistance": {
+  "summary": "Cloak granting advantage on all saves against spells while attuned.",
+  "properties": []
+ },
+ "Manual of Bodily Health": {
+  "summary": "Enchanted health tome; 48 hours of study over 6 days raises Constitution and its cap by 2, then goes dormant for a century.",
+  "properties": []
+ },
+ "Manual of Gainful Exercise": {
+  "summary": "Enchanted fitness tome; 48 hours of study over 6 days raises Strength and its cap by 2, then goes dormant for a century.",
+  "properties": []
+ },
+ "Manual of Golems": {
+  "summary": "Tome of golem construction for spellcasters with two 5th-level slots; sets type, build time, cost, and binds the finished golem to you.",
+  "properties": [
+   {
+    "name": "Golem table",
+    "text": "d20 1-5 clay (30 days, 65,000 gp); 6-17 flesh (60 days, 50,000 gp); 18 iron (120 days, 100,000 gp); 19-20 stone (90 days, 80,000 gp). Book is consumed; ashes animate the obedient golem."
+   },
+   {
+    "name": "Unreadable",
+    "text": "Non-spellcasters attempting it take 6d6 psychic damage."
+   }
+  ]
+ },
+ "Manual of Quickness of Action": {
+  "summary": "Enchanted agility tome; 48 hours of study over 6 days raises Dexterity and its cap by 2, then goes dormant for a century.",
+  "properties": []
+ },
+ "Mariner's Armor": {
+  "summary": "Light, medium, or heavy armor granting full swim speed and auto-ascent from drowning depths.",
+  "properties": [
+   {
+    "name": "Buoyancy",
+    "text": "Swim speed equals walking speed; starting your turn at 0 HP underwater floats you 60 feet toward the surface."
+   }
+  ]
+ },
+ "Medallion of Thoughts": {
+  "summary": "Attuned medallion with 3 charges for casting detect thoughts at DC 13.",
+  "properties": [
+   {
+    "name": "Thought reading",
+    "text": "Spend 1 charge as an action to cast detect thoughts (save DC 13). Regains 1d3 charges daily at dawn."
+   }
+  ],
+  "charges": {
+   "max": 3,
+   "recharge": "1d3 expended charges daily at dawn"
+  }
+ },
+ "Mirror of Life Trapping": {
+  "summary": "50-pound mirror with twelve fog-filled cells that trap viewers' reflections on a failed Charisma save.",
+  "properties": [
+   {
+    "name": "Trap reflection",
+    "text": "Activated by command word within 5 feet; non-construct viewers within 30 feet save DC 15 Charisma (advantage if they know its nature) or are imprisoned with their gear. Full mirror frees a random prisoner for each newcomer."
+   },
+   {
+    "name": "Cells and release",
+    "text": "Prisoners do not age and need no sustenance; only planar travel or the second command word frees them. Name a prisoner within 5 feet to speak through the glass."
+   }
+  ]
+ },
+ "Mithral Armor": {
+  "summary": "Lightweight mithral medium or heavy armor (not hide) with no Stealth penalty or Strength requirement.",
+  "properties": []
+ },
+ "Necklace of Adaptation": {
+  "summary": "Attuned necklace letting you breathe anywhere and resisting gases, vapors, and inhaled poisons.",
+  "properties": [
+   {
+    "name": "Adaptation",
+    "text": "Breathe normally in any environment; advantage on saves against harmful gases, vapors, and dragon breath of that kind."
+   }
+  ]
+ },
+ "Necklace of Fireballs": {
+  "summary": "Necklace of 1d6 + 3 beads, each thrown as a fireball that scales when several are hurled together.",
+  "properties": [
+   {
+    "name": "Beads",
+    "text": "Detach and throw a bead up to 60 feet as an action for a 3rd-level fireball (DC 15); each extra bead in one throw raises the level by 1."
+   }
+  ]
+ },
+ "Necklace of Prayer Beads": {
+  "summary": "Attuned divine necklace with 1d4 + 2 beads, each casting a stored spell as a bonus action once per dawn.",
+  "properties": [
+   {
+    "name": "Bead spells",
+    "text": "d20: 1-6 blessing (bless); 7-12 curing (2nd-level cure wounds or lesser restoration); 13-16 favor (greater restoration); 17-18 smiting (branding smite); 19 summons (planar ally); 20 wind walking (wind walk). Uses your save DC; removed beads go inert."
+   }
+  ],
+  "aliases": []
+ },
+ "Nine Lives Stealer": {
+  "summary": "Attuned +2 sword with up to 9 charges that can instantly slay weakened creatures on a critical hit.",
+  "properties": [
+   {
+    "name": "Life stealing",
+    "text": "Crit against a sub-100 HP non-construct, non-undead victim forces DC 15 Constitution or instant death; each kill burns 1 charge, and the property dies with the last charge."
+   }
+  ],
+  "bonus": 2,
+  "charges": {
+   "max": 9
+  }
+ },
+ "Nolzur's Marvelous Pigments": {
+  "summary": "1d4 pots of paint that turn two-dimensional art into real three-dimensional objects up to 10,000 cubic feet.",
+  "properties": [
+   {
+    "name": "Painting reality",
+    "text": "One pot covers 1,000 square feet (10 minutes per 100). Creations are nonmagical, worth at most 25 gp, and painted energy fizzles harmlessly."
+   }
+  ]
+ },
+ "Oathbow": {
+  "summary": "Attuned longbow that swears vengeance on one enemy at a time, striking it with advantage, ignoring cover, and dealing bonus damage.",
+  "properties": [
+   {
+    "name": "Sworn enemy",
+    "text": "Name an attacker as a command phrase; for up to 7 days you have advantage against it, ignore its cover short of total, ignore long-range disadvantage, and deal +3d6 piercing per hit. Other weapons suffer disadvantage while it lives."
+   }
+  ],
+  "aliases": [
+   "Oath bow"
+  ]
+ },
+ "Oil of Etherealness": {
+  "summary": "Oil needing 10 minutes to apply; coats its subjects and shifts them into the Ethereal Plane for an hour.",
+  "properties": [
+   {
+    "name": "Application",
+    "text": "One vial covers a Medium or smaller creature plus gear, one extra vial per larger size; effect equals the etherealness spell for 1 hour."
+   }
+  ]
+ },
+ "Oil of Sharpness": {
+  "summary": "Minute-applied oil making a slashing or piercing weapon or five missiles magical with +3 attacks for an hour.",
+  "properties": []
+ },
+ "Oil of Slipperiness": {
+  "summary": "Oil granting 8 hours of freedom of movement when worn, or a 10-foot grease patch when poured.",
+  "properties": [
+   {
+    "name": "Two uses",
+    "text": "10-minute application covers a Medium creature for freedom of movement (8 hours); pouring as an action duplicates grease on a 10-foot square for 8 hours."
+   }
+  ]
+ },
+ "Pearl of Power": {
+  "summary": "Attuned spellcaster pearl recovering one expended slot of 3rd level or lower once per dawn.",
+  "properties": []
+ },
+ "Periapt of Health": {
+  "summary": "Pendant making you immune to disease and suppressing any infection you already carry.",
+  "properties": []
+ },
+ "Periapt of Proof Against Poison": {
+  "summary": "Silver pendant granting immunity to poison damage and the poisoned condition.",
+  "properties": []
+ },
+ "Periapt of Wound Closure": {
+  "summary": "Attuned pendant that auto-stabilizes you each turn and doubles all Hit Die healing.",
+  "properties": []
+ },
+ "Philter of Love": {
+  "summary": "Potion charming the drinker for an hour toward the next creature seen, felt as true love if the type attracts them.",
+  "properties": []
+ },
+ "Pipes of Haunting": {
+  "summary": "Wind-instrument pipes with 3 charges sounding a 30-foot frightening tune at DC 15.",
+  "properties": [
+   {
+    "name": "Eerie tune",
+    "text": "Action plus 1 charge; hearers in 30 feet save DC 15 Wisdom or are frightened 1 minute, repeating each turn. Allies may auto-succeed; success grants 24-hour immunity. Regains 1d3 charges daily at dawn."
+   }
+  ],
+  "charges": {
+   "max": 3,
+   "recharge": "1d3 expended charges daily at dawn"
+  }
+ },
+ "Pipes of the Sewers": {
+  "summary": "Attuned rat-calling pipes that summon swarms and charm them through contested Charisma checks.",
+  "properties": [
+   {
+    "name": "Rat calling",
+    "text": "3 charges; action to play, bonus action to spend 1-3 charges calling one rat swarm per charge within half a mile. Win a Charisma vs. Wisdom contest to befriend swarms and command them while playing. Regains 1d3 charges daily at dawn."
+   }
+  ],
+  "charges": {
+   "max": 3,
+   "recharge": "1d3 expended charges daily at dawn"
+  }
+ },
+ "Plate Armor of Etherealness": {
+  "summary": "Attuned plate letting you enter the Ethereal Plane for up to 10 minutes once per dawn.",
+  "properties": []
+ },
+ "Portable Hole": {
+  "summary": "Silk handkerchief unfolding into a 10-foot-deep extradimensional hole; deadly when mixed with other extradimensional storage.",
+  "properties": [
+   {
+    "name": "Rules and risks",
+    "text": "Action to open or fold; breathable for 10 minutes closed, escapable with DC 10 Strength. With a bag of holding it destroys both and gates nearby creatures to the Astral Plane."
+   }
+  ]
+ },
+ "Potion of Animal Friendship": {
+  "summary": "Muddy potion letting you cast animal friendship at DC 13 at will for an hour.",
+  "properties": []
+ },
+ "Potion of Clairvoyance": {
+  "summary": "Yellowish potion granting the full effect of the clairvoyance spell.",
+  "properties": []
+ },
+ "Potion of Climbing": {
+  "summary": "Layered potion granting a climbing speed equal to walking speed plus climbing advantage for an hour.",
+  "properties": []
+ },
+ "Potion of Diminution": {
+  "summary": "Potion granting the reduce effect of enlarge/reduce for 1d4 hours without concentration.",
+  "properties": []
+ },
+ "Potion of Fire Breath": {
+  "summary": "Orange potion letting you exhale 4d6 fire three times within an hour at DC 13.",
+  "properties": [
+   {
+    "name": "Exhalation",
+    "text": "Bonus action, 30-foot target, DC 13 Dexterity for 4d6 fire (half on success); ends after three breaths or 1 hour."
+   }
+  ]
+ },
+ "Potion of Flying": {
+  "summary": "Potion granting a hovering fly speed equal to walking speed for an hour.",
+  "properties": []
+ },
+ "Potion of Gaseous Form": {
+  "summary": "Fog-filled potion granting gaseous form for an hour without concentration, dismissible as a bonus action.",
+  "properties": []
+ },
+ "Potion of Giant Strength": {
+  "summary": "Variable potion setting Strength for an hour; stronger giants grant higher scores, useless if you already match it.",
+  "properties": [
+   {
+    "name": "Giant table",
+    "text": "Hill 21 (uncommon); frost/stone 23 (rare); fire 25 (rare); cloud 27 (very rare); storm 29 (legendary). No effect if your Strength already equals or tops the score."
+   }
+  ],
+  "aliases": [
+   "Potion of hill giant strength",
+   "Potion of frost giant strength",
+   "Potion of stone giant strength",
+   "Potion of fire giant strength",
+   "Potion of cloud giant strength",
+   "Potion of storm giant strength"
+  ]
+ },
+ "Potion of Growth": {
+  "summary": "Potion granting the enlarge effect of enlarge/reduce for 1d4 hours without concentration.",
+  "properties": []
+ },
+ "Potion of Healing": {
+  "summary": "Red glimmering potion restoring hit points by rarity from 2d4+2 up to 10d4+20.",
+  "properties": [
+   {
+    "name": "Potency table",
+    "text": "Healing (common) 2d4 + 2; greater (uncommon) 4d4 + 4; superior (rare) 8d4 + 8; supreme (very rare) 10d4 + 20."
+   }
+  ],
+  "aliases": [
+   "Potion of greater healing",
+   "Potion of superior healing",
+   "Potion of supreme healing"
+  ]
+ },
+ "Potion of Heroism": {
+  "summary": "Blue bubbling potion granting 10 temporary hit points and a bless effect for an hour.",
+  "properties": []
+ },
+ "Potion of Invisibility": {
+  "summary": "Potion turning you and your gear invisible for an hour until you attack or cast.",
+  "properties": []
+ },
+ "Potion of Invulnerability": {
+  "summary": "Iron-tasting syrup granting resistance to all damage for one minute.",
+  "properties": []
+ },
+ "Potion of Longevity": {
+  "summary": "Amber potion de-aging you 1d6+6 years to a minimum of 13, with a growing curse on repeats.",
+  "properties": [
+   {
+    "name": "Repeat risk",
+    "text": "Each later draught carries a cumulative 10% chance to age you 1d6 + 6 years instead."
+   }
+  ]
+ },
+ "Potion of Mind Reading": {
+  "summary": "Dense purple potion granting detect thoughts at DC 13.",
+  "properties": []
+ },
+ "Potion of Poison": {
+  "summary": "Illusion-masked poison mimicking a healing potion; deals escalating 3d6 poison damage on failed saves.",
+  "properties": [
+   {
+    "name": "Escalation",
+    "text": "Drink: 3d6 poison plus DC 13 Constitution or poisoned, retching 3d6 each turn. Each successful repeat save cuts future damage by 1d6 until it ends at 0. Identify reveals it."
+   }
+  ]
+ },
+ "Potion of Resistance": {
+  "summary": "Potion granting one chosen damage resistance for an hour from a ten-option table.",
+  "properties": [
+   {
+    "name": "Resistance table",
+    "text": "d10: 1 acid, 2 cold, 3 fire, 4 force, 5 lightning, 6 necrotic, 7 poison, 8 psychic, 9 radiant, 10 thunder."
+   }
+  ]
+ },
+ "Potion of Speed": {
+  "summary": "Yellow-streaked potion granting haste for one minute without concentration.",
+  "properties": []
+ },
+ "Potion of Vitality": {
+  "summary": "Crimson potion purging exhaustion, disease, and poison, then maximizing Hit Die healing for a day.",
+  "properties": []
+ },
+ "Potion of Water Breathing": {
+  "summary": "Sea-smelling potion letting you breathe underwater for an hour.",
+  "properties": []
+ },
+ "Quaal's Feather Token": {
+  "summary": "Single-use feather unfolding into one of six helpers, from an anchored ship to a force-damage whip.",
+  "properties": [
+   {
+    "name": "Token table",
+    "text": "d100: 1-20 anchor (immobilize vessel 24h); 21-35 bird (roc transport, no attacks); 36-50 fan (+5 mph sails 8h); 51-65 swan boat (32 Medium, 24h); 66-90 tree (60-foot oak); 91-100 whip (+9 spell attack, 1d6+5 force, 1h)."
+   }
+  ]
+ },
+ "Quiver of Ehlonna": {
+  "summary": "Weightless triple quiver holding 60 missiles, 18 javelins, and 6 long weapons in extradimensional pockets.",
+  "properties": []
+ },
+ "Ring of Animal Influence": {
+  "summary": "Ring with 3 charges casting animal friendship, beast-only fear, or speak with animals at DC 13.",
+  "properties": [
+   {
+    "name": "Beast magic",
+    "text": "Spend 1 charge as an action for animal friendship (DC 13), fear at DC 13 limited to beasts of 3 Intelligence or less, or speak with animals. Regains 1d3 charges daily at dawn."
+   }
+  ],
+  "charges": {
+   "max": 3,
+   "recharge": "1d3 expended charges daily at dawn"
+  }
+ },
+ "Ring of Djinni Summoning": {
+  "summary": "Legendary ring summoning a named djinni servant for up to an hour, lost forever if the djinni dies.",
+  "properties": [
+   {
+    "name": "Summoning",
+    "text": "Command word as an action calls the djinni within 120 feet; concentration, 1 hour max. It obeys in any language; unsummonable for 24 hours after leaving."
+   }
+  ]
+ },
+ "Ring of Elemental Command": {
+  "summary": "Legendary ring bound to one plane, granting dominion, movement gifts, and charged spells, growing after you slay its elemental.",
+  "properties": [
+   {
+    "name": "Air",
+    "text": "Dominate air elementals (2 charges), feather-fall descent, Auran tongue; slaying one unlocks lightning resistance, flight, chain lightning, gust of wind, and wind wall."
+   },
+   {
+    "name": "Earth",
+    "text": "Dominate earth elementals (2 charges), rubble-walking, Terran tongue; slaying one unlocks acid resistance, earth glide, stone shape, stoneskin, and wall of stone."
+   },
+   {
+    "name": "Fire",
+    "text": "Dominate fire elementals (2 charges), fire resistance, Ignan tongue; slaying one unlocks fire immunity, burning hands, fireball, and wall of fire."
+   },
+   {
+    "name": "Water",
+    "text": "Dominate water elementals (2 charges), liquid-walking, Aquan tongue; slaying one unlocks water breathing, swim speed, create/destroy water, control water, ice storm, and wall of ice."
+   },
+   {
+    "name": "Charges",
+    "text": "5 charges, regains 1d4 + 1 daily at dawn; spell save DC 17. Advantage striking linked elementals; they suffer disadvantage against you."
+   }
+  ],
+  "aliases": [
+   "Ring of air elemental command",
+   "Ring of earth elemental command",
+   "Ring of fire elemental command",
+   "Ring of water elemental command"
+  ],
+  "charges": {
+   "max": 5,
+   "recharge": "1d4 + 1 expended charges daily at dawn"
+  }
+ },
+ "Ring of Evasion": {
+  "summary": "Ring with 3 charges turning failed Dexterity saves into successes as a reaction.",
+  "properties": [
+   {
+    "name": "Evasion",
+    "text": "Spend 1 charge on reaction when failing Dexterity save to succeed instead. Regains 1d3 charges daily at dawn."
+   }
+  ],
+  "charges": {
+   "max": 3,
+   "recharge": "1d3 expended charges daily at dawn"
+  }
+ },
+ "Ring of Feather Falling": {
+  "summary": "Ring slowing every fall to 60 feet per round and negating all falling damage.",
+  "properties": []
+ },
+ "Ring of Free Action": {
+  "summary": "Ring ignoring difficult terrain and blocking all magical slowing, paralysis, and restraint.",
+  "properties": []
+ },
+ "Ring of Invisibility": {
+  "summary": "Legendary ring granting at-will action invisibility until you attack, cast, or dismiss it.",
+  "properties": []
+ },
+ "Ring of Jumping": {
+  "summary": "Ring casting jump on yourself at will as a bonus action.",
+  "properties": []
+ },
+ "Ring of Mind Shielding": {
+  "summary": "Ring hiding thoughts, lies, alignment, and type, sheltering your soul after death.",
+  "properties": [
+   {
+    "name": "Soul vessel",
+    "text": "Dying while worn moves your soul into the ring, letting you telepathically reach its wearer until you depart."
+   },
+   {
+    "name": "Veil",
+    "text": "Immune to thought-reading, lie detection, and alignment or type sensing; telepathy only with permission; ring itself can turn invisible."
+   }
+  ]
+ },
+ "Ring of Protection": {
+  "summary": "Ring granting +1 to Armor Class and all saving throws while worn.",
+  "properties": [],
+  "bonus": 1
+ },
+ "Ring of Regeneration": {
+  "summary": "Ring slowly restoring flesh, regrowing lost limbs over days while you stay alive.",
+  "properties": [
+   {
+    "name": "Regrowth",
+    "text": "Regain 1d6 HP every 10 minutes above 0 HP; severed parts return after 1d6 + 1 days."
+   }
+  ]
+ },
+ "Ring of Resistance": {
+  "summary": "Ring granting permanent resistance to one damage type shown by its gem.",
+  "properties": [
+   {
+    "name": "Gem table",
+    "text": "Acid pearl, cold tourmaline, fire garnet, force sapphire, lightning citrine, necrotic jet, poison amethyst, psychic jade, radiant topaz, thunder spinel."
+   }
+  ]
+ },
+ "Ring of Shooting Stars": {
+  "summary": "Starlight ring for wilderness nights, hurling faerie fire, lightning spheres, and flaming motes from 6 charges.",
+  "properties": [
+   {
+    "name": "Starlight",
+    "text": "In dim light or darkness, cast dancing lights and light at will (actions). Only works outdoors at night."
+   },
+   {
+    "name": "Expendables",
+    "text": "Faerie fire (1); ball lightning (2) shaping 1-4 spheres that discharge on touch at DC 15 Dex for count-scaled lightning; shooting stars (1-3) bursting 5d4 fire in 15-foot cubes at DC 15 Dex."
+   }
+  ],
+  "charges": {
+   "max": 6,
+   "recharge": "1d6 expended charges daily at dawn"
+  }
+ },
+ "Ring of Spell Storing": {
+  "summary": "Ring banking up to 5 spell levels for any wearer to cast with the original caster's statistics.",
+  "properties": [
+   {
+    "name": "Storage",
+    "text": "Any creature feeds 1st-5th level spells into it by touch; the wearer casts them out using the origin's DC, attack, and ability. Found holding 1d6 - 1 levels."
+   }
+  ]
+ },
+ "Ring of Spell Turning": {
+  "summary": "Legendary ring shrugging off lone-target spells and reflecting them on a natural 20.",
+  "properties": [
+   {
+    "name": "Turning",
+    "text": "Advantage against spells targeting only you; a natural 20 against a 7th-level or lower spell sends it back at its caster."
+   }
+  ]
+ },
+ "Ring of Swimming": {
+  "summary": "Ring granting a steady 40-foot swimming speed.",
+  "properties": []
+ },
+ "Ring of Telekinesis": {
+  "summary": "Ring casting telekinesis at will on unattended objects only.",
+  "properties": []
+ },
+ "Ring of the Ram": {
+  "summary": "Ram-headed ring with 3 charges firing +7 force blasts that hurl foes, or smashing objects.",
+  "properties": [
+   {
+    "name": "Ram strike",
+    "text": "Spend 1-3 charges as an action on a creature within 60 feet; each charge deals 2d10 force and shoves 5 feet. Or spend charges breaking an object with +5 Strength per charge. Regains 1d3 charges daily at dawn."
+   }
+  ],
+  "charges": {
+   "max": 3,
+   "recharge": "1d3 expended charges daily at dawn"
+  }
+ },
+ "Ring of Three Wishes": {
+  "summary": "Legendary ring holding three one-action wishes, going mundane with the last.",
+  "properties": [
+   {
+    "name": "Wishes",
+    "text": "Spend 1 of 3 charges as an action to cast wish; no recharge."
+   }
+  ],
+  "charges": {
+   "max": 3
+  }
+ },
+ "Ring of Warmth": {
+  "summary": "Ring granting cold resistance and immunity to deadly freezing air.",
+  "properties": [
+   {
+    "name": "Warmth",
+    "text": "Resist cold damage; you and your gear ignore cold down to -50 degrees."
+   }
+  ]
+ },
+ "Ring of Water Walking": {
+  "summary": "Ring letting you treat any liquid surface as solid ground.",
+  "properties": []
+ },
+ "Ring of X-ray Vision": {
+  "summary": "Ring granting minute-long 30-foot X-ray sight, with exhaustion risk on chain uses.",
+  "properties": [
+   {
+    "name": "Penetration",
+    "text": "Action plus command word; sees through 1 foot of stone, 1 inch of metal, 3 feet of wood or dirt; lead blocks it. Reusing before a long rest risks DC 15 Constitution or one exhaustion level."
+   }
+  ]
+ },
+ "Robe of Eyes": {
+  "summary": "Eye-patterned robe granting all-around sight, 120-foot darkvision, and ethereal vision, with a light weakness.",
+  "properties": [
+   {
+    "name": "All-seeing",
+    "text": "See in all directions with advantage on sight Perception; 120-foot darkvision; see invisible and Ethereal within 120 feet; never count as averting your eyes."
+   },
+   {
+    "name": "Light vulnerability",
+    "text": "A light spell on the robe (or daylight within 5 feet) blinds you 1 minute; end early with Constitution save (DC 11 or 15) each turn."
+   }
+  ]
+ },
+ "Robe of Scintillating Colors": {
+  "summary": "Dazzling robe with 3 charges imposing attack disadvantage and stunning witnesses in bright light.",
+  "properties": [
+   {
+    "name": "Dazzle",
+    "text": "Spend 1 charge as an action; until your next turn ends, attackers have disadvantage and lit witnesses save DC 15 Wisdom or are stunned. Regains 1d3 charges daily at dawn."
+   }
+  ],
+  "charges": {
+   "max": 3,
+   "recharge": "1d3 expended charges daily at dawn"
+  }
+ },
+ "Robe of Stars": {
+  "summary": "Starry robe adding +1 to saves, firing 5th-level magic missiles from six removable stars, and plane-shifting to the Astral.",
+  "properties": [
+   {
+    "name": "Stars and travel",
+    "text": "Pull a star as an action for 5th-level magic missile; stars return at dusk. Action to enter the Astral Plane with your gear, action to return."
+   }
+  ],
+  "bonus": 1
+ },
+ "Robe of the Archmagi": {
+  "summary": "Alignment-locked legendary robe armoring the unarmored, shielding against magic, and empowering spellcasting.",
+  "properties": [
+   {
+    "name": "Archmage gifts",
+    "text": "Base AC 15 + Dex unarmored; advantage vs. spells and magic; +2 spell save DC and spell attack. White for good, gray for neutral, black for evil; unattunable off-alignment."
+   }
+  ]
+ },
+ "Robe of Useful Items": {
+  "summary": "Patch-covered robe whose cloth tokens peel off into real tools, animals, and treasures.",
+  "properties": [
+   {
+    "name": "Fixed patches",
+    "text": "Two each of dagger, lit bullseye lantern, steel mirror, 10-foot pole, 50-foot rope, and sack."
+   },
+   {
+    "name": "Random patches",
+    "text": "4d4 more from a d100 table: cash, 500 gp coffer, iron door, gems, ladder, riding horse, pit, healing potions, rowboat, spell scroll (1st-3rd), mastiffs, window, portable ram."
+   }
+  ]
+ },
+ "Rod of Absorption": {
+  "summary": "Spell-catching rod banking up to 50 lifetime energy levels, convertible into your own spell slots.",
+  "properties": [
+   {
+    "name": "Absorb",
+    "text": "Reaction against a single-target non-area spell aimed only at you; canceled and stored at its cast level, lifetime cap 50. Found holding 1d10 levels; dead when empty and full."
+   },
+   {
+    "name": "Discharge",
+    "text": "Spellcasters trade stored levels for prepared slots up to 5th level when casting normally."
+   }
+  ]
+ },
+ "Rod of Alertness": {
+  "summary": "Perceptive rod granting initiative edge, free detection spells, and a once-daily protective light aura.",
+  "properties": [
+   {
+    "name": "Aura",
+    "text": "Plant it for 10 minutes of 60-foot light; allies inside gain +1 AC and saves plus sense invisible enemies. Once per dawn."
+   },
+   {
+    "name": "Senses",
+    "text": "Advantage on Perception and initiative while held; action-cast detect evil and good, magic, poison and disease, or see invisibility."
+   }
+  ]
+ },
+ "Rod of Lordly Might": {
+  "summary": "Legendary transforming rod with +3 mace form, six tool-weapons, and three daily combat curses.",
+  "properties": [
+   {
+    "name": "Six forms",
+    "text": "Bonus action shifts: flame tongue, +3 battleaxe, +3 spear, 50-foot ladder-pole, +10 breaching ram, or compass-depthfinder."
+   },
+   {
+    "name": "Daily powers",
+    "text": "On melee hit force DC 17 Constitution or +4d6 necrotic with half healed to you; or DC 17 Strength or 1-minute paralysis; or action-frighten viewers in 30 feet at DC 17 Wisdom. Each once per dawn."
+   }
+  ],
+  "bonus": 3
+ },
+ "Rod of Resurrection": {
+  "summary": "Clergy-only rod with 5 charges for healing and true resurrection, with a small chance of vanishing when drained.",
+  "properties": [
+   {
+    "name": "Holy charges",
+    "text": "Spend 1 for heal or 5 for resurrection as an action; regains 1 charge daily at dawn. At 0 charges roll d20; a 1 destroys the rod in radiance."
+   }
+  ],
+  "charges": {
+   "max": 5,
+   "recharge": "1 expended charge daily at dawn"
+  }
+ },
+ "Rod of Rulership": {
+  "summary": "Commanding rod charming chosen viewers into 8 hours of loyal obedience once per dawn.",
+  "properties": [
+   {
+    "name": "Mass charm",
+    "text": "Present as an action; chosen creatures within 120 feet save DC 15 Wisdom or serve you as trusted leader 8 hours, breaking free if harmed or ordered against nature."
+   }
+  ]
+ },
+ "Rod of Security": {
+  "summary": "Paradise-shifting rod sheltering up to 200 people in a timeless extraplanar haven for weeks.",
+  "properties": [
+   {
+    "name": "Haven",
+    "text": "Action transports you and 199 seen allies to a self-shaped paradise with food and water; each hour heals as 1 Hit Die, no aging, up to 200 days split among visitors; reuses after 10 days."
+   }
+  ]
+ },
+ "Rod of the Pact Keeper": {
+  "summary": "Warlock-only rod adding +1 to +3 to spell attacks and DCs by rarity, plus one slot recovery per rest.",
+  "properties": [
+   {
+    "name": "Pact bonus",
+    "text": "Hold for bonus to warlock spell attacks and save DCs: +1 uncommon, +2 rare, +3 very rare. Recover one warlock slot as an action, once per long rest."
+   }
+  ],
+  "aliases": [
+   "Rod of the pact keeper, +1",
+   "Rod of the pact keeper, +2",
+   "Rod of the pact keeper, +3"
+  ]
+ },
+ "Rope of Climbing": {
+  "summary": "60-foot silk rope that animates to climb, knot, and fasten on spoken command.",
+  "properties": [
+   {
+    "name": "Animated rope",
+    "text": "Action to animate; bonus actions move the end 10 feet per turn, fasten, knot, or coil. Knotted form is 50 feet with climbing advantage. AC 20, 20 HP, mends 1 HP per 5 minutes."
+   }
+  ]
+ },
+ "Rope of Entanglement": {
+  "summary": "30-foot rope snaring creatures at range and holding them until cut, escaped, or dismissed.",
+  "properties": [
+   {
+    "name": "Snare",
+    "text": "Action speech sends the end at a creature within 20 feet; DC 15 Dexterity or restrained, escapable by bonus-action word or DC 15 Strength/Dexterity check. AC 20, 20 HP, mends 1 HP per 5 minutes."
+   }
+  ]
+ },
+ "Moonblade": {
+  "summary": "Sentient elven longsword bonding to one neutral-good elf heir, growing from +1 upward as rune masters accumulate.",
+  "properties": [
+   {
+    "name": "Bonded blade",
+    "text": "Serves a single elf or half-elf master; rejection curses checks, attacks, and saves with disadvantage for a day. Carries 1d6 + 1 runes; first is +1, further runes roll on a d100 table up to +3 plus powers like finesse, thrown 20/60, defender, expanded crits, bonus damage dice, blinding flash, spell storing, elfshadow ally, or vorpal edge."
+   },
+   {
+    "name": "Sentience",
+    "text": "Neutral good, Int 12, Wis 10, Cha 12; 120-foot hearing and darkvision; speaks in tingles, visions, and dreams; fanatically loyal to elvenkind."
+   }
+  ],
+  "bonus": 1,
+  "base": "longsword"
+ },
+ "Orb of Dragonkind": {
+  "summary": "Krynn-forged artifact orb for dominating dragons, casting charged spells, at the mercy of its evil draconic will.",
+  "properties": [
+   {
+    "name": "Master the orb",
+    "text": "Action gaze plus command word and DC 15 Charisma; failure charms you to it and subjects you to at-will suggestion (DC 18) until attunement ends."
+   },
+   {
+    "name": "Charges and call",
+    "text": "7 charges, regains 1d4 + 3 daily at dawn; casts 5th-level cure wounds (3), daylight (1), death ward (2), scrying (3) at DC 18, plus free detect magic. Action-call lures evil dragons within 40 miles, reusable hourly."
+   },
+   {
+    "name": "Doom",
+    "text": "Carries 2 minor benefits, 1 minor and 1 major detriment; shattered only by disintegrate or one +3 weapon blow."
+   }
+  ],
+  "charges": {
+   "max": 7,
+   "recharge": "1d4 + 3 expended charges daily at dawn"
+  }
+ }
+}

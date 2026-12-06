@@ -1,0 +1,266 @@
+{
+ "Dwarf": {
+  "summary": "Short, broad miners and smiths bound by clan honor, long memory, and distrust of goblinoids and orcs.",
+  "traits": {
+   "Darkvision": "Used to underground darkness, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color.",
+   "Dwarven Resilience": "Your hardy dwarven blood gives you advantage on saving throws against poison, and resistance to poison damage.",
+   "Dwarven Combat Training": "Clan martial tradition gives you proficiency with the battleaxe, handaxe, throwing hammer, and warhammer.",
+   "Tool Proficiency": "You gain proficiency with one artisan's trade: smith's tools, brewer's supplies, or mason's tools.",
+   "Stonecunning": "When you make an Intelligence (History) check about stonework, add double your proficiency bonus instead of the normal bonus."
+  }
+ },
+ "Hill Dwarf": {
+  "summary": "Keen-sensed hill dwarf of the southern kingdoms, tougher than most thanks to force of will and health.",
+  "traits": {
+   "Dwarven Toughness": "Your hardiness raises your hit point maximum by 1, and by 1 more each time you gain a level."
+  }
+ },
+ "Mountain Dwarf": {
+  "summary": "Strong highland dwarf raised in rugged terrain, trained for war in heavy armor.",
+  "traits": {
+   "Dwarven Armor Training": "You gain proficiency with light and medium armor from your clan's martial upbringing."
+  }
+ },
+ "Elf": {
+  "summary": "Graceful, long-lived people of magic and art who value freedom and master sword, bow, and spell.",
+  "traits": {
+   "Darkvision": "Accustomed to twilit forests, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color.",
+   "Keen Senses": "Your refined elven senses give you proficiency in the Perception skill.",
+   "Fey Ancestry": "Your fey blood gives you advantage on saves against being charmed, and magic cannot put you to sleep.",
+   "Trance": "You do not sleep. You meditate semiconscious for 4 hours a day and gain the benefit of 8 hours of sleep."
+  }
+ },
+ "High Elf": {
+  "summary": "Keen-minded elf with a natural grasp of arcane magic, haughty or friendly depending on kindred.",
+  "traits": {
+   "Elf Weapon Training": "You have proficiency with the longsword, shortsword, shortbow, and longbow.",
+   "Cantrip": "You know one cantrip of your choice from the wizard spell list, using Intelligence as your spellcasting ability.",
+   "Extra Language": "You can speak, read, and write one extra language of your choice."
+  }
+ },
+ "Wood Elf": {
+  "summary": "Reclusive forest elf, swift and stealthy, at home among trees and hidden by wild terrain.",
+  "traits": {
+   "Elf Weapon Training": "You have proficiency with the longsword, shortsword, shortbow, and longbow.",
+   "Fleet of Foot": "Your swift stride raises your base walking speed to 35 feet.",
+   "Mask of the Wild": "You can attempt to hide even when only lightly obscured by foliage, rain, snow, mist, or other natural phenomena."
+  }
+ },
+ "Drow": {
+  "summary": "Dark elf of the Underdark, sunlight-shy but gifted with strong darkvision and Lolth-granted magic.",
+  "traits": {
+   "Superior Darkvision": "Your Underdark-adapted eyes see in dim light within 120 feet as bright light, and in darkness as dim light, without color.",
+   "Sunlight Sensitivity": "You have disadvantage on attack rolls and Wisdom (Perception) sight checks when you, your target, or what you perceive is in direct sunlight.",
+   "Drow Magic": "You know dancing lights. At 3rd level you can cast faerie fire once per day, and at 5th level darkness once per day, using Charisma.",
+   "Drow Weapon Training": "You have proficiency with rapiers, shortswords, and hand crossbows."
+  }
+ },
+ "Halfling": {
+  "summary": "Small, cheerful folk who prize home, food, and friends, surviving by luck, stealth, and courage.",
+  "traits": {
+   "Lucky": "When you roll a 1 on an attack roll, ability check, or saving throw, you can reroll the die and must use the new roll.",
+   "Brave": "Your stout heart gives you advantage on saving throws against being frightened.",
+   "Halfling Nimbleness": "You can move through the space of any creature that is larger than you."
+  }
+ },
+ "Lightfoot Halfling": {
+  "summary": "Affable wandering halfling who slips unseen behind allies and into new lands.",
+  "traits": {
+   "Naturally Stealthy": "You can attempt to hide even when obscured only by a creature at least one size larger than you."
+  }
+ },
+ "Stout Halfling": {
+  "summary": "Hardy halfling of the south, rumored to carry dwarven blood and shrug off poison.",
+  "traits": {
+   "Stout Resilience": "You have advantage on saving throws against poison, and you have resistance against poison damage."
+  }
+ },
+ "Human": {
+  "summary": "Adaptable, ambitious newcomers whose short lives burn bright in trade, conquest, and institution-building.",
+  "traits": {}
+ },
+ "Variant Human": {
+  "summary": "Human of unusual talent who trades broad ability for focused skill and early training.",
+  "traits": {
+   "Skills": "You gain proficiency in one skill of your choice, reflecting your distinctive background.",
+   "Feat": "You gain one feat of your choice, learned through exceptional drive or training."
+  }
+ },
+ "Dragonborn": {
+  "summary": "Proud draconic humanoids bound by clan honor, breathing elemental destruction and scorning failure.",
+  "traits": {
+   "Draconic Ancestry": "Choose one dragon type from the Draconic Ancestry table; it sets your breath weapon's shape and damage type.",
+   "Breath Weapon": "As an action, exhale in a 15-foot cone or 5-by-30-foot line per your ancestry. Targets save (DC 8 + Con mod + proficiency) for 2d6 damage, half on success, rising to 5d6 by level. Recharges on a short or long rest.",
+   "Damage Resistance": "You have resistance to the damage type of your draconic ancestry."
+  }
+ },
+ "Gnome": {
+  "summary": "Tiny, energetic tinkerers and tricksters who delight in invention, jokes, and hidden burrows.",
+  "traits": {
+   "Darkvision": "Used to life underground, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color.",
+   "Gnome Cunning": "You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic."
+  }
+ },
+ "Forest Gnome": {
+  "summary": "Secretive sylvan gnome who hides with illusion and befriends small woodland beasts.",
+  "traits": {
+   "Natural Illusionist": "You know the minor illusion cantrip, using Intelligence as your spellcasting ability.",
+   "Speak with Small Beasts": "Through sounds and gestures, you can communicate simple ideas with Small or smaller beasts."
+  }
+ },
+ "Rock Gnome": {
+  "summary": "Inventive tinker gnome whose clockwork toys, fire-starters, and music boxes delight or annoy companions.",
+  "traits": {
+   "Artificer's Lore": "When you make an Intelligence (History) check about magic items, alchemical objects, or devices, add double your proficiency bonus.",
+   "Tinker": "With tinker's tools, 1 hour, and 10 gp of materials, you build a Tiny clockwork device (AC 5, 1 hp) lasting 24 hours, up to three at once: a moving toy, a flame-starter, or a music box."
+  }
+ },
+ "Half-Elf": {
+  "summary": "Graceful wanderers between two worlds, valued as diplomats and skilled in many talents.",
+  "traits": {
+   "Darkvision": "Thanks to your elf blood, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color.",
+   "Fey Ancestry": "You have advantage on saves against being charmed, and magic cannot put you to sleep.",
+   "Skill Versatility": "You gain proficiency in two skills of your choice."
+  }
+ },
+ "Half-Orc": {
+  "summary": "Strong, scarred outsiders torn between Gruumsh's rage and human discipline, relentless in battle.",
+  "traits": {
+   "Darkvision": "Thanks to your orc blood, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color.",
+   "Menacing": "Your imposing presence gives you proficiency in the Intimidation skill.",
+   "Relentless Endurance": "When dropped to 0 hit points but not killed outright, you drop to 1 hit point instead, once per long rest.",
+   "Savage Attacks": "When you critically hit with a melee weapon, roll one extra weapon damage die and add it to the critical damage."
+  }
+ },
+ "Tiefling": {
+  "summary": "Fiend-blooded outcasts with horns and tails, mistrusted by all yet loyal to proven friends.",
+  "traits": {
+   "Darkvision": "Thanks to your infernal heritage, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color.",
+   "Hellish Resistance": "You have resistance to fire damage.",
+   "Infernal Legacy": "You know thaumaturgy. At 3rd level you can cast hellish rebuke as a 2nd-level spell once per day, and at 5th level darkness once per day, using Charisma. Both recharge on a long rest."
+  }
+ },
+ "Aarakocra": {
+  "summary": "Birdfolk of the high peaks and Elemental Plane of Air, swift fliers who scorn ground-bound life.",
+  "traits": {
+   "Flight": "You have a flying speed of 50 feet, but cannot use it while wearing medium or heavy armor.",
+   "Talons": "You are proficient with your unarmed strikes, which deal 1d4 slashing damage on a hit."
+  }
+ },
+ "Deep Gnome": {
+  "summary": "Gray-skinned gnome of the Underdark, guarded and stealthy among stone, loyal once befriended.",
+  "traits": {
+   "Superior Darkvision": "Your Underdark eyes see in dim light within 120 feet as bright light, and in darkness as dim light, without color.",
+   "Gnome Cunning": "You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic.",
+   "Stone Camouflage": "You have advantage on Dexterity (Stealth) checks to hide in rocky terrain."
+  }
+ },
+ "Genasi": {
+  "summary": "Mortal kin of genies carrying elemental power in the blood, proudly self-reliant and rootless.",
+  "traits": {}
+ },
+ "Air Genasi": {
+  "summary": "Djinn-blooded genasi of shifting moods, breathing forever and riding the wind.",
+  "traits": {
+   "Unending Breath": "You can hold your breath indefinitely while you are not incapacitated.",
+   "Mingle with the Wind": "You can cast levitate once per long rest without material components, using Constitution as your spellcasting ability."
+  }
+ },
+ "Earth Genasi": {
+  "summary": "Dao-blooded genasi of stone-like patience, strength, and quiet leadership.",
+  "traits": {
+   "Earth Walk": "You can move across difficult terrain of earth or stone without spending extra movement.",
+   "Merge with Stone": "You can cast pass without trace once per long rest without material components, using Constitution as your spellcasting ability."
+  }
+ },
+ "Fire Genasi": {
+  "summary": "Efreet-blooded genasi of volatile temper and keen mind, exulting in flame.",
+  "traits": {
+   "Darkvision": "You see in dim light within 60 feet as bright light, and in darkness as dim light, but everything in darkness appears in shades of red.",
+   "Fire Resistance": "You have resistance to fire damage.",
+   "Reach to the Blaze": "You know produce flame. At 3rd level you can cast burning hands as a 1st-level spell once per long rest, using Constitution."
+  }
+ },
+ "Water Genasi": {
+  "summary": "Independent genasi of wave and rain who swims freely and calls on water magic.",
+  "traits": {
+   "Acid Resistance": "You have resistance to acid damage.",
+   "Amphibious": "You can breathe both air and water.",
+   "Swim": "You have a swimming speed of 30 feet.",
+   "Call to the Wave": "You know shape water. At 3rd level you can cast create or destroy water as a 2nd-level spell once per long rest, using Constitution."
+  }
+ },
+ "Goliath": {
+  "summary": "Towering mountain nomads who keep score of every deed and prize fair, self-reliant competition.",
+  "traits": {
+   "Natural Athlete": "Your mountain upbringing gives you proficiency in the Athletics skill.",
+   "Stone's Endurance": "When you take damage, use your reaction to roll a d12, add your Constitution modifier, and reduce the damage by that total, once per short or long rest.",
+   "Powerful Build": "You count as one size larger for carrying capacity and the weight you can push, drag, or lift.",
+   "Mountain Born": "You are acclimated to high altitude above 20,000 feet and naturally adapted to cold climates."
+  }
+ },
+ "Shield Dwarf": {
+  "summary": "Hardy northern dwarf of ancient holds, slow to trust after generations of siege warfare.",
+  "traits": {
+   "Dwarven Armor Training": "As with mountain dwarves, you gain proficiency with light and medium armor."
+  }
+ },
+ "Gold Dwarf": {
+  "summary": "Proud southern dwarf of stable clans, perfectionist in craft and strict in tradition.",
+  "traits": {
+   "Dwarven Toughness": "As with hill dwarves, your hit point maximum rises by 1, and by 1 more each level."
+  }
+ },
+ "Duergar": {
+  "summary": "Ashen gray dwarf of the Underdark, freed from mind flayers yet tyrannical and toil-driven.",
+  "traits": {
+   "Superior Darkvision": "Your Underdark eyes see in dim light within 120 feet as bright light, and in darkness as dim light, without color.",
+   "Duergar Resilience": "You have advantage on saving throws against illusions and against being charmed or paralyzed.",
+   "Duergar Magic": "At 3rd level you can cast enlarge on yourself once per long rest, and at 5th level invisibility on yourself once per long rest, using Intelligence, never in direct sunlight.",
+   "Sunlight Sensitivity": "You have disadvantage on attack rolls and sight-based Wisdom (Perception) checks when you, your target, or what you perceive is in direct sunlight."
+  }
+ },
+ "Moon Elf": {
+  "summary": "Tolerant silver elf wanderers who travel Faerun lightly and mix easily with other peoples.",
+  "traits": {
+   "Elf Weapon Training": "As with high elves, you have proficiency with the longsword, shortsword, shortbow, and longbow.",
+   "Cantrip": "You know one cantrip of your choice from the wizard spell list, using Intelligence as your spellcasting ability.",
+   "Extra Language": "You can speak, read, and write one extra language of your choice."
+  }
+ },
+ "Sun Elf": {
+  "summary": "Bronze-skinned gold elf of ancient magic, proud of elven excellence yet championing the good.",
+  "traits": {
+   "Elf Weapon Training": "As with high elves, you have proficiency with the longsword, shortsword, shortbow, and longbow.",
+   "Cantrip": "You know one cantrip of your choice from the wizard spell list, using Intelligence as your spellcasting ability.",
+   "Extra Language": "You can speak, read, and write one extra language of your choice."
+  }
+ },
+ "Strongheart Halfling": {
+  "summary": "Home-loving hin of settled shires, industrious weavers and farmers, beloved as good neighbors.",
+  "traits": {
+   "Stout Resilience": "As with stout halflings, you have advantage on saves against poison and resistance to poison damage."
+  }
+ },
+ "Ghostwise Halfling": {
+  "summary": "Rare clan-bound halfling of the deep woods whose warriors ride giant owls and speak in silence.",
+  "traits": {
+   "Silent Speech": "You can speak telepathically to one creature within 30 feet that shares a language with you."
+  }
+ },
+ "Aasimar": {
+  "summary": "Celestial-blooded humans of luminous beauty who hide their heritage while righting wrongs.",
+  "traits": {
+   "Darkvision": "Thanks to your celestial heritage, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color.",
+   "Celestial Resistance": "You have resistance to necrotic damage and radiant damage.",
+   "Celestial Legacy": "You know light. At 3rd level you can cast lesser restoration once per long rest, and at 5th level daylight as a 3rd-level spell once per long rest, using Charisma."
+  }
+ },
+ "Eladrin": {
+  "summary": "Feywild elf of twilight cities who steps between planes as others cross a room.",
+  "traits": {
+   "Elf Weapon Training": "You have proficiency with the longsword, shortsword, shortbow, and longbow.",
+   "Fey Step": "You can cast misty step once with this trait, regaining the use when you finish a short or long rest."
+  }
+ }
+}

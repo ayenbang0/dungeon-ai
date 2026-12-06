@@ -1,0 +1,137 @@
+/**
+ * Game data catalog: loads the extracted unit files under data/<category>/ into name-indexed catalogs.
+ * One job: give the rest of the game exact, validated lookups into the book data.
+ */
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import {
+  type Background, type Campaign, type ClassDef, type Feat, type Item, type LoreEntry, type Monster, type Race,
+  type RuleSection, type Spell, type Subclass, CATEGORIES, type Category, entryNames, normalizeName, parseUnitFile,
+} from "../data/schema.js";
+
+export class NotFoundError extends Error {
+  constructor(readonly category: string, readonly query: string, readonly suggestions: readonly string[]) {
+    super(`${category} "${query}" not found${suggestions.length ? `; did you mean: ${suggestions.join(", ")}?` : ""}`);
+    this.name = "NotFoundError";
+  }
+}
+
+/** Name-indexed collection of entries of one category. Entries are matched by normalized name or alias. */
+export class Catalog<T> {
+  private readonly map = new Map<string, T>();
+  private readonly all: T[] = [];
+  /** Normalized names that appeared more than once (first entry wins; later ones are kept in `duplicates`). */
+  readonly duplicates: T[] = [];
+
+  constructor(readonly category: string) {}
+
+  /** Adds an entry under all its names. A name already present makes the entry a duplicate and it is not re-indexed. */
+  add(entry: T): void {
+    const names = entryNames(entry).map(normalizeName).filter(Boolean);
+    if (names.length === 0) throw new Error(`${this.category} entry without a name`);
+    const primary = names[0] as string;
+    if (this.map.has(primary)) {
+      this.duplicates.push(entry);
+      return;
+    }
+    this.all.push(entry);
+    for (const n of names) if (!this.map.has(n)) this.map.set(n, entry);
+  }
+
+  get size(): number { return this.all.length; }
+  list(): readonly T[] { return this.all; }
+  find(name: string): T | undefined { return this.map.get(normalizeName(name)); }
+
+  /** Exact lookup; throws NotFoundError with fuzzy suggestions. */
+  require(name: string): T {
+    const hit = this.find(name);
+    if (hit) return hit;
+    throw new NotFoundError(this.category, name, this.search(name, 5).map((e) => entryNames(e)[0] as string));
+  }
+
+  /** Ranked fuzzy search: exact > prefix > substring > shared tokens. Returns at most `limit` entries. */
+  search(query: string, limit = 10): T[] {
+    const q = normalizeName(query);
+    if (!q) return [];
+    const qt = q.split(" ");
+    const scored: [number, T][] = [];
+    for (const e of this.all) {
+      let best = 0;
+      for (const raw of entryNames(e)) {
+        const n = normalizeName(raw);
+        let s = 0;
+        if (n === q) s = 100;
+        else if (n.startsWith(q)) s = 80;
+        else if (n.includes(q)) s = 60;
+        else {
+          const nt = new Set(n.split(" "));
+          const shared = qt.filter((t) => nt.has(t)).length;
+          if (shared > 0) s = 20 + (40 * shared) / qt.length;
+        }
+        best = Math.max(best, s);
+      }
+      if (best > 0) scored.push([best, e]);
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    return scored.slice(0, limit).map((x) => x[1]);
+  }
+}
+
+/** Per-class spell lists by spell level: lists[className][level] = names. */
+export type ClassSpellLists = Record<string, Record<string, string[]>>;
+
+export interface GameData {
+  readonly spells: Catalog<Spell>;
+  readonly monsters: Catalog<Monster>;
+  readonly items: Catalog<Item>;
+  readonly classes: Catalog<ClassDef>;
+  readonly subclasses: Catalog<Subclass>;
+  readonly races: Catalog<Race>;
+  readonly backgrounds: Catalog<Background>;
+  readonly feats: Catalog<Feat>;
+  readonly rules: Catalog<RuleSection>;
+  readonly lore: Catalog<LoreEntry>;
+  readonly campaigns: Catalog<Campaign>;
+  readonly classSpellLists: ClassSpellLists;
+  readonly subclassSpells: Record<string, Record<string, string[]>>;
+}
+
+export function emptyGameData(): GameData {
+  return {
+    spells: new Catalog("spell"), monsters: new Catalog("monster"), items: new Catalog("item"), classes: new Catalog("class"),
+    subclasses: new Catalog("subclass"), races: new Catalog("race"), backgrounds: new Catalog("background"),
+    feats: new Catalog("feat"), rules: new Catalog("rule"), lore: new Catalog("lore"), campaigns: new Catalog("campaign"),
+    classSpellLists: {}, subclassSpells: {},
+  };
+}
+
+const CATALOG_KEY: Record<Category, keyof GameData> = {
+  spells: "spells", monsters: "monsters", items: "items", classes: "classes", subclasses: "subclasses", races: "races",
+  backgrounds: "backgrounds", feats: "feats", rules: "rules", lore: "lore", campaigns: "campaigns",
+};
+
+/**
+ * Loads every `data/<category>/*.json` unit file (validated with the shared schema).
+ * Pre: dir exists. Throws on any invalid file (never skips) and when a unit file's category does not match its folder.
+ * Plain-JSON helper files `class-lists.json` and `subclass-spells.json` under data/spells are read into the spell-list tables.
+ */
+export function loadGameData(dir: string): GameData {
+  if (!existsSync(dir)) throw new Error(`data directory not found: ${dir}`);
+  const data = emptyGameData() as { -readonly [K in keyof GameData]: GameData[K] };
+  for (const cat of CATEGORIES) {
+    const catDir = join(dir, cat);
+    if (!existsSync(catDir)) continue;
+    for (const f of readdirSync(catDir).filter((x) => x.endsWith(".json")).sort()) {
+      const path = join(catDir, f);
+      const json: unknown = JSON.parse(readFileSync(path, "utf8"));
+      if (cat === "spells" && f === "class-lists.json") { data.classSpellLists = json as ClassSpellLists; continue; }
+      if (cat === "spells" && f === "subclass-spells.json") { data.subclassSpells = json as GameData["subclassSpells"]; continue; }
+      let unit;
+      try { unit = parseUnitFile(json); } catch (e) { throw new Error(`invalid unit file ${path}: ${(e as Error).message}`); }
+      if (unit.category !== cat) throw new Error(`${path}: category "${unit.category}" does not match folder "${cat}"`);
+      const catalog = data[CATALOG_KEY[cat]] as Catalog<unknown>;
+      for (const e of unit.entries) catalog.add(e);
+    }
+  }
+  return data;
+}

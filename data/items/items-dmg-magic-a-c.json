@@ -1,0 +1,1214 @@
+{
+ "unit": "items-dmg-magic-a-c",
+ "category": "items",
+ "books": [
+  "dungeon-master-s-guide"
+ ],
+ "expected": [
+  "Adamantine Armor",
+  "Alchemy Jug",
+  "Ammunition, +1, +2, or +3",
+  "Amulet of Health",
+  "Amulet of Proof against Detection and Location",
+  "Amulet of the Planes",
+  "Animated Shield",
+  "Apparatus of Kwalish",
+  "Armor of Invulnerability",
+  "Armor of Resistance",
+  "Armor of Vulnerability",
+  "Armor, +1, +2, or +3",
+  "Arrow of Slaying",
+  "Arrow-Catching Shield",
+  "Bag of Beans",
+  "Bag of Devouring",
+  "Bag of Holding",
+  "Bag of Tricks",
+  "Bead of Force",
+  "Belt of Dwarvenkind",
+  "Belt of Giant Strength",
+  "Berserker Axe",
+  "Boots of Elvenkind",
+  "Boots of Levitation",
+  "Boots of Speed",
+  "Boots of Striding and Springing",
+  "Boots of the Winterlands",
+  "Bowl of Commanding Water Elementals",
+  "Bracers of Archery",
+  "Bracers of Defense",
+  "Brazier of Commanding Fire Elementals",
+  "Brooch of Shielding",
+  "Broom of Flying",
+  "Candle of Invocation",
+  "Cap of Water Breathing",
+  "Cape of the Mountebank",
+  "Carpet of Flying",
+  "Censer of Controlling Air Elementals",
+  "Chime of Opening",
+  "Circlet of Blasting",
+  "Cloak of Arachnida",
+  "Cloak of Displacement",
+  "Cloak of Elvenkind",
+  "Cloak of Invisibility",
+  "Cloak of Protection",
+  "Cloak of the Bat",
+  "Cloak of the Manta Ray",
+  "Crystal Ball",
+  "Cube of Force",
+  "Cubic Gate"
+ ],
+ "entries": [
+  {
+   "name": "Adamantine Armor",
+   "aliases": [],
+   "kind": "magic-armor",
+   "rarity": "uncommon",
+   "summary": "Reinforced suit of medium or heavy armor (not hide) that turns any critical hit into an ordinary hit.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 150
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Adamantine plating",
+      "text": "Critical hits against the wearer become normal hits."
+     }
+    ],
+    "baseItem": "medium or heavy armor (not hide)"
+   }
+  },
+  {
+   "name": "Alchemy Jug",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Heavy ceramic jug that produces one chosen liquid per day up to a per-liquid maximum, pouring up to 2 gallons per minute.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 150
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Liquid production",
+      "text": "Action: name a liquid; uncork and pour up to 2 gallons per minute up to the daily max. One liquid per day; maxes reset at dawn."
+     },
+     {
+      "name": "Daily maxima",
+      "text": "Acid 8 oz, basic poison 1/2 oz, beer 4 gal, honey 1 gal, mayonnaise 2 gal, oil 1 qt, vinegar 2 gal, fresh water 8 gal, salt water 12 gal, wine 1 gal."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Ammunition, +1, +2, or +3",
+   "aliases": [
+    "Ammunition +1",
+    "Ammunition +2",
+    "Ammunition +3",
+    "Ammunition"
+   ],
+   "kind": "magic-weapon",
+   "rarity": "varies",
+   "summary": "Enchanted ammunition granting a rarity-based bonus to attack and damage rolls, spent once it hits.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 150
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Bonus by rarity",
+      "text": "+1 (uncommon), +2 (rare), +3 (very rare) to attack and damage"
+     },
+     {
+      "name": "Magic ammunition",
+      "text": "Bonus to attack and damage by rarity (+1/+2/+3); loses magic after hitting."
+     }
+    ],
+    "baseItem": "any ammunition"
+   }
+  },
+  {
+   "name": "Amulet of Health",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Amulet that sets the wearer's Constitution to 19 while worn, with no effect on higher scores.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 150
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Healthy constitution",
+      "text": "Constitution becomes 19 while worn unless already 19 or higher."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Amulet of Proof against Detection and Location",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Amulet that hides the wearer from divination magic and magical scrying.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 150
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Hidden from divination",
+      "text": "Cannot be targeted by divination magic or seen through scrying sensors."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Amulet of the Planes",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "summary": "Amulet that attempts plane shift to a familiar planar location, scattering travelers randomly on a failed check.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 150
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Planar travel",
+      "text": "Action: name a known location on another plane, DC 15 Intelligence check; success casts plane shift, failure sends you and nearby creatures to a random destination."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Animated Shield",
+   "aliases": [],
+   "kind": "magic-armor",
+   "rarity": "very rare",
+   "summary": "Shield that animates on command to protect its bearer while leaving both hands free for one minute.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 151
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Animate",
+      "text": "Bonus action command word; shield hovers and protects as if wielded for 1 minute, hands free; ends early by bonus action, incapacitation, or death."
+     }
+    ],
+    "baseItem": "shield"
+   }
+  },
+  {
+   "name": "Apparatus of Kwalish",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "legendary",
+   "summary": "Sealed iron barrel that unfolds into a lobster-like vehicle for two occupants, operated by ten levers.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 151
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Sealed vehicle",
+      "text": "Iron barrel holds two Medium creatures; hidden catch (DC 20 Investigation); airtight with 10 hours of air."
+     },
+     {
+      "name": "Lobster form",
+      "text": "Ten levers extend legs, tail, claws (+8, 2d6), lights, and hatches; AC 20, 200 hp, speed 30 ft. and swim 30 ft., immune to poison and psychic."
+     },
+     {
+      "name": "Operation",
+      "text": "One pilot; two levers per action; floats and submerges to 900 feet."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Armor of Invulnerability",
+   "aliases": [],
+   "kind": "magic-armor",
+   "rarity": "legendary",
+   "summary": "Plate armor granting resistance to nonmagical damage and a daily ten-minute window of full immunity.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 152
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Damage protection",
+      "text": "Resistance to nonmagical damage; action grants 10 minutes of immunity, reusable at dawn."
+     }
+    ],
+    "baseItem": "plate"
+   }
+  },
+  {
+   "name": "Armor of Resistance",
+   "aliases": [
+    "Armor of Cold Resistance"
+   ],
+   "kind": "magic-armor",
+   "rarity": "rare",
+   "summary": "Armor granting resistance to a single damage type chosen by the DM or rolled randomly.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 152
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Damage options",
+      "text": "One of acid, cold, fire, force, lightning, necrotic, poison, psychic, radiant, thunder"
+     },
+     {
+      "name": "Energy resistance",
+      "text": "Resistance to one damage type (DM choice or d10 roll among acid, cold, fire, force, lightning, necrotic, poison, psychic, radiant, thunder)."
+     }
+    ],
+    "baseItem": "light, medium, or heavy armor"
+   }
+  },
+  {
+   "name": "Armor of Vulnerability",
+   "aliases": [],
+   "kind": "magic-armor",
+   "rarity": "rare",
+   "summary": "Cursed plate that resists one physical damage type but makes the victim vulnerable to the other two.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 152
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Selective resistance",
+      "text": "Resistance to one of bludgeoning, piercing, or slashing."
+     },
+     {
+      "name": "Curse",
+      "text": "Cursed: removal fails to end it; vulnerability to the other two physical types until remove curse."
+     }
+    ],
+    "baseItem": "plate"
+   }
+  },
+  {
+   "name": "Armor, +1, +2, or +3",
+   "aliases": [
+    "Armor +1",
+    "Armor +2",
+    "Armor +3",
+    "Armor"
+   ],
+   "kind": "magic-armor",
+   "rarity": "varies",
+   "summary": "Armor granting a rarity-based bonus to Armor Class while worn.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 152
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Bonus by rarity",
+      "text": "+1 (rare), +2 (very rare), +3 (legendary) to AC"
+     },
+     {
+      "name": "Enhanced protection",
+      "text": "Bonus to AC by rarity (+1/+2/+3)."
+     }
+    ],
+    "baseItem": "light, medium, or heavy armor"
+   }
+  },
+  {
+   "name": "Arrow of Slaying",
+   "aliases": [],
+   "kind": "magic-weapon",
+   "rarity": "very rare",
+   "summary": "Arrow tuned to one creature kind that deals devastating bonus piercing damage on a failed save.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 152
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Slaying strike",
+      "text": "Target of the linked creature type makes DC 17 Constitution save or takes extra 6d10 piercing (half on success); arrow becomes nonmagical after dealing extra damage."
+     }
+    ],
+    "baseItem": "arrow"
+   }
+  },
+  {
+   "name": "Arrow-Catching Shield",
+   "aliases": [],
+   "kind": "magic-armor",
+   "rarity": "rare",
+   "summary": "Shield specialized against ranged attacks that can also interpose itself for nearby allies.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 152
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Ranged ward",
+      "text": "+2 AC against ranged attacks; reaction to intercept a ranged attack against someone within 5 feet."
+     }
+    ],
+    "baseItem": "shield"
+   }
+  },
+  {
+   "name": "Bag of Beans",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Cloth bag of 3d4 beans that explode if dumped or sprout random marvels and monsters when planted.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 152
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Volatile beans",
+      "text": "Contains 3d4 beans; dumped beans explode for 5d4 fire (DC 15 Dex half)."
+     },
+     {
+      "name": "Planted wonders",
+      "text": "Planting and watering one bean yields a random effect after 1 minute, from toadstools to a beanstalk."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bag of Devouring",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "summary": "Bag that is secretly a creature's mouth, devouring flesh and daily purging stored objects to another plane.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 153
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Hungry orifice",
+      "text": "Devours organic matter placed inside; creatures reaching in risk being pulled in (50%); escape DC 15 Strength, rescue DC 20; creatures starting turns inside are destroyed."
+     },
+     {
+      "name": "Daily purge",
+      "text": "Stored objects are spat to another plane once daily; piercing destroys the bag to the Astral Plane."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bag of Holding",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Deceptively roomy bag holding far more than its size, with deadly interactions if pierced or nested.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 153
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Spacious interior",
+      "text": "Holds 500 lb / 64 cubic feet; weighs 15 lb; retrieving takes an action; 10 minutes of air per breather."
+     },
+     {
+      "name": "Rupture hazard",
+      "text": "Overload or piercing scatters contents to the Astral Plane; nesting extradimensional spaces destroys both and gates to the Astral Plane."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bag of Tricks",
+   "aliases": [
+    "Bag of Tricks (Gray)",
+    "Bag of Tricks (Rust)",
+    "Bag of Tricks (Tan)"
+   ],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Cloth bag producing three random friendly beasts per day, drawn from color-specific tables.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 154
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Color varieties",
+      "text": "Gray, rust, or tan; each has its own d8 creature table"
+     },
+     {
+      "name": "Fuzzy conjuring",
+      "text": "Action throws a fuzzy object up to 20 feet, becoming a random friendly creature by bag color (gray, rust, or tan tables); acts on your turn, three uses per dawn."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bead of Force",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Small sphere that explodes into damaging force and a portable trapping bubble.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 154
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Force burst",
+      "text": "Thrown 60 feet; DC 15 Dexterity or 5d4 force damage, then a 1-minute force sphere traps those fully inside; sphere is movable and weighs 1 pound."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Belt of Dwarvenkind",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Belt granting hardiness and dwarven favor, plus darkvision and poison resilience for non-dwarves.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 155
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Dwarven vigor",
+      "text": "+2 Constitution to max 20; advantage on Persuasion with dwarves; daily chance of beard growth."
+     },
+     {
+      "name": "Adopted heritage",
+      "text": "Non-dwarves gain poison advantage and resistance, 60-foot darkvision, and Dwarvish."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Belt of Giant Strength",
+   "aliases": [
+    "Belt of Hill Giant Strength",
+    "Belt of Stone Giant Strength",
+    "Belt of Frost Giant Strength",
+    "Belt of Fire Giant Strength",
+    "Belt of Cloud Giant Strength",
+    "Belt of Storm Giant Strength"
+   ],
+   "kind": "wondrous",
+   "rarity": "varies",
+   "summary": "Belt that sets the wearer's Strength to a giant's score, with six varieties of ascending rarity.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 155
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Strength by variety",
+      "text": "Hill 21 (rare); stone/frost 23 (very rare); fire 25 (very rare); cloud 27 (legendary); storm 29 (legendary)"
+     },
+     {
+      "name": "Giant might",
+      "text": "Strength becomes the belt's score if higher: hill 21 (rare), stone/frost 23 (very rare), fire 25 (very rare), cloud 27 (legendary), storm 29 (legendary)."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Berserker Axe",
+   "aliases": [],
+   "kind": "magic-weapon",
+   "rarity": "rare",
+   "summary": "Cursed axe that hardens its wielder yet drives them into indiscriminate berserk rage when wounded.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 155
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Empowered edge",
+      "text": "+1 attack and damage; hit point maximum rises by 1 per level."
+     },
+     {
+      "name": "Curse of rage",
+      "text": "Cursed loyalty; disadvantage with other weapons; DC 15 Wisdom or berserk, attacking nearest creature until none remain near."
+     }
+    ],
+    "baseItem": "any axe",
+    "bonus": 1
+   }
+  },
+  {
+   "name": "Boots of Elvenkind",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Soft boots that silence footsteps and aid sneaking.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 155
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Silent steps",
+      "text": "Footsteps make no sound; advantage on Stealth checks to move quietly."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Boots of Levitation",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Boots allowing unlimited self-levitation as an action.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 155
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "At-will levitation",
+      "text": "Action casts levitate on self at will."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Boots of Speed",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Boots that double walking speed in short bursts totaling ten minutes per rest.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 155
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Burst of speed",
+      "text": "Bonus action heel-click doubles walking speed and hinders opportunity attacks; 10 minutes total per long rest."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Boots of Striding and Springing",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Boots ensuring a steady 30-foot stride and tripled jumping distance.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 156
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Steady stride",
+      "text": "Walking speed at least 30 feet, unhindered by encumbrance or heavy armor; jumps tripled within movement limits."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Boots of the Winterlands",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Warm furred boots granting cold resistance and effortless travel over ice and snow.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 156
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Arctic comfort",
+      "text": "Cold resistance; ignore ice/snow difficult terrain; tolerate extreme cold with or without heavy clothes."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bowl of Commanding Water Elementals",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Water-filled bowl that summons a water elemental once per day.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 156
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Summon elemental",
+      "text": "Filled bowl plus command word summons a water elemental as conjure elemental; once per dawn."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bracers of Archery",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Bracers granting bow proficiency and bonus damage with longbows and shortbows.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 156
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Keen aim",
+      "text": "Proficiency with longbow and shortbow; +2 damage on ranged attacks with them."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bracers of Defense",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Bracers that shield unarmored, shieldless wearers with bonus Armor Class.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 156
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Unarmored ward",
+      "text": "+2 AC while wearing no armor and no shield."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Brazier of Commanding Fire Elementals",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Brass brazier that summons a fire elemental from its flames once per day.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 156
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Summon elemental",
+      "text": "Burning brazier plus command word summons a fire elemental as conjure elemental; once per dawn."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Brooch of Shielding",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Brooch warding its wearer against force damage and magic missiles.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 156
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Force immunity",
+      "text": "Resistance to force damage; immunity to magic missile."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Broom of Flying",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Ordinary-seeming broom that flies under command and can be sent on short errands.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 156
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Flying mount",
+      "text": "Command word flight at 50 feet (30 feet over 200 lb), carrying 400 lb; sent up to 1 mile and recalled."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Candle of Invocation",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "summary": "Deity-aligned taper blessing matching creatures in its light, or expended to open a gate.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 157
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Aligned light",
+      "text": "Lit as an action; 4 hours of fuel; matching alignments gain advantage on attacks, saves, and checks; clerics/druids cast prepared 1st-level spells without slots."
+     },
+     {
+      "name": "Gate option",
+      "text": "First lighting can instead cast gate, destroying the candle."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Cap of Water Breathing",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Cap conjuring a breathable air bubble for underwater exploration.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 157
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Air bubble",
+      "text": "Command word creates a head bubble for normal underwater breathing until dismissed, removed, or out of water."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Cape of the Mountebank",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Brimstone-scented cape that dimension doors its wearer amid concealing smoke daily.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 157
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Smoky escape",
+      "text": "Casts dimension door once per dawn, veiled by obscuring smoke at both ends."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Carpet of Flying",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "summary": "Flying carpet in four sizes trading speed for carrying capacity on spoken command.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 157
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Sizes",
+      "text": "3x5 ft (80 ft., 200 lb.); 4x6 ft (60 ft., 400 lb.); 5x7 ft (40 ft., 600 lb.); 6x9 ft (30 ft., 800 lb.)"
+     },
+     {
+      "name": "Command flight",
+      "text": "Command word flight within 30 feet by spoken direction; four sizes from 3x5 ft (80 ft., 200 lb.) to 6x9 ft (30 ft., 800 lb.); double load at half speed."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Censer of Controlling Air Elementals",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Small censer that summons an air elemental from its incense once per day.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 158
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Summon elemental",
+      "text": "Burning incense plus command word summons an air elemental as conjure elemental; once per dawn."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Chime of Opening",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Metal tube whose tone opens locks and sealed objects, ten times before breaking.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 158
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Unlocking tone",
+      "text": "Action opens one lock, latch, or sealed object within 120 feet; ten uses, then it cracks."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Circlet of Blasting",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Circlet firing scorching rays with a strong attack bonus once per day.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 158
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Scorching ray",
+      "text": "Action casts scorching ray at +5 attack; once per dawn."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Cloak of Arachnida",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "summary": "Silken black cloak granting spider-like climbing, web mastery, and poison resistance.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 158
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Spider gifts",
+      "text": "Poison resistance; climbing speed; ceiling-walking with free hands; web immunity; web spell (DC 13, double area) daily."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Cloak of Displacement",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Cloak projecting a misleading image that foils attackers until the wearer is struck.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 158
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Illusory double",
+      "text": "Attackers have disadvantage; lapses after taking damage until next turn; suppressed while immobilized."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Cloak of Elvenkind",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Color-shifting cloak that camouflages its hooded wearer.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 158
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Living camouflage",
+      "text": "Hood up: disadvantage to be seen, advantage to hide; raising or lowering takes an action."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Cloak of Invisibility",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "legendary",
+   "summary": "Cloak turning its hooded wearer invisible from a slowly replenishing two-hour reserve.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 158
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Vanishing hood",
+      "text": "Hood grants invisibility with gear; 2 hours total, tracked per minute; regains 1 hour per 12 unused hours."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Cloak of Protection",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Cloak granting a small constant bonus to Armor Class and saving throws.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 159
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Warded weave",
+      "text": "+1 bonus to AC and all saving throws."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Cloak of the Bat",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Cloak granting stealth, darkness flight, and transformation into a bat.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 159
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Bat affinity",
+      "text": "Advantage on Stealth; 40-foot flight gripping the cloak in dim light or darkness; daily polymorph into a bat keeping mental scores."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Cloak of the Manta Ray",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Cloak granting underwater breathing and a swift swim speed when hooded.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 159
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Ray's grace",
+      "text": "Hood up: breathe underwater and swim 60 feet; raising or lowering takes an action."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Crystal Ball",
+   "aliases": [
+    "Crystal Ball of Mind Reading",
+    "Crystal Ball of Telepathy",
+    "Crystal Ball of True Seeing"
+   ],
+   "kind": "wondrous",
+   "rarity": "varies",
+   "summary": "Orb for casting scrying, with legendary variants adding mind reading, telepathy, or true seeing.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 159
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Rarity by version",
+      "text": "Very rare (standard scrying); legendary Mind Reading, Telepathy, True Seeing variants"
+     },
+     {
+      "name": "Far scrying",
+      "text": "Touch to cast scrying (save DC 17)."
+     },
+     {
+      "name": "Legendary gifts",
+      "text": "Mind Reading adds detect thoughts; Telepathy adds telepathic speech plus daily suggestion; True Seeing adds 120-foot truesight at the sensor."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Cube of Force",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Small cube raising configurable force barriers from a recharging pool of 36 charges.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 159
+   },
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Shaped ward",
+      "text": "Action presses a face, spending charges for a 15-foot barrier keyed to gases, nonliving matter, living matter, spell effects, or everything; sixth face dismisses; 1-minute duration."
+     },
+     {
+      "name": "Charge drain",
+      "text": "Starts with 36 charges, regains 1d20 at dawn; disintegrate, horn of blasting, passwall, prismatic spray, and wall of fire drain charges."
+     }
+    ],
+    "charges": {
+     "max": 36,
+     "recharge": "regain 1d20 expended charges daily at dawn"
+    }
+   }
+  },
+  {
+   "name": "Cubic Gate",
+   "aliases": [],
+   "kind": "wondrous",
+   "rarity": "legendary",
+   "summary": "Three-inch cube whose six sides gate or shift travelers to keyed planes of existence.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 160
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Planar cube",
+      "text": "Action presses a side to cast gate, or twice for plane shift (DC 17); 3 charges, regains 1d3 at dawn."
+     }
+    ],
+    "charges": {
+     "max": 3,
+     "recharge": "regain 1d3 expended charges daily at dawn"
+    }
+   }
+  }
+ ]
+}

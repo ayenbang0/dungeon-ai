@@ -1,0 +1,7116 @@
+{
+ "unit": "rules-dmg-world",
+ "category": "rules",
+ "books": [
+  "dungeon-master-s-guide"
+ ],
+ "expected": [
+  "Adventure Structure",
+  "Adventure Types",
+  "Animism",
+  "Appendix A: Random Dungeons",
+  "Art Objects",
+  "Astral Plane",
+  "Astral Plane Encounters",
+  "Attunement",
+  "Bringing Back the Dead",
+  "Building a Stronghold",
+  "Building Encounters on a Budget",
+  "Buying and Selling Magic Items",
+  "Campaign Events",
+  "Campaign Tracking",
+  "Carousing",
+  "Catacombs",
+  "Chamber Purpose",
+  "Chambers",
+  "Combat Encounter Difficulty",
+  "Complications",
+  "Connecting Areas",
+  "Contacts",
+  "Core Assumptions",
+  "Crafting a Magic Item",
+  "Creating a Campaign",
+  "Creating a Multiverse",
+  "Creating Encounters",
+  "Cursed Items",
+  "Dawn War Deities",
+  "Demiplanes",
+  "Designing NPCs",
+  "Detecting and Disabling Traps",
+  "Divine Rank",
+  "Doors",
+  "Downtime Activities",
+  "Dualism",
+  "Dungeon Features",
+  "Dungeons",
+  "Elemental Planes",
+  "Elements of a Great Adventure",
+  "Ending a Campaign",
+  "Ethereal Plane",
+  "Evaluating Encounter Difficulty",
+  "Extras",
+  "Factions and Organizations",
+  "Flavors of Fantasy",
+  "Gaining Renown",
+  "Gemstones",
+  "Gods of Your World",
+  "Hirelings",
+  "Hour-by-Hour Approach",
+  "Identifying a Magic Item",
+  "Individual Treasure",
+  "Inner Planes",
+  "It Is Your World",
+  "Known Worlds of the Material Plane",
+  "Languages and Dialects",
+  "Linking Adventures",
+  "Loose Pantheons",
+  "Magic in Your World",
+  "Magic Item Rarity",
+  "Magic Item Table A",
+  "Magic Item Table B",
+  "Magic Item Table C",
+  "Magic Item Table D",
+  "Magic Item Table E",
+  "Magic Item Table F",
+  "Magic Item Table G",
+  "Magic Item Table H",
+  "Magic Item Table I",
+  "Magic Items",
+  "Mapping a Dungeon",
+  "Mapping a Settlement",
+  "Mapping a Wilderness",
+  "Mapping Your Campaign",
+  "Modifying Encounter Difficulty",
+  "Monotheism",
+  "Monsters as NPCs",
+  "Mystery Cults",
+  "NPC Abilities",
+  "NPC Appearance",
+  "NPC Bonds",
+  "NPC Flaws and Secrets",
+  "NPC Ideals",
+  "NPC Interaction Traits",
+  "NPC Mannerisms",
+  "NPC Party Members",
+  "NPC Statistics",
+  "NPC Talents",
+  "Other Planes",
+  "Other Religious Systems",
+  "Outer Planes",
+  "Party Size and Multipart Encounters",
+  "Passages",
+  "Performing Sacred Rites",
+  "Planar Travel",
+  "Play Style",
+  "Potion Miscibility",
+  "Published Adventures",
+  "Putting Events in Motion",
+  "Quick and Detailed NPCs",
+  "Random Encounters",
+  "Random Magic Items",
+  "Random Settlements",
+  "Recurring Expenses",
+  "Running a Business",
+  "Selling Magic Items",
+  "Settlements",
+  "Settlements of the World",
+  "Side Quests",
+  "Starting Area",
+  "Stocking a Dungeon",
+  "The Adventuring Day",
+  "The Big Picture",
+  "The Far Realm",
+  "The Feywild",
+  "The Sea",
+  "The Shadowfell",
+  "Tiers of Play",
+  "Tight Pantheons",
+  "Training",
+  "Trap Save DCs and Attack Bonuses",
+  "Traps",
+  "Treasure Hoard",
+  "Types of Treasure",
+  "Unusual Environments",
+  "Urban Encounters",
+  "Using Individual and Treasure Hoard Tables",
+  "Villainous Class Options",
+  "Villains",
+  "Wilderness",
+  "Wilderness Survival",
+  "World-Shaking Events",
+  "XP Thresholds by Character Level"
+ ],
+ "entries": [
+  {
+   "id": "adventure-structure",
+   "title": "Adventure Structure",
+   "tags": [
+    "adventure"
+   ],
+   "text": "Each adventure needs a beginning that hooks the party, a middle full of rising tension and setbacks, and an ending that resolves the main question. Plan the likely sequence of events but leave room to improvise when players go off script.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 72
+   },
+   "also": []
+  },
+  {
+   "id": "adventure-types",
+   "title": "Adventure Types",
+   "tags": [
+    "adventure"
+   ],
+   "text": "Dungeon crawls, wilderness treks, event-based intrigues and mysteries all follow different rhythms. Pick a structure that fits your story, and mix types so sessions vary in pace and challenge.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 72
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 73
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 74
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 75
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 76
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 77
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 78
+    }
+   ]
+  },
+  {
+   "id": "animism",
+   "title": "Animism",
+   "tags": [
+    "religion"
+   ],
+   "text": "Animism holds that spirits inhabit every natural object and are sentient to varying degrees. Animists pray to many spirits as the situation requires rather than one, tolerate new faiths, and do not convert: new spirits are added to prayers without displacing old ones. Animist clerics serve the whole pantheon.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "appendix-a-random-dungeons",
+   "title": "Appendix A: Random Dungeons",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "Generate dungeons iteratively: roll a starting area, then passages, doors, chambers, and stairs, looping until the map fills the page. Set size limits first so the complex stays mappable.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 290
+   },
+   "also": []
+  },
+  {
+   "id": "art-objects",
+   "title": "Art Objects",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Hoards include finished valuables sorted into four worth bands. Roll once and treat every piece as alike, or roll repeatedly for a mixed collection with more flavor.",
+   "tables": [
+    {
+     "name": "250 gp Art Objects",
+     "columns": [
+      "d10",
+      "Object"
+     ],
+     "rows": [
+      [
+       "1",
+       "Gold ring set with bloodstones"
+      ],
+      [
+       "2",
+       "Carved ivory statuette"
+      ],
+      [
+       "3",
+       "Large gold bracelet"
+      ],
+      [
+       "4",
+       "Silver necklace with a gemstone pendant"
+      ],
+      [
+       "5",
+       "Bronze crown"
+      ],
+      [
+       "6",
+       "Silk robe with gold embroidery"
+      ],
+      [
+       "7",
+       "Large well-made tapestry"
+      ],
+      [
+       "8",
+       "Brass mug with jade inlay"
+      ],
+      [
+       "9",
+       "Box of turquoise animal figurines"
+      ],
+      [
+       "10",
+       "Gold bird cage with electrum filigree"
+      ]
+     ]
+    },
+    {
+     "name": "750 gp Art Objects",
+     "columns": [
+      "d10",
+      "Object"
+     ],
+     "rows": [
+      [
+       "1",
+       "Silver chalice set with moonstones"
+      ],
+      [
+       "2",
+       "Silver-plated steel longsword with jet set in hilt"
+      ],
+      [
+       "3",
+       "Carved harp of exotic wood with ivory inlay and zircon gems"
+      ],
+      [
+       "4",
+       "Small gold idol"
+      ],
+      [
+       "5",
+       "Gold dragon comb set with red garnets as eyes"
+      ],
+      [
+       "6",
+       "Bottle stopper cork embossed with gold leaf and set with amethysts"
+      ],
+      [
+       "7",
+       "Ceremonial electrum dagger with a black pearl in the pommel"
+      ],
+      [
+       "8",
+       "Silver and gold brooch"
+      ],
+      [
+       "9",
+       "Obsidian statuette with gold fittings and inlay"
+      ],
+      [
+       "10",
+       "Painted gold war mask"
+      ]
+     ]
+    },
+    {
+     "name": "2,500 gp Art Objects",
+     "columns": [
+      "d10",
+      "Object"
+     ],
+     "rows": [
+      [
+       "1",
+       "Fine gold chain set with a fire opal"
+      ],
+      [
+       "2",
+       "Old masterpiece painting"
+      ],
+      [
+       "3",
+       "Embroidered silk and velvet mantle set with numerous moonstones"
+      ],
+      [
+       "4",
+       "Platinum bracelet set with a sapphire"
+      ],
+      [
+       "5",
+       "Embroidered glove set with jewel chips"
+      ],
+      [
+       "6",
+       "Jeweled anklet"
+      ],
+      [
+       "7",
+       "Gold music box"
+      ],
+      [
+       "8",
+       "Gold circlet set with four aquamarines"
+      ],
+      [
+       "9",
+       "Eye patch with a mock eye set in blue sapphire and moonstone"
+      ],
+      [
+       "10",
+       "A necklace string of small pink pearls"
+      ]
+     ]
+    },
+    {
+     "name": "7,500 gp Art Objects",
+     "columns": [
+      "d8",
+      "Object"
+     ],
+     "rows": [
+      [
+       "1",
+       "Jeweled gold crown"
+      ],
+      [
+       "2",
+       "Jeweled platinum ring"
+      ],
+      [
+       "3",
+       "Small gold statuette set with rubies"
+      ],
+      [
+       "4",
+       "Gold cup set with emeralds"
+      ],
+      [
+       "5",
+       "Gold jewelry box with platinum filigree"
+      ],
+      [
+       "6",
+       "Painted gold child's sarcophagus"
+      ],
+      [
+       "7",
+       "Jade game board with solid gold playing pieces"
+      ],
+      [
+       "8",
+       "Bejeweled ivory drinking horn with gold filigree"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 135
+   },
+   "also": []
+  },
+  {
+   "id": "astral-plane",
+   "title": "Astral Plane",
+   "tags": [
+    "planes"
+   ],
+   "text": "A silvery void connecting the Outer Planes, reached by projecting the mind while the body sleeps. Travelers move by thought, age slowly, and trail a silver cord that snaps only in legend and bad luck.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 46
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 47
+    }
+   ]
+  },
+  {
+   "id": "astral-plane-encounters",
+   "title": "Astral Plane Encounters",
+   "tags": [
+    "planes"
+   ],
+   "text": "Drifting travelers may meet githyanki raiders, astral dreadnoughts, lost corpses of dead gods, and color pools leading elsewhere. Encounters here are rare but usually strange and dangerous.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 48
+   },
+   "also": []
+  },
+  {
+   "id": "attunement",
+   "title": "Attunement",
+   "tags": [
+    "treasure"
+   ],
+   "text": "A creature can stay attuned to at most three items at once, and attuning takes a short rest of focused contact. Attunement ends past 100 feet for a day, on death, or when replaced, and some items demand a class or alignment.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 138
+   },
+   "also": []
+  },
+  {
+   "id": "bringing-back-the-dead",
+   "title": "Bringing Back the Dead",
+   "tags": [
+    "death"
+   ],
+   "text": "Resurrection is rare and storied, not a routine service. Decide who can raise the dead, what it costs in favor or sacrifice, and how repeated returns mark the soul.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 24
+   },
+   "also": []
+  },
+  {
+   "id": "building-a-stronghold",
+   "title": "Building a Stronghold",
+   "tags": [
+    "downtime"
+   ],
+   "text": "A character buys land by charter, grant, deed, or inheritance, then pays builders and oversees work. Absent days slow progress, and the finished hall becomes a source of upkeep, followers, and adventure hooks.",
+   "tables": [
+    {
+     "name": "Building a Stronghold",
+     "columns": [
+      "Stronghold",
+      "Cost",
+      "Time"
+     ],
+     "rows": [
+      [
+       "Abbey",
+       "50,000 gp",
+       "400 days"
+      ],
+      [
+       "Guildhall, town or city",
+       "5,000 gp",
+       "60 days"
+      ],
+      [
+       "Keep or small castle",
+       "50,000 gp",
+       "400 days"
+      ],
+      [
+       "Noble estate with manor",
+       "25,000 gp",
+       "150 days"
+      ],
+      [
+       "Outpost or fort",
+       "15,000 gp",
+       "100 days"
+      ],
+      [
+       "Palace or large castle",
+       "500,000 gp",
+       "1,200 days"
+      ],
+      [
+       "Temple",
+       "50,000 gp",
+       "400 days"
+      ],
+      [
+       "Tower, fortified",
+       "15,000 gp",
+       "100 days"
+      ],
+      [
+       "Trading post",
+       "5,000 gp",
+       "60 days"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 128
+   },
+   "also": []
+  },
+  {
+   "id": "building-encounters-on-a-budget",
+   "title": "Building Encounters on a Budget",
+   "tags": [
+    "encounter"
+   ],
+   "text": "Build an encounter from the party's XP thresholds as an XP budget. Monsters in groups count for more: each monster in a pair counts 1.5 times its base XP. Example: a CR 3 monster is 700 XP; a pair of dire wolves (200 XP each) has adjusted XP 600, a medium encounter for that party. Appendix B lists monsters by CR.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 83
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 84
+    }
+   ]
+  },
+  {
+   "id": "buying-and-selling-magic-items",
+   "title": "Buying and Selling Magic Items",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Most magic items have no open market; common consumables come from alchemists or temples in exchange for favors as often as coin. Big-city auctions, planar bazaars, and regulated black markets handle rarer trade.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 135
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 136
+    }
+   ]
+  },
+  {
+   "id": "campaign-events",
+   "title": "Campaign Events",
+   "tags": [
+    "campaign"
+   ],
+   "text": "Wars, plagues, coronations, and omens advance the world whether or not heroes intervene. Schedule a few background events so the setting feels alive and reactive.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 26
+   },
+   "also": []
+  },
+  {
+   "id": "campaign-tracking",
+   "title": "Campaign Tracking",
+   "tags": [
+    "campaign"
+   ],
+   "text": "Write down maps, open doors, spent treasure, NPC promises, and faction clocks between sessions. A simple campaign notebook with story arcs, character goals, and timelines keeps continuity straight.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 126
+   },
+   "also": []
+  },
+  {
+   "id": "carousing",
+   "title": "Carousing",
+   "tags": [
+    "downtime"
+   ],
+   "text": "A character living like a wealthy socialite for the downtime rolls percentile plus level on the carousing table. Results range from jail and robbery through romance and enemies to profitable gambling legend.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 128
+   },
+   "also": []
+  },
+  {
+   "id": "catacombs",
+   "title": "Catacombs",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "Stacked burial niches, ossuaries, and sealed vaults make compact dungeon levels. Honor the dead with traps that punish robbers and with undead guardians that never sleep.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 103
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 104
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 105
+    }
+   ]
+  },
+  {
+   "id": "chamber-purpose",
+   "title": "Chamber Purpose",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "Roll or pick what each dungeon room was built for, from guardpost and chapel to vault and tomb. Purpose suggests furnishings, clues, and which monsters or traps belong there.",
+   "tables": [
+    {
+     "name": "Dungeon: Death Trap",
+     "columns": [
+      "d20",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "1",
+       "Antechamber or waiting room for spectators"
+      ],
+      [
+       "2-8",
+       "Guardroom fortified against intruders"
+      ],
+      [
+       "9-11",
+       "Vault for holding important treasures, accessible only by locked or secret door (75 percent chance of being trapped)"
+      ],
+      [
+       "12-14",
+       "Room containing a puzzle that must be solved to bypass a trap or monster"
+      ],
+      [
+       "15-19",
+       "Trap designed to kill or capture creatures"
+      ],
+      [
+       "20",
+       "Observation room, allowing guards or spectators to observe creatures moving through the dungeon"
+      ]
+     ]
+    },
+    {
+     "name": "Dungeon: Lair",
+     "columns": [
+      "d20",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "1",
+       "Armory stocked with weapons and armor"
+      ],
+      [
+       "2",
+       "Audience chamber, used to receive guests"
+      ],
+      [
+       "3",
+       "Banquet room for important celebrations"
+      ],
+      [
+       "4",
+       "Barracks where the lair's defenders are quartered"
+      ],
+      [
+       "5",
+       "Bedroom, for use by leaders"
+      ],
+      [
+       "6",
+       "Chapel where the lair's inhabitants worship"
+      ],
+      [
+       "7",
+       "Cistern or well for drinking water"
+      ],
+      [
+       "8-9",
+       "Guardroom for the defense of the lair"
+      ],
+      [
+       "10",
+       "Kennel for pets or guard beasts"
+      ],
+      [
+       "11",
+       "Kitchen for food storage and preparation"
+      ],
+      [
+       "12",
+       "Pen or prison where captives are held"
+      ],
+      [
+       "13-14",
+       "Storage, mostly nonperishable goods"
+      ],
+      [
+       "15",
+       "Throne room where the lair's leaders hold court"
+      ],
+      [
+       "16",
+       "Torture chamber"
+      ],
+      [
+       "17",
+       "Training and exercise room"
+      ],
+      [
+       "18",
+       "Trophy room or museum"
+      ],
+      [
+       "19",
+       "Latrine or bath"
+      ],
+      [
+       "20",
+       "Workshop for the construction of weapons, armor, tools, and other goods"
+      ]
+     ]
+    },
+    {
+     "name": "Dungeon: Maze",
+     "columns": [
+      "d20",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "1",
+       "Conjuring room, used to summon creatures that guard the maze"
+      ],
+      [
+       "2-5",
+       "Guard room for sentinels that patrol the maze"
+      ],
+      [
+       "6-10",
+       "Lair for guard beasts that patrol the maze"
+      ],
+      [
+       "11",
+       "Pen or prison accessible only by secret door, used to hold captives condemned to the maze"
+      ],
+      [
+       "12",
+       "Shrine dedicated to a god or other entity"
+      ],
+      [
+       "13-14",
+       "Storage for food, as well as tools used by the maze's guardians"
+      ],
+      [
+       "15-18",
+       "Trap to confound or kill those sent into the maze"
+      ],
+      [
+       "19",
+       "Well that provides drinking water"
+      ],
+      [
+       "20",
+       "Workshop where doors, torch sconces, and other furnishings are repaired and maintained"
+      ]
+     ]
+    },
+    {
+     "name": "Dungeon: Mine",
+     "columns": [
+      "d20",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "1-2",
+       "Barracks for miners"
+      ],
+      [
+       "3",
+       "Bedroom for a supervisor or manager"
+      ],
+      [
+       "4",
+       "Chapel dedicated to a patron deity of miners, earth, or protection"
+      ],
+      [
+       "5",
+       "Cistern providing drinking water for miners"
+      ],
+      [
+       "6-7",
+       "Guardroom"
+      ],
+      [
+       "8",
+       "Kitchen used to feed workers"
+      ],
+      [
+       "9",
+       "Laboratory used to conduct tests on strange minerals extracted from the mine"
+      ],
+      [
+       "10-15",
+       "Lode where metal ore is mined (75 percent chance of being depleted)"
+      ],
+      [
+       "16",
+       "Office used by the mine supervisor"
+      ],
+      [
+       "17",
+       "Smithy for repairing damaged tools"
+      ],
+      [
+       "18-19",
+       "Storage for tools and other equipment"
+      ],
+      [
+       "20",
+       "Strong room or vault used to store ore for transport to the surface"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 292
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 293
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 294
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 295
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 296
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 297
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 298
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 299
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 300
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 301
+    }
+   ]
+  },
+  {
+   "id": "chambers",
+   "title": "Chambers",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "Chamber shape and size come from dice, then exits are placed to match the map. Large or oddly shaped rooms deserve a purpose, interesting features, and something worth finding.",
+   "tables": [
+    {
+     "name": "Chamber",
+     "columns": [
+      "d20",
+      "Chamber"
+     ],
+     "rows": [
+      [
+       "1-2",
+       "Square, 20 x 20 ft."
+      ],
+      [
+       "3-4",
+       "Square, 30 x 30 ft."
+      ],
+      [
+       "5-6",
+       "Square, 40 x 40 ft."
+      ],
+      [
+       "7-9",
+       "Rectangle, 20 x 30 ft."
+      ],
+      [
+       "10-12",
+       "Rectangle, 30 x 40 ft."
+      ],
+      [
+       "13-14",
+       "Rectangle, 40 x 50 ft."
+      ],
+      [
+       "15",
+       "Rectangle, 50 x 80 ft."
+      ],
+      [
+       "16",
+       "Circle, 30 ft. diameter"
+      ],
+      [
+       "17",
+       "Circle, 50 ft. diameter"
+      ],
+      [
+       "18",
+       "Octagon, 40 x 40 ft."
+      ],
+      [
+       "19",
+       "Octagon, 60 x 60 ft."
+      ],
+      [
+       "20",
+       "Trapezoid, roughly 40 x 60 ft."
+      ]
+     ]
+    },
+    {
+     "name": "Chamber Exits",
+     "columns": [
+      "d20",
+      "Normal Chamber",
+      "Large Chamber"
+     ],
+     "rows": [
+      [
+       "1-3",
+       "0",
+       "-"
+      ],
+      [
+       "4-5",
+       "0",
+       "-"
+      ],
+      [
+       "6-8",
+       "0",
+       "-"
+      ],
+      [
+       "9-11",
+       "1",
+       "2"
+      ],
+      [
+       "12-13",
+       "1",
+       "2"
+      ],
+      [
+       "14-15",
+       "2",
+       "2"
+      ],
+      [
+       "16-17",
+       "3",
+       "3"
+      ],
+      [
+       "18",
+       "3",
+       "4"
+      ],
+      [
+       "19",
+       "4",
+       "5"
+      ],
+      [
+       "20",
+       "4",
+       "6"
+      ]
+     ]
+    },
+    {
+     "name": "Exit Location",
+     "columns": [
+      "d20",
+      "Location"
+     ],
+     "rows": [
+      [
+       "1-7",
+       "Wall opposite entrance"
+      ],
+      [
+       "8-12",
+       "Wall left of entrance"
+      ],
+      [
+       "13-17",
+       "Wall right of entrance"
+      ],
+      [
+       "18-20",
+       "Same wall as entrance"
+      ]
+     ]
+    },
+    {
+     "name": "Exit Type",
+     "columns": [
+      "d20",
+      "Type"
+     ],
+     "rows": [
+      [
+       "1-10",
+       "Door (roll on the Door Type table)"
+      ],
+      [
+       "11-20",
+       "Corridor, 10 ft. long"
+      ]
+     ]
+    },
+    {
+     "name": "Stairs",
+     "columns": [
+      "d20",
+      "Stairs"
+     ],
+     "rows": [
+      [
+       "1-4",
+       "Down one level to a chamber"
+      ],
+      [
+       "5-8",
+       "Down one level to a passage 20 ft. long"
+      ],
+      [
+       "9",
+       "Down two levels to a chamber"
+      ],
+      [
+       "10",
+       "Down two levels to a passage 20 ft. long"
+      ],
+      [
+       "11",
+       "Down three levels to a chamber"
+      ],
+      [
+       "12",
+       "Down three levels to a passage 20 ft. long"
+      ],
+      [
+       "13",
+       "Up one level to a chamber"
+      ],
+      [
+       "14",
+       "Up one level to a passage 20 ft. long"
+      ],
+      [
+       "15",
+       "Up to a dead end"
+      ],
+      [
+       "16",
+       "Down to a dead end"
+      ],
+      [
+       "17",
+       "Chimney up one level to a passage 20 ft. long"
+      ],
+      [
+       "18",
+       "Chimney up two levels to a passage 20 ft. long"
+      ],
+      [
+       "19",
+       "Shaft (with or without elevator) down one level to a chamber"
+      ],
+      [
+       "20",
+       "Shaft (with or without elevator) up one level to a chamber and down one level to a chamber"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "combat-encounter-difficulty",
+   "title": "Combat Encounter Difficulty",
+   "tags": [
+    "encounter"
+   ],
+   "text": "Rate every fight as easy, medium, hard, or deadly based on how much it taxes party resources. Easy fights cost a few hit points; deadly ones can kill characters without good tactics and luck.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 82
+   },
+   "also": []
+  },
+  {
+   "id": "complications",
+   "title": "Complications",
+   "tags": [
+    "adventure"
+   ],
+   "text": "Twist a straightforward quest with betrayals, time limits, innocent bystanders, rival parties, or terrain that turns against the heroes. One good complication per adventure keeps players guessing.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 79
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 80
+    }
+   ]
+  },
+  {
+   "id": "connecting-areas",
+   "title": "Connecting Areas",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "After mapping, add doors between chambers and passages that sit next to each other but are not connected, to create more paths. In multi-level dungeons, stairs, pits and other vertical passages must line up between levels. Stock every reasonably large space with interesting sights, sounds, objects or creatures.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 292
+   },
+   "also": []
+  },
+  {
+   "id": "contacts",
+   "title": "Contacts",
+   "tags": [
+    "npc"
+   ],
+   "text": "Contacts trade information for favors, coin, or protection. Give each one a motive, a territory, and limits on what they know so the party must cultivate several sources.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 93
+   },
+   "also": []
+  },
+  {
+   "id": "core-assumptions",
+   "title": "Core Assumptions",
+   "tags": [
+    "world"
+   ],
+   "text": "Default assumptions: gods are real and grant divine magic and portents to their agents; much of the world is untamed beyond city-states and kingdoms; the world is ancient, with empires rising, falling and leaving ruins; factions with competing goals shape history; magic is rare in practitioners but leaves evidence everywhere.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 9
+   },
+   "also": []
+  },
+  {
+   "id": "crafting-a-magic-item",
+   "title": "Crafting a Magic Item",
+   "tags": [
+    "downtime",
+    "crafting"
+   ],
+   "text": "Making an item needs its formula, a spellcaster able to cast its spells, and a minimum level by rarity, with costs paid at 25 gp of progress per workday. Allies can combine efforts, and consumed components are spent daily.",
+   "tables": [
+    {
+     "name": "Crafting Magic Items",
+     "columns": [
+      "Item Rarity",
+      "Creation Cost",
+      "Minimum Level"
+     ],
+     "rows": [
+      [
+       "Common",
+       "100 gp",
+       "3rd"
+      ],
+      [
+       "Uncommon",
+       "500 gp",
+       "3rd"
+      ],
+      [
+       "Rare",
+       "5,000 gp",
+       "6th"
+      ],
+      [
+       "Very rare",
+       "50,000 gp",
+       "11th"
+      ],
+      [
+       "Legendary",
+       "500,000 gp",
+       "17th"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 128
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 129
+    }
+   ]
+  },
+  {
+   "id": "creating-a-campaign",
+   "title": "Creating a Campaign",
+   "tags": [
+    "campaign"
+   ],
+   "text": "Start with the theme, power level, and stakes, then sketch the starting region, major factions, and a first villain. Leave blank spaces on the map for ideas that emerge in play.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 25
+   },
+   "also": []
+  },
+  {
+   "id": "creating-a-multiverse",
+   "title": "Creating a Multiverse",
+   "tags": [
+    "planes"
+   ],
+   "text": "Build cosmology top-down from the Material, transitive, elemental, outer, and remote planes. Decide which routes connect them and who controls the gates.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 43
+   },
+   "also": []
+  },
+  {
+   "id": "creating-encounters",
+   "title": "Creating Encounters",
+   "tags": [
+    "encounter"
+   ],
+   "text": "Build each scene around a clear objective, ties to the larger story, and three possible outcomes: success, partial success, or failure. Every outcome should change what happens next.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 81
+   },
+   "also": []
+  },
+  {
+   "id": "cursed-items",
+   "title": "Cursed Items",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Some items punish their owners with hidden drawbacks that reveal themselves through use. Identify the curse before removing it, since discarding the item rarely ends the affliction.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 138
+   },
+   "also": []
+  },
+  {
+   "id": "dawn-war-deities",
+   "title": "Dawn War Deities",
+   "tags": [
+    "religion"
+   ],
+   "text": "A ready-made loose pantheon of greater gods covering every cleric domain, from the sun and justice to storms, trickery, and death. Borrow it whole or steal individual gods for your own heavens.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 10
+   },
+   "also": []
+  },
+  {
+   "id": "demiplanes",
+   "title": "Demiplanes",
+   "tags": [
+    "planes"
+   ],
+   "text": "Small pocket realms with custom traits, from wizard laboratories to prison cells for gods. A demiplane follows its creator's rules until something else claims it.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 68
+   },
+   "also": []
+  },
+  {
+   "id": "designing-npcs",
+   "title": "Designing NPCs",
+   "tags": [
+    "npc"
+   ],
+   "text": "Most NPCs need only one or two memorable qualities, which is a quick NPC. Larger-role NPCs get a detailed build: high or low ability traits, a talent, a mannerism, an interaction trait, a useful knowledge, a bond, and a flaw or secret. Named monsters with a significant role deserve the same treatment as humanoid NPCs.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 89
+   },
+   "also": []
+  },
+  {
+   "id": "detecting-and-disabling-traps",
+   "title": "Detecting and Disabling Traps",
+   "tags": [
+    "trap"
+   ],
+   "text": "An actively searching character makes Wisdom (Perception) against the trap DC, or passive scores may notice it in passing. Disabling usually pairs Intelligence (Investigation) with thieves tools, and clever play can bypass rolls entirely.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 120
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 121
+    }
+   ]
+  },
+  {
+   "id": "divine-rank",
+   "title": "Divine Rank",
+   "tags": [
+    "religion"
+   ],
+   "text": "Gods sort into greater deities beyond mortal reach, lesser deities dwelling somewhere in the planes, quasi-deities with divine blood but no worshipers, plus demigods, titans, and fading vestiges.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 11
+   },
+   "also": []
+  },
+  {
+   "id": "doors",
+   "title": "Doors",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "Doors may be wooden, stone, iron, or secret, and barred, locked, stuck, or trapped. Roll what lies beyond each one so every threshold hides a small surprise.",
+   "tables": [
+    {
+     "name": "Door Type",
+     "columns": [
+      "d20",
+      "Door Type"
+     ],
+     "rows": [
+      [
+       "1-10",
+       "Wooden"
+      ],
+      [
+       "11-12",
+       "Wooden, barred or locked"
+      ],
+      [
+       "13",
+       "Stone"
+      ],
+      [
+       "14",
+       "Stone, barred or locked"
+      ],
+      [
+       "15",
+       "Iron"
+      ],
+      [
+       "16",
+       "Iron, barred or locked"
+      ],
+      [
+       "17",
+       "Portcullis"
+      ],
+      [
+       "18",
+       "Portcullis, locked in place"
+      ],
+      [
+       "19",
+       "Secret door"
+      ],
+      [
+       "20",
+       "Secret door, barred or locked"
+      ]
+     ]
+    },
+    {
+     "name": "Beyond a Door",
+     "columns": [
+      "d20",
+      "Feature"
+     ],
+     "rows": [
+      [
+       "1-2",
+       "Passage extending 10 ft., then T intersection extending 10 ft. to the right and left"
+      ],
+      [
+       "3-8",
+       "Passage 20 ft. straight ahead"
+      ],
+      [
+       "9-18",
+       "Chamber (roll on the Chamber table)"
+      ],
+      [
+       "19",
+       "Stairs (roll on the Stairs table)"
+      ],
+      [
+       "20",
+       "False door with trap"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "downtime-activities",
+   "title": "Downtime Activities",
+   "tags": [
+    "downtime"
+   ],
+   "text": "Downtime turns the gaps between expeditions into play: crafting, carousing, research, business, and training. Resolve each activity with a cost in days and gold plus a small risk or reward roll.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 127
+   },
+   "also": []
+  },
+  {
+   "id": "dualism",
+   "title": "Dualism",
+   "tags": [
+    "religion"
+   ],
+   "text": "Dualist faiths cast existence as a war between two opposed powers, usually good against evil. Mortals must choose sides, and every aspect of life reflects the greater struggle.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "dungeon-features",
+   "title": "Dungeon Features",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "Doors, stairs, light, water, and rubble shape how a dungeon plays. Decide what each feature does before heroes arrive so exploration stays consistent.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 102
+   },
+   "also": []
+  },
+  {
+   "id": "dungeons",
+   "title": "Dungeons",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "Good dungeons give a reason to exist, a map that loops and branches, factions with goals, and secrets worth finding. Build around movement, information, and hard choices rather than empty rooms.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 99
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 100
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 101
+    }
+   ]
+  },
+  {
+   "id": "elemental-planes",
+   "title": "Elemental Planes",
+   "tags": [
+    "planes"
+   ],
+   "text": "Four elemental planes plus para-elemental border regions embody air, earth, fire, and water in endless landscapes. Each plane rewards prepared travelers and punishes the careless with hostile terrain.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 57
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 58
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 59
+    }
+   ]
+  },
+  {
+   "id": "elements-of-a-great-adventure",
+   "title": "Elements of a Great Adventure",
+   "tags": [
+    "adventure"
+   ],
+   "text": "Great adventures share a compelling hook, rising complications, meaningful choices, and a climax that pays off player decisions. Aim for scenes the players will retell afterwards.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 71
+   },
+   "also": []
+  },
+  {
+   "id": "ending-a-campaign",
+   "title": "Ending a Campaign",
+   "tags": [
+    "campaign"
+   ],
+   "text": "Close with a final confrontation, coronation, or cataclysm that resolves the main question. Then give an epilogue for each hero so the ending feels earned.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 33
+   },
+   "also": []
+  },
+  {
+   "id": "ethereal-plane",
+   "title": "Ethereal Plane",
+   "tags": [
+    "planes"
+   ],
+   "text": "A misty border realm overlapping the Material Plane, split into the Border Ethereal near solid ground and the Deep Ethereal beyond. Ghosts, phase spiders, and travelers use it to scout, hide, and slip between worlds.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 48
+   },
+   "also": []
+  },
+  {
+   "id": "evaluating-encounter-difficulty",
+   "title": "Evaluating Encounter Difficulty",
+   "tags": [
+    "encounter"
+   ],
+   "text": "Add each character's XP thresholds by level to get party thresholds, total the monsters' XP, apply the multiplier for numbers, then compare. The nearest threshold the adjusted total reaches sets the difficulty.",
+   "tables": [
+    {
+     "name": "Encounter Multipliers",
+     "columns": [
+      "Number of Monsters",
+      "Multiplier",
+      "Number of Monsters",
+      "Multiplier"
+     ],
+     "rows": [
+      [
+       "1",
+       "x1",
+       "7-10",
+       "x2.5"
+      ],
+      [
+       "2",
+       "x1.5",
+       "11-14",
+       "x3"
+      ],
+      [
+       "3-6",
+       "x2",
+       "15 or more",
+       "x4"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 82
+   },
+   "also": []
+  },
+  {
+   "id": "extras",
+   "title": "Extras",
+   "tags": [
+    "npc"
+   ],
+   "text": "Extras are nameless guards, cultists, and townsfolk who need only a line of description. Spend detail only on those who survive contact with the party.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 94
+   },
+   "also": []
+  },
+  {
+   "id": "factions-and-organizations",
+   "title": "Factions and Organizations",
+   "tags": [
+    "world"
+   ],
+   "text": "Guilds, cults, orders, and courts pursue goals with ranks, resources, and rivals. Give each faction something it wants, something it hides, and a way heroes can join or oppose it.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 21
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "id": "flavors-of-fantasy",
+   "title": "Flavors of Fantasy",
+   "tags": [
+    "campaign"
+   ],
+   "text": "Sword and sorcery, epic heroism, horror, mystery, war, and swashbuckling each set different expectations for tone, stakes, and magic. Name your flavor so players build fitting characters.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 38
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 39
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 40
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 41
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 42
+    }
+   ]
+  },
+  {
+   "id": "gaining-renown",
+   "title": "Gaining Renown",
+   "tags": [
+    "downtime"
+   ],
+   "text": "Serve an organization through minor tasks and socializing; after days equal to ten times current renown, renown rises by one. Higher standing unlocks favors, titles, and harder assignments.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 129
+   },
+   "also": []
+  },
+  {
+   "id": "gemstones",
+   "title": "Gemstones",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Hoards include stones sorted into five worth bands from 10 gp to 5,000 gp. Roll once and treat every gem as alike, or roll repeatedly for a mixed collection with more flavor.",
+   "tables": [
+    {
+     "name": "10 gp Gemstones",
+     "columns": [
+      "d12",
+      "Stone"
+     ],
+     "rows": [
+      [
+       "1",
+       "Azurite (opaque mottled deep blue)"
+      ],
+      [
+       "2",
+       "Banded agate (translucent striped brown, blue, white, or red)"
+      ],
+      [
+       "3",
+       "Blue quartz (transparent pale blue)"
+      ],
+      [
+       "4",
+       "Eye agate (translucent circles of gray, white, brown, blue, or green)"
+      ],
+      [
+       "5",
+       "Hematite (opaque gray-black)"
+      ],
+      [
+       "6",
+       "Lapis lazuli (opaque light and dark blue with yellow flecks)"
+      ],
+      [
+       "7",
+       "Malachite (opaque striated light and dark green)"
+      ],
+      [
+       "8",
+       "Moss agate (translucent pink or yellow-white with mossy gray or green markings)"
+      ],
+      [
+       "9",
+       "Obsidian (opaque black)"
+      ],
+      [
+       "10",
+       "Rhodochrosite (opaque light pink)"
+      ],
+      [
+       "11",
+       "Tiger eye (translucent brown with golden center)"
+      ],
+      [
+       "12",
+       "Turquoise (opaque light blue-green)"
+      ]
+     ]
+    },
+    {
+     "name": "50 gp Gemstones",
+     "columns": [
+      "d12",
+      "Stone"
+     ],
+     "rows": [
+      [
+       "1",
+       "Bloodstone (opaque dark gray with red flecks)"
+      ],
+      [
+       "2",
+       "Carnelian (opaque orange to red-brown)"
+      ],
+      [
+       "3",
+       "Chalcedony (opaque white)"
+      ],
+      [
+       "4",
+       "Chrysoprase (translucent green)"
+      ],
+      [
+       "5",
+       "Citrine (transparent pale yellow-brown)"
+      ],
+      [
+       "6",
+       "Jasper (opaque blue, black, or brown)"
+      ],
+      [
+       "7",
+       "Moonstone (translucent white with pale blue glow)"
+      ],
+      [
+       "8",
+       "Onyx (opaque bands of black and white, or pure black or white)"
+      ],
+      [
+       "9",
+       "Quartz (transparent white, smoky gray, or yellow)"
+      ],
+      [
+       "10",
+       "Sardonyx (opaque bands of red and white)"
+      ],
+      [
+       "11",
+       "Star rose quartz (translucent rosy stone with white star-shaped center)"
+      ],
+      [
+       "12",
+       "Zircon (transparent pale blue-green)"
+      ]
+     ]
+    },
+    {
+     "name": "100 gp Gemstones",
+     "columns": [
+      "d10",
+      "Stone"
+     ],
+     "rows": [
+      [
+       "1",
+       "Amber (transparent watery gold to rich gold)"
+      ],
+      [
+       "2",
+       "Amethyst (transparent deep purple)"
+      ],
+      [
+       "3",
+       "Chrysoberyl (transparent yellow-green to pale green)"
+      ],
+      [
+       "4",
+       "Coral (opaque crimson)"
+      ],
+      [
+       "5",
+       "Garnet (transparent red, brown-green, or violet)"
+      ],
+      [
+       "6",
+       "Jade (translucent light green, deep green, or white)"
+      ],
+      [
+       "7",
+       "Jet (opaque deep black)"
+      ],
+      [
+       "8",
+       "Pearl (opaque lustrous white, yellow, or pink)"
+      ],
+      [
+       "9",
+       "Spinel (transparent red, red-brown, or deep green)"
+      ],
+      [
+       "10",
+       "Tourmaline (transparent pale green, blue, brown, or red)"
+      ]
+     ]
+    },
+    {
+     "name": "500 gp Gemstones",
+     "columns": [
+      "d6",
+      "Stone"
+     ],
+     "rows": [
+      [
+       "1",
+       "Alexandrite (transparent dark green)"
+      ],
+      [
+       "2",
+       "Aquamarine (transparent pale blue-green)"
+      ],
+      [
+       "3",
+       "Black pearl (opaque pure black)"
+      ],
+      [
+       "4",
+       "Blue spinel (transparent deep blue)"
+      ],
+      [
+       "5",
+       "Peridot (transparent rich olive green)"
+      ],
+      [
+       "6",
+       "Topaz (transparent golden yellow)"
+      ]
+     ]
+    },
+    {
+     "name": "1,000 gp Gemstones",
+     "columns": [
+      "d8",
+      "Stone"
+     ],
+     "rows": [
+      [
+       "1",
+       "Black opal (translucent dark green with black mottling and golden flecks)"
+      ],
+      [
+       "2",
+       "Blue sapphire (transparent blue-white to medium blue)"
+      ],
+      [
+       "3",
+       "Emerald (transparent deep bright green)"
+      ],
+      [
+       "4",
+       "Fire opal (translucent fiery red)"
+      ],
+      [
+       "5",
+       "Opal (translucent pale blue with green and golden mottling)"
+      ],
+      [
+       "6",
+       "Star ruby (translucent ruby with white star-shaped center)"
+      ],
+      [
+       "7",
+       "Star sapphire (translucent blue sapphire with white star-shaped center)"
+      ],
+      [
+       "8",
+       "Yellow sapphire (transparent fiery yellow or yellow-green)"
+      ]
+     ]
+    },
+    {
+     "name": "5,000 gp Gemstones",
+     "columns": [
+      "d4",
+      "Stone"
+     ],
+     "rows": [
+      [
+       "1",
+       "Black sapphire (translucent lustrous black with glowing highlights)"
+      ],
+      [
+       "2",
+       "Diamond (transparent blue-white, canary, pink, brown, or blue)"
+      ],
+      [
+       "3",
+       "Jacinth (transparent fiery orange)"
+      ],
+      [
+       "4",
+       "Ruby (transparent clear red to deep crimson)"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 134
+   },
+   "also": []
+  },
+  {
+   "id": "gods-of-your-world",
+   "title": "Gods of Your World",
+   "tags": [
+    "religion"
+   ],
+   "text": "Decide whether gods walk the land or stay silent, how clerics prove devotion, and what temples offer communities. The gods should matter to daily life, not only to adventurers.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 10
+   },
+   "also": []
+  },
+  {
+   "id": "hirelings",
+   "title": "Hirelings",
+   "tags": [
+    "npc"
+   ],
+   "text": "Porters, guides, sages, and sellswords work for daily wages plus expenses and shares of danger. Loyal hirelings still flee, betray, or demand raises when abused.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 94
+   },
+   "also": []
+  },
+  {
+   "id": "hour-by-hour-approach",
+   "title": "Hour-by-Hour Approach",
+   "tags": [
+    "wilderness"
+   ],
+   "text": "Track wilderness travel in hours with marching order, pace, navigation checks, and encounter rolls. Hour-level detail suits dangerous or unmapped country.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 106
+   },
+   "also": []
+  },
+  {
+   "id": "identifying-a-magic-item",
+   "title": "Identifying a Magic Item",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Handling hints at magic, but the identify spell or a focused short rest reveals properties and command words. Cursed items hide their nature until the trap springs.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 136
+   },
+   "also": []
+  },
+  {
+   "id": "individual-treasure",
+   "title": "Individual Treasure",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Lone monsters carry pocket change by challenge rating: copper and silver at low levels, growing to gold and platinum for legendary foes. Convert piles into gems when hauling coins makes no sense.",
+   "tables": [
+    {
+     "name": "Individual Treasure: Challenge 0-4",
+     "columns": [
+      "d100",
+      "Coins"
+     ],
+     "rows": [
+      [
+       "01-30",
+       "5d6 (17) cp"
+      ],
+      [
+       "31-60",
+       "4d6 (14) sp"
+      ],
+      [
+       "61-70",
+       "3d6 (10) ep"
+      ],
+      [
+       "71-95",
+       "3d6 (10) gp"
+      ],
+      [
+       "96-00",
+       "1d6 (3) pp"
+      ]
+     ]
+    },
+    {
+     "name": "Individual Treasure: Challenge 5-10",
+     "columns": [
+      "d100",
+      "Coins"
+     ],
+     "rows": [
+      [
+       "01-30",
+       "4d6 x 100 (1,400) cp"
+      ],
+      [
+       "31-60",
+       "6d6 x 10 (210) sp"
+      ],
+      [
+       "61-70",
+       "3d6 x 10 (105) ep"
+      ],
+      [
+       "71-95",
+       "4d6 x 10 (140) gp"
+      ],
+      [
+       "96-00",
+       "2d6 x 10 (70) pp"
+      ]
+     ]
+    },
+    {
+     "name": "Individual Treasure: Challenge 11-16",
+     "columns": [
+      "d100",
+      "Coins"
+     ],
+     "rows": [
+      [
+       "01-20",
+       "4d6 x 100 (1,400) sp"
+      ],
+      [
+       "21-35",
+       "1d6 x 100 (350) ep"
+      ],
+      [
+       "36-75",
+       "2d6 x 100 (700) gp"
+      ],
+      [
+       "76-00",
+       "2d6 x 10 (70) pp"
+      ]
+     ]
+    },
+    {
+     "name": "Individual Treasure: Challenge 17+",
+     "columns": [
+      "d100",
+      "Coins"
+     ],
+     "rows": [
+      [
+       "01-15",
+       "2d6 x 1,000 (7,000) ep"
+      ],
+      [
+       "16-55",
+       "1d6 x 1,000 (3,500) gp"
+      ],
+      [
+       "56-00",
+       "1d6 x 100 (350) pp"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 136
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 137
+    }
+   ]
+  },
+  {
+   "id": "inner-planes",
+   "title": "Inner Planes",
+   "tags": [
+    "planes"
+   ],
+   "text": "The four elemental planes plus para-elemental border regions embody air, earth, fire, and water in endless landscapes. Each plane rewards prepared travelers and punishes the careless with hostile terrain.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 52
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 53
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 54
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 55
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 56
+    }
+   ]
+  },
+  {
+   "id": "it-is-your-world",
+   "title": "It Is Your World",
+   "tags": [
+    "world"
+   ],
+   "text": "Take the core assumptions as a starting point, then deliberately break one or two to make the setting yours. A single twist like rare magic or a mapped world reshapes everything.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 9
+   },
+   "also": []
+  },
+  {
+   "id": "known-worlds-of-the-material-plane",
+   "title": "Known Worlds of the Material Plane",
+   "tags": [
+    "planes"
+   ],
+   "text": "Worlds of the Material Plane are infinitely diverse. The best-known are the published D&D campaign settings, and a campaign set on one may diverge from its print version. Toril, the Forgotten Realms, has cities and kingdoms among ruins of ancient empires and vast dungeons.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 68
+   },
+   "also": []
+  },
+  {
+   "id": "languages-and-dialects",
+   "title": "Languages and Dialects",
+   "tags": [
+    "world"
+   ],
+   "text": "New tongues and dialects signal culture, history, and barriers. Add a language only when it creates interesting choices about who understands whom.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 20
+   },
+   "also": []
+  },
+  {
+   "id": "linking-adventures",
+   "title": "Linking Adventures",
+   "tags": [
+    "campaign"
+   ],
+   "text": "String sessions together with recurring villains, foreshadowed seeds, overarching plots, and downtime consequences. End each outing with a hook pointing at the next.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 125
+   },
+   "also": []
+  },
+  {
+   "id": "loose-pantheons",
+   "title": "Loose Pantheons",
+   "tags": [
+    "religion"
+   ],
+   "text": "Most worlds honor many independent gods with overlapping portfolios and rival priesthoods. Worshipers pick patrons while acknowledging the rest of the heavens.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 10
+   },
+   "also": []
+  },
+  {
+   "id": "magic-in-your-world",
+   "title": "Magic in Your World",
+   "tags": [
+    "magic"
+   ],
+   "text": "Set how common casters are, who teaches magic, what it costs society, and where its limits lie. Consistent magical logic keeps wonders feeling wondrous.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 23
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "id": "magic-item-rarity",
+   "title": "Magic Item Rarity",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Rarity sets the level an item should appear at and its market value, from 50-gold commons to priceless legendaries. Consumables trade at about half the permanent price.",
+   "tables": [
+    {
+     "name": "Magic Item Rarity",
+     "columns": [
+      "Rarity",
+      "Character Level",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Common",
+       "1st or higher",
+       "50-100 gp"
+      ],
+      [
+       "Uncommon",
+       "1st or higher",
+       "101-500 gp"
+      ],
+      [
+       "Rare",
+       "5th or higher",
+       "501-5,000 gp"
+      ],
+      [
+       "Very rare",
+       "11th or higher",
+       "5,001-50,000 gp"
+      ],
+      [
+       "Legendary",
+       "17th or higher",
+       "50,001+ gp"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 135
+   },
+   "also": []
+  },
+  {
+   "id": "magic-item-table-a",
+   "title": "Magic Item Table A",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Minor consumables and trinkets for the lowest hoards: healing and climbing potions, low-level scrolls, a bag of holding, and a driftglobe on the rarest slots.",
+   "tables": [
+    {
+     "name": "Magic Item Table A",
+     "columns": [
+      "d100",
+      "Magic Item"
+     ],
+     "rows": [
+      [
+       "01-50",
+       "Potion of healing"
+      ],
+      [
+       "51-60",
+       "Spell scroll (cantrip)"
+      ],
+      [
+       "61-70",
+       "Potion of climbing"
+      ],
+      [
+       "71-90",
+       "Spell scroll (1st level)"
+      ],
+      [
+       "91-94",
+       "Spell scroll (2nd level)"
+      ],
+      [
+       "95-98",
+       "Potion of greater healing"
+      ],
+      [
+       "99",
+       "Bag of holding"
+      ],
+      [
+       "00",
+       "Driftglobe"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 144
+   },
+   "also": []
+  },
+  {
+   "id": "magic-item-table-b",
+   "title": "Magic Item Table B",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Low-level hoard goods mixing greater healing, elemental resistances, hill giant strength, utility scrolls, and evergreen tools like bags of holding, immovable rods, and wands of detection.",
+   "tables": [
+    {
+     "name": "Magic Item Table B",
+     "columns": [
+      "d100",
+      "Magic Item"
+     ],
+     "rows": [
+      [
+       "01-15",
+       "Potion of greater healing"
+      ],
+      [
+       "16-22",
+       "Potion of fire breath"
+      ],
+      [
+       "23-29",
+       "Potion of resistance"
+      ],
+      [
+       "30-34",
+       "Ammunition, +1"
+      ],
+      [
+       "35-39",
+       "Potion of animal friendship"
+      ],
+      [
+       "40-44",
+       "Potion of hill giant strength"
+      ],
+      [
+       "45-49",
+       "Potion of growth"
+      ],
+      [
+       "50-54",
+       "Potion of water breathing"
+      ],
+      [
+       "55-59",
+       "Spell scroll (2nd level)"
+      ],
+      [
+       "60-64",
+       "Spell scroll (3rd level)"
+      ],
+      [
+       "65-67",
+       "Bag of holding"
+      ],
+      [
+       "68-70",
+       "Keoghtom's ointment"
+      ],
+      [
+       "71-73",
+       "Oil of slipperiness"
+      ],
+      [
+       "74-75",
+       "Dust of disappearance"
+      ],
+      [
+       "76-77",
+       "Dust of dryness"
+      ],
+      [
+       "78-79",
+       "Dust of sneezing and choking"
+      ],
+      [
+       "80-81",
+       "Elemental gem"
+      ],
+      [
+       "82-83",
+       "Philter of love"
+      ],
+      [
+       "84",
+       "Alchemy jug"
+      ],
+      [
+       "85",
+       "Cap of water breathing"
+      ],
+      [
+       "86",
+       "Cloak of the manta ray"
+      ],
+      [
+       "87",
+       "Driftglobe"
+      ],
+      [
+       "88",
+       "Goggles of night"
+      ],
+      [
+       "89",
+       "Helm of comprehending languages"
+      ],
+      [
+       "90",
+       "Immovable rod"
+      ],
+      [
+       "91",
+       "Lantern of revealing"
+      ],
+      [
+       "92",
+       "Mariner's armor"
+      ],
+      [
+       "93",
+       "Mithral armor"
+      ],
+      [
+       "94",
+       "Potion of poison"
+      ],
+      [
+       "95",
+       "Ring of swimming"
+      ],
+      [
+       "96",
+       "Robe of useful items"
+      ],
+      [
+       "97",
+       "Rope of climbing"
+      ],
+      [
+       "98",
+       "Saddle of the cavalier"
+      ],
+      [
+       "99",
+       "Wand of magic detection"
+      ],
+      [
+       "00",
+       "Wand of secrets"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 144
+   },
+   "also": []
+  },
+  {
+   "id": "magic-item-table-c",
+   "title": "Magic Item Table C",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Mid-tier hoard goods with superior healing, giant strengths, higher scrolls, and signature tools like bags of beans, folding boats, haversacks, and necklaces of fireballs.",
+   "tables": [
+    {
+     "name": "Magic Item Table C",
+     "columns": [
+      "d100",
+      "Magic Item"
+     ],
+     "rows": [
+      [
+       "01-15",
+       "Potion of superior healing"
+      ],
+      [
+       "16-22",
+       "Spell scroll (4th level)"
+      ],
+      [
+       "23-27",
+       "Ammunition, +2"
+      ],
+      [
+       "28-32",
+       "Potion of clairvoyance"
+      ],
+      [
+       "33-37",
+       "Potion of diminution"
+      ],
+      [
+       "38-42",
+       "Potion of gaseous form"
+      ],
+      [
+       "43-47",
+       "Potion of frost giant strength"
+      ],
+      [
+       "48-52",
+       "Potion of stone giant strength"
+      ],
+      [
+       "53-57",
+       "Potion of heroism"
+      ],
+      [
+       "58-62",
+       "Potion of invulnerability"
+      ],
+      [
+       "63-67",
+       "Potion of mind reading"
+      ],
+      [
+       "68-72",
+       "Spell scroll (5th level)"
+      ],
+      [
+       "73-75",
+       "Elixir of health"
+      ],
+      [
+       "76-78",
+       "Oil of etherealness"
+      ],
+      [
+       "79-81",
+       "Potion of fire giant strength"
+      ],
+      [
+       "82-84",
+       "Quaal's feather token"
+      ],
+      [
+       "85-87",
+       "Scroll of protection"
+      ],
+      [
+       "88-89",
+       "Bag of beans"
+      ],
+      [
+       "90-91",
+       "Bead of force"
+      ],
+      [
+       "92",
+       "Chime of opening"
+      ],
+      [
+       "93",
+       "Decanter of endless water"
+      ],
+      [
+       "94",
+       "Eyes of minute seeing"
+      ],
+      [
+       "95",
+       "Folding boat"
+      ],
+      [
+       "96",
+       "Heward's handy haversack"
+      ],
+      [
+       "97",
+       "Horseshoes of speed"
+      ],
+      [
+       "98",
+       "Necklace of fireballs"
+      ],
+      [
+       "99",
+       "Periapt of health"
+      ],
+      [
+       "00",
+       "Sending stones"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 145
+   },
+   "also": []
+  },
+  {
+   "id": "magic-item-table-d",
+   "title": "Magic Item Table D",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Strong hoard goods with supreme healing, invisibility, speed, high-level scrolls, flying and cloud giant potions, plus horseshoes, pigments, and portable holes.",
+   "tables": [
+    {
+     "name": "Magic Item Table D",
+     "columns": [
+      "d100",
+      "Magic Item"
+     ],
+     "rows": [
+      [
+       "01-20",
+       "Potion of supreme healing"
+      ],
+      [
+       "21-30",
+       "Potion of invisibility"
+      ],
+      [
+       "31-40",
+       "Potion of speed"
+      ],
+      [
+       "41-50",
+       "Spell scroll (6th level)"
+      ],
+      [
+       "51-57",
+       "Spell scroll (7th level)"
+      ],
+      [
+       "58-62",
+       "Ammunition, +3"
+      ],
+      [
+       "63-67",
+       "Oil of sharpness"
+      ],
+      [
+       "68-72",
+       "Potion of flying"
+      ],
+      [
+       "73-77",
+       "Potion of cloud giant strength"
+      ],
+      [
+       "78-82",
+       "Potion of longevity"
+      ],
+      [
+       "83-87",
+       "Potion of vitality"
+      ],
+      [
+       "88-92",
+       "Spell scroll (8th level)"
+      ],
+      [
+       "93-95",
+       "Horseshoes of a zephyr"
+      ],
+      [
+       "96-98",
+       "Nolzur's marvelous pigments"
+      ],
+      [
+       "99",
+       "Bag of devouring"
+      ],
+      [
+       "00",
+       "Portable hole"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 145
+   },
+   "also": []
+  },
+  {
+   "id": "magic-item-table-e",
+   "title": "Magic Item Table E",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Premier consumables for great hoards: high-level scrolls, storm giant strength, supreme healing, universal solvent, arrows of slaying, and sovereign glue.",
+   "tables": [
+    {
+     "name": "Magic Item Table E",
+     "columns": [
+      "d100",
+      "Magic Item"
+     ],
+     "rows": [
+      [
+       "01-30",
+       "Spell scroll (8th level)"
+      ],
+      [
+       "31-55",
+       "Potion of storm giant strength"
+      ],
+      [
+       "56-70",
+       "Potion of supreme healing"
+      ],
+      [
+       "71-85",
+       "Spell scroll (9th level)"
+      ],
+      [
+       "86-93",
+       "Universal solvent"
+      ],
+      [
+       "94-98",
+       "Arrow of slaying"
+      ],
+      [
+       "99-00",
+       "Sovereign glue"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 145
+   },
+   "also": []
+  },
+  {
+   "id": "magic-item-table-f",
+   "title": "Magic Item Table F",
+   "tags": [
+    "treasure"
+   ],
+   "text": "The great armory of +1 weapons and armor plus classic explorer tools: elven boots and cloaks, brooms, decoys, figurines, wands, and winged boots.",
+   "tables": [
+    {
+     "name": "Magic Item Table F",
+     "columns": [
+      "d100",
+      "Magic Item"
+     ],
+     "rows": [
+      [
+       "01-15",
+       "Weapon, +1"
+      ],
+      [
+       "16-18",
+       "Shield, +1"
+      ],
+      [
+       "19-21",
+       "Sentinel shield"
+      ],
+      [
+       "22-23",
+       "Amulet of proof against detection and location"
+      ],
+      [
+       "24-25",
+       "Boots of elvenkind"
+      ],
+      [
+       "26-27",
+       "Boots of striding and springing"
+      ],
+      [
+       "28-29",
+       "Bracers of archery"
+      ],
+      [
+       "30-31",
+       "Brooch of shielding"
+      ],
+      [
+       "32-33",
+       "Broom of flying"
+      ],
+      [
+       "34-35",
+       "Cloak of elvenkind"
+      ],
+      [
+       "36-37",
+       "Cloak of protection"
+      ],
+      [
+       "38-39",
+       "Gauntlets of ogre power"
+      ],
+      [
+       "40-41",
+       "Hat of disguise"
+      ],
+      [
+       "42-43",
+       "Javelin of lightning"
+      ],
+      [
+       "44-45",
+       "Pearl of power"
+      ],
+      [
+       "46-47",
+       "Rod of the pact keeper, +1"
+      ],
+      [
+       "48-49",
+       "Slippers of spider climbing"
+      ],
+      [
+       "50-51",
+       "Staff of the adder"
+      ],
+      [
+       "52-53",
+       "Staff of the python"
+      ],
+      [
+       "54-55",
+       "Sword of vengeance"
+      ],
+      [
+       "56-57",
+       "Trident of fish command"
+      ],
+      [
+       "58-59",
+       "Wand of magic missiles"
+      ],
+      [
+       "60-61",
+       "Wand of the war mage, +1"
+      ],
+      [
+       "62-63",
+       "Wand of web"
+      ],
+      [
+       "64-65",
+       "Weapon of warning"
+      ],
+      [
+       "66",
+       "Adamantine armor (chain mail)"
+      ],
+      [
+       "67",
+       "Adamantine armor (chain shirt)"
+      ],
+      [
+       "68",
+       "Adamantine armor (scale mail)"
+      ],
+      [
+       "69",
+       "Bag of tricks (gray)"
+      ],
+      [
+       "70",
+       "Bag of tricks (rust)"
+      ],
+      [
+       "71",
+       "Bag of tricks (tan)"
+      ],
+      [
+       "72",
+       "Boots of the winterlands"
+      ],
+      [
+       "73",
+       "Circlet of blasting"
+      ],
+      [
+       "74",
+       "Deck of illusions"
+      ],
+      [
+       "75",
+       "Eversmoking bottle"
+      ],
+      [
+       "76",
+       "Eyes of charming"
+      ],
+      [
+       "77",
+       "Eyes of the eagle"
+      ],
+      [
+       "78",
+       "Figurine of wondrous power (silver raven)"
+      ],
+      [
+       "79",
+       "Gem of brightness"
+      ],
+      [
+       "80",
+       "Gloves of missile snaring"
+      ],
+      [
+       "81",
+       "Gloves of swimming and climbing"
+      ],
+      [
+       "82",
+       "Gloves of thievery"
+      ],
+      [
+       "83",
+       "Headband of intellect"
+      ],
+      [
+       "84",
+       "Helm of telepathy"
+      ],
+      [
+       "85",
+       "Instrument of the bards (Doss lute)"
+      ],
+      [
+       "86",
+       "Instrument of the bards (Fochlucan bandore)"
+      ],
+      [
+       "87",
+       "Instrument of the bards (Mac-Fuimidh cittern)"
+      ],
+      [
+       "88",
+       "Medallion of thoughts"
+      ],
+      [
+       "89",
+       "Necklace of adaptation"
+      ],
+      [
+       "90",
+       "Periapt of wound closure"
+      ],
+      [
+       "91",
+       "Pipes of haunting"
+      ],
+      [
+       "92",
+       "Pipes of the sewers"
+      ],
+      [
+       "93",
+       "Ring of jumping"
+      ],
+      [
+       "94",
+       "Ring of mind shielding"
+      ],
+      [
+       "95",
+       "Ring of warmth"
+      ],
+      [
+       "96",
+       "Ring of water walking"
+      ],
+      [
+       "97",
+       "Quiver of Ehlonna"
+      ],
+      [
+       "98",
+       "Stone of good luck"
+      ],
+      [
+       "99",
+       "Wind fan"
+      ],
+      [
+       "00",
+       "Winged boots"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 146
+   },
+   "also": []
+  },
+  {
+   "id": "magic-item-table-g",
+   "title": "Magic Item Table G",
+   "tags": [
+    "treasure"
+   ],
+   "text": "The +2 armory with stat belts, dragon-slaying blades, staves, rods, and rings of protection and evasion. Figurines use a nested eight-entry roll for which animal appears.",
+   "tables": [
+    {
+     "name": "Magic Item Table G",
+     "columns": [
+      "d100",
+      "Magic Item"
+     ],
+     "rows": [
+      [
+       "01-11",
+       "Weapon, +2"
+      ],
+      [
+       "12-14",
+       "Figurine of wondrous power (roll d8)"
+      ],
+      [
+       "15",
+       "Adamantine armor (breastplate)"
+      ],
+      [
+       "16",
+       "Adamantine armor (splint)"
+      ],
+      [
+       "17",
+       "Amulet of health"
+      ],
+      [
+       "18",
+       "Armor of vulnerability"
+      ],
+      [
+       "19",
+       "Arrow-catching shield"
+      ],
+      [
+       "20",
+       "Belt of dwarvenkind"
+      ],
+      [
+       "21",
+       "Belt of hill giant strength"
+      ],
+      [
+       "22",
+       "Berserker axe"
+      ],
+      [
+       "23",
+       "Boots of levitation"
+      ],
+      [
+       "24",
+       "Boots of speed"
+      ],
+      [
+       "25",
+       "Bowl of commanding water elementals"
+      ],
+      [
+       "26",
+       "Bracers of defense"
+      ],
+      [
+       "27",
+       "Brazier of commanding fire elementals"
+      ],
+      [
+       "28",
+       "Cape of the mountebank"
+      ],
+      [
+       "29",
+       "Censer of controlling air elementals"
+      ],
+      [
+       "30",
+       "Armor, +1 chain mail"
+      ],
+      [
+       "31",
+       "Armor of resistance (chain mail)"
+      ],
+      [
+       "32",
+       "Armor, +1 chain shirt"
+      ],
+      [
+       "33",
+       "Armor of resistance (chain shirt)"
+      ],
+      [
+       "34",
+       "Cloak of displacement"
+      ],
+      [
+       "35",
+       "Cloak of the bat"
+      ],
+      [
+       "36",
+       "Cube of force"
+      ],
+      [
+       "37",
+       "Daern's instant fortress"
+      ],
+      [
+       "38",
+       "Dagger of venom"
+      ],
+      [
+       "39",
+       "Dimensional shackles"
+      ],
+      [
+       "40",
+       "Dragon slayer"
+      ],
+      [
+       "41",
+       "Elven chain"
+      ],
+      [
+       "42",
+       "Flame tongue"
+      ],
+      [
+       "43",
+       "Gem of seeing"
+      ],
+      [
+       "44",
+       "Giant slayer"
+      ],
+      [
+       "45",
+       "Glamoured studded leather"
+      ],
+      [
+       "46",
+       "Helm of teleportation"
+      ],
+      [
+       "47",
+       "Horn of blasting"
+      ],
+      [
+       "48",
+       "Horn of Valhalla (silver or brass)"
+      ],
+      [
+       "49",
+       "Instrument of the bards (Canaith mandolin)"
+      ],
+      [
+       "50",
+       "Instrument of the bards (Cli lyre)"
+      ],
+      [
+       "51",
+       "Ioun stone (awareness)"
+      ],
+      [
+       "52",
+       "Ioun stone (protection)"
+      ],
+      [
+       "53",
+       "Ioun stone (reserve)"
+      ],
+      [
+       "54",
+       "Ioun stone (sustenance)"
+      ],
+      [
+       "55",
+       "Iron bands of Bilarro"
+      ],
+      [
+       "56",
+       "Armor, +1 leather"
+      ],
+      [
+       "57",
+       "Armor of resistance (leather)"
+      ],
+      [
+       "58",
+       "Mace of disruption"
+      ],
+      [
+       "59",
+       "Mace of smiting"
+      ],
+      [
+       "60",
+       "Mace of terror"
+      ],
+      [
+       "61",
+       "Mantle of spell resistance"
+      ],
+      [
+       "62",
+       "Necklace of prayer beads"
+      ],
+      [
+       "63",
+       "Periapt of proof against poison"
+      ],
+      [
+       "64",
+       "Ring of animal influence"
+      ],
+      [
+       "65",
+       "Ring of evasion"
+      ],
+      [
+       "66",
+       "Ring of feather falling"
+      ],
+      [
+       "67",
+       "Ring of free action"
+      ],
+      [
+       "68",
+       "Ring of protection"
+      ],
+      [
+       "69",
+       "Ring of resistance"
+      ],
+      [
+       "70",
+       "Ring of spell storing"
+      ],
+      [
+       "71",
+       "Ring of the ram"
+      ],
+      [
+       "72",
+       "Ring of X-ray vision"
+      ],
+      [
+       "73",
+       "Robe of eyes"
+      ],
+      [
+       "74",
+       "Rod of rulership"
+      ],
+      [
+       "75",
+       "Rod of the pact keeper, +2"
+      ],
+      [
+       "76",
+       "Rope of entanglement"
+      ],
+      [
+       "77",
+       "Armor, +1 scale mail"
+      ],
+      [
+       "78",
+       "Armor of resistance (scale mail)"
+      ],
+      [
+       "79",
+       "Shield, +2"
+      ],
+      [
+       "80",
+       "Shield of missile attraction"
+      ],
+      [
+       "81",
+       "Staff of charming"
+      ],
+      [
+       "82",
+       "Staff of healing"
+      ],
+      [
+       "83",
+       "Staff of swarming insects"
+      ],
+      [
+       "84",
+       "Staff of the woodlands"
+      ],
+      [
+       "85",
+       "Staff of withering"
+      ],
+      [
+       "86",
+       "Stone of controlling earth elementals"
+      ],
+      [
+       "87",
+       "Sun blade"
+      ],
+      [
+       "88",
+       "Sword of life stealing"
+      ],
+      [
+       "89",
+       "Sword of wounding"
+      ],
+      [
+       "90",
+       "Tentacle rod"
+      ],
+      [
+       "91",
+       "Vicious weapon"
+      ],
+      [
+       "92",
+       "Wand of binding"
+      ],
+      [
+       "93",
+       "Wand of enemy detection"
+      ],
+      [
+       "94",
+       "Wand of fear"
+      ],
+      [
+       "95",
+       "Wand of fireballs"
+      ],
+      [
+       "96",
+       "Wand of lightning bolts"
+      ],
+      [
+       "97",
+       "Wand of paralysis"
+      ],
+      [
+       "98",
+       "Wand of the war mage, +2"
+      ],
+      [
+       "99",
+       "Wand of wonder"
+      ],
+      [
+       "00",
+       "Wings of flying"
+      ]
+     ]
+    },
+    {
+     "name": "Figurine of Wondrous Power",
+     "columns": [
+      "d8",
+      "Figurine"
+     ],
+     "rows": [
+      [
+       "1",
+       "Bronze griffon"
+      ],
+      [
+       "2",
+       "Ebony fly"
+      ],
+      [
+       "3",
+       "Golden lions"
+      ],
+      [
+       "4",
+       "Ivory goats"
+      ],
+      [
+       "5",
+       "Marble elephant"
+      ],
+      [
+       "6-7",
+       "Onyx dog"
+      ],
+      [
+       "8",
+       "Serpentine owl"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 147
+   },
+   "also": []
+  },
+  {
+   "id": "magic-item-table-h",
+   "title": "Magic Item Table H",
+   "tags": [
+    "treasure"
+   ],
+   "text": "The +3 armory for legendary hoards: flying carpets, crystal balls, mighty staves, tomes, manuals, mirrors, oathbows, and dragon scale mail among dozens of treasures.",
+   "tables": [
+    {
+     "name": "Magic Item Table H",
+     "columns": [
+      "d100",
+      "Magic Item"
+     ],
+     "rows": [
+      [
+       "01-10",
+       "Weapon, +3"
+      ],
+      [
+       "11-12",
+       "Amulet of the planes"
+      ],
+      [
+       "13-14",
+       "Carpet of flying"
+      ],
+      [
+       "15-16",
+       "Crystal ball (very rare version)"
+      ],
+      [
+       "17-18",
+       "Ring of regeneration"
+      ],
+      [
+       "19-20",
+       "Ring of shooting stars"
+      ],
+      [
+       "21-22",
+       "Ring of telekinesis"
+      ],
+      [
+       "23-24",
+       "Robe of scintillating colors"
+      ],
+      [
+       "25-26",
+       "Robe of stars"
+      ],
+      [
+       "27-28",
+       "Rod of absorption"
+      ],
+      [
+       "29-30",
+       "Rod of alertness"
+      ],
+      [
+       "31-32",
+       "Rod of security"
+      ],
+      [
+       "33-34",
+       "Rod of the pact keeper, +3"
+      ],
+      [
+       "35-36",
+       "Scimitar of speed"
+      ],
+      [
+       "37-38",
+       "Shield, +3"
+      ],
+      [
+       "39-40",
+       "Staff of fire"
+      ],
+      [
+       "41-42",
+       "Staff of frost"
+      ],
+      [
+       "43-44",
+       "Staff of power"
+      ],
+      [
+       "45-46",
+       "Staff of striking"
+      ],
+      [
+       "47-48",
+       "Staff of thunder and lightning"
+      ],
+      [
+       "49-50",
+       "Sword of sharpness"
+      ],
+      [
+       "51-52",
+       "Wand of polymorph"
+      ],
+      [
+       "53-54",
+       "Wand of the war mage, +3"
+      ],
+      [
+       "55",
+       "Adamantine armor (half plate)"
+      ],
+      [
+       "56",
+       "Adamantine armor (plate)"
+      ],
+      [
+       "57",
+       "Animated shield"
+      ],
+      [
+       "58",
+       "Belt of fire giant strength"
+      ],
+      [
+       "59",
+       "Belt of frost (or stone) giant strength"
+      ],
+      [
+       "60",
+       "Armor, +1 breastplate"
+      ],
+      [
+       "61",
+       "Armor of resistance (breastplate)"
+      ],
+      [
+       "62",
+       "Candle of invocation"
+      ],
+      [
+       "63",
+       "Armor, +2 chain mail"
+      ],
+      [
+       "64",
+       "Armor, +2 chain shirt"
+      ],
+      [
+       "65",
+       "Cloak of arachnida"
+      ],
+      [
+       "66",
+       "Dancing sword"
+      ],
+      [
+       "67",
+       "Demon armor"
+      ],
+      [
+       "68",
+       "Dragon scale mail"
+      ],
+      [
+       "69",
+       "Dwarven plate"
+      ],
+      [
+       "70",
+       "Dwarven thrower"
+      ],
+      [
+       "71",
+       "Efreeti bottle"
+      ],
+      [
+       "72",
+       "Figurine of wondrous power (obsidian steed)"
+      ],
+      [
+       "73",
+       "Frost brand"
+      ],
+      [
+       "74",
+       "Helm of brilliance"
+      ],
+      [
+       "75",
+       "Horn of Valhalla (bronze)"
+      ],
+      [
+       "76",
+       "Instrument of the bards (Anstruth harp)"
+      ],
+      [
+       "77",
+       "Ioun stone (absorption)"
+      ],
+      [
+       "78",
+       "Ioun stone (agility)"
+      ],
+      [
+       "79",
+       "Ioun stone (fortitude)"
+      ],
+      [
+       "80",
+       "Ioun stone (insight)"
+      ],
+      [
+       "81",
+       "Ioun stone (intellect)"
+      ],
+      [
+       "82",
+       "Ioun stone (leadership)"
+      ],
+      [
+       "83",
+       "Ioun stone (strength)"
+      ],
+      [
+       "84",
+       "Armor, +2 leather"
+      ],
+      [
+       "85",
+       "Manual of bodily health"
+      ],
+      [
+       "86",
+       "Manual of gainful exercise"
+      ],
+      [
+       "87",
+       "Manual of golems"
+      ],
+      [
+       "88",
+       "Manual of quickness of action"
+      ],
+      [
+       "89",
+       "Mirror of life trapping"
+      ],
+      [
+       "90",
+       "Nine lives stealer"
+      ],
+      [
+       "91",
+       "Oath bow"
+      ],
+      [
+       "92",
+       "Armor, +2 scale mail"
+      ],
+      [
+       "93",
+       "Spellguard shield"
+      ],
+      [
+       "94",
+       "Armor, +1 splint"
+      ],
+      [
+       "95",
+       "Armor of resistance (splint)"
+      ],
+      [
+       "96",
+       "Armor, +1 studded leather"
+      ],
+      [
+       "97",
+       "Armor of resistance (studded leather)"
+      ],
+      [
+       "98",
+       "Tome of clear thought"
+      ],
+      [
+       "99",
+       "Tome of leadership and influence"
+      ],
+      [
+       "00",
+       "Tome of understanding"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 148
+   },
+   "also": []
+  },
+  {
+   "id": "magic-item-table-i",
+   "title": "Magic Item Table I",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Artifacts of legend for the richest hoards: holy avengers, vorpal blades, staves of the magi, robes of the archmagi, decks of many things, spheres of annihilation, and storm giant belts.",
+   "tables": [
+    {
+     "name": "Magic Item Table I",
+     "columns": [
+      "d100",
+      "Magic Item"
+     ],
+     "rows": [
+      [
+       "01-05",
+       "Defender"
+      ],
+      [
+       "06-10",
+       "Hammer of thunderbolts"
+      ],
+      [
+       "11-15",
+       "Luck blade"
+      ],
+      [
+       "16-20",
+       "Sword of answering"
+      ],
+      [
+       "21-23",
+       "Holy avenger"
+      ],
+      [
+       "24-26",
+       "Ring of djinni summoning"
+      ],
+      [
+       "27-29",
+       "Ring of invisibility"
+      ],
+      [
+       "30-32",
+       "Ring of spell turning"
+      ],
+      [
+       "33-35",
+       "Rod of lordly might"
+      ],
+      [
+       "36-38",
+       "Staff of the magi"
+      ],
+      [
+       "39-41",
+       "Vorpal sword"
+      ],
+      [
+       "42-43",
+       "Belt of cloud giant strength"
+      ],
+      [
+       "44-45",
+       "Armor, +2 breastplate"
+      ],
+      [
+       "46-47",
+       "Armor, +3 chain mail"
+      ],
+      [
+       "48-49",
+       "Armor, +3 chain shirt"
+      ],
+      [
+       "50-51",
+       "Cloak of invisibility"
+      ],
+      [
+       "52-53",
+       "Crystal ball (legendary version)"
+      ],
+      [
+       "54-55",
+       "Armor, +1 half plate"
+      ],
+      [
+       "56-57",
+       "Iron flask"
+      ],
+      [
+       "58-59",
+       "Armor, +3 leather"
+      ],
+      [
+       "60-61",
+       "Armor, +1 plate"
+      ],
+      [
+       "62-63",
+       "Robe of the archmagi"
+      ],
+      [
+       "64-65",
+       "Rod of resurrection"
+      ],
+      [
+       "66-67",
+       "Armor, +1 scale mail"
+      ],
+      [
+       "68-69",
+       "Scarab of protection"
+      ],
+      [
+       "70-71",
+       "Armor, +2 splint"
+      ],
+      [
+       "72-73",
+       "Armor, +2 studded leather"
+      ],
+      [
+       "74-75",
+       "Well of many worlds"
+      ],
+      [
+       "76",
+       "Magic armor (roll d12)"
+      ],
+      [
+       "77",
+       "Apparatus of Kwalish"
+      ],
+      [
+       "78",
+       "Armor of invulnerability"
+      ],
+      [
+       "79",
+       "Belt of storm giant strength"
+      ],
+      [
+       "80",
+       "Cubic gate"
+      ],
+      [
+       "81",
+       "Deck of many things"
+      ],
+      [
+       "82",
+       "Efreeti chain"
+      ],
+      [
+       "83",
+       "Armor of resistance (half plate)"
+      ],
+      [
+       "84",
+       "Horn of Valhalla (iron)"
+      ],
+      [
+       "85",
+       "Instrument of the bards (Ollamh harp)"
+      ],
+      [
+       "86",
+       "Ioun stone (greater absorption)"
+      ],
+      [
+       "87",
+       "Ioun stone (mastery)"
+      ],
+      [
+       "88",
+       "Ioun stone (regeneration)"
+      ],
+      [
+       "89",
+       "Plate armor of etherealness"
+      ],
+      [
+       "90",
+       "Plate armor of resistance"
+      ],
+      [
+       "91",
+       "Ring of air elemental command"
+      ],
+      [
+       "92",
+       "Ring of earth elemental command"
+      ],
+      [
+       "93",
+       "Ring of fire elemental command"
+      ],
+      [
+       "94",
+       "Ring of three wishes"
+      ],
+      [
+       "95",
+       "Ring of water elemental command"
+      ],
+      [
+       "96",
+       "Sphere of annihilation"
+      ],
+      [
+       "97",
+       "Talisman of pure good"
+      ],
+      [
+       "98",
+       "Talisman of the sphere"
+      ],
+      [
+       "99",
+       "Talisman of ultimate evil"
+      ],
+      [
+       "00",
+       "Tome of the stilled tongue"
+      ]
+     ]
+    },
+    {
+     "name": "Table I Magic Armor",
+     "columns": [
+      "d12",
+      "Armor"
+     ],
+     "rows": [
+      [
+       "1-2",
+       "Armor, +2 half plate"
+      ],
+      [
+       "3-4",
+       "Armor, +2 plate"
+      ],
+      [
+       "5-6",
+       "Armor, +3 studded leather"
+      ],
+      [
+       "7-8",
+       "Armor, +3 breastplate"
+      ],
+      [
+       "9-10",
+       "Armor, +3 splint"
+      ],
+      [
+       "11",
+       "Armor, +3 half plate"
+      ],
+      [
+       "12",
+       "Armor, +3 plate"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 149
+   },
+   "also": []
+  },
+  {
+   "id": "magic-items",
+   "title": "Magic Items",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Wondrous items include worn items such as boots, belts, capes, gloves, amulets, brooches and circlets, plus bags, carpets, figurines, horns and instruments. A magic item meant to be worn must be donned as intended, and a weapon must be held. A worn item normally fits any creature; rare story-based exceptions exist.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 135
+   },
+   "also": []
+  },
+  {
+   "id": "mapping-a-dungeon",
+   "title": "Mapping a Dungeon",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "Sketch on graph paper with 10-foot squares, marking doors, stairs, traps, and secret areas with consistent symbols. Note lighting, sound, and smell cues that reward careful explorers.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 102
+   },
+   "also": []
+  },
+  {
+   "id": "mapping-a-settlement",
+   "title": "Mapping a Settlement",
+   "tags": [
+    "settlement"
+   ],
+   "text": "Draw only what play needs: walls, districts, markets, temples, and taverns. Leave room for new streets and surprises as the party explores.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 114
+   },
+   "also": []
+  },
+  {
+   "id": "mapping-a-wilderness",
+   "title": "Mapping a Wilderness",
+   "tags": [
+    "wilderness"
+   ],
+   "text": "Start with coastlines, rivers, and mountains, then place settlements, ruins, and lairs with travel times between them. Mark dangerous regions so route choice matters.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 108
+   },
+   "also": []
+  },
+  {
+   "id": "mapping-your-campaign",
+   "title": "Mapping Your Campaign",
+   "tags": [
+    "world"
+   ],
+   "text": "Draw continents first, then zoom into kingdoms, cities, and adventure sites as needed. Keep maps sketchy where play has not gone yet so new ideas fit.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 14
+   },
+   "also": []
+  },
+  {
+   "id": "modifying-encounter-difficulty",
+   "title": "Modifying Encounter Difficulty",
+   "tags": [
+    "encounter"
+   ],
+   "text": "Shift an encounter one step (easy, medium, hard, deadly) for each situational drawback the party has that enemies do not, or each benefit the party has that enemies do not; a benefit and a drawback cancel. Drawbacks: party surprised and enemy not; enemy has cover and party not; party cannot see enemy; party takes damage each round from an effect enemies avoid; party hanging, climbing, stuck or immobile. Benefits mirror these.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 84
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 85
+    }
+   ]
+  },
+  {
+   "id": "monotheism",
+   "title": "Monotheism",
+   "tags": [
+    "religion"
+   ],
+   "text": "Monotheist faiths revere one supreme god with a vast portfolio, sometimes wearing different faces for different peoples. All other powers are servants, rebels, or falsehoods.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "monsters-as-npcs",
+   "title": "Monsters as NPCs",
+   "tags": [
+    "npc"
+   ],
+   "text": "Major villains and allies deserve ideals, bonds, flaws, and quirks like any person, using Xanathar the beholder crime lord as the model. Personality turns a stat block into a character.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 91
+   },
+   "also": []
+  },
+  {
+   "id": "mystery-cults",
+   "title": "Mystery Cults",
+   "tags": [
+    "religion"
+   ],
+   "text": "Secret orders initiate members through rituals that mirror their god's myth. Cults may hide inside larger faiths or serve powers the mainstream fears.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 11
+   },
+   "also": []
+  },
+  {
+   "id": "npc-abilities",
+   "title": "NPC Abilities",
+   "tags": [
+    "npc"
+   ],
+   "text": "For each ability, roll d6 for a high-ability or low-ability descriptor, which gives an NPC a memorable trait; for example, high Strength is powerful and brawny, low Charisma is dull and boring. Use the table to color the NPC, not to set statistics.",
+   "tables": [
+    {
+     "name": "NPC Abilities (High)",
+     "columns": [
+      "d6",
+      "High Ability"
+     ],
+     "rows": [
+      [
+       "1",
+       "Strength - powerful, brawny, strong as an ox"
+      ],
+      [
+       "2",
+       "Dexterity - lithe, agile, graceful"
+      ],
+      [
+       "3",
+       "Constitution - hardy, hale, healthy"
+      ],
+      [
+       "4",
+       "Intelligence - studious, learned, inquisitive"
+      ],
+      [
+       "5",
+       "Wisdom - perceptive, spiritual, insightful"
+      ],
+      [
+       "6",
+       "Charisma - persuasive, forceful, born leader"
+      ]
+     ]
+    },
+    {
+     "name": "NPC Abilities (Low)",
+     "columns": [
+      "d6",
+      "Low Ability"
+     ],
+     "rows": [
+      [
+       "1",
+       "Strength - feeble, scrawny"
+      ],
+      [
+       "2",
+       "Dexterity - clumsy, fumbling"
+      ],
+      [
+       "3",
+       "Constitution - sickly, pale"
+      ],
+      [
+       "4",
+       "Intelligence - dim-witted, slow"
+      ],
+      [
+       "5",
+       "Wisdom - oblivious, absentminded"
+      ],
+      [
+       "6",
+       "Charisma - dull, boring"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 89
+   },
+   "also": []
+  },
+  {
+   "id": "npc-appearance",
+   "title": "NPC Appearance",
+   "tags": [
+    "npc"
+   ],
+   "text": "Twenty quick visual hooks from jewelry and tattoos to scars, strange eyes, and striking beauty or ugliness. Pick or roll one detail that players will remember.",
+   "tables": [
+    {
+     "name": "NPC Appearance",
+     "columns": [
+      "d20",
+      "Feature"
+     ],
+     "rows": [
+      [
+       "1",
+       "Distinctive jewelry: earrings, necklace, circlet, bracelets"
+      ],
+      [
+       "2",
+       "Piercings"
+      ],
+      [
+       "3",
+       "Flamboyant or outlandish clothes"
+      ],
+      [
+       "4",
+       "Formal, clean clothes"
+      ],
+      [
+       "5",
+       "Ragged, dirty clothes"
+      ],
+      [
+       "6",
+       "Pronounced scar"
+      ],
+      [
+       "7",
+       "Missing teeth"
+      ],
+      [
+       "8",
+       "Missing fingers"
+      ],
+      [
+       "9",
+       "Unusual eye color (or two different colors)"
+      ],
+      [
+       "10",
+       "Tattoos"
+      ],
+      [
+       "11",
+       "Birthmark"
+      ],
+      [
+       "12",
+       "Unusual skin color"
+      ],
+      [
+       "13",
+       "Bald"
+      ],
+      [
+       "14",
+       "Braided beard or hair"
+      ],
+      [
+       "15",
+       "Unusual hair color"
+      ],
+      [
+       "16",
+       "Nervous eye twitch"
+      ],
+      [
+       "17",
+       "Distinctive nose"
+      ],
+      [
+       "18",
+       "Distinctive posture (crooked or rigid)"
+      ],
+      [
+       "19",
+       "Exceptionally beautiful"
+      ],
+      [
+       "20",
+       "Exceptionally ugly"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 89
+   },
+   "also": []
+  },
+  {
+   "id": "npc-bonds",
+   "title": "NPC Bonds",
+   "tags": [
+    "npc"
+   ],
+   "text": "Roll d10 for a bond that ties the NPC to a goal, person, place, keepsake, possession or grudge. On a 10, roll twice more and ignore further 10s.",
+   "tables": [
+    {
+     "name": "NPC Bonds",
+     "columns": [
+      "d10",
+      "Bond"
+     ],
+     "rows": [
+      [
+       "1",
+       "Dedicated to fulfilling a personal life goal"
+      ],
+      [
+       "2",
+       "Protective of close family members"
+      ],
+      [
+       "3",
+       "Protective of colleagues or compatriots"
+      ],
+      [
+       "4",
+       "Loyal to a benefactor, patron, or employer"
+      ],
+      [
+       "5",
+       "Captivated by a romantic interest"
+      ],
+      [
+       "6",
+       "Drawn to a special place"
+      ],
+      [
+       "7",
+       "Protective of a sentimental keepsake"
+      ],
+      [
+       "8",
+       "Protective of a valuable possession"
+      ],
+      [
+       "9",
+       "Out for revenge"
+      ],
+      [
+       "10",
+       "Roll twice, ignoring results of 10"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 91
+   },
+   "also": []
+  },
+  {
+   "id": "npc-flaws-and-secrets",
+   "title": "NPC Flaws and Secrets",
+   "tags": [
+    "npc"
+   ],
+   "text": "Describe one flaw that could undermine the NPC or one secret the NPC hides. Roll d12 for ideas; backgrounds from the Player's Handbook can give more detail. Characters who learn an NPC's flaw or secret can use it to influence that NPC in a social interaction.",
+   "tables": [
+    {
+     "name": "NPC Flaws and Secrets",
+     "columns": [
+      "d12",
+      "Flaw or Secret"
+     ],
+     "rows": [
+      [
+       "1",
+       "Forbidden love or susceptibility to romance"
+      ],
+      [
+       "2",
+       "Enjoys decadent pleasures"
+      ],
+      [
+       "3",
+       "Arrogance"
+      ],
+      [
+       "4",
+       "Envies another creature's possessions or station"
+      ],
+      [
+       "5",
+       "Overpowering greed"
+      ],
+      [
+       "6",
+       "Prone to rage"
+      ],
+      [
+       "7",
+       "Has a powerful enemy"
+      ],
+      [
+       "8",
+       "Specific phobia"
+      ],
+      [
+       "9",
+       "Shameful or scandalous history"
+      ],
+      [
+       "10",
+       "Secret crime or misdeed"
+      ],
+      [
+       "11",
+       "Possession of forbidden lore"
+      ],
+      [
+       "12",
+       "Foolhardy bravery"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 91
+   },
+   "also": []
+  },
+  {
+   "id": "npc-ideals",
+   "title": "NPC Ideals",
+   "tags": [
+    "npc"
+   ],
+   "text": "Ideals split along good, evil, lawful, and chaotic lines, from charity and honor to domination and change. An uncovered ideal becomes leverage in social interaction.",
+   "tables": [
+    {
+     "name": "NPC Ideals (Good vs Evil)",
+     "columns": [
+      "d6",
+      "Good Ideal",
+      "Evil Ideal"
+     ],
+     "rows": [
+      [
+       "1",
+       "Beauty",
+       "Domination"
+      ],
+      [
+       "2",
+       "Charity",
+       "Greed"
+      ],
+      [
+       "3",
+       "Greater good",
+       "Might"
+      ],
+      [
+       "4",
+       "Life",
+       "Pain"
+      ],
+      [
+       "5",
+       "Respect",
+       "Retribution"
+      ],
+      [
+       "6",
+       "Self-sacrifice",
+       "Slaughter"
+      ]
+     ]
+    },
+    {
+     "name": "NPC Ideals (Lawful vs Chaotic)",
+     "columns": [
+      "d6",
+      "Lawful Ideal",
+      "Chaotic Ideal"
+     ],
+     "rows": [
+      [
+       "1",
+       "Community",
+       "Change"
+      ],
+      [
+       "2",
+       "Fairness",
+       "Creativity"
+      ],
+      [
+       "3",
+       "Honor",
+       "Freedom"
+      ],
+      [
+       "4",
+       "Logic",
+       "Independence"
+      ],
+      [
+       "5",
+       "Responsibility",
+       "No limits"
+      ],
+      [
+       "6",
+       "Tradition",
+       "Whimsy"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 90
+   },
+   "also": []
+  },
+  {
+   "id": "npc-interaction-traits",
+   "title": "NPC Interaction Traits",
+   "tags": [
+    "npc"
+   ],
+   "text": "Twelve social styles from argumentative to suspicious describe first impressions. Behavior may shift with audience, so note how the NPC treats friends versus staff.",
+   "tables": [
+    {
+     "name": "NPC Interaction Traits",
+     "columns": [
+      "d12",
+      "Trait"
+     ],
+     "rows": [
+      [
+       "1",
+       "Argumentative"
+      ],
+      [
+       "2",
+       "Arrogant"
+      ],
+      [
+       "3",
+       "Blustering"
+      ],
+      [
+       "4",
+       "Rude"
+      ],
+      [
+       "5",
+       "Curious"
+      ],
+      [
+       "6",
+       "Friendly"
+      ],
+      [
+       "7",
+       "Honest"
+      ],
+      [
+       "8",
+       "Hot tempered"
+      ],
+      [
+       "9",
+       "Irritable"
+      ],
+      [
+       "10",
+       "Ponderous"
+      ],
+      [
+       "11",
+       "Quiet"
+      ],
+      [
+       "12",
+       "Suspicious"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 90
+   },
+   "also": []
+  },
+  {
+   "id": "npc-mannerisms",
+   "title": "NPC Mannerisms",
+   "tags": [
+    "npc"
+   ],
+   "text": "Twenty memorable habits from humming and rhyming speech to fidgeting, pacing, and beard-tugging. One mannerism makes a voice recognizable across sessions.",
+   "tables": [
+    {
+     "name": "NPC Mannerisms and Quirks",
+     "columns": [
+      "d20",
+      "Mannerism"
+     ],
+     "rows": [
+      [
+       "1",
+       "Prone to singing, whistling, or humming quietly"
+      ],
+      [
+       "2",
+       "Speaks in rhyme or some other peculiar way"
+      ],
+      [
+       "3",
+       "Particularly low or high voice"
+      ],
+      [
+       "4",
+       "Slurs words, lisps, or stutters"
+      ],
+      [
+       "5",
+       "Enunciates overly clearly"
+      ],
+      [
+       "6",
+       "Speaks loudly"
+      ],
+      [
+       "7",
+       "Whispers"
+      ],
+      [
+       "8",
+       "Uses flowery speech or long words"
+      ],
+      [
+       "9",
+       "Frequently uses the wrong word"
+      ],
+      [
+       "10",
+       "Uses colorful oaths and exclamations"
+      ],
+      [
+       "11",
+       "Makes constant jokes or puns"
+      ],
+      [
+       "12",
+       "Prone to predictions of doom"
+      ],
+      [
+       "13",
+       "Fidgets"
+      ],
+      [
+       "14",
+       "Squints"
+      ],
+      [
+       "15",
+       "Stares into the distance"
+      ],
+      [
+       "16",
+       "Chews something"
+      ],
+      [
+       "17",
+       "Paces"
+      ],
+      [
+       "18",
+       "Taps fingers"
+      ],
+      [
+       "19",
+       "Bites fingernails"
+      ],
+      [
+       "20",
+       "Twirls hair or tugs beard"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 90
+   },
+   "also": []
+  },
+  {
+   "id": "npc-party-members",
+   "title": "NPC Party Members",
+   "tags": [
+    "npc"
+   ],
+   "text": "Tag-along allies take full shares of experience and count toward encounter difficulty. The DM keeps final control of their portrayal even when a player runs them.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 92
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 93
+    }
+   ]
+  },
+  {
+   "id": "npc-statistics",
+   "title": "NPC Statistics",
+   "tags": [
+    "npc"
+   ],
+   "text": "Build NPCs with minimal stats, a monster block, or full class levels and gear. Combat-ready NPCs need a challenge rating worked out like any custom monster.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 92
+   },
+   "also": []
+  },
+  {
+   "id": "npc-talents",
+   "title": "NPC Talents",
+   "tags": [
+    "npc"
+   ],
+   "text": "Twenty small gifts from music and languages to perfect memory, animal handling, craftsmanship, and thieves cant. A talent gives bit players one interesting scene.",
+   "tables": [
+    {
+     "name": "NPC Talents",
+     "columns": [
+      "d20",
+      "Talent"
+     ],
+     "rows": [
+      [
+       "1",
+       "Plays a musical instrument"
+      ],
+      [
+       "2",
+       "Speaks several languages fluently"
+      ],
+      [
+       "3",
+       "Unbelievably lucky"
+      ],
+      [
+       "4",
+       "Perfect memory"
+      ],
+      [
+       "5",
+       "Great with animals"
+      ],
+      [
+       "6",
+       "Great with children"
+      ],
+      [
+       "7",
+       "Great at solving puzzles"
+      ],
+      [
+       "8",
+       "Great at one game"
+      ],
+      [
+       "9",
+       "Great at impersonations"
+      ],
+      [
+       "10",
+       "Draws beautifully"
+      ],
+      [
+       "11",
+       "Paints beautifully"
+      ],
+      [
+       "12",
+       "Sings beautifully"
+      ],
+      [
+       "13",
+       "Drinks everyone under the table"
+      ],
+      [
+       "14",
+       "Expert carpenter"
+      ],
+      [
+       "15",
+       "Expert cook"
+      ],
+      [
+       "16",
+       "Expert dart thrower and rock skipper"
+      ],
+      [
+       "17",
+       "Expert juggler"
+      ],
+      [
+       "18",
+       "Skilled actor and master of disguise"
+      ],
+      [
+       "19",
+       "Skilled dancer"
+      ],
+      [
+       "20",
+       "Knows thieves' cant"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 90
+   },
+   "also": []
+  },
+  {
+   "id": "other-planes",
+   "title": "Other Planes",
+   "tags": [
+    "planes"
+   ],
+   "text": "The Outlands is the neutral plane between the Outer Planes: a disk ringed by sixteen gate-towns, each opening a portal to one Outer Plane. Sigil, the City of Doors, floats above the Spire at the Outlands' center; it is a trade hub for portal keys and planar information, ruled by the inscrutable Lady of Pain. Demiplanes are extradimensional pockets with their own physical laws.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 67
+   },
+   "also": []
+  },
+  {
+   "id": "other-religious-systems",
+   "title": "Other Religious Systems",
+   "tags": [
+    "religion"
+   ],
+   "text": "Beyond loose pantheons lie tight churches, mystery cults, monotheisms, dualisms, and animisms. Each system changes how priests organize and what believers owe.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 11
+   },
+   "also": []
+  },
+  {
+   "id": "outer-planes",
+   "title": "Outer Planes",
+   "tags": [
+    "planes"
+   ],
+   "text": "Seventeen alignment-keyed planes house gods, celestials, fiends, and the dead, arranged in a great wheel. Each plane rewards its faithful and tests intruders with its nature.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 57
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 58
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 59
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 60
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 61
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 62
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 63
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 64
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 65
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 66
+    }
+   ]
+  },
+  {
+   "id": "party-size-and-multipart-encounters",
+   "title": "Party Size and Multipart Encounters",
+   "tags": [
+    "encounter"
+   ],
+   "text": "Parties smaller than three step the encounter multiplier up one row, while parties of six or more step it down. Waves count as separate encounters, but without short rests between them a long fight runs hotter than its parts.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 83
+   },
+   "also": []
+  },
+  {
+   "id": "passages",
+   "title": "Passages",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "Corridors extend in measured runs with doors, side branches, turns, dead ends, chambers, or stairs. Roll width by source, from cramped five-foot squeezes to pillared forty-foot halls.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 290
+   },
+   "also": []
+  },
+  {
+   "id": "performing-sacred-rites",
+   "title": "Performing Sacred Rites",
+   "tags": [
+    "downtime"
+   ],
+   "text": "Ten days of temple rites and prayer earns inspiration each morning for the next 2d6 days. Priests may lead weddings, funerals, and ordinations while layfolk assist or offer sacrifice.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 129
+   },
+   "also": []
+  },
+  {
+   "id": "planar-travel",
+   "title": "Planar Travel",
+   "tags": [
+    "planes"
+   ],
+   "text": "Reach other planes through spells like plane shift and gate, color pools, portals, the World Tree, or the River Styx. Most routes are one-way mysteries until the party learns their keys.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 44
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 45
+    }
+   ]
+  },
+  {
+   "id": "play-style",
+   "title": "Play Style",
+   "tags": [
+    "table"
+   ],
+   "text": "Fast and loose, tactical, immersive, or story-driven groups want different prep and rulings. Match encounter design, treasure, and table talk to the style at your table.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 34
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 35
+    }
+   ]
+  },
+  {
+   "id": "potion-miscibility",
+   "title": "Potion Miscibility",
+   "tags": [
+    "treasure",
+    "potion"
+   ],
+   "text": "Optional variant when a character mixes two potions: roll d100. 01 explodes, dealing 6d10 force damage to the mixer and 1d10 force to creatures within 5 feet; 02-08 makes an ingested poison of the DM's choice; 09-15 both lose effects; 16-25 one loses its effect; 26-35 both work at half numerical effects and duration; 36-90 both work normally; 91-99 one potion's numbers and duration double; 00 one effect becomes permanent.",
+   "tables": [
+    {
+     "name": "Potion Miscibility",
+     "columns": [
+      "d100",
+      "Result"
+     ],
+     "rows": [
+      [
+       "01",
+       "The mixture creates a magical explosion, dealing 6d10 force damage to the mixer and 1d10 force damage to each creature within 5 feet of the mixer"
+      ],
+      [
+       "02-08",
+       "Both potions lose their effects"
+      ],
+      [
+       "09-15",
+       "One potion loses its effect"
+      ],
+      [
+       "16-25",
+       "Both potions work, but with their numerical effects and durations halved"
+      ],
+      [
+       "26-35",
+       "See notes (raw text truncated)"
+      ],
+      [
+       "36-90",
+       "Both potions work normally"
+      ],
+      [
+       "91-99",
+       "The numerical effects and duration of one potion are doubled"
+      ],
+      [
+       "00",
+       "The mixture becomes an ingested poison of the DM's choice"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 140
+   },
+   "also": []
+  },
+  {
+   "id": "published-adventures",
+   "title": "Published Adventures",
+   "tags": [
+    "adventure"
+   ],
+   "text": "Published modules save prep and teach structure, but read them fully and adapt names, hooks, and difficulty. Your players will always find the gap you did not prepare.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 72
+   },
+   "also": []
+  },
+  {
+   "id": "putting-events-in-motion",
+   "title": "Putting Events in Motion",
+   "tags": [
+    "campaign"
+   ],
+   "text": "World-shaking events work best when heroes can influence them, with clear stakes and sympathetic faces. Hold the apocalypse until the party is positioned to matter.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 27
+   },
+   "also": []
+  },
+  {
+   "id": "quick-and-detailed-npcs",
+   "title": "Quick and Detailed NPCs",
+   "tags": [
+    "npc"
+   ],
+   "text": "Minor NPCs need one or two memorable traits, while major ones earn ten sentences covering history, looks, talent, mannerism, knowledge, ideal, bond, and flaw. Adjust humanoid details to build monstrous personalities.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 89
+   },
+   "also": []
+  },
+  {
+   "id": "random-encounters",
+   "title": "Random Encounters",
+   "tags": [
+    "encounter"
+   ],
+   "text": "Wilderness and dungeon regions get encounter tables keyed to terrain and level. Check periodically, weight results toward story-relevant meetings, and never let a random roll stall the session.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 85
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 86
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 87
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 88
+    }
+   ]
+  },
+  {
+   "id": "random-magic-items",
+   "title": "Random Magic Items",
+   "tags": [
+    "treasure"
+   ],
+   "text": "When a hoard roll calls for magic, roll on tables A through I by rarity to pick specific items. Each table maps percentile ranges to potions, scrolls, arms, and wonders.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 144
+   },
+   "also": []
+  },
+  {
+   "id": "random-settlements",
+   "title": "Random Settlements",
+   "tags": [
+    "settlement"
+   ],
+   "text": "Generate towns quickly with size, government, defenses, commerce, and notable folk. A few rolls give travelers a place worth remembering.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 112
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 113
+    }
+   ]
+  },
+  {
+   "id": "recurring-expenses",
+   "title": "Recurring Expenses",
+   "tags": [
+    "downtime"
+   ],
+   "text": "Between adventures the party pays lifestyle costs, hireling wages, stronghold upkeep, taxes, and tithes. Track who owes what so debt becomes an adventure hook.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 126
+   },
+   "also": []
+  },
+  {
+   "id": "running-a-business",
+   "title": "Running a Business",
+   "tags": [
+    "downtime"
+   ],
+   "text": "An enterprise earns or loses money over downtime weeks based on management skill and events. Skilled oversight turns shops and taverns into steady income and plot hooks.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 129
+   },
+   "also": []
+  },
+  {
+   "id": "selling-magic-items",
+   "title": "Selling Magic Items",
+   "tags": [
+    "downtime"
+   ],
+   "text": "Finding a buyer takes downtime, contacts, and discretion, with asking price by rarity. Failed deals attract thieves, frauds, or unwanted attention from powers.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 130
+   },
+   "also": []
+  },
+  {
+   "id": "settlements",
+   "title": "Settlements",
+   "tags": [
+    "world"
+   ],
+   "text": "Size, government, and notable traits turn dots on the map into places. Decide population scale and who rules before heroes arrive.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 15
+   },
+   "also": []
+  },
+  {
+   "id": "settlements-of-the-world",
+   "title": "Settlements of the World",
+   "tags": [
+    "settlement"
+   ],
+   "text": "Towns and cities need authority, laws, services, and troubles worth heroism. Sketch power players, then let the party's actions reshape the streets.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 112
+   },
+   "also": []
+  },
+  {
+   "id": "side-quests",
+   "title": "Side Quests",
+   "tags": [
+    "adventure"
+   ],
+   "text": "Eight quick errands from finding lost items and rescuing captives to slaying a monster or recruiting an ally. Drop one in whenever the main plot needs breathing room.",
+   "tables": [
+    {
+     "name": "Side Quests",
+     "columns": [
+      "d8",
+      "Side Quest"
+     ],
+     "rows": [
+      [
+       "1",
+       "Find a specific item rumored to be in the area"
+      ],
+      [
+       "2",
+       "Retrieve a stolen item in the villain's possession"
+      ],
+      [
+       "3",
+       "Receive information from an NPC in the area"
+      ],
+      [
+       "4",
+       "Rescue a captive"
+      ],
+      [
+       "5",
+       "Discover the fate of a missing NPC"
+      ],
+      [
+       "6",
+       "Slay a specific monster"
+      ],
+      [
+       "7",
+       "Discover the nature and origin of a strange phenomenon in the area"
+      ],
+      [
+       "8",
+       "Secure the aid of a character or creature in the area"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 81
+   },
+   "also": []
+  },
+  {
+   "id": "starting-area",
+   "title": "Starting Area",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "Ten entrance configurations from square guardrooms and pillared halls to circular wells and bare intersections. Pick one door or passage as the way in.",
+   "tables": [
+    {
+     "name": "Starting Area",
+     "columns": [
+      "d10",
+      "Configuration"
+     ],
+     "rows": [
+      [
+       "1",
+       "Square, 20 x 20 ft.; passage on each wall"
+      ],
+      [
+       "2",
+       "Square, 20 x 20 ft.; door on two walls, passage in third wall"
+      ],
+      [
+       "3",
+       "Square, 40 x 40 ft.; doors on three walls"
+      ],
+      [
+       "4",
+       "Rectangle, 80 x 20 ft., with row of pillars down the middle; two passages leading from each long wall, doors on each short wall"
+      ],
+      [
+       "5",
+       "Rectangle, 20 x 40 ft.; passage on each wall"
+      ],
+      [
+       "6",
+       "Circle, 40 ft. diameter; one passage at each cardinal direction"
+      ],
+      [
+       "7",
+       "Circle, 40 ft. diameter; one passage in each cardinal direction; well in middle of room (might lead down to lower level)"
+      ],
+      [
+       "8",
+       "Square, 20 x 20 ft.; door on two walls, passage on third wall, secret door on fourth wall"
+      ],
+      [
+       "9",
+       "Passage, 10 ft. wide; T intersection"
+      ],
+      [
+       "10",
+       "Passage, 10 ft. wide; four-way intersection"
+      ]
+     ]
+    },
+    {
+     "name": "Passage",
+     "columns": [
+      "d20",
+      "Detail"
+     ],
+     "rows": [
+      [
+       "1-2",
+       "Continue straight 30 ft., no doors or side passages"
+      ],
+      [
+       "3",
+       "Continue straight 20 ft., door to the right, then an additional 10 ft. ahead"
+      ],
+      [
+       "4",
+       "Continue straight 20 ft., door to the left, then an additional 10 ft. ahead"
+      ],
+      [
+       "5",
+       "Continue straight 20 ft.; passage ends in a door"
+      ],
+      [
+       "6-7",
+       "Continue straight 20 ft., side passage to the right, then an additional 10 ft. ahead"
+      ],
+      [
+       "8-9",
+       "Continue straight 20 ft., side passage to the left, then an additional 10 ft. ahead"
+      ],
+      [
+       "10",
+       "Continue straight 20 ft., comes to a dead end; 10 percent chance of a secret door"
+      ],
+      [
+       "11-12",
+       "Continue straight 20 ft., then the passage turns left and continues 10 ft."
+      ],
+      [
+       "13-14",
+       "Continue straight 20 ft., then the passage turns right and continues 10 ft."
+      ],
+      [
+       "15-19",
+       "Chamber (roll on the Chamber table)"
+      ],
+      [
+       "20",
+       "Stairs (roll on the Stairs table)"
+      ]
+     ]
+    },
+    {
+     "name": "Passage Width",
+     "columns": [
+      "d12/d20",
+      "Width"
+     ],
+     "rows": [
+      [
+       "1-2",
+       "5 ft."
+      ],
+      [
+       "3-12",
+       "10 ft."
+      ],
+      [
+       "13-14",
+       "20 ft."
+      ],
+      [
+       "15-16",
+       "30 ft."
+      ],
+      [
+       "17",
+       "40 ft., with row of pillars down the middle"
+      ],
+      [
+       "18",
+       "40 ft., with double row of pillars"
+      ],
+      [
+       "19",
+       "40 ft. wide, 20 ft. high"
+      ],
+      [
+       "20",
+       "40 ft. wide, 20 ft. high, gallery 10 ft. above floor allows access to level above"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 290
+   },
+   "also": []
+  },
+  {
+   "id": "stocking-a-dungeon",
+   "title": "Stocking a Dungeon",
+   "tags": [
+    "dungeon"
+   ],
+   "text": "Fill finished maps with monsters, traps, treasure, and story clues in sensible proportions. Every room should reward exploration or warn of danger.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 292
+   },
+   "also": []
+  },
+  {
+   "id": "the-adventuring-day",
+   "title": "The Adventuring Day",
+   "tags": [
+    "encounter"
+   ],
+   "text": "Daily adjusted-XP budgets per character by level, from 300 XP at 1st level to 40,000 at 20th. Plan about six to eight medium or hard encounters between long rests.",
+   "tables": [
+    {
+     "name": "Adventuring Day XP",
+     "columns": [
+      "Level",
+      "Adjusted XP per Day",
+      "Level",
+      "Adjusted XP per Day"
+     ],
+     "rows": [
+      [
+       "1st",
+       "300",
+       "11th",
+       "10,500"
+      ],
+      [
+       "2nd",
+       "600",
+       "12th",
+       "11,500"
+      ],
+      [
+       "3rd",
+       "1,200",
+       "13th",
+       "13,500"
+      ],
+      [
+       "4th",
+       "1,700",
+       "14th",
+       "15,000"
+      ],
+      [
+       "5th",
+       "3,500",
+       "15th",
+       "18,000"
+      ],
+      [
+       "6th",
+       "4,000",
+       "16th",
+       "20,000"
+      ],
+      [
+       "7th",
+       "5,000",
+       "17th",
+       "25,000"
+      ],
+      [
+       "8th",
+       "6,000",
+       "18th",
+       "27,000"
+      ],
+      [
+       "9th",
+       "7,500",
+       "19th",
+       "30,000"
+      ],
+      [
+       "10th",
+       "9,000",
+       "20th",
+       "40,000"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 84
+   },
+   "also": []
+  },
+  {
+   "id": "the-big-picture",
+   "title": "The Big Picture",
+   "tags": [
+    "world"
+   ],
+   "text": "The Player's Handbook, Monster Manual and this book assume a default D&D world. Forgotten Realms, Greyhawk, Dragonlance and Mystara stay close to that baseline; Dark Sun, Eberron, Ravenloft, Spelljammer and Planescape move further away. Decide where your world falls on that spectrum.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 9
+   },
+   "also": []
+  },
+  {
+   "id": "the-far-realm",
+   "title": "The Far Realm",
+   "tags": [
+    "planes"
+   ],
+   "text": "A nightmare outside the multiverse where alien entities and aberrations originate. Its geometry defies mapping, and contact with it breeds madness.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 68
+   },
+   "also": []
+  },
+  {
+   "id": "the-feywild",
+   "title": "The Feywild",
+   "tags": [
+    "planes"
+   ],
+   "text": "A bright echo of the Material Plane ruled by archfey, where emotion shapes the land and time runs strangely. Beauty, bargains, and trickery wait behind every glowing tree.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 49
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 50
+    }
+   ]
+  },
+  {
+   "id": "the-sea",
+   "title": "The Sea",
+   "tags": [
+    "environment"
+   ],
+   "text": "Characters can row a boat for 8 hours a day; rowing longer risks exhaustion as a forced march. A fully crewed sailing vessel can sail all day with sailors working in shifts. Seagoing vessels stay close to shore when they can, because navigation is easier there.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 117
+   },
+   "also": []
+  },
+  {
+   "id": "the-shadowfell",
+   "title": "The Shadowfell",
+   "tags": [
+    "planes"
+   ],
+   "text": "A dark echo of the Material Plane where sorrow pools and the dead linger. Shadows, wraiths, and the Raven Queen's servants haunt its gloom.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 51
+   },
+   "also": []
+  },
+  {
+   "id": "tiers-of-play",
+   "title": "Tiers of Play",
+   "tags": [
+    "campaign"
+   ],
+   "text": "Levels 1-4 teach basics, 5-10 bring regional fame, 11-16 reshape the world, and 17-20 defy gods. Scale threats, rewards, and scope to the tier.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 36
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 37
+    }
+   ]
+  },
+  {
+   "id": "tight-pantheons",
+   "title": "Tight Pantheons",
+   "tags": [
+    "religion"
+   ],
+   "text": "Tight faiths bind many gods or saints under one ethos, dogma, and hierarchy. Aberrant cults inside the fold give heretics and reformers room to scheme.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 11
+   },
+   "also": []
+  },
+  {
+   "id": "training",
+   "title": "Training",
+   "tags": [
+    "downtime"
+   ],
+   "text": "Instead of gold, a character may receive special training from a skilled trainer. The character must spend downtime with the trainer, and gains one benefit: inspiration each dawn for 1d4+6 days, proficiency in a skill, or a feat.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 131
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 132
+    }
+   ]
+  },
+  {
+   "id": "trap-save-dcs-and-attack-bonuses",
+   "title": "Trap Save DCs and Attack Bonuses",
+   "tags": [
+    "trap"
+   ],
+   "text": "Traps have a danger level: setback, dangerous or deadly. Save DC and attack bonus rise with danger: setback DC 10-11 with +3 to +5; dangerous DC 12-15 with +6 to +8; deadly DC 16-20 with +9 to +12. Damage dice scale by character level; see the severity table.",
+   "tables": [
+    {
+     "name": "Trap Save DCs and Attack Bonuses",
+     "columns": [
+      "Trap Danger",
+      "Save DC",
+      "Attack Bonus"
+     ],
+     "rows": [
+      [
+       "Setback",
+       "10-11",
+       "+3 to +5"
+      ],
+      [
+       "Dangerous",
+       "12-15",
+       "+6 to +8"
+      ],
+      [
+       "Deadly",
+       "16-20",
+       "+9 to +12"
+      ]
+     ]
+    },
+    {
+     "name": "Damage Severity by Level",
+     "columns": [
+      "Character Level",
+      "Setback",
+      "Dangerous",
+      "Deadly"
+     ],
+     "rows": [
+      [
+       "1st-4th",
+       "1d10",
+       "2d10",
+       "4d10"
+      ],
+      [
+       "5th-10th",
+       "2d10",
+       "4d10",
+       "10d10"
+      ],
+      [
+       "11th-16th",
+       "4d10",
+       "10d10",
+       "18d10"
+      ],
+      [
+       "17th-20th",
+       "10d10",
+       "18d10",
+       "24d10"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 121
+   },
+   "also": []
+  },
+  {
+   "id": "traps",
+   "title": "Traps",
+   "tags": [
+    "trap"
+   ],
+   "text": "Traps guard tombs, vaults, and lairs as mechanical devices, magical devices, or live spells. Every trap needs a trigger, perceptible clues, and a way for clever heroes to bypass it.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 120
+   },
+   "also": []
+  },
+  {
+   "id": "treasure-hoard",
+   "title": "Treasure Hoard",
+   "tags": [
+    "treasure"
+   ],
+   "text": "A treasure hoard lists coin amounts (in cp, sp, ep and gp), gems or art objects, and magic items for a challenge rating band. Coins are rolled as dice times a multiplier. Magic items are rolled on the magic item tables named for each band, the number of rolls given per table.",
+   "tables": [
+    {
+     "name": "Treasure Hoard Coins by Challenge Rating",
+     "columns": [
+      "Challenge",
+      "CP",
+      "SP",
+      "EP",
+      "GP",
+      "PP"
+     ],
+     "rows": [
+      [
+       "0-4",
+       "6d6 x 100 (2,100)",
+       "3d6 x 100 (1,050)",
+       "-",
+       "2d6 x 10 (70)",
+       "-"
+      ],
+      [
+       "5-10",
+       "2d6 x 100 (700)",
+       "2d6 x 1,000 (7,000)",
+       "-",
+       "6d6 x 100 (2,100)",
+       "3d6 x 10 (105)"
+      ],
+      [
+       "11-16",
+       "-",
+       "-",
+       "-",
+       "4d6 x 1,000 (14,000)",
+       "5d6 x 100 (1,750)"
+      ],
+      [
+       "17+",
+       "-",
+       "-",
+       "-",
+       "12d6 x 1,000 (42,000)",
+       "8d6 x 1,000 (28,000)"
+      ]
+     ]
+    },
+    {
+     "name": "Treasure Hoard: Challenge 0-4",
+     "columns": [
+      "d100",
+      "Gems or Art Objects",
+      "Magic Items"
+     ],
+     "rows": [
+      [
+       "01-06",
+       "-",
+       "-"
+      ],
+      [
+       "07-16",
+       "2d6 (7) 10 gp gems",
+       "-"
+      ],
+      [
+       "17-26",
+       "2d4 (5) 25 gp art objects",
+       "-"
+      ],
+      [
+       "27-36",
+       "2d6 (7) 50 gp gems",
+       "Roll 1d6 times on Magic Item Table A"
+      ],
+      [
+       "37-44",
+       "2d6 (7) 10 gp gems",
+       "-"
+      ],
+      [
+       "45-52",
+       "2d4 (5) 25 gp art objects",
+       "Roll 1d6 times on Magic Item Table A"
+      ],
+      [
+       "53-60",
+       "2d6 (7) 50 gp gems",
+       "Roll 1d6 times on Magic Item Table A"
+      ],
+      [
+       "61-65",
+       "2d6 (7) 10 gp gems",
+       "Roll 1d4 times on Magic Item Table B"
+      ],
+      [
+       "66-70",
+       "2d4 (5) 25 gp art objects",
+       "Roll 1d4 times on Magic Item Table B"
+      ],
+      [
+       "71-75",
+       "2d6 (7) 50 gp gems",
+       "Roll 1d4 times on Magic Item Table B"
+      ],
+      [
+       "76-78",
+       "2d6 (7) 10 gp gems",
+       "Roll 1d4 times on Magic Item Table C"
+      ],
+      [
+       "79-80",
+       "2d4 (5) 25 gp art objects",
+       "Roll 1d4 times on Magic Item Table C"
+      ],
+      [
+       "81-85",
+       "2d6 (7) 50 gp gems",
+       "Roll 1d4 times on Magic Item Table C"
+      ],
+      [
+       "86-92",
+       "2d4 (5) 25 gp art objects",
+       "Roll 1d4 times on Magic Item Table F"
+      ],
+      [
+       "93-97",
+       "2d6 (7) 50 gp gems",
+       "Roll 1d4 times on Magic Item Table F"
+      ],
+      [
+       "98-99",
+       "2d4 (5) 25 gp art objects",
+       "Roll once on Magic Item Table G"
+      ],
+      [
+       "00",
+       "2d6 (7) 50 gp gems",
+       "Roll once on Magic Item Table G"
+      ]
+     ]
+    },
+    {
+     "name": "Treasure Hoard: Challenge 5-10 (gems and art)",
+     "columns": [
+      "d100",
+      "Gems or Art Objects"
+     ],
+     "rows": [
+      [
+       "01-04",
+       "2d4 (5) 25 gp art objects"
+      ],
+      [
+       "05-10",
+       "3d6 (10) 50 gp gems"
+      ],
+      [
+       "11-16",
+       "3d6 (10) 100 gp gems"
+      ],
+      [
+       "17-22",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "23-28",
+       "2d4 (5) 25 gp art objects"
+      ],
+      [
+       "29-32",
+       "3d6 (10) 50 gp gems"
+      ],
+      [
+       "33-36",
+       "3d6 (10) 100 gp gems"
+      ],
+      [
+       "37-40",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "41-44",
+       "2d4 (5) 25 gp art objects"
+      ],
+      [
+       "45-49",
+       "3d6 (10) 50 gp gems"
+      ],
+      [
+       "50-54",
+       "3d6 (10) 100 gp gems"
+      ],
+      [
+       "55-59",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "60-63",
+       "2d4 (5) 25 gp art objects"
+      ],
+      [
+       "64-66",
+       "3d6 (10) 50 gp gems"
+      ],
+      [
+       "67-69",
+       "3d6 (10) 100 gp gems"
+      ],
+      [
+       "70-72",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "73-74",
+       "2d4 (5) 25 gp art objects"
+      ],
+      [
+       "75-76",
+       "3d6 (10) 50 gp gems"
+      ],
+      [
+       "77-78",
+       "3d6 (10) 100 gp gems"
+      ],
+      [
+       "79",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "80",
+       "2d4 (5) 25 gp art objects"
+      ],
+      [
+       "81-84",
+       "3d6 (10) 100 gp gems"
+      ],
+      [
+       "85-88",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "89-91",
+       "3d6 (10) 100 gp gems"
+      ],
+      [
+       "92-94",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "95-96",
+       "3d6 (10) 100 gp gems"
+      ],
+      [
+       "97-98",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "99",
+       "3d6 (10) 100 gp gems"
+      ],
+      [
+       "00",
+       "2d4 (5) 250 gp art objects"
+      ]
+     ]
+    },
+    {
+     "name": "Treasure Hoard: Challenge 5-10 (magic items)",
+     "columns": [
+      "d100",
+      "Magic Items"
+     ],
+     "rows": [
+      [
+       "01-04",
+       "-"
+      ],
+      [
+       "05-10",
+       "Roll 1d6 times on Magic Item Table A"
+      ],
+      [
+       "11-16",
+       "Roll 1d6 times on Magic Item Table A"
+      ],
+      [
+       "17-22",
+       "Roll 1d6 times on Magic Item Table A"
+      ],
+      [
+       "23-28",
+       "Roll 1d6 times on Magic Item Table A"
+      ],
+      [
+       "29-32",
+       "Roll 1d4 times on Magic Item Table B"
+      ],
+      [
+       "33-36",
+       "Roll 1d4 times on Magic Item Table B"
+      ],
+      [
+       "37-40",
+       "Roll 1d4 times on Magic Item Table B"
+      ],
+      [
+       "41-44",
+       "Roll 1d4 times on Magic Item Table B"
+      ],
+      [
+       "45-49",
+       "Roll 1d4 times on Magic Item Table C"
+      ],
+      [
+       "50-54",
+       "Roll 1d4 times on Magic Item Table C"
+      ],
+      [
+       "55-59",
+       "Roll 1d4 times on Magic Item Table C"
+      ],
+      [
+       "60-63",
+       "Roll 1d4 times on Magic Item Table C"
+      ],
+      [
+       "64-66",
+       "Roll once on Magic Item Table D"
+      ],
+      [
+       "67-69",
+       "Roll once on Magic Item Table D"
+      ],
+      [
+       "70-72",
+       "Roll once on Magic Item Table D"
+      ],
+      [
+       "73-74",
+       "Roll once on Magic Item Table D"
+      ],
+      [
+       "75-76",
+       "Roll 1d4 times on Magic Item Table F"
+      ],
+      [
+       "77-78",
+       "Roll 1d4 times on Magic Item Table F"
+      ],
+      [
+       "79",
+       "Roll 1d4 times on Magic Item Table F"
+      ],
+      [
+       "80",
+       "Roll 1d4 times on Magic Item Table F"
+      ],
+      [
+       "81-84",
+       "Roll 1d4 times on Magic Item Table G"
+      ],
+      [
+       "85-88",
+       "Roll 1d4 times on Magic Item Table G"
+      ],
+      [
+       "89-91",
+       "Roll once on Magic Item Table H"
+      ],
+      [
+       "92-94",
+       "Roll once on Magic Item Table H"
+      ],
+      [
+       "95-96",
+       "-"
+      ],
+      [
+       "97-98",
+       "-"
+      ],
+      [
+       "99",
+       "-"
+      ],
+      [
+       "00",
+       "-"
+      ]
+     ]
+    },
+    {
+     "name": "Treasure Hoard: Challenge 11-16 (gems and art)",
+     "columns": [
+      "d100",
+      "Gems or Art Objects"
+     ],
+     "rows": [
+      [
+       "01-03",
+       "-"
+      ],
+      [
+       "04-06",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "07-09",
+       "2d4 (5) 750 gp art objects"
+      ],
+      [
+       "11-12",
+       "3d6 (10) 500 gp gems"
+      ],
+      [
+       "13-15",
+       "3d6 (10) 1,000 gp gems"
+      ],
+      [
+       "16-19",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "20-23",
+       "2d4 (5) 750 gp art objects"
+      ],
+      [
+       "24-26",
+       "3d6 (10) 500 gp gems"
+      ],
+      [
+       "27-29",
+       "3d6 (10) 1,000 gp gems"
+      ],
+      [
+       "30-35",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "36-40",
+       "2d4 (5) 750 gp art objects"
+      ],
+      [
+       "41-45",
+       "3d6 (10) 500 gp gems"
+      ],
+      [
+       "46-50",
+       "3d6 (10) 1,000 gp gems"
+      ],
+      [
+       "51-54",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "55-58",
+       "2d4 (5) 750 gp art objects"
+      ],
+      [
+       "59-62",
+       "3d6 (10) 500 gp gems"
+      ],
+      [
+       "63-66",
+       "3d6 (10) 1,000 gp gems"
+      ],
+      [
+       "67-68",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "69-70",
+       "2d4 (5) 750 gp art objects"
+      ],
+      [
+       "71-72",
+       "3d6 (10) 500 gp gems"
+      ],
+      [
+       "73-74",
+       "3d6 (10) 1,000 gp gems"
+      ],
+      [
+       "75-76",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "77-78",
+       "2d4 (5) 750 gp art objects"
+      ],
+      [
+       "79-80",
+       "3d6 (10) 500 gp gems"
+      ],
+      [
+       "81-82",
+       "3d6 (10) 1,000 gp gems"
+      ],
+      [
+       "83-85",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "86-88",
+       "2d4 (5) 750 gp art objects"
+      ],
+      [
+       "89-90",
+       "3d6 (10) 500 gp gems"
+      ],
+      [
+       "91-92",
+       "3d6 (10) 1,000 gp gems"
+      ],
+      [
+       "93-94",
+       "2d4 (5) 250 gp art objects"
+      ],
+      [
+       "95-96",
+       "2d4 (5) 750 gp art objects"
+      ],
+      [
+       "97-98",
+       "3d6 (10) 500 gp gems"
+      ],
+      [
+       "99-00",
+       "3d6 (10) 1,000 gp gems"
+      ]
+     ]
+    },
+    {
+     "name": "Treasure Hoard: Challenge 11-16 (magic items)",
+     "columns": [
+      "d100",
+      "Magic Items"
+     ],
+     "rows": [
+      [
+       "01-03",
+       "-"
+      ],
+      [
+       "04-06",
+       "-"
+      ],
+      [
+       "07-09",
+       "-"
+      ],
+      [
+       "11-12",
+       "-"
+      ],
+      [
+       "13-15",
+       "-"
+      ],
+      [
+       "16-19",
+       "Roll 1d4 times on Magic Item Table A and 1d6 times on Magic Item Table B"
+      ],
+      [
+       "20-23",
+       "Roll 1d4 times on Magic Item Table A and 1d6 times on Magic Item Table B"
+      ],
+      [
+       "24-26",
+       "Roll 1d4 times on Magic Item Table A and 1d6 times on Magic Item Table B"
+      ],
+      [
+       "27-29",
+       "Roll 1d4 times on Magic Item Table A and 1d6 times on Magic Item Table B"
+      ],
+      [
+       "30-35",
+       "Roll 1d6 times on Magic Item Table C"
+      ],
+      [
+       "36-40",
+       "Roll 1d6 times on Magic Item Table C"
+      ],
+      [
+       "41-45",
+       "Roll 1d6 times on Magic Item Table C"
+      ],
+      [
+       "46-50",
+       "Roll 1d6 times on Magic Item Table C"
+      ],
+      [
+       "51-54",
+       "Roll 1d4 times on Magic Item Table D"
+      ],
+      [
+       "55-58",
+       "Roll 1d4 times on Magic Item Table D"
+      ],
+      [
+       "59-62",
+       "Roll 1d4 times on Magic Item Table D"
+      ],
+      [
+       "63-66",
+       "Roll 1d4 times on Magic Item Table D"
+      ],
+      [
+       "67-68",
+       "Roll once on Magic Item Table E"
+      ],
+      [
+       "69-70",
+       "Roll once on Magic Item Table E"
+      ],
+      [
+       "71-72",
+       "Roll once on Magic Item Table E"
+      ],
+      [
+       "73-74",
+       "Roll once on Magic Item Table E"
+      ],
+      [
+       "75-76",
+       "Roll once on Magic Item Table F and 1d4 times on Magic Item Table G"
+      ],
+      [
+       "77-78",
+       "Roll once on Magic Item Table F and 1d4 times on Magic Item Table G"
+      ],
+      [
+       "79-80",
+       "Roll once on Magic Item Table F and 1d4 times on Magic Item Table G"
+      ],
+      [
+       "81-82",
+       "Roll once on Magic Item Table F and 1d4 times on Magic Item Table G"
+      ],
+      [
+       "83-85",
+       "Roll 1d4 times on Magic Item Table H"
+      ],
+      [
+       "86-88",
+       "Roll 1d4 times on Magic Item Table H"
+      ],
+      [
+       "89-90",
+       "Roll 1d4 times on Magic Item Table H"
+      ],
+      [
+       "91-92",
+       "Roll 1d4 times on Magic Item Table H"
+      ],
+      [
+       "93-94",
+       "Roll once on Magic Item Table I"
+      ],
+      [
+       "95-96",
+       "Roll once on Magic Item Table I"
+      ],
+      [
+       "97-98",
+       "Roll once on Magic Item Table I"
+      ],
+      [
+       "99-00",
+       "Roll once on Magic Item Table I"
+      ]
+     ]
+    },
+    {
+     "name": "Treasure Hoard: Challenge 17+",
+     "columns": [
+      "d100",
+      "Gems or Art Objects",
+      "Magic Items"
+     ],
+     "rows": [
+      [
+       "01-02",
+       "-",
+       "-"
+      ],
+      [
+       "03-05",
+       "3d6 (10) 1,000 gp gems",
+       "Roll 1d8 times on Magic Item Table C"
+      ],
+      [
+       "06-08",
+       "1d10 (5) 2,500 gp art objects",
+       "Roll 1d8 times on Magic Item Table C"
+      ],
+      [
+       "09-11",
+       "1d4 (2) 7,500 gp art objects",
+       "Roll 1d8 times on Magic Item Table C"
+      ],
+      [
+       "12-14",
+       "1d8 (4) 5,000 gp gems",
+       "Roll 1d8 times on Magic Item Table C"
+      ],
+      [
+       "15-22",
+       "3d6 (10) 1,000 gp gems",
+       "Roll 1d6 times on Magic Item Table D"
+      ],
+      [
+       "23-30",
+       "1d10 (5) 2,500 gp art objects",
+       "Roll 1d6 times on Magic Item Table D"
+      ],
+      [
+       "31-38",
+       "1d4 (2) 7,500 gp art objects",
+       "Roll 1d6 times on Magic Item Table D"
+      ],
+      [
+       "39-46",
+       "1d8 (4) 5,000 gp gems",
+       "Roll 1d6 times on Magic Item Table D"
+      ],
+      [
+       "47-52",
+       "3d6 (10) 1,000 gp gems",
+       "Roll 1d6 times on Magic Item Table E"
+      ],
+      [
+       "53-58",
+       "1d10 (5) 2,500 gp art objects",
+       "Roll 1d6 times on Magic Item Table E"
+      ],
+      [
+       "59-63",
+       "1d4 (2) 7,500 gp art objects",
+       "Roll 1d6 times on Magic Item Table E"
+      ],
+      [
+       "64-68",
+       "1d8 (4) 5,000 gp gems",
+       "Roll 1d6 times on Magic Item Table E"
+      ],
+      [
+       "69",
+       "3d6 (10) 1,000 gp gems",
+       "Roll 1d4 times on Magic Item Table G"
+      ],
+      [
+       "70",
+       "1d10 (5) 2,500 gp art objects",
+       "Roll 1d4 times on Magic Item Table G"
+      ],
+      [
+       "71",
+       "1d4 (2) 7,500 gp art objects",
+       "Roll 1d4 times on Magic Item Table G"
+      ],
+      [
+       "72",
+       "1d8 (4) 5,000 gp gems",
+       "Roll 1d4 times on Magic Item Table G"
+      ],
+      [
+       "73-74",
+       "3d6 (10) 1,000 gp gems",
+       "Roll 1d4 times on Magic Item Table H"
+      ],
+      [
+       "75-76",
+       "1d10 (5) 2,500 gp art objects",
+       "Roll 1d4 times on Magic Item Table H"
+      ],
+      [
+       "77-78",
+       "1d4 (2) 7,500 gp art objects",
+       "Roll 1d4 times on Magic Item Table H"
+      ],
+      [
+       "79-80",
+       "1d8 (4) 5,000 gp gems",
+       "Roll 1d4 times on Magic Item Table H"
+      ],
+      [
+       "81-85",
+       "3d6 (10) 1,000 gp gems",
+       "Roll 1d4 times on Magic Item Table I"
+      ],
+      [
+       "86-90",
+       "1d10 (5) 2,500 gp art objects",
+       "Roll 1d4 times on Magic Item Table I"
+      ],
+      [
+       "91-95",
+       "1d4 (2) 7,500 gp art objects",
+       "Roll 1d4 times on Magic Item Table I"
+      ],
+      [
+       "96-00",
+       "1d8 (4) 5,000 gp gems",
+       "Roll 1d4 times on Magic Item Table I"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 137
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 138
+    }
+   ]
+  },
+  {
+   "id": "types-of-treasure",
+   "title": "Types of Treasure",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Treasure means coins, gemstones, art objects, and magic items of five rarities. Intelligent owners may wield their best pieces instead of locking them away.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 133
+   },
+   "also": []
+  },
+  {
+   "id": "unusual-environments",
+   "title": "Unusual Environments",
+   "tags": [
+    "environment"
+   ],
+   "text": "Underwater, arctic, desert, and aerial realms each change movement, visibility, and survival. Prepare the rules for the environment before heroes arrive.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 116
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 117
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 118
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 119
+    }
+   ]
+  },
+  {
+   "id": "urban-encounters",
+   "title": "Urban Encounters",
+   "tags": [
+    "settlement"
+   ],
+   "text": "City streets offer chases, crowds, guilds, and watch patrols as much as monsters. Use the urban tables to keep town sessions lively.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 114
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 115
+    }
+   ]
+  },
+  {
+   "id": "using-individual-and-treasure-hoard-tables",
+   "title": "Using Individual and Treasure Hoard Tables",
+   "tags": [
+    "treasure"
+   ],
+   "text": "Pick the table matching the monster's challenge rating, roll percentile, and read across for coins with averages in parentheses. Split or multiply hoards for groups, dragons, and generous benefactors.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 133
+   },
+   "also": []
+  },
+  {
+   "id": "villainous-class-options",
+   "title": "Villainous Class Options",
+   "tags": [
+    "npc"
+   ],
+   "text": "Death-domain clerics and oathbreaker paladins give evil NPCs and fallen heroes fitting powers. Reserve them for villains unless the whole table agrees otherwise.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 96
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 97
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 98
+    }
+   ]
+  },
+  {
+   "id": "villains",
+   "title": "Villains",
+   "tags": [
+    "npc",
+    "villain"
+   ],
+   "text": "Great villains want something, scheme actively, and strike back when thwarted. Give each one a goal, a method, shielding minions, and a weakness heroes can find.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 94
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 95
+    }
+   ]
+  },
+  {
+   "id": "wilderness",
+   "title": "Wilderness",
+   "tags": [
+    "wilderness"
+   ],
+   "text": "Divide the wilds into regions with terrain, weather, encounters, and landmarks. Travel becomes adventure when routes, supplies, and shelter all matter.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 106
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 107
+    }
+   ]
+  },
+  {
+   "id": "wilderness-survival",
+   "title": "Wilderness Survival",
+   "tags": [
+    "wilderness"
+   ],
+   "text": "Navigation, foraging, tracking, and weather checks decide whether journeys succeed. Set DCs by terrain and let rangers and guides shine.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 109
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 110
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 111
+    }
+   ]
+  },
+  {
+   "id": "world-shaking-events",
+   "title": "World-Shaking Events",
+   "tags": [
+    "campaign"
+   ],
+   "text": "Invasions, disasters, successions, and divine omens upend the status quo on a table of inspiration. Use them sparingly so each one lands.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 27
+   },
+   "also": [
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 28
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 29
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 30
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 31
+    },
+    {
+     "book": "dungeon-master-s-guide",
+     "page": 32
+    }
+   ]
+  },
+  {
+   "id": "xp-thresholds-by-character-level",
+   "title": "XP Thresholds by Character Level",
+   "tags": [
+    "encounter"
+   ],
+   "text": "Each level sets easy, medium, hard, and deadly XP budgets per character, from 25 XP at 1st level to 12,700 deadly XP at 20th. Sum across the party to price encounters.",
+   "tables": [
+    {
+     "name": "XP Thresholds by Character Level",
+     "columns": [
+      "Level",
+      "Easy",
+      "Medium",
+      "Hard",
+      "Deadly"
+     ],
+     "rows": [
+      [
+       "1st",
+       "25",
+       "50",
+       "75",
+       "100"
+      ],
+      [
+       "2nd",
+       "50",
+       "100",
+       "150",
+       "200"
+      ],
+      [
+       "3rd",
+       "75",
+       "150",
+       "225",
+       "400"
+      ],
+      [
+       "4th",
+       "125",
+       "250",
+       "375",
+       "500"
+      ],
+      [
+       "5th",
+       "250",
+       "500",
+       "750",
+       "1,100"
+      ],
+      [
+       "6th",
+       "300",
+       "600",
+       "900",
+       "1,400"
+      ],
+      [
+       "7th",
+       "350",
+       "750",
+       "1,100",
+       "1,700"
+      ],
+      [
+       "8th",
+       "450",
+       "900",
+       "1,400",
+       "2,100"
+      ],
+      [
+       "9th",
+       "550",
+       "1,100",
+       "1,600",
+       "2,400"
+      ],
+      [
+       "10th",
+       "600",
+       "1,200",
+       "1,900",
+       "2,800"
+      ],
+      [
+       "11th",
+       "800",
+       "1,600",
+       "2,400",
+       "3,600"
+      ],
+      [
+       "12th",
+       "1,000",
+       "2,000",
+       "3,000",
+       "4,500"
+      ],
+      [
+       "13th",
+       "1,100",
+       "2,200",
+       "3,400",
+       "5,100"
+      ],
+      [
+       "14th",
+       "1,250",
+       "2,500",
+       "3,800",
+       "5,700"
+      ],
+      [
+       "15th",
+       "1,400",
+       "2,800",
+       "4,300",
+       "6,400"
+      ],
+      [
+       "16th",
+       "1,600",
+       "3,200",
+       "4,800",
+       "7,200"
+      ],
+      [
+       "17th",
+       "2,000",
+       "3,900",
+       "5,900",
+       "8,800"
+      ],
+      [
+       "18th",
+       "2,100",
+       "4,200",
+       "6,300",
+       "9,500"
+      ],
+      [
+       "19th",
+       "2,400",
+       "4,900",
+       "7,300",
+       "10,900"
+      ],
+      [
+       "20th",
+       "2,800",
+       "5,700",
+       "8,500",
+       "12,700"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 82
+   },
+   "also": []
+  }
+ ]
+}

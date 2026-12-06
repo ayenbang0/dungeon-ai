@@ -1,0 +1,2083 @@
+{
+ "Aglarond": {
+  "details": [
+   {
+    "name": "The Yuirwood",
+    "text": "Ancient star-elf woods defining the nation's character; its fey magic shapes Aglarond's identity."
+   }
+  ],
+  "summary": "Peninsula nation on the Inner Sea, wooded by the Yuirwood and poised for great change within a generation.",
+  "tags": [
+   "faerun",
+   "east",
+   "nation"
+  ]
+ },
+ "Amn": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "Five noble families rule openly; wealth is power and trade is cutthroat."
+   },
+   {
+    "name": "Magic law",
+    "text": "Arcane magic is illegal; only licensed divine casters operate openly."
+   }
+  ],
+  "summary": "Wealth-ruled southern nation where five families govern openly and arcane magic is outlawed.",
+  "tags": [
+   "faerun",
+   "south",
+   "nation"
+  ]
+ },
+ "Beyond the Trackless Sea": {
+  "details": [],
+  "summary": "Untold unknown lands west past Evermeet; explorers have visited, few tales return.",
+  "tags": [
+   "faerun",
+   "mystery"
+  ]
+ },
+ "Calimshan": {
+  "details": [
+   {
+    "name": "Past",
+    "text": "Warring genies once ruled; freed human slaves rose beneath genasi masters."
+   }
+  ],
+  "summary": "Chaotic southern land of wealth and influence, once battleground of genies, praying for its Chosen's return.",
+  "tags": [
+   "faerun",
+   "south",
+   "nation"
+  ]
+ },
+ "Chessenta": {
+  "details": [],
+  "summary": "Loose collection of city-states bound by shared culture and mutual defense, each with its own heroes.",
+  "tags": [
+   "faerun",
+   "east"
+  ]
+ },
+ "Chult": {
+  "details": [
+   {
+    "name": "Wealth and peril",
+    "text": "Gemstones, ore, poisonous flora, and exotic plants draw fortune-seekers into deadly jungle."
+   }
+  ],
+  "summary": "Vast choking southern jungle hiding mineral wealth, deadly beasts, and the ruins of Mezro.",
+  "tags": [
+   "faerun",
+   "south",
+   "jungle"
+  ]
+ },
+ "Coin of the Realms": {
+  "details": [
+   {
+    "name": "Noted coinages",
+    "text": "Amn, Cormyr, Sembia, Silverymoon moon coins, Waterdeep taols, and Balduran trade bars are widely honored."
+   }
+  ],
+  "summary": "Most great powers mint their own coins; travelers learn which currencies hold value abroad.",
+  "tags": [
+   "faerun",
+   "trade"
+  ]
+ },
+ "Cormyr": {
+  "details": [
+   {
+    "name": "The Purple Dragons",
+    "text": "Loyal royal army embodying Cormyrean pride, honor, and duty to the Forest Kingdom."
+   }
+  ],
+  "summary": "Strong central nation seen as the model human kingdom, guarded fiercely by its proud people.",
+  "tags": [
+   "faerun",
+   "east",
+   "nation"
+  ]
+ },
+ "Dambrath": {
+  "details": [
+   {
+    "name": "Hills of the Kings",
+    "text": "Sacred meeting site where clans gather twice yearly among preserved totem sculptures."
+   }
+  ],
+  "summary": "Warm coastal plain ruled by nomadic horse clans revering Silvanus, Malar, and others.",
+  "tags": [
+   "faerun",
+   "south"
+  ]
+ },
+ "Elfharrow": {
+  "details": [],
+  "summary": "Blasted near-desert north and east of Halruaa's wall; its elves fiercely guard sparse herds.",
+  "tags": [
+   "faerun",
+   "south",
+   "elves"
+  ]
+ },
+ "Faerun": {
+  "details": [
+   {
+    "name": "The Inner Sea",
+    "text": "The Sea of Fallen Stars divides the continent; lands beyond the North are older nations."
+   }
+  ],
+  "summary": "Vast central continent of Toril, split by the Inner Sea, home to the Sword Coast and ancient empires.",
+  "tags": [
+   "faerun",
+   "continent"
+  ]
+ },
+ "Halruaa": {
+  "details": [
+   {
+    "name": "Skyships",
+    "text": "Famed flying ships and waterborne vessels now spread out seeking trade and knowledge."
+   }
+  ],
+  "summary": "Insular magic-mighty nation, once thought destroyed in the Spellplague, now largely restored.",
+  "tags": [
+   "faerun",
+   "south",
+   "magic"
+  ]
+ },
+ "Impiltur": {
+  "details": [],
+  "summary": "Human nation of dwarves and halflings regaining wealth as the Sea of Fallen Stars rises.",
+  "tags": [
+   "faerun",
+   "east"
+  ]
+ },
+ "Kara-Tur": {
+  "details": [],
+  "summary": "Far eastern continent past the Hordelands: empires of Shou Lung, Kozakura, and Wa, rich in spice and silk.",
+  "tags": [
+   "kara-tur",
+   "east"
+  ]
+ },
+ "Luiren": {
+  "details": [],
+  "summary": "Long-lost halfling homeland, thought their race's birthplace, drowned in the Spellplague.",
+  "tags": [
+   "faerun",
+   "south",
+   "halflings"
+  ]
+ },
+ "Rashemen": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "Fiercely traditional land guided by its Iron Lord, Mangan Uruk, and warrior stoicism."
+   }
+  ],
+  "summary": "Harsh cold northern nation of hardy folk, long-standing enemy of its wicked neighbors.",
+  "tags": [
+   "faerun",
+   "east",
+   "nation"
+  ]
+ },
+ "Regions of the Realms": {
+  "details": [
+   {
+    "name": "Named groupings",
+    "text": "Cold Lands, Heartlands, Lands of Intrigue (Empires of the Sands), and Old Empires are common shorthand."
+   }
+  ],
+  "summary": "Collective names like the Cold Lands and Old Empires group Faerun's nations; usage varies by speaker.",
+  "tags": [
+   "faerun",
+   "geography"
+  ]
+ },
+ "Sembia": {
+  "details": [],
+  "summary": "Mercantile power shaking off Netherese subjugation, fast becoming an economic force again.",
+  "tags": [
+   "faerun",
+   "east",
+   "trade"
+  ]
+ },
+ "Thay": {
+  "details": [
+   {
+    "name": "Szass Tam",
+    "text": "Ancient lich ruler who promoted undeath as existence with boundless possibility."
+   }
+  ],
+  "summary": "Ancient concentration of magical might ruled by the lich Szass Tam and his Red Wizards.",
+  "tags": [
+   "faerun",
+   "east",
+   "magic"
+  ]
+ },
+ "The Cold Lands": {
+  "details": [
+   {
+    "name": "Usurper",
+    "text": "In Damara, King Yarin Frostmantle holds the Dragonbane throne amid grumbling tyranny."
+   }
+  ],
+  "summary": "Damara, Narfell, Sossal, and Vaasa near the Great Glacier: harsh northern realms.",
+  "tags": [
+   "faerun",
+   "north"
+  ]
+ },
+ "The Dalelands": {
+  "details": [],
+  "summary": "Independent human dales whose folk prize untroubled lives and reward those serving the common good.",
+  "tags": [
+   "faerun",
+   "east"
+  ]
+ },
+ "The Hordelands": {
+  "details": [
+   {
+    "name": "The Golden Way",
+    "text": "Trade road running through the steppe into Kara-Tur; Thesk is its western terminus."
+   }
+  ],
+  "summary": "Former Endless Wastes renamed for the vast Tuigan horde that once thundered across them.",
+  "tags": [
+   "faerun",
+   "east",
+   "steppe"
+  ]
+ },
+ "The Lake of Steam": {
+  "details": [],
+  "summary": "Far southern inland sea tainted by volcanism, ringed by contested and exotic shores.",
+  "tags": [
+   "faerun",
+   "south"
+  ]
+ },
+ "The Moonsea": {
+  "details": [
+   {
+    "name": "Zhentil Keep",
+    "text": "Fallen Zhentarim stronghold whose ruins mark the Black Network's old grip on the region."
+   }
+  ],
+  "summary": "Shores of swift-rising trade cities, mercenaries, and the ruins of Zhentil Keep and the Citadel of the Raven.",
+  "tags": [
+   "faerun",
+   "east"
+  ]
+ },
+ "The Savage Frontier": {
+  "details": [],
+  "summary": "The wilder half of the North beyond the settled Heartlands: ruins, monsters, and free towns.",
+  "tags": [
+   "sword-coast",
+   "north",
+   "frontier"
+  ]
+ },
+ "The Sword Coast and the North": {
+  "details": [
+   {
+    "name": "The Lords' Alliance",
+    "text": "Confederation of northern settlements keeping trade roads safe from larger powers."
+   }
+  ],
+  "summary": "Narrow coastal band along the Sea of Swords; the broader North spans everything north of Amn.",
+  "tags": [
+   "sword-coast",
+   "north"
+  ]
+ },
+ "The Western Heartlands": {
+  "details": [],
+  "summary": "The more settled eastern half of the North: city-states, farmlands, and trade roads.",
+  "tags": [
+   "sword-coast",
+   "north"
+  ]
+ },
+ "Thesk": {
+  "details": [],
+  "summary": "Gateway to the East where the Golden Way begins; locals still bear marks of the old Tuigan war.",
+  "tags": [
+   "faerun",
+   "east",
+   "trade"
+  ]
+ },
+ "Tethyr": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "Feudal realm under Queen Anais in Darromar, commanding dukes who command counts."
+   }
+  ],
+  "summary": "Feudal southern realm under Queen Anais, seasoned by noble intrigue and royal murder.",
+  "tags": [
+   "faerun",
+   "south",
+   "nation"
+  ]
+ },
+ "Toril": {
+  "details": [],
+  "summary": "Vast world of immense peoples and deep history; most Sword Coast folk know little beyond Faerun.",
+  "tags": [
+   "toril",
+   "world"
+  ]
+ },
+ "Turmish": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "Nation of mercantile cities governed by its Assembly of Stars on the Inner Sea's south shore."
+   }
+  ],
+  "summary": "Nation of trading cities on the Sea of Fallen Stars' southern shore, led by merchant representatives.",
+  "tags": [
+   "faerun",
+   "east",
+   "trade"
+  ]
+ },
+ "Tymanther": {
+  "details": [
+   {
+    "name": "Dragonborn",
+    "text": "Martial dragonborn hold Alamber Sea and Ash Lake lands; many serve abroad as famed mercenaries."
+   }
+  ],
+  "summary": "Dragonborn nation carved from old Unther's lands, holding firm martial traditions by two seas.",
+  "tags": [
+   "faerun",
+   "east",
+   "dragonborn"
+  ]
+ },
+ "Unther": {
+  "details": [
+   {
+    "name": "Gilgeam",
+    "text": "Returned god-king demanding full restoration of Unther's glory at Tymanther's expense."
+   }
+  ],
+  "summary": "Ancient land returned from another world, now driven by Gilgeam's vow to crush Tymanther.",
+  "tags": [
+   "faerun",
+   "east"
+  ]
+ },
+ "Westgate": {
+  "details": [],
+  "summary": "Dismal city of shady employment and hired blades, a warning of where coin-ruled cities end.",
+  "tags": [
+   "faerun",
+   "east",
+   "city"
+  ]
+ },
+ "Zakhara": {
+  "details": [],
+  "summary": "Lands of Fate far south past Calimshan and Chult, girt by pirate-thick waters.",
+  "tags": [
+   "zakharra",
+   "south"
+  ]
+ },
+ "Mulhorand": {
+  "details": [
+   {
+    "name": "Divine rulers",
+    "text": "Manifest demigods named Re, Anhur, Horus, Isis, Nephthys, Set, and Thoth rule directly."
+   }
+  ],
+  "summary": "Oldest living human empire, transformed when its gods manifested and stayed to rule.",
+  "tags": [
+   "faerun",
+   "east",
+   "gods"
+  ]
+ },
+ "Special Calendar Days": {
+  "details": [
+   {
+    "name": "Festivals",
+    "text": "Midwinter, Greengrass, Midsummer, Shieldmeet every four years, Highharvestide, and Feast of the Moon."
+   }
+  ],
+  "summary": "Every faith keeps its own festivals, from Midwinter courts to Shieldmeet's quadrennial open council.",
+  "tags": [
+   "faerun",
+   "calendar"
+  ]
+ },
+ "The Afterlife": {
+  "details": [],
+  "summary": "The dead are judged and claimed by gods; the faithless face grim fates, so funerals matter deeply.",
+  "tags": [
+   "faerun",
+   "religion"
+  ]
+ },
+ "Divine Magic": {
+  "details": [],
+  "summary": "Gods grant chosen mortals divine power directly; temples and sacred groves train those who show promise.",
+  "tags": [
+   "faerun",
+   "religion",
+   "magic"
+  ]
+ },
+ "Forms of Worship": {
+  "details": [],
+  "summary": "Most folk honor many gods by need: a farmer prays to Chauntea for crops and Amaunator for sun.",
+  "tags": [
+   "faerun",
+   "religion"
+  ]
+ },
+ "Magic Items": {
+  "details": [],
+  "summary": "Crafters knot the Weave's threads into objects that hold spells until called forth by any user.",
+  "tags": [
+   "faerun",
+   "magic",
+   "items"
+  ]
+ },
+ "Magic in the Realms": {
+  "details": [],
+  "summary": "From cantrips to High Magic, spellcraft suffuses life; blessings, healings, and raiseable heroes are expected.",
+  "tags": [
+   "faerun",
+   "magic"
+  ]
+ },
+ "Mythals": {
+  "details": [
+   {
+    "name": "Nature",
+    "text": "Living webs of wards tied to a place that can grow, weaken, or fail catastrophically when damaged."
+   }
+  ],
+  "summary": "Vast living wards binding the Weave over places like Silverymoon; ruined ones warp magic unpredictably.",
+  "tags": [
+   "faerun",
+   "magic",
+   "mythal"
+  ]
+ },
+ "Religion in the Realms": {
+  "details": [],
+  "summary": "Common folk lean on gods more than wizards; overlapping pantheons color every culture's daily life.",
+  "tags": [
+   "faerun",
+   "religion"
+  ]
+ },
+ "Religious Institutions": {
+  "details": [
+   {
+    "name": "Shrines",
+    "text": "Modest roadside wells or chapels kept by locals and visited by traveling priests."
+   },
+   {
+    "name": "Priesthood",
+    "text": "A vocation taught by apprenticeship and sealed with ordination rites."
+   },
+   {
+    "name": "Persecution",
+    "text": "Tyrants may ban temples or outlaw worship of gods like Torm to choke rebellion."
+   }
+  ],
+  "summary": "Shrines, ordained priesthoods, and communion by prayer and song; rulers sometimes persecute rival faiths.",
+  "tags": [
+   "faerun",
+   "religion"
+  ]
+ },
+ "Supernatural Powers and Psionics": {
+  "details": [],
+  "summary": "Inborn gifts, monk disciplines, and psionics work like magic but apart from the Weave's threads.",
+  "tags": [
+   "faerun",
+   "magic",
+   "psionics"
+  ]
+ },
+ "The Age of Humanity": {
+  "details": [],
+  "summary": "With elves and dwarves faded, humans spread across Faerun and raised Netheril and the great cities.",
+  "tags": [
+   "faerun",
+   "history"
+  ]
+ },
+ "The Crown Wars": {
+  "details": [],
+  "summary": "Thirteen millennia ago Aryvandaar and Miyeritar went to war; Ilythiir's dark elves unleashed demons.",
+  "tags": [
+   "faerun",
+   "history",
+   "elves"
+  ]
+ },
+ "The Days of Thunder": {
+  "details": [],
+  "summary": "Tens of millennia past, reptilian, amphibian, and avian creator races built empires and warred.",
+  "tags": [
+   "faerun",
+   "history"
+  ]
+ },
+ "The Descent of the Drow": {
+  "details": [],
+  "summary": "Corellon cursed the dark elves for the Crown Wars, driving them from sunlight into the Underdark.",
+  "tags": [
+   "faerun",
+   "history",
+   "drow"
+  ]
+ },
+ "The First Flowering": {
+  "details": [
+   {
+    "name": "Elven nations",
+    "text": "Aryvandaar, Ardeep, and Ilythiir rose; Illefarn held the Sword Coast to the Spine."
+   },
+   {
+    "name": "Delzoun",
+    "text": "Dwarf clans united under their forge-founder from the Ice Mountains to the North."
+   }
+  ],
+  "summary": "Elves and dwarves raised the first great nations and held them against orc hordes.",
+  "tags": [
+   "faerun",
+   "history"
+  ]
+ },
+ "The First Sundering": {
+  "details": [],
+  "summary": "Hundreds of elf high mages joined to cast a world-shaping spell with terrible lasting cost.",
+  "tags": [
+   "faerun",
+   "history",
+   "elves"
+  ]
+ },
+ "The Gods of Faerun": {
+  "details": [],
+  "summary": "A crowded, city-like pantheon; humans also honor nonhuman gods and local powers beside it.",
+  "tags": [
+   "faerun",
+   "religion",
+   "pantheon"
+  ]
+ },
+ "The Gods of Mulhorand": {
+  "details": [],
+  "summary": "Old Empire demigods, heirs of enslaved world-walkers who overthrew the Imaskari and stayed to rule.",
+  "tags": [
+   "mulhorand",
+   "gods"
+  ]
+ },
+ "The Great Cities": {
+  "details": [
+   {
+    "name": "Neverwinter",
+    "text": "Founded as Eigersstor in 87 DR on the River Raurin; Illusk and others rose along the Trade Way."
+   }
+  ],
+  "summary": "After Netheril fell, Sword Coast cities like Illusk rose along the Trade Way; Dalelands pact sealed peace.",
+  "tags": [
+   "faerun",
+   "history",
+   "cities"
+  ]
+ },
+ "The Legend of Knucklebones, Skull Bowling, and the Empty Throne": {
+  "details": [],
+  "summary": "A beloved Northland tale of dice, skulls, and a throne no claimant dares fill.",
+  "tags": [
+   "faerun",
+   "legend"
+  ]
+ },
+ "The Legend of Tyche and Her Twin Daughters": {
+  "details": [],
+  "summary": "Old tale of luck-goddess Tyche sundered into benign Tymora and spiteful Beshaba.",
+  "tags": [
+   "faerun",
+   "legend",
+   "gods"
+  ]
+ },
+ "The Present Age": {
+  "details": [],
+  "summary": "Four and a half centuries since Waterdeep's Lords rose; the last 150 years shook the world thrice.",
+  "tags": [
+   "faerun",
+   "history"
+  ]
+ },
+ "The Return of Netheril": {
+  "details": [],
+  "summary": "In 1374 DR the floating city of Thultanthar, called Shade, returned from long exile.",
+  "tags": [
+   "faerun",
+   "history",
+   "netheril"
+  ]
+ },
+ "The Rise and Fall of Netheril": {
+  "details": [
+   {
+    "name": "Karsus",
+    "text": "The mighty mage tried to seize the Weave and become a god; his failure killed the goddess of magic."
+   }
+  ],
+  "summary": "Fishing villages became a three-thousand-year magical empire until Karsus's Folly destroyed it.",
+  "tags": [
+   "faerun",
+   "history",
+   "netheril"
+  ]
+ },
+ "The Second Sundering": {
+  "details": [
+   {
+    "name": "Chosen",
+    "text": "Mortals touched by gods gained strange powers; Bhaal was reborn in Baldur's Gate in 1482 DR."
+   },
+   {
+    "name": "Aftermath",
+    "text": "Quakes, plagues, and a lengthened 1487-88 ended with the Silver Marches disbanded in 1488."
+   }
+  ],
+  "summary": "A century after the Spellplague, gods-touched Chosen rose, Abeir and Toril parted, and wars closed by 1489.",
+  "tags": [
+   "faerun",
+   "history"
+  ]
+ },
+ "The Shifting of the Seasons": {
+  "details": [],
+  "summary": "When Abeir and Toril parted in 1487-88 DR, solstices slipped; priests debate moving feast days.",
+  "tags": [
+   "faerun",
+   "calendar"
+  ]
+ },
+ "The Spellplague": {
+  "details": [],
+  "summary": "In 1385 DR Cyric and Shar murdered Mystra; blue fire reshaped nations and maddened spellcasters.",
+  "tags": [
+   "faerun",
+   "history"
+  ]
+ },
+ "The Time of Troubles": {
+  "details": [],
+  "summary": "In 1358 DR the gods were cast down to walk Faerun as mortals until the crisis passed.",
+  "tags": [
+   "faerun",
+   "history",
+   "gods"
+  ]
+ },
+ "The Weave": {
+  "details": [
+   {
+    "name": "Mystra",
+    "text": "The goddess is the Weave's keeper; all three incarnations tended its threads."
+   }
+  ],
+  "summary": "Unseen threads of magic running through all things; Mystra keeps and tends them.",
+  "tags": [
+   "faerun",
+   "magic",
+   "weave"
+  ]
+ },
+ "Time in the Realms": {
+  "details": [
+   {
+    "name": "Calendar of Harptos",
+    "text": "365 days: twelve thirty-day months joined by five annual holidays."
+   },
+   {
+    "name": "Keeping Time from Day to Day",
+    "text": "Few track hours beyond morning or sunset; rare mismatched clocks serve only the rich."
+   }
+  ],
+  "summary": "Nearly all Faerun uses Harptos's calendar: twelve months of thirty days plus feast days.",
+  "tags": [
+   "faerun",
+   "calendar"
+  ]
+ },
+ "Weave-Affecting Magic": {
+  "details": [
+   {
+    "name": "Known effects",
+    "text": "Detect Magic reads the Weave; Dispel unravels it; antimagic, dead-magic, and wild-magic zones warp it."
+   }
+  ],
+  "summary": "Some spells perceive or unravel the Weave; dead-magic voids and wild-magic tangles dot the world.",
+  "tags": [
+   "faerun",
+   "magic"
+  ]
+ },
+ "Ruined Kingdoms of the North": {
+  "details": [
+   {
+    "name": "Fallen realms",
+    "text": "Eaerlann, Illefarn, Athalantar, Phalorm, the Kingdom of Man, and Netheril lie beneath today's towns."
+   }
+  ],
+  "summary": "Today's North is built atop fallen kingdoms of elves, dwarves, and Netherese archmages.",
+  "tags": [
+   "sword-coast",
+   "history",
+   "ruins"
+  ]
+ },
+ "Akadi": {
+  "details": [],
+  "summary": "Neutral goddess of air and movement; Tempest clerics honor her with the cloud.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Amaunator": {
+  "details": [],
+  "summary": "Lawful sun god of law and light; Life and Light clerics bear his golden sun.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Asmodeus": {
+  "details": [],
+  "summary": "Lawful evil god of indulgence and tyranny's bargains; his clerics wield Knowledge and Trickery.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Auril": {
+  "details": [],
+  "summary": "Neutral evil goddess of winter's cruelty; Nature and Tempest faithful dread her snowflake.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Azuth": {
+  "details": [],
+  "summary": "Lawful god of wizards and spellcraft; Arcana and Knowledge clerics show his fiery pointing hand.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Bane": {
+  "details": [],
+  "summary": "Lawful evil god of tyranny; War clerics march behind his upright black hand.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Beshaba": {
+  "details": [],
+  "summary": "Chaotic evil lady of misfortune, Tyche's spiteful daughter; Trickery clerics fear her black antlers.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Bhaal": {
+  "details": [],
+  "summary": "Neutral evil god of murder reborn in Baldur's Gate in bloodshed; Death clerics wear his bloody skull.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Chauntea": {
+  "details": [],
+  "summary": "Neutral good goddess of grain and growers; Life clerics offer her sheaf of grain.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Cyric": {
+  "details": [],
+  "summary": "Chaotic evil god of lies who murdered Mystra; Trickery clerics preach beneath his jawless skull.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Deneir": {
+  "details": [],
+  "summary": "Neutral good god of writing and glyphs; Arcana and Knowledge scribes light his candle-eye.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Eldath": {
+  "details": [],
+  "summary": "Neutral good goddess of quiet peace and still waters; Life and Nature faithful guard her falls.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Gond": {
+  "details": [],
+  "summary": "Neutral god of craft and invention; Knowledge clerics turn his toothed cog.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Grumbar": {
+  "details": [],
+  "summary": "Neutral god of earth and unyielding stone; Knowledge clerics honor the mountain.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Gwaeron Windstrom": {
+  "details": [],
+  "summary": "Neutral good god of trackers and rangers; his paw-and-star guides Knowledge and Nature faithful.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Helm": {
+  "details": [],
+  "summary": "Lawful neutral watcher god; Life and Light sentinels never sleep beneath his staring eye.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Hoar": {
+  "details": [],
+  "summary": "Lawful god of retribution; the wronged speak his name and hear thunder thrice as his answer.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Ilmater": {
+  "details": [],
+  "summary": "The Crying God who would bear all suffering himself; his priests shelter the ill and scourge torturers.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Istishia": {
+  "details": [],
+  "summary": "Neutral god of water and the deeps; Tempest clerics honor the breaking wave.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Jergal": {
+  "details": [],
+  "summary": "Lawful scribe of the dead recording every ending; Knowledge and Death clerics keep his scroll-skull.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Kelemvor": {
+  "details": [],
+  "summary": "Lawful god of the dead and clean judgment; Death clerics weigh souls on his skeletal scales.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Kossuth": {
+  "details": [],
+  "summary": "Neutral god of fire cleansing and craving; Light clerics bear the flame.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Lathander": {
+  "details": [],
+  "summary": "Neutral good god of dawn and new beginnings; Life and Light faithful greet his sunrise road.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Leira": {
+  "details": [],
+  "summary": "Chaotic goddess of illusion and mist; Trickery clerics vanish into her fogged triangle.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Lliira": {
+  "details": [],
+  "summary": "Chaotic good goddess of joy and dance; Life clerics celebrate beneath her three stars.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Loviatar": {
+  "details": [],
+  "summary": "Lawful evil goddess of pain willingly borne; Death clerics kiss her barbed scourge.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Malar": {
+  "details": [],
+  "summary": "Chaotic evil god of the blood hunt; Nature faithful fear his clawed paw.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Mask": {
+  "details": [],
+  "summary": "Chaotic god of thieves and shadows; Trickery clerics hide behind his black mask.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Mielikki": {
+  "details": [],
+  "summary": "Neutral good goddess of forests and rangers; Nature clerics follow her unicorn's head.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Milil": {
+  "details": [],
+  "summary": "Neutral good god of poetry and song; Light clerics sing to his leafy harp.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Myrkul": {
+  "details": [],
+  "summary": "Neutral evil god of old death and decay; Death clerics whiten his skull.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Mystra": {
+  "details": [],
+  "summary": "Neutral good goddess of magic and keeper of the Weave; Arcana and Knowledge casters pray her stars.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Oghma": {
+  "details": [],
+  "summary": "Neutral god of knowledge and invention; his blank scroll inspires every bard and sage.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Savras": {
+  "details": [],
+  "summary": "Lawful god of divination and truth-seeing fate; Arcana and Knowledge seers gaze into his many-eyed orb.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Selune": {
+  "details": [],
+  "summary": "Chaotic good moon goddess guiding sailors and wanderers; her star-ringed eyes watch the night.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Shar": {
+  "details": [],
+  "summary": "Neutral evil goddess of darkness and loss, Selune's twin; her black disk promises forgetting.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Silvanus": {
+  "details": [],
+  "summary": "Neutral god of wild untamed nature; Nature clerics and druids guard his oak leaf.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Sune": {
+  "details": [],
+  "summary": "Chaotic good goddess of love and beauty; Life and Light faithful adore her shining face.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Talona": {
+  "details": [],
+  "summary": "Chaotic evil goddess of poison and disease; Death clerics weep her three teardrops.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Talos": {
+  "details": [],
+  "summary": "Chaotic evil storm god of destruction; Tempest clerics shake at his three lightning bolts.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Tempus": {
+  "details": [],
+  "summary": "Neutral god of war honored fairly by all sides; his flaming sword teaches that battle oppresses equally.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "The Drow Pantheon": {
+  "details": [
+   {
+    "name": "Gods named",
+    "text": "Eilistraee, Kiaransalee, Lolth, Selvetarm, and Vhaeraun."
+   }
+  ],
+  "summary": "Spider Queen Lolth dominates; exiles honor Eilistraee's moonlit song and Vhaeraun's thievery.",
+  "tags": [
+   "drow",
+   "pantheon"
+  ]
+ },
+ "The Dwarven Pantheon": {
+  "details": [
+   {
+    "name": "Gods named",
+    "text": "Moradin, Berronar, Clangeddin, Dugmaren, Dumathoin, Vergadain, and duergar powers Laduguer and Deep Duerra."
+   }
+  ],
+  "summary": "Moradin's clan of makers, guardians, and wanderers, shadowed by duergar gods of toil and conquest.",
+  "tags": [
+   "dwarves",
+   "pantheon"
+  ]
+ },
+ "The Elven Pantheon": {
+  "details": [
+   {
+    "name": "Gods named",
+    "text": "Corellon, Aerdrie, Angharradh, Deep Sashelas, Erevan, Fenmarel, Hanali, Labelas, Rillifane, Sehanine, Shevarash, Solonor."
+   }
+  ],
+  "summary": "Corellon's Seldarine of art, magic, and wild freedom, from archery to dreams and vengeance.",
+  "tags": [
+   "elves",
+   "pantheon"
+  ]
+ },
+ "The Faerunian Pantheon": {
+  "details": [],
+  "summary": "Nearly fifty human gods spanning every alignment and domain, tabled with symbols for clerics' choices.",
+  "tags": [
+   "faerun",
+   "pantheon"
+  ]
+ },
+ "The Halfling Pantheon": {
+  "details": [
+   {
+    "name": "Gods named",
+    "text": "Yondalla, Arvoreen, Brandobaris, Cyrrollalee, Sheela Peryroyl, Urogalan."
+   }
+  ],
+  "summary": "Yondalla's hearth-loving family guarding home, harvest, luck, and the quiet dead.",
+  "tags": [
+   "halflings",
+   "pantheon"
+  ]
+ },
+ "The Red Knight": {
+  "details": [],
+  "summary": "Lawful goddess of strategy and clever war; War clerics study her star-eyed lance-piece.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Torm": {
+  "details": [],
+  "summary": "The Loyal Fury, Tyr's good right hand; his fortress-temples shelter all who uphold duty.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Tymora": {
+  "details": [],
+  "summary": "Lady Luck, Tyche's kind daughter; gamblers and adventurers trust her face-up coin.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Tyr": {
+  "details": [],
+  "summary": "Lawful god of justice and sacrifice; War clerics weigh oaths on his warhammer scales.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Umberlee": {
+  "details": [],
+  "summary": "Cruel sea goddess; coastal shrines and sailors' flower offerings beg her to spare their ships.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Valkur": {
+  "details": [],
+  "summary": "Chaotic good Northlander god of sailors; Tempest and War crews pray his cloud and bolts.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Waukeen": {
+  "details": [],
+  "summary": "Our Lady of Gold, the Merchant's Friend; her guildhall-temples double as trade consortiums.",
+  "tags": [
+   "faerun",
+   "deity"
+  ]
+ },
+ "Amphail": {
+  "details": [
+   {
+    "name": "Noble houses",
+    "text": "Amcathra, Ilzimmer, and Roaringhorn hold the coin; House Ammakyl owns the farms."
+   },
+   {
+    "name": "Warning",
+    "text": "Visitors are told to mind the highborn and ware silver saddles."
+   }
+  ],
+  "summary": "Horse town of seven hundred souls under Lords' Alliance writ, playground of Waterdeep's wild young nobles.",
+  "tags": [
+   "sword-coast",
+   "town"
+  ]
+ },
+ "Baldur's Gate": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "The Council of Four dukes votes law; one grand duke leads them."
+   },
+   {
+    "name": "Upper City",
+    "text": "Walled hill of patriar nobles policed by the Watch; Baldur's Gate arch names the city."
+   },
+   {
+    "name": "Lower City",
+    "text": "Foggy harbor wards of slate roofs and lanterns, once separately walled."
+   },
+   {
+    "name": "Outer City",
+    "text": "Lawless sprawl of tanners, smiths, a walled Calishite district, and Wyrm's Crossing tenements."
+   },
+   {
+    "name": "Powers",
+    "text": "Flaming Fist mercenaries keep the peace; the shadowy Guild rules the underworld."
+   }
+  ],
+  "summary": "Bustling Chionthar port haunted by Bhaal's return, split into noble Upper, foggy Lower, and lawless Outer cities.",
+  "tags": [
+   "sword-coast",
+   "city"
+  ]
+ },
+ "Citadel Adbar": {
+  "details": [],
+  "summary": "Shield dwarf stronghold of Delzoun's heirs, holding mountain passes against orcs and giants.",
+  "tags": [
+   "sword-coast",
+   "dwarves",
+   "hold"
+  ]
+ },
+ "Citadel Felbarr": {
+  "details": [],
+  "summary": "Reclaimed dwarf citadel of the North, twin bulwark with Adbar over the orc-haunted mountains.",
+  "tags": [
+   "sword-coast",
+   "dwarves",
+   "hold"
+  ]
+ },
+ "Daggerford": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "Duchess Lady Morwen reigns; the secretive Council of Guilds runs daily affairs."
+   },
+   {
+    "name": "Defense",
+    "text": "Twenty years' mandatory militia service for every able-bodied citizen."
+   }
+  ],
+  "summary": "Pastoral walled town on the Delimbiyr under Lady Morwen, guarded by citizen militia and guildmasters.",
+  "tags": [
+   "sword-coast",
+   "town"
+  ]
+ },
+ "Dragonspear Castle": {
+  "details": [],
+  "summary": "Haunted shell of a crusaders' fortress amid the Fields of the Dead, lair of monsters and memory.",
+  "tags": [
+   "sword-coast",
+   "ruin"
+  ]
+ },
+ "Dwarfholds of the North": {
+  "details": [
+   {
+    "name": "Survivors",
+    "text": "Adbar, Felbarr, Mithral Hall, Gauntlgrym, Ironmaster, Sundabar, and Thornhold endure."
+   }
+  ],
+  "summary": "Heirs of fallen Delzoun: seven dwarfholds holding the mountains after the Silver Marches broke.",
+  "tags": [
+   "sword-coast",
+   "dwarves"
+  ]
+ },
+ "Everbright": {
+  "details": [],
+  "summary": "Small folk village in the Greycloak Hills known for gem-cutting and quiet craft.",
+  "tags": [
+   "sword-coast",
+   "village"
+  ]
+ },
+ "Gauntlgrym": {
+  "details": [],
+  "summary": "Fabled Delzoun city reclaimed from the Underdark, hoped-for forge-ally of Neverwinter.",
+  "tags": [
+   "sword-coast",
+   "dwarves",
+   "city"
+  ]
+ },
+ "Ironmaster": {
+  "details": [],
+  "summary": "Remote dwarven hold of miners and smiths clinging to the frozen northern peaks.",
+  "tags": [
+   "sword-coast",
+   "dwarves",
+   "hold"
+  ]
+ },
+ "Island Kingdoms": {
+  "details": [],
+  "summary": "Realms off Faerun's west coast, from nearby havens to far symbolic isles and southern pirate dens.",
+  "tags": [
+   "sword-coast",
+   "isles"
+  ]
+ },
+ "Longsaddle": {
+  "details": [
+   {
+    "name": "The Harpells",
+    "text": "A sprawling clan of eccentric wizards whose mishaps shake the hamlet; their writ is final."
+   },
+   {
+    "name": "Trade",
+    "text": "Ranching country of Cadrasz, Emmert, and other families; the Gambling Golem fleeces travelers."
+   }
+  ],
+  "summary": "Sleepy ranching hamlet overshadowed by the wizard clan Harpell, whose magic breaks often and loudly.",
+  "tags": [
+   "sword-coast",
+   "village"
+  ]
+ },
+ "Mirabar": {
+  "details": [],
+  "summary": "Rich mining city of the North, trading its ores through Luskan's harbor to the Sword Coast.",
+  "tags": [
+   "sword-coast",
+   "city",
+   "trade"
+  ]
+ },
+ "Mithral Hall": {
+  "details": [],
+  "summary": "Legendary mithral mines and dwarven home reclaimed from darkness, jewel of the North.",
+  "tags": [
+   "sword-coast",
+   "dwarves"
+  ]
+ },
+ "Neverwinter": {
+  "details": [
+   {
+    "name": "Lord Protector",
+    "text": "Dagult Neverember holds a contested rule as neighborhoods arm their own militias."
+   },
+   {
+    "name": "Hope",
+    "text": "With the Chasm closed and Gauntlgrym restored, craftfolk dream of the City of Skilled Hands again."
+   }
+  ],
+  "summary": "Scarred Jewel of the North rebuilding under Neverember, torn between militias and mercenaries.",
+  "tags": [
+   "sword-coast",
+   "city"
+  ]
+ },
+ "Silverymoon": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "High Mage Taern Hornblade governs; Lord Methrammar Aerasume holds the High Palace."
+   },
+   {
+    "name": "Defense",
+    "text": "Knights in Silver patrol; the city shelters Harpers despite recent war and Marches' fall."
+   },
+   {
+    "name": "Alustriel",
+    "text": "The long-ruling High Lady, reported dead, is rumored alive and active again."
+   }
+  ],
+  "summary": "Gem of the North, city of wards and learning under its high mages, diminished yet defiant.",
+  "tags": [
+   "sword-coast",
+   "city",
+   "magic"
+  ]
+ },
+ "Sundabar": {
+  "details": [],
+  "summary": "Fortified dwarf-human trade city guarding the passroads of the North.",
+  "tags": [
+   "sword-coast",
+   "city"
+  ]
+ },
+ "The Emerald Enclave": {
+  "details": [],
+  "summary": "Loose confederation of druid circles founded in the Vilhon Reach, keeping the wilds balanced against civilization.",
+  "tags": [
+   "faerun",
+   "faction",
+   "druids"
+  ]
+ },
+ "The Harpers": {
+  "details": [
+   {
+    "name": "College of Fochlucan",
+    "text": "Reopened bardic college northeast of Silverymoon, allied with but separate from the Harpers."
+   },
+   {
+    "name": "The Moonstars",
+    "text": "Khelben and Laeral's harsher splinter order, now mostly gone after his death."
+   }
+  ],
+  "summary": "Millennia-old secret network of bards and agents working behind the scenes for good.",
+  "tags": [
+   "faerun",
+   "faction"
+  ]
+ },
+ "The Lords' Alliance": {
+  "details": [
+   {
+    "name": "Council",
+    "text": "Laeral Silverhand, Dagult Neverember, Taern Hornblade, and Ulder Ravengard sit among its lords."
+   }
+  ],
+  "summary": "A century-old pact of northern rulers keeping trade safe, Luskan checked, and cities cooperating.",
+  "tags": [
+   "sword-coast",
+   "faction"
+  ]
+ },
+ "The Moonshaes": {
+  "details": [
+   {
+    "name": "The Ffolk",
+    "text": "Native islanders revering the Earthmother at sacred moonwell pools."
+   }
+  ],
+  "summary": "Mist-cloaked isles of the Ffolk and their Earthmother faith, assailed by Northlander raiders.",
+  "tags": [
+   "sword-coast",
+   "isles"
+  ]
+ },
+ "The Moonstars": {
+  "details": [],
+  "summary": "Khelben Blackstaff's pragmatic splinter of the Harpers, willing to use evil tools for good ends.",
+  "tags": [
+   "faerun",
+   "faction"
+  ]
+ },
+ "The Northlander Isles": {
+  "details": [],
+  "summary": "Wind-scoured home isles of the Northlander raiders who harry the Sword Coast.",
+  "tags": [
+   "sword-coast",
+   "isles"
+  ]
+ },
+ "The Order of the Gauntlet": {
+  "details": [],
+  "summary": "Young knightly order standing against evil much like the Harpers, but with open steel.",
+  "tags": [
+   "faerun",
+   "faction"
+  ]
+ },
+ "The Southern Isles": {
+  "details": [
+   {
+    "name": "Nimbral",
+    "text": "Secretive isle of archmage illusionists that once vanished entirely."
+   },
+   {
+    "name": "Lantan",
+    "text": "Drowned isle of artifice, seen and gone by sailors' tales."
+   }
+  ],
+  "summary": "Far southern isles of mystery: hidden Nimbral, drowned Lantan, and pirate-choked waters.",
+  "tags": [
+   "faerun",
+   "isles"
+  ]
+ },
+ "The Zhentarim": {
+  "details": [
+   {
+    "name": "The Pereghost",
+    "text": "Masked dark knight whose loyalists rebuilt the network on sterling service."
+   },
+   {
+    "name": "Darkhold",
+    "text": "Their impregnable fortress with Storm Watch soldiers and giant-built gates."
+   }
+  ],
+  "summary": "The Black Network, broken then rebuilt under the Pereghost as reliable-seeming mercenaries with hidden fangs.",
+  "tags": [
+   "faerun",
+   "faction"
+  ]
+ },
+ "Thornhold": {
+  "details": [],
+  "summary": "grim fortress guarding the northern passes, heir to Delzoun's martial watch.",
+  "tags": [
+   "sword-coast",
+   "fortress"
+  ]
+ },
+ "Waterdeep": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "Open Lord Laeral Silverhand reigns with masked lords; noble houses scheme beneath them."
+   },
+   {
+    "name": "Wards",
+    "text": "Castle Ward holds power, Dock Ward holds trade, and each ward keeps its own character."
+   }
+  ],
+  "summary": "City of Splendors on its deep harbor, returned under Laeral Silverhand and mending after war.",
+  "tags": [
+   "sword-coast",
+   "city"
+  ]
+ },
+ "Yartar": {
+  "details": [],
+  "summary": "River town of the Dessarin valley, known for its fairs, mercenaries, and shield-maidens.",
+  "tags": [
+   "sword-coast",
+   "town"
+  ]
+ },
+ "Alustriel Silverhand": {
+  "details": [],
+  "summary": "Long-ruling High Lady of Silverymoon, reported dead but rumored alive and working in secret.",
+  "tags": [
+   "npc",
+   "silverymoon"
+  ]
+ },
+ "Blingdenstone": {
+  "details": [],
+  "summary": "Hidden svirfneblin city of the Underdark, deep gnomes delving gems beneath the North.",
+  "tags": [
+   "underdark",
+   "gnomes"
+  ]
+ },
+ "Boareskyr Bridge": {
+  "details": [],
+  "summary": "Fabled bridge over the Winding Water, crossing of armies and scene of old slaughters.",
+  "tags": [
+   "sword-coast",
+   "bridge"
+  ]
+ },
+ "Candlekeep": {
+  "details": [],
+  "summary": "Great cliffside library-fortress admitting only those bearing a worthy book as entry fee.",
+  "tags": [
+   "sword-coast",
+   "library"
+  ]
+ },
+ "Dagult Neverember": {
+  "details": [],
+  "summary": "Lord Protector of Neverwinter and former Open Lord of Waterdeep, holding a contested city.",
+  "tags": [
+   "npc",
+   "neverwinter"
+  ]
+ },
+ "Darkhold": {
+  "details": [
+   {
+    "name": "Castle",
+    "text": "Giant-built black fortress of the Far Hills, once dragon-held, lich-claimed, now Zhent-held."
+   },
+   {
+    "name": "Vale",
+    "text": "Shepherd village of a hundred souls living under the castle's profitable shadow."
+   }
+  ],
+  "summary": "Black Zhentarim fortress of the Far Hills with its dependent shepherd vale beneath the walls.",
+  "tags": [
+   "sword-coast",
+   "fortress"
+  ]
+ },
+ "Dhosun Silverscale": {
+  "details": [],
+  "summary": "Yuan-ti pureblood courtier of Najara, openly working to raise his serpent nation to glory.",
+  "tags": [
+   "npc",
+   "najara"
+  ]
+ },
+ "Elturgard": {
+  "details": [
+   {
+    "name": "The Companion",
+    "text": "A second sun burning night and day above Elturel, bane of undead and comfort of the faithful."
+   },
+   {
+    "name": "Orders",
+    "text": "Hellrider cavalry patrol the roads; the Creed Resolute inquisitors guard the faith."
+   },
+   {
+    "name": "Towns",
+    "text": "Berdusk artisans and Scornubel, City of Caravans, anchor the Two Suns' trade."
+   }
+  ],
+  "summary": "Kingdom of Two Suns born of a miracle dawn, guarded by Hellriders beneath the Companion's light.",
+  "tags": [
+   "sword-coast",
+   "nation"
+  ]
+ },
+ "Elturel": {
+  "details": [],
+  "summary": "Hill city on the Chionthar beneath the High Hall's tor, sleepless under the Companion's glare.",
+  "tags": [
+   "sword-coast",
+   "city"
+  ]
+ },
+ "Evereska": {
+  "details": [],
+  "summary": "Hidden elven refuge in the Shaeradim, last fair city of muted power and pride.",
+  "tags": [
+   "sword-coast",
+   "elves"
+  ]
+ },
+ "Evermeet": {
+  "details": [
+   {
+    "name": "Legend",
+    "text": "Every elf believes the isle is not of this world and never was."
+   }
+  ],
+  "summary": "Green elven isle across the Trackless Sea, otherworldly haven no outsider truly knows.",
+  "tags": [
+   "faerun",
+   "elves",
+   "isle"
+  ]
+ },
+ "Fort Morninglord": {
+  "details": [],
+  "summary": "Lathanderite border fort in Elturgard's service, dawn's shield against the wilds.",
+  "tags": [
+   "elturgard",
+   "fort"
+  ]
+ },
+ "Gracklstugh": {
+  "details": [],
+  "summary": "Duergar City of Blades in the Underdark, forging arms and grudges beneath the stone.",
+  "tags": [
+   "underdark",
+   "duergar"
+  ]
+ },
+ "Hardbuckler": {
+  "details": [],
+  "summary": "Walled gnome town at the Trielta Hills' edge, all single streets and three-deep cellars.",
+  "tags": [
+   "sword-coast",
+   "gnomes",
+   "town"
+  ]
+ },
+ "Helm's Hold": {
+  "details": [],
+  "summary": "Healing monastery-town near Neverwinter, tending the afflicted under Helm's eye.",
+  "tags": [
+   "sword-coast",
+   "town"
+  ]
+ },
+ "Icewind Dale": {
+  "details": [],
+  "summary": "Frozen northern dale of Ten-Towns, where Auril's Chosen once stirred war and fell.",
+  "tags": [
+   "sword-coast",
+   "north",
+   "icewind"
+  ]
+ },
+ "Independent Realms": {
+  "details": [],
+  "summary": "Free places between alliances: libraries, keeps, and wild lands owing no lord allegiance.",
+  "tags": [
+   "sword-coast",
+   "free-lands"
+  ]
+ },
+ "Khelben Blackstaff": {
+  "details": [],
+  "summary": "Late archmage who split the Harpers to found the harsher Moonstars with wife Laeral.",
+  "tags": [
+   "npc",
+   "harpers",
+   "mage"
+  ]
+ },
+ "King Grauman": {
+  "details": [],
+  "summary": "Good King of Hartsvale on the Alabaster Throne, keeping peace between humans and giants.",
+  "tags": [
+   "npc",
+   "hartsvale"
+  ]
+ },
+ "King Jarant": {
+  "details": [],
+  "summary": "Serpent king of Najara proclaiming sovereignty and sending ambassadors across the North.",
+  "tags": [
+   "npc",
+   "najara"
+  ]
+ },
+ "Lady Morwen": {
+  "details": [],
+  "summary": "Capable Duchess of Daggerford, less amiable but abler than her late brother Maldwyn.",
+  "tags": [
+   "npc",
+   "daggerford"
+  ]
+ },
+ "Laeral Silverhand": {
+  "details": [],
+  "summary": "Open Lord of Waterdeep and Chosen of Mystra, returned from seeming death to steady the city.",
+  "tags": [
+   "npc",
+   "waterdeep"
+  ]
+ },
+ "Lost Tribes of the Uthgardt": {
+  "details": [
+   {
+    "name": "Gone tribes",
+    "text": "Thunderbeast silent, Gray Wolf crusaded down, Griffon broken, Red Pony and Golden Eagle vanished."
+   }
+  ],
+  "summary": "Thunderbeast, Gray Wolf, Griffon, Red Pony, and Golden Eagle: tribes the North counts dead or lost.",
+  "tags": [
+   "uthgardt",
+   "tribes"
+  ]
+ },
+ "Luskan": {
+  "details": [
+   {
+    "name": "The Ships",
+    "text": "Five pirate fellowships: Kurth holds docks, Baram fishes, Suljack raids, Taerl climbs, Rethnor guards."
+   },
+   {
+    "name": "Wards",
+    "text": "North Bank warehouses and Mirabar's compound; the Reach's homes south of the Mirar; isle forts."
+   }
+  ],
+  "summary": "City of Sails ruled by five pirate Ships and their High Captains, checked only by the Alliance.",
+  "tags": [
+   "sword-coast",
+   "city",
+   "pirates"
+  ]
+ },
+ "Mantol-Derith": {
+  "details": [],
+  "summary": "Secret Underdark trade enclave where drow, duergar, and svirfneblin deal under truce.",
+  "tags": [
+   "underdark",
+   "trade"
+  ]
+ },
+ "Marsh of Chelimber": {
+  "details": [],
+  "summary": "Lizardfolk haunted marsh east of Najara, once Netherese and vampire-held, now serpent-claimed.",
+  "tags": [
+   "sword-coast",
+   "marsh"
+  ]
+ },
+ "Menzoberranzan": {
+  "details": [],
+  "summary": "Infamous drow City of Spiders beneath the North, priestesses of Lolth ruling noble houses.",
+  "tags": [
+   "underdark",
+   "drow"
+  ]
+ },
+ "Mintarn": {
+  "details": [],
+  "summary": "Mercenary isle kingdom selling swords and ships to the highest Sword Coast bidder.",
+  "tags": [
+   "sword-coast",
+   "isle"
+  ]
+ },
+ "Najara": {
+  "details": [
+   {
+    "name": "Court",
+    "text": "King Jarant's court in sunken Ss'khanaja: yuan-ti warlocks, green dragon Emerald Daughter, and Dhosun."
+   },
+   {
+    "name": "Trade",
+    "text": "An economy built on slavery; neighbors warned the serpents mean conquest, not peace."
+   }
+  ],
+  "summary": "Serpent kingdom of yuan-ti rising around the Winding Water, preaching peace while taking slaves.",
+  "tags": [
+   "sword-coast",
+   "yuan-ti"
+  ]
+ },
+ "Note to the DM: Making the Realms Yours": {
+  "details": [],
+  "summary": "The book's details are starting points; change threats and rulers to surprise players and fit events.",
+  "tags": [
+   "advice",
+   "dm"
+  ]
+ },
+ "Orcs of Many-Arrows": {
+  "details": [],
+  "summary": "Orc kingdom whose war with the Silver Marches broke the alliance and bloodied the North.",
+  "tags": [
+   "orcs",
+   "many-arrows"
+  ]
+ },
+ "Orlumbor": {
+  "details": [],
+  "summary": "Windy shipbuilding isle off the coast, famed for its vessels and sea-captains.",
+  "tags": [
+   "sword-coast",
+   "isle"
+  ]
+ },
+ "Peoples of the Underdark": {
+  "details": [
+   {
+    "name": "Svirfneblin",
+    "text": "Deep gnomes of Blingdenstone, delvers and gem-cutters."
+   },
+   {
+    "name": "Duergar",
+    "text": "Gray dwarves of Gracklstugh, slavers and smiths."
+   },
+   {
+    "name": "Drow",
+    "text": "Dark elves of Menzoberranzan beneath Lolth's priestesses."
+   }
+  ],
+  "summary": "Deep gnomes, gray dwarves, and drow share the lightless deeps beneath the North in wary hatred.",
+  "tags": [
+   "underdark",
+   "peoples"
+  ]
+ },
+ "Szass Tam": {
+  "details": [],
+  "summary": "Ancient lich lord of Thay who raised undeath to a way of life and eyes the world beyond.",
+  "tags": [
+   "npc",
+   "thay",
+   "lich"
+  ]
+ },
+ "Taern Hornblade": {
+  "details": [],
+  "summary": "High Mage of Silverymoon and Alliance councilor, guiding the Gem through its diminishment.",
+  "tags": [
+   "npc",
+   "silverymoon"
+  ]
+ },
+ "Thavus Kreeg": {
+  "details": [],
+  "summary": "Priest of Torm serving as Elturgard's High Observer, hiring adventurers for the nation.",
+  "tags": [
+   "npc",
+   "elturgard"
+  ]
+ },
+ "The Fields of the Dead": {
+  "details": [],
+  "summary": "Battle-strewn plains south of the Winding Water where armies and adventurers lie unburied.",
+  "tags": [
+   "sword-coast",
+   "battlefield"
+  ]
+ },
+ "The Forest of Wyrms": {
+  "details": [
+   {
+    "name": "Dangers",
+    "text": "Ruined Ss'thar'tiss'sun temple-city, the Cowled Serpents' shrine, and lich-haunted Thlohtzin."
+   }
+  ],
+  "summary": "Serpent-infested woodland west of Najara, drawing ophidian things to its ancient ruins.",
+  "tags": [
+   "sword-coast",
+   "forest"
+  ]
+ },
+ "The High Forest": {
+  "details": [],
+  "summary": "Ancient elven woodland heart of the North, sheltering Tree Ghosts, wild magic, and old ruins.",
+  "tags": [
+   "sword-coast",
+   "forest"
+  ]
+ },
+ "The High Moor": {
+  "details": [],
+  "summary": "Bleak haunted uplands of lost kingdoms, crawling with monsters between the forests.",
+  "tags": [
+   "sword-coast",
+   "moor"
+  ]
+ },
+ "The Ogres of Hartsvale": {
+  "details": [],
+  "summary": "Many ogre tribes infest Hartsvale's peaks, inexplicably thick even for the giant-haunted North.",
+  "tags": [
+   "ogres",
+   "hartsvale"
+  ]
+ },
+ "The Pereghost": {
+  "details": [],
+  "summary": "Masked dark knight rebuilding the Zhentarim from Darkhold; even his agents whisper he endures.",
+  "tags": [
+   "npc",
+   "zhentarim"
+  ]
+ },
+ "The Serpent Hills": {
+  "details": [],
+  "summary": "Desolate red-clay hills and treacherous ravines between the High Moor and the Forest of Wyrms.",
+  "tags": [
+   "sword-coast",
+   "hills"
+  ]
+ },
+ "The Trielta Hills": {
+  "details": [],
+  "summary": "Rolling gnome and halfling hills hiding gold fevers that locals call brain-sickness.",
+  "tags": [
+   "sword-coast",
+   "hills"
+  ]
+ },
+ "The Trollclaws": {
+  "details": [],
+  "summary": "Jagged troll-haunted tors rising where the Evermoors drain toward the coast.",
+  "tags": [
+   "sword-coast",
+   "trolls"
+  ]
+ },
+ "The Uthgardt": {
+  "details": [
+   {
+    "name": "Tribes",
+    "text": "Blue Bear, Black Lion, Red Tiger, Sky Pony, Tree Ghost, Great Worm, Black Raven, and Elk endure."
+   },
+   {
+    "name": "Ways",
+    "text": "Elk-and-rothe hunters turned raiders; ancestor mounds mark Uthgar's victories; magic is distrusted."
+   }
+  ],
+  "summary": "Thunder-worshipping barbarian tribes of the North, children of hero Uthgar, hunting and raiding free.",
+  "tags": [
+   "uthgardt",
+   "culture"
+  ]
+ },
+ "The Underdark": {
+  "details": [
+   {
+    "name": "Capture",
+    "text": "Slavers drag surfacers below; escape through Mantol-Derith's truce-light is the best hope."
+   },
+   {
+    "name": "Escape",
+    "text": "Escaped slaves fleeing upward face drow hunters, duergar patrols, and lightless hunger."
+   }
+  ],
+  "summary": "Lightless cavern-realm beneath Faerun holding drow, duergar, and deep-gnome cities.",
+  "tags": [
+   "underdark"
+  ]
+ },
+ "Ulder Ravengard": {
+  "details": [],
+  "summary": "Marshal of Baldur's Gate and Alliance councilor, lending the Flaming Fist's weight to the North.",
+  "tags": [
+   "npc",
+   "baldurs-gate"
+  ]
+ },
+ "Uthgardt Lands": {
+  "details": [],
+  "summary": "Hunting grounds claimed around each tribe's ancestral mound, rarely reaching south of the High Forest.",
+  "tags": [
+   "uthgardt",
+   "lands"
+  ]
+ },
+ "Warlock's Crypt": {
+  "details": [
+   {
+    "name": "Defenses",
+    "text": "Undead of all kinds, rival liches, and layered spell-wards; the Shadow King keeps the heart."
+   }
+  ],
+  "summary": "Fallen Netherese enclave of black towers where the Shadow King and his liches brood.",
+  "tags": [
+   "sword-coast",
+   "ruin",
+   "undead"
+  ]
+ },
+ "Hartsvale": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "House Hartwick, kin of giant-slayer Hartkiller; King Grauman sits the Alabaster Throne."
+   },
+   {
+    "name": "Accord",
+    "text": "Giants and humans share the vale; Castle Hartwick and Stagwick guard the Clear Whirl."
+   }
+  ],
+  "summary": "Fertile giant-haunted mountain vale where humans and giants keep an uneasy peace.",
+  "tags": [
+   "sword-coast",
+   "vale",
+   "giants"
+  ]
+ }
+}

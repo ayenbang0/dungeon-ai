@@ -1,0 +1,2370 @@
+{
+ "unit": "spells-tasha-eepc-scag-others",
+ "category": "spells",
+ "books": [
+  "tasha-s-cauldron-of-everything",
+  "elemental-evil-player-s-companion",
+  "sword-coast-adventurer-s-guide",
+  "guildmasters-guide-to-ravnica",
+  "volo-s-guide-to-monsters",
+  "wayfinders-guide-to-eberron"
+ ],
+ "expected": [
+  "Abi-Dalzim's horrid wilting",
+  "Absorb elements",
+  "Aganazzar's scorcher",
+  "Beast bond",
+  "Blade of Disaster",
+  "Bones of the earth",
+  "Booming Blade",
+  "Catapult",
+  "Control flames",
+  "Control winds",
+  "Create bonfire",
+  "Dream of the Blue Veil",
+  "Dust devil",
+  "Earth tremor",
+  "Earthbind",
+  "Elemental bane",
+  "Encode Thoughts",
+  "Erupting earth",
+  "Flame arrows",
+  "Frostbite",
+  "Green-Flame Blade",
+  "Gust",
+  "Ice knife",
+  "Immolation",
+  "Intellect Fortress",
+  "Investiture of flame",
+  "Investiture of ice",
+  "Investiture of stone",
+  "Investiture of wind",
+  "Lightning Lure",
+  "Maelstrom",
+  "Magic stone",
+  "Maximilian's earthen grasp",
+  "Melf's minute meteors",
+  "Mind Sliver",
+  "Mold earth",
+  "Primordial ward",
+  "Pyrotechnics",
+  "Shape water",
+  "Skywrite",
+  "Snilloc's snowball swarm",
+  "Spirit Shroud",
+  "Storm sphere",
+  "Summon Aberration",
+  "Summon Beast",
+  "Summon Celestial",
+  "Summon Construct",
+  "Summon Elemental",
+  "Summon Fey",
+  "Summon Fiend",
+  "Summon Shadowspawn",
+  "Summon Undead",
+  "Sword Burst",
+  "Tasha's Caustic Brew",
+  "Tasha's Mind Whip",
+  "Tasha's Otherworldly Guise",
+  "Thunderclap",
+  "Tidal wave",
+  "Transmute rock",
+  "Vitriolic sphere",
+  "Wall of sand",
+  "Wall of water",
+  "Warding wind",
+  "Watery sphere",
+  "Whirlwind"
+ ],
+ "entries": [
+  {
+   "name": "Abi-Dalzim's Horrid Wilting",
+   "aliases": [],
+   "level": 8,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of sponge"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Drain moisture from every creature in a 30-foot cube. Constructs and undead are unaffected; plants and water elementals save at disadvantage. Deals 10d8 necrotic, half on a successful save.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "10d8",
+      "type": "necrotic"
+     }
+    ],
+    "area": "30-foot cube"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 15
+   },
+   "also": []
+  },
+  {
+   "name": "Absorb Elements",
+   "aliases": [],
+   "level": 1,
+   "school": "abjuration",
+   "castingTime": "1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": false,
+    "s": true
+   },
+   "duration": "1 round",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Ranger",
+    "Wizard"
+   ],
+   "summary": "As a reaction to acid, cold, fire, lightning, or thunder harming you, gain resistance to that type until your next turn and add 1d6 of it to your next melee hit.",
+   "mechanics": {
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 15
+   },
+   "also": [],
+   "higherLevels": "The stored extra damage grows by 1d6 for each slot above 1st."
+  },
+  {
+   "name": "Aganazzar's Scorcher",
+   "aliases": [],
+   "level": 2,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a red dragon's scale"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A 30-foot-long, 5-foot-wide line of roaring flame. Each creature in it saves or takes 3d8 fire, half on success.",
+   "mechanics": {
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 15
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 151
+    }
+   ],
+   "higherLevels": "Damage grows by 1d8 for each slot above 2nd."
+  },
+  {
+   "name": "Beast Bond",
+   "aliases": [],
+   "level": 1,
+   "school": "divination",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of fur wrapped in a cloth"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Forge a touch telepathic link with a friendly or charmed beast of low intelligence while you stay in line of sight. It understands your messages and strikes more surely against foes crowding you.",
+   "mechanics": {
+    "conditions": [
+     "charmed"
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 15
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 151
+    }
+   ]
+  },
+  {
+   "name": "Blade of Disaster",
+   "aliases": [],
+   "level": 9,
+   "school": "conjuration",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Conjure a planar rift blade that attacks twice when cast and again whenever you shift it up to 30 feet as a bonus action. Hits deal 4d12 force with frequent criticals.",
+   "mechanics": {
+    "attack": "melee",
+    "damage": [
+     {
+      "dice": "4d12",
+      "type": "force"
+     },
+     {
+      "dice": "8d12",
+      "type": "force"
+     },
+     {
+      "dice": "12d12",
+      "type": "force"
+     }
+    ]
+   },
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 107
+   },
+   "also": []
+  },
+  {
+   "name": "Bones of the Earth",
+   "aliases": [],
+   "level": 6,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid"
+   ],
+   "summary": "Raise up to six stone pillars, each 5 feet wide and up to 30 feet tall. Creatures underneath may be lifted; pillars resist damage briefly, then crumble into difficult rubble.",
+   "mechanics": {},
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 15
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 151
+    }
+   ],
+   "higherLevels": "Create two more pillars for each slot above 6th."
+  },
+  {
+   "name": "Booming Blade",
+   "aliases": [],
+   "level": 0,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "5 feet",
+   "components": {
+    "v": true,
+    "s": false,
+    "m": "a weapon"
+   },
+   "duration": "1 round",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Strike with a weapon sheathed in thunder. If the target willingly moves before your next turn, it takes bonus thunder damage. Both the strike and the movement damage grow with level.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "1d8",
+      "type": "thunder"
+     }
+    ]
+   },
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 143
+   },
+   "also": [
+    {
+     "book": "tasha-s-cauldron-of-everything",
+     "page": 107
+    }
+   ]
+  },
+  {
+   "name": "Catapult",
+   "aliases": [],
+   "level": 1,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": false,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Hurl a light loose object along a 90-foot line. It stops at the first solid obstacle, dealing 3d8 bludgeoning to the object and anything it strikes; creatures dodge with a save.",
+   "mechanics": {},
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 15
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 151
+    }
+   ],
+   "higherLevels": "Weight limit rises 5 pounds and damage rises 1d8 for each slot above 1st."
+  },
+  {
+   "name": "Control Flames",
+   "aliases": [],
+   "level": 0,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": false,
+    "s": true
+   },
+   "duration": "Instantaneous or 1 hour (see below)",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Shape a nonmagical flame within a 5-foot cube: spread or snuff it, shift its light and color, or animate simple images inside it. Only a few lasting effects persist at once.",
+   "mechanics": {
+    "area": "5-foot cube"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 16
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 153
+    }
+   ]
+  },
+  {
+   "name": "Control Winds",
+   "aliases": [],
+   "level": 5,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "300 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Rule the air in a 100-foot cube: blast foes with gusts, wrap yourself in calm shelter, or raise an updraft that softens falls and lifts jumps.",
+   "mechanics": {
+    "save": "str",
+    "saveEffect": "half damage",
+    "area": "100-foot cube",
+    "conditions": [
+     "prone"
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 16
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 153
+    }
+   ]
+  },
+  {
+   "name": "Create Bonfire",
+   "aliases": [],
+   "level": 0,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Kindle a magical bonfire filling a 5-foot cube. Creatures inside or stepping in save or burn for 1d8 fire, with damage rising at higher levels.",
+   "mechanics": {
+    "save": "dex",
+    "damage": [
+     {
+      "dice": "1d8",
+      "type": "fire"
+     }
+    ],
+    "area": "5-foot cube"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 16
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 153
+    }
+   ]
+  },
+  {
+   "name": "Dream of the Blue Veil",
+   "aliases": [],
+   "level": 7,
+   "school": "conjuration",
+   "castingTime": "10 minutes",
+   "ritual": false,
+   "range": "20 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a magic item or a willing creature from the destination world"
+   },
+   "duration": "6 hours",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Holding an item from another world, you and up to eight allies fall unconscious and journey there, arriving near a familiar creature's birthplace. Any injury ends the transit.",
+   "mechanics": {
+    "conditions": [
+     "unconscious"
+    ]
+   },
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 107
+   },
+   "also": []
+  },
+  {
+   "name": "Dust Devil",
+   "aliases": [],
+   "level": 2,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pinch of dust"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Animate a small whirlwind you can shove 30 feet as a bonus action. Nearby creatures save or take 1d8 bludgeoning and get pushed; dust it crosses turns to cover.",
+   "mechanics": {
+    "scaling": {
+     "perSlotLevelDice": "1d8"
+    }
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 17
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 155
+    }
+   ],
+   "higherLevels": "Damage grows by 1d8 for each slot above 2nd."
+  },
+  {
+   "name": "Earth Tremor",
+   "aliases": [],
+   "level": 1,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (10-foot radius)",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Shake the ground in a 10-foot radius. Foes save or take 1d6 bludgeoning and fall prone, while loose earth becomes difficult terrain.",
+   "mechanics": {
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 17
+   },
+   "also": [],
+   "higherLevels": "Damage grows by 1d6 for each slot above 1st."
+  },
+  {
+   "name": "Earthbind",
+   "aliases": [],
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "300 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Yellow magical loops ground one visible creature, reducing its fly speed to zero so it sinks safely earthward for the duration.",
+   "mechanics": {
+    "save": "str"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 17
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 155
+    }
+   ]
+  },
+  {
+   "name": "Elemental Bane",
+   "aliases": [],
+   "level": 4,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Curse one creature against one element: each time it takes that damage type it suffers extra, and it loses any resistance to it while cursed.",
+   "mechanics": {},
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 17
+   },
+   "also": [],
+   "higherLevels": "Affect one more nearby creature for each slot above 4th."
+  },
+  {
+   "name": "Encode Thoughts",
+   "aliases": [],
+   "level": 0,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": false,
+    "s": true
+   },
+   "duration": "Up to 8 hours",
+   "concentration": false,
+   "classes": [],
+   "summary": "Pull a memory, idea, or message from your mind into a portable thought strand. Anyone holding the strand instantly receives its contents.",
+   "mechanics": {},
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 48
+   },
+   "also": []
+  },
+  {
+   "name": "Erupting Earth",
+   "aliases": [],
+   "level": 3,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a piece of obsidian"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Erupt churned stone through a 20-foot cube for 3d12 bludgeoning, half on a save, leaving the ground broken and difficult.",
+   "mechanics": {
+    "scaling": {
+     "perSlotLevelDice": "1d12"
+    }
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 17
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 156
+    }
+   ],
+   "higherLevels": "Damage grows by 1d12 for each slot above 2nd."
+  },
+  {
+   "name": "Flame Arrows",
+   "aliases": [],
+   "level": 3,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Enchant a dozen arrows or bolts so the next ones to hit deal an extra 1d6 fire each.",
+   "mechanics": {},
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 18
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 157
+    }
+   ],
+   "higherLevels": "Enchant two more bolts for each slot above 3rd."
+  },
+  {
+   "name": "Frostbite",
+   "aliases": [],
+   "level": 0,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Numbing frost forces a Constitution save: 1d6 cold and disadvantage on the target's next weapon attack, with damage rising at higher levels.",
+   "mechanics": {
+    "save": "con",
+    "damage": [
+     {
+      "dice": "1d6",
+      "type": "cold"
+     }
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 18
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 157
+    }
+   ]
+  },
+  {
+   "name": "Green-Flame Blade",
+   "aliases": [],
+   "level": 0,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "5 feet",
+   "components": {
+    "v": true,
+    "s": false,
+    "m": "a weapon"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A weapon strike leaps green fire to a second foe within reach. Both the strike and the leap grow stronger with level, the leap keyed to your spellcasting ability.",
+   "mechanics": {
+    "damage": [
+     {
+      "dice": "1d8",
+      "type": "fire"
+     }
+    ]
+   },
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 144
+   },
+   "also": [
+    {
+     "book": "tasha-s-cauldron-of-everything",
+     "page": 108
+    }
+   ]
+  },
+  {
+   "name": "Gust",
+   "aliases": [],
+   "level": 0,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A shove of air pushes one creature back, hurls a small loose object, or stirs a harmless sensory breeze.",
+   "mechanics": {
+    "save": "str"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 19
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 158
+    },
+    {
+     "book": "wayfinders-guide-to-eberron",
+     "page": 107
+    }
+   ]
+  },
+  {
+   "name": "Ice Knife",
+   "aliases": [],
+   "level": 1,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": false,
+    "s": true,
+    "m": "a drop of water or piece of ice"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Fling an ice shard as a ranged spell attack for 1d10 piercing, then it bursts: nearby creatures save or take 2d6 cold.",
+   "mechanics": {
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 19
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 158
+    }
+   ],
+   "higherLevels": "The bursting cold grows by 1d6 for each slot above 1st."
+  },
+  {
+   "name": "Immolation",
+   "aliases": [],
+   "level": 5,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Wreathe a target in unquenchable flame for 7d6 fire, then burning agony repeats each turn until it saves. A victim reduced to ash is destroyed.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "7d6",
+      "type": "fire"
+     },
+     {
+      "dice": "3d6",
+      "type": "fire"
+     }
+    ],
+    "area": "30-foot radius"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 19
+   },
+   "also": []
+  },
+  {
+   "name": "Intellect Fortress",
+   "aliases": [],
+   "level": 3,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Artificer",
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Grant yourself or an ally psychic resistance and advantage on Intelligence, Wisdom, and Charisma saves.",
+   "mechanics": {
+    "save": "cha"
+   },
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 108
+   },
+   "also": [],
+   "higherLevels": "Shield one more nearby creature for each slot above 3rd."
+  },
+  {
+   "name": "Investiture of Flame",
+   "aliases": [],
+   "level": 6,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Wreathe yourself in flame: immunity to fire, resistance to cold, searing aura, and an action to project a 15-foot line of fire.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "1d10",
+      "type": "fire"
+     },
+     {
+      "dice": "4d8",
+      "type": "fire"
+     }
+    ],
+    "area": "30-foot radius"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 19
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 160
+    }
+   ]
+  },
+  {
+   "name": "Investiture of Ice",
+   "aliases": [],
+   "level": 6,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Sheathe yourself in ice: immunity to cold, icy footing that hinders others, and an action cone of freezing wind that slows survivors.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "4d6",
+      "type": "cold"
+     }
+    ],
+    "area": "10-foot radius"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 19
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 160
+    }
+   ]
+  },
+  {
+   "name": "Investiture of Stone",
+   "aliases": [],
+   "level": 6,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Skin of living rock resists nonmagical physical harm, lets you glide through earth, and unleashes an action shockwave around you.",
+   "mechanics": {
+    "save": "dex",
+    "area": "15-foot radius",
+    "conditions": [
+     "prone",
+     "stunned"
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 19
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 160
+    }
+   ]
+  },
+  {
+   "name": "Investiture of Wind",
+   "aliases": [],
+   "level": 6,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Wrap yourself in wind: ranged attacks falter against you, you gain true flight, and you can hurl a buffeting cube of air as an action.",
+   "mechanics": {
+    "save": "con",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "2d10",
+      "type": "bludgeoning"
+     }
+    ],
+    "area": "15-foot cube"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 20
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 161
+    }
+   ]
+  },
+  {
+   "name": "Lightning Lure",
+   "aliases": [],
+   "level": 0,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "15 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A lash of lightning drags a nearby creature toward you and shocks it if left adjacent. Damage rises with level.",
+   "mechanics": {
+    "save": "str",
+    "damage": [
+     {
+      "dice": "1d8",
+      "type": "lightning"
+     }
+    ]
+   },
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 144
+   },
+   "also": [
+    {
+     "book": "tasha-s-cauldron-of-everything",
+     "page": 108
+    }
+   ]
+  },
+  {
+   "name": "Maelstrom",
+   "aliases": [],
+   "level": 5,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "paper or leaf in the shape of a funnel"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid"
+   ],
+   "summary": "Flood a 30-foot radius with swirling water. The area slows movement and drags creatures toward the center for heavy bludgeoning.",
+   "mechanics": {
+    "save": "str",
+    "damage": [
+     {
+      "dice": "6d6",
+      "type": "bludgeoning"
+     }
+    ],
+    "area": "30-foot radius"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 20
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 161
+    }
+   ]
+  },
+  {
+   "name": "Magic Stone",
+   "aliases": [],
+   "level": 0,
+   "school": "transmutation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Touch",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "1 minute",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Warlock"
+   ],
+   "summary": "Enchant up to three pebbles so anyone can hurl them using your spell attack and modifier for 1d6 plus modifier bludgeoning.",
+   "mechanics": {
+    "attack": "ranged",
+    "damage": [
+     {
+      "dice": "1d6",
+      "type": "bludgeoning"
+     }
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 20
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 161
+    }
+   ]
+  },
+  {
+   "name": "Maximilian's Earthen Grasp",
+   "aliases": [],
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a miniature hand sculpted from clay"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A soil hand seizes a creature for bludgeoning damage and restraint. Spend actions to crush, redirect, or re-grab while it holds.",
+   "mechanics": {
+    "save": "str",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "2d6",
+      "type": "bludgeoning"
+     }
+    ],
+    "conditions": [
+     "restrained"
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 20
+   },
+   "also": []
+  },
+  {
+   "name": "Melf's Minute Meteors",
+   "aliases": [],
+   "level": 3,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "niter, sulfur, and pine tar formed into a bead"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Orbit six tiny meteors, flinging one or two per bonus action up to 120 feet to burst for 2d6 fire.",
+   "mechanics": {},
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 20
+   },
+   "also": [],
+   "higherLevels": "Conjure two more meteors for each slot above 3rd."
+  },
+  {
+   "name": "Mind Sliver",
+   "aliases": [],
+   "level": 0,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "1 round",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A psychic spike deals 1d6 damage and subtracts 1d4 from the victim's next saving throw. Damage rises with level.",
+   "mechanics": {
+    "save": "int",
+    "damage": [
+     {
+      "dice": "1d6",
+      "type": "psychic"
+     }
+    ]
+   },
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 109
+   },
+   "also": []
+  },
+  {
+   "name": "Mold Earth",
+   "aliases": [],
+   "level": 0,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": false,
+    "s": true
+   },
+   "duration": "Instantaneous or 1 hour (see below)",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Shape dirt or stone in a 5-foot cube: dig instantly, paint images, or toggle difficult terrain for an hour.",
+   "mechanics": {
+    "area": "5-foot cube"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 21
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 163
+    }
+   ]
+  },
+  {
+   "name": "Primordial Ward",
+   "aliases": [],
+   "level": 6,
+   "school": "abjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid"
+   ],
+   "summary": "Resist five energy types; once, react to a hit to turn that resistance into brief full immunity.",
+   "mechanics": {},
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 21
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 164
+    }
+   ]
+  },
+  {
+   "name": "Pyrotechnics",
+   "aliases": [],
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Turn a nearby flame into blinding fireworks or a spreading 20-foot veil of heavy smoke.",
+   "mechanics": {
+    "save": "con",
+    "area": "5-foot cube",
+    "conditions": [
+     "blinded"
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 21
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 164
+    }
+   ]
+  },
+  {
+   "name": "Shape Water",
+   "aliases": [],
+   "level": 0,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "30 feet",
+   "components": {
+    "v": false,
+    "s": true
+   },
+   "duration": "Instantaneous or 1 hour (see below)",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Guide water in a 5-foot cube: redirect its flow, sculpt lasting shapes, tint it, or freeze it solid.",
+   "mechanics": {
+    "area": "5-foot cube"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 21
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 165
+    }
+   ]
+  },
+  {
+   "name": "Skywrite",
+   "aliases": [],
+   "level": 2,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Sight",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "Inscribe up to ten cloud-words across a visible sky, readable until time or strong wind erases them.",
+   "mechanics": {},
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 22
+   },
+   "also": []
+  },
+  {
+   "name": "Snilloc's Snowball Swarm",
+   "aliases": [],
+   "level": 2,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a piece of ice or a small white rock chip"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A flurry of magic snowballs bursts in a 5-foot sphere for 3d6 cold, half on a save.",
+   "mechanics": {
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 22
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 166
+    }
+   ],
+   "higherLevels": "Damage grows by 1d6 for each slot above 2nd."
+  },
+  {
+   "name": "Spirit Shroud",
+   "aliases": [],
+   "level": 3,
+   "school": "necromancy",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Paladin",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Call hungry spirits that empower your close strikes with radiant, necrotic, or cold energy, block healing, and slow nearby foes.",
+   "mechanics": {},
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 109
+   },
+   "also": [],
+   "higherLevels": "Bonus damage grows by 1d8 for every two slots above 3rd."
+  },
+  {
+   "name": "Storm Sphere",
+   "aliases": [],
+   "level": 4,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A 20-foot sphere of whirling air batters occupants and hinders movement, while you hurl bonus-action lightning from its heart.",
+   "mechanics": {
+    "scaling": {
+     "perSlotLevelDice": "1d6"
+    }
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 22
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 167
+    }
+   ],
+   "higherLevels": "Each effect gains 1d6 for each slot above 4th."
+  },
+  {
+   "name": "Summon Aberration",
+   "aliases": [],
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a pickled tentacle and an eye- ball in a platinum-inlaid vial worth at least 400 gp"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Conjure a beholderkin, slaad, or star-spawn spirit that obeys your commands and fights beside you.",
+   "mechanics": {},
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 110
+   },
+   "also": [],
+   "higherLevels": "Use the higher slot wherever the spell's level appears in the spirit's stat block."
+  },
+  {
+   "name": "Summon Beast",
+   "aliases": [],
+   "level": 2,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a feather, tuft of fur, and fish tail inside a gilded acorn worth at least 200 gp"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger"
+   ],
+   "summary": "Call a land, sea, or sky beast spirit in animal form to harry your enemies.",
+   "mechanics": {},
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 110
+   },
+   "also": [],
+   "higherLevels": "Use the higher slot level wherever the spell level appears in the stat block."
+  },
+  {
+   "name": "Summon Celestial",
+   "aliases": [],
+   "level": 5,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a golden reliquary worth at least 500 gp"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Cleric",
+    "Paladin"
+   ],
+   "summary": "Call an avenger angel-spirit to smite or a defender to shield and heal.",
+   "mechanics": {},
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 111
+   },
+   "also": [],
+   "higherLevels": "Use the higher slot wherever the spell's level appears in the spirit's stat block."
+  },
+  {
+   "name": "Summon Construct",
+   "aliases": [],
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "an ornate stone and metal lockbox worth at least 400 gp"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Artificer",
+    "Wizard"
+   ],
+   "summary": "Animate a clay, metal, or stone construct spirit in golem or modron shape to brawl for you.",
+   "mechanics": {},
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 112
+   },
+   "also": [],
+   "higherLevels": "Use the higher slot wherever the spell's level appears in the spirit's stat block."
+  },
+  {
+   "name": "Summon Elemental",
+   "aliases": [],
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "air, a pebble, ash, and water inside a gold-inlaid vial worth at least 400 gp"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger",
+    "Wizard"
+   ],
+   "summary": "Bind an air, earth, fire, or water elemental spirit in bipedal form to battle at your side.",
+   "mechanics": {},
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 112
+   },
+   "also": [],
+   "higherLevels": "Use the higher slot wherever the spell's level appears in the spirit's stat block."
+  },
+  {
+   "name": "Summon Fey",
+   "aliases": [],
+   "level": 3,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a gilded flower worth at least 300 gp"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Ranger",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Beckon a fey spirit whose mood tricks, delights, or maddens the creatures around it.",
+   "mechanics": {},
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 113
+   },
+   "also": [],
+   "higherLevels": "Use the higher slot wherever the spell's level appears in the spirit's stat block."
+  },
+  {
+   "name": "Summon Fiend",
+   "aliases": [],
+   "level": 6,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "humanoid blood inside a ruby vial worth at least 600 gp"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Shackle a demon, devil, or yugoloth spirit to your will in combat, with a violent death burst.",
+   "mechanics": {},
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 113
+   },
+   "also": [],
+   "higherLevels": "Use the higher slot wherever the spell's level appears in the spirit's stat block."
+  },
+  {
+   "name": "Summon Shadowspawn",
+   "aliases": [],
+   "level": 3,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "tears inside a gem worth at least 300 gp"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Raise a shadow spirit shaped by fury, despair, or fear to stalk and terrify your foes.",
+   "mechanics": {},
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 114
+   },
+   "also": [],
+   "higherLevels": "Use the higher slot wherever the spell's level appears in the spirit's stat block."
+  },
+  {
+   "name": "Summon Undead",
+   "aliases": [],
+   "level": 3,
+   "school": "necromancy",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a gilded skull worth at least 300 gp"
+   },
+   "duration": "Concentration, up to 1 hour",
+   "concentration": true,
+   "classes": [
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Raise a ghostly, putrid, or skeletal undead spirit to fight under your command.",
+   "mechanics": {},
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 115
+   },
+   "also": [],
+   "higherLevels": "Use the higher slot wherever the spell's level appears in the spirit's stat block."
+  },
+  {
+   "name": "Sword Burst",
+   "aliases": [],
+   "level": 0,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "5 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Whirl spectral blades around yourself; nearby foes save or take force damage that grows with level.",
+   "mechanics": {
+    "save": "dex",
+    "damage": [
+     {
+      "dice": "1d6",
+      "type": "force"
+     }
+    ]
+   },
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 144
+   },
+   "also": [
+    {
+     "book": "tasha-s-cauldron-of-everything",
+     "page": 116
+    }
+   ]
+  },
+  {
+   "name": "Tasha's Caustic Brew",
+   "aliases": [],
+   "level": 1,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (30-foot line)",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a bit of rotten food"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Artificer",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Spew a 30-foot line of acid. Soaked creatures burn each round until someone scrapes or washes them clean.",
+   "mechanics": {
+    "save": "dex",
+    "damage": [
+     {
+      "dice": "2d4",
+      "type": "acid"
+     }
+    ],
+    "area": "30-foot line",
+    "scaling": {
+     "perSlotLevelDice": "2d4"
+    }
+   },
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 116
+   },
+   "also": [],
+   "higherLevels": "Damage grows by 2d4 for each slot above 1st."
+  },
+  {
+   "name": "Tasha's Mind Whip",
+   "aliases": [],
+   "level": 2,
+   "school": "enchantment",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "1 round",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "A psychic lash deals 3d6 and steals the victim's reactions, limiting its next turn to a single move, action, or bonus action.",
+   "mechanics": {
+    "save": "int",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "3d6",
+      "type": "psychic"
+     }
+    ]
+   },
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 116
+   },
+   "also": [],
+   "higherLevels": "Target one more nearby creature for each slot above 2nd."
+  },
+  {
+   "name": "Tasha's Otherworldly Guise",
+   "aliases": [],
+   "level": 6,
+   "school": "transmutation",
+   "castingTime": "1 bonus action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false,
+    "m": "an object engraved with a symbol of the Outer Planes, worth at least 500 gp"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "Assume a planar guise: energy immunities, spectral flight, tougher armor, magical strikes using your spellcasting ability, and a doubled attack.",
+   "mechanics": {
+    "conditions": [
+     "charmed",
+     "poisoned"
+    ]
+   },
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 117
+   },
+   "also": []
+  },
+  {
+   "name": "Thunderclap",
+   "aliases": [],
+   "level": 0,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self (5-foot radius)",
+   "components": {
+    "v": false,
+    "s": true
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+   ],
+   "summary": "A thundercrack audible 100 feet away strikes everyone within 5 feet for 1d6 thunder unless they save.",
+   "mechanics": {
+    "save": "con",
+    "damage": [
+     {
+      "dice": "1d6",
+      "type": "thunder"
+     }
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 22
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 169
+    }
+   ]
+  },
+  {
+   "name": "Tidal Wave",
+   "aliases": [],
+   "level": 3,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a drop of water"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "Crash a wave across a wide area for 4d8 bludgeoning and knockdown, half on a save, dousing exposed flames.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "4d8",
+      "type": "bludgeoning"
+     }
+    ],
+    "conditions": [
+     "prone"
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 22
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 169
+    }
+   ]
+  },
+  {
+   "name": "Transmute Rock",
+   "aliases": [],
+   "level": 5,
+   "school": "transmutation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "120 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "clay and water"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "Turn a 40-foot cube of stone into clinging, restraining mud, or loose mud into entombing rock.",
+   "mechanics": {
+    "save": "str",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "4d8",
+      "type": "bludgeoning"
+     }
+    ],
+    "area": "40-foot cube",
+    "conditions": [
+     "restrained"
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 22
+   },
+   "also": [
+    {
+     "book": "xanathar-s-guide-to-everything",
+     "page": 170
+    }
+   ]
+  },
+  {
+   "name": "Vitriolic Sphere",
+   "aliases": [],
+   "level": 4,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "150 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a drop of giant slug bile"
+   },
+   "duration": "Instantaneous",
+   "concentration": false,
+   "classes": [
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Hurl emerald acid that bursts for heavy damage now and burns again next turn; a save halves the first and negates the second.",
+   "mechanics": {
+    "scaling": {
+     "perSlotLevelDice": "2d4"
+    }
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 23
+   },
+   "also": [],
+   "higherLevels": "Initial damage grows by 2d4 for each slot above 4th."
+  },
+  {
+   "name": "Wall of Sand",
+   "aliases": [],
+   "level": 3,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a handful of sand"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Wizard"
+   ],
+   "summary": "Raise a 30-foot sand wall that blocks sight, blinds creatures inside, and slows every step through it.",
+   "mechanics": {
+    "conditions": [
+     "blinded"
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 23
+   },
+   "also": []
+  },
+  {
+   "name": "Wall of Water",
+   "aliases": [],
+   "level": 3,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "60 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a drop of water"
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Raise a water wall that slows movement, spoils ranged shots, halves passing fire, and freezes solid where cold strikes it.",
+   "mechanics": {
+    "area": "5-foot square"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 23
+   },
+   "also": [
+    {
+     "book": "volo-s-guide-to-monsters",
+     "page": 117
+    }
+   ]
+  },
+  {
+   "name": "Warding Wind",
+   "aliases": [],
+   "level": 2,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "Self",
+   "components": {
+    "v": true,
+    "s": false
+   },
+   "duration": "Concentration, up to 10 minutes",
+   "concentration": true,
+   "classes": [
+    "Bard",
+    "Druid",
+    "Sorcerer"
+   ],
+   "summary": "A 10-foot shell of wind follows you, deafening occupants, snuffing small flames, slowing others, and foiling arrows and vapors.",
+   "mechanics": {
+    "area": "10-foot radius"
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 23
+   },
+   "also": []
+  },
+  {
+   "name": "Watery Sphere",
+   "aliases": [],
+   "level": 4,
+   "school": "conjuration",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "90 feet",
+   "components": {
+    "v": true,
+    "s": true,
+    "m": "a droplet of water"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+   ],
+   "summary": "Trap creatures inside a rolling sphere of water that restrains them; ram it into new victims and crush them against its yielding walls.",
+   "mechanics": {
+    "save": "str",
+    "area": "10-foot radius",
+    "conditions": [
+     "prone",
+     "restrained"
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 23
+   },
+   "also": []
+  },
+  {
+   "name": "Whirlwind",
+   "aliases": [],
+   "level": 7,
+   "school": "evocation",
+   "castingTime": "1 action",
+   "ritual": false,
+   "range": "300 feet",
+   "components": {
+    "v": true,
+    "s": false,
+    "m": "a piece of straw"
+   },
+   "duration": "Concentration, up to 1 minute",
+   "concentration": true,
+   "classes": [
+    "Druid",
+    "Wizard"
+   ],
+   "summary": "Drive a towering whirlwind that hurls creatures for heavy damage, restrains the weakest, and flings escapees across the field.",
+   "mechanics": {
+    "save": "dex",
+    "saveEffect": "half damage",
+    "damage": [
+     {
+      "dice": "10d6",
+      "type": "bludgeoning"
+     }
+    ],
+    "conditions": [
+     "restrained"
+    ]
+   },
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 24
+   },
+   "also": []
+  }
+ ]
+}

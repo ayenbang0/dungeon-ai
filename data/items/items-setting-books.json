@@ -1,0 +1,616 @@
+{
+ "unit": "items-setting-books",
+ "category": "items",
+ "books": [
+  "ancestral-weapons-final-v1-2",
+  "volo-s-guide-to-monsters",
+  "mordenkainen-s-tome-of-foes"
+ ],
+ "expected": [
+  "Greater Silver Sword",
+  "Griffon's Rest",
+  "Infernal Tack",
+  "Keshykiin Ilmaa",
+  "Mind Blade",
+  "Mind Carapace Armor",
+  "Mind Lash",
+  "Shield of Far Sight",
+  "Silver Sword",
+  "Staff of the Homing Tree",
+  "The Windblade",
+  "Wand of Orcus"
+ ],
+ "entries": [
+  {
+   "name": "Greater Silver Sword",
+   "aliases": [],
+   "kind": "magic-weapon",
+   "summary": "Legendary +3 greatsword for a psionic creature. Grants advantage on Intelligence, Wisdom and Charisma saves, immunity to charm, and psychic resistance. A critical hit on an astral body can sever its silver cord instead of dealing damage.",
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 90
+   },
+   "also": [],
+   "rarity": "legendary",
+   "attunement": {
+    "required": true,
+    "by": "a creature that has psionic ability"
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "bonus": 3,
+    "baseItem": "greatsword",
+    "properties": []
+   }
+  },
+  {
+   "name": "Griffon's Rest (Legendary)",
+   "aliases": [
+    "Griffon's Rest"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Golden-glowing marble griffon pommel and a +3 bonus. Smites add d6 radiant damage and once per long rest the weapon casts thunderous smite (DC 12). Action: a minute-long war cry gives allies within 30 ft advantage on Wisdom saves and immunity to frightened; a short or long rest renews it.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 26
+   },
+   "also": [],
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "bonus": 3,
+    "baseItem": "longsword",
+    "properties": []
+   }
+  },
+  {
+   "name": "Griffon's Rest (Rare)",
+   "aliases": [
+    "Griffon's Rest"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Still a +1 longsword with a marble griffon pommel. Smite spells deal an extra d6 radiant damage. Once per long rest, cast thunderous smite from the weapon (spell attack +4, save DC 12).",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 26
+   },
+   "also": [],
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "bonus": 1,
+    "baseItem": "longsword",
+    "properties": []
+   }
+  },
+  {
+   "name": "Griffon's Rest (Uncommon)",
+   "aliases": [
+    "Griffon's Rest"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Hand-and-a-half longsword with a carved griffon's head in the pommel. Grants a +1 bonus to attack and damage rolls.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 26
+   },
+   "also": [],
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "bonus": 1,
+    "baseItem": "longsword",
+    "properties": []
+   }
+  },
+  {
+   "name": "Griffon's Rest (Very Rare)",
+   "aliases": [
+    "Griffon's Rest"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Onyx-studded griffon pommel and a +1 bonus. Smites add d6 radiant damage, and once per long rest the weapon casts thunderous smite (spell attack +4, DC 12).",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 26
+   },
+   "also": [],
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "bonus": 1,
+    "baseItem": "longsword",
+    "properties": []
+   }
+  },
+  {
+   "name": "Infernal Tack",
+   "aliases": [],
+   "kind": "wondrous",
+   "summary": "Legendary wondrous item of bridle, bit, reins, saddle, stirrups and spurs. Requires attunement by an evil creature. With an action the wearer summons the bound nightmare as an ally for a day; if it dies it reforms in the Nine Hells within 24 hours.",
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 168
+   },
+   "also": [],
+   "rarity": "legendary",
+   "attunement": {
+    "required": true,
+    "by": "a creature of evil alignment"
+   }
+  },
+  {
+   "name": "Keshykiin Ilmaa (Legendary)",
+   "aliases": [
+    "Keshykiin Ilmaa"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Reaction adds 3 to AC; damage dice rerolls use the second result; Dexterity saves with advantage against visible sources. Once per long rest, spend up to half hit dice to heal. Once per rest, +5 ft range and +d4 damage for a minute.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 27
+   },
+   "also": [],
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "glaive",
+    "properties": []
+   }
+  },
+  {
+   "name": "Keshykiin Ilmaa (Rare)",
+   "aliases": [
+    "Keshykiin Ilmaa"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Glaive with ice-blue glowing runes. Same reaction (+1 AC) and last-attack at 0 hit points as the uncommon form, plus proficiency in Dexterity saving throws.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 27
+   },
+   "also": [],
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "glaive",
+    "properties": []
+   }
+  },
+  {
+   "name": "Keshykiin Ilmaa (Uncommon)",
+   "aliases": [
+    "Keshykiin Ilmaa"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Glaive inscribed with Draconic runes. When hit by a melee attack you can see, use your reaction to add 1 to AC. At 0 hit points, make one weapon attack before falling unconscious.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 27
+   },
+   "also": [],
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "glaive",
+    "properties": []
+   }
+  },
+  {
+   "name": "Keshykiin Ilmaa (Very Rare)",
+   "aliases": [
+    "Keshykiin Ilmaa"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Reaction now adds 2 to AC. Grants Dexterity saving throw proficiency and lets you reroll weapon damage dice, but you must use the new result. Keeps the 0 hit points attack.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 27
+   },
+   "also": [],
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "glaive",
+    "properties": []
+   }
+  },
+  {
+   "name": "Mind Blade",
+   "aliases": [],
+   "kind": "magic-weapon",
+   "summary": "Nonmagical sword a mind flayer converts into a magic weapon. Only its intended wielder (a specific mind flayer or thrall) gets the bonus: an extra 2d6 psychic damage on hits. Others use it as a normal sword.",
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 82
+   },
+   "also": [],
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a specific mind flayer or one of its thralls"
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "any sword",
+    "properties": []
+   }
+  },
+  {
+   "name": "Mind Carapace Armor",
+   "aliases": [],
+   "kind": "magic-armor",
+   "summary": "Heavy armor a mind flayer converts. For its intended wearer it grants advantage on Intelligence, Wisdom and Charisma saves and immunity to the frightened condition. For anyone else it is normal armor.",
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 82
+   },
+   "also": [],
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true,
+    "by": "a specific mind flayer or one of its thralls"
+   },
+   "magic": {
+    "baseItem": "any heavy armor",
+    "properties": []
+   }
+  },
+  {
+   "name": "Mind Lash",
+   "aliases": [],
+   "kind": "magic-weapon",
+   "summary": "Whip for a mind flayer. Hits deal an extra 2d4 psychic damage, and a target must succeed on a DC 15 Wisdom save or have disadvantage on Intelligence, Wisdom and Charisma saves for a minute, repeating the save each turn. Others use it as a plain whip.",
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 82
+   },
+   "also": [],
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a mind flayer"
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "whip",
+    "properties": []
+   }
+  },
+  {
+   "name": "Shield of Far Sight",
+   "aliases": [],
+   "kind": "magic-armor",
+   "summary": "Shield with a harvested eye set into it that has darkvision to 60 feet. While on the same plane, its creator sees through the eye and can use Mind Blast as if standing behind the shield. Destroying it blinds the creator for 2d12 hours.",
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 82
+   },
+   "also": [],
+   "rarity": "rare",
+   "magic": {
+    "baseItem": "shield",
+    "properties": []
+   }
+  },
+  {
+   "name": "Silver Sword",
+   "aliases": [],
+   "kind": "magic-weapon",
+   "summary": "Githyanki knights' +3 greatsword, a conduit for physical and psychic attacks. On the Astral Plane, a strike against a traveler tied by a silver cord can sever it and kill instantly. Non-githyanki holders draw knight squads to recover it.",
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 90
+   },
+   "also": [],
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "bonus": 3,
+    "baseItem": "greatsword",
+    "properties": []
+   }
+  },
+  {
+   "name": "Staff of the Homing Tree (Legendary)",
+   "aliases": [
+    "Staff of the Homing Tree"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Ember-inset quarterstaff: attacks deal an extra 2d6 necrotic damage. Once per long rest casts confusion (DC 16). Same 19-20 frightened effect.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 28
+   },
+   "also": [],
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "quarterstaff",
+    "properties": []
+   }
+  },
+  {
+   "name": "Staff of the Homing Tree (Rare)",
+   "aliases": [
+    "Staff of the Homing Tree"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Burnt-branch quarterstaff whose attacks deal an extra d6 necrotic damage. Once per long rest casts charm person (DC 12). Same 19-20 frightened effect as the uncommon form.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 28
+   },
+   "also": [],
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "quarterstaff",
+    "properties": []
+   }
+  },
+  {
+   "name": "Staff of the Homing Tree (Uncommon)",
+   "aliases": [
+    "Staff of the Homing Tree"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Quarterstaff carved from a singed homing-tree branch. Once per long rest, cast charm person from it (DC 12). On a hit of 19 or 20, the target must succeed on a DC 14 Wisdom save or be frightened for a minute.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 28
+   },
+   "also": [],
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "quarterstaff",
+    "properties": []
+   }
+  },
+  {
+   "name": "Staff of the Homing Tree (Very Rare)",
+   "aliases": [
+    "Staff of the Homing Tree"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Constantly smouldering quarterstaff: attacks deal an extra d6 necrotic damage. Once per long rest casts confusion (DC 16). Same 19-20 frightened effect.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 28
+   },
+   "also": [],
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "quarterstaff",
+    "properties": []
+   }
+  },
+  {
+   "name": "The Windblade (Legendary)",
+   "aliases": [
+    "The Windblade",
+    "Windblade"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Runes that slice the air; same focus rule. Once per long rest casts lightning bolt (DC 14). Resistance to lightning damage and truesight while holding it.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 29
+   },
+   "also": [],
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "shortsword",
+    "properties": []
+   }
+  },
+  {
+   "name": "The Windblade (Rare)",
+   "aliases": [
+    "The Windblade",
+    "Windblade"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Rune-etched shortsword with the same focus and ranged-attack rule. Once per long rest, cast lightning bolt from it as an action (DC 14).",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 29
+   },
+   "also": [],
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "shortsword",
+    "properties": []
+   }
+  },
+  {
+   "name": "The Windblade (Uncommon)",
+   "aliases": [
+    "The Windblade",
+    "Windblade"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Curved shortsword that counts as a spellcasting focus. Being within 5 feet of a hostile creature does not impose disadvantage on your ranged attacks.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 29
+   },
+   "also": [],
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "shortsword",
+    "properties": []
+   }
+  },
+  {
+   "name": "The Windblade (Very Rare)",
+   "aliases": [
+    "The Windblade",
+    "Windblade"
+   ],
+   "kind": "magic-weapon",
+   "summary": "Storm-charged runes; same focus rule. Once per long rest casts lightning bolt (DC 14). You have resistance to lightning damage.",
+   "source": {
+    "book": "ancestral-weapons-final-v1-2",
+    "page": 29
+   },
+   "also": [],
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": []
+   },
+   "magic": {
+    "baseItem": "shortsword",
+    "properties": []
+   }
+  },
+  {
+   "name": "Wand of Orcus",
+   "aliases": [],
+   "kind": "wand",
+   "summary": "Wand with 7 charges and save DC 18. Orcus can cast animate dead, blight or speak with dead, or spend charges on circle of death (1), finger of death (1) or power word kill (2). Regains 1d4+3 charges at dawn. Once per dawn it can conjure undead totalling up to 500 hit points.",
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 154
+   },
+   "also": [],
+   "magic": {
+    "charges": {
+     "max": 7,
+     "recharge": "1d4+3 at dawn"
+    },
+    "properties": []
+   }
+  }
+ ]
+}

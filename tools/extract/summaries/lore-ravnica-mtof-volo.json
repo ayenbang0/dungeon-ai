@@ -1,0 +1,1856 @@
+{
+ "Aurelia": {
+  "d": [
+   [
+    "Warleader",
+    "Archangel Aurelia leads the Boros as guildmaster, a paragon of righteous war and honor."
+   ]
+  ],
+  "s": "Archangel Aurelia commands the Boros Legion, embodying righteous fury and martial honor.",
+  "t": [
+   "boros",
+   "angel",
+   "guildmaster"
+  ]
+ },
+ "Azorius Senate": {
+  "d": [
+   [
+    "Function",
+    "The Azorius write and enforce Ravnica's laws, staffing courts, prisons, and legislative chambers."
+   ],
+   [
+    "Structure",
+    "Led by the sphinx Isperia, organized into strict hierarchies of judges, advocates, and arresters."
+   ],
+   [
+    "Reputation",
+    "Seen as aloof bureaucrats; their magic binds lawbreakers and stalls foes in legal procedure."
+   ]
+  ],
+  "s": "Ravnica's lawmakers and judges, the Azorius Senate maintains order through exhaustive legislation and magical enforcement.",
+  "t": [
+   "azorius",
+   "law",
+   "guild"
+  ]
+ },
+ "Beneath the Streets": {
+  "d": [
+   [
+    "The Undercity",
+    "Sewers, Oceti Sakina? No: ancient ruins, Golgari tunnels, and forgotten wards honeycomb the depths."
+   ],
+   [
+    "Dangers",
+    "Monsters, deserters, and guild secrets hide below; few patrols venture far down."
+   ]
+  ],
+  "s": "Below Ravnica's streets lies a lightless underworld of sewers, ruins, and Golgari warrens few dare explore.",
+  "t": [
+   "undercity",
+   "underground",
+   "ravnica"
+  ]
+ },
+ "Borborygmos": {
+  "d": [
+   [
+    "Alpha of the Clans",
+    "Ancient cyclops Borborygmos unites the Gruul through raw rage and contempt for civilization."
+   ]
+  ],
+  "s": "Ancient cyclops warlord of the Gruul Clans, personifying untamed rage against civilization.",
+  "t": [
+   "gruul",
+   "cyclops",
+   "guildmaster"
+  ]
+ },
+ "Boros Legion": {
+  "d": [
+   [
+    "Function",
+    "The Boros serve as Ravnica's standing army, police, and righteous crusaders against disorder."
+   ],
+   [
+    "Structure",
+    "Angels command humans, minotaurs, and goblins in disciplined garrisons across the districts."
+   ],
+   [
+    "Belief",
+    "They hold that righteous force justly wielded protects the innocent and redeems the wielder."
+   ]
+  ],
+  "s": "Ravnica's militant righteous army, the Boros Legion enforces justice with angelic zeal and disciplined soldiers.",
+  "t": [
+   "boros",
+   "army",
+   "justice"
+  ]
+ },
+ "Cult of Rakdos": {
+  "d": [
+   [
+    "Function",
+    "The Rakdos stage bloody carnivals and performances that blend entertainment with murder."
+   ],
+   [
+    "Structure",
+    "The demon Rakdos sleeps mostly, waking to revel; his cultists crave spectacle, pain, and applause."
+   ],
+   [
+    "Role",
+    "They provide the city's dark amusement and a violent outlet other guilds quietly tolerate."
+   ]
+  ],
+  "s": "A murder-carnival cult worshipping the demon Rakdos through spectacle, hedonism, and gleeful violence.",
+  "t": [
+   "rakdos",
+   "cult",
+   "entertainment"
+  ]
+ },
+ "Golgari Swarm": {
+  "d": [
+   [
+    "Function",
+    "The Golgari manage waste, rot, and the dead, farming the undercity and raising zombie laborers."
+   ],
+   [
+    "Structure",
+    "Led by the elf-lich Jarad, shamans and assassins rule a teeming hidden nation below."
+   ],
+   [
+    "Belief",
+    "They revere the cycle of life and death: nothing is wasted, everything returns and regrows."
+   ]
+  ],
+  "s": "Ravnica's undercity nation of rot-farmers and necromancers, turning death and waste into new growth.",
+  "t": [
+   "golgari",
+   "undercity",
+   "death"
+  ]
+ },
+ "Gruul Clans": {
+  "d": [
+   [
+    "Function",
+    "The Gruul are Ravnica's wild raiders, smashing civilization's edges and raiding guild holdings."
+   ],
+   [
+    "Structure",
+    "Loose clans of ogres, goblins, and humans follow alpha Borborygmos in primal rites."
+   ],
+   [
+    "Belief",
+    "They claim the city is a cage over wild land and seek to tear it down to free nature's fury."
+   ]
+  ],
+  "s": "Savage clans of the wild places, the Gruul rage against civilization and seek to shatter its walls.",
+  "t": [
+   "gruul",
+   "wild",
+   "raiders"
+  ]
+ },
+ "History of Ravnica": {
+  "d": [
+   [
+    "The Paruns",
+    "Ten ancient founders signed the original Guildpact, each leading one of the ten guilds."
+   ],
+   [
+    "Guildpact eras",
+    "The Living Guildpact later embodied the pact's magic, keeping an uneasy ten-guild peace."
+   ],
+   [
+    "Today",
+    "Guild rivalries simmer constantly, erupting into turf wars, coups, and arcane disasters."
+   ]
+  ],
+  "s": "Ten guilds founded Ravnica under a magical Guildpact; centuries of rivalry, war, and broken peace followed.",
+  "t": [
+   "history",
+   "guildpact",
+   "paruns"
+  ]
+ },
+ "House Dimir": {
+  "d": [
+   [
+    "Function",
+    "Officially couriers and journalists, secretly Ravnica's spies, assassins, and mind-stealers."
+   ],
+   [
+    "Structure",
+    "The shapeshifter Lazav commands hidden cells; few members know the guild's true shape."
+   ],
+   [
+    "Methods",
+    "Memory theft, impersonation, and blackmail let them manipulate every other guild unseen."
+   ]
+  ],
+  "s": "Ravnica's hidden guild of spies and assassins, secretly puppeteering events while denying its own existence.",
+  "t": [
+   "dimir",
+   "spies",
+   "secrets"
+  ]
+ },
+ "Isperia the Infallible": {
+  "d": [
+   [
+    "Supreme Judge",
+    "Sphinx Isperia leads the Azorius, dispensing flawless legal judgment from on high."
+   ]
+  ],
+  "s": "Sphinx supreme judge of the Azorius Senate, ruling Ravnica's law with cold infallible wisdom.",
+  "t": [
+   "azorius",
+   "sphinx",
+   "guildmaster"
+  ]
+ },
+ "Izzet League": {
+  "d": [
+   [
+    "Function",
+    "The Izzet build Ravnica's civic works, roads, sewers, and wild arcane experiments."
+   ],
+   [
+    "Structure",
+    "Dragon Niv-Mizzet directs chemisters, engineers, and weird-science mages in rival laboratories."
+   ],
+   [
+    "Reputation",
+    "Brilliant and reckless, their experiments explode as often as they enlighten."
+   ]
+  ],
+  "s": "Mad geniuses of civic magic and reckless experiment, the Izzet League powers Ravnica's infrastructure.",
+  "t": [
+   "izzet",
+   "science",
+   "magic"
+  ]
+ },
+ "Jarad vod Savo": {
+  "d": [
+   [
+    "Elf-Lich Lord",
+    "Jarad rules the Golgari Swarm, slain and reanimated yet still scheming for power."
+   ]
+  ],
+  "s": "Undead elven lord of the Golgari Swarm, ruling the undercity's cycle of rot and rebirth.",
+  "t": [
+   "golgari",
+   "lich",
+   "guildmaster"
+  ]
+ },
+ "Lazav": {
+  "d": [
+   [
+    "Master of Faces",
+    "Shapeshifter Lazav leads House Dimir, trading in secrets and stolen identities."
+   ]
+  ],
+  "s": "Enigmatic shapeshifter guildmaster of House Dimir, Ravnica's master of secrets and faces.",
+  "t": [
+   "dimir",
+   "shapeshifter",
+   "guildmaster"
+  ]
+ },
+ "Life in the Big City": {
+  "d": [
+   [
+    "Daily life",
+    "Citizens live stacked in spires and warrens, relying on guild services for food, water, and safety."
+   ],
+   [
+    "Currency",
+    "Zibs and zinos change hands; guild membership shapes work, worship, and status."
+   ],
+   [
+    "Dangers",
+    "Guild turf wars, weird science accidents, and undercity horrors threaten ordinary folk."
+   ]
+  ],
+  "s": "Ordinary Ravnicans live crowded vertical lives under guild rule, amid constant turf wars and wonders.",
+  "t": [
+   "daily-life",
+   "city",
+   "culture"
+  ]
+ },
+ "Orzhov Syndicate": {
+  "d": [
+   [
+    "Function",
+    "The Orzhov are Ravnica's bankers, lenders, and debt-collectors, trading in coin and souls."
+   ],
+   [
+    "Structure",
+    "Ghostly oligarchs and pontiffs bind debtors with contracts that outlast death itself."
+   ],
+   [
+    "Reputation",
+    "Pious and predatory, they sell salvation while chaining families in eternal debt."
+   ]
+  ],
+  "s": "A corrupt church-bank of ghosts and oligarchs, the Orzhov Syndicate owns Ravnica's debts and souls.",
+  "t": [
+   "orzhov",
+   "debt",
+   "church"
+  ]
+ },
+ "Ravnica, City of Guilds": {
+  "d": [
+   [
+    "The World-City",
+    "An endless metropolis covers the entire plane, stacked high with spires and sunken warrens."
+   ],
+   [
+    "The Ten Guilds",
+    "Ten rival guilds divide all civic life, each with its own magic, army, and philosophy."
+   ],
+   [
+    "Tenth District",
+    "The campaign's heart: six precincts where guild intrigue and street life collide."
+   ]
+  ],
+  "s": "A plane-spanning city ruled by ten rival guilds bound under the magical Guildpact.",
+  "t": [
+   "ravnica",
+   "setting",
+   "city"
+  ]
+ },
+ "Selesnya Conclave": {
+  "d": [
+   [
+    "Function",
+    "The Selesnya unite citizens in communes, healing, growing food, and singing the Worldsoul's song."
+   ],
+   [
+    "Structure",
+    "Dryad Trostani speaks for Mat'Selesnya, guiding wolf-riders, healers, and evangelists."
+   ],
+   [
+    "Belief",
+    "They teach that all beings are one organism, and individuality is an illusion to shed."
+   ]
+  ],
+  "s": "A nurturing nature-commune, the Selesnya Conclave seeks to unite all Ravnica into one living song.",
+  "t": [
+   "selesnya",
+   "nature",
+   "community"
+  ]
+ },
+ "Simic Combine": {
+  "d": [
+   [
+    "Function",
+    "The Simic study and improve life itself, engineering hybrids in flooded zonot laboratories."
+   ],
+   [
+    "Structure",
+    "Nine zonot Speakers elect Prime Speaker Zegana to guide the combine's research."
+   ],
+   [
+    "Philosophy",
+    "Holdfast roots them in nature while Upwelling pushes constant adaptive transformation."
+   ]
+  ],
+  "s": "Bio-engineers of the deep zonots, the Simic Combine adapts and perfects all living things.",
+  "t": [
+   "simic",
+   "biology",
+   "adaptation"
+  ]
+ },
+ "The Guildpact": {
+  "d": [
+   [
+    "The Spell",
+    "An ancient living magic binds the ten guilds to peace and defines each guild's role."
+   ],
+   [
+    "The Living Guildpact",
+    "A planeswalker once embodied the pact, judging disputes and punishing violators."
+   ],
+   [
+    "Breaking it",
+    "When the pact fails, open guild war follows; every guild schemes to exploit the cracks."
+   ]
+  ],
+  "s": "Living magical law that binds Ravnica's ten guilds to an uneasy enforced peace.",
+  "t": [
+   "guildpact",
+   "law",
+   "magic"
+  ]
+ },
+ "Guild-Based Adventures": {
+  "d": [
+   [
+    "Hooks by guild",
+    "Each guild offers missions: Azorius trials, Boros patrols, Dimir secrets, Golgari delves."
+   ],
+   [
+    "Complications",
+    "Rival guilds, bystanders, and magic gone wrong complicate every job."
+   ],
+   [
+    "Renown",
+    "Success earns guild favor and advancement; failure draws rival attention."
+   ]
+  ],
+  "s": "Adventure frameworks for each guild, with missions, complications, and hooks for mixed parties.",
+  "t": [
+   "adventures",
+   "hooks",
+   "guilds"
+  ]
+ },
+ "Krenko's Way": {
+  "d": [
+   [
+    "Premise",
+    "Goblin boss Krenko hires the party, then betrays them; guild agents entangle the fallout."
+   ],
+   [
+    "Structure",
+    "A street-level introductory adventure through the Tenth District's gangs and guilds."
+   ],
+   [
+    "Villain",
+    "Krenko leads a goblin mob whose ambitions spark gang war in the precincts."
+   ]
+  ],
+  "s": "Introductory Ravnica adventure where goblin boss Krenko's gang war drags heroes into guild politics.",
+  "t": [
+   "adventure",
+   "krenko",
+   "goblins"
+  ]
+ },
+ "Niv-Mizzet": {
+  "d": [
+   [
+    "The Firemind",
+    "Ancient dragon parun Niv-Mizzet founded the Izzet and plots schemes spanning millennia."
+   ],
+   [
+    "Ambition",
+    "His intellect rivals gods; he studies the Guildpact itself to transcend it."
+   ]
+  ],
+  "s": "Ancient dragon founder of the Izzet League, a genius whose experiments shape Ravnica's fate.",
+  "t": [
+   "izzet",
+   "dragon",
+   "guildmaster"
+  ]
+ },
+ "Planeswalkers on Ravnica": {
+  "d": [
+   [
+    "The Living Guildpact",
+    "Planeswalker Jace Beleren once embodied the Guildpact, judging guild disputes."
+   ],
+   [
+    "Visitors",
+    "Walkers like Vraska, Ral Zarek, and Kaya meddle in guild politics for hidden masters."
+   ],
+   [
+    "Danger",
+    "Planar travelers bring cosmic threats that dwarf ordinary guild rivalries."
+   ]
+  ],
+  "s": "Wandering planeswalkers, including the Living Guildpact, entangle Ravnica in multiversal schemes.",
+  "t": [
+   "planeswalkers",
+   "jace",
+   "guildpact"
+  ]
+ },
+ "Precinct Five": {
+  "d": [
+   [
+    "Character",
+    "A greener, residential precinct of parks, Selesnya enclaves, and Simic Zonot Seven."
+   ],
+   [
+    "Guildhall",
+    "The Simic guildhall Zameck rises here, half-drowned in its zonot sinkhole."
+   ]
+  ],
+  "s": "Ravnica's green residential precinct, home to Selesnya gardens and the Simic guildhall Zameck.",
+  "t": [
+   "precinct",
+   "tenth-district",
+   "simic"
+  ]
+ },
+ "Precinct Four": {
+  "d": [
+   [
+    "Character",
+    "A working-class precinct of foundries, markets, and Gruul rubble zones."
+   ],
+   [
+    "Factions",
+    "Boros patrols clash with Gruul gangs and Rakdos revels in its rough streets."
+   ]
+  ],
+  "s": "Industrial working precinct of forges and markets where Boros order meets Gruul chaos.",
+  "t": [
+   "precinct",
+   "tenth-district",
+   "industry"
+  ]
+ },
+ "Precinct One": {
+  "d": [
+   [
+    "Character",
+    "The grand civic heart: Azorius courts, plazas, and old parun monuments."
+   ],
+   [
+    "Factions",
+    "Azorius and Orzhov dominate its halls of law and vaults of wealth."
+   ]
+  ],
+  "s": "Ravnica's civic crown of courts and plazas, where Azorius law and Orzhov wealth hold sway.",
+  "t": [
+   "precinct",
+   "tenth-district",
+   "azorius"
+  ]
+ },
+ "Precinct Six": {
+  "d": [
+   [
+    "Character",
+    "The wild edge: rubble zones, Gruul territories, and crumbling ruins."
+   ],
+   [
+    "Danger",
+    "Few patrols enter; monsters, deserters, and ancient things rule the broken streets."
+   ]
+  ],
+  "s": "Ravnica's shattered wild fringe, a Gruul-haunted rubble zone beyond guild control.",
+  "t": [
+   "precinct",
+   "tenth-district",
+   "gruul"
+  ]
+ },
+ "Precinct Three": {
+  "d": [
+   [
+    "Character",
+    "A dense commercial precinct of shops, theaters, and Rakdos cabarets."
+   ],
+   [
+    "Factions",
+    "Orzhov lenders, Rakdos performers, and Dimir agents crowd its busy streets."
+   ]
+  ],
+  "s": "Bustling entertainment and trade precinct of theaters, markets, and Rakdos stages.",
+  "t": [
+   "precinct",
+   "tenth-district",
+   "rakdos"
+  ]
+ },
+ "Precinct Two": {
+  "d": [
+   [
+    "Character",
+    "A scholarly precinct of Izzet laboratories, libraries, and lecture halls."
+   ],
+   [
+    "Danger",
+    "Experiments escape often; weird science mishaps are a local hazard."
+   ]
+  ],
+  "s": "Ravnica's learned precinct of Izzet labs and libraries, humming with risky experiments.",
+  "t": [
+   "precinct",
+   "tenth-district",
+   "izzet"
+  ]
+ },
+ "Rakdos": {
+  "d": [
+   [
+    "The Defiler",
+    "Ancient demon parun Rakdos slumbers mostly, waking to revel in blood and applause."
+   ],
+   [
+    "Cult",
+    "His performers murder for art; his waking moments level city blocks."
+   ]
+  ],
+  "s": "Demon parun and namesake of the Rakdos cult, a slumbering engine of bloody spectacle.",
+  "t": [
+   "rakdos",
+   "demon",
+   "guildmaster"
+  ]
+ },
+ "The Obzedat": {
+  "d": [
+   [
+    "Ghost Council",
+    "Dead Orzhov oligarchs rule as spirits, signing contracts from beyond the grave."
+   ],
+   [
+    "Fall",
+    "The assassin Kaya broke their grip, leaving the Syndicate's leadership in turmoil."
+   ]
+  ],
+  "s": "Ghostly council of dead Orzhov patriarchs whose contracts chained generations in debt.",
+  "t": [
+   "orzhov",
+   "ghosts",
+   "guildmaster"
+  ]
+ },
+ "The Tenth District": {
+  "d": [
+   [
+    "The Six Precincts",
+    "Six wards divide the district, each with its own guilds, markets, and dangers."
+   ],
+   [
+    "Trade Ways",
+    "Great roads and transit lines link the precincts and carry the city's commerce."
+   ],
+   [
+    "Beneath",
+    "Sewers and ruins below hide Golgari warrens and things best left alone."
+   ]
+  ],
+  "s": "Ravnica's campaign heart: six precincts of guild intrigue, markets, and undercity secrets.",
+  "t": [
+   "tenth-district",
+   "ravnica",
+   "setting"
+  ]
+ },
+ "Trostani": {
+  "d": [
+   [
+    "Voice of Mat'Selesnya",
+    "Three dryads in one, Trostani speaks for the Worldsoul and guides the conclave."
+   ]
+  ],
+  "s": "Triple dryad matriarch of the Selesnya Conclave, voice of the living Worldsoul.",
+  "t": [
+   "selesnya",
+   "dryad",
+   "guildmaster"
+  ]
+ },
+ "Zegana": {
+  "d": [
+   [
+    "Prime Speaker",
+    "Speaker of Zonot One Zegana leads the Simic Combine as its elected Prime Speaker."
+   ]
+  ],
+  "s": "Prime Speaker of the Simic Combine, guiding its bio-magical research toward utopian adaptation.",
+  "t": [
+   "simic",
+   "guildmaster",
+   "speaker"
+  ]
+ },
+ "Asmodeus": {
+  "d": [
+   [
+    "Lord of the Nine",
+    "Asmodeus rules the Hells from Nessus, scheming to dominate the cosmos through contracts."
+   ],
+   [
+    "The Ruby Rod",
+    "He wields godlike power yet plays the Blood War patiently, corrupting mortals by the thousand."
+   ]
+  ],
+  "s": "Supreme archdevil of the Nine Hells, a patient schemer who harvests mortal souls to win the Blood War.",
+  "t": [
+   "archdevil",
+   "asmodeus",
+   "hells"
+  ]
+ },
+ "Baalzebul": {
+  "d": [
+   [
+    "The Slug Archduke",
+    "Cursed into slug form, Baalzebul rules Maladomini and plots obsessively to regain favor."
+   ],
+   [
+    "Cult",
+    "His mortal cultists envy the successful and corrupt them through lies and flattery."
+   ]
+  ],
+  "s": "Fallen archdevil of lies and envy, Baalzebul schemes from Maladomini in debased slug form.",
+  "t": [
+   "archdevil",
+   "baalzebul",
+   "lies"
+  ]
+ },
+ "Baphomet": {
+  "d": [
+   [
+    "The Horned King",
+    "Bestial demon lord of mazes and savagery, worshipped by minotaurs and gnolls."
+   ],
+   [
+    "The Endless Maze",
+    "His abyssal layer traps victims in labyrinths where his cults hunt them."
+   ]
+  ],
+  "s": "Bestial demon lord of labyrinths and slaughter, patron of minotaurs and the hunt-maddened.",
+  "t": [
+   "demon-lord",
+   "baphomet",
+   "maze"
+  ]
+ },
+ "Demogorgon": {
+  "d": [
+   [
+    "Prince of Demons",
+    "Two-headed Demogorgon claims the title of greatest demon, driving followers mad."
+   ],
+   [
+    "Gaping Maw",
+    "His twin heads scheme against each other even as his cults drown worlds in madness."
+   ]
+  ],
+  "s": "Two-headed self-proclaimed Prince of Demons, whose gaze and cults spread madness and ruin.",
+  "t": [
+   "demon-lord",
+   "demogorgon",
+   "madness"
+  ]
+ },
+ "Dispater": {
+  "d": [
+   [
+    "Iron Duke",
+    "Paranoid archdevil Dispater rules Dis, the iron city, from his unassailable Iron Tower."
+   ],
+   [
+    "Defense",
+    "He trusts no one and fortifies obsessively, yet his cults peddle security to the fearful."
+   ]
+  ],
+  "s": "Paranoid archdevil of the iron city Dis, master of fortification and cautious schemes.",
+  "t": [
+   "archdevil",
+   "dispater",
+   "dis"
+  ]
+ },
+ "Dwarven Religion": {
+  "d": [
+   [
+    "Moradin",
+    "The Soul-Forger fathers the dwarven gods and teaches creation through patient craft."
+   ],
+   [
+    "The Pantheon",
+    "Berronar, Clangeddin, and others each guard a facet of clan life; Abbathor tempts with greed."
+   ]
+  ],
+  "s": "Dwarves worship Moradin and a clan-focused pantheon that sanctifies craft, courage, and kin.",
+  "t": [
+   "dwarves",
+   "gods",
+   "moradin"
+  ]
+ },
+ "Fierna and Belial": {
+  "d": [
+   [
+    "Co-rulers",
+    "Succubus-like Fierna and schemer Belial jointly rule Phlegethos, flame and manipulation combined."
+   ],
+   [
+    "Cult",
+    "Their cultists seduce and corrupt the powerful, trading favors for souls."
+   ]
+  ],
+  "s": "Co-ruling archdevils of burning Phlegethos, blending seduction, fire, and political corruption.",
+  "t": [
+   "archdevil",
+   "fierna",
+   "belial"
+  ]
+ },
+ "Fraz-Urb'luu": {
+  "d": [
+   [
+    "Prince of Deception",
+    "Winged demon lord Fraz-Urb'luu lies pathologically, deluding even himself and his cults."
+   ],
+   [
+    "Hollow Plate",
+    "His realm reflects his deceit: everything there is a lie made flesh."
+   ]
+  ],
+  "s": "Demon lord of deception whose compulsive lies rot the minds of followers and victims alike.",
+  "t": [
+   "demon-lord",
+   "deception",
+   "lies"
+  ]
+ },
+ "Geryon": {
+  "d": [
+   [
+    "The Fallen Steward",
+    "Deposed archdevil Geryon, once Asmodeus's herald, plots restoration from exile."
+   ],
+   [
+    "Cult",
+    "His few cultists prize loyalty and strength, awaiting their master's return to power."
+   ]
+  ],
+  "s": "Exiled former archdevil, a loyal brute plotting to reclaim his lost station in the Hells.",
+  "t": [
+   "archdevil",
+   "geryon",
+   "exile"
+  ]
+ },
+ "Glasya": {
+  "d": [
+   [
+    "Princess of Hell",
+    "Asmodeus's daughter Glasya rules Malbolge, weaponizing scam, blackmail, and pampered cruelty."
+   ],
+   [
+    "Cult",
+    "Her cultists run criminal networks, trading secrets and ruin with a smile."
+   ]
+  ],
+  "s": "Asmodeus's daughter and archdevil of Malbolge, mistress of crime, blackmail, and indulgence.",
+  "t": [
+   "archdevil",
+   "glasya",
+   "crime"
+  ]
+ },
+ "Graz'zt": {
+  "d": [
+   [
+    "The Dark Prince",
+    "Seductive demon lord Graz'zt rules a triple realm, corrupting through pleasure and decadence."
+   ],
+   [
+    "Treachery",
+    "He betrays demon and devil alike, collecting lovers, spies, and triple-crossing schemes."
+   ]
+  ],
+  "s": "Charismatic demon lord of seduction and treachery, ruling triple-layered Azzagrat in decadent splendor.",
+  "t": [
+   "demon-lord",
+   "grazzt",
+   "seduction"
+  ]
+ },
+ "Halfling Gods": {
+  "d": [
+   [
+    "Yondalla",
+    "The Provider shields halflings; her cornucopia promises safety, plenty, and home."
+   ],
+   [
+    "The Others",
+    "Arvoreen the defender, Cyrrollalee of fellowship, and Sheela of beauty guide daily life."
+   ]
+  ],
+  "s": "A warm hearth-pantheon led by Yondalla, blessing halfling home, luck, and community.",
+  "t": [
+   "halflings",
+   "gods",
+   "yondalla"
+  ]
+ },
+ "Halflings": {
+  "d": [
+   [
+    "Quiet Folk",
+    "Halflings favor comfort, kin, and good cheer, avoiding notice while thriving everywhere."
+   ],
+   [
+    "Luck",
+    "Their gods' blessing and sheer pluck see them through dangers that fell greater folk."
+   ]
+  ],
+  "s": "Small comfort-loving folk whose luck, loyalty, and unnoticed courage carry them through danger.",
+  "t": [
+   "halflings",
+   "culture",
+   "luck"
+  ]
+ },
+ "Juiblex": {
+  "d": [
+   [
+    "The Faceless Lord",
+    "Oozing demon lord Juiblex dreams in slime, barely sentient yet worshipped by oozes."
+   ],
+   [
+    "Slime Pits",
+    "His cults dissolve victims into vats, feeding the lord's endless hunger."
+   ]
+  ],
+  "s": "Mindless oozing demon lord, a living sea of slime worshipped by oozes and mad cultists.",
+  "t": [
+   "demon-lord",
+   "juiblex",
+   "ooze"
+  ]
+ },
+ "Levistus": {
+  "d": [
+   [
+    "Frozen Prince",
+    "Archdevil Levistus, sealed in ice on Stygia, plots through agents while unable to move."
+   ],
+   [
+    "Cult",
+    "His cultists offer desperate souls rescue from ruin, at a ruinous price."
+   ]
+  ],
+  "s": "Archdevil entombed in Stygian ice, scheming through mortal agents to free himself and rise.",
+  "t": [
+   "archdevil",
+   "levistus",
+   "stygia"
+  ]
+ },
+ "Living in Reverie": {
+  "d": [
+   [
+    "Trance",
+    "Elves meditate in reverie instead of sleeping, reliving memories across centuries."
+   ],
+   [
+    "Effect",
+    "Reverie shapes elven patience, melancholy, and their strange relationship with time."
+   ]
+  ],
+  "s": "Elven trance-meditation that replaces sleep, steeping elves in memory and long perspective.",
+  "t": [
+   "elves",
+   "trance",
+   "reverie"
+  ]
+ },
+ "Mammon": {
+  "d": [
+   [
+    "Lord of Greed",
+    "Serpentine archdevil Mammon rules Minauros, hoarding wealth and buying souls wholesale."
+   ],
+   [
+    "Cult",
+    "His cultists preach that gold is virtue and debt is devotion."
+   ]
+  ],
+  "s": "Serpentine archdevil of greed ruling swampy Minauros, counting souls as coin.",
+  "t": [
+   "archdevil",
+   "mammon",
+   "greed"
+  ]
+ },
+ "Mephistopheles": {
+  "d": [
+   [
+    "Lord of Hellfire",
+    "Archdevil Mephistopheles rules Cania's frozen hells and masters infernal magic."
+   ],
+   [
+    "Rivalry",
+    "He covets Asmodeus's throne and arms his cults with devastating hellfire lore."
+   ]
+  ],
+  "s": "Cold, brilliant archdevil of Cania and hellfire magic, forever plotting against Asmodeus.",
+  "t": [
+   "archdevil",
+   "mephistopheles",
+   "hellfire"
+  ]
+ },
+ "Orcus": {
+  "d": [
+   [
+    "Prince of Undeath",
+    "Bloated demon lord Orcus promises eternal unlife, commanding legions of undead."
+   ],
+   [
+    "Thanatos",
+    "His wand slays and raises; his cults empty graveyards into armies."
+   ]
+  ],
+  "s": "Demon lord of undeath whose cults raise graveyards into armies under his skeletal wand.",
+  "t": [
+   "demon-lord",
+   "orcus",
+   "undeath"
+  ]
+ },
+ "The Blood War": {
+  "d": [
+   [
+    "Eternal Clash",
+    "Demon hordes of the Abyss battle devil legions of the Hells across the Lower Planes."
+   ],
+   [
+    "Stakes",
+    "Neither side may ever win; mortal souls fuel both armies, and collateral ruin spreads wide."
+   ],
+   [
+    "Views",
+    "Devils see a cosmic duty; demons see slaughter; celestials watch and sometimes meddle."
+   ]
+  ],
+  "s": "The endless cosmic war between demons and devils that grinds across the Lower Planes.",
+  "t": [
+   "blood-war",
+   "fiends",
+   "cosmos"
+  ]
+ },
+ "The Deep Roots of War": {
+  "d": [
+   [
+    "One People",
+    "Dwarves and duergar were once one folk until mind-flayer enslavement split them forever."
+   ],
+   [
+    "Hatred",
+    "Each side calls the other traitor; their war of raids and grudges never truly ends."
+   ]
+  ],
+  "s": "The ancient sundering of dwarf and duergar under mind-flayer chains, and their endless mutual hatred.",
+  "t": [
+   "dwarves",
+   "duergar",
+   "history"
+  ]
+ },
+ "The Drow": {
+  "d": [
+   [
+    "Exile",
+    "Lolth's chosen fled below, building cruel matriarchal cities in the Underdark."
+   ],
+   [
+    "Society",
+    "Priestesses of Lolth rule; males, slaves, and rival houses survive by treachery."
+   ],
+   [
+    "Hope",
+    "A few escape Lolth's web, seeking Eilistraee's moonlight or a life beyond her reach."
+   ]
+  ],
+  "s": "Lolth-worshipping dark elves of the Underdark, ruled by priestess-matarchs through terror and treachery.",
+  "t": [
+   "drow",
+   "lolth",
+   "underdark"
+  ]
+ },
+ "The Duergar": {
+  "d": [
+   [
+    "Gray Dwarves",
+    "Enslaved and twisted by mind flayers, duergar emerged cold, psionic, and merciless."
+   ],
+   [
+    "Creed",
+    "They worship Laduguer, toil without joy, and raid all neighbors for slaves and goods."
+   ]
+  ],
+  "s": "Grim psionic gray dwarves, forged by slavery into joyless raiders who trust no one.",
+  "t": [
+   "duergar",
+   "underdark",
+   "psionics"
+  ]
+ },
+ "The Elven Diaspora": {
+  "d": [
+   [
+    "Sundering",
+    "Elven empires fell to wars and divine wrath, scattering elves across worlds."
+   ],
+   [
+    "Result",
+    "High, wood, and dark elves each carry fragments of a lost golden age."
+   ]
+  ],
+  "s": "The fall and scattering of the ancient elven empires that shaped every elven people today.",
+  "t": [
+   "elves",
+   "history",
+   "diaspora"
+  ]
+ },
+ "The Gith and Their Endless War": {
+  "d": [
+   [
+    "Rebellion",
+    "Gith freed her people from mind-flayer slavery, then split them in a schism of philosophy."
+   ],
+   [
+    "Endless War",
+    "Githyanki and githzerai have raided and feuded across the planes ever since."
+   ]
+  ],
+  "s": "The gith liberation from illithid chains under Gith, and the schism that keeps her people at war.",
+  "t": [
+   "gith",
+   "illithids",
+   "history"
+  ]
+ },
+ "The Githyanki": {
+  "d": [
+   [
+    "Raiders",
+    "Militaristic plane-raiders serving lich-queen Vlaakith, riding red dragons into battle."
+   ],
+   [
+    "Creed",
+    "They revere Gith's conquest-dream and devour their own elders to feed the queen."
+   ]
+  ],
+  "s": "Pirate-knights of the Astral Plane, raiding worlds astride red dragons for their lich-queen.",
+  "t": [
+   "githyanki",
+   "astral",
+   "raiders"
+  ]
+ },
+ "The Githzerai": {
+  "d": [
+   [
+    "Discipline",
+    "Monastic anarchs of Limbo, shaping chaos with iron minds and martial order."
+   ],
+   [
+    "Creed",
+    "They reject Vlaakith's tyranny, seeking freedom through self-mastery and vigilance."
+   ]
+  ],
+  "s": "Ascetic plane-shapers of Limbo who oppose both illithids and their githyanki kin.",
+  "t": [
+   "githzerai",
+   "limbo",
+   "monks"
+  ]
+ },
+ "The Raven Queen and the Shadar-kai": {
+  "d": [
+   [
+    "The Queen",
+    "A mysterious ex-elven goddess of death and memory rules the Shadowfell, opposing Vecna."
+   ],
+   [
+    "Servants",
+    "The shadar-kai serve her fiercely, raiding for memories to stave off their fading."
+   ]
+  ],
+  "s": "The sorrowful death-goddess of the Shadowfell and her devoted shadar-kai servants.",
+  "t": [
+   "raven-queen",
+   "shadar-kai",
+   "shadowfell"
+  ]
+ },
+ "The Seldarine": {
+  "d": [
+   [
+    "The Fellowship",
+    "Corellon and kin: Sehanine, Aerdrie, Deep Sashelas, and others guide elven souls."
+   ],
+   [
+    "Arvandor",
+    "Their heaven welcomes elves who lived with grace, magic, and joy."
+   ]
+  ],
+  "s": "The elven pantheon led by Corellon, patrons of magic, beauty, and the elven spirit.",
+  "t": [
+   "seldarine",
+   "elves",
+   "gods"
+  ]
+ },
+ "Yeenoghu": {
+  "d": [
+   [
+    "Gnoll Lord",
+    "Bestial demon lord Yeenoghu sires gnolls through abyssal hunger and slaughter."
+   ],
+   [
+    "Rampage",
+    "His cults and packs devour whole villages, leaving gnawed bones and silence."
+   ]
+  ],
+  "s": "Savage demon lord of gnolls, a hunger given fangs that devours entire lands.",
+  "t": [
+   "demon-lord",
+   "yeenoghu",
+   "gnolls"
+  ]
+ },
+ "Zariel": {
+  "d": [
+   [
+    "Fallen Angel",
+    "Once celestial, Zariel chose the Hells and now rules Avernus as its ruthless warlord."
+   ],
+   [
+    "Blood War",
+    "She hurls legions at the demonic tide, burning to prove her choice was right."
+   ]
+  ],
+  "s": "Fallen-angel archdevil ruling Avernus, leading the Hells' front line of the Blood War.",
+  "t": [
+   "archdevil",
+   "zariel",
+   "avernus"
+  ]
+ },
+ "Zuggtmoy": {
+  "d": [
+   [
+    "Lady of Fungi",
+    "Demon lady Zuggtmoy spreads spores that enslave minds and rot kingdoms into gardens."
+   ],
+   [
+    "Spore Servants",
+    "Her infected thralls tend ever-growing fungal blooms in her honor."
+   ]
+  ],
+  "s": "Demonic lady of rot and spores, seeding worlds with mind-thralling fungus.",
+  "t": [
+   "demon-lord",
+   "zuggtmoy",
+   "fungus"
+  ]
+ },
+ "Gnome Gods": {
+  "d": [
+   [
+    "Garl Glittergold",
+    "The watchful protector shields gnomes with trickery, humor, and hidden tunnels."
+   ],
+   [
+    "The Others",
+    "Baervan, Segojan, and Urdlen each guard wilderness, earth, and darker hungers."
+   ]
+  ],
+  "s": "Garl Glittergold and his burrow-pantheon, guarding gnomekind with wit and hidden ways.",
+  "t": [
+   "gnomes",
+   "gods",
+   "garl"
+  ]
+ },
+ "Gnomes": {
+  "d": [
+   [
+    "Burrowers",
+    "Curious, secretive folk of hills and tunnels who prize gems, jokes, and clever craft."
+   ],
+   [
+    "Kinds",
+    "Rock, forest, and deep gnomes each hide differently, but all love wonder."
+   ]
+  ],
+  "s": "Small curious tunnel-folk whose humor, craft, and secrecy keep them safe and delighted.",
+  "t": [
+   "gnomes",
+   "culture",
+   "burrows"
+  ]
+ },
+ "Beholders": {
+  "d": [
+   [
+    "Dreams Made Real",
+    "Each beholder believes itself the perfect form and dreams lesser beholders into being."
+   ],
+   [
+    "Paranoia",
+    "Its alien mind plots against imagined betrayals while its eye rays disintegrate real foes."
+   ],
+   [
+    "Lairs",
+    "Vertical labyrinths of traps, charmed minions, and trophies guard its lonely throne."
+   ]
+  ],
+  "s": "Paranoid floating tyrants whose dreams spawn kin and whose eyes unmake armies.",
+  "t": [
+   "beholders",
+   "aberrations",
+   "volo"
+  ]
+ },
+ "Dangwaru": {
+  "d": [
+   [
+    "The Palace",
+    "A ruined cliffside palace built for a sea goddess, now monster-haunted and overgrown."
+   ],
+   [
+    "Rite",
+    "Young tortles brave its halls as a rite of passage; few return unchanged."
+   ]
+  ],
+  "s": "A fallen seaside palace of the Snout, holy ruin and proving ground of young tortles.",
+  "t": [
+   "dangwaru",
+   "ruin",
+   "snout"
+  ]
+ },
+ "Elemental Evil": {
+  "d": [
+   [
+    "The Threat",
+    "Cults of the Elder Elemental Eye summon princes of fire, water, earth, and air."
+   ],
+   [
+    "Princes",
+    "Olhydra, Yan-C-Bin, Imix, and Ogremoch each promise devastation through their element."
+   ]
+  ],
+  "s": "Ancient cults bent on unleashing elemental princes to drown, burn, and bury the Realms.",
+  "t": [
+   "elemental-evil",
+   "cults",
+   "princes"
+  ]
+ },
+ "Giants of the Realms": {
+  "d": [
+   [
+    "The Ordning",
+    "Giants rank by ordning: storm, cloud, fire, frost, stone, then hill at the bottom."
+   ],
+   [
+    "Annam's Children",
+    "They trace all lines to Annam and dream of restoring lost Ostoria."
+   ],
+   [
+    "Lairs",
+    "Cloud castles, volcanic forges, and glacial halls each breed distinct customs and threats."
+   ]
+  ],
+  "s": "Proud hierarchical giantfolk ranked by the ordning, dreaming of their fallen empire Ostoria.",
+  "t": [
+   "giants",
+   "ordning",
+   "ostoria"
+  ]
+ },
+ "Gnolls": {
+  "d": [
+   [
+    "Demonic Hunger",
+    "Gnolls are Yeenoghu's hyena-spawn, driven by an endless supernatural hunger."
+   ],
+   [
+    "Packs",
+    "War bands strip lands bare, led by fangs of Yeenoghu and bloated devourers."
+   ]
+  ],
+  "s": "Demon-spawned hyena raiders whose bottomless hunger scours whole regions clean.",
+  "t": [
+   "gnolls",
+   "yeenoghu",
+   "demons"
+  ]
+ },
+ "Goblinoids": {
+  "d": [
+   [
+    "Maglubiyet's Host",
+    "Goblins, hobgoblins, and bugbears serve war-god Maglubiyet in brutal legions."
+   ],
+   [
+    "War Camps",
+    "Fortified camps forge them into disciplined armies that swallow borderlands."
+   ]
+  ],
+  "s": "The conquering goblin host: disciplined hobgoblin legions, sneaky goblins, and brutal bugbears.",
+  "t": [
+   "goblinoids",
+   "maglubiyet",
+   "war"
+  ]
+ },
+ "Gods and Pantheons": {
+  "d": [
+   [
+    "Many Gods",
+    "Worlds host overlapping pantheons: racial gods, regional faiths, and cosmic powers."
+   ],
+   [
+    "Using Gods",
+    "Dungeon Masters choose which gods answer prayers and what they demand in return."
+   ]
+  ],
+  "s": "How gods, faiths, and pantheons shape worlds and how DMs wield them in play.",
+  "t": [
+   "gods",
+   "religion",
+   "cosmology"
+  ]
+ },
+ "Hags": {
+  "d": [
+   [
+    "Dark Sisterhood",
+    "Hags gather in covens of three, weaving curses that blight families for generations."
+   ],
+   [
+    "Kinds",
+    "Night, green, sea, and bheur hags each haunt different wilds with distinct cruelties."
+   ],
+   [
+    "Lairs",
+    "Twisted huts and fey crossings hide their bargains, sacrifices, and stolen children."
+   ]
+  ],
+  "s": "Coven-bound crones whose ancient curses and bargains rot lives and bloodlines.",
+  "t": [
+   "hags",
+   "covens",
+   "fey"
+  ]
+ },
+ "Imix": {
+  "d": [
+   [
+    "Prince of Fire",
+    "Imix the Fire Lord dreams of a world consumed in endless flame."
+   ],
+   [
+    "Cult",
+    "His Eternal Flame cultists burn villages as offerings to their cinder prince."
+   ]
+  ],
+  "s": "Elemental Prince of Evil Fire, a living inferno worshipped by ash-bringing cultists.",
+  "t": [
+   "imix",
+   "fire",
+   "prince"
+  ]
+ },
+ "Kobolds": {
+  "d": [
+   [
+    "Little Dragons",
+    "Kobolds revere dragons, digging warrens and traps to serve and emulate them."
+   ],
+   [
+    "Cunning",
+    "Weak alone, they overwhelm foes with tunnels, ambushes, and fanatical numbers."
+   ]
+  ],
+  "s": "Trap-digging dragon-worshippers whose cowardice turns to fanatical courage in the pack.",
+  "t": [
+   "kobolds",
+   "dragons",
+   "traps"
+  ]
+ },
+ "Mind Flayers": {
+  "d": [
+   [
+    "Scourge of Worlds",
+    "Illithids fled a fallen future empire, now scheming to restore dominion over minds."
+   ],
+   [
+    "Colonies",
+    "Elder-brain-led colonies enslave thralls, farm brains, and plot across the planes."
+   ],
+   [
+    "Ceremorphosis",
+    "Tadpoles hollow out hosts, transforming victims into new mind flayers."
+   ]
+  ],
+  "s": "Brain-devouring illithids rebuilding a lost empire of thralls under their elder brains.",
+  "t": [
+   "mind-flayers",
+   "illithids",
+   "colonies"
+  ]
+ },
+ "Ogremoch": {
+  "d": [
+   [
+    "Prince of Earth",
+    "Ogremoch the Stone Tyrant grinds kingdoms beneath avalanches and quakes."
+   ],
+   [
+    "Cult",
+    "His Black Earth cultists topple keeps and bury the surface world."
+   ]
+  ],
+  "s": "Elemental Prince of Evil Earth, a mountain of malice worshipped by quake-bringing cultists.",
+  "t": [
+   "ogremoch",
+   "earth",
+   "prince"
+  ]
+ },
+ "Olhydra": {
+  "d": [
+   [
+    "Princess of Water",
+    "Olhydra the Crushing Wave dreams of drowning the world in endless ocean."
+   ],
+   [
+    "Cult",
+    "Her Crushing Wave cultists flood valleys and sacrifice sailors to the deep."
+   ]
+  ],
+  "s": "Elemental Princess of Evil Water, a drowning tide worshipped by flood-bringing cultists.",
+  "t": [
+   "olhydra",
+   "water",
+   "princess"
+  ]
+ },
+ "Orcs": {
+  "d": [
+   [
+    "Godsworn",
+    "Orcs live under Gruumsh's curse, sworn to endless war against elves and all rivals."
+   ],
+   [
+    "Strongholds",
+    "Tribal strongholds breed warriors who raid to prove strength and feed the horde."
+   ]
+  ],
+  "s": "War-driven tribes bound to Gruumsh's wrath, raiding to prove strength and claim the world.",
+  "t": [
+   "orcs",
+   "gruumsh",
+   "tribes"
+  ]
+ },
+ "Sigil, the City of Doors": {
+  "d": [
+   [
+    "The Cage",
+    "A torus city floating above the Spire, pierced by portals to everywhere."
+   ],
+   [
+    "The Lady",
+    "The silent Lady of Pain bars gods and keeps Sigil's uneasy neutrality."
+   ]
+  ],
+  "s": "The portal-city at reality's center, neutral ground ruled by the enigmatic Lady of Pain.",
+  "t": [
+   "sigil",
+   "portals",
+   "planes"
+  ]
+ },
+ "The Abyss": {
+  "d": [
+   [
+    "Infinite Depths",
+    "Endless demon-haunted layers spiral down, each more horrific than the last."
+   ],
+   [
+    "Demon Lords",
+    "Rival princes rule layers and hurl hordes at each other and the Blood War."
+   ]
+  ],
+  "s": "The infinite chaotic pit of demons, spawning endless horror across its countless layers.",
+  "t": [
+   "abyss",
+   "demons",
+   "planes"
+  ]
+ },
+ "The Astral Plane": {
+  "d": [
+   [
+    "Silver Void",
+    "A timeless silver expanse where travelers' minds project and dead gods drift."
+   ],
+   [
+    "Travel",
+    "Color pools and astral projection carry voyagers to the Outer Planes."
+   ]
+  ],
+  "s": "The timeless silver void between worlds, road to the Outer Planes and graveyard of gods.",
+  "t": [
+   "astral",
+   "travel",
+   "planes"
+  ]
+ },
+ "The Ethereal Plane": {
+  "d": [
+   [
+    "Mist Between",
+    "Foggy borderlands overlap the Material Plane, hiding ghosts and phase spiders."
+   ],
+   [
+    "Travel",
+    "Its Deep reaches touch the Inner Planes, letting clever travelers slip between worlds."
+   ]
+  ],
+  "s": "The misty veil beside the material world, haunt of ghosts and shortcut to the elements.",
+  "t": [
+   "ethereal",
+   "ghosts",
+   "planes"
+  ]
+ },
+ "The Feywild": {
+  "d": [
+   [
+    "Mirror Bright",
+    "A luminous echo of the world where emotion warps the wilds and archfey rule."
+   ],
+   [
+    "Danger",
+    "Its beauty enslaves: time, memory, and bargains all twist against unwary visitors."
+   ]
+  ],
+  "s": "The bright enchanted echo of the world, beautiful, capricious, and perilous to mortals.",
+  "t": [
+   "feywild",
+   "fey",
+   "planes"
+  ]
+ },
+ "The Inner Planes": {
+  "d": [
+   [
+    "Raw Elements",
+    "Four elemental planes of Air, Earth, Fire, and Water surround a churning Elemental Chaos."
+   ],
+   [
+    "Hazard",
+    "Unprotected travelers burn, drown, crush, or dissolve within heartbeats."
+   ]
+  ],
+  "s": "The raw elemental foundations of reality: four planes and the chaos where they collide.",
+  "t": [
+   "inner-planes",
+   "elements",
+   "planes"
+  ]
+ },
+ "The Material Plane": {
+  "d": [
+   [
+    "Nexus",
+    "The natural world where mortals live, touched by every other plane."
+   ],
+   [
+    "Echoes",
+    "The Feywild and Shadowfell mirror it; most campaigns begin and end here."
+   ]
+  ],
+  "s": "The mortal world at the multiverse's heart, where all planar forces meet in ordinary life.",
+  "t": [
+   "material-plane",
+   "mortals",
+   "planes"
+  ]
+ },
+ "The Multiverse": {
+  "d": [
+   [
+    "Many Worlds",
+    "Countless worlds and planes form the D&D cosmos, linked by magic and mystery."
+   ],
+   [
+    "Models",
+    "Sages picture it as the Great Wheel, the World Tree, or the World Axis."
+   ]
+  ],
+  "s": "The full D&D cosmos of worlds and planes, framed by rival sage-models like the Great Wheel.",
+  "t": [
+   "multiverse",
+   "cosmology",
+   "planes"
+  ]
+ },
+ "The Nine Hells": {
+  "d": [
+   [
+    "Nine Layers",
+    "From Avernus to Nessus, devils torment souls and muster for the Blood War."
+   ],
+   [
+    "Contracts",
+    "Archdevils trade power for signatures, harvesting mortals layer by layer."
+   ]
+  ],
+  "s": "The lawful-evil prison-plane of devils, a nine-layered engine of torment and contracts.",
+  "t": [
+   "nine-hells",
+   "devils",
+   "planes"
+  ]
+ },
+ "The Outer Planes": {
+  "d": [
+   [
+    "Belief Made Real",
+    "Sixteen alignment-planes embody every shade of good, evil, law, and chaos."
+   ],
+   [
+    "Powers",
+    "Gods dwell here, and mortal souls journey here after death for judgment."
+   ]
+  ],
+  "s": "Sixteen planes of alignment and afterlife, home to gods and the judged dead.",
+  "t": [
+   "outer-planes",
+   "gods",
+   "afterlife"
+  ]
+ },
+ "The Shadowfell": {
+  "d": [
+   [
+    "Mirror Dark",
+    "A bleak echo of the world where sorrow pools and the Raven Queen reigns."
+   ],
+   [
+    "Danger",
+    "Despair clings; undead and worse stalk its gray wastes."
+   ]
+  ],
+  "s": "The grim shadow-echo of the world, steeped in sorrow and ruled by the Raven Queen.",
+  "t": [
+   "shadowfell",
+   "undead",
+   "planes"
+  ]
+ },
+ "The Snout of Omgar": {
+  "d": [
+   [
+    "The Island",
+    "A Chultan isle cut off by upheaval, where tortles built a quiet haven."
+   ],
+   [
+    "History",
+    "Tortles sheltered shipwrecked strangers, then watched a sea-goddess cult rise and fall."
+   ]
+  ],
+  "s": "A remote Chultan island haven of the tortles, shaped by shipwrecks and a fallen goddess cult.",
+  "t": [
+   "snout",
+   "chult",
+   "island"
+  ]
+ },
+ "Tortle Customs and Beliefs": {
+  "d": [
+   [
+    "Wanderlust",
+    "Young tortles roam far to test themselves, returning home to raise families."
+   ],
+   [
+    "Faith",
+    "They honor kindly gods of sun and sea, valuing hospitality and simple courage."
+   ]
+  ],
+  "s": "Tortle life of wandering youth, hospitable adulthood, and reverence for sun, sea, and kin.",
+  "t": [
+   "tortles",
+   "customs",
+   "beliefs"
+  ]
+ },
+ "Tortle Guides": {
+  "d": [
+   [
+    "Helpers",
+    "Three veteran tortle guides aid jungle expeditions with lore, muscle, and steady calm."
+   ],
+   [
+    "Role",
+    "They serve parties exploring Chult and the Snout as wilderness guides and guards."
+   ]
+  ],
+  "s": "Veteran tortle wilderness guides for hire in Chult, wise in jungle ways and monster lore.",
+  "t": [
+   "tortles",
+   "npcs",
+   "guides"
+  ]
+ },
+ "Yan-C-Bin": {
+  "d": [
+   [
+    "Prince of Air",
+    "Yan-C-Bin the Howling Hatred scours the earth with endless storms."
+   ],
+   [
+    "Cult",
+    "His Howling Hatred cultists raze steadings with wind, lightning, and flying terror."
+   ]
+  ],
+  "s": "Elemental Prince of Evil Air, a storm of malice worshipped by sky-reaving cultists.",
+  "t": [
+   "yan-c-bin",
+   "air",
+   "prince"
+  ]
+ },
+ "Yuan-ti": {
+  "d": [
+   [
+    "Snake People",
+    "Serpent cultists breed toward reptilian perfection, shedding human weakness."
+   ],
+   [
+    "Merrshaulk",
+    "They serve the sleeping serpent god, sacrificing captives to hasten his return."
+   ],
+   [
+    "Society",
+    "Abominations rule; purebloods infiltrate human cities as spies and agents."
+   ]
+  ],
+  "s": "Serpentfolk breeding toward cold perfection, infiltrating cities for their sleeping god.",
+  "t": [
+   "yuan-ti",
+   "serpents",
+   "infiltration"
+  ]
+ }
+}

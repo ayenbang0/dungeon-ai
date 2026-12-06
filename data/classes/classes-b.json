@@ -1,0 +1,3769 @@
+{
+ "unit": "classes-b",
+ "category": "classes",
+ "books": [
+  "player-s-handbook",
+  "wayfinders-guide-to-eberron",
+  "tasha-s-cauldron-of-everything"
+ ],
+ "expected": [
+  "Artificer",
+  "Paladin",
+  "Ranger",
+  "Rogue",
+  "Sorcerer",
+  "Warlock",
+  "Wizard"
+ ],
+ "entries": [
+  {
+   "name": "Artificer",
+   "hitDie": 8,
+   "primaryAbilities": [
+    "int"
+   ],
+   "savingThrows": [
+    "con",
+    "int"
+   ],
+   "armorProficiencies": [
+    "Light armor",
+    "medium armor",
+    "shields"
+   ],
+   "weaponProficiencies": [
+    "Simple weapons"
+   ],
+   "toolProficiencies": [
+    "Thieves' tools",
+    "Tinker's tools",
+    "One type of artisan's tools"
+   ],
+   "skillChoices": {
+    "count": 2,
+    "from": [
+     "Arcana",
+     "History",
+     "Investigation",
+     "Medicine",
+     "Nature",
+     "Perception",
+     "Sleight of Hand"
+    ]
+   },
+   "startingEquipment": [
+    "A light crossbow and 20 bolts",
+    "Studded leather armor or scale mail",
+    "Thieves' tools and a dungeoneer's pack",
+    "Any two simple weapons of your choice"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Magical Tinkering",
+     "text": "Touch a Tiny nonmagical object to grant it one property: shed light, deliver a short recorded message, emit a static image, or produce an odor or sound. Affect a number of objects equal to your Intelligence modifier at once."
+    },
+    {
+     "level": 1,
+     "name": "Spellcasting",
+     "text": "Cast artificer spells using Intelligence, preparing Intelligence modifier plus half your level from the full list after a long rest. Ritual-tagged prepared spells work as rituals; use thieves' or artisan's tools as a focus."
+    },
+    {
+     "level": 2,
+     "name": "Infuse Item",
+     "text": "Infuse nonmagical objects with fourteen known infusions, up to twelve by 18th level: Armor of Magical Strength, Boots of the Winding Path, Enhanced Arcane Focus, Enhanced Defense, Enhanced Weapon, Homunculus Servant, Mind Sharpener, Radiant Weapon, Repeating Shot, Replicate Magic Item, Repulsion Shield, Resistant Armor, Returning Weapon, Spell-Refueling Ring. Infused items limited from two to six."
+    },
+    {
+     "level": 3,
+     "name": "Artificer Specialist",
+     "text": "Specialize as an Alchemist, Armorer, Artillerist, or Battle Smith, gaining subclass features at 3rd, 5th, 9th, and 15th level."
+    },
+    {
+     "level": 3,
+     "name": "The Right Tool for the Job",
+     "text": "While holding thieves' or artisan's tools, magically create one set of artisan's tools in an unoccupied space within 5 feet. It vanishes if you conjure another set."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 6,
+     "name": "Tool Expertise",
+     "text": "Double your proficiency bonus for any ability check made with a tool you are proficient with."
+    },
+    {
+     "level": 7,
+     "name": "Flash of Genius",
+     "text": "As a reaction, add your Intelligence modifier to a check or saving throw by you or a creature within 30 feet. Usable Intelligence modifier times per long rest."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 10,
+     "name": "Magic Item Adept",
+     "text": "Attune to up to four magic items at once. Craft common and uncommon magic items in a quarter of the time for half the cost."
+    },
+    {
+     "level": 11,
+     "name": "Spell-Storing Item",
+     "text": "Store a 1st- or 2nd-level spell with a 1-action casting time in an object. Creatures holding it can cast the stored spell with an action, up to twice your Intelligence modifier times before it fades."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 14,
+     "name": "Magic Item Savant",
+     "text": "Attune to up to five magic items at once. Ignore class, race, spell, and level requirements for attuning to or using a magic item."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 18,
+     "name": "Magic Item Master",
+     "text": "Attune to up to six magic items at once."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Soul of Artifice",
+     "text": "Gain a +1 bonus to all saving throws per magic item you are attuned to. When you would die, end one infusion to drop to 1 hit point instead."
+    }
+   ],
+   "subclassLevel": 3,
+   "subclassTitle": "Artificer Specialist",
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Features",
+     "Infusions Known",
+     "Infused Items",
+     "Cantrips Known",
+     "1st",
+     "2nd",
+     "3rd",
+     "4th",
+     "5th"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Magical Tinkering, Spellcasting",
+      "—",
+      "—",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "2nd",
+      "+2",
+      "Infuse Item",
+      "4",
+      "2",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "3rd",
+      "+2",
+      "Artificer Specialist, The Right Tool for the Job",
+      "4",
+      "2",
+      "2",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "4th",
+      "+2",
+      "Ability Score Improvement",
+      "4",
+      "2",
+      "2",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "5th",
+      "+3",
+      "Artificer Specialist feature",
+      "4",
+      "2",
+      "2",
+      "4",
+      "2",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "6th",
+      "+3",
+      "Tool Expertise",
+      "6",
+      "3",
+      "2",
+      "4",
+      "2",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "7th",
+      "+3",
+      "Flash of Genius",
+      "6",
+      "3",
+      "2",
+      "4",
+      "3",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "8th",
+      "+3",
+      "Ability Score Improvement",
+      "6",
+      "3",
+      "2",
+      "4",
+      "3",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "9th",
+      "+4",
+      "Artificer Specialist feature",
+      "6",
+      "3",
+      "2",
+      "4",
+      "3",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "10th",
+      "+4",
+      "Magic Item Adept",
+      "8",
+      "4",
+      "3",
+      "4",
+      "3",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "11th",
+      "+4",
+      "Spell-Storing Item",
+      "8",
+      "4",
+      "3",
+      "4",
+      "3",
+      "3",
+      "0",
+      "0"
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement",
+      "8",
+      "4",
+      "3",
+      "4",
+      "3",
+      "3",
+      "0",
+      "0"
+     ],
+     [
+      "13th",
+      "+5",
+      "—",
+      "8",
+      "4",
+      "3",
+      "4",
+      "3",
+      "3",
+      "1",
+      "0"
+     ],
+     [
+      "14th",
+      "+5",
+      "Magic Item Savant",
+      "10",
+      "5",
+      "4",
+      "4",
+      "3",
+      "3",
+      "1",
+      "0"
+     ],
+     [
+      "15th",
+      "+5",
+      "Artificer Specialist feature",
+      "10",
+      "5",
+      "4",
+      "4",
+      "3",
+      "3",
+      "2",
+      "0"
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement",
+      "10",
+      "5",
+      "4",
+      "4",
+      "3",
+      "3",
+      "2",
+      "0"
+     ],
+     [
+      "17th",
+      "+6",
+      "—",
+      "10",
+      "5",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1"
+     ],
+     [
+      "18th",
+      "+6",
+      "Magic Item Master",
+      "12",
+      "6",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement",
+      "12",
+      "6",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2"
+     ],
+     [
+      "20th",
+      "+6",
+      "Soul of Artifice",
+      "12",
+      "6",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2"
+     ]
+    ]
+   },
+   "summary": "A master of magical invention who channels arcane power through tools and crafted items. Infuse mundane objects with magic, support allies with genius and gadgets, and wield more magic items than anyone. Durable, clever, and endlessly prepared.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 10
+   },
+   "spellcasting": {
+    "ability": "int",
+    "kind": "half",
+    "prepared": true,
+    "ritualCasting": true,
+    "focus": "Artisan's tools or thieves' tools",
+    "cantripsKnown": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "slotsByLevel": [
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      2,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      2,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      1,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      1,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      2,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      2,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Paladin",
+   "hitDie": 10,
+   "primaryAbilities": [
+    "str",
+    "cha"
+   ],
+   "savingThrows": [
+    "wis",
+    "cha"
+   ],
+   "armorProficiencies": [
+    "All armor",
+    "shields"
+   ],
+   "weaponProficiencies": [
+    "Simple weapons",
+    "martial weapons"
+   ],
+   "toolProficiencies": [
+    "None"
+   ],
+   "skillChoices": {
+    "count": 2,
+    "from": [
+     "Athletics",
+     "Insight",
+     "Intimidation",
+     "Medicine",
+     "Persuasion",
+     "Religion"
+    ]
+   },
+   "startingEquipment": [
+    "(a) a martial weapon and a shield or (b) two martial weapons",
+    "(a) five javelins or (b) any simple melee weapon",
+    "(a) a priest's pack or (b) an explorer's pack",
+    "Chain mail and a holy symbol"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Divine Sense",
+     "text": "Sense celestials, fiends, and undead within 60 feet unless behind total cover, and detect consecrated or desecrated places and objects. Usable 1 plus Charisma modifier times per long rest."
+    },
+    {
+     "level": 1,
+     "name": "Lay on Hands",
+     "text": "Draw on a healing pool of 5 times your paladin level in hit points, restored on a long rest. Touch a creature to spend points healing it, or spend 5 to cure one disease or neutralize one poison. No effect on undead or constructs."
+    },
+    {
+     "level": 2,
+     "name": "Fighting Style",
+     "text": "Adopt one combat specialty: Defense for +1 AC in armor, Dueling for +2 damage wielding one melee weapon, Great Weapon Fighting to reroll 1s and 2s with two hands, or Protection to shield an adjacent ally with disadvantage."
+    },
+    {
+     "level": 2,
+     "name": "Spellcasting",
+     "text": "Cast paladin spells using Charisma, preparing Charisma modifier plus half your level from the paladin list after a long rest. Expend slots to cast and regain them on a long rest. Use a holy symbol as a focus."
+    },
+    {
+     "level": 2,
+     "name": "Divine Smite",
+     "text": "When you hit with a melee weapon attack, expend a spell slot to deal +2d8 radiant damage, +1d8 per slot level above 1st to a maximum of 5d8, plus 1d8 against fiends or undead."
+    },
+    {
+     "level": 3,
+     "name": "Divine Health",
+     "text": "Divine magic flowing through you makes you immune to disease."
+    },
+    {
+     "level": 3,
+     "name": "Sacred Oath",
+     "text": "Swear an oath of Devotion, the Ancients, or Vengeance, gaining oath spells plus Channel Divinity options and further oath features at 7th, 15th, and 20th level."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 5,
+     "name": "Extra Attack",
+     "text": "Attack twice instead of once whenever you take the Attack action on your turn."
+    },
+    {
+     "level": 6,
+     "name": "Aura of Protection",
+     "text": "You and friendly creatures within 10 feet add your Charisma modifier to saving throws while you are conscious. Range grows to 30 feet at 18th level."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 10,
+     "name": "Aura of Courage",
+     "text": "You and friendly creatures within 10 feet cannot be frightened while you are conscious. Range grows to 30 feet at 18th level."
+    },
+    {
+     "level": 11,
+     "name": "Improved Divine Smite",
+     "text": "Every melee weapon hit you land deals an extra 1d8 radiant damage."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 14,
+     "name": "Cleansing Touch",
+     "text": "Use an action to end one spell affecting you or one willing creature you touch. Usable Charisma modifier times, minimum once, per long rest."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    }
+   ],
+   "subclassLevel": 3,
+   "subclassTitle": "Sacred Oath",
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Features",
+     "1st",
+     "2nd",
+     "3rd",
+     "4th",
+     "5th"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Divine Sense, Lay on Hands",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "2nd",
+      "+2",
+      "Fighting Style, Spellcasting, Divine Smite",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "3rd",
+      "+2",
+      "Divine Health, Sacred Oath",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "4th",
+      "+2",
+      "Ability Score Improvement",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "5th",
+      "+3",
+      "Extra Attack",
+      "4",
+      "2",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "6th",
+      "+3",
+      "Aura of Protection",
+      "4",
+      "2",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "7th",
+      "+3",
+      "Sacred Oath feature",
+      "4",
+      "3",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "8th",
+      "+3",
+      "Ability Score Improvement",
+      "4",
+      "3",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "9th",
+      "+4",
+      "—",
+      "4",
+      "3",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "10th",
+      "+4",
+      "Aura of Courage",
+      "4",
+      "3",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "11th",
+      "+4",
+      "Improved Divine Smite",
+      "4",
+      "3",
+      "3",
+      "0",
+      "0"
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement",
+      "4",
+      "3",
+      "3",
+      "0",
+      "0"
+     ],
+     [
+      "13th",
+      "+5",
+      "—",
+      "4",
+      "3",
+      "3",
+      "1",
+      "0"
+     ],
+     [
+      "14th",
+      "+5",
+      "Cleansing Touch",
+      "4",
+      "3",
+      "3",
+      "1",
+      "0"
+     ],
+     [
+      "15th",
+      "+5",
+      "Sacred Oath feature",
+      "4",
+      "3",
+      "3",
+      "2",
+      "0"
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement",
+      "4",
+      "3",
+      "3",
+      "2",
+      "0"
+     ],
+     [
+      "17th",
+      "+6",
+      "—",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1"
+     ],
+     [
+      "18th",
+      "+6",
+      "Aura improvements",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2"
+     ],
+     [
+      "20th",
+      "+6",
+      "Sacred Oath feature",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2"
+     ]
+    ]
+   },
+   "summary": "A holy warrior bound by a sacred oath against wickedness. Smite foes with radiant power, heal allies with a blessed touch, and shield companions with protective auras. A durable, charismatic front-line defender.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 83
+   },
+   "spellcasting": {
+    "ability": "cha",
+    "kind": "half",
+    "prepared": true,
+    "focus": "Holy symbol",
+    "slotsByLevel": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      2,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      2,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      1,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      1,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      2,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      2,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Ranger",
+   "hitDie": 10,
+   "primaryAbilities": [
+    "dex",
+    "wis"
+   ],
+   "savingThrows": [
+    "str",
+    "dex"
+   ],
+   "armorProficiencies": [
+    "Light armor",
+    "medium armor",
+    "shields"
+   ],
+   "weaponProficiencies": [
+    "Simple weapons",
+    "martial weapons"
+   ],
+   "toolProficiencies": [
+    "None"
+   ],
+   "skillChoices": {
+    "count": 3,
+    "from": [
+     "Animal Handling",
+     "Athletics",
+     "Insight",
+     "Investigation",
+     "Nature",
+     "Perception",
+     "Stealth",
+     "Survival"
+    ]
+   },
+   "startingEquipment": [
+    "(a) scale mail or (b) leather armor",
+    "(a) two shortswords or (b) two simple melee weapons",
+    "(a) a dungeoneer's pack or (b) an explorer's pack",
+    "A longbow and a quiver of 20 arrows"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Favored Enemy",
+     "text": "Study one foe type: aberrations, beasts, celestials, constructs, dragons, elementals, fey, fiends, giants, monstrosities, oozes, plants, undead, or two humanoid races. Gain advantage tracking and recalling them, plus one of their languages. Choose another at 6th and 14th level."
+    },
+    {
+     "level": 1,
+     "name": "Natural Explorer",
+     "text": "Master one terrain type: ignore difficult terrain, keep your group unlost and well-fed, move stealthily alone at full pace, and double critical travel benefits. Choose more terrains at 6th and 10th level."
+    },
+    {
+     "level": 2,
+     "name": "Fighting Style",
+     "text": "Adopt one specialty: Archery for +2 with ranged attacks, Defense for +1 AC in armor, Dueling for +2 one-handed damage, or Two-Weapon Fighting to add your ability modifier to off-hand damage."
+    },
+    {
+     "level": 2,
+     "name": "Spellcasting",
+     "text": "Cast ranger spells from the ranger list using Wisdom, learning a fixed number shown in the table and swapping one per level. Expend slots and regain them on a long rest."
+    },
+    {
+     "level": 3,
+     "name": "Ranger Archetype",
+     "text": "Emulate the Hunter or the Beast Master, gaining archetype features at 3rd, 7th, 11th, and 15th level."
+    },
+    {
+     "level": 3,
+     "name": "Primeval Awareness",
+     "text": "Expend a spell slot to sense aberrations, celestials, dragons, elementals, fey, fiends, and undead within 1 mile, or 6 miles in favored terrain, for 1 minute per slot level."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 5,
+     "name": "Extra Attack",
+     "text": "Attack twice instead of once whenever you take the Attack action on your turn."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 8,
+     "name": "Land's Stride",
+     "text": "Ignore nonmagical difficult terrain, move through nonmagical plants without harm or impediment, and gain advantage on saves against magically created or manipulated plants."
+    },
+    {
+     "level": 10,
+     "name": "Hide in Plain Sight",
+     "text": "Spend 1 minute camouflaging yourself in natural surroundings, then pressing against a solid surface grants +10 to Stealth checks while you stay still."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 14,
+     "name": "Vanish",
+     "text": "Hide as a bonus action. Nonmagical tracking cannot follow you unless you choose to leave a trail."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 18,
+     "name": "Feral Senses",
+     "text": "Attacking a creature you cannot see imposes no disadvantage, and you sense invisible creatures within 30 feet unless they are hidden from you or you are blinded or deafened."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Foe Slayer",
+     "text": "Once per turn, add your Wisdom modifier to one attack or damage roll against a favored enemy."
+    }
+   ],
+   "subclassLevel": 3,
+   "subclassTitle": "Ranger Archetype",
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Features",
+     "Spells Known",
+     "1st",
+     "2nd",
+     "3rd",
+     "4th",
+     "5th"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Favored Enemy, Natural Explorer",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "2nd",
+      "+2",
+      "Fighting Style, Spellcasting",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "3rd",
+      "+2",
+      "Ranger Archetype, Primeval Awareness",
+      "3",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "4th",
+      "+2",
+      "Ability Score Improvement",
+      "3",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "5th",
+      "+3",
+      "Extra Attack",
+      "4",
+      "4",
+      "2",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "6th",
+      "+3",
+      "Favored Enemy and Natural Explorer improvements",
+      "4",
+      "4",
+      "2",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "7th",
+      "+3",
+      "Ranger Archetype feature",
+      "5",
+      "4",
+      "3",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "8th",
+      "+3",
+      "Ability Score Improvement, Land's Stride",
+      "5",
+      "4",
+      "3",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "9th",
+      "+4",
+      "—",
+      "6",
+      "4",
+      "3",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "10th",
+      "+4",
+      "Natural Explorer improvement, Hide in Plain Sight",
+      "6",
+      "4",
+      "3",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "11th",
+      "+4",
+      "Ranger Archetype feature",
+      "7",
+      "4",
+      "3",
+      "3",
+      "0",
+      "0"
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement",
+      "7",
+      "4",
+      "3",
+      "3",
+      "0",
+      "0"
+     ],
+     [
+      "13th",
+      "+5",
+      "—",
+      "8",
+      "4",
+      "3",
+      "3",
+      "1",
+      "0"
+     ],
+     [
+      "14th",
+      "+5",
+      "Favored Enemy improvement, Vanish",
+      "8",
+      "4",
+      "3",
+      "3",
+      "1",
+      "0"
+     ],
+     [
+      "15th",
+      "+5",
+      "Ranger Archetype feature",
+      "9",
+      "4",
+      "3",
+      "3",
+      "2",
+      "0"
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement",
+      "9",
+      "4",
+      "3",
+      "3",
+      "2",
+      "0"
+     ],
+     [
+      "17th",
+      "+6",
+      "—",
+      "10",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1"
+     ],
+     [
+      "18th",
+      "+6",
+      "Feral Senses",
+      "10",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement",
+      "11",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2"
+     ],
+     [
+      "20th",
+      "+6",
+      "Foe Slayer",
+      "11",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2"
+     ]
+    ]
+   },
+   "summary": "A wilderness warrior who hunts the monsters threatening civilization. Track favored foes across any terrain, strike with bow or twin blades, and wield nature magic. Self-reliant, watchful, and deadly at range or in the wilds.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 90
+   },
+   "spellcasting": {
+    "ability": "wis",
+    "kind": "half",
+    "spellsKnown": [
+     0,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5,
+     5,
+     6,
+     6,
+     7,
+     7,
+     8,
+     8,
+     9,
+     9,
+     10,
+     10,
+     11,
+     11
+    ],
+    "slotsByLevel": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      2,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      2,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      1,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      1,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      2,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      2,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Rogue",
+   "hitDie": 8,
+   "primaryAbilities": [
+    "dex"
+   ],
+   "savingThrows": [
+    "dex",
+    "int"
+   ],
+   "armorProficiencies": [
+    "Light armor"
+   ],
+   "weaponProficiencies": [
+    "Simple weapons",
+    "hand crossbows",
+    "longswords",
+    "rapiers",
+    "shortswords"
+   ],
+   "toolProficiencies": [
+    "Thieves' tools"
+   ],
+   "skillChoices": {
+    "count": 4,
+    "from": [
+     "Acrobatics",
+     "Athletics",
+     "Deception",
+     "Insight",
+     "Intimidation",
+     "Investigation",
+     "Perception",
+     "Performance",
+     "Persuasion",
+     "Sleight of Hand",
+     "Stealth"
+    ]
+   },
+   "startingEquipment": [
+    "(a) a rapier or (b) a shortsword",
+    "(a) a shortbow and quiver of 20 arrows or (b) a shortsword",
+    "(a) a burglar's pack, (b) a dungeoneer's pack, or (c) an explorer's pack",
+    "Leather armor, two daggers, and thieves' tools"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Expertise",
+     "text": "Double your proficiency bonus for two skill or thieves' tools proficiencies of your choice. Choose two more at 6th level."
+    },
+    {
+     "level": 1,
+     "name": "Sneak Attack",
+     "text": "Once per turn, deal extra damage from 1d6 up to 10d6 with a finesse or ranged weapon when you have advantage or an ally stands adjacent to the target."
+    },
+    {
+     "level": 1,
+     "name": "Thieves' Cant",
+     "text": "Know a secret mix of dialect, jargon, and signs that lets you hide messages in normal conversation and understand coded symbols."
+    },
+    {
+     "level": 2,
+     "name": "Cunning Action",
+     "text": "Dash, Disengage, or Hide as a bonus action on your turn."
+    },
+    {
+     "level": 3,
+     "name": "Roguish Archetype",
+     "text": "Adopt the path of the Thief, Assassin, or Arcane Trickster, gaining archetype features at 3rd, 9th, 13th, and 17th level."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 5,
+     "name": "Uncanny Dodge",
+     "text": "Use a reaction to halve the damage of an attack you can see."
+    },
+    {
+     "level": 6,
+     "name": "Expertise",
+     "text": "Double your proficiency bonus for two more skill or thieves' tools proficiencies of your choice."
+    },
+    {
+     "level": 7,
+     "name": "Evasion",
+     "text": "Take no damage on a successful Dexterity save against an area effect, and only half on a failure."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 10,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 11,
+     "name": "Reliable Talent",
+     "text": "Treat any d20 roll of 9 or lower as a 10 on ability checks using a proficient skill or tool."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 14,
+     "name": "Blindsense",
+     "text": "If you can hear, you sense the location of hidden or invisible creatures within 10 feet of you."
+    },
+    {
+     "level": 15,
+     "name": "Slippery Mind",
+     "text": "Your mental discipline grants you proficiency in Wisdom saving throws."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 18,
+     "name": "Elusive",
+     "text": "No attack roll has advantage against you while you are not incapacitated."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Stroke of Luck",
+     "text": "Turn one of your misses into a hit, or one failed ability check into a natural 20. Regain this after a short or long rest."
+    }
+   ],
+   "subclassLevel": 3,
+   "subclassTitle": "Roguish Archetype",
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Sneak Attack",
+     "Features"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Expertise, Sneak Attack, Thieves' Cant",
+      "1d6"
+     ],
+     [
+      "2nd",
+      "+2",
+      "Cunning Action",
+      "1d6"
+     ],
+     [
+      "3rd",
+      "+2",
+      "Roguish Archetype",
+      "2d6"
+     ],
+     [
+      "4th",
+      "+2",
+      "Ability Score Improvement",
+      "2d6"
+     ],
+     [
+      "5th",
+      "+3",
+      "Uncanny Dodge",
+      "3d6"
+     ],
+     [
+      "6th",
+      "+3",
+      "Expertise",
+      "3d6"
+     ],
+     [
+      "7th",
+      "+3",
+      "Evasion",
+      "4d6"
+     ],
+     [
+      "8th",
+      "+3",
+      "Ability Score Improvement",
+      "4d6"
+     ],
+     [
+      "9th",
+      "+4",
+      "Roguish Archetype feature",
+      "5d6"
+     ],
+     [
+      "10th",
+      "+4",
+      "Ability Score Improvement",
+      "5d6"
+     ],
+     [
+      "11th",
+      "+4",
+      "Reliable Talent",
+      "6d6"
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement",
+      "6d6"
+     ],
+     [
+      "13th",
+      "+5",
+      "Roguish Archetype feature",
+      "7d6"
+     ],
+     [
+      "14th",
+      "+5",
+      "Blindsense",
+      "7d6"
+     ],
+     [
+      "15th",
+      "+5",
+      "Slippery Mind",
+      "8d6"
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement",
+      "8d6"
+     ],
+     [
+      "17th",
+      "+6",
+      "Roguish Archetype feature",
+      "9d6"
+     ],
+     [
+      "18th",
+      "+6",
+      "Elusive",
+      "9d6"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement",
+      "10d6"
+     ],
+     [
+      "20th",
+      "+6",
+      "Stroke of Luck",
+      "10d6"
+     ]
+    ]
+   },
+   "summary": "A cunning opportunist who prizes skill, stealth, and precision over brute force. Strike from the shadows with devastating sneak attacks, slip past any lock or trap, and talk your way out of anything. Quick, quiet, and never caught.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 95
+   }
+  },
+  {
+   "name": "Sorcerer",
+   "hitDie": 6,
+   "primaryAbilities": [
+    "cha"
+   ],
+   "savingThrows": [
+    "con",
+    "cha"
+   ],
+   "armorProficiencies": [
+    "None"
+   ],
+   "weaponProficiencies": [
+    "Daggers",
+    "darts",
+    "slings",
+    "quarterstaffs",
+    "light crossbows"
+   ],
+   "toolProficiencies": [
+    "None"
+   ],
+   "skillChoices": {
+    "count": 2,
+    "from": [
+     "Arcana",
+     "Deception",
+     "Insight",
+     "Intimidation",
+     "Persuasion",
+     "Religion"
+    ]
+   },
+   "startingEquipment": [
+    "(a) a light crossbow and 20 bolts or (b) any simple weapon",
+    "(a) a component pouch or (b) an arcane focus",
+    "(a) a dungeoneer's pack or (b) an explorer's pack",
+    "Two daggers"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Spellcasting",
+     "text": "Cast sorcerer spells using Charisma from the fixed spells you know. Expend slots to cast and regain them on a long rest. Use an arcane focus as your casting focus."
+    },
+    {
+     "level": 1,
+     "name": "Sorcerous Origin",
+     "text": "Draw innate magic from a Draconic Bloodline or Wild Magic, granting origin features at 1st, 6th, 14th, and 18th level."
+    },
+    {
+     "level": 2,
+     "name": "Font of Magic",
+     "text": "Tap a pool of sorcery points equal to your level. As a bonus action, convert points into a spell slot costing 2, 3, 5, 6, or 7 for 1st through 5th level, or sacrifice a slot to gain points equal to its level."
+    },
+    {
+     "level": 3,
+     "name": "Metamagic",
+     "text": "Twist spells with two options, three at 10th and four at 17th: Careful, Distant, Empowered, Extended, Heightened, Quickened, Subtle, and Twinned. Apply only one option per casting unless noted."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Sorcerous Restoration",
+     "text": "When you finish a short rest, regain 4 expended sorcery points."
+    }
+   ],
+   "subclassLevel": 1,
+   "subclassTitle": "Sorcerous Origin",
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Sorcery Points",
+     "Features",
+     "Cantrips Known",
+     "Spells Known",
+     "1st",
+     "2nd",
+     "3rd",
+     "4th",
+     "5th",
+     "6th",
+     "7th",
+     "8th",
+     "9th"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Spellcasting, Sorcerous Origin",
+      "—",
+      "4",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "2nd",
+      "+2",
+      "Font of Magic",
+      "2",
+      "4",
+      "3",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "3rd",
+      "+2",
+      "Metamagic",
+      "3",
+      "4",
+      "4",
+      "4",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "4th",
+      "+2",
+      "Ability Score Improvement",
+      "4",
+      "5",
+      "5",
+      "4",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "5th",
+      "+3",
+      "Sorcerous Origin feature",
+      "5",
+      "5",
+      "6",
+      "4",
+      "3",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "6th",
+      "+3",
+      "—",
+      "6",
+      "5",
+      "7",
+      "4",
+      "3",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "7th",
+      "+3",
+      "—",
+      "7",
+      "5",
+      "8",
+      "4",
+      "3",
+      "3",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "8th",
+      "+3",
+      "Ability Score Improvement",
+      "8",
+      "5",
+      "9",
+      "4",
+      "3",
+      "3",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "9th",
+      "+4",
+      "—",
+      "9",
+      "5",
+      "10",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "10th",
+      "+4",
+      "Metamagic",
+      "10",
+      "6",
+      "11",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "11th",
+      "+4",
+      "—",
+      "11",
+      "6",
+      "12",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement",
+      "12",
+      "6",
+      "12",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "13th",
+      "+5",
+      "—",
+      "13",
+      "6",
+      "13",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "14th",
+      "+5",
+      "Sorcerous Origin feature",
+      "14",
+      "6",
+      "13",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "15th",
+      "+5",
+      "—",
+      "15",
+      "6",
+      "14",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement",
+      "16",
+      "6",
+      "14",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "17th",
+      "+6",
+      "Metamagic",
+      "17",
+      "6",
+      "15",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "18th",
+      "+6",
+      "Sorcerous Origin feature",
+      "18",
+      "6",
+      "15",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement",
+      "19",
+      "6",
+      "15",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "20th",
+      "+6",
+      "Sorcerous Restoration",
+      "20",
+      "6",
+      "15",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "2",
+      "1",
+      "1"
+     ]
+    ]
+   },
+   "summary": "A spellcaster whose magic flows from bloodline, wild chance, or mysterious birthright rather than study. Bend spells with metamagic and fuel them from an inner wellspring of power. Raw, flexible, and explosive arcane talent.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 100
+   },
+   "spellcasting": {
+    "ability": "cha",
+    "kind": "full",
+    "focus": "Arcane focus",
+    "cantripsKnown": [
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "spellsKnown": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     12,
+     13,
+     13,
+     14,
+     14,
+     15,
+     15,
+     15,
+     15
+    ],
+    "slotsByLevel": [
+     [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Warlock",
+   "hitDie": 8,
+   "primaryAbilities": [
+    "cha"
+   ],
+   "savingThrows": [
+    "wis",
+    "cha"
+   ],
+   "armorProficiencies": [
+    "Light armor"
+   ],
+   "weaponProficiencies": [
+    "Simple weapons"
+   ],
+   "toolProficiencies": [
+    "None"
+   ],
+   "skillChoices": {
+    "count": 2,
+    "from": [
+     "Arcana",
+     "Deception",
+     "History",
+     "Intimidation",
+     "Investigation",
+     "Nature",
+     "Religion"
+    ]
+   },
+   "startingEquipment": [
+    "(a) a light crossbow and 20 bolts or (b) any simple weapon",
+    "(a) a component pouch or (b) an arcane focus",
+    "(a) a scholar's pack or (b) a dungeoneer's pack",
+    "Leather armor, any simple weapon, and two daggers"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Otherworldly Patron",
+     "text": "Strike a bargain with the Archfey, the Fiend, or the Great Old One, gaining patron features at 1st, 6th, 10th, and 14th level."
+    },
+    {
+     "level": 1,
+     "name": "Pact Magic",
+     "text": "Cast warlock spells using Charisma from the fixed spells you know. Your few slots always cast at your slot level and return on a short or long rest. Use an arcane focus."
+    },
+    {
+     "level": 2,
+     "name": "Eldritch Invocations",
+     "text": "Learn two forbidden invocations, up to eight by 18th level: Agonizing Blast, Armor of Shadows, Beast Speech, Beguiling Influence, Book of Ancient Secrets, Devil's Sight, Eldritch Sight, Eldritch Spear, Eyes of the Rune Keeper, Fiendish Vigor, Gaze of Two Minds, Mask of Many Faces, Master of Myriad Forms, Mire the Mind, Misty Visions, One with Shadows, Otherworldly Leap, Repelling Blast, Visions of Distant Realms, Whispers of the Grave, Witch Sight. Some demand a level or pact boon; exchange one each level."
+    },
+    {
+     "level": 3,
+     "name": "Pact Boon",
+     "text": "Receive a gift from your patron: a familiar with the Pact of the Chain, a bound weapon with the Pact of the Blade, or a magical Book of Shadows with the Pact of the Tome."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 11,
+     "name": "Mystic Arcanum",
+     "text": "Learn one 6th-level warlock spell, plus one 7th-level at 13th, one 8th-level at 15th, and one 9th-level at 17th. Cast each once per long rest without a slot."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Eldritch Master",
+     "text": "Spend 1 minute entreating your patron to regain all expended spell slots. Usable once per long rest."
+    }
+   ],
+   "subclassLevel": 1,
+   "subclassTitle": "Otherworldly Patron",
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Features",
+     "Cantrips Known",
+     "Spells Known",
+     "Spell Slots",
+     "Slot Level",
+     "Invocations Known"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Otherworldly Patron, Pact Magic",
+      "2",
+      "2",
+      "1",
+      "1st",
+      "—"
+     ],
+     [
+      "2nd",
+      "+2",
+      "Eldritch Invocations",
+      "2",
+      "3",
+      "2",
+      "1st",
+      "2"
+     ],
+     [
+      "3rd",
+      "+2",
+      "Pact Boon",
+      "2",
+      "4",
+      "2",
+      "2nd",
+      "2"
+     ],
+     [
+      "4th",
+      "+2",
+      "Ability Score Improvement",
+      "3",
+      "5",
+      "2",
+      "2nd",
+      "2"
+     ],
+     [
+      "5th",
+      "+3",
+      "—",
+      "3",
+      "6",
+      "2",
+      "3rd",
+      "3"
+     ],
+     [
+      "6th",
+      "+3",
+      "Otherworldly Patron feature",
+      "3",
+      "7",
+      "2",
+      "3rd",
+      "3"
+     ],
+     [
+      "7th",
+      "+3",
+      "—",
+      "3",
+      "8",
+      "2",
+      "4th",
+      "4"
+     ],
+     [
+      "8th",
+      "+3",
+      "Ability Score Improvement",
+      "3",
+      "9",
+      "2",
+      "4th",
+      "4"
+     ],
+     [
+      "9th",
+      "+4",
+      "—",
+      "3",
+      "10",
+      "2",
+      "5th",
+      "5"
+     ],
+     [
+      "10th",
+      "+4",
+      "Otherworldly Patron feature",
+      "4",
+      "10",
+      "2",
+      "5th",
+      "5"
+     ],
+     [
+      "11th",
+      "+4",
+      "Mystic Arcanum (6th level)",
+      "4",
+      "11",
+      "3",
+      "5th",
+      "5"
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement",
+      "4",
+      "11",
+      "3",
+      "5th",
+      "6"
+     ],
+     [
+      "13th",
+      "+5",
+      "Mystic Arcanum (7th level)",
+      "4",
+      "12",
+      "3",
+      "5th",
+      "6"
+     ],
+     [
+      "14th",
+      "+5",
+      "Otherworldly Patron feature",
+      "4",
+      "12",
+      "3",
+      "5th",
+      "6"
+     ],
+     [
+      "15th",
+      "+5",
+      "Mystic Arcanum (8th level)",
+      "4",
+      "13",
+      "3",
+      "5th",
+      "7"
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement",
+      "4",
+      "13",
+      "3",
+      "5th",
+      "7"
+     ],
+     [
+      "17th",
+      "+6",
+      "Mystic Arcanum (9th level)",
+      "4",
+      "14",
+      "4",
+      "5th",
+      "7"
+     ],
+     [
+      "18th",
+      "+6",
+      "—",
+      "4",
+      "14",
+      "4",
+      "5th",
+      "8"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement",
+      "4",
+      "15",
+      "4",
+      "5th",
+      "8"
+     ],
+     [
+      "20th",
+      "+6",
+      "Eldritch Master",
+      "4",
+      "15",
+      "4",
+      "5th",
+      "8"
+     ]
+    ]
+   },
+   "summary": "A seeker who bargained with an otherworldly patron for arcane power. Blast foes with eldritch might, wield forbidden invocations, and call on your patron's gifts. Mysterious, relentless, and always hungry for secrets.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 106
+   },
+   "spellcasting": {
+    "ability": "cha",
+    "kind": "pact",
+    "focus": "Arcane focus",
+    "cantripsKnown": [
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "spellsKnown": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     10,
+     11,
+     11,
+     12,
+     12,
+     13,
+     13,
+     14,
+     14,
+     15,
+     15
+    ],
+    "slotsByLevel": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Wizard",
+   "hitDie": 6,
+   "primaryAbilities": [
+    "int"
+   ],
+   "savingThrows": [
+    "int",
+    "wis"
+   ],
+   "armorProficiencies": [
+    "None"
+   ],
+   "weaponProficiencies": [
+    "Daggers",
+    "darts",
+    "slings",
+    "quarterstaffs",
+    "light crossbows"
+   ],
+   "toolProficiencies": [
+    "None"
+   ],
+   "skillChoices": {
+    "count": 2,
+    "from": [
+     "Arcana",
+     "History",
+     "Insight",
+     "Investigation",
+     "Medicine",
+     "Religion"
+    ]
+   },
+   "startingEquipment": [
+    "(a) a quarterstaff or (b) a dagger",
+    "(a) a component pouch or (b) an arcane focus",
+    "(a) a scholar's pack or (b) an explorer's pack",
+    "A spellbook"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Spellcasting",
+     "text": "Cast wizard spells using Intelligence from spells prepared out of your spellbook: six 1st-level spells plus two per level, preparing Intelligence modifier plus wizard level daily. Cast ritual-tagged book spells as rituals; copy found spells for 2 hours and 50 gp per level. Use an arcane focus."
+    },
+    {
+     "level": 1,
+     "name": "Arcane Recovery",
+     "text": "Once per day on a short rest, recover expended spell slots totaling half your wizard level in levels, none above 5th level."
+    },
+    {
+     "level": 2,
+     "name": "Arcane Tradition",
+     "text": "Dedicate yourself to a school of Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy, or Transmutation, gaining tradition features at 2nd, 6th, 10th, and 14th level."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 18,
+     "name": "Spell Mastery",
+     "text": "Choose one 1st-level and one 2nd-level spell in your book: they are always prepared and castable at their lowest level without a slot."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can exceed 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Signature Spells",
+     "text": "Choose two 3rd-level spells in your book: they are always prepared, and each is castable once without a slot per short rest."
+    }
+   ],
+   "subclassLevel": 2,
+   "subclassTitle": "Arcane Tradition",
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Features",
+     "Cantrips Known",
+     "1st",
+     "2nd",
+     "3rd",
+     "4th",
+     "5th",
+     "6th",
+     "7th",
+     "8th",
+     "9th"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Spellcasting, Arcane Recovery",
+      "3",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "2nd",
+      "+2",
+      "Arcane Tradition",
+      "3",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "3rd",
+      "+2",
+      "—",
+      "3",
+      "4",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "4th",
+      "+2",
+      "Ability Score Improvement",
+      "4",
+      "4",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "5th",
+      "+3",
+      "—",
+      "4",
+      "4",
+      "3",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "6th",
+      "+3",
+      "Arcane Tradition feature",
+      "4",
+      "4",
+      "3",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "7th",
+      "+3",
+      "—",
+      "4",
+      "4",
+      "3",
+      "3",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "8th",
+      "+3",
+      "Ability Score Improvement",
+      "4",
+      "4",
+      "3",
+      "3",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "9th",
+      "+4",
+      "—",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "10th",
+      "+4",
+      "Arcane Tradition feature",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "11th",
+      "+4",
+      "—",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "13th",
+      "+5",
+      "—",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "14th",
+      "+5",
+      "Arcane Tradition feature",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "15th",
+      "+5",
+      "—",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "17th",
+      "+6",
+      "—",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "18th",
+      "+6",
+      "Spell Mastery",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "20th",
+      "+6",
+      "Signature Spells",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "2",
+      "1",
+      "1"
+     ]
+    ]
+   },
+   "summary": "The supreme scholarly magic-user, master of the arcane through study and a well-kept spellbook. Prepare any spell for any problem, ritual-cast from the book, and reshape reality with unmatched breadth. Brilliant, prepared, and endlessly versatile.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 113
+   },
+   "spellcasting": {
+    "ability": "int",
+    "kind": "full",
+    "prepared": true,
+    "ritualCasting": true,
+    "focus": "Arcane focus",
+    "cantripsKnown": [
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "slotsByLevel": [
+     [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+     ]
+    ]
+   }
+  }
+ ]
+}

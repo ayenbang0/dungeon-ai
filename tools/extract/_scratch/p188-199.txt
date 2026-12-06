@@ -1,0 +1,142 @@
+=== PDF 188 ===
+<9.3|28,229> A quick.ling is a small, slender fey, similar to a min- / iature elf with sharp, feral features. Its cold, cruel eyes  / gleam like jewels.
+<9.5|28,263> Live Fast, Die Youn;. Quicklings owe their exis- / tence-and their plight- to the Queen of Air and Dark- / ness, the dread ruler of the Gloaming Court. Once a  / race of lazy and egotistical fey, the creatures that would  / become the quicklings were late in answering the  / queen's summons one time too many. To hasten their  / pace and teach them to mind her will, the queen shrank  / their stature and sped up their 
+<9.3|29,637> Tricks of that sort are hardly the limit of their artful  / malice, however. They don't commit outright murder,  / but quicklings can ruin lives in plenty of other ways:  / stealing an important letter, swiping coins collected for  / the poor, planting a stolen item in someone's bag. Quick- / lings enjoy causing suffering that transcends mere mis- / chief, especially when the blame for their actions falls  / on other
+<6.4|378,82> THEV RACE T .. EMSELVES TO OEATH,
+<12.2|278,412> QUICKLING  / Tiny fey, chaotic evil
+<7.9|277,446> Armor Class 16
+<7.9|278,455> Hit Points 10 (3d4 + 3)  / Speed 120 ft.
+<8.6|285,486> STR  / 4 (-3)  / DEX  / 23 (+6)  / CON  / 13 (+1)  / INT  / 10 (+O)  / WIS  / 12 (+1)
+<7.7|278,518> Skills Acrobatics +8, Sleight of Hand +8, Stealth +8,
+<7.9|278,528> Perception +S  / Senses darkvision 60 ft., passive Perception 15
+<7.7|278,548> Languages Common, Sylvan  / Challenge 1 (200 XP)
+<8.9|278,585> Blurred Movement. Attack rolls against the quickling have dis- / advantage unless the quickling is incapacitated or restrained.
+<8.7|278,612> Evasion. If the quickling is subjected to an effect that allows it  / to make a Dexterity saving throw to take only half damage, it in- / stead takes no damage if it succeeds on the saving throw, and  / only half damage if it fails.
+<8.6|278,662> ACTIONS
+<8.9|278,677> Multiattack. The quickling makes three dagger attacks.
+<8.9|278,692> Dagger. Melee or Ranged Weapon Attack: +8 to hit, reach 5 ft.  / or range 20/60 ft., one target. Hit: 8 (ld4 + 6) piercing damage.
+<6.1|464,100> - / CLMINSTER \,;;J
+<8.3|470,487> CHA  / 7 (-2)
+=== PDF 189 ===
+<15.8|44,29> REDCAP  / A redcap is a homicidal fey creature born of blood lust.  / Redcaps, although small, have formidable strength,  / which they use to hunt and kill without hesitation  / or regret.
+<9.7|43,94> Blood Lust Personified. In the Feywild, or  / where that plane touches the world at a fey  / crossing, if a sentient creature acts on an in- / tense desire for bloodshed, one or more red- / caps might appear where the blood of a slain  / person soaks the ground. At first, new red- / caps look like tiny bloodstained mushrooms  / just pushing their caps out of the soil. When
+<9.3|45,491> Also, some redcaps can sense the being whose mur- / derous acts led to their birth. A redcap might use this  / innate connection to find its creator and make that crea- / ture its first victim. Others seek out their maker to enjoy  / proximity to a kindred spirit. An individual responsible  / for the creation of multiple redcaps at the same site  / could attract the entire group to serve as cohorts, emu- / lating tha
+<13.4|293,367> REDCAP  / Small fey, chaotic evil
+<8.5|292,402> Armor Class 13 (natural armor)  / Hit Points 45 (6d6 + 24)  / Speed 25 ft.
+<7.6|298,443> STR  / 18 (+4)  / DEX  / 13 (+l)  / CON  / 18 (+4)
+<7.9|293,475> Skills Athletics +6, Perception +3
+<7.8|293,485> Senses darkvision 60 ft., passive Perception 13  / Languages Common, Sylvan  / Challenge 3 (700 XP)
+<8.8|293,558> Outsize Strength. While grappling, the redcap is considered  / to be Medium. Also, wielding a heavy weapon doesn't impose  / disadvantage on its attack rolls.
+<8.4|293,599> ACTIONS
+<8.8|293,613> Multiattack. The redcap makes three attacks with its  / wicked sickle.
+<8.8|293,640> Wicked Sickle. Melee Weapon Attack: +6 to hit, reach 5 ft., one  / target. Hit: 9 (2d4 + 4) slashing damage.
+<8.9|293,667> lronbound Pursuit. The redcap moves up to its speed to a crea- / ture it can see and kicks with its iron boots. The target must  / succeed on a DC 14 Dexterity saving throw or take 20 (3dl0 +  / 4) bludgeoning damage and be knocked prone.
+<8.1|486,444> CHA  / 9 (-1)
+=== PDF 194 ===
+<9.5|30,525> Horrid Kidnappers. Tlincallis eat what they kill,  / but they also take some of their prey alive when they  / have new mouths to feed. After using their stingers to  / paralyze victims and their spiked chains to bind them,  / tlincallis take these prisoners back to their encampment  / and tie them to cactus or rock formations. There, vic- / tims wait until the sun sets and the newly hatched young  / emerge from the l
+<8.3|279,348> Large monsirosiiy, neuiral e~il
+<8.0|278,369> Armor Class 1 S (natural armor)  / Hit Points 85 (1 Odl O + 30)  / Speed 40 ft.
+<7.6|284,408> STR  / 16 (+3)  / DEX  / 13 (+1)  / CON  / 16 (+3)
+<7.8|398,410> INT  / 8 (-1)
+<7.8|278,441> Skills Perception +4, Stealth +4, Survival +4  / Senses darkvision 60 ft., passive Perception 13  / Languages Tlincalli  / Challenge S (1,800 XP)
+<8.3|279,502> ACTIONS
+<8.9|279,516> Multiattack. The tlincalli makes two attacks: one with its long- / sword or spiked chain, and one with its sting.
+<8.9|278,542> Longsword. Melee Weapon Attack: +6 to hit, reach S ft., one tar- / get. Hii: 7 (ld8 + 3) slashing damage, or 8 (ldlO + 3) slashing  / damage if used with two hands.
+<9.0|278,580> Spiked Chain. Melee Weapon Attack: +6 to hit, reach 10 ft., one  / target. Hii: 6 (ld6 + 3) piercing damage, and the target is grap-
+<8.3|279,601> pled (escape DC 11) if it is a Large or smaller creature. Until  / this grapple ends, the target is restrained, and the tlincalli can't
+<9.0|279,638> Sting. Melee Weapon Attack: +6 to hit, reach 5 ft., one creature.
+<8.6|279,649> Hit: 6 (1d6 + 3) piercing damage plus 14 (4d6) poison damage,  / and the target must succeed on a DC 14 Constitution saving  / throw or be poisoned for 1 minute. If it fails the saving throw by
+<8.3|279,681> 5 or more, the target is also paralyzed while poisoned. The tar- / get can repeat the saving throw at the end of each of its turns,  / ending the effect on itself on a success.
+<6.9|423,324> §§5¥,
+<8.1|470,410> CHA  / 8 (-1)
+<7.8|432,411> WIS  / 12 (+1)
+=== PDF 195 ===
+<11.0|48,526> 'TRAPPER
+<8.1|49,540> Large monstrosity, unaligned
+<8.0|48,560> Armor Class 13 (natural armor)  / Hit Points 85 (lOdlO + 30)  / Speed 10 ft., climb 10 ft.
+<8.3|54,600> STR  / 17 (+3)  / DEX  / 10 (+O)
+<7.7|49,632> Skills Stealth +2
+<7.7|49,642> Senses blindsight 30 ft., darkvision 60 ft., passive Perception 11  / Languages- / Challenge 3 (700 XP)
+<9.5|295,179> Versatile Camouflage. A trapper can alter the color  / and texture of its outer side to match its surroundings.  / It can blend in with any surface made of stone, earth, or  / wood, masking its presence to any but the most rigorous  / scrutiny. It can't change its texture to that of a grassy  / or snow-covered surface, but it can change its color to  / match and then conceal itself under a thin layer of vege- / tatio
+<8.6|297,613> ACTIONS
+<9.0|297,627> Smother. One Large or smaller creature within 5 feet of the  / trapper must succeed on a DC 14 Dexterity saving throw or
+<8.7|297,648> be grappled (escape DC 14). Until the grapple ends, the target  / takes 17 (4d6 + 3) bludgeoning damage plus 3 (ld6) acid dam- / age at the start of each of its turns. While grappled in this way,  / the target is restrained, blinded, and at risk of suffocating. The  / trapper can smother only one creature at a time.
+=== PDF 196 ===
+<13.4|33,241> VARGOUILLE
+<9.5|34,524> Ghastly Reproduction. Vargouilles that roam free on  / the Material Plane are a dire threat to all creatures, es- / pecially humanoids. Their awful shrieking can paralyze  / other creatures with fear, and such victims are helpless  / to resist a vargouille's accursed kiss.  / ·  / The kiss of a vargouille infects a humanoid with a  / fiendish curse. If allowed to run its course, the curse  / brings about a gruesome t
+<8.5|282,297> Tiny fiend, chaotic evil
+<7.9|282,317> Armor Class 12  / Hit Points 13 (3d4 + 6)  / Speed 5 ft., fly 40 ft.
+<7.8|290,357> STR  / 6 (-2)  / DEX  / 14 (+2)  / CON  / 14 (+2)  / INT  / 4 (-3)
+<8.0|282,389> Damage Resistances cold, fire, lightning  / Damage Immunities poison  / Condition Immunities poisoned
+<7.7|282,420> Senses darkvision 60 ft., passive Perception 8
+<7.8|282,430> Languages understands Abyssal, Infernal, and any languages it
+<8.7|282,440> knew before becoming a vargouille but can't speak  / Challenge l (200 XP)
+<8.3|282,475> ACTIONS
+<9.0|283,488> Bite. Me/ee Weapon Attack: +4 to hit, reach 5 ft., one target.  / Hit: 5 (ld6 + 2) piercing damage plus 10 (3d6) poison damage.
+<8.9|282,637> Stunning Shriek. The vargouille shrieks. Each humanoid and  / beast within 30 feet of the vargouille and able to hear it must  / succeed on a DC 12 Wisdom saving throw or be frightened un- / til the end of the vargouille's next turn. While frightened in this  / way, a target is stunned. If a target's saving throw is successful  / or the effect ends for it, the target is immune to the Stunning  / Shriek of all vargoui
+<8.1|474,359> CHA  / 2 (-4)
+<7.9|437,359> WIS  / 7 (-2)
+=== PDF 197 ===
+<14.0|48,107> VEGEPYGMIES
+<9.3|49,236> Although they prefer to eat fresh meat, bone, and  / blood, vegepygmies can absorb nutrients from soil and  / many sorts of organic matter, meaning that they rarely  / go hungry. A vegepygmy can hiss and make other noises  / by forcing air through its mouth, but it can't speak in a  / conventional sense. Among themselves, vegepygmies  / communicate by hissing, gestures, and rhythmic tap- / ping on the body. Vegepygmi
+<8.1|59,432> Any creature that comes within 5 feet of russet mold  / must make a DC 13 Constitution saving throw as the mold  / emits a puff of spores. On a failed save, the creature be- / comes poisoned. While poisoned in this way, the creature  / takes 7 (2d6) poison damage at the start of each of its  / turns, sprouting mold as it takes damage. The creature  / can repeat the saving throw at the end of each of its turns,  / end
+<8.4|59,592> Russet mold can be hard to kill, since weapons and  / most types of damage do it no harm. Effects that deal acid,  / necrotic, or radiant damage kill 1 square foot of russet  / mold per 1 damage dealt. A pound of salt, a gallon of alco- / hol, or a magical effect that cures disease kills russet mold  / in a square area that is 10 feet on a side. Sunlight kills any  / russet mold in the light's area.
+<9.3|297,282> No one knows for sure where russet mold came from.  / One historical account tells of adventurers in a forbid- / ding mountain range discovering russet mold and vege- / pygmies in a peculiar metal dungeon full of stra,nge life.  / Another story says that explorers found russet mold in  / a crater left by a falling star, with vegepygmies infesting  / the dense jungle nearby.
+<11.9|296,376> VEGEPYGMY
+<8.8|298,390> Small plant, neutral
+<8.0|298,410> Armor Class 13 (natural armor)  / Hit Points 9 (2d6 + 2)  / Speed 30 ft.
+<7.8|306,451> STR  / 7 (-2)  / DEX  / 14 (+2)  / CON  / 13 (+1)
+<7.8|418,452> INT  / 6 (-2)  / WIS  / 11 (+O)
+<7.8|298,482> Skills Perception +2, Stealth +4
+<8.0|298,492> Damage Resistances lightning, piercing  / Senses darkvision 60 ft., passive Perception 12  / Languages Vegepygmy  / Challenge 1/4 (50 XP)
+<9.0|298,586> Regeneration. The vegepygmy regains 3 hit points at the start  / of its turn. lf ittakes cold, fire, or necrotic damage, this trait  / doesn't function at the start of the vegepygmy's next turn. The  / vegepygmy dies only if it starts its turn with O hit points and  / doesn't regenerate.
+<8.7|298,648> ACTIONS
+<8.9|298,662> Claws. Melee Weapon Attack: +4 to hit, reach 5 ft., one target.
+<8.9|299,673> Hit: S (1d6 + 2) slashing damage.
+<8.8|298,689> Sling. Ranged Weapon Attack: +4 to hit, range 30/120 ft., one  / target. Hit: 4 (ld4 + 2) bludgeoning damage.
+<8.0|490,452> CHA  / 7 (-2)
+=== PDF 198 ===
+<12.0|37,240> VEGEPYGMY CHIEF
+<8.6|38,254> Small plant, neutral
+<7.9|38,275> Armor Class 14 (natural armor)
+<8.3|38,285> Hit Points 33 (6d6 + 12)  / Speed 30 ft.
+<7.5|44,316> STR  / 14 (+2)  / DEX  / 14 (+2)  / CON  / 14 (+2)
+<7.7|38,347> Skills Perception +3, Stealth +4
+<7.8|38,357> Damage Resistances lightning, piercing  / Senses darkvision 60 ft., passive Perception 13  / Languages Vegepygmy  / Challenge 2 (450 XP)
+<9.0|38,451> Regeneration. The vegepygmy regains 5 hit points at the start  / of its turn. If it takes cold, fire, or necrotic damage, this trait  / doesn't function at the start of the vegepygmy's next turn. The  / vegepygmy dies only if it starts its turn with O hit points and  / doesn't regenerate.
+<8.5|38,513> ACTIONS
+<9.0|38,527> Multiattack. The vegepygmy makes two attacks with its claws  / or two melee attacks with its spear.
+<8.8|38,554> Claws. Melee Weapon Attack: +4 to hit, reach 5 ft., one target.  / Hit: 5 (ld6 + 2) slashing damage.
+<8.9|38,580> Spear. Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or  / range 20/60 ft., one target. Hit: 5 (ld6 + 2) piercing damage, or  / 6 (ld8 + 2) piercing damage if used with two hands to make a  / melee attack.
+<8.3|39,650> Each creature in that area that isn't a plant must succeed on  / a DC 12 Constitution saving throw or be poisoned. While poi- / soned in this way, a target takes 9 (2d8) poison damage at the  / start of each of its turns. A target can repeat the saving throw  / at the end of each of its hlrns, ending the effect on itself on  / a SlJccess.
+<7.9|230,316> CHA  / 9(-1)
+<8.6|287,403> Medium plant, neutral
+<7.9|287,424> Armor Class 14 (natural armor)
+<8.3|287,434> Hit Points 27 (5d8 + 5)  / Speed 30 ft.
+<8.1|406,465> INT  / 2 (-4)
+<7.5|293,465> STR  / 13 (+l)  / DEX  / 12 (+l)  / CON  / 13 (+ 1)
+<7.7|287,496> Skills Perception +4, Stealth +3
+<7.9|287,506> Damage Resistances lightning, piercing  / Senses darkvision 60 ft., passive Perception 14  / Languages - / Challenge l (200 XP)
+<9.0|287,600> Regeneration. The thorny regains 5 hit points at the start of its  / turn. If it takes cold, fire, or necrotic damage, this trait doesn't  / function at the start of the thorny's next turn. The thorny dies  / only if it starts its turn with O hit points and doesn't regenerate.
+<8.7|287,648> Thorny Body. At the start of its turn, the thorny deals 2 (ld4)  / piercing damage to any creature grappling it.
+<8.5|287,678> ACTIONS
+<8.9|288,692> Bite. Melee Weapon Attack: +3 to hit, reach 5 ft., one target.  / Hit: 8 (2d6 + 1) piercing damage.
+<7.9|479,465> CHA  / 6 (-2)
+<7.2|440,466> WIS  / 10 (+O)
+=== PDF 199 ===
+<5.8|130,63> STEADFAST G
+<9.4|50,370> This new body, armored in tough bark and bearing a  / gnarled club and shield, is at once ready to perform its  / duty. The one who performed the ritual sets the wood  / woad to its task, and the creature follows those orders  / unceasingly.
+<9.7|50,425> Pidless Protectors. A wood woad has a hole where  / its heart would be, just as does the body of its former  / self, buried in the earth. Those who become wood  / woads trade their free will and all sense of sentiment  / for supernatural strength and a deathless duty. They  / exist only to protect woodlands and the people who tend  / them. A wood woad's face is void and expressionless,  / except for the motes of ligh
+<8.5|299,285> Medium plant, lawful neutral
+<8.0|299,306> Armor Class 18 (natural armor, shield)
+<8.2|299,316> Hit Points 75 (10d8 + 30)  / Speed 30 ft., climb 30 ft.
+<7.7|304,347> STR  / 18 (+4)  / DEX  / 12 (+1)  / CON  / 16 (+3)  / INT  / 10 (+O)  / WIS  / 13 (+1)
+<7.8|299,378> Skills Athletics +7, Perception +4, Stealth +4  / Damage Vulnerabilities fire  / Damage Resistances bludgeoning, piercing  / Condition Immunities charmed, frightened  / Senses darkvision 60 ft., passive Perception 14  / Languages Sylvan  / Challenge 5 (1,800 XP)
+<8.7|299,464> Magic Club. In the wood woad's hand, its club is magical and  / deals 7 (3d4) extra damage (included in its attacks).
+<9.0|299,529> Regeneration. The wood woad regains 10 hit points at the start  / of its turn ifit is in contact with the ground. If the wood woad  / takes fire damage, this trait doesn't function at the start of the  / wood woad's next turn. The wood woad dies only ifit starts its  / turn with O hit points and doesn't regenerate.
+<8.5|299,588> Tree Stride. Once on each of its turns, the wood woad can use  / 10 feet of its movement to step magically into one living tree  / within 5 feet of it and emerge from a second living tree within  / 60 feet of it that it can see, appearing in an unoccupied space  / within 5 feet of the second tree. Both trees must be Large  / or bigger.
+<8.5|300,660> ACTIONS
+<9.0|300,674> Multiattack. The wood woad makes two attacks with its club.
+<8.7|299,691> Club. Melee Weapon Attack: +7 to hit, reach 5 ft., one target.
+<8.1|300,701> Hit: 14 (4d4 + 4) bludgeoning damage.
+<8.1|491,347> CHA  / 8 (-1)

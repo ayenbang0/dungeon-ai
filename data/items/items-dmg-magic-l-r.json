@@ -1,0 +1,1890 @@
+{
+ "unit": "items-dmg-magic-l-r",
+ "category": "items",
+ "books": [
+  "dungeon-master-s-guide"
+ ],
+ "expected": [
+  "Lantern of revealing",
+  "Lantern of Revealing",
+  "Luck blade",
+  "Luck Blade",
+  "Mace of disruption",
+  "Mace of Disruption",
+  "Mace of Smiting",
+  "Mace of smiting",
+  "Mace of Terror",
+  "Mace of terror",
+  "Mantle of spell resistance",
+  "Mantle of Spell Resistance",
+  "Manual of bodily health",
+  "Manual of Bodily Health",
+  "Manual of Gainful Exercise",
+  "Manual of gainful exercise",
+  "Manual of golems",
+  "Manual of Golems",
+  "Manual of quickness of action",
+  "Manual of Quickness of Action",
+  "Mariner's armor",
+  "Mariner's Armor",
+  "Medallion of Thoughts",
+  "Medallion of thoughts",
+  "Mirror of life trapping",
+  "Mirror of Life Trapping",
+  "Mithral armor",
+  "Mithral Armor",
+  "Moonblade",
+  "Necklace of adaptation",
+  "Necklace of Adaptation",
+  "Necklace of fireballs",
+  "Necklace of Fireballs",
+  "Necklace of prayer beads",
+  "Necklace of Prayer Beads",
+  "Nine lives stealer",
+  "Nine Lives Stealer",
+  "Nolzur's Marvelous Pigments",
+  "Nolzur's marvelous pigments",
+  "Oath bow",
+  "Oathbow",
+  "Oil of etherealness",
+  "Oil of Etherealness",
+  "Oil of Sharpness",
+  "Oil of sharpness",
+  "Oil of slipperiness",
+  "Oil of Slipperiness",
+  "Orb of Dragonkind",
+  "Pearl of Power",
+  "Pearl of power",
+  "Periapt of health",
+  "Periapt of Health",
+  "Periapt of Proof Against Poison",
+  "Periapt of proof against poison",
+  "Periapt of Wound Closure",
+  "Periapt of wound closure",
+  "Philter of love",
+  "Philter of Love",
+  "Pipes of haunting",
+  "Pipes of Haunting",
+  "Pipes of the Sewers",
+  "Pipes of the sewers",
+  "Plate armor of etherealness",
+  "Plate Armor of Etherealness",
+  "Portable hole",
+  "Portable Hole",
+  "Potion of Animal Friendship",
+  "Potion of animal friendship",
+  "Potion of clairvoyance",
+  "Potion of Clairvoyance",
+  "Potion of climbing",
+  "Potion of Climbing",
+  "Potion of cloud giant strength",
+  "Potion of Diminution",
+  "Potion of diminution",
+  "Potion of Fire Breath",
+  "Potion of fire breath",
+  "Potion of fire giant strength",
+  "Potion of Flying",
+  "Potion of frost giant strength",
+  "Potion of gaseous form",
+  "Potion of Gaseous Form",
+  "Potion of Giant Strength",
+  "Potion of greater healing",
+  "Potion of growth",
+  "Potion of Growth",
+  "Potion of Healing",
+  "Potion of healing",
+  "Potion of heroism",
+  "Potion of Heroism",
+  "Potion of hill giant strength",
+  "Potion of Invisibility",
+  "Potion of invisibility",
+  "Potion of Invulnerability",
+  "Potion of longevity",
+  "Potion of Longevity",
+  "Potion of Mind Reading",
+  "Potion of mind reading",
+  "Potion of Poison",
+  "Potion of poison",
+  "Potion of Resistance",
+  "Potion of resistance",
+  "Potion of speed",
+  "Potion of Speed",
+  "Potion of stone giant strength",
+  "Potion of storm giant strength",
+  "Potion of superior healing",
+  "Potion of supreme healing",
+  "Potion of Vitality",
+  "Potion of vitality",
+  "Potion of water breathing",
+  "Potion of Water Breathing",
+  "Quaal's Feather Token",
+  "Quaal's feather token",
+  "Quiver of Ehlonna",
+  "Ring of air elemental command",
+  "Ring of animal influence",
+  "Ring of Animal Influence",
+  "Ring of djinni summoning",
+  "Ring of Djinni Summoning",
+  "Ring of earth elemental command",
+  "Ring of Elemental Command",
+  "Ring of Evasion",
+  "Ring of evasion",
+  "Ring of feather falling",
+  "Ring of Feather Falling",
+  "Ring of fire elemental command",
+  "Ring of free action",
+  "Ring of Free Action",
+  "Ring of Invisibility",
+  "Ring of invisibility",
+  "Ring of Jumping",
+  "Ring of jumping",
+  "Ring of Mind Shielding",
+  "Ring of mind shielding",
+  "Ring of protection",
+  "Ring of Protection",
+  "Ring of regeneration",
+  "Ring of Regeneration",
+  "Ring of Resistance",
+  "Ring of resistance",
+  "Ring of shooting stars",
+  "Ring of Shooting Stars",
+  "Ring of spell storing",
+  "Ring of Spell Storing",
+  "Ring of spell turning",
+  "Ring of Spell Turning",
+  "Ring of swimming",
+  "Ring of Swimming",
+  "Ring of Telekinesis",
+  "Ring of telekinesis",
+  "Ring of the ram",
+  "Ring of the Ram",
+  "Ring of Three Wishes",
+  "Ring of three wishes",
+  "Ring of Warmth",
+  "Ring of warmth",
+  "Ring of water elemental command",
+  "Ring of water walking",
+  "Ring of Water Walking",
+  "Ring of X-ray vision",
+  "Ring of X-ray Vision",
+  "Robe of eyes",
+  "Robe of Eyes",
+  "Robe of scintillating colors",
+  "Robe of Scintillating Colors",
+  "Robe of Stars",
+  "Robe of stars",
+  "Robe of the archmagi",
+  "Robe of the Archmagi",
+  "Robe of useful items",
+  "Robe of Useful Items",
+  "Rod of absorption",
+  "Rod of Absorption",
+  "Rod of Alertness",
+  "Rod of alertness",
+  "Rod of Lordly Might",
+  "Rod of lordly might",
+  "Rod of Resurrection",
+  "Rod of resurrection",
+  "Rod of Rulership",
+  "Rod of rulership",
+  "Rod of security",
+  "Rod of Security",
+  "Rod of the Pact Keeper",
+  "Rod of the pact keeper, + 1",
+  "Rod of the pact keeper, +2",
+  "Rod of the pact keeper, +3",
+  "Rope of climbing",
+  "Rope of Climbing",
+  "Rope of Entanglement",
+  "Rope of entanglement"
+ ],
+ "entries": [
+  {
+   "name": "Lantern of Revealing",
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "magic": {
+    "properties": [
+     {
+      "name": "Revealing light",
+      "text": "Invisible creatures and objects are visible in its 30-foot bright light, plus 30 feet of dim light."
+     },
+     {
+      "name": "Hood",
+      "text": "Lower the hood as an action to cut output to dim light in a 5-foot radius."
+     }
+    ]
+   },
+   "summary": "Hooded lantern that burns 6 hours on a pint of oil. Its bright light exposes invisible creatures and objects.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 179
+   }
+  },
+  {
+   "name": "Luck Blade",
+   "kind": "magic-weapon",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "bonus": 1,
+    "baseItem": "any sword",
+    "properties": [
+     {
+      "name": "Luck",
+      "text": "Reroll one attack, check, or save per dawn with no action; keep the second result."
+     },
+     {
+      "name": "Wish charges",
+      "text": "Holds 1d4 - 1 charges; spend 1 as an action to cast wish. At most one wish between dawns; the property dies with the last charge."
+     }
+    ]
+   },
+   "summary": "Legendary attuned sword granting +1 to attacks, damage, and saves, one free reroll per dawn, and a few wishes.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 179
+   }
+  },
+  {
+   "name": "Mace of Disruption",
+   "kind": "magic-weapon",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "baseItem": "mace",
+    "properties": [
+     {
+      "name": "Disruption",
+      "text": "+2d6 radiant to fiends and undead; at 25 HP or fewer the target must pass DC 15 Wisdom or be destroyed, else frightened of you until your next turn ends."
+     },
+     {
+      "name": "Light",
+      "text": "Held, it sheds 20 feet of bright light plus 20 feet dim."
+     }
+    ]
+   },
+   "summary": "Attuned mace that deals extra radiant damage to fiends and undead and can destroy weakened ones outright.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 179
+   }
+  },
+  {
+   "name": "Mace of Smiting",
+   "kind": "magic-weapon",
+   "rarity": "rare",
+   "magic": {
+    "bonus": 1,
+    "baseItem": "mace",
+    "properties": [
+     {
+      "name": "Construct bane",
+      "text": "Attack and damage bonus rises to +3 against constructs. A natural 20 deals +7 bludgeoning (+14 to constructs); a construct at 25 HP or fewer is destroyed."
+     }
+    ]
+   },
+   "summary": "Plain +1 mace that hits constructs far harder and can smash weakened constructs apart.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 179
+   }
+  },
+  {
+   "name": "Mace of Terror",
+   "kind": "magic-weapon",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "baseItem": "mace",
+    "charges": {
+     "max": 3,
+     "recharge": "1d3 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Wave of terror",
+      "text": "Spend 1 charge as an action; chosen creatures in 30 feet save DC 15 Wisdom or flee you for 1 minute, unable to approach within 30 feet or take reactions, repeating the save each turn."
+     }
+    ]
+   },
+   "summary": "Attuned mace with 3 charges for a 30-foot wave of supernatural fear that hampers movement and reactions.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 180
+   }
+  },
+  {
+   "name": "Mantle of Spell Resistance",
+   "kind": "wondrous",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "summary": "Cloak granting advantage on all saves against spells while attuned.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 180
+   }
+  },
+  {
+   "name": "Manual of Bodily Health",
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "summary": "Enchanted health tome; 48 hours of study over 6 days raises Constitution and its cap by 2, then goes dormant for a century.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 180
+   }
+  },
+  {
+   "name": "Manual of Gainful Exercise",
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "summary": "Enchanted fitness tome; 48 hours of study over 6 days raises Strength and its cap by 2, then goes dormant for a century.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 180
+   }
+  },
+  {
+   "name": "Manual of Golems",
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "magic": {
+    "properties": [
+     {
+      "name": "Golem table",
+      "text": "d20 1-5 clay (30 days, 65,000 gp); 6-17 flesh (60 days, 50,000 gp); 18 iron (120 days, 100,000 gp); 19-20 stone (90 days, 80,000 gp). Book is consumed; ashes animate the obedient golem."
+     },
+     {
+      "name": "Unreadable",
+      "text": "Non-spellcasters attempting it take 6d6 psychic damage."
+     }
+    ]
+   },
+   "summary": "Tome of golem construction for spellcasters with two 5th-level slots; sets type, build time, cost, and binds the finished golem to you.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 180
+   }
+  },
+  {
+   "name": "Manual of Quickness of Action",
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "summary": "Enchanted agility tome; 48 hours of study over 6 days raises Dexterity and its cap by 2, then goes dormant for a century.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 181
+   }
+  },
+  {
+   "name": "Mariner's Armor",
+   "kind": "magic-armor",
+   "rarity": "uncommon",
+   "magic": {
+    "baseItem": "light, medium, or heavy",
+    "properties": [
+     {
+      "name": "Buoyancy",
+      "text": "Swim speed equals walking speed; starting your turn at 0 HP underwater floats you 60 feet toward the surface."
+     }
+    ]
+   },
+   "summary": "Light, medium, or heavy armor granting full swim speed and auto-ascent from drowning depths.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 181
+   }
+  },
+  {
+   "name": "Medallion of Thoughts",
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "1d3 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Thought reading",
+      "text": "Spend 1 charge as an action to cast detect thoughts (save DC 13). Regains 1d3 charges daily at dawn."
+     }
+    ]
+   },
+   "summary": "Attuned medallion with 3 charges for casting detect thoughts at DC 13.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 181
+   }
+  },
+  {
+   "name": "Mirror of Life Trapping",
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "magic": {
+    "properties": [
+     {
+      "name": "Trap reflection",
+      "text": "Activated by command word within 5 feet; non-construct viewers within 30 feet save DC 15 Charisma (advantage if they know its nature) or are imprisoned with their gear. Full mirror frees a random prisoner for each newcomer."
+     },
+     {
+      "name": "Cells and release",
+      "text": "Prisoners do not age and need no sustenance; only planar travel or the second command word frees them. Name a prisoner within 5 feet to speak through the glass."
+     }
+    ]
+   },
+   "summary": "50-pound mirror with twelve fog-filled cells that trap viewers' reflections on a failed Charisma save.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 181
+   }
+  },
+  {
+   "name": "Mithral Armor",
+   "kind": "magic-armor",
+   "rarity": "uncommon",
+   "magic": {
+    "baseItem": "medium or heavy, but not hide"
+   },
+   "summary": "Lightweight mithral medium or heavy armor (not hide) with no Stealth penalty or Strength requirement.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 182
+   }
+  },
+  {
+   "name": "Moonblade",
+   "kind": "sentient",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true,
+    "by": "an elf or half-elf of neutral good alignment"
+   },
+   "magic": {
+    "bonus": 1,
+    "baseItem": "longsword",
+    "properties": [
+     {
+      "name": "Bonded blade",
+      "text": "Serves a single elf or half-elf master; rejection curses checks, attacks, and saves with disadvantage for a day. Carries 1d6 + 1 runes; first is +1, further runes roll on a d100 table up to +3 plus powers like finesse, thrown 20/60, defender, expanded crits, bonus damage dice, blinding flash, spell storing, elfshadow ally, or vorpal edge."
+     },
+     {
+      "name": "Sentience",
+      "text": "Neutral good, Int 12, Wis 10, Cha 12; 120-foot hearing and darkvision; speaks in tingles, visions, and dreams; fanatically loyal to elvenkind."
+     }
+    ]
+   },
+   "summary": "Sentient elven longsword bonding to one neutral-good elf heir, growing from +1 upward as rune masters accumulate.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 217
+   }
+  },
+  {
+   "name": "Necklace of Adaptation",
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Adaptation",
+      "text": "Breathe normally in any environment; advantage on saves against harmful gases, vapors, and dragon breath of that kind."
+     }
+    ]
+   },
+   "summary": "Attuned necklace letting you breathe anywhere and resisting gases, vapors, and inhaled poisons.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 182
+   }
+  },
+  {
+   "name": "Necklace of Fireballs",
+   "kind": "wondrous",
+   "rarity": "rare",
+   "magic": {
+    "properties": [
+     {
+      "name": "Beads",
+      "text": "Detach and throw a bead up to 60 feet as an action for a 3rd-level fireball (DC 15); each extra bead in one throw raises the level by 1."
+     }
+    ]
+   },
+   "summary": "Necklace of 1d6 + 3 beads, each thrown as a fireball that scales when several are hurled together.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 182
+   }
+  },
+  {
+   "name": "Necklace of Prayer Beads",
+   "kind": "wondrous",
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a cleric, druid, or paladin"
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Bead spells",
+      "text": "d20: 1-6 blessing (bless); 7-12 curing (2nd-level cure wounds or lesser restoration); 13-16 favor (greater restoration); 17-18 smiting (branding smite); 19 summons (planar ally); 20 wind walking (wind walk). Uses your save DC; removed beads go inert."
+     }
+    ]
+   },
+   "summary": "Attuned divine necklace with 1d4 + 2 beads, each casting a stored spell as a bonus action once per dawn.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 182
+   }
+  },
+  {
+   "name": "Nine Lives Stealer",
+   "kind": "magic-weapon",
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "bonus": 2,
+    "baseItem": "any sword",
+    "charges": {
+     "max": 9
+    },
+    "properties": [
+     {
+      "name": "Life stealing",
+      "text": "Crit against a sub-100 HP non-construct, non-undead victim forces DC 15 Constitution or instant death; each kill burns 1 charge, and the property dies with the last charge."
+     }
+    ]
+   },
+   "summary": "Attuned +2 sword with up to 9 charges that can instantly slay weakened creatures on a critical hit.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 183
+   }
+  },
+  {
+   "name": "Nolzur's Marvelous Pigments",
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "magic": {
+    "properties": [
+     {
+      "name": "Painting reality",
+      "text": "One pot covers 1,000 square feet (10 minutes per 100). Creations are nonmagical, worth at most 25 gp, and painted energy fizzles harmlessly."
+     }
+    ]
+   },
+   "summary": "1d4 pots of paint that turn two-dimensional art into real three-dimensional objects up to 10,000 cubic feet.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 183
+   }
+  },
+  {
+   "name": "Oathbow",
+   "kind": "magic-weapon",
+   "aliases": [
+    "Oath bow"
+   ],
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "baseItem": "longbow",
+    "properties": [
+     {
+      "name": "Sworn enemy",
+      "text": "Name an attacker as a command phrase; for up to 7 days you have advantage against it, ignore its cover short of total, ignore long-range disadvantage, and deal +3d6 piercing per hit. Other weapons suffer disadvantage while it lives."
+     }
+    ]
+   },
+   "summary": "Attuned longbow that swears vengeance on one enemy at a time, striking it with advantage, ignoring cover, and dealing bonus damage.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 183
+   }
+  },
+  {
+   "name": "Oil of Etherealness",
+   "kind": "potion",
+   "rarity": "rare",
+   "magic": {
+    "properties": [
+     {
+      "name": "Application",
+      "text": "One vial covers a Medium or smaller creature plus gear, one extra vial per larger size; effect equals the etherealness spell for 1 hour."
+     }
+    ]
+   },
+   "summary": "Oil needing 10 minutes to apply; coats its subjects and shifts them into the Ethereal Plane for an hour.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 183
+   }
+  },
+  {
+   "name": "Oil of Sharpness",
+   "kind": "potion",
+   "rarity": "very rare",
+   "summary": "Minute-applied oil making a slashing or piercing weapon or five missiles magical with +3 attacks for an hour.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 184
+   }
+  },
+  {
+   "name": "Oil of Slipperiness",
+   "kind": "potion",
+   "rarity": "uncommon",
+   "magic": {
+    "properties": [
+     {
+      "name": "Two uses",
+      "text": "10-minute application covers a Medium creature for freedom of movement (8 hours); pouring as an action duplicates grease on a 10-foot square for 8 hours."
+     }
+    ]
+   },
+   "summary": "Oil granting 8 hours of freedom of movement when worn, or a 10-foot grease patch when poured.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 184
+   }
+  },
+  {
+   "name": "Orb of Dragonkind",
+   "kind": "artifact",
+   "rarity": "artifact",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 7,
+     "recharge": "1d4 + 3 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Master the orb",
+      "text": "Action gaze plus command word and DC 15 Charisma; failure charms you to it and subjects you to at-will suggestion (DC 18) until attunement ends."
+     },
+     {
+      "name": "Charges and call",
+      "text": "7 charges, regains 1d4 + 3 daily at dawn; casts 5th-level cure wounds (3), daylight (1), death ward (2), scrying (3) at DC 18, plus free detect magic. Action-call lures evil dragons within 40 miles, reusable hourly."
+     },
+     {
+      "name": "Doom",
+      "text": "Carries 2 minor benefits, 1 minor and 1 major detriment; shattered only by disintegrate or one +3 weapon blow."
+     }
+    ]
+   },
+   "summary": "Krynn-forged artifact orb for dominating dragons, casting charged spells, at the mercy of its evil draconic will.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 225
+   }
+  },
+  {
+   "name": "Pearl of Power",
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true,
+    "by": "a spellcaster"
+   },
+   "summary": "Attuned spellcaster pearl recovering one expended slot of 3rd level or lower once per dawn.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 184
+   }
+  },
+  {
+   "name": "Periapt of Health",
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Pendant making you immune to disease and suppressing any infection you already carry.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 184
+   }
+  },
+  {
+   "name": "Periapt of Proof Against Poison",
+   "kind": "wondrous",
+   "rarity": "rare",
+   "summary": "Silver pendant granting immunity to poison damage and the poisoned condition.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 184
+   }
+  },
+  {
+   "name": "Periapt of Wound Closure",
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
+   "summary": "Attuned pendant that auto-stabilizes you each turn and doubles all Hit Die healing.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 184
+   }
+  },
+  {
+   "name": "Philter of Love",
+   "kind": "potion",
+   "rarity": "uncommon",
+   "summary": "Potion charming the drinker for an hour toward the next creature seen, felt as true love if the type attracts them.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 184
+   }
+  },
+  {
+   "name": "Pipes of Haunting",
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "1d3 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Eerie tune",
+      "text": "Action plus 1 charge; hearers in 30 feet save DC 15 Wisdom or are frightened 1 minute, repeating each turn. Allies may auto-succeed; success grants 24-hour immunity. Regains 1d3 charges daily at dawn."
+     }
+    ]
+   },
+   "summary": "Wind-instrument pipes with 3 charges sounding a 30-foot frightening tune at DC 15.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 185
+   }
+  },
+  {
+   "name": "Pipes of the Sewers",
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "1d3 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Rat calling",
+      "text": "3 charges; action to play, bonus action to spend 1-3 charges calling one rat swarm per charge within half a mile. Win a Charisma vs. Wisdom contest to befriend swarms and command them while playing. Regains 1d3 charges daily at dawn."
+     }
+    ]
+   },
+   "summary": "Attuned rat-calling pipes that summon swarms and charm them through contested Charisma checks.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 185
+   }
+  },
+  {
+   "name": "Plate Armor of Etherealness",
+   "kind": "magic-armor",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "baseItem": "plate"
+   },
+   "summary": "Attuned plate letting you enter the Ethereal Plane for up to 10 minutes once per dawn.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 185
+   }
+  },
+  {
+   "name": "Portable Hole",
+   "kind": "wondrous",
+   "rarity": "rare",
+   "magic": {
+    "properties": [
+     {
+      "name": "Rules and risks",
+      "text": "Action to open or fold; breathable for 10 minutes closed, escapable with DC 10 Strength. With a bag of holding it destroys both and gates nearby creatures to the Astral Plane."
+     }
+    ]
+   },
+   "summary": "Silk handkerchief unfolding into a 10-foot-deep extradimensional hole; deadly when mixed with other extradimensional storage.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 185
+   }
+  },
+  {
+   "name": "Potion of Animal Friendship",
+   "kind": "potion",
+   "rarity": "uncommon",
+   "summary": "Muddy potion letting you cast animal friendship at DC 13 at will for an hour.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Clairvoyance",
+   "kind": "potion",
+   "rarity": "rare",
+   "summary": "Yellowish potion granting the full effect of the clairvoyance spell.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Climbing",
+   "kind": "potion",
+   "rarity": "common",
+   "summary": "Layered potion granting a climbing speed equal to walking speed plus climbing advantage for an hour.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Diminution",
+   "kind": "potion",
+   "rarity": "rare",
+   "summary": "Potion granting the reduce effect of enlarge/reduce for 1d4 hours without concentration.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Fire Breath",
+   "kind": "potion",
+   "rarity": "uncommon",
+   "magic": {
+    "properties": [
+     {
+      "name": "Exhalation",
+      "text": "Bonus action, 30-foot target, DC 13 Dexterity for 4d6 fire (half on success); ends after three breaths or 1 hour."
+     }
+    ]
+   },
+   "summary": "Orange potion letting you exhale 4d6 fire three times within an hour at DC 13.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Flying",
+   "kind": "potion",
+   "rarity": "very rare",
+   "summary": "Potion granting a hovering fly speed equal to walking speed for an hour.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Gaseous Form",
+   "kind": "potion",
+   "rarity": "rare",
+   "summary": "Fog-filled potion granting gaseous form for an hour without concentration, dismissible as a bonus action.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Giant Strength",
+   "kind": "potion",
+   "aliases": [
+    "Potion of hill giant strength",
+    "Potion of frost giant strength",
+    "Potion of stone giant strength",
+    "Potion of fire giant strength",
+    "Potion of cloud giant strength",
+    "Potion of storm giant strength"
+   ],
+   "rarity": "varies",
+   "magic": {
+    "properties": [
+     {
+      "name": "Giant table",
+      "text": "Hill 21 (uncommon); frost/stone 23 (rare); fire 25 (rare); cloud 27 (very rare); storm 29 (legendary). No effect if your Strength already equals or tops the score."
+     }
+    ]
+   },
+   "summary": "Variable potion setting Strength for an hour; stronger giants grant higher scores, useless if you already match it.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Growth",
+   "kind": "potion",
+   "rarity": "uncommon",
+   "summary": "Potion granting the enlarge effect of enlarge/reduce for 1d4 hours without concentration.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Healing",
+   "kind": "potion",
+   "aliases": [
+    "Potion of greater healing",
+    "Potion of superior healing",
+    "Potion of supreme healing"
+   ],
+   "rarity": "varies",
+   "magic": {
+    "properties": [
+     {
+      "name": "Potency table",
+      "text": "Healing (common) 2d4 + 2; greater (uncommon) 4d4 + 4; superior (rare) 8d4 + 8; supreme (very rare) 10d4 + 20."
+     }
+    ]
+   },
+   "summary": "Red glimmering potion restoring hit points by rarity from 2d4+2 up to 10d4+20.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 187
+   }
+  },
+  {
+   "name": "Potion of Heroism",
+   "kind": "potion",
+   "rarity": "rare",
+   "summary": "Blue bubbling potion granting 10 temporary hit points and a bless effect for an hour.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 188
+   }
+  },
+  {
+   "name": "Potion of Invisibility",
+   "kind": "potion",
+   "rarity": "very rare",
+   "summary": "Potion turning you and your gear invisible for an hour until you attack or cast.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 188
+   }
+  },
+  {
+   "name": "Potion of Invulnerability",
+   "kind": "potion",
+   "rarity": "rare",
+   "summary": "Iron-tasting syrup granting resistance to all damage for one minute.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 188
+   }
+  },
+  {
+   "name": "Potion of Longevity",
+   "kind": "potion",
+   "rarity": "very rare",
+   "magic": {
+    "properties": [
+     {
+      "name": "Repeat risk",
+      "text": "Each later draught carries a cumulative 10% chance to age you 1d6 + 6 years instead."
+     }
+    ]
+   },
+   "summary": "Amber potion de-aging you 1d6+6 years to a minimum of 13, with a growing curse on repeats.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 188
+   }
+  },
+  {
+   "name": "Potion of Mind Reading",
+   "kind": "potion",
+   "rarity": "rare",
+   "summary": "Dense purple potion granting detect thoughts at DC 13.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 188
+   }
+  },
+  {
+   "name": "Potion of Poison",
+   "kind": "potion",
+   "rarity": "uncommon",
+   "magic": {
+    "properties": [
+     {
+      "name": "Escalation",
+      "text": "Drink: 3d6 poison plus DC 13 Constitution or poisoned, retching 3d6 each turn. Each successful repeat save cuts future damage by 1d6 until it ends at 0. Identify reveals it."
+     }
+    ]
+   },
+   "summary": "Illusion-masked poison mimicking a healing potion; deals escalating 3d6 poison damage on failed saves.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 188
+   }
+  },
+  {
+   "name": "Potion of Resistance",
+   "kind": "potion",
+   "rarity": "uncommon",
+   "magic": {
+    "properties": [
+     {
+      "name": "Resistance table",
+      "text": "d10: 1 acid, 2 cold, 3 fire, 4 force, 5 lightning, 6 necrotic, 7 poison, 8 psychic, 9 radiant, 10 thunder."
+     }
+    ]
+   },
+   "summary": "Potion granting one chosen damage resistance for an hour from a ten-option table.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 188
+   }
+  },
+  {
+   "name": "Potion of Speed",
+   "kind": "potion",
+   "rarity": "very rare",
+   "summary": "Yellow-streaked potion granting haste for one minute without concentration.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 188
+   }
+  },
+  {
+   "name": "Potion of Vitality",
+   "kind": "potion",
+   "rarity": "very rare",
+   "summary": "Crimson potion purging exhaustion, disease, and poison, then maximizing Hit Die healing for a day.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 188
+   }
+  },
+  {
+   "name": "Potion of Water Breathing",
+   "kind": "potion",
+   "rarity": "uncommon",
+   "summary": "Sea-smelling potion letting you breathe underwater for an hour.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 188
+   }
+  },
+  {
+   "name": "Quaal's Feather Token",
+   "kind": "wondrous",
+   "rarity": "rare",
+   "magic": {
+    "properties": [
+     {
+      "name": "Token table",
+      "text": "d100: 1-20 anchor (immobilize vessel 24h); 21-35 bird (roc transport, no attacks); 36-50 fan (+5 mph sails 8h); 51-65 swan boat (32 Medium, 24h); 66-90 tree (60-foot oak); 91-100 whip (+9 spell attack, 1d6+5 force, 1h)."
+     }
+    ]
+   },
+   "summary": "Single-use feather unfolding into one of six helpers, from an anchored ship to a force-damage whip.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 188
+   }
+  },
+  {
+   "name": "Quiver of Ehlonna",
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "summary": "Weightless triple quiver holding 60 missiles, 18 javelins, and 6 long weapons in extradimensional pockets.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 189
+   }
+  },
+  {
+   "name": "Ring of Animal Influence",
+   "kind": "ring",
+   "rarity": "rare",
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "1d3 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Beast magic",
+      "text": "Spend 1 charge as an action for animal friendship (DC 13), fear at DC 13 limited to beasts of 3 Intelligence or less, or speak with animals. Regains 1d3 charges daily at dawn."
+     }
+    ]
+   },
+   "summary": "Ring with 3 charges casting animal friendship, beast-only fear, or speak with animals at DC 13.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 189
+   }
+  },
+  {
+   "name": "Ring of Djinni Summoning",
+   "kind": "ring",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Summoning",
+      "text": "Command word as an action calls the djinni within 120 feet; concentration, 1 hour max. It obeys in any language; unsummonable for 24 hours after leaving."
+     }
+    ]
+   },
+   "summary": "Legendary ring summoning a named djinni servant for up to an hour, lost forever if the djinni dies.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 190
+   }
+  },
+  {
+   "name": "Ring of Elemental Command",
+   "kind": "ring",
+   "aliases": [
+    "Ring of air elemental command",
+    "Ring of earth elemental command",
+    "Ring of fire elemental command",
+    "Ring of water elemental command"
+   ],
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 5,
+     "recharge": "1d4 + 1 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Air",
+      "text": "Dominate air elementals (2 charges), feather-fall descent, Auran tongue; slaying one unlocks lightning resistance, flight, chain lightning, gust of wind, and wind wall."
+     },
+     {
+      "name": "Earth",
+      "text": "Dominate earth elementals (2 charges), rubble-walking, Terran tongue; slaying one unlocks acid resistance, earth glide, stone shape, stoneskin, and wall of stone."
+     },
+     {
+      "name": "Fire",
+      "text": "Dominate fire elementals (2 charges), fire resistance, Ignan tongue; slaying one unlocks fire immunity, burning hands, fireball, and wall of fire."
+     },
+     {
+      "name": "Water",
+      "text": "Dominate water elementals (2 charges), liquid-walking, Aquan tongue; slaying one unlocks water breathing, swim speed, create/destroy water, control water, ice storm, and wall of ice."
+     },
+     {
+      "name": "Charges",
+      "text": "5 charges, regains 1d4 + 1 daily at dawn; spell save DC 17. Advantage striking linked elementals; they suffer disadvantage against you."
+     }
+    ]
+   },
+   "summary": "Legendary ring bound to one plane, granting dominion, movement gifts, and charged spells, growing after you slay its elemental.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 190
+   }
+  },
+  {
+   "name": "Ring of Evasion",
+   "kind": "ring",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "1d3 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Evasion",
+      "text": "Spend 1 charge on reaction when failing Dexterity save to succeed instead. Regains 1d3 charges daily at dawn."
+     }
+    ]
+   },
+   "summary": "Ring with 3 charges turning failed Dexterity saves into successes as a reaction.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 191
+   }
+  },
+  {
+   "name": "Ring of Feather Falling",
+   "kind": "ring",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "summary": "Ring slowing every fall to 60 feet per round and negating all falling damage.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 191
+   }
+  },
+  {
+   "name": "Ring of Free Action",
+   "kind": "ring",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "summary": "Ring ignoring difficult terrain and blocking all magical slowing, paralysis, and restraint.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 191
+   }
+  },
+  {
+   "name": "Ring of Invisibility",
+   "kind": "ring",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "summary": "Legendary ring granting at-will action invisibility until you attack, cast, or dismiss it.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 191
+   }
+  },
+  {
+   "name": "Ring of Jumping",
+   "kind": "ring",
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
+   "summary": "Ring casting jump on yourself at will as a bonus action.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 191
+   }
+  },
+  {
+   "name": "Ring of Mind Shielding",
+   "kind": "ring",
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Soul vessel",
+      "text": "Dying while worn moves your soul into the ring, letting you telepathically reach its wearer until you depart."
+     },
+     {
+      "name": "Veil",
+      "text": "Immune to thought-reading, lie detection, and alignment or type sensing; telepathy only with permission; ring itself can turn invisible."
+     }
+    ]
+   },
+   "summary": "Ring hiding thoughts, lies, alignment, and type, sheltering your soul after death.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 191
+   }
+  },
+  {
+   "name": "Ring of Protection",
+   "kind": "ring",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "bonus": 1
+   },
+   "summary": "Ring granting +1 to Armor Class and all saving throws while worn.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 191
+   }
+  },
+  {
+   "name": "Ring of Regeneration",
+   "kind": "ring",
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Regrowth",
+      "text": "Regain 1d6 HP every 10 minutes above 0 HP; severed parts return after 1d6 + 1 days."
+     }
+    ]
+   },
+   "summary": "Ring slowly restoring flesh, regrowing lost limbs over days while you stay alive.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 191
+   }
+  },
+  {
+   "name": "Ring of Resistance",
+   "kind": "ring",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Gem table",
+      "text": "Acid pearl, cold tourmaline, fire garnet, force sapphire, lightning citrine, necrotic jet, poison amethyst, psychic jade, radiant topaz, thunder spinel."
+     }
+    ]
+   },
+   "summary": "Ring granting permanent resistance to one damage type shown by its gem.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 192
+   }
+  },
+  {
+   "name": "Ring of Shooting Stars",
+   "kind": "ring",
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 6,
+     "recharge": "1d6 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Starlight",
+      "text": "In dim light or darkness, cast dancing lights and light at will (actions). Only works outdoors at night."
+     },
+     {
+      "name": "Expendables",
+      "text": "Faerie fire (1); ball lightning (2) shaping 1-4 spheres that discharge on touch at DC 15 Dex for count-scaled lightning; shooting stars (1-3) bursting 5d4 fire in 15-foot cubes at DC 15 Dex."
+     }
+    ]
+   },
+   "summary": "Starlight ring for wilderness nights, hurling faerie fire, lightning spheres, and flaming motes from 6 charges.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 192
+   }
+  },
+  {
+   "name": "Ring of Spell Storing",
+   "kind": "ring",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Storage",
+      "text": "Any creature feeds 1st-5th level spells into it by touch; the wearer casts them out using the origin's DC, attack, and ability. Found holding 1d6 - 1 levels."
+     }
+    ]
+   },
+   "summary": "Ring banking up to 5 spell levels for any wearer to cast with the original caster's statistics.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 192
+   }
+  },
+  {
+   "name": "Ring of Spell Turning",
+   "kind": "ring",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Turning",
+      "text": "Advantage against spells targeting only you; a natural 20 against a 7th-level or lower spell sends it back at its caster."
+     }
+    ]
+   },
+   "summary": "Legendary ring shrugging off lone-target spells and reflecting them on a natural 20.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 193
+   }
+  },
+  {
+   "name": "Ring of Swimming",
+   "kind": "ring",
+   "rarity": "uncommon",
+   "summary": "Ring granting a steady 40-foot swimming speed.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 193
+   }
+  },
+  {
+   "name": "Ring of Telekinesis",
+   "kind": "ring",
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "summary": "Ring casting telekinesis at will on unattended objects only.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 193
+   }
+  },
+  {
+   "name": "Ring of the Ram",
+   "kind": "ring",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "1d3 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Ram strike",
+      "text": "Spend 1-3 charges as an action on a creature within 60 feet; each charge deals 2d10 force and shoves 5 feet. Or spend charges breaking an object with +5 Strength per charge. Regains 1d3 charges daily at dawn."
+     }
+    ]
+   },
+   "summary": "Ram-headed ring with 3 charges firing +7 force blasts that hurl foes, or smashing objects.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 193
+   }
+  },
+  {
+   "name": "Ring of Three Wishes",
+   "kind": "ring",
+   "rarity": "legendary",
+   "magic": {
+    "charges": {
+     "max": 3
+    },
+    "properties": [
+     {
+      "name": "Wishes",
+      "text": "Spend 1 of 3 charges as an action to cast wish; no recharge."
+     }
+    ]
+   },
+   "summary": "Legendary ring holding three one-action wishes, going mundane with the last.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 193
+   }
+  },
+  {
+   "name": "Ring of Warmth",
+   "kind": "ring",
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Warmth",
+      "text": "Resist cold damage; you and your gear ignore cold down to -50 degrees."
+     }
+    ]
+   },
+   "summary": "Ring granting cold resistance and immunity to deadly freezing air.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 193
+   }
+  },
+  {
+   "name": "Ring of Water Walking",
+   "kind": "ring",
+   "rarity": "uncommon",
+   "summary": "Ring letting you treat any liquid surface as solid ground.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 193
+   }
+  },
+  {
+   "name": "Ring of X-ray Vision",
+   "kind": "ring",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Penetration",
+      "text": "Action plus command word; sees through 1 foot of stone, 1 inch of metal, 3 feet of wood or dirt; lead blocks it. Reusing before a long rest risks DC 15 Constitution or one exhaustion level."
+     }
+    ]
+   },
+   "summary": "Ring granting minute-long 30-foot X-ray sight, with exhaustion risk on chain uses.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 193
+   }
+  },
+  {
+   "name": "Robe of Eyes",
+   "kind": "wondrous",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "All-seeing",
+      "text": "See in all directions with advantage on sight Perception; 120-foot darkvision; see invisible and Ethereal within 120 feet; never count as averting your eyes."
+     },
+     {
+      "name": "Light vulnerability",
+      "text": "A light spell on the robe (or daylight within 5 feet) blinds you 1 minute; end early with Constitution save (DC 11 or 15) each turn."
+     }
+    ]
+   },
+   "summary": "Eye-patterned robe granting all-around sight, 120-foot darkvision, and ethereal vision, with a light weakness.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 193
+   }
+  },
+  {
+   "name": "Robe of Scintillating Colors",
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "1d3 expended charges daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Dazzle",
+      "text": "Spend 1 charge as an action; until your next turn ends, attackers have disadvantage and lit witnesses save DC 15 Wisdom or are stunned. Regains 1d3 charges daily at dawn."
+     }
+    ]
+   },
+   "summary": "Dazzling robe with 3 charges imposing attack disadvantage and stunning witnesses in bright light.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 194
+   }
+  },
+  {
+   "name": "Robe of Stars",
+   "kind": "wondrous",
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "bonus": 1,
+    "properties": [
+     {
+      "name": "Stars and travel",
+      "text": "Pull a star as an action for 5th-level magic missile; stars return at dusk. Action to enter the Astral Plane with your gear, action to return."
+     }
+    ]
+   },
+   "summary": "Starry robe adding +1 to saves, firing 5th-level magic missiles from six removable stars, and plane-shifting to the Astral.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 194
+   }
+  },
+  {
+   "name": "Robe of the Archmagi",
+   "kind": "wondrous",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true,
+    "by": "a sorcerer, warlock, or wizard"
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Archmage gifts",
+      "text": "Base AC 15 + Dex unarmored; advantage vs. spells and magic; +2 spell save DC and spell attack. White for good, gray for neutral, black for evil; unattunable off-alignment."
+     }
+    ]
+   },
+   "summary": "Alignment-locked legendary robe armoring the unarmored, shielding against magic, and empowering spellcasting.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 194
+   }
+  },
+  {
+   "name": "Robe of Useful Items",
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "magic": {
+    "properties": [
+     {
+      "name": "Fixed patches",
+      "text": "Two each of dagger, lit bullseye lantern, steel mirror, 10-foot pole, 50-foot rope, and sack."
+     },
+     {
+      "name": "Random patches",
+      "text": "4d4 more from a d100 table: cash, 500 gp coffer, iron door, gems, ladder, riding horse, pit, healing potions, rowboat, spell scroll (1st-3rd), mastiffs, window, portable ram."
+     }
+    ]
+   },
+   "summary": "Patch-covered robe whose cloth tokens peel off into real tools, animals, and treasures.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 195
+   }
+  },
+  {
+   "name": "Rod of Absorption",
+   "kind": "rod",
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Absorb",
+      "text": "Reaction against a single-target non-area spell aimed only at you; canceled and stored at its cast level, lifetime cap 50. Found holding 1d10 levels; dead when empty and full."
+     },
+     {
+      "name": "Discharge",
+      "text": "Spellcasters trade stored levels for prepared slots up to 5th level when casting normally."
+     }
+    ]
+   },
+   "summary": "Spell-catching rod banking up to 50 lifetime energy levels, convertible into your own spell slots.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 195
+   }
+  },
+  {
+   "name": "Rod of Alertness",
+   "kind": "rod",
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Aura",
+      "text": "Plant it for 10 minutes of 60-foot light; allies inside gain +1 AC and saves plus sense invisible enemies. Once per dawn."
+     },
+     {
+      "name": "Senses",
+      "text": "Advantage on Perception and initiative while held; action-cast detect evil and good, magic, poison and disease, or see invisibility."
+     }
+    ]
+   },
+   "summary": "Perceptive rod granting initiative edge, free detection spells, and a once-daily protective light aura.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 196
+   }
+  },
+  {
+   "name": "Rod of Lordly Might",
+   "kind": "rod",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "bonus": 3,
+    "properties": [
+     {
+      "name": "Six forms",
+      "text": "Bonus action shifts: flame tongue, +3 battleaxe, +3 spear, 50-foot ladder-pole, +10 breaching ram, or compass-depthfinder."
+     },
+     {
+      "name": "Daily powers",
+      "text": "On melee hit force DC 17 Constitution or +4d6 necrotic with half healed to you; or DC 17 Strength or 1-minute paralysis; or action-frighten viewers in 30 feet at DC 17 Wisdom. Each once per dawn."
+     }
+    ]
+   },
+   "summary": "Legendary transforming rod with +3 mace form, six tool-weapons, and three daily combat curses.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 196
+   }
+  },
+  {
+   "name": "Rod of Resurrection",
+   "kind": "rod",
+   "rarity": "legendary",
+   "attunement": {
+    "required": true,
+    "by": "a cleric, druid, or paladin"
+   },
+   "magic": {
+    "charges": {
+     "max": 5,
+     "recharge": "1 expended charge daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Holy charges",
+      "text": "Spend 1 for heal or 5 for resurrection as an action; regains 1 charge daily at dawn. At 0 charges roll d20; a 1 destroys the rod in radiance."
+     }
+    ]
+   },
+   "summary": "Clergy-only rod with 5 charges for healing and true resurrection, with a small chance of vanishing when drained.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 197
+   }
+  },
+  {
+   "name": "Rod of Rulership",
+   "kind": "rod",
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Mass charm",
+      "text": "Present as an action; chosen creatures within 120 feet save DC 15 Wisdom or serve you as trusted leader 8 hours, breaking free if harmed or ordered against nature."
+     }
+    ]
+   },
+   "summary": "Commanding rod charming chosen viewers into 8 hours of loyal obedience once per dawn.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 197
+   }
+  },
+  {
+   "name": "Rod of Security",
+   "kind": "rod",
+   "rarity": "very rare",
+   "magic": {
+    "properties": [
+     {
+      "name": "Haven",
+      "text": "Action transports you and 199 seen allies to a self-shaped paradise with food and water; each hour heals as 1 Hit Die, no aging, up to 200 days split among visitors; reuses after 10 days."
+     }
+    ]
+   },
+   "summary": "Paradise-shifting rod sheltering up to 200 people in a timeless extraplanar haven for weeks.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 197
+   }
+  },
+  {
+   "name": "Rod of the Pact Keeper",
+   "kind": "rod",
+   "aliases": [
+    "Rod of the pact keeper, +1",
+    "Rod of the pact keeper, +2",
+    "Rod of the pact keeper, +3"
+   ],
+   "rarity": "varies",
+   "magic": {
+    "properties": [
+     {
+      "name": "Pact bonus",
+      "text": "Hold for bonus to warlock spell attacks and save DCs: +1 uncommon, +2 rare, +3 very rare. Recover one warlock slot as an action, once per long rest."
+     }
+    ]
+   },
+   "summary": "Warlock-only rod adding +1 to +3 to spell attacks and DCs by rarity, plus one slot recovery per rest.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 197
+   }
+  },
+  {
+   "name": "Rope of Climbing",
+   "kind": "wondrous",
+   "rarity": "uncommon",
+   "magic": {
+    "properties": [
+     {
+      "name": "Animated rope",
+      "text": "Action to animate; bonus actions move the end 10 feet per turn, fasten, knot, or coil. Knotted form is 50 feet with climbing advantage. AC 20, 20 HP, mends 1 HP per 5 minutes."
+     }
+    ]
+   },
+   "summary": "60-foot silk rope that animates to climb, knot, and fasten on spoken command.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 197
+   }
+  },
+  {
+   "name": "Rope of Entanglement",
+   "kind": "wondrous",
+   "rarity": "rare",
+   "magic": {
+    "properties": [
+     {
+      "name": "Snare",
+      "text": "Action speech sends the end at a creature within 20 feet; DC 15 Dexterity or restrained, escapable by bonus-action word or DC 15 Strength/Dexterity check. AC 20, 20 HP, mends 1 HP per 5 minutes."
+     }
+    ]
+   },
+   "summary": "30-foot rope snaring creatures at range and holding them until cut, escaped, or dismissed.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 197
+   }
+  }
+ ]
+}

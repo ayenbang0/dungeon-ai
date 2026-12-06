@@ -1,0 +1,586 @@
+{
+ "Daern's Instant Fortress": {
+  "properties": [
+   {
+    "name": "Activate",
+    "text": "Action plus command word grows a 20-foot square, 30-foot tall adamantine tower with arrow slits, two floors, and a command-only door immune to knock. Dismiss only while empty."
+   },
+   {
+    "name": "Impact",
+    "text": "Creatures where it appears save DC 15 Dexterity or take 10d10 bludgeoning, half on success, and are shoved outside. Tower parts have 100 hit points; only wish repairs it."
+   }
+  ],
+  "summary": "One-inch cube that unfolds into a two-story adamantine fortress and folds away on command, crushing or shoving aside anything in its space."
+ },
+ "Dagger of Venom": {
+  "properties": [
+   {
+    "name": "Venom",
+    "text": "Action coats blade for 1 minute. Next hit forces DC 15 Constitution save or 2d10 poison plus poisoned 1 minute. Recharges at dawn."
+   }
+  ],
+  "summary": "Rare dagger with +1 to attacks and damage that can sweat black poison onto its edge once per day."
+ },
+ "Dancing Sword": {
+  "properties": [
+   {
+    "name": "Dance",
+    "text": "Bonus action looses it to hover and attack within 30 feet using your attack and damage modifiers. It flies, strikes a fourth time, then tries to return to your hand."
+   }
+  ],
+  "summary": "Blade that fights on its own while you direct it with bonus actions, attacking up to four times before returning."
+ },
+ "Decanter of Endless Water": {
+  "properties": [
+   {
+    "name": "Flows",
+    "text": "Action plus Stream, Fountain, or Geyser word yields 1, 5, or 30 gallons. Geyser is a 30-foot jet you can aim as a bonus action: DC 13 Strength or 1d4 bludgeoning and prone, or shoves light objects."
+   }
+  ],
+  "summary": "Stoppered flask pouring endless fresh or salt water in three volumes, the strongest a battering geyser."
+ },
+ "Deck of Illusions": {
+  "properties": [
+   {
+    "name": "Draw",
+    "text": "Action draws a random card and throws it within 30 feet, raising a harmless programmed-seeming illusion of the listed creature until the card moves or the effect ends. DC 15 Investigation reveals it; moving it with an action within 120 feet is possible."
+   }
+  ],
+  "summary": "Box of 34 cards that briefly project lifelike but harmless illusory creatures where thrown."
+ },
+ "Deck of Many Things": {
+  "properties": [
+   {
+    "name": "Drawing",
+    "text": "Declare how many cards, draw within an hour each. Most decks hold 13 cards, some 22. Drawn cards fade unless Fool or Jester, which return to the deck."
+   },
+   {
+    "name": "Boons",
+    "text": "Star adds 2 to an ability up to 24; Moon grants 1d3 wishes; Sun gives 50,000 XP plus a random wondrous item; Key conjures a rare-plus weapon; Throne grants Persuasion expertise and a keep; Gem rains 50,000 gold of jewels; Jester gives 10,000 XP or two more draws; Comet grants a level for solo victory; Vizier answers one question within a year; Fates erases one event."
+   },
+   {
+    "name": "Banes",
+    "text": "Skull summons a deadly avatar of death; Donjon imprisons you beyond divination; Void traps your soul remotely; Talons dissolves worn magic items; Ruin strips nonmagical wealth; Rogue turns an ally hostile; Flames earns a devil's hatred; Euryale curses saves at -2; Idiot cuts Intelligence by 1d4+1; Fool drains 10,000 XP; Balance flips alignment."
+   }
+  ],
+  "summary": "Legendary set of fateful cards whose every draw reshapes a character with lavish rewards or ruinous curses."
+ },
+ "Defender": {
+  "properties": [
+   {
+    "name": "Guard",
+    "text": "First attack each turn may shift any share of its +3 between attack, damage, and Armor Class until your next turn while you hold it."
+   }
+  ],
+  "summary": "Legendary +3 sword that can divert its magic from striking into shielding its wielder."
+ },
+ "Demon Armor": {
+  "properties": [
+   {
+    "name": "Gifts",
+    "text": "Wearer gains +1 AC, speaks Abyssal, and strikes with 1d8 slashing claw gauntlets at +1. Cursed: remove curse only; advantage against demons while worn."
+   }
+  ],
+  "summary": "Cursed plate that hardens its wearer against demons while slowly binding them to it."
+ },
+ "Dimensional Shackles": {
+  "properties": [
+   {
+    "name": "Bind",
+    "text": "Action locks them on an incapacitated Small to Large creature, blocking teleportation and planar travel but not portals. Bound creature may try DC 30 Strength every 30 days to break free and destroy them."
+   }
+  ],
+  "summary": "Manacles that cut a prisoner off from every form of extradimensional escape."
+ },
+ "Dragon Scale Mail": {
+  "properties": [
+   {
+    "name": "Scales",
+    "text": "Grants +1 AC, advantage against dragon Frightful Presence and breath, resistance by dragon color, and an action to sense the nearest same-kind dragon within 30 miles, once until dawn."
+   }
+  ],
+  "summary": "Very rare scale mail cut from one dragon kind, warding its wearer with that dragon's element."
+ },
+ "Dragon Slayer": {
+  "properties": [
+   {
+    "name": "Bane",
+    "text": "+1 weapon; hits on dragons deal +3d6 of the weapon's damage. Dragon means any dragon-type creature."
+   }
+  ],
+  "summary": "Rare +1 sword made to butcher dragons and their kin."
+ },
+ "Driftglobe": {
+  "properties": [
+   {
+    "name": "Light",
+    "text": "Command word within 60 feet kindles light or daylight; daylight rests until dawn. Second word lifts it to hover, follow, and dim to 5 feet; it drifts back to you if able."
+   }
+  ],
+  "summary": "Floating glass sphere that lights the dark and trails after its master."
+ },
+ "Dust of Disappearance": {
+  "properties": [
+   {
+    "name": "Veil",
+    "text": "Action scatters it over creatures and objects within 10 feet: invisible 2d4 minutes, ending early for one who attacks or casts. Single use."
+   }
+  ],
+  "summary": "One-use powder that cloaks a small group in shared invisibility."
+ },
+ "Dust of Dryness": {
+  "properties": [
+   {
+    "name": "Parch",
+    "text": "Packet holds 1d6+4 pinches; each turns a 15-foot water cube into a pellet. Smashing the pellet frees the water. Water elementals save DC 13 or take damage."
+   }
+  ],
+  "summary": "Pinches that swallow ponds into pebbles and release them when shattered."
+ },
+ "Dust of Sneezing and Choking": {
+  "properties": [
+   {
+    "name": "Choke",
+    "text": "Looks like dust of disappearance to identify. Thrown handful forces breathers within 30 feet to save DC 15 Constitution or suffocate incapacitated, repeating each turn; lesser restoration also ends it."
+   }
+  ],
+  "summary": "Treacherous powder that traps the unwary in suffocating sneezing fits."
+ },
+ "Dwarven Plate": {
+  "properties": [
+   {
+    "name": "Set",
+    "text": "+2 plate; reaction cuts forced movement along the ground by up to 10 feet."
+   }
+  ],
+  "summary": "Very rare plate that roots its wearer like stone against shoves and drags."
+ },
+ "Dwarven Thrower": {
+  "properties": [
+   {
+    "name": "Return",
+    "text": "+3 warhammer with 20/60-foot thrown range that flies back after each ranged strike, dealing +1d8 or +2d8 against giants."
+   }
+  ],
+  "summary": "Dwarf-bound +3 warhammer that soars from the hand and always comes home."
+ },
+ "Efreeti Bottle": {
+  "properties": [
+   {
+    "name": "Opening",
+    "text": "First opening rolls d100: 01-10 the efreeti fights you 5 rounds then the bottle dies; 11-90 it serves an hour, twice more after 24-hour seals, then escapes on the fourth; 91-00 it grants three wishes within the hour."
+   }
+  ],
+  "summary": "Painted brass bottle that may unleash a furious, obedient, or wish-granting efreeti."
+ },
+ "Efreeti Chain": {
+  "properties": [
+   {
+    "name": "Flame",
+    "text": "+3 chain mail granting fire immunity, Primordial speech, and the ability to walk on molten rock."
+   }
+  ],
+  "summary": "Legendary fire-proof mail fit for strolling across lava."
+ },
+ "Elemental Gem": {
+  "properties": [
+   {
+    "name": "Break",
+    "text": "Breaking the gem summons the matching elemental as conjure elemental: blue sapphire air, yellow diamond earth, red corundum fire, emerald water. One use."
+   }
+  ],
+  "summary": "Single-use gem holding a conjured elemental ready to burst free."
+ },
+ "Elixir of Health": {
+  "properties": [
+   {
+    "name": "Cure",
+    "text": "Drinking ends any disease plus the blinded, deafened, paralyzed, and poisoned conditions."
+   }
+  ],
+  "summary": "Bubbling red draught that purges sickness and four crippling conditions."
+ },
+ "Elven Chain": {
+  "properties": [
+   {
+    "name": "Grace",
+    "text": "+1 chain shirt anyone can wear proficiently, regardless of armor training."
+   }
+  ],
+  "summary": "Fine elven mail that guards even the untrained without clumsiness."
+ },
+ "Eversmoking Bottle": {
+  "properties": [
+   {
+    "name": "Smoke",
+    "text": "Unstoppered as an action, it fills a 60-foot radius with heavy obscurement, spreading 10 feet per minute to 120 feet. Closing it takes an action and the cloud lingers 10 minutes; winds cut this short."
+   }
+  ],
+  "summary": "Bottle exhaling an ever-spreading bank of thick blinding smoke."
+ },
+ "Eyes of Charming": {
+  "properties": [
+   {
+    "name": "Charm",
+    "text": "3 charges; action spends 1 to cast charm person at DC 13 on a humanoid within 30 feet that can see you. Regains all charges at dawn."
+   }
+  ],
+  "summary": "Lenses that lend their wearer a thrice-daily charming gaze."
+ },
+ "Eyes of Minute Seeing": {
+  "properties": [
+   {
+    "name": "Focus",
+    "text": "See clearly to 1 foot with advantage on sight-based Investigation checks over nearby areas and objects."
+   }
+  ],
+  "summary": "Lenses for scrutinizing the tiniest details at arm's length."
+ },
+ "Eyes of the Eagle": {
+  "properties": [
+   {
+    "name": "Farsee",
+    "text": "Advantage on sight-based Perception; in clear air discern creatures and objects as small as 2 feet at extreme range."
+   }
+  ],
+  "summary": "Lenses granting eagle-sharp distance vision."
+ },
+ "Figurine of Wondrous Power": {
+  "properties": [
+   {
+    "name": "Wake",
+    "text": "Action plus word and throw within 60 feet wakes a friendly obedient beast for its listed duration; it reverts early at 0 hit points or by touch and word, then rests days before reuse. Varieties span uncommon raven to very rare nightmare steed, with lions, goats, griffon, fly, elephant, dog, and owl between."
+   },
+   {
+    "name": "Goats",
+    "text": "Traveling goat rides like a horse on 24 hourly charges; travail becomes a giant goat 3 hours; terror becomes a weapon-horned giant goat with a DC 15 fear aura but cannot attack."
+   }
+  ],
+  "summary": "Pocket statuettes that unfold into living mounts and guardians, each with its own duration and rest."
+ },
+ "Flame Tongue": {
+  "properties": [
+   {
+    "name": "Ignite",
+    "text": "Bonus action wreathes the blade in light to 80 feet; hits add 2d6 fire until dismissed, dropped, or sheathed."
+   }
+  ],
+  "summary": "Sword that erupts into hungry flames on command."
+ },
+ "Folding Boat": {
+  "properties": [
+   {
+    "name": "Unfold",
+    "text": "Action words turn the 4-pound box into a 10-foot boat for four or a 24-foot ship for fifteen, keeping stored cargo; third word refolds it if uncrewed."
+   }
+  ],
+  "summary": "Pocket box that unfolds into a rowboat or a full sailing ship."
+ },
+ "Frost Brand": {
+  "properties": [
+   {
+    "name": "Rime",
+    "text": "Hits add 1d6 cold; holder resists fire. Blade glows in freezing cold, and drawing it can snuff nonmagical flames within 30 feet once per hour."
+   }
+  ],
+  "summary": "Icy sword that bites with cold, shrugs off fire, and drinks nearby flames."
+ },
+ "Gauntlets of Ogre Power": {
+  "properties": [
+   {
+    "name": "Might",
+    "text": "Strength becomes 19 unless already higher."
+   }
+  ],
+  "summary": "Gauntlets lending the grip of an ogre to any arm."
+ },
+ "Gem of Brightness": {
+  "properties": [
+   {
+    "name": "Words",
+    "text": "50 charges. Light costs nothing; a 60-foot beam costs 1 and blinds at DC 15 Constitution for 1 minute with repeats; a 30-foot cone flare costs 5 acting as the beam. At zero charges it becomes a 50-gold jewel."
+   }
+  ],
+  "summary": "Prism with fifty charges of light, blinding beams, and searing flares."
+ },
+ "Gem of Seeing": {
+  "properties": [
+   {
+    "name": "Truth",
+    "text": "3 charges; action spends 1 for 10 minutes of truesight to 120 feet through the gem. Regains 1d3 at dawn."
+   }
+  ],
+  "summary": "Gem that pierces illusion and darkness with brief truesight."
+ },
+ "Giant Slayer": {
+  "properties": [
+   {
+    "name": "Topple",
+    "text": "+1 axe or sword; giants take +2d6 and save DC 15 Strength or fall prone. Giant covers ettins and trolls."
+   }
+  ],
+  "summary": "Rare +1 blade that fells giants and knocks them sprawling."
+ },
+ "Glamoured Studded Leather": {
+  "properties": [
+   {
+    "name": "Guise",
+    "text": "+1 armor; bonus action reshapes its look into any clothing or armor, keeping bulk and weight until changed or removed."
+   }
+  ],
+  "summary": "+1 studded leather that dresses itself in any outfit its wearer imagines."
+ },
+ "Gloves of Missile Snaring": {
+  "properties": [
+   {
+    "name": "Snare",
+    "text": "Reaction with free hand cuts ranged weapon damage by 1d10 plus Dexterity; reducing it to 0 catches a holdable missile."
+   }
+  ],
+  "summary": "Gloves that swat arrows and bolts from the air."
+ },
+ "Gloves of Swimming and Climbing": {
+  "properties": [
+   {
+    "name": "Grip",
+    "text": "Swimming and climbing cost no extra movement; +5 to Athletics checks for either."
+   }
+  ],
+  "summary": "Gloves that make walls and water as easy as open ground."
+ },
+ "Gloves of Thievery": {
+  "properties": [
+   {
+    "name": "Fingers",
+    "text": "Invisible while worn; +5 to Sleight of Hand and lockpicking checks."
+   }
+  ],
+  "summary": "Unseen gloves that lend a master thief's touch."
+ },
+ "Goggles of Night": {
+  "properties": [
+   {
+    "name": "Dark",
+    "text": "Darkvision to 60 feet, or +60 feet if you already see in the dark."
+   }
+  ],
+  "summary": "Dark lenses granting the night sight of a nocturnal hunter."
+ },
+ "Hammer of Thunderbolts": {
+  "properties": [
+   {
+    "name": "Giants Bane",
+    "text": "Attune only wearing any belt of giant strength plus gauntlets of ogre power; Strength rises 4 up to 30. Natural 20 against a giant forces DC 17 Constitution or death. +1 otherwise."
+   },
+   {
+    "name": "Throw",
+    "text": "5 charges; spend 1 to hurl it 20/60 feet. Hit or not, thunder stuns the target and all within 30 feet on failed DC 17 Constitution until your next turn, with a 300-foot boom. Regains 1d4+1 at dawn."
+   }
+  ],
+  "summary": "+1 maul whose Giant's Bane gifts, attuned only with belt and gauntlets, slay giants and kill with thunder."
+ },
+ "Hat of Disguise": {
+  "properties": [
+   {
+    "name": "Mask",
+    "text": "Action casts disguise self at will; ends if removed."
+   }
+  ],
+  "summary": "Hat that drapes its wearer in endless illusory faces."
+ },
+ "Headband of Intellect": {
+  "properties": [
+   {
+    "name": "Cunning",
+    "text": "Intelligence becomes 19 unless already higher."
+   }
+  ],
+  "summary": "Headband that awakens a dull mind to genius."
+ },
+ "Helm of Brilliance": {
+  "properties": [
+   {
+    "name": "Gems",
+    "text": "Set with diamonds, rubies, fire opals, and opals that crumble when pried; gemless means powerless. Action casts daylight, fireball, prismatic spray, or wall of fire at DC 18 by burning the matching gem."
+   },
+   {
+    "name": "Aegis",
+    "text": "Diamond light burns nearby undead 1d6; rubies grant fire resistance; fire opals ignite a held weapon for +1d6 fire. Taking fire on a failed save risks a roll of 1 detonating every gem for shared radiant ruin."
+   }
+  ],
+  "summary": "Jeweled helm trading its own gems for brilliant spells, wards, and one catastrophic risk."
+ },
+ "Helm of Comprehending Languages": {
+  "properties": [
+   {
+    "name": "Tongues",
+    "text": "Action casts comprehend languages at will while worn."
+   }
+  ],
+  "summary": "Helm that unravels any spoken or written tongue."
+ },
+ "Helm of Telepathy": {
+  "properties": [
+   {
+    "name": "Probe",
+    "text": "Action casts detect thoughts at DC 13, with bonus-action telepathic replies while focused. Action then casts suggestion at DC 13 on the subject, once until dawn."
+   }
+  ],
+  "summary": "Helm that reads minds and plants a daily whispered command."
+ },
+ "Helm of Teleportation": {
+  "properties": [
+   {
+    "name": "Leap",
+    "text": "3 charges; action spends 1 to cast teleport. Regains 1d3 at dawn."
+   }
+  ],
+  "summary": "Helm that folds distance three times over before resting."
+ },
+ "Heward's Handy Haversack": {
+  "properties": [
+   {
+    "name": "Pockets",
+    "text": "Backpack weighing 5 pounds holds 20 pounds per side pouch and 80 pounds or 8 cubic feet centrally; wanted items always surface on top. Overload or piercing destroys it, and nesting it in other extradimensional space gates nearby creatures to the Astral Plane."
+   }
+  ],
+  "summary": "Impossibly roomy pack that always hands you exactly what you reach for."
+ },
+ "Holy Avenger": {
+  "properties": [
+   {
+    "name": "Smite",
+    "text": "+3 sword; fiends and undead take +2d10 radiant. Drawn blade shields friends within 10 feet, or 30 for great paladins, with advantage against spells and magic."
+   }
+  ],
+  "summary": "Paladin-bound +3 blade that burns the wicked and shelters the faithful."
+ },
+ "Horn of Blasting": {
+  "properties": [
+   {
+    "name": "Blast",
+    "text": "Action sounds a 30-foot cone, audible 600 feet: DC 15 Constitution or 5d6 thunder and deafened a minute, half otherwise; glass and crystal suffer 10d6 at disadvantage. Each use risks 20 percent detonation for 10d6 fire to the blower."
+   }
+  ],
+  "summary": "Thunderous horn that shatters foes and glass alike, and sometimes itself."
+ },
+ "Horn of Valhalla": {
+  "properties": [
+   {
+    "name": "Call",
+    "text": "Action summons berserker spirits for an hour, usable weekly. Silver calls 2d4+2 with no demand; brass 3d4+3 needs simple weapons; bronze 4d4+4 needs medium armor; iron 5d4+5 needs martial weapons. Unworthy blowers are attacked."
+   }
+  ],
+  "summary": "War horn whose metal decides how many Ysgard spirits answer, and who may sound it."
+ },
+ "Horseshoes of a Zephyr": {
+  "properties": [
+   {
+    "name": "Float",
+    "text": "Shod mount floats 4 inches up, crossing water, lava, and unstable ground, leaving no tracks, ignoring difficult terrain, and marching 12 hours daily without exhaustion."
+   }
+  ],
+  "summary": "Shoes that lift a steed to skim any surface without trace or fatigue."
+ },
+ "Horseshoes of Speed": {
+  "properties": [
+   {
+    "name": "Swift",
+    "text": "Shod mount gains 30 feet of walking speed."
+   }
+  ],
+  "summary": "Shoes that lend a horse startling swiftness."
+ },
+ "Immovable Rod": {
+  "properties": [
+   {
+    "name": "Fix",
+    "text": "Action pins it in space until pressed again; bears 8,000 pounds before failing. DC 30 Strength drags a fixed rod 10 feet."
+   }
+  ],
+  "summary": "Buttoned rod that freezes midair to hold a line, a door, or a climber."
+ },
+ "Instrument of the Bards": {
+  "properties": [
+   {
+    "name": "Play",
+    "text": "Bard-only; the unworthy take 2d4 psychic on DC 15 Wisdom to even play. Action casts one listed spell per dawn with the player's save, and charm spells from it suffer disadvantage. Seven colleges span uncommon Doss, Fochlucan, and Mac-Fuimidh through rare Canaith and Cli to very rare Anstruth and legendary Ollamh."
+   },
+   {
+    "name": "Common",
+    "text": "Every instrument grants fly, invisibility, levitate, and protection from evil and good plus its own list, from animal friendship to fire storm."
+   }
+  ],
+  "summary": "Seven legendary colleges' instruments, each teaching its player an expanding songbook of magic."
+ },
+ "Ioun Stone": {
+  "properties": [
+   {
+    "name": "Orbit",
+    "text": "Tossed as an action, the stone circles at 1d3 feet granting its boon; foes may pluck it at AC 24 or DC 24 Acrobatics. Stones have AC 24, 10 hit points, and full damage resistance."
+   },
+   {
+    "name": "Kinds",
+    "text": "Fourteen kinds: spell-eating absorption to 20 or 50 levels, ability gifts from agility to sustenance, armor, surprise immunity, proficiency mastery, hourly regeneration, and a reserve holding 3 spell levels. Burned stones turn gray."
+   }
+  ],
+  "summary": "Named stones of knowledge that orbit their owners, each lending one strange permanent gift."
+ },
+ "Iron Bands of Bilarro": {
+  "properties": [
+   {
+    "name": "Snare",
+    "text": "Action hurls the sphere up to 60 feet; hit restrains a Huge or smaller foe until freed by bonus-action word. Escape needs DC 20 Strength, destroying the bands, with repeat tries barred a day after failure. Usable once daily."
+   }
+  ],
+  "summary": "Rusty sphere blooming into binding iron, holding even giants fast."
+ },
+ "Iron Flask": {
+  "properties": [
+   {
+    "name": "Trap",
+    "text": "Action targets a visible extraplanar within 60 feet: DC 17 Wisdom or be trapped without need for air, food, or age, one prisoner only. Released creatures obey an hour then revert to nature; identify reveals occupancy but not identity."
+   }
+  ],
+  "summary": "Legendary bottle that jails otherworldly beings and looses them at your word."
+ },
+ "Javelin of Lightning": {
+  "properties": [
+   {
+    "name": "Bolt",
+    "text": "Speaking its word on a throw turns it into a 120-foot, 5-foot-wide lightning line: others save DC 13 Dexterity for 4d6 or half. It reforms for a normal attack adding 4d6 lightning. Once until dawn, still a magic weapon between."
+   }
+  ],
+  "summary": "Javelin that spends its storm in one blazing throw each day."
+ },
+ "Keoghtom's Ointment": {
+  "properties": [
+   {
+    "name": "Dose",
+    "text": "Jar holds 1d4+1 doses; one swallowed or smeared as an action heals 2d8+2 and ends poison and disease."
+   }
+  ],
+  "summary": "Aloe-smelling salve that knits wounds and purges venom and sickness."
+ },
+ "Eye and Hand of Vecna": {
+  "properties": [
+   {
+    "name": "Graft",
+    "text": "Attuning costs your own eye or left hand and turns you neutral evil; removal kills. Each grants one minor boon, one major boon, and one minor bane."
+   },
+   {
+    "name": "Eye",
+    "text": "Truesight plus X-ray vision and 8 charges for clairvoyance, crown of madness, disintegrate, dominate monster, and eyebite at DC 18, refilling 1d4+4 daily; each casting risks Vecna seizing you."
+   },
+   {
+    "name": "Hand",
+    "text": "Strength 20, empowered hand strikes, a DC 18 touch that jellies skeletons' bones to drop victims to 0, and wish once per 30 days."
+   },
+   {
+    "name": "Both",
+    "text": "Together they ward disease and poison, forbid surprise, and heal 1d10 each turn above 0 health. Only death by the Sword of Kas while wearing both ends them forever."
+   }
+  ],
+  "summary": "The lich-god's severed eye and hand, grafting godlike sight and ruin onto hosts they slowly devour."
+ }
+}

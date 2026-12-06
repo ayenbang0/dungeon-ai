@@ -1,0 +1,14 @@
+{
+ "unit": "monsters-adventures",
+ "category": "monsters",
+ "books": [
+  "lost-mine-of-phandelver",
+  "tomb-of-annihilation",
+  "tyranny-of-dragons-hoard-of-the-dragon-queen",
+  "tyranny-of-dragons-the-rise-of-tiamat",
+  "waterdeep-dragon-heist",
+  "the-wild-sheep-chase-v2"
+ ],
+ "expected": [],
+ "entries": []
+}

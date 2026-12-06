@@ -1,0 +1,793 @@
+{
+ "unit": "items-adventure-books",
+ "category": "items",
+ "books": [
+  "lost-mine-of-phandelver",
+  "tomb-of-annihilation",
+  "tyranny-of-dragons-hoard-of-the-dragon-queen",
+  "tyranny-of-dragons-the-rise-of-tiamat",
+  "waterdeep-dragon-heist",
+  "the-wild-sheep-chase-v2"
+ ],
+ "expected": [
+  "+1 Armor",
+  "+1 Weapon",
+  "Adjustable Stilts",
+  "Amulet of the Black Skull",
+  "Azuredge",
+  "Backpack Parachute",
+  "Badge of the Watch",
+  "Barking Box",
+  "Black Dragon Mask",
+  "Blackstaff",
+  "Bookmark",
+  "Boots of Striding and Springing",
+  "Bracer of Flying Daggers",
+  "Draakhorn",
+  "Dragonguard",
+  "Dragonstaff of Ahghairon",
+  "Dragontooth Dagger",
+  "Dream Nullifier",
+  "Feather of Diatryma Summoning",
+  "Gauntlets of Ogre Power",
+  "Ghost Lantern",
+  "Hazirawn",
+  "Insignia of Claws",
+  "Knave's Eye Patch",
+  "Lightbringer",
+  "Lord's Ensemble",
+  "Mask of the Beast",
+  "Mask of the Dragon Queen",
+  "Modified Wand of True Polymorph",
+  "Nimblewright Detector",
+  "Paper Bird",
+  "Potion of Flying",
+  "Potion of Healing",
+  "Potion of Invisibility",
+  "Potion of Vitality",
+  "Ring of Protection",
+  "Ring of Truth Telling",
+  "Ring of Winter",
+  "Scorpion Armor",
+  "Scroll of Speak with Animals (Modified)",
+  "Smokepowder",
+  "Soulmonger",
+  "Spell Scroll",
+  "Spider Staff",
+  "Staff of Defense",
+  "Staff of the Forgotten One",
+  "Stone of Golorr",
+  "Wand of Magic Missiles",
+  "Wand of Winter"
+ ],
+ "entries": [
+  {
+   "name": "+1 Armor",
+   "kind": "magic-armor",
+   "summary": "Superb magic armor granting +1 to Armor Class while worn. It never rusts or deteriorates and magically resizes to fit its wearer.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 52
+   },
+   "magic": {
+    "bonus": 1
+   }
+  },
+  {
+   "name": "+1 Weapon",
+   "kind": "magic-weapon",
+   "summary": "Unmistakably fine magic weapon granting +1 to attack and damage rolls. Some blades, swords in particular, shed light or carry minor extra traits.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 52
+   },
+   "magic": {
+    "bonus": 1
+   }
+  },
+  {
+   "name": "Adjustable Stilts",
+   "kind": "other",
+   "summary": "Collapsible nonmagical stilts adding 2 to 5 feet of height, donned or removed in a minute; each weighs 8 pounds.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 48
+   },
+   "weight": 16.0
+  },
+  {
+   "name": "Amulet of the Black Skull",
+   "kind": "wondrous",
+   "summary": "Obsidian screaming-skull amulet with ruby eyes and emerald teeth. Spends 6 charges, regaining 1d6 daily, to teleport up to 100 feet to a familiar spot past the tomb's wards; living users risk a random transformation each trip.",
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 207
+   },
+   "rarity": "very rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 6,
+     "recharge": "1d6 charges at dawn"
+    },
+    "properties": [
+     {
+      "name": "Black Skull Transformation",
+      "text": "Failed DC 16 Constitution save rolls a d100 curse: burned flesh, resizing, stripped arrival, paralysis, or petrification."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Azuredge",
+   "kind": "magic-weapon",
+   "summary": "Sentient lawful battleaxe forged to defend Waterdeep. Strikes at +3 past shield spells, burns fiends and undead with radiant fire, hurls itself on charges and returns, and glows on command; it anchors itself against unworthy wielders.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 190
+   },
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "bonus": 3,
+    "baseItem": "battleaxe",
+    "charges": {
+     "max": 3,
+     "recharge": "all daily at dawn"
+    }
+   }
+  },
+  {
+   "name": "Backpack Parachute",
+   "kind": "other",
+   "summary": "Nonmagical pack rig deploying as a reaction in a fall or an action otherwise, landing the wearer safely given room and height; needs ten minutes to repack after use.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 48
+   }
+  },
+  {
+   "name": "Badge of the Watch",
+   "kind": "wondrous",
+   "summary": "Captain's badge of the City Watch granted by the Open Lord. Grants +2 AC without a shield; if parted from its bearer it returns to the Open Lord, who can track the bearer and end the attunement.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 190
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "someone designated by the Open Lord of Waterdeep"
+   },
+   "magic": {
+    "bonus": 2
+   }
+  },
+  {
+   "name": "Barking Box",
+   "kind": "other",
+   "summary": "Crank-wound nonmagical metal cube barking like a chosen small or large dog at nearby ground vibrations for 8 hours.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 48
+   }
+  },
+  {
+   "name": "Black Dragon Mask",
+   "kind": "wondrous",
+   "summary": "Ebony horned mask granting acid resistance that escalates with existing protection, Charisma to unarmored AC, keener dragon senses, draconic speech, water breathing, and a daily legendary resistance.",
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 95
+   },
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Blackstaff",
+   "kind": "staff",
+   "summary": "Sentient staff of office housing past Blackstaffs' spirits under Khelben's dominant will. Acts as a staff of power and animates city statues, dispels, drains spell slots, and casts enchantments free on passed checks; it traps its owner's soul at death.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 191
+   },
+   "rarity": "legendary",
+   "attunement": {
+    "required": true,
+    "by": "the Blackstaff heir, who must be a wizard"
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Office Powers",
+      "text": "Spends staff charges to animate walking statues, dispel by touch, drain an enemy spell slot, or cast enchantments without slots on a passed Arcana check."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bookmark",
+   "kind": "magic-weapon",
+   "summary": "A +3 dagger carried by Artus Cimber. As a bonus action it sheds light, becomes a compass, or casts dimension door or a spider-only compulsion, each spell once per dawn.",
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 207
+   },
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "bonus": 3,
+    "baseItem": "dagger"
+   }
+  },
+  {
+   "name": "Boots of Striding and Springing",
+   "kind": "wondrous",
+   "summary": "Sets walking speed to 30 feet unless already higher, ignoring encumbrance and heavy armor penalties. The wearer jumps triple the normal distance.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 52
+   }
+  },
+  {
+   "name": "Bracer of Flying Daggers",
+   "kind": "wondrous",
+   "summary": "Armband set with thin daggers. As an action it produces two magic daggers for immediate twin ranged throws; unused or thrown daggers vanish at once.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 191
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Draakhorn",
+   "kind": "wondrous",
+   "summary": "Enormous ebony horn cut from Tiamat's ancient consort, needing three people to sound. Its moan unsettles beasts for miles and alerts chromatic dragons across the continent; the cult uses it to summon them.",
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 94
+   }
+  },
+  {
+   "name": "Dragonguard",
+   "kind": "magic-armor",
+   "summary": "Breastplate with a gold dragon motif made for a Neverwinter hero. Grants advantage on saving throws against dragon breath weapons.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 48
+   },
+   "magic": {
+    "bonus": 1,
+    "baseItem": "breastplate"
+   }
+  },
+  {
+   "name": "Dragonstaff of Ahghairon",
+   "kind": "staff",
+   "summary": "Legendary staff resisting dragon spells and breath, licensing touched dragons to ignore the city's dragonward, and casting commands that dragons resist poorly.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 192
+   },
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 10,
+     "recharge": "1d10 charges at dawn"
+    },
+    "properties": [
+     {
+      "name": "Command",
+      "text": "Spends 1 of 10 charges, regained partly daily, to cast command; dragons save with disadvantage."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Dragontooth Dagger",
+   "kind": "magic-weapon",
+   "summary": "Dagger of bare dragon fang on leather-wrapped root with no guard. Grants +1 and extra acid, rising to +2 and double acid against Cult of the Dragon enemies.",
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 94
+   },
+   "rarity": "rare",
+   "magic": {
+    "bonus": 1,
+    "baseItem": "dagger"
+   }
+  },
+  {
+   "name": "Dream Nullifier",
+   "kind": "wondrous",
+   "summary": "Floating crystal bowl waking Xanathar before it dreams new beholders into being. An antimagic field or dispelling crashes it to the floor and shatters it.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 111
+   }
+  },
+  {
+   "name": "Feather of Diatryma Summoning",
+   "kind": "wondrous",
+   "summary": "Bright diatryma plume becoming a friendly ridable axe beak-like bird for up to 6 hours, reusing weekly; it reverts early if slain or dismissed.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 192
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Gauntlets of Ogre Power",
+   "kind": "wondrous",
+   "summary": "Sets the wearer's Strength to 19. Has no effect on a creature already at 19 or higher.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 52
+   }
+  },
+  {
+   "name": "Ghost Lantern",
+   "kind": "wondrous",
+   "summary": "Lantern holding a bound spirit that lights the area or acts as a mage hand on command. The spirit also stabilizes an unconscious bearer nearby, then returns inside.",
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 207
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Hazirawn",
+   "kind": "magic-weapon",
+   "summary": "Sentient evil greatsword speaking Common and Netherese. Grants +1 in any hands, +2 attuned, with growing necrotic wounds that block healing, plus charges for detection spells.",
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 95
+   },
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "baseItem": "greatsword",
+    "charges": {
+     "max": 4,
+     "recharge": "1d4 at midnight"
+    }
+   }
+  },
+  {
+   "name": "Insignia of Claws",
+   "kind": "wondrous",
+   "summary": "Cult insignia flaring purple in battle. Makes unarmed strikes and natural weapons magical with +1 to attack and damage rolls.",
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 95
+   },
+   "rarity": "uncommon"
+  },
+  {
+   "name": "Knave's Eye Patch",
+   "kind": "wondrous",
+   "summary": "Patch sharpening sight-based perception, negating sunlight sensitivity, and barring mind-reading, lie detection, and uninvited telepathy.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 192
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Lightbringer",
+   "kind": "magic-weapon",
+   "summary": "Mace forged for a dawn god's cleric, its head a brass sunburst. Glows like a torch on command; while lit it deals an extra 1d6 radiant damage to undead.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 48
+   },
+   "magic": {
+    "bonus": 1,
+    "baseItem": "mace"
+   }
+  },
+  {
+   "name": "Lord's Ensemble",
+   "kind": "wondrous",
+   "summary": "Helm, amulet, and robe trio masking Masked Lords as identical genderless figures, blocking scrying and mind probes while granting free movement; it functions only within Waterdeep.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 192
+   },
+   "rarity": "very rare",
+   "attunement": {
+    "required": true,
+    "by": "a creature with a humanoid build"
+   }
+  },
+  {
+   "name": "Mask of the Beast",
+   "kind": "wondrous",
+   "summary": "Wooden beast-visage mask with 3 charges, regained at dawn, each casting animal friendship as an action.",
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 208
+   },
+   "rarity": "uncommon",
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "all daily at dawn"
+    }
+   }
+  },
+  {
+   "name": "Mask of the Dragon Queen",
+   "kind": "wondrous",
+   "summary": "Crown formed from two or more united dragon masks, veiling the wearer in a draconic visage. Grants any one mask's powers plus every mask's damage absorption and five legendary resistances.",
+   "source": {
+    "book": "tyranny-of-dragons-the-rise-of-tiamat",
+    "page": 95
+   },
+   "rarity": "legendary",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Modified Wand of True Polymorph",
+   "kind": "wand",
+   "summary": "Oak twig fitted with a rune-inscribed iron band to multiply castings, cracked from overuse. Holds a few daily charges, but each casting demands an Arcana check of rising difficulty; failure warps the target into a gibbering mouther and can detonate the wand.",
+   "source": {
+    "book": "the-wild-sheep-chase-v2",
+    "page": 6
+   },
+   "magic": {
+    "properties": [
+     {
+      "name": "Unstable Casting",
+      "text": "Each use needs a DC 17 Arcana check rising by 1 per success; missing by little transforms the target permanently, missing badly explodes the wand."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Nimblewright Detector",
+   "kind": "wondrous",
+   "summary": "Foot-long copper divination device with an umbrella-like tip. Held by its trigger, it spins, whirs, and clicks faster as another nimblewright nears, peaking within 30 feet.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 48
+   }
+  },
+  {
+   "name": "Paper Bird",
+   "kind": "wondrous",
+   "summary": "Parchment folding into a bird courier carrying messages of fifty words or fewer across the same plane to a named recipient; sold in boxes of several sheets.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 192
+   },
+   "rarity": "uncommon"
+  },
+  {
+   "name": "Potion of Flying",
+   "kind": "potion",
+   "summary": "Grants a flying speed equal to walking speed for one hour. If still airborne when it fades, the drinker must descend, falling after one minute without landing.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 52
+   }
+  },
+  {
+   "name": "Potion of Healing",
+   "kind": "potion",
+   "summary": "Restores 2d4+2 hit points when drunk. A small taste alone reveals what the potion does.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 53
+   }
+  },
+  {
+   "name": "Potion of Invisibility",
+   "kind": "potion",
+   "summary": "Turns the drinker plus worn and carried gear invisible for one hour. The effect ends early on attacking or casting a spell.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 53
+   }
+  },
+  {
+   "name": "Potion of Vitality",
+   "kind": "potion",
+   "summary": "Removes exhaustion, cures disease and poison, and maximizes Hit Dice spent for healing over the next 24 hours.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 53
+   }
+  },
+  {
+   "name": "Ring of Protection",
+   "kind": "ring",
+   "summary": "Needs attunement. Grants +1 to Armor Class and all saving throws while worn.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 53
+   },
+   "magic": {
+    "bonus": 1
+   }
+  },
+  {
+   "name": "Ring of Truth Telling",
+   "kind": "ring",
+   "summary": "Ring granting advantage on Wisdom checks to sense whether someone is lying.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 193
+   },
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Ring of Winter",
+   "kind": "ring",
+   "summary": "Sentient evil golden ring of Artus Cimber, cold to unworthy hands. Halts aging, grants cold immunity, and spends 12 daily charges on ice magic and conjured ice objects or beasts; it dominates weak wearers and dies only on the Summer Queen's finger.",
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 208
+   },
+   "rarity": "artifact",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 12,
+     "recharge": "all daily at dawn"
+    },
+    "properties": [
+     {
+      "name": "Ice Magic",
+      "text": "Casts cold spells from Bigby's hand to wall of ice for 1-3 charges, chills regions permanently, or shapes ice objects and CR 2 ice beasts."
+     },
+     {
+      "name": "Domination",
+      "text": "The ring imposes its destructive will on wearers it overcomes, seeking ruin to engineer their doom."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Scorpion Armor",
+   "kind": "magic-armor",
+   "summary": "Plate fashioned from giant scorpion chitin. Grants +5 initiative with no stealth or heat penalties. Cursed: donning or removing it deals heavy poison damage, cleansed only by wish.",
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 209
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "baseItem": "plate"
+   }
+  },
+  {
+   "name": "Scroll of Speak with Animals (Modified)",
+   "kind": "scroll",
+   "summary": "Wax-sealed scroll readable aloud by anyone to grant two-way speech with the sheep wizard Finethir Shinebright.",
+   "source": {
+    "book": "the-wild-sheep-chase-v2",
+    "page": 2
+   }
+  },
+  {
+   "name": "Smokepowder",
+   "kind": "wondrous",
+   "summary": "Magical explosive propelling firearm shots, stored in packets or kegs with distance-based blast damage on rough handling; dispel magic ruins it permanently.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 193
+   },
+   "rarity": "uncommon"
+  },
+  {
+   "name": "Soulmonger",
+   "kind": "artifact",
+   "summary": "Huge crystal cylinder suspended over lava, source of the death curse trapping souls. Immune to most mundane harm and defended by grappling tentacles; smashing it or its struts frees every soul inside.",
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 186
+   },
+   "rarity": "artifact",
+   "weight": 330.0
+  },
+  {
+   "name": "Spell Scroll",
+   "kind": "scroll",
+   "summary": "Holds a single spell in mystical cipher. A caster with that spell on their list can cast it without components; higher-level spells need an ability check. The scroll crumbles after casting.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 53
+   }
+  },
+  {
+   "name": "Spider Staff",
+   "kind": "staff",
+   "summary": "Adamantine spider-topped staff usable as a quarterstaff with bonus poison damage. Holds 10 charges for spider climb and web, regaining 1d6+4 at dusk; spending the last charge risks destruction.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 53
+   },
+   "attunement": {
+    "required": true
+   },
+   "weight": 6.0,
+   "magic": {
+    "charges": {
+     "max": 10,
+     "recharge": "1d6 + 4 at dusk"
+    },
+    "properties": [
+     {
+      "name": "Poison Strike",
+      "text": "Quarterstaff hits deal an extra 1d6 poison damage."
+     },
+     {
+      "name": "Spell Charges",
+      "text": "Casts spider climb for 1 charge or web for 2 (DC 15) if on your list; no components needed."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Staff of Defense",
+   "kind": "staff",
+   "summary": "Slender hollow glass staff, strong as oak. Grants +1 to AC while held and casts mage armor or shield from 10 charges, regaining 1d6+4 at dawn; the last charge risks shattering it.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 53
+   },
+   "attunement": {
+    "required": true
+   },
+   "weight": 3.0,
+   "magic": {
+    "bonus": 1,
+    "charges": {
+     "max": 10,
+     "recharge": "1d6 + 4 at dawn"
+    },
+    "properties": [
+     {
+      "name": "Spell Charges",
+      "text": "Casts mage armor for 1 charge or shield for 2 if on your list; no components needed."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Staff of the Forgotten One",
+   "kind": "staff",
+   "summary": "Crooked bone staff of a destroyed archmage, marked with Acererak's rune. Boosts lore skill checks, blocks many conditions, deters weak undead, and strikes with bonus necrotic; its charges curse foes but each use risks possession by the trapped spirit.",
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 209
+   },
+   "rarity": "artifact",
+   "attunement": {
+    "required": true,
+    "by": "a sorcerer, warlock, or wizard"
+   },
+   "magic": {
+    "charges": {
+     "max": 7,
+     "recharge": "1d4 + 3 at dawn"
+    },
+    "properties": [
+     {
+      "name": "Invoke Curse",
+      "text": "Spends 1 of 7 charges (regaining 1d4+3 daily) to curse a visible foe: no healing and necrotic vulnerability until magically cleansed."
+     },
+     {
+      "name": "Possession",
+      "text": "Each charge spent outside Acererak's hands risks a DC 20 Charisma save or the dead archmage seizes the wielder."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Stone of Golorr",
+   "kind": "wondrous",
+   "summary": "Lawful evil aboleth transformed into a palm stone holding the vault's secrets. Casts legend lore on charges, feeds on owners' desires, wipes memory when parted, and dies only to targeted antipathy that frees Golorr.",
+   "source": {
+    "book": "waterdeep-dragon-heist",
+    "page": 193
+   },
+   "rarity": "artifact",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "1d3 at dawn"
+    },
+    "properties": [
+     {
+      "name": "Legend Lore",
+      "text": "Spends 1 of 3 daily charges to consult the aboleth, which knows the vault, its keys, and its dragon guard but answers cryptically."
+     },
+     {
+      "name": "Failed Memory",
+      "text": "Ending attunement demands a DC 16 Wisdom save or all knowledge from the stone is lost."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Wand of Magic Missiles",
+   "kind": "wand",
+   "summary": "Fires magic missile without components, spending 1 to 3 charges for higher levels. Holds 7 charges, regaining 1d6+1 at dawn; the last charge risks crumbling to ash.",
+   "source": {
+    "book": "lost-mine-of-phandelver",
+    "page": 53
+   },
+   "magic": {
+    "charges": {
+     "max": 7,
+     "recharge": "1d6 + 1 at dawn"
+    },
+    "properties": [
+     {
+      "name": "Empowered Casting",
+      "text": "Each extra charge beyond the first raises the spell's level by 1; usable even by noncasters."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Wand of Winter",
+   "kind": "wand",
+   "summary": "Icicle wand casting ray of frost freely or empowered, plus sleet storm and ice storm, from 7 charges partly regained each dawn; destroyed only on a final-charge roll of 20.",
+   "source": {
+    "book": "tyranny-of-dragons-hoard-of-the-dragon-queen",
+    "page": 95
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 7,
+     "recharge": "1d6 + 1 at dawn"
+    }
+   }
+  }
+ ]
+}

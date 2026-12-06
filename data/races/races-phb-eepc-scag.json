@@ -1,0 +1,1307 @@
+{
+ "unit": "races-phb-eepc-scag",
+ "category": "races",
+ "books": [
+  "player-s-handbook",
+  "elemental-evil-player-s-companion",
+  "sword-coast-adventurer-s-guide",
+  "dungeon-master-s-guide"
+ ],
+ "expected": [
+  "Aarakocra",
+  "Aasimar",
+  "Air Genasi",
+  "Deep Gnome",
+  "Dragonborn",
+  "Drow",
+  "Duergar",
+  "Dwarf",
+  "Earth Genasi",
+  "Eladrin",
+  "Elf",
+  "Fire Genasi",
+  "Forest Gnome",
+  "Genasi",
+  "Ghostwise Halfling",
+  "Gnome",
+  "Gold Dwarf",
+  "Goliath",
+  "Half-Elf",
+  "Half-Orc",
+  "Halfling",
+  "High Elf",
+  "Hill Dwarf",
+  "Human",
+  "Lightfoot Halfling",
+  "Moon Elf",
+  "Mountain Dwarf",
+  "Rock Gnome",
+  "Shield Dwarf",
+  "Stout Halfling",
+  "Strongheart Halfling",
+  "Sun Elf",
+  "Tiefling",
+  "Variant Human",
+  "Water Genasi",
+  "Wood Elf"
+ ],
+ "entries": [
+  {
+   "name": "Aarakocra",
+   "abilityScoreIncrease": {
+    "dex": 2,
+    "wis": 1
+   },
+   "size": "Medium",
+   "speed": 25,
+   "speedOther": {
+    "fly": 50
+   },
+   "languages": [
+    "Common",
+    "Aarakocra",
+    "Auran"
+   ],
+   "proficiencies": [
+    "Unarmed strikes"
+   ],
+   "traits": [
+    {
+     "name": "Flight",
+     "text": "You have a flying speed of 50 feet, but cannot use it while wearing medium or heavy armor."
+    },
+    {
+     "name": "Talons",
+     "text": "You are proficient with your unarmed strikes, which deal 1d4 slashing damage on a hit."
+    }
+   ],
+   "summary": "Birdfolk of the high peaks and Elemental Plane of Air, swift fliers who scorn ground-bound life.",
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 5
+   },
+   "also": []
+  },
+  {
+   "name": "Aasimar",
+   "abilityScoreIncrease": {
+    "wis": 1,
+    "cha": 2
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Celestial"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Darkvision",
+     "text": "Thanks to your celestial heritage, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color."
+    },
+    {
+     "name": "Celestial Resistance",
+     "text": "You have resistance to necrotic damage and radiant damage."
+    },
+    {
+     "name": "Celestial Legacy",
+     "text": "You know light. At 3rd level you can cast lesser restoration once per long rest, and at 5th level daylight as a 3rd-level spell once per long rest, using Charisma."
+    }
+   ],
+   "summary": "Celestial-blooded humans of luminous beauty who hide their heritage while righting wrongs.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 286
+   },
+   "also": []
+  },
+  {
+   "name": "Air Genasi",
+   "abilityScoreIncrease": {
+    "dex": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Primordial"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Unending Breath",
+     "text": "You can hold your breath indefinitely while you are not incapacitated."
+    },
+    {
+     "name": "Mingle with the Wind",
+     "text": "You can cast levitate once per long rest without material components, using Constitution as your spellcasting ability."
+    }
+   ],
+   "summary": "Djinn-blooded genasi of shifting moods, breathing forever and riding the wind.",
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 9
+   },
+   "also": [],
+   "parent": "Genasi"
+  },
+  {
+   "name": "Deep Gnome",
+   "abilityScoreIncrease": {
+    "dex": 1
+   },
+   "size": "Small",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Gnomish",
+    "Undercommon"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Superior Darkvision",
+     "text": "Your Underdark eyes see in dim light within 120 feet as bright light, and in darkness as dim light, without color."
+    },
+    {
+     "name": "Gnome Cunning",
+     "text": "You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic."
+    },
+    {
+     "name": "Stone Camouflage",
+     "text": "You have advantage on Dexterity (Stealth) checks to hide in rocky terrain."
+    }
+   ],
+   "summary": "Gray-skinned gnome of the Underdark, guarded and stealthy among stone, loyal once befriended.",
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 7
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 116
+    }
+   ],
+   "parent": "Gnome"
+  },
+  {
+   "name": "Dragonborn",
+   "abilityScoreIncrease": {
+    "str": 2,
+    "cha": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Draconic"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Draconic Ancestry",
+     "text": "Choose one dragon type from the Draconic Ancestry table; it sets your breath weapon's shape and damage type."
+    },
+    {
+     "name": "Breath Weapon",
+     "text": "As an action, exhale in a 15-foot cone or 5-by-30-foot line per your ancestry. Targets save (DC 8 + Con mod + proficiency) for 2d6 damage, half on success, rising to 5d6 by level. Recharges on a short or long rest."
+    },
+    {
+     "name": "Damage Resistance",
+     "text": "You have resistance to the damage type of your draconic ancestry."
+    }
+   ],
+   "summary": "Proud draconic humanoids bound by clan honor, breathing elemental destruction and scorning failure.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 35
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 114
+    }
+   ]
+  },
+  {
+   "name": "Drow",
+   "abilityScoreIncrease": {
+    "cha": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Superior Darkvision",
+     "text": "Your Underdark-adapted eyes see in dim light within 120 feet as bright light, and in darkness as dim light, without color."
+    },
+    {
+     "name": "Sunlight Sensitivity",
+     "text": "You have disadvantage on attack rolls and Wisdom (Perception) sight checks when you, your target, or what you perceive is in direct sunlight."
+    },
+    {
+     "name": "Drow Magic",
+     "text": "You know dancing lights. At 3rd level you can cast faerie fire once per day, and at 5th level darkness once per day, using Charisma."
+    },
+    {
+     "name": "Drow Weapon Training",
+     "text": "You have proficiency with rapiers, shortswords, and hand crossbows."
+    }
+   ],
+   "summary": "Dark elf of the Underdark, sunlight-shy but gifted with strong darkvision and Lolth-granted magic.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 25
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 108
+    }
+   ],
+   "parent": "Elf"
+  },
+  {
+   "name": "Duergar",
+   "abilityScoreIncrease": {
+    "str": 1
+   },
+   "size": "Medium",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Dwarvish",
+    "Undercommon"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Superior Darkvision",
+     "text": "Your Underdark eyes see in dim light within 120 feet as bright light, and in darkness as dim light, without color."
+    },
+    {
+     "name": "Duergar Resilience",
+     "text": "You have advantage on saving throws against illusions and against being charmed or paralyzed."
+    },
+    {
+     "name": "Duergar Magic",
+     "text": "At 3rd level you can cast enlarge on yourself once per long rest, and at 5th level invisibility on yourself once per long rest, using Intelligence, never in direct sunlight."
+    },
+    {
+     "name": "Sunlight Sensitivity",
+     "text": "You have disadvantage on attack rolls and sight-based Wisdom (Perception) checks when you, your target, or what you perceive is in direct sunlight."
+    }
+   ],
+   "summary": "Ashen gray dwarf of the Underdark, freed from mind flayers yet tyrannical and toil-driven.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 105
+   },
+   "also": [],
+   "parent": "Dwarf"
+  },
+  {
+   "name": "Dwarf",
+   "abilityScoreIncrease": {
+    "con": 2
+   },
+   "size": "Medium",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Dwarvish"
+   ],
+   "proficiencies": [
+    "Battleaxe",
+    "Handaxe",
+    "Throwing hammer",
+    "Warhammer",
+    "Artisan's tools (smith's, brewer's, or mason's)"
+   ],
+   "traits": [
+    {
+     "name": "Darkvision",
+     "text": "Used to underground darkness, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color."
+    },
+    {
+     "name": "Dwarven Resilience",
+     "text": "Your hardy dwarven blood gives you advantage on saving throws against poison, and resistance to poison damage."
+    },
+    {
+     "name": "Dwarven Combat Training",
+     "text": "Clan martial tradition gives you proficiency with the battleaxe, handaxe, throwing hammer, and warhammer."
+    },
+    {
+     "name": "Tool Proficiency",
+     "text": "You gain proficiency with one artisan's trade: smith's tools, brewer's supplies, or mason's tools."
+    },
+    {
+     "name": "Stonecunning",
+     "text": "When you make an Intelligence (History) check about stonework, add double your proficiency bonus instead of the normal bonus."
+    }
+   ],
+   "summary": "Short, broad miners and smiths bound by clan honor, long memory, and distrust of goblinoids and orcs.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 21
+   },
+   "also": []
+  },
+  {
+   "name": "Earth Genasi",
+   "abilityScoreIncrease": {
+    "str": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Primordial"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Earth Walk",
+     "text": "You can move across difficult terrain of earth or stone without spending extra movement."
+    },
+    {
+     "name": "Merge with Stone",
+     "text": "You can cast pass without trace once per long rest without material components, using Constitution as your spellcasting ability."
+    }
+   ],
+   "summary": "Dao-blooded genasi of stone-like patience, strength, and quiet leadership.",
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 9
+   },
+   "also": [],
+   "parent": "Genasi"
+  },
+  {
+   "name": "Eladrin",
+   "abilityScoreIncrease": {
+    "int": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Elf Weapon Training",
+     "text": "You have proficiency with the longsword, shortsword, shortbow, and longbow."
+    },
+    {
+     "name": "Fey Step",
+     "text": "You can cast misty step once with this trait, regaining the use when you finish a short or long rest."
+    }
+   ],
+   "summary": "Feywild elf of twilight cities who steps between planes as others cross a room.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 286
+   },
+   "also": [],
+   "parent": "Elf"
+  },
+  {
+   "name": "Elf",
+   "abilityScoreIncrease": {
+    "dex": 2
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish"
+   ],
+   "proficiencies": [
+    "Perception"
+   ],
+   "traits": [
+    {
+     "name": "Darkvision",
+     "text": "Accustomed to twilit forests, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color."
+    },
+    {
+     "name": "Keen Senses",
+     "text": "Your refined elven senses give you proficiency in the Perception skill."
+    },
+    {
+     "name": "Fey Ancestry",
+     "text": "Your fey blood gives you advantage on saves against being charmed, and magic cannot put you to sleep."
+    },
+    {
+     "name": "Trance",
+     "text": "You do not sleep. You meditate semiconscious for 4 hours a day and gain the benefit of 8 hours of sleep."
+    }
+   ],
+   "summary": "Graceful, long-lived people of magic and art who value freedom and master sword, bow, and spell.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 24
+   },
+   "also": []
+  },
+  {
+   "name": "Fire Genasi",
+   "abilityScoreIncrease": {
+    "int": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Primordial"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Darkvision",
+     "text": "You see in dim light within 60 feet as bright light, and in darkness as dim light, but everything in darkness appears in shades of red."
+    },
+    {
+     "name": "Fire Resistance",
+     "text": "You have resistance to fire damage."
+    },
+    {
+     "name": "Reach to the Blaze",
+     "text": "You know produce flame. At 3rd level you can cast burning hands as a 1st-level spell once per long rest, using Constitution."
+    }
+   ],
+   "summary": "Efreet-blooded genasi of volatile temper and keen mind, exulting in flame.",
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 9
+   },
+   "also": [],
+   "parent": "Genasi"
+  },
+  {
+   "name": "Forest Gnome",
+   "abilityScoreIncrease": {
+    "dex": 1
+   },
+   "size": "Small",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Gnomish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Natural Illusionist",
+     "text": "You know the minor illusion cantrip, using Intelligence as your spellcasting ability."
+    },
+    {
+     "name": "Speak with Small Beasts",
+     "text": "Through sounds and gestures, you can communicate simple ideas with Small or smaller beasts."
+    }
+   ],
+   "summary": "Secretive sylvan gnome who hides with illusion and befriends small woodland beasts.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 38
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 115
+    }
+   ],
+   "parent": "Gnome"
+  },
+  {
+   "name": "Genasi",
+   "abilityScoreIncrease": {
+    "con": 2
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Primordial"
+   ],
+   "proficiencies": [],
+   "traits": [],
+   "summary": "Mortal kin of genies carrying elemental power in the blood, proudly self-reliant and rootless.",
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 9
+   },
+   "also": []
+  },
+  {
+   "name": "Ghostwise Halfling",
+   "abilityScoreIncrease": {
+    "wis": 1
+   },
+   "size": "Small",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Halfling"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Silent Speech",
+     "text": "You can speak telepathically to one creature within 30 feet that shares a language with you."
+    }
+   ],
+   "summary": "Rare clan-bound halfling of the deep woods whose warriors ride giant owls and speak in silence.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 111
+   },
+   "also": [],
+   "parent": "Halfling"
+  },
+  {
+   "name": "Gnome",
+   "abilityScoreIncrease": {
+    "int": 2
+   },
+   "size": "Small",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Gnomish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Darkvision",
+     "text": "Used to life underground, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color."
+    },
+    {
+     "name": "Gnome Cunning",
+     "text": "You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic."
+    }
+   ],
+   "summary": "Tiny, energetic tinkerers and tricksters who delight in invention, jokes, and hidden burrows.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 37
+   },
+   "also": []
+  },
+  {
+   "name": "Gold Dwarf",
+   "abilityScoreIncrease": {
+    "wis": 1
+   },
+   "size": "Medium",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Dwarvish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Dwarven Toughness",
+     "text": "As with hill dwarves, your hit point maximum rises by 1, and by 1 more each level."
+    }
+   ],
+   "summary": "Proud southern dwarf of stable clans, perfectionist in craft and strict in tradition.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 105
+   },
+   "also": [],
+   "parent": "Dwarf"
+  },
+  {
+   "name": "Goliath",
+   "abilityScoreIncrease": {
+    "str": 2,
+    "con": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Giant"
+   ],
+   "proficiencies": [
+    "Athletics"
+   ],
+   "traits": [
+    {
+     "name": "Natural Athlete",
+     "text": "Your mountain upbringing gives you proficiency in the Athletics skill."
+    },
+    {
+     "name": "Stone's Endurance",
+     "text": "When you take damage, use your reaction to roll a d12, add your Constitution modifier, and reduce the damage by that total, once per short or long rest."
+    },
+    {
+     "name": "Powerful Build",
+     "text": "You count as one size larger for carrying capacity and the weight you can push, drag, or lift."
+    },
+    {
+     "name": "Mountain Born",
+     "text": "You are acclimated to high altitude above 20,000 feet and naturally adapted to cold climates."
+    }
+   ],
+   "summary": "Towering mountain nomads who keep score of every deed and prize fair, self-reliant competition.",
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 11
+   },
+   "also": []
+  },
+  {
+   "name": "Half-Elf",
+   "abilityScoreIncrease": {
+    "cha": 2,
+    "choice": 2
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish",
+    "One extra language"
+   ],
+   "proficiencies": [
+    "Two skills of your choice"
+   ],
+   "traits": [
+    {
+     "name": "Darkvision",
+     "text": "Thanks to your elf blood, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color."
+    },
+    {
+     "name": "Fey Ancestry",
+     "text": "You have advantage on saves against being charmed, and magic cannot put you to sleep."
+    },
+    {
+     "name": "Skill Versatility",
+     "text": "You gain proficiency in two skills of your choice."
+    }
+   ],
+   "summary": "Graceful wanderers between two worlds, valued as diplomats and skilled in many talents.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 40
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 117
+    }
+   ]
+  },
+  {
+   "name": "Half-Orc",
+   "abilityScoreIncrease": {
+    "str": 2,
+    "con": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Orc"
+   ],
+   "proficiencies": [
+    "Intimidation"
+   ],
+   "traits": [
+    {
+     "name": "Darkvision",
+     "text": "Thanks to your orc blood, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color."
+    },
+    {
+     "name": "Menacing",
+     "text": "Your imposing presence gives you proficiency in the Intimidation skill."
+    },
+    {
+     "name": "Relentless Endurance",
+     "text": "When dropped to 0 hit points but not killed outright, you drop to 1 hit point instead, once per long rest."
+    },
+    {
+     "name": "Savage Attacks",
+     "text": "When you critically hit with a melee weapon, roll one extra weapon damage die and add it to the critical damage."
+    }
+   ],
+   "summary": "Strong, scarred outsiders torn between Gruumsh's rage and human discipline, relentless in battle.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 42
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 118
+    }
+   ]
+  },
+  {
+   "name": "Halfling",
+   "abilityScoreIncrease": {
+    "dex": 2
+   },
+   "size": "Small",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Halfling"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Lucky",
+     "text": "When you roll a 1 on an attack roll, ability check, or saving throw, you can reroll the die and must use the new roll."
+    },
+    {
+     "name": "Brave",
+     "text": "Your stout heart gives you advantage on saving throws against being frightened."
+    },
+    {
+     "name": "Halfling Nimbleness",
+     "text": "You can move through the space of any creature that is larger than you."
+    }
+   ],
+   "summary": "Small, cheerful folk who prize home, food, and friends, surviving by luck, stealth, and courage.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 29
+   },
+   "also": []
+  },
+  {
+   "name": "High Elf",
+   "abilityScoreIncrease": {
+    "int": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Elf Weapon Training",
+     "text": "You have proficiency with the longsword, shortsword, shortbow, and longbow."
+    },
+    {
+     "name": "Cantrip",
+     "text": "You know one cantrip of your choice from the wizard spell list, using Intelligence as your spellcasting ability."
+    },
+    {
+     "name": "Extra Language",
+     "text": "You can speak, read, and write one extra language of your choice."
+    }
+   ],
+   "summary": "Keen-minded elf with a natural grasp of arcane magic, haughty or friendly depending on kindred.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 24
+   },
+   "also": [],
+   "parent": "Elf"
+  },
+  {
+   "name": "Hill Dwarf",
+   "abilityScoreIncrease": {
+    "wis": 1
+   },
+   "size": "Medium",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Dwarvish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Dwarven Toughness",
+     "text": "Your hardiness raises your hit point maximum by 1, and by 1 more each time you gain a level."
+    }
+   ],
+   "summary": "Keen-sensed hill dwarf of the southern kingdoms, tougher than most thanks to force of will and health.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 21
+   },
+   "also": [],
+   "parent": "Dwarf"
+  },
+  {
+   "name": "Human",
+   "abilityScoreIncrease": {
+    "str": 1,
+    "dex": 1,
+    "con": 1,
+    "int": 1,
+    "wis": 1,
+    "cha": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "One extra language"
+   ],
+   "proficiencies": [],
+   "traits": [],
+   "summary": "Adaptable, ambitious newcomers whose short lives burn bright in trade, conquest, and institution-building.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 32
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 111
+    }
+   ]
+  },
+  {
+   "name": "Lightfoot Halfling",
+   "abilityScoreIncrease": {
+    "cha": 1
+   },
+   "size": "Small",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Halfling"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Naturally Stealthy",
+     "text": "You can attempt to hide even when obscured only by a creature at least one size larger than you."
+    }
+   ],
+   "summary": "Affable wandering halfling who slips unseen behind allies and into new lands.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 29
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 110
+    }
+   ],
+   "parent": "Halfling"
+  },
+  {
+   "name": "Moon Elf",
+   "abilityScoreIncrease": {
+    "int": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Elf Weapon Training",
+     "text": "As with high elves, you have proficiency with the longsword, shortsword, shortbow, and longbow."
+    },
+    {
+     "name": "Cantrip",
+     "text": "You know one cantrip of your choice from the wizard spell list, using Intelligence as your spellcasting ability."
+    },
+    {
+     "name": "Extra Language",
+     "text": "You can speak, read, and write one extra language of your choice."
+    }
+   ],
+   "summary": "Tolerant silver elf wanderers who travel Faerun lightly and mix easily with other peoples.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 107
+   },
+   "also": [],
+   "parent": "Elf"
+  },
+  {
+   "name": "Mountain Dwarf",
+   "abilityScoreIncrease": {
+    "str": 2
+   },
+   "size": "Medium",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Dwarvish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Dwarven Armor Training",
+     "text": "You gain proficiency with light and medium armor from your clan's martial upbringing."
+    }
+   ],
+   "summary": "Strong highland dwarf raised in rugged terrain, trained for war in heavy armor.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 21
+   },
+   "also": [],
+   "parent": "Dwarf"
+  },
+  {
+   "name": "Rock Gnome",
+   "abilityScoreIncrease": {
+    "con": 1
+   },
+   "size": "Small",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Gnomish"
+   ],
+   "proficiencies": [
+    "Tinker's tools"
+   ],
+   "traits": [
+    {
+     "name": "Artificer's Lore",
+     "text": "When you make an Intelligence (History) check about magic items, alchemical objects, or devices, add double your proficiency bonus."
+    },
+    {
+     "name": "Tinker",
+     "text": "With tinker's tools, 1 hour, and 10 gp of materials, you build a Tiny clockwork device (AC 5, 1 hp) lasting 24 hours, up to three at once: a moving toy, a flame-starter, or a music box."
+    }
+   ],
+   "summary": "Inventive tinker gnome whose clockwork toys, fire-starters, and music boxes delight or annoy companions.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 38
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 116
+    }
+   ],
+   "parent": "Gnome"
+  },
+  {
+   "name": "Shield Dwarf",
+   "abilityScoreIncrease": {
+    "str": 2
+   },
+   "size": "Medium",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Dwarvish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Dwarven Armor Training",
+     "text": "As with mountain dwarves, you gain proficiency with light and medium armor."
+    }
+   ],
+   "summary": "Hardy northern dwarf of ancient holds, slow to trust after generations of siege warfare.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 104
+   },
+   "also": [],
+   "parent": "Dwarf"
+  },
+  {
+   "name": "Stout Halfling",
+   "abilityScoreIncrease": {
+    "con": 1
+   },
+   "size": "Small",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Halfling"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Stout Resilience",
+     "text": "You have advantage on saving throws against poison, and you have resistance against poison damage."
+    }
+   ],
+   "summary": "Hardy halfling of the south, rumored to carry dwarven blood and shrug off poison.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 29
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 110
+    }
+   ],
+   "parent": "Halfling"
+  },
+  {
+   "name": "Strongheart Halfling",
+   "abilityScoreIncrease": {
+    "con": 1
+   },
+   "size": "Small",
+   "speed": 25,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Halfling"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Stout Resilience",
+     "text": "As with stout halflings, you have advantage on saves against poison and resistance to poison damage."
+    }
+   ],
+   "summary": "Home-loving hin of settled shires, industrious weavers and farmers, beloved as good neighbors.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 110
+   },
+   "also": [],
+   "parent": "Halfling"
+  },
+  {
+   "name": "Sun Elf",
+   "abilityScoreIncrease": {
+    "int": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Elf Weapon Training",
+     "text": "As with high elves, you have proficiency with the longsword, shortsword, shortbow, and longbow."
+    },
+    {
+     "name": "Cantrip",
+     "text": "You know one cantrip of your choice from the wizard spell list, using Intelligence as your spellcasting ability."
+    },
+    {
+     "name": "Extra Language",
+     "text": "You can speak, read, and write one extra language of your choice."
+    }
+   ],
+   "summary": "Bronze-skinned gold elf of ancient magic, proud of elven excellence yet championing the good.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 107
+   },
+   "also": [],
+   "parent": "Elf"
+  },
+  {
+   "name": "Tiefling",
+   "abilityScoreIncrease": {
+    "int": 1,
+    "cha": 2
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Infernal"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Darkvision",
+     "text": "Thanks to your infernal heritage, you see in dim light within 60 feet as bright light, and in darkness as dim light, without color."
+    },
+    {
+     "name": "Hellish Resistance",
+     "text": "You have resistance to fire damage."
+    },
+    {
+     "name": "Infernal Legacy",
+     "text": "You know thaumaturgy. At 3rd level you can cast hellish rebuke as a 2nd-level spell once per day, and at 5th level darkness once per day, using Charisma. Both recharge on a long rest."
+    }
+   ],
+   "summary": "Fiend-blooded outcasts with horns and tails, mistrusted by all yet loyal to proven friends.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 44
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 119
+    }
+   ]
+  },
+  {
+   "name": "Variant Human",
+   "abilityScoreIncrease": {
+    "choice": 2
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "One extra language"
+   ],
+   "proficiencies": [
+    "One skill of your choice"
+   ],
+   "traits": [
+    {
+     "name": "Skills",
+     "text": "You gain proficiency in one skill of your choice, reflecting your distinctive background."
+    },
+    {
+     "name": "Feat",
+     "text": "You gain one feat of your choice, learned through exceptional drive or training."
+    }
+   ],
+   "summary": "Human of unusual talent who trades broad ability for focused skill and early training.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 32
+   },
+   "also": [],
+   "parent": "Human"
+  },
+  {
+   "name": "Water Genasi",
+   "abilityScoreIncrease": {
+    "wis": 1
+   },
+   "size": "Medium",
+   "speed": 30,
+   "speedOther": {
+    "swim": 30
+   },
+   "languages": [
+    "Common",
+    "Primordial"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Acid Resistance",
+     "text": "You have resistance to acid damage."
+    },
+    {
+     "name": "Amphibious",
+     "text": "You can breathe both air and water."
+    },
+    {
+     "name": "Swim",
+     "text": "You have a swimming speed of 30 feet."
+    },
+    {
+     "name": "Call to the Wave",
+     "text": "You know shape water. At 3rd level you can cast create or destroy water as a 2nd-level spell once per long rest, using Constitution."
+    }
+   ],
+   "summary": "Independent genasi of wave and rain who swims freely and calls on water magic.",
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 10
+   },
+   "also": [],
+   "parent": "Genasi"
+  },
+  {
+   "name": "Wood Elf",
+   "abilityScoreIncrease": {
+    "wis": 1
+   },
+   "size": "Medium",
+   "speed": 35,
+   "speedOther": {},
+   "languages": [
+    "Common",
+    "Elvish"
+   ],
+   "proficiencies": [],
+   "traits": [
+    {
+     "name": "Elf Weapon Training",
+     "text": "You have proficiency with the longsword, shortsword, shortbow, and longbow."
+    },
+    {
+     "name": "Fleet of Foot",
+     "text": "Your swift stride raises your base walking speed to 35 feet."
+    },
+    {
+     "name": "Mask of the Wild",
+     "text": "You can attempt to hide even when only lightly obscured by foliage, rain, snow, mist, or other natural phenomena."
+    }
+   ],
+   "summary": "Reclusive forest elf, swift and stealthy, at home among trees and hidden by wild terrain.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 25
+   },
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 108
+    }
+   ],
+   "parent": "Elf"
+  }
+ ]
+}

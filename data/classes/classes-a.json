@@ -1,0 +1,3074 @@
+{
+ "unit": "classes-a",
+ "category": "classes",
+ "books": [
+  "player-s-handbook"
+ ],
+ "expected": [
+  "Barbarian",
+  "Bard",
+  "Cleric",
+  "Druid",
+  "Fighter",
+  "Monk"
+ ],
+ "entries": [
+  {
+   "name": "Barbarian",
+   "hitDie": 12,
+   "primaryAbilities": [
+    "str"
+   ],
+   "savingThrows": [
+    "str",
+    "con"
+   ],
+   "armorProficiencies": [
+    "Light armor",
+    "Medium armor",
+    "Shields"
+   ],
+   "weaponProficiencies": [
+    "Simple weapons",
+    "Martial weapons"
+   ],
+   "toolProficiencies": [],
+   "skillChoices": {
+    "count": 2,
+    "from": [
+     "Animal Handling",
+     "Athletics",
+     "Intimidation",
+     "Nature",
+     "Perception",
+     "Survival"
+    ]
+   },
+   "startingEquipment": [
+    "(a) a greataxe or (b) any martial melee weapon",
+    "(a) two handaxes or (b) any simple weapon",
+    "An explorer's pack and four javelins"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Rage",
+     "text": "Enter a rage as a bonus action, usable twice or more per long rest. While raging without heavy armor you gain advantage on Strength checks and saves, bonus melee damage, and resistance to bludgeoning, piercing, and slashing harm. You cannot cast or concentrate on spells. It lasts 1 minute, ending early if you fall unconscious, go a turn without attacking or taking damage, or dismiss it."
+    },
+    {
+     "level": 1,
+     "name": "Unarmored Defense",
+     "text": "While wearing no armor, your Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can still hold a shield."
+    },
+    {
+     "level": 2,
+     "name": "Reckless Attack",
+     "text": "With your first attack on your turn you may strike recklessly, gaining advantage on Strength-based melee attacks that turn while attacks against you gain advantage until your next turn."
+    },
+    {
+     "level": 2,
+     "name": "Danger Sense",
+     "text": "You sense nearby threats, gaining advantage on Dexterity saves against effects you can see, such as traps and spells, unless blinded, deafened, or incapacitated."
+    },
+    {
+     "level": 3,
+     "name": "Primal Path",
+     "text": "Choose a path that shapes your rage, such as the Berserker or the Totem Warrior. It grants features at 3rd level and again at 6th, 10th, and 14th level."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 5,
+     "name": "Extra Attack",
+     "text": "Attack twice instead of once whenever you take the Attack action on your turn."
+    },
+    {
+     "level": 5,
+     "name": "Fast Movement",
+     "text": "Your speed rises by 10 feet while you are not wearing heavy armor."
+    },
+    {
+     "level": 6,
+     "name": "Path feature",
+     "text": "You gain a feature from your Primal Path (see the subclass entries for Berserker and Totem Warrior)."
+    },
+    {
+     "level": 7,
+     "name": "Feral Instinct",
+     "text": "You gain advantage on initiative rolls. If surprised but not incapacitated, you can still act on your first turn as long as you enter your rage first."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 9,
+     "name": "Brutal Critical",
+     "text": "On a melee critical hit, roll one extra weapon damage die. The bonus grows to two dice at 13th level and three at 17th."
+    },
+    {
+     "level": 10,
+     "name": "Path feature",
+     "text": "You gain a feature from your Primal Path (see the subclass entries for Berserker and Totem Warrior)."
+    },
+    {
+     "level": 11,
+     "name": "Relentless Rage",
+     "text": "Dropping to 0 hit points while raging lets you attempt a DC 10 Constitution save to drop to 1 hit point instead. Each use after the first raises the DC by 5 until a short or long rest resets it."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 13,
+     "name": "Brutal Critical",
+     "text": "Your brutal critical bonus grows to two additional weapon damage dice on a melee critical hit."
+    },
+    {
+     "level": 14,
+     "name": "Path feature",
+     "text": "You gain a feature from your Primal Path (see the subclass entries for Berserker and Totem Warrior)."
+    },
+    {
+     "level": 15,
+     "name": "Persistent Rage",
+     "text": "Your rage now ends early only if you fall unconscious or choose to end it yourself."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 17,
+     "name": "Brutal Critical",
+     "text": "Your brutal critical bonus grows to three additional weapon damage dice on a melee critical hit."
+    },
+    {
+     "level": 18,
+     "name": "Indomitable Might",
+     "text": "If a Strength check total comes out lower than your Strength score, you may use your score in place of the total."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Primal Champion",
+     "text": "Your Strength and Constitution scores each rise by 4, and their maximum becomes 24."
+    }
+   ],
+   "subclassLevel": 3,
+   "subclassTitle": "Primal Path",
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Features",
+     "Rages",
+     "Rage Damage"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Rage, Unarmored Defense",
+      "2",
+      "+2"
+     ],
+     [
+      "2nd",
+      "+2",
+      "Reckless Attack, Danger Sense",
+      "2",
+      "+2"
+     ],
+     [
+      "3rd",
+      "+2",
+      "Primal Path",
+      "3",
+      "+2"
+     ],
+     [
+      "4th",
+      "+2",
+      "Ability Score Improvement",
+      "3",
+      "+2"
+     ],
+     [
+      "5th",
+      "+3",
+      "Extra Attack, Fast Movement",
+      "3",
+      "+2"
+     ],
+     [
+      "6th",
+      "+3",
+      "Path feature",
+      "4",
+      "+2"
+     ],
+     [
+      "7th",
+      "+3",
+      "Feral Instinct",
+      "4",
+      "+2"
+     ],
+     [
+      "8th",
+      "+3",
+      "Ability Score Improvement",
+      "4",
+      "+2"
+     ],
+     [
+      "9th",
+      "+4",
+      "Brutal Critical (1 die)",
+      "4",
+      "+3"
+     ],
+     [
+      "10th",
+      "+4",
+      "Path feature",
+      "4",
+      "+3"
+     ],
+     [
+      "11th",
+      "+4",
+      "Relentless Rage",
+      "4",
+      "+3"
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement",
+      "5",
+      "+3"
+     ],
+     [
+      "13th",
+      "+5",
+      "Brutal Critical (2 dice)",
+      "5",
+      "+3"
+     ],
+     [
+      "14th",
+      "+5",
+      "Path feature",
+      "5",
+      "+3"
+     ],
+     [
+      "15th",
+      "+5",
+      "Persistent Rage",
+      "5",
+      "+3"
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement",
+      "5",
+      "+4"
+     ],
+     [
+      "17th",
+      "+6",
+      "Brutal Critical (3 dice)",
+      "6",
+      "+4"
+     ],
+     [
+      "18th",
+      "+6",
+      "Indomitable Might",
+      "6",
+      "+4"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement",
+      "6",
+      "+4"
+     ],
+     [
+      "20th",
+      "+6",
+      "Primal Champion",
+      "Unlimited",
+      "+4"
+     ]
+    ]
+   },
+   "summary": "A fierce warrior fueled by primal rage. Superb hit points and Strength, shrugging off blows while dealing brutal melee damage. Simple to play: rage, charge, and repeat, with uncanny instincts and unmatched endurance at high levels.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 47
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 48
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 49
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 50
+    }
+   ]
+  },
+  {
+   "name": "Bard",
+   "hitDie": 8,
+   "primaryAbilities": [
+    "cha"
+   ],
+   "savingThrows": [
+    "dex",
+    "cha"
+   ],
+   "armorProficiencies": [
+    "Light armor"
+   ],
+   "weaponProficiencies": [
+    "Simple weapons",
+    "Hand crossbows",
+    "Longswords",
+    "Rapiers",
+    "Shortswords"
+   ],
+   "toolProficiencies": [
+    "Three musical instruments of your choice"
+   ],
+   "skillChoices": {
+    "count": 3,
+    "from": [
+     "Any"
+    ]
+   },
+   "startingEquipment": [
+    "(a) a rapier, (b) a longsword, or (c) any simple weapon",
+    "(a) a diplomat's pack or (b) an entertainer's pack",
+    "(a) a lute or (b) any other musical instrument",
+    "Leather armor and a dagger"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Spellcasting",
+     "text": "You cast Charisma-based bard spells from a known repertoire using slots regained on a long rest. You know two cantrips, learn more later, and may swap one known spell for another each level."
+    },
+    {
+     "level": 1,
+     "name": "Bardic Inspiration",
+     "text": "As a bonus action, grant one hearing creature within 60 feet a d6 Inspiration die, spent within 10 minutes on one check, attack, or save. Uses per long rest equal your Charisma modifier. The die grows at 5th, 10th, and 15th level."
+    },
+    {
+     "level": 2,
+     "name": "Jack of All Trades",
+     "text": "Add half your proficiency bonus, rounded down, to any ability check that does not already include your proficiency bonus."
+    },
+    {
+     "level": 2,
+     "name": "Song of Rest",
+     "text": "Allies who hear your music during a short rest and spend Hit Dice regain an extra 1d6 hit points. The die grows to d8 at 9th level, d10 at 13th, and d12 at 17th."
+    },
+    {
+     "level": 3,
+     "name": "Bard College",
+     "text": "Join a bard college, such as Lore or Valor, that shapes your advanced techniques. It grants features at 3rd level and again at 6th and 14th level."
+    },
+    {
+     "level": 3,
+     "name": "Expertise",
+     "text": "Double your proficiency bonus for checks with two skill proficiencies of your choice. Choose two more skills at 10th level."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 5,
+     "name": "Bardic Inspiration (d8)",
+     "text": "Your Bardic Inspiration die becomes a d8."
+    },
+    {
+     "level": 5,
+     "name": "Font of Inspiration",
+     "text": "You regain all spent uses of Bardic Inspiration whenever you finish a short or long rest."
+    },
+    {
+     "level": 6,
+     "name": "Countercharm",
+     "text": "As an action, perform until the end of your next turn to give yourself and friendly hearers within 30 feet advantage on saves against being charmed or frightened."
+    },
+    {
+     "level": 6,
+     "name": "Bard College feature",
+     "text": "You gain a feature from your Bard College (see the subclass entries for Lore and Valor)."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 9,
+     "name": "Song of Rest (d8)",
+     "text": "Your Song of Rest bonus die becomes a d8."
+    },
+    {
+     "level": 10,
+     "name": "Bardic Inspiration (d10)",
+     "text": "Your Bardic Inspiration die becomes a d10."
+    },
+    {
+     "level": 10,
+     "name": "Expertise",
+     "text": "Choose two more skill proficiencies to gain doubled proficiency bonus."
+    },
+    {
+     "level": 10,
+     "name": "Magical Secrets",
+     "text": "Learn two spells from any class list at a level you can cast; they count as bard spells for you. Learn two more at 14th level and again at 18th."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 13,
+     "name": "Song of Rest (d10)",
+     "text": "Your Song of Rest bonus die becomes a d10."
+    },
+    {
+     "level": 14,
+     "name": "Magical Secrets",
+     "text": "Learn two more spells from any class list; they count as bard spells but not against spells known."
+    },
+    {
+     "level": 14,
+     "name": "Bard College feature",
+     "text": "You gain a feature from your Bard College (see the subclass entries for Lore and Valor)."
+    },
+    {
+     "level": 15,
+     "name": "Bardic Inspiration (d12)",
+     "text": "Your Bardic Inspiration die becomes a d12."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 17,
+     "name": "Song of Rest (d12)",
+     "text": "Your Song of Rest bonus die becomes a d12."
+    },
+    {
+     "level": 18,
+     "name": "Magical Secrets",
+     "text": "Learn two more spells from any class list; they count as bard spells but not against spells known."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Superior Inspiration",
+     "text": "When you roll initiative with no Bardic Inspiration uses left, you regain one use."
+    }
+   ],
+   "subclassLevel": 3,
+   "subclassTitle": "Bard College",
+   "spellcasting": {
+    "ability": "cha",
+    "kind": "full",
+    "ritualCasting": true,
+    "focus": "a musical instrument",
+    "cantripsKnown": [
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "spellsKnown": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     15,
+     15,
+     16,
+     18,
+     19,
+     19,
+     20,
+     22,
+     22,
+     22
+    ],
+    "slotsByLevel": [
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3
+     ],
+     [
+      4,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+     ]
+    ]
+   },
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Features",
+     "Cantrips Known",
+     "Spells Known",
+     "1st",
+     "2nd",
+     "3rd",
+     "4th",
+     "5th",
+     "6th",
+     "7th",
+     "8th",
+     "9th"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Spellcasting, Bardic Inspiration (d6)",
+      "2",
+      "4",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "2nd",
+      "+2",
+      "Jack of All Trades, Song of Rest (d6)",
+      "2",
+      "5",
+      "3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "3rd",
+      "+2",
+      "Bard College, Expertise",
+      "2",
+      "6",
+      "4",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "4th",
+      "+2",
+      "Ability Score Improvement",
+      "3",
+      "7",
+      "4",
+      "3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "5th",
+      "+3",
+      "Bardic Inspiration (d8), Font of Inspiration",
+      "3",
+      "8",
+      "4",
+      "3",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "6th",
+      "+3",
+      "Countercharm, Bard College feature",
+      "3",
+      "9",
+      "4",
+      "3",
+      "3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "7th",
+      "+3",
+      "",
+      "3",
+      "10",
+      "4",
+      "3",
+      "3",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "8th",
+      "+3",
+      "Ability Score Improvement",
+      "3",
+      "11",
+      "4",
+      "3",
+      "3",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "9th",
+      "+4",
+      "Song of Rest (d8)",
+      "3",
+      "12",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "10th",
+      "+4",
+      "Bardic Inspiration (d10), Expertise, Magical Secrets",
+      "4",
+      "14",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "11th",
+      "+4",
+      "",
+      "4",
+      "15",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement",
+      "4",
+      "15",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "13th",
+      "+5",
+      "Song of Rest (d10)",
+      "4",
+      "16",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "14th",
+      "+5",
+      "Magical Secrets, Bard College feature",
+      "4",
+      "18",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "15th",
+      "+5",
+      "Bardic Inspiration (d12)",
+      "4",
+      "19",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      ""
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement",
+      "4",
+      "19",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      ""
+     ],
+     [
+      "17th",
+      "+6",
+      "Song of Rest (d12)",
+      "4",
+      "20",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "18th",
+      "+6",
+      "Magical Secrets",
+      "4",
+      "22",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement",
+      "4",
+      "22",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "20th",
+      "+6",
+      "Superior Inspiration",
+      "4",
+      "22",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "2",
+      "1",
+      "1"
+     ]
+    ]
+   },
+   "summary": "A versatile spellcaster weaving magic through music and words. A full Charisma caster with unmatched skills, inspiring allies with Bardic Inspiration, mending them with song, and borrowing spells from any list.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 52
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 53
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 54
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 55
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 56
+    }
+   ]
+  },
+  {
+   "name": "Cleric",
+   "hitDie": 8,
+   "primaryAbilities": [
+    "wis"
+   ],
+   "savingThrows": [
+    "wis",
+    "cha"
+   ],
+   "armorProficiencies": [
+    "Light armor",
+    "Medium armor",
+    "Shields"
+   ],
+   "weaponProficiencies": [
+    "Simple weapons"
+   ],
+   "toolProficiencies": [],
+   "skillChoices": {
+    "count": 2,
+    "from": [
+     "History",
+     "Insight",
+     "Medicine",
+     "Persuasion",
+     "Religion"
+    ]
+   },
+   "startingEquipment": [
+    "(a) a mace or (b) a warhammer (if proficient)",
+    "(a) scale mail, (b) leather armor, or (c) chain mail (if proficient)",
+    "(a) a light crossbow and 20 bolts or (b) any simple weapon",
+    "(a) a priest's pack or (b) an explorer's pack",
+    "A shield and a holy symbol"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Spellcasting",
+     "text": "Prepare Wisdom-based cleric spells each long rest, choosing Wisdom modifier plus cleric level from the full list. Slots return on a long rest. You know three cantrips, gaining more at higher levels."
+    },
+    {
+     "level": 1,
+     "name": "Divine Domain",
+     "text": "Choose a domain tied to your deity, such as Knowledge or Life. It grants always-prepared domain spells plus features at 1st level and again at 2nd, 6th, 8th, and 17th level."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity",
+     "text": "Channel divine energy once per rest to fuel Turn Undead or a domain effect, choosing which each time. Save DCs use your cleric spell save DC. Uses rise to two at 6th level and three at 18th."
+    },
+    {
+     "level": 2,
+     "name": "Divine Domain feature",
+     "text": "You gain a feature from your Divine Domain (see the subclass entries)."
+    },
+    {
+     "level": 2,
+     "name": "Turn Undead",
+     "text": "Present your holy symbol to turn undead within 30 feet that fail a Wisdom save, forcing them to flee or dodge for 1 minute. From 5th level, weak undead are destroyed outright."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 5,
+     "name": "Destroy Undead",
+     "text": "Undead that fail your Turn Undead are destroyed outright if their challenge rating is at or below a threshold, starting at 1/2 and rising to 4 by 17th level."
+    },
+    {
+     "level": 6,
+     "name": "Channel Divinity (2/rest)",
+     "text": "You can use Channel Divinity twice between rests."
+    },
+    {
+     "level": 6,
+     "name": "Divine Domain feature",
+     "text": "You gain a feature from your Divine Domain (see the subclass entries)."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 8,
+     "name": "Destroy Undead (CR 1)",
+     "text": "Your Destroy Undead threshold rises to challenge rating 1 or lower."
+    },
+    {
+     "level": 8,
+     "name": "Divine Domain feature",
+     "text": "You gain a feature from your Divine Domain (see the subclass entries)."
+    },
+    {
+     "level": 10,
+     "name": "Divine Intervention",
+     "text": "Spend an action begging your deity's aid and roll percentile dice; a result at or below your cleric level brings a miracle shaped by the DM. Reusable after a long rest, or after 7 days if it worked."
+    },
+    {
+     "level": 11,
+     "name": "Destroy Undead (CR 2)",
+     "text": "Your Destroy Undead threshold rises to challenge rating 2 or lower."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 14,
+     "name": "Destroy Undead (CR 3)",
+     "text": "Your Destroy Undead threshold rises to challenge rating 3 or lower."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 17,
+     "name": "Destroy Undead (CR 4)",
+     "text": "Your Destroy Undead threshold rises to challenge rating 4 or lower."
+    },
+    {
+     "level": 17,
+     "name": "Divine Domain feature",
+     "text": "You gain a feature from your Divine Domain (see the subclass entries)."
+    },
+    {
+     "level": 18,
+     "name": "Channel Divinity (3/rest)",
+     "text": "You can use Channel Divinity three times between rests."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Divine Intervention improvement",
+     "text": "Your call for divine intervention always succeeds, no roll required."
+    }
+   ],
+   "subclassLevel": 1,
+   "subclassTitle": "Divine Domain",
+   "spellcasting": {
+    "ability": "wis",
+    "kind": "full",
+    "prepared": true,
+    "ritualCasting": true,
+    "focus": "a holy symbol",
+    "cantripsKnown": [
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "slotsByLevel": [
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3
+     ],
+     [
+      4,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+     ]
+    ]
+   },
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Features",
+     "Cantrips Known",
+     "1st",
+     "2nd",
+     "3rd",
+     "4th",
+     "5th",
+     "6th",
+     "7th",
+     "8th",
+     "9th"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Spellcasting, Divine Domain",
+      "3",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "2nd",
+      "+2",
+      "Channel Divinity (1/rest), Divine Domain feature",
+      "3",
+      "3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "3rd",
+      "+2",
+      "",
+      "3",
+      "4",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "4th",
+      "+2",
+      "Ability Score Improvement",
+      "4",
+      "4",
+      "3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "5th",
+      "+3",
+      "Destroy Undead (CR 1/2)",
+      "4",
+      "4",
+      "3",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "6th",
+      "+3",
+      "Channel Divinity (2/rest), Divine Domain feature",
+      "4",
+      "4",
+      "3",
+      "3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "7th",
+      "+3",
+      "",
+      "4",
+      "4",
+      "3",
+      "3",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "8th",
+      "+3",
+      "Ability Score Improvement, Destroy Undead (CR 1), Divine Domain feature",
+      "4",
+      "4",
+      "3",
+      "3",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "9th",
+      "+4",
+      "",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "10th",
+      "+4",
+      "Divine Intervention",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "11th",
+      "+4",
+      "Destroy Undead (CR 2)",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "13th",
+      "+5",
+      "",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "14th",
+      "+5",
+      "Destroy Undead (CR 3)",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "15th",
+      "+5",
+      "",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      ""
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      ""
+     ],
+     [
+      "17th",
+      "+6",
+      "Destroy Undead (CR 4), Divine Domain feature",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "18th",
+      "+6",
+      "Channel Divinity (3/rest)",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "20th",
+      "+6",
+      "Divine Intervention improvement",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "2",
+      "1",
+      "1"
+     ]
+    ]
+   },
+   "summary": "A divine agent channeling a god's power through devotion. A Wisdom-based prepared caster in armor who heals allies, turns and destroys the undead, and can call on direct divine intervention.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 57
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 58
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 59
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 60
+    }
+   ]
+  },
+  {
+   "name": "Druid",
+   "hitDie": 8,
+   "primaryAbilities": [
+    "wis"
+   ],
+   "savingThrows": [
+    "int",
+    "wis"
+   ],
+   "armorProficiencies": [
+    "Light armor (nonmetal)",
+    "Medium armor (nonmetal)",
+    "Shields (nonmetal)"
+   ],
+   "weaponProficiencies": [
+    "Clubs",
+    "Daggers",
+    "Darts",
+    "Javelins",
+    "Maces",
+    "Quarterstaffs",
+    "Scimitars",
+    "Sickles",
+    "Slings",
+    "Spears"
+   ],
+   "toolProficiencies": [
+    "Herbalism kit"
+   ],
+   "skillChoices": {
+    "count": 2,
+    "from": [
+     "Arcana",
+     "Animal Handling",
+     "Insight",
+     "Medicine",
+     "Nature",
+     "Perception",
+     "Religion",
+     "Survival"
+    ]
+   },
+   "startingEquipment": [
+    "(a) a wooden shield or (b) any simple weapon",
+    "(a) a scimitar or (b) any simple melee weapon",
+    "Leather armor, an explorer's pack, and a druidic focus"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Druidic",
+     "text": "You know Druidic, the secret tongue of druids, and can hide messages in it that only fellow knowers spot automatically; others need a DC 15 Wisdom (Perception) check plus magic to decode it."
+    },
+    {
+     "level": 1,
+     "name": "Spellcasting",
+     "text": "Prepare Wisdom-based druid spells each long rest, choosing Wisdom modifier plus druid level from the full list. You know two cantrips, gaining more later, and can cast prepared rituals with a druidic focus."
+    },
+    {
+     "level": 2,
+     "name": "Wild Shape",
+     "text": "Use an action to magically become a beast you have seen, twice per short or long rest, for hours equal to half your druid level. You keep your mind and class features but take the beast's body, within level-based limits."
+    },
+    {
+     "level": 2,
+     "name": "Druid Circle",
+     "text": "Choose a druid circle, such as the Land or the Moon, that you identify with. It grants features at 2nd level and again at 6th, 10th, and 14th level."
+    },
+    {
+     "level": 4,
+     "name": "Wild Shape improvement",
+     "text": "Your beast options widen: you can now take challenge 1/2 forms, still without a flying speed."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 6,
+     "name": "Druid Circle feature",
+     "text": "You gain a feature from your Druid Circle (see the subclass entries for Land and Moon)."
+    },
+    {
+     "level": 8,
+     "name": "Wild Shape improvement",
+     "text": "Your beast options widen: you can now take challenge 1 forms."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 10,
+     "name": "Druid Circle feature",
+     "text": "You gain a feature from your Druid Circle (see the subclass entries for Land and Moon)."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 14,
+     "name": "Druid Circle feature",
+     "text": "You gain a feature from your Druid Circle (see the subclass entries for Land and Moon)."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 18,
+     "name": "Timeless Body",
+     "text": "For every 10 years that pass, your body ages only 1 year."
+    },
+    {
+     "level": 18,
+     "name": "Beast Spells",
+     "text": "You can cast your druid spells while in beast shape, performing their verbal and somatic parts and ignoring material components without a cost."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Archdruid",
+     "text": "You can use Wild Shape without limit, and you ignore the verbal, somatic, and costless material components of your druid spells in any form."
+    }
+   ],
+   "subclassLevel": 2,
+   "subclassTitle": "Druid Circle",
+   "spellcasting": {
+    "ability": "wis",
+    "kind": "full",
+    "prepared": true,
+    "ritualCasting": true,
+    "focus": "a druidic focus",
+    "cantripsKnown": [
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "slotsByLevel": [
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3
+     ],
+     [
+      4,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+     ]
+    ]
+   },
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Features",
+     "Cantrips Known",
+     "1st",
+     "2nd",
+     "3rd",
+     "4th",
+     "5th",
+     "6th",
+     "7th",
+     "8th",
+     "9th"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Druidic, Spellcasting",
+      "2",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "2nd",
+      "+2",
+      "Wild Shape, Druid Circle",
+      "2",
+      "3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "3rd",
+      "+2",
+      "",
+      "2",
+      "4",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "4th",
+      "+2",
+      "Wild Shape improvement, Ability Score Improvement",
+      "3",
+      "4",
+      "3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "5th",
+      "+3",
+      "",
+      "3",
+      "4",
+      "3",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "6th",
+      "+3",
+      "Druid Circle feature",
+      "3",
+      "4",
+      "3",
+      "3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "7th",
+      "+3",
+      "",
+      "3",
+      "4",
+      "3",
+      "3",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "8th",
+      "+3",
+      "Wild Shape improvement, Ability Score Improvement",
+      "3",
+      "4",
+      "3",
+      "3",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "9th",
+      "+4",
+      "",
+      "3",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "10th",
+      "+4",
+      "Druid Circle feature",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "11th",
+      "+4",
+      "",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "13th",
+      "+5",
+      "",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "14th",
+      "+5",
+      "Druid Circle feature",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "15th",
+      "+5",
+      "",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      ""
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      ""
+     ],
+     [
+      "17th",
+      "+6",
+      "",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "18th",
+      "+6",
+      "Timeless Body, Beast Spells",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "20th",
+      "+6",
+      "Archdruid",
+      "4",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "2",
+      "1",
+      "1"
+     ]
+    ]
+   },
+   "summary": "A priest of the wilds wielding nature's magic and beast shapes. A Wisdom-based prepared caster who transforms into animals, communes with the wild, and at the peak defies age and casts magic in animal form.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 65
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 66
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 67
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 68
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 69
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 70
+    }
+   ]
+  },
+  {
+   "name": "Fighter",
+   "hitDie": 10,
+   "primaryAbilities": [
+    "str",
+    "dex"
+   ],
+   "savingThrows": [
+    "str",
+    "con"
+   ],
+   "armorProficiencies": [
+    "All armor",
+    "Shields"
+   ],
+   "weaponProficiencies": [
+    "Simple weapons",
+    "Martial weapons"
+   ],
+   "toolProficiencies": [],
+   "skillChoices": {
+    "count": 2,
+    "from": [
+     "Acrobatics",
+     "Animal Handling",
+     "Athletics",
+     "History",
+     "Insight",
+     "Intimidation",
+     "Perception",
+     "Survival"
+    ]
+   },
+   "startingEquipment": [
+    "(a) chain mail or (b) leather armor, longbow, and 20 arrows",
+    "(a) a martial weapon and a shield or (b) two martial weapons",
+    "(a) a light crossbow and 20 bolts or (b) two handaxes",
+    "(a) a dungeoneer's pack or (b) an explorer's pack"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Fighting Style",
+     "text": "Adopt a fighting specialty: Archery, Defense, Dueling, Great Weapon Fighting, Protection, or Two-Weapon Fighting. Each grants a fixed combat bonus with its weapons or shield as detailed in the class rules."
+    },
+    {
+     "level": 1,
+     "name": "Second Wind",
+     "text": "As a bonus action, regain hit points equal to 1d10 plus your fighter level. It recharges on a short or long rest."
+    },
+    {
+     "level": 2,
+     "name": "Action Surge",
+     "text": "Push past your limits to take one extra action on your turn. It recharges on a short or long rest; from 17th level you can use it twice per rest, but only once per turn."
+    },
+    {
+     "level": 3,
+     "name": "Martial Archetype",
+     "text": "Choose a martial archetype, such as Champion, Battle Master, or Eldritch Knight. It grants features at 3rd level and again at 7th, 10th, 15th, and 18th level."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 5,
+     "name": "Extra Attack",
+     "text": "Attack twice instead of once whenever you take the Attack action; the count rises to three at 11th level and four at 20th."
+    },
+    {
+     "level": 6,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 7,
+     "name": "Martial Archetype feature",
+     "text": "You gain a feature from your Martial Archetype (see the subclass entries)."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 9,
+     "name": "Indomitable",
+     "text": "Reroll a failed saving throw and keep the new result. Usable once per long rest, twice from 13th level and three times from 17th."
+    },
+    {
+     "level": 10,
+     "name": "Martial Archetype feature",
+     "text": "You gain a feature from your Martial Archetype (see the subclass entries)."
+    },
+    {
+     "level": 11,
+     "name": "Extra Attack (2)",
+     "text": "You attack three times with the Attack action."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 13,
+     "name": "Indomitable (two uses)",
+     "text": "You can use Indomitable twice between long rests."
+    },
+    {
+     "level": 14,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 15,
+     "name": "Martial Archetype feature",
+     "text": "You gain a feature from your Martial Archetype (see the subclass entries)."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 17,
+     "name": "Action Surge (two uses)",
+     "text": "You can use Action Surge twice before a rest, though still only once on the same turn."
+    },
+    {
+     "level": 17,
+     "name": "Indomitable (three uses)",
+     "text": "You can use Indomitable three times between long rests."
+    },
+    {
+     "level": 18,
+     "name": "Martial Archetype feature",
+     "text": "You gain a feature from your Martial Archetype (see the subclass entries)."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Extra Attack (3)",
+     "text": "You attack four times with the Attack action."
+    }
+   ],
+   "subclassLevel": 3,
+   "subclassTitle": "Martial Archetype",
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Features"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "Fighting Style, Second Wind"
+     ],
+     [
+      "2nd",
+      "+2",
+      "Action Surge (one use)"
+     ],
+     [
+      "3rd",
+      "+2",
+      "Martial Archetype"
+     ],
+     [
+      "4th",
+      "+2",
+      "Ability Score Improvement"
+     ],
+     [
+      "5th",
+      "+3",
+      "Extra Attack"
+     ],
+     [
+      "6th",
+      "+3",
+      "Ability Score Improvement"
+     ],
+     [
+      "7th",
+      "+3",
+      "Martial Archetype feature"
+     ],
+     [
+      "8th",
+      "+3",
+      "Ability Score Improvement"
+     ],
+     [
+      "9th",
+      "+4",
+      "Indomitable (one use)"
+     ],
+     [
+      "10th",
+      "+4",
+      "Martial Archetype feature"
+     ],
+     [
+      "11th",
+      "+4",
+      "Extra Attack (2)"
+     ],
+     [
+      "12th",
+      "+4",
+      "Ability Score Improvement"
+     ],
+     [
+      "13th",
+      "+5",
+      "Indomitable (two uses)"
+     ],
+     [
+      "14th",
+      "+5",
+      "Ability Score Improvement"
+     ],
+     [
+      "15th",
+      "+5",
+      "Martial Archetype feature"
+     ],
+     [
+      "16th",
+      "+5",
+      "Ability Score Improvement"
+     ],
+     [
+      "17th",
+      "+6",
+      "Action Surge (two uses), Indomitable (three uses)"
+     ],
+     [
+      "18th",
+      "+6",
+      "Martial Archetype feature"
+     ],
+     [
+      "19th",
+      "+6",
+      "Ability Score Improvement"
+     ],
+     [
+      "20th",
+      "+6",
+      "Extra Attack (3)"
+     ]
+    ]
+   },
+   "summary": "A master of arms and armor. Tough, versatile, and relentless, striking more often than any other class while shrugging off harm through stamina, rerolled saves, and extra bursts of action.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 71
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 72
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 73
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 74
+    }
+   ]
+  },
+  {
+   "name": "Monk",
+   "hitDie": 8,
+   "primaryAbilities": [
+    "dex",
+    "wis"
+   ],
+   "savingThrows": [
+    "str",
+    "dex"
+   ],
+   "armorProficiencies": [],
+   "weaponProficiencies": [
+    "Simple weapons",
+    "Shortswords"
+   ],
+   "toolProficiencies": [
+    "One type of artisan's tools or one musical instrument"
+   ],
+   "skillChoices": {
+    "count": 2,
+    "from": [
+     "Acrobatics",
+     "Athletics",
+     "History",
+     "Insight",
+     "Religion",
+     "Stealth"
+    ]
+   },
+   "startingEquipment": [
+    "(a) a shortsword or (b) any simple weapon",
+    "(a) a dungeoneer's pack or (b) an explorer's pack",
+    "10 darts"
+   ],
+   "features": [
+    {
+     "level": 1,
+     "name": "Unarmored Defense",
+     "text": "While wearing no armor and wielding no shield, your Armor Class equals 10 plus your Dexterity and Wisdom modifiers."
+    },
+    {
+     "level": 1,
+     "name": "Martial Arts",
+     "text": "Use Dexterity for unarmed and monk-weapon attacks, roll a d4 martial arts die for their damage, growing with level, and make one bonus unarmed strike after attacking with them."
+    },
+    {
+     "level": 2,
+     "name": "Ki",
+     "text": "You hold ki points equal to your monk level, regained after rest with meditation. Spend them on arts such as Flurry of Blows, Patient Defense, and Step of the Wind. Your ki save DC is 8 plus proficiency plus Wisdom."
+    },
+    {
+     "level": 2,
+     "name": "Flurry of Blows",
+     "text": "Right after taking the Attack action, spend 1 ki point to make two unarmed strikes as a bonus action."
+    },
+    {
+     "level": 2,
+     "name": "Patient Defense",
+     "text": "Spend 1 ki point to take the Dodge action as a bonus action on your turn."
+    },
+    {
+     "level": 2,
+     "name": "Step of the Wind",
+     "text": "Spend 1 ki point to take the Disengage or Dash action as a bonus action, doubling your jump distance for the turn."
+    },
+    {
+     "level": 2,
+     "name": "Unarmored Movement",
+     "text": "Your speed rises by 10 feet while not wearing armor or wielding a shield, improving at higher levels. At 9th level you can move along vertical surfaces and across liquids."
+    },
+    {
+     "level": 3,
+     "name": "Monastic Tradition",
+     "text": "Commit to a monastic tradition, such as the Open Hand, Shadow, or Four Elements. It grants features at 3rd level and again at 6th, 11th, and 17th level."
+    },
+    {
+     "level": 3,
+     "name": "Deflect Missiles",
+     "text": "Use your reaction to cut ranged weapon damage by 1d10 plus Dexterity plus monk level. Negate it fully to catch the missile and spend 1 ki to hurl it back with proficiency."
+    },
+    {
+     "level": 4,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 4,
+     "name": "Slow Fall",
+     "text": "Use your reaction when falling to cut the falling damage you take by five times your monk level."
+    },
+    {
+     "level": 5,
+     "name": "Extra Attack",
+     "text": "Attack twice instead of once whenever you take the Attack action on your turn."
+    },
+    {
+     "level": 5,
+     "name": "Stunning Strike",
+     "text": "After hitting with a melee weapon attack, spend 1 ki to force a Constitution save or stun the target until the end of your next turn."
+    },
+    {
+     "level": 6,
+     "name": "Ki-Empowered Strikes",
+     "text": "Your unarmed strikes count as magical for overcoming resistance and immunity to nonmagical attacks and damage."
+    },
+    {
+     "level": 6,
+     "name": "Monastic Tradition feature",
+     "text": "You gain a feature from your Monastic Tradition (see the subclass entries)."
+    },
+    {
+     "level": 7,
+     "name": "Evasion",
+     "text": "When subjected to an effect allowing a Dexterity save for half damage, you take none on a success and only half on a failure."
+    },
+    {
+     "level": 7,
+     "name": "Stillness of Mind",
+     "text": "Use an action to end one effect on yourself that is causing you to be charmed or frightened."
+    },
+    {
+     "level": 8,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 9,
+     "name": "Unarmored Movement improvement",
+     "text": "You gain the ability to move along vertical surfaces and across liquids on your turn without falling during the move."
+    },
+    {
+     "level": 10,
+     "name": "Purity of Body",
+     "text": "Your mastery of ki makes you immune to disease and poison."
+    },
+    {
+     "level": 11,
+     "name": "Monastic Tradition feature",
+     "text": "You gain a feature from your Monastic Tradition (see the subclass entries)."
+    },
+    {
+     "level": 12,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 13,
+     "name": "Tongue of the Sun and Moon",
+     "text": "You understand all spoken languages, and any creature that understands a language can understand what you say."
+    },
+    {
+     "level": 14,
+     "name": "Diamond Soul",
+     "text": "You gain proficiency in all saving throws, and when you fail a save you may spend 1 ki point to reroll it and take the second result."
+    },
+    {
+     "level": 15,
+     "name": "Timeless Body",
+     "text": "You suffer none of old age's frailty, cannot be magically aged, and no longer need food or water."
+    },
+    {
+     "level": 16,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 17,
+     "name": "Monastic Tradition feature",
+     "text": "You gain a feature from your Monastic Tradition (see the subclass entries)."
+    },
+    {
+     "level": 18,
+     "name": "Empty Body",
+     "text": "Spend 4 ki as an action to turn invisible for 1 minute with resistance to all but force damage, or 8 ki to cast astral projection alone without material parts."
+    },
+    {
+     "level": 19,
+     "name": "Ability Score Improvement",
+     "text": "Increase one ability score by 2 or two scores by 1 each. No score can rise above 20 with this feature."
+    },
+    {
+     "level": 20,
+     "name": "Perfect Self",
+     "text": "When you roll initiative with no ki points left, you regain 4 ki points."
+    }
+   ],
+   "subclassLevel": 3,
+   "subclassTitle": "Monastic Tradition",
+   "progressionTable": {
+    "columns": [
+     "Level",
+     "Proficiency Bonus",
+     "Martial Arts",
+     "Ki Points",
+     "Unarmored Movement",
+     "Features"
+    ],
+    "rows": [
+     [
+      "1st",
+      "+2",
+      "d4",
+      "—",
+      "—",
+      "Unarmored Defense, Martial Arts"
+     ],
+     [
+      "2nd",
+      "+2",
+      "d4",
+      "2",
+      "+10 ft.",
+      "Ki, Unarmored Movement"
+     ],
+     [
+      "3rd",
+      "+2",
+      "d4",
+      "3",
+      "+10 ft.",
+      "Monastic Tradition, Deflect Missiles"
+     ],
+     [
+      "4th",
+      "+2",
+      "d4",
+      "4",
+      "+10 ft.",
+      "Ability Score Improvement, Slow Fall"
+     ],
+     [
+      "5th",
+      "+3",
+      "d6",
+      "5",
+      "+10 ft.",
+      "Extra Attack, Stunning Strike"
+     ],
+     [
+      "6th",
+      "+3",
+      "d6",
+      "6",
+      "+15 ft.",
+      "Ki-Empowered Strikes, Monastic Tradition feature"
+     ],
+     [
+      "7th",
+      "+3",
+      "d6",
+      "7",
+      "+15 ft.",
+      "Evasion, Stillness of Mind"
+     ],
+     [
+      "8th",
+      "+3",
+      "d6",
+      "8",
+      "+15 ft.",
+      "Ability Score Improvement"
+     ],
+     [
+      "9th",
+      "+4",
+      "d6",
+      "9",
+      "+15 ft.",
+      "Unarmored Movement improvement"
+     ],
+     [
+      "10th",
+      "+4",
+      "d6",
+      "10",
+      "+20 ft.",
+      "Purity of Body"
+     ],
+     [
+      "11th",
+      "+4",
+      "d8",
+      "11",
+      "+20 ft.",
+      "Monastic Tradition feature"
+     ],
+     [
+      "12th",
+      "+4",
+      "d8",
+      "12",
+      "+20 ft.",
+      "Ability Score Improvement"
+     ],
+     [
+      "13th",
+      "+5",
+      "d8",
+      "13",
+      "+20 ft.",
+      "Tongue of the Sun and Moon"
+     ],
+     [
+      "14th",
+      "+5",
+      "d8",
+      "14",
+      "+25 ft.",
+      "Diamond Soul"
+     ],
+     [
+      "15th",
+      "+5",
+      "d8",
+      "15",
+      "+25 ft.",
+      "Timeless Body"
+     ],
+     [
+      "16th",
+      "+5",
+      "d8",
+      "16",
+      "+25 ft.",
+      "Ability Score Improvement"
+     ],
+     [
+      "17th",
+      "+6",
+      "d10",
+      "17",
+      "+25 ft.",
+      "Monastic Tradition feature"
+     ],
+     [
+      "18th",
+      "+6",
+      "d10",
+      "18",
+      "+30 ft.",
+      "Empty Body"
+     ],
+     [
+      "19th",
+      "+6",
+      "d10",
+      "19",
+      "+30 ft.",
+      "Ability Score Improvement"
+     ],
+     [
+      "20th",
+      "+6",
+      "d10",
+      "20",
+      "+30 ft.",
+      "Perfect Self"
+     ]
+    ]
+   },
+   "summary": "A martial artist channeling ki, the energy flowing through living bodies. Fast and elusive, striking with bare hands, catching missiles, shrugging off poison, and stunning foes with a touch.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 77
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 78
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 79
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 80
+    },
+    {
+     "book": "player-s-handbook",
+     "page": 81
+    }
+   ]
+  }
+ ]
+}

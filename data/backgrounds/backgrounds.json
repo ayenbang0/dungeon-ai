@@ -1,0 +1,1317 @@
+{
+ "unit": "backgrounds",
+ "category": "backgrounds",
+ "books": [
+  "guildmasters-guide-to-ravnica",
+  "player-s-handbook",
+  "sword-coast-adventurer-s-guide",
+  "tomb-of-annihilation"
+ ],
+ "expected": [
+  "Acolyte",
+  "Anthropologist",
+  "Archaeologist",
+  "Azorius Functionary",
+  "Boros Legionnaire",
+  "Charlatan",
+  "City Watch",
+  "Clan Crafter",
+  "Cloistered Scholar",
+  "Courtier",
+  "Criminal",
+  "Dimir Operative",
+  "Dust Digger",
+  "Entertainer",
+  "Faction Agent",
+  "Far Traveler",
+  "Folk Hero",
+  "Gladiator",
+  "Golgari Agent",
+  "Gruul Anarch",
+  "Guild Artisan",
+  "Guild Merchant",
+  "Hermit",
+  "Inheritor",
+  "Investigator",
+  "Izzet Engineer",
+  "Knight",
+  "Knight of the Order",
+  "Mercenary Veteran",
+  "Noble",
+  "Orzhov Representative",
+  "Outlander",
+  "Pirate",
+  "Rakdos Cultist",
+  "Sage",
+  "Sailor",
+  "Selesnya Initiate",
+  "Simic Scientist",
+  "Soldier",
+  "Spy",
+  "Urban Bounty Hunter",
+  "Urchin",
+  "Uthgardt Tribe Member",
+  "Waterdhavian Noble"
+ ],
+ "entries": [
+  {
+   "name": "Acolyte",
+   "skills": [
+    "Insight",
+    "Religion"
+   ],
+   "tools": [],
+   "equipment": [
+    "A holy symbol (a gift to you when you entered the priesthood)",
+    "A prayer book or prayer wheel",
+    "5 sticks of incense",
+    "Vestments",
+    "A set of common clothes",
+    "A belt pouch containing 15 gp"
+   ],
+   "feature": {
+    "name": "Shelter of the Faithful",
+    "text": "The faithful respect and shelter you. You can perform rites, receive healing and care at temples of your faith, and call on priests for non-hazardous aid while in good standing."
+   },
+   "summary": "Raised serving a temple, god, or pantheon, you perform sacred rites bridging the divine and mortal worlds. Work with your DM to detail your service and deity.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 128
+   },
+   "also": [],
+   "languages": "Two of your choice",
+   "suggestedCharacteristics": "d8 personality traits; d6 ideals, bonds, flaws shaped by temple life."
+  },
+  {
+   "name": "Anthropologist",
+   "skills": [
+    "Insight",
+    "Religion"
+   ],
+   "tools": [],
+   "equipment": [
+    "A leather-bound diary",
+    "A bottle of ink",
+    "An ink pen",
+    "A set of traveler's clothes",
+    "One trinket of special significance",
+    "A pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Adept Linguist",
+    "text": "After a day observing humanoids interact, you pick up enough words and gestures to communicate on a rudimentary level."
+   },
+   "summary": "A student of living cultures who learned customs firsthand among foreign peoples, eventually adopted by one tribe as their own.",
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 192
+   },
+   "also": [],
+   "languages": "Two of your choice",
+   "suggestedCharacteristics": "d6/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Archaeologist",
+   "skills": [
+    "History",
+    "Survival"
+   ],
+   "tools": [
+    "Cartographer's tools or navigator's tools"
+   ],
+   "equipment": [
+    "A wooden case containing a map to a ruin or dungeon",
+    "A bullseye lantern",
+    "A miner's pick",
+    "A set of traveler's clothes",
+    "A shovel",
+    "A two-person tent",
+    "A trinket recovered from a dig site",
+    "A pouch containing 25 gp"
+   ],
+   "feature": {
+    "name": "Historical Knowledge",
+    "text": "In any ruin or dungeon you correctly name its purpose and builders, and you can price art objects more than a century old."
+   },
+   "summary": "A scholar of fallen cultures who digs through ruins, tombs, and dungeons for artifacts that tell of monarchs, priests, and cataclysms.",
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 193
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "suggestedCharacteristics": "d6/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Azorius Functionary",
+   "skills": [
+    "Insight",
+    "Intimidation"
+   ],
+   "tools": [],
+   "equipment": [
+    "An Azorius insignia",
+    "A scroll containing the text of a law important to you",
+    "A bottle of blue ink",
+    "A pen",
+    "A set of fine clothes",
+    "A belt pouch containing 10 gp (Azorius-minted 1-zino coins)"
+   ],
+   "feature": {
+    "name": "Legal Authority",
+    "text": "Your office commands respect and fear: you can demand audiences anywhere, and folk mind their manners around you. Abuse it and your superiors strip your rank."
+   },
+   "summary": "A member of the Azorius Senate, enacting and enforcing the laws that keep Ravnica's metropolis functioning smoothly and safely.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 34
+   },
+   "also": [],
+   "languages": "Two of your choice",
+   "suggestedCharacteristics": "Guild-specific d8/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Boros Legionnaire",
+   "skills": [
+    "Athletics",
+    "Intimidation"
+   ],
+   "tools": [
+    "One type of gaming set"
+   ],
+   "equipment": [
+    "A Boros insignia",
+    "A feather from an angel's wing",
+    "A tattered piece of a Boros banner (a souvenir from a famous battle)",
+    "A set of common clothes",
+    "A belt pouch containing 2 gp (Boros-minted 1-zino coins)"
+   ],
+   "feature": {
+    "name": "Legion Station",
+    "text": "You hold rank in the garrison: requisition gear, rest safe in any Boros post with medic care, and draw a weekly salary covering a poor lifestyle."
+   },
+   "summary": "A soldier of the Boros Legion, consecrated to angels, justice, and peace on Ravnica's streets, whether true believer or reluctant recruit.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 41
+   },
+   "also": [],
+   "languages": "Choose one of Celestial, Draconic, Goblin, or Minotaur",
+   "suggestedCharacteristics": "Guild-specific d8/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Charlatan",
+   "skills": [
+    "Deception",
+    "Sleight of Hand"
+   ],
+   "tools": [
+    "Disguise kit",
+    "forgery kit"
+   ],
+   "equipment": [
+    "A set of fine clothes",
+    "A disguise kit",
+    "Tools of the con of your choice (ten stoppered bottles filled with colored liquid, a set of weighted dice, a deck of marked cards, or a signet ring of an imaginary duke)",
+    "A belt pouch containing 15 gp"
+   ],
+   "feature": {
+    "name": "False Identity",
+    "text": "You own a fleshed-out second identity with papers, contacts, and disguises, and you can forge official-looking documents for other personas."
+   },
+   "summary": "A smooth-talking con artist who reads marks within minutes. You live by scams, forged papers, and disguises, always working an angle.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 129
+   },
+   "also": [],
+   "suggestedCharacteristics": "d6 favorite schemes plus d8/d6 personality, ideal, bond, flaw tables."
+  },
+  {
+   "name": "City Watch",
+   "skills": [
+    "Athletics",
+    "Insight"
+   ],
+   "tools": [],
+   "equipment": [
+    "A uniform in the style of your unit and indicative of your rank",
+    "A horn with which to summon help",
+    "A set of manacles",
+    "A pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Watcher's Eye",
+    "text": "You read local laws and criminals at a glance, readily finding watch outposts and picking out criminal dens, welcome in the former rather than the latter."
+   },
+   "summary": "A former constable or guard who policed a hometown's streets, from Waterdeep's City Watch to Silverymoon's Spellguard, shielding citizens from lawbreakers.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 146
+   },
+   "also": [],
+   "languages": "Two of your choice",
+   "suggestedCharacteristics": "Use the soldier background tables (Player's Handbook), adapted."
+  },
+  {
+   "name": "Clan Crafter",
+   "skills": [
+    "History",
+    "Insight"
+   ],
+   "tools": [
+    "One type of artisan's tools"
+   ],
+   "equipment": [
+    "A set of artisan's tools with which you are proficient",
+    "A maker's mark chisel used to mark your handiwork with the symbol of the clan of crafters you learned your skill from",
+    "A set of traveler's clothes",
+    "A pouch containing 5 gp and a gem worth 10 gp"
+   ],
+   "feature": {
+    "name": "Respect of the Stout Folk",
+    "text": "Dwarves everywhere grant you free room and board, with settlements competing to offer you and your companions the finest hospitality."
+   },
+   "summary": "A dwarf-trained artisan who endured harsh apprenticeship under a master of the craft, sworn never to pass those skills to non-dwarves.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 146
+   },
+   "also": [],
+   "languages": "Dwarvish or one other of your choice if you already speak Dwarvish",
+   "suggestedCharacteristics": "Use the guild artisan background tables (Player's Handbook), adapted."
+  },
+  {
+   "name": "Cloistered Scholar",
+   "skills": [
+    "History",
+    "one of Arcana, Nature, and Religion"
+   ],
+   "tools": [],
+   "equipment": [
+    "The scholar's robes of your cloister",
+    "A writing kit (small pouch with a quill, ink, folded parchment, and a small penknife)",
+    "A borrowed book on the subject of your current study",
+    "A pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Library Access",
+    "text": "Your cloister's archives stand open to you, you navigate its bureaucracy with ease, and other Realms libraries extend you professional courtesy."
+   },
+   "summary": "Raised in a great library like Candlekeep, you prize lore above gold and now quest for new knowledge to bring home.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 147
+   },
+   "also": [],
+   "languages": "Two of your choice",
+   "suggestedCharacteristics": "Use the sage background tables (Player's Handbook), adapted."
+  },
+  {
+   "name": "Courtier",
+   "skills": [
+    "Insight",
+    "Persuasion"
+   ],
+   "tools": [],
+   "equipment": [
+    "A set of fine clothes",
+    "A pouch containing 5 gp"
+   ],
+   "feature": {
+    "name": "Court Functionary",
+    "text": "You understand bureaucracies: you can reach court records, identify who holds real power, and learn the intrigues that currently matter."
+   },
+   "summary": "A former functionary of a noble court or bureaucracy who rose by talent and keeps old connections among movers and shakers.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 147
+   },
+   "also": [],
+   "languages": "Two of your choice",
+   "suggestedCharacteristics": "Use the guild artisan background tables (Player's Handbook), adapted."
+  },
+  {
+   "name": "Criminal",
+   "skills": [
+    "Deception",
+    "Stealth"
+   ],
+   "tools": [
+    "One type of gaming set",
+    "thieves' tools"
+   ],
+   "equipment": [
+    "A crowbar",
+    "A set of dark common clothes including a hood",
+    "A belt pouch containing 15 gp"
+   ],
+   "feature": {
+    "name": "Criminal Contact",
+    "text": "A trustworthy go-between links you to a criminal network, passing messages and goods to and from you across long distances."
+   },
+   "summary": "A veteran lawbreaker with underworld contacts from a thieves' guild or gang. You know how to move messages and contraband through criminal networks.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 130
+   },
+   "also": [],
+   "suggestedCharacteristics": "d6 specialties plus d8/d6 personality, ideal, bond, flaw tables."
+  },
+  {
+   "name": "Dimir Operative",
+   "skills": [
+    "Deception",
+    "Stealth"
+   ],
+   "tools": [
+    "Disguise kit"
+   ],
+   "equipment": [
+    "A Dimir insignia",
+    "Three small knives",
+    "A set of dark-colored common clothes",
+    "The starting equipment of the background described in this chapter for your secondary guild"
+   ],
+   "feature": {
+    "name": "False Identity",
+    "text": "You wear a documented second identity as a member of another guild, with contacts and disguises, and can vanish into the masses at will."
+   },
+   "summary": "A House Dimir spy dealing in secrets and misinformation, embedded under a false guild identity whose secrets you steal or undermine.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 47
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "suggestedCharacteristics": "Guild-specific d8/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Dust Digger",
+   "skills": [
+    "History",
+    "Survival"
+   ],
+   "tools": [
+    "Cartographer's tools or navigator's tools"
+   ],
+   "equipment": [
+    "A wooden case containing a map to a ruin or dungeon",
+    "A bullseye lantern",
+    "A miner's pick",
+    "A set of traveler's clothes",
+    "A shovel",
+    "A two-person tent",
+    "A trinket recovered from a dig site",
+    "A pouch containing 25 gp"
+   ],
+   "feature": {
+    "name": "Historical Knowledge",
+    "text": "In any ruin or dungeon you correctly name its purpose and builders, and you can price art objects more than a century old."
+   },
+   "summary": "A former tomb-robber who crawled crypts for saleable relics and kept one signature item of deep sentimental value.",
+   "source": {
+    "book": "tomb-of-annihilation",
+    "page": 193
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "variantOf": "Archaeologist",
+   "suggestedCharacteristics": "d6/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Entertainer",
+   "skills": [
+    "Acrobatics",
+    "Performance"
+   ],
+   "tools": [
+    "Disguise kit",
+    "one type of musical instrument"
+   ],
+   "equipment": [
+    "A musical instrument (one of your choice)",
+    "The favor of an admirer (love letter, lock of hair, or trinket)",
+    "A costume",
+    "A belt pouch containing 15 gp"
+   ],
+   "feature": {
+    "name": "By Popular Demand",
+    "text": "You can always find paid performance work with free modest lodging and food, and strangers who have seen you perform take a liking to you."
+   },
+   "summary": "A performer who thrives before audiences, stirring hearts with music, verse, dance, or jokes. Your art is your life and livelihood.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 131
+   },
+   "also": [],
+   "suggestedCharacteristics": "d10 routines plus d8/d6 personality, ideal, bond, flaw tables."
+  },
+  {
+   "name": "Faction Agent",
+   "skills": [
+    "Insight",
+    "one Intelligence, Wisdom, or Charisma skill of your choice, as appropriate to your faction"
+   ],
+   "tools": [],
+   "equipment": [
+    "Badge or emblem of your faction",
+    "A copy of a seminal faction text (or a code-book for a covert faction)",
+    "A set of common clothes",
+    "A pouch containing 15 gp"
+   ],
+   "feature": {
+    "name": "Safe Haven",
+    "text": "A secret network of faction operatives gives you safe houses, room and board, and information via signs and passwords, though agents never risk their lives for you."
+   },
+   "summary": "A former operative of a Faerun-wide faction, Harpers, Zhentarim, Gauntlet, Enclave, or Lords' Alliance, still tied to its cause.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 148
+   },
+   "also": [],
+   "languages": "Two of your choice",
+   "suggestedCharacteristics": "Use the acolyte background tables (Player's Handbook), adapted."
+  },
+  {
+   "name": "Far Traveler",
+   "skills": [
+    "Insight",
+    "Perception"
+   ],
+   "tools": [
+    "Any one musical instrument or gaming set of your choice, likely something native to your homeland"
+   ],
+   "equipment": [
+    "One set of traveler's clothes",
+    "Any one musical instrument or gaming set you are proficient with",
+    "Poorly wrought maps from your homeland that depict where you are in Faerun",
+    "A small piece of jewelry worth 10 gp in the style of your homeland's craftsmanship",
+    "A pouch containing 5 gp"
+   ],
+   "feature": {
+    "name": "All Eyes On You",
+    "text": "Your foreignness draws attention you can parley into audiences: lords, scholars, and merchant princes all want to hear of your homeland."
+   },
+   "summary": "A newcomer from a distant land, Kara-Tur, Mulhorand, Sossal, Zakhara, or the Underdark, exotic, conspicuous, and full of wonder at Faerun.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 149
+   },
+   "also": [],
+   "languages": "Any one of your choice",
+   "suggestedCharacteristics": "Three d6 tables in the book (why you are here, where you are from, what you left behind); if random homeland fits poorly, choose or invent one with your DM."
+  },
+  {
+   "name": "Folk Hero",
+   "skills": [
+    "Animal Handling",
+    "Survival"
+   ],
+   "tools": [
+    "One type of artisan's tools",
+    "vehicles (land)"
+   ],
+   "equipment": [
+    "A set of artisan's tools (one of your choice)",
+    "A shovel",
+    "An iron pot",
+    "A set of common clothes",
+    "A belt pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Rustic Hospitality",
+    "text": "Common folk hide, rest, and recuperate you, shielding you from searchers, though they will not risk their lives for you."
+   },
+   "summary": "A commoner championed by villagers for standing against tyrants and monsters. Your humble roots make you a hero of the people.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 132
+   },
+   "also": [],
+   "suggestedCharacteristics": "d10 defining events plus d8/d6 personality, ideal, bond, flaw tables."
+  },
+  {
+   "name": "Gladiator",
+   "skills": [
+    "Acrobatics",
+    "Performance"
+   ],
+   "tools": [
+    "Disguise kit",
+    "one type of musical instrument"
+   ],
+   "equipment": [
+    "A musical instrument (one of your choice)",
+    "The favor of an admirer (love letter, lock of hair, or trinket)",
+    "A costume",
+    "A belt pouch containing 15 gp"
+   ],
+   "feature": {
+    "name": "By Popular Demand",
+    "text": "You can always find paid performance work with free modest lodging and food, and strangers who have seen you perform take a liking to you. You may swap your instrument for an arena weapon."
+   },
+   "summary": "An arena combatant whose bloody spectacle entertains crowds like any minstrel's show. Flashy fighting is your routine, with tumbling or acting on the side.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 132
+   },
+   "also": [],
+   "variantOf": "Entertainer",
+   "suggestedCharacteristics": "d10 routines plus d8/d6 personality, ideal, bond, flaw tables. (variant uses the same tables)."
+  },
+  {
+   "name": "Golgari Agent",
+   "skills": [
+    "Nature",
+    "Survival"
+   ],
+   "tools": [
+    "Poisoner's kit"
+   ],
+   "equipment": [
+    "A Golgari insignia",
+    "A poisoner's kit",
+    "A pet beetle or spider",
+    "A set of common clothes",
+    "A belt pouch containing 10 gp worth of mixed coins"
+   ],
+   "feature": {
+    "name": "Undercity Paths",
+    "text": "You know hidden underground routes through the city, leading companions between any two points twice as fast outside combat, though the depths hold dangers."
+   },
+   "summary": "A member of the Golgari Swarm's teeming horde, at home in rot and rebirth, with no fear of death and no taboo about the dead.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 54
+   },
+   "also": [],
+   "languages": "Choose one of Elvish, Giant, or Kraul",
+   "suggestedCharacteristics": "Guild-specific d8/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Gruul Anarch",
+   "skills": [
+    "Animal Handling",
+    "Athletics"
+   ],
+   "tools": [
+    "Herbalism kit"
+   ],
+   "equipment": [
+    "A Gruul insignia",
+    "A hunting trap",
+    "An herbalism kit",
+    "The skull of a boar",
+    "A beast-hide cloak",
+    "A set of traveler's clothes",
+    "A belt pouch containing 10 gp (Azorius 1-zino coins)"
+   ],
+   "feature": {
+    "name": "Rubblebelt Refuge",
+    "text": "You know the abandoned places civilized folk shun, finding hideouts and rest there, plus daily food and water for yourself and five others."
+   },
+   "summary": "A savage of Ravnica's rubblebelts and wild districts, clinging to the Old Ways of nature and primal rage against civilization's march.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 61
+   },
+   "also": [],
+   "languages": "Choose one of Draconic, Giant, Goblin, or Sylvan",
+   "suggestedCharacteristics": "Guild-specific d8/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Guild Artisan",
+   "skills": [
+    "Insight",
+    "Persuasion"
+   ],
+   "tools": [
+    "One type of artisan's tools"
+   ],
+   "equipment": [
+    "A set of artisan's tools (one of your choice)",
+    "A letter of introduction from your guild",
+    "A set of traveler's clothes",
+    "A belt pouch containing 15 gp"
+   ],
+   "feature": {
+    "name": "Guild Membership",
+    "text": "Your guild houses and feeds you, pays for your funeral, defends you when accused if your case is defensible, and opens doors to powerful figures."
+   },
+   "summary": "An established guild craftsperson, freed by skill and wealth, with a workshop, guild letter of introduction, and political backing.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 133
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "suggestedCharacteristics": "d20 guild businesses plus d8/d6 personality, ideal, bond, flaw tables."
+  },
+  {
+   "name": "Guild Merchant",
+   "skills": [
+    "Insight",
+    "Persuasion"
+   ],
+   "tools": [
+    "One type of artisan's tools"
+   ],
+   "equipment": [
+    "A set of artisan's tools (one of your choice)",
+    "A letter of introduction from your guild",
+    "A set of traveler's clothes",
+    "A belt pouch containing 15 gp"
+   ],
+   "feature": {
+    "name": "Guild Membership",
+    "text": "Your guild houses and feeds you, pays for your funeral, defends you when accused if your case is defensible, and opens doors to powerful figures."
+   },
+   "summary": "A trader, caravan master, or shopkeeper in a merchant consortium rather than a maker. You buy low, sell high, and travel trade routes with mule and cart.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 134
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "variantOf": "Guild Artisan",
+   "suggestedCharacteristics": "d20 guild businesses plus d8/d6 personality, ideal, bond, flaw tables. (variant uses the same tables)."
+  },
+  {
+   "name": "Hermit",
+   "skills": [
+    "Medicine",
+    "Religion"
+   ],
+   "tools": [
+    "Herbalism kit"
+   ],
+   "equipment": [
+    "A scroll case stuffed full of notes from your studies or prayers",
+    "A winter blanket",
+    "A set of common clothes",
+    "An herbalism kit",
+    "5 gp"
+   ],
+   "feature": {
+    "name": "Discovery",
+    "text": "Your isolation granted you a singular revelation, a great truth, lost site, or cosmic secret, that can drive entire adventures."
+   },
+   "summary": "You spent formative years in seclusion, monastic or solitary, and emerged with a unique powerful discovery worked out with your DM.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 135
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "suggestedCharacteristics": "d8 life-of-seclusion reasons plus d8/d6 personality, ideal, bond, flaw tables."
+  },
+  {
+   "name": "Inheritor",
+   "skills": [
+    "Survival",
+    "one of Arcana, History, and Religion"
+   ],
+   "tools": [
+    "Your choice of a gaming set or a musical instrument"
+   ],
+   "equipment": [
+    "Your inheritance",
+    "A set of traveler's clothes",
+    "Any items with which you are proficient",
+    "A pouch containing 15 gp"
+   ],
+   "feature": {
+    "name": "Inheritance",
+    "text": "Your inheritance is a story hook: the DM decides its properties, which may grow in power or reveal themselves only when conditions are met."
+   },
+   "summary": "Heir to one mysterious object, map, trinket, book, or mark, whose history and power unfold through play, pursued by those who covet it.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 151
+   },
+   "also": [],
+   "languages": "Any one of your choice",
+   "suggestedCharacteristics": "Use the folk hero background tables (Player's Handbook), adapted."
+  },
+  {
+   "name": "Investigator",
+   "skills": [
+    "Insight",
+    "Investigation"
+   ],
+   "tools": [],
+   "equipment": [
+    "A uniform in the style of your unit and indicative of your rank",
+    "A horn with which to summon help",
+    "A set of manacles",
+    "A pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Watcher's Eye",
+    "text": "You read local laws and criminals at a glance, readily finding watch outposts and picking out criminal dens, welcome in the former rather than the latter."
+   },
+   "summary": "A watch detective who solves crimes after the fact, tracking culprits through evidence and investigation where patrol members cannot.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 146
+   },
+   "also": [],
+   "languages": "Two of your choice",
+   "variantOf": "City Watch",
+   "suggestedCharacteristics": "Use the soldier background tables (Player's Handbook), adapted."
+  },
+  {
+   "name": "Izzet Engineer",
+   "skills": [
+    "Arcana",
+    "Investigation"
+   ],
+   "tools": [
+    "One type of artisan's tools"
+   ],
+   "equipment": [
+    "An Izzet insignia",
+    "One set of artisan's tools",
+    "The charred and twisted remains of a failed experiment",
+    "A hammer",
+    "A block and tackle",
+    "A set of common clothes",
+    "A belt pouch containing 5 gp (Azorius 1-zino coins)"
+   ],
+   "feature": {
+    "name": "Urban Infrastructure",
+    "text": "You understand building construction and can track down blueprints revealing entries, weaknesses, or secrets, though the guild will not shield you from legal fallout."
+   },
+   "summary": "An enthusiastic researcher of the Izzet League, brilliant and chaotic, raised among mad inventions, laboratories, and scorchbringers.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 67
+   },
+   "also": [],
+   "languages": "Choose one of Draconic, Goblin, or Vedalken",
+   "suggestedCharacteristics": "Guild-specific d8/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Knight",
+   "skills": [
+    "History",
+    "Persuasion"
+   ],
+   "tools": [
+    "One type of gaming set"
+   ],
+   "equipment": [
+    "A set of fine clothes",
+    "A signet ring",
+    "A scroll of pedigree",
+    "A purse containing 25 gp"
+   ],
+   "feature": {
+    "name": "Retainers",
+    "text": "Three loyal commoner retainers serve you with mundane tasks but will not fight, enter obviously dangerous places, or endure frequent danger."
+   },
+   "summary": "A knight of low but real title on the path to higher status, sworn to service, with loyal retainers rather than mere privilege.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 137
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "variantOf": "Noble",
+   "suggestedCharacteristics": "d6/d6 personality, ideal, bond, flaw tables of aristocratic life. (variant uses the same tables)."
+  },
+  {
+   "name": "Knight of the Order",
+   "skills": [
+    "Persuasion",
+    "one of Arcana, History, Nature, and Religion, as appropriate for your order"
+   ],
+   "tools": [
+    "One type of gaming set or musical instrument"
+   ],
+   "equipment": [
+    "One set of traveler's clothes",
+    "A signet",
+    "Banner or seal representing your place or rank in the order",
+    "A pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Knightly Regard",
+    "text": "Order members and sympathizers shelter, feed, and heal you, and may even rally locals to fight beside you or smuggle you to safety."
+   },
+   "summary": "A sworn member of a Faerunian knightly order, bound to its cause whether religious, civic, or philosophical, rather than to noble blood.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 152
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "suggestedCharacteristics": "Use the soldier background tables (Player's Handbook), adapted."
+  },
+  {
+   "name": "Mercenary Veteran",
+   "skills": [
+    "Athletics",
+    "Persuasion"
+   ],
+   "tools": [
+    "One type of gaming set",
+    "vehicles (land)"
+   ],
+   "equipment": [
+    "A uniform of your company (traveler's clothes in quality)",
+    "An insignia of your rank",
+    "A gaming set of your choice",
+    "A pouch containing the remainder of your last wages (10 gp)"
+   ],
+   "feature": {
+    "name": "Mercenary Life",
+    "text": "You recognize companies by emblem, know their commanders and employers, find where mercenaries gather, and can earn a comfortable living between adventures."
+   },
+   "summary": "A sellsword who fought for coin with outfits from the Zhentarim to small bands, now adventuring for greater reward or freedom.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 153
+   },
+   "also": [],
+   "suggestedCharacteristics": "Use the soldier background tables (Player's Handbook), adapted."
+  },
+  {
+   "name": "Noble",
+   "skills": [
+    "History",
+    "Persuasion"
+   ],
+   "tools": [
+    "One type of gaming set"
+   ],
+   "equipment": [
+    "A set of fine clothes",
+    "A signet ring",
+    "A scroll of pedigree",
+    "A purse containing 25 gp"
+   ],
+   "feature": {
+    "name": "Position of Privilege",
+    "text": "High society welcomes you, commoners accommodate you, and you can secure audiences with local nobles when needed."
+   },
+   "summary": "A titled aristocrat whose family owns land, collects taxes, and wields influence. Your name opens doors and marks you everywhere.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 136
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "suggestedCharacteristics": "d6/d6 personality, ideal, bond, flaw tables of aristocratic life."
+  },
+  {
+   "name": "Orzhov Representative",
+   "skills": [
+    "Intimidation",
+    "Religion"
+   ],
+   "tools": [],
+   "equipment": [
+    "An Orzhov insignia",
+    "A foot-long chain made of ten gold coins",
+    "Vestments",
+    "A set of fine clothes",
+    "A belt pouch containing 1 pp (an Orzhov-minted 10-zino coin)"
+   ],
+   "feature": {
+    "name": "Leverage",
+    "text": "You command subordinates in the guild hierarchy to run messages, arrange rides, or clean up messes, with influence growing as your status rises."
+   },
+   "summary": "A functionary of the Orzhov Syndicate climbing from the bottom, skimming wealth as it flows upward through your hands.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 73
+   },
+   "also": [],
+   "languages": "Two of your choice",
+   "suggestedCharacteristics": "Guild-specific d8/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Outlander",
+   "skills": [
+    "Athletics",
+    "Survival"
+   ],
+   "tools": [
+    "One type of musical instrument"
+   ],
+   "equipment": [
+    "A staff",
+    "A hunting trap",
+    "A trophy from an animal you killed",
+    "A set of traveler's clothes",
+    "A belt pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Wanderer",
+    "text": "You recall maps and geography perfectly and find food and fresh water daily for yourself and up to five others where the land provides."
+   },
+   "summary": "Raised in the wilds far from towns, you read migration, weather, and terrain like a book. The wilderness is in your blood.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 137
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "suggestedCharacteristics": "d6 origins plus d8/d6 personality, ideal, bond, flaw tables."
+  },
+  {
+   "name": "Pirate",
+   "skills": [
+    "Athletics",
+    "Perception"
+   ],
+   "tools": [
+    "Navigator's tools",
+    "vehicles (water)"
+   ],
+   "equipment": [
+    "A belaying pin (club)",
+    "50 feet of silk rope",
+    "A lucky charm such as a rabbit foot or a small stone with a hole in the center (or you may roll for a random trinket on the Trinkets table in chapter 5)",
+    "A set of common clothes",
+    "A belt pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Bad Reputation",
+    "text": "People fear your name. In civilized settlements you get away with petty crimes, since witnesses dare not report you."
+   },
+   "summary": "A cutthroat raised under a dread pirate, steeped in high-seas larceny, bloodshed, and port-town notoriety.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 140
+   },
+   "also": [],
+   "variantOf": "Sailor",
+   "suggestedCharacteristics": "d8 shipboard roles plus d8/d6 personality, ideal, bond, flaw tables. (variant uses the same tables)."
+  },
+  {
+   "name": "Rakdos Cultist",
+   "skills": [
+    "Acrobatics",
+    "Performance"
+   ],
+   "tools": [
+    "One type of musical instrument"
+   ],
+   "equipment": [
+    "A Rakdos insignia",
+    "A musical instrument (one of your choice)",
+    "A costume",
+    "A hooded lantern made of wrought iron",
+    "A 10-foot length of chain with sharply spiked links",
+    "A tinderbox",
+    "10 torches",
+    "A set of common clothes",
+    "A belt pouch containing 10 gp (a mix of Azorius and Boros 1-zino coins)",
+    "A bottle of sweet red juice"
+   ],
+   "feature": {
+    "name": "Fearsome Reputation",
+    "text": "Folk know your cult and fear your anger: you get away with petty crimes in public, since witnesses are too daunted to report you."
+   },
+   "summary": "A performer of the Cult of Rakdos devoted to the demon lord of riots, fusing acrobatics with fire, spikes, and terror.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 80
+   },
+   "also": [],
+   "languages": "Choose either Abyssal or Giant",
+   "suggestedCharacteristics": "Guild-specific d8/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Sage",
+   "skills": [
+    "Arcana",
+    "History"
+   ],
+   "tools": [],
+   "equipment": [
+    "A bottle of black ink",
+    "A quill",
+    "A small knife",
+    "A letter from a dead colleague posing a question you have not yet been able to answer",
+    "A set of common clothes",
+    "A belt pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Researcher",
+    "text": "When you seek lore you lack, you know where or from whom to obtain it, though access may demand bribes, favors, or quests."
+   },
+   "summary": "A loremaster who spent years in manuscripts and study under great experts. Your research made you a master of your fields.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 138
+   },
+   "also": [],
+   "languages": "Two of your choice",
+   "suggestedCharacteristics": "d8 specialties plus d8/d6 personality, ideal, bond, flaw tables."
+  },
+  {
+   "name": "Sailor",
+   "skills": [
+    "Athletics",
+    "Perception"
+   ],
+   "tools": [
+    "Navigator's tools",
+    "vehicles (water)"
+   ],
+   "equipment": [
+    "A belaying pin (club)",
+    "50 feet of silk rope",
+    "A lucky charm such as a rabbit foot or a small stone with a hole in the center (or you may roll for a random trinket on the Trinkets table in chapter 5)",
+    "A set of common clothes",
+    "A belt pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Ship's Passage",
+    "text": "You can secure free passage by ship for yourself and companions, usually earning your way by working the vessel you sail on."
+   },
+   "summary": "A seasoned deckhand who weathered storms and monsters at sea, whether navy crew, merchant marine, or freebooter.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 140
+   },
+   "also": [],
+   "suggestedCharacteristics": "d8 shipboard roles plus d8/d6 personality, ideal, bond, flaw tables."
+  },
+  {
+   "name": "Selesnya Initiate",
+   "skills": [
+    "Nature",
+    "Persuasion"
+   ],
+   "tools": [
+    "One type of artisan's tools or one musical instrument"
+   ],
+   "equipment": [
+    "A Selesnya insignia",
+    "A healer's kit",
+    "Robes",
+    "A set of common clothes",
+    "A belt pouch containing 5 gp (Azorius 1-zino coins)"
+   ],
+   "feature": {
+    "name": "Conclave's Shelter",
+    "text": "Any Selesnya enclave hides and rests you and your companions, shields you from searchers without risking lives, and heals you free of charge."
+   },
+   "summary": "A member of the Selesnya Conclave's blessed community, where nature and civilization grow together under the Worldsoul's will.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 87
+   },
+   "also": [],
+   "languages": "Choose one of Elvish, Loxodon, or Sylvan",
+   "suggestedCharacteristics": "Guild-specific d8/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Simic Scientist",
+   "skills": [
+    "Arcana",
+    "Medicine"
+   ],
+   "tools": [],
+   "equipment": [
+    "A Simic insignia",
+    "A set of commoner's clothes",
+    "A book of research notes",
+    "An ink pen",
+    "A bottle of squid ink",
+    "A flask of oil (made from blubber)",
+    "A vial of acid (derived from digestive juices)",
+    "A vial of fish scales",
+    "A vial of seaweed",
+    "A vial of jellyfish stingers",
+    "A glass bottle of unidentified slime",
+    "A belt pouch containing 10 gp (Azorius 1-zino coins)"
+   ],
+   "feature": {
+    "name": "Researcher",
+    "text": "When you lack a magical or scientific fact, you know which laboratory, library, or scholar holds it, though prying it loose may cost bribes or favors."
+   },
+   "summary": "A biomancer of the Simic Combine growing a perfect world where nature and civilization adapt to each other, super-soldiers included.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 94
+   },
+   "also": [],
+   "languages": "Two of your choice",
+   "suggestedCharacteristics": "Guild-specific d8/d6 personality, ideal, bond, flaw tables in the book."
+  },
+  {
+   "name": "Soldier",
+   "skills": [
+    "Athletics",
+    "Intimidation"
+   ],
+   "tools": [
+    "One type of gaming set",
+    "vehicles (land)"
+   ],
+   "equipment": [
+    "An insignia of rank",
+    "A trophy taken from a fallen enemy (a dagger, broken blade, or piece of a banner)",
+    "A set of bone dice or deck of cards",
+    "A set of common clothes",
+    "A belt pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Military Rank",
+    "text": "Your former organization still honors your rank: soldiers defer to you, and you can requisition gear, horses, and access to friendly encampments."
+   },
+   "summary": "A trained veteran of a standing army, mercenary company, or militia, drilled in arms, armor, and battlefield survival.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 141
+   },
+   "also": [],
+   "suggestedCharacteristics": "d6 specialties plus d8/d6 personality, ideal, bond, flaw tables."
+  },
+  {
+   "name": "Spy",
+   "skills": [
+    "Deception",
+    "Stealth"
+   ],
+   "tools": [
+    "One type of gaming set",
+    "thieves' tools"
+   ],
+   "equipment": [
+    "A crowbar",
+    "A set of dark common clothes including a hood",
+    "A belt pouch containing 15 gp"
+   ],
+   "feature": {
+    "name": "Criminal Contact",
+    "text": "A trustworthy go-between links you to a criminal network, passing messages and goods to and from you across long distances."
+   },
+   "summary": "An espionage agent trained like a burglar but in service of a crown or the highest bidder. Your theft and deception skills serve spycraft.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 131
+   },
+   "also": [],
+   "variantOf": "Criminal",
+   "suggestedCharacteristics": "d6 specialties plus d8/d6 personality, ideal, bond, flaw tables. (variant uses the same tables)."
+  },
+  {
+   "name": "Urban Bounty Hunter",
+   "skills": [
+    "Two of Deception, Insight, Persuasion, and Stealth"
+   ],
+   "tools": [
+    "Two of one type of gaming set, one musical instrument, and thieves' tools"
+   ],
+   "equipment": [
+    "A set of clothes appropriate to your duties",
+    "A pouch containing 20 gp"
+   ],
+   "feature": {
+    "name": "Ear to the Ground",
+    "text": "You keep contacts among the circles your quarries move in, giving you an informant in any city for local people and places."
+   },
+   "summary": "A city tracker who hunts people for pay, thief-catcher, ear-to-the-street, or velvet mask among nobles, with contacts in streets and high society.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 154
+   },
+   "also": [],
+   "suggestedCharacteristics": "Use the criminal background tables (Player's Handbook), adapted."
+  },
+  {
+   "name": "Urchin",
+   "skills": [
+    "Sleight of Hand",
+    "Stealth"
+   ],
+   "tools": [
+    "Disguise kit",
+    "thieves' tools"
+   ],
+   "equipment": [
+    "A small knife",
+    "A map of the city you grew up in",
+    "A pet mouse",
+    "A token to remember your parents by",
+    "A set of common clothes",
+    "A belt pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "City Secrets",
+    "text": "You know hidden urban passages, leading companions between any two city points twice as fast when not in combat."
+   },
+   "summary": "A street-raised orphan who survived alone by wit and quick fingers, knowing every gutter, rooftop, and fence in the city.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 142
+   },
+   "also": [],
+   "suggestedCharacteristics": "d8/d6 personality, ideal, bond, flaw tables of street life."
+  },
+  {
+   "name": "Uthgardt Tribe Member",
+   "skills": [
+    "Athletics",
+    "Survival"
+   ],
+   "tools": [
+    "One type of musical instrument or artisan's tools"
+   ],
+   "equipment": [
+    "A hunting trap",
+    "A totemic token or set of tattoos marking your loyalty to Uthgar and your tribal totem",
+    "A set of traveler's clothes",
+    "A pouch containing 10 gp"
+   ],
+   "feature": {
+    "name": "Uthgardt Heritage",
+    "text": "You know the North's wilds intimately, forage double food and water there, and can claim hospitality from your tribe and its allies."
+   },
+   "summary": "Raised among the Uthgardt barbarians of the North, loyal to the old ways, totems, and ancestral mounds, even in exile.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 154
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "suggestedCharacteristics": "Use the outlander background tables (Player's Handbook), adapted."
+  },
+  {
+   "name": "Waterdhavian Noble",
+   "skills": [
+    "History",
+    "Persuasion"
+   ],
+   "tools": [
+    "One type of gaming set or one musical instrument"
+   ],
+   "equipment": [
+    "A set of fine clothes",
+    "A signet ring or brooch",
+    "A scroll of pedigree",
+    "A skin of fine zzar or wine",
+    "A purse containing 20 gp"
+   ],
+   "feature": {
+    "name": "Kept in Style",
+    "text": "Your house covers everyday expenses across the North: inns and taverns record your debts to your family's estate, sustaining a comfortable lifestyle free."
+   },
+   "summary": "Scion of one of Waterdeep's seventy-odd great houses, eccentric, rich, and storied, adventuring for rebellion or family duty.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 155
+   },
+   "also": [],
+   "languages": "One of your choice",
+   "suggestedCharacteristics": "Use the noble background tables (Player's Handbook), adapted."
+  }
+ ]
+}

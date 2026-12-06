@@ -1,0 +1,1386 @@
+{
+"actions // Talon": {
+"mons": [
+"Aarakocra"
+],
+"body": "Melee Weapon Attack: +4 to hit, reach 5 ft. , one target. Hit: 4 (ld4 + 2) slash ing damage. javelin. Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 30/120 ft ., one target. Hit: 5 (1d6 + 2) piercing damage. SUMMONING AIR ElEM.ENTALS Five aarakocra within 30 feet of each other can ma"
+},
+"summary // ": {
+"mons": [
+"Aarakocra",
+"Aboleth",
+"Adult Black Dragon",
+"Adult Blue Dracolich",
+"Allosaurus",
+"Ancient Black Dragon",
+"Animated Armor",
+"Ankheg",
+"Ankylosaurus",
+"Azer",
+"Balor",
+"Banshee",
+"Barbed Devil",
+"Barlgura",
+"Basilisk",
+"Bearded Devil",
+"Behir",
+"Beholder",
+"Black Dragon Wyrmling",
+"Bone Devil",
+"Bugbear Chief",
+"Bugbear",
+"Bulette",
+"Bullywug",
+"Cambion",
+"Carrion Crawler",
+"Centaur",
+"Chain Devil",
+"Chasme",
+"Chimera",
+"Chuul",
+"Cloaker",
+"Cockatrice",
+"Couatl",
+"Crawling Claw",
+"Cyclops",
+"Darkmantle",
+"Death Knight",
+"Death Tyrant",
+"Demilich",
+"Deva",
+"Displacer Beast",
+"Doppelganger",
+"Dretch",
+"Erinyes",
+"Flying Sword",
+"Glabrezu",
+"Goristro",
+"Hezrou",
+"Horned Devil",
+"Ice Devil",
+"Imp",
+"Lemure",
+"Manes",
+"Marilith",
+"Nalfeshnee",
+"Needle Blight",
+"Pit Fiend",
+"Planetar",
+"Plesiosaurus",
+"Pteranodon",
+"Quasit",
+"Rug of Smothering",
+"Shadow Demon",
+"Solar",
+"Spectator",
+"Spined Devil",
+"Triceratops",
+"Twig Blight",
+"Tyrannosaurus Rex",
+"Vine Blight",
+"Vrock",
+"Yochlol",
+"Young Black Dragon",
+"Young Red Shadow Dragon"
+],
+"body": ""
+},
+"traits // Dive Attack": {
+"mons": [
+"Aarakocra"
+],
+"body": "If the aarakocra is flying and dives at least 30 feet straight toward a target and then hits it with a melee weapon attack, the attack deals an extra 3 (1d6) damage to the target."
+},
+"actions // Enslave": {
+"mons": [
+"Aboleth"
+],
+"body": "The aboleth targets one creature it can see within 30 feet of it. The target must succeed on a DC 14 Wisdom saving throw or be magically charmed by the aboleth until the aboleth dies or until it is on a different plane of existence from the target. The charmed target is under the aboleth's control a"
+},
+"actions // Multiattack": {
+"mons": [
+"Young Red Shadow Dragon"
+],
+"body": "The dragon makes three attacks: one with its bite and two with its claws."
+},
+"actions // Tail": {
+"mons": [
+"Tyrannosaurus Rex"
+],
+"body": "Melee Weapon Attack: +10 to hit, reach 10ft., one target. Hit: 20 (3d8 + 7) bludgeoning damage. Large monstrosity, lawful evil"
+},
+"actions // Tentacle": {
+"mons": [
+"Displacer Beast"
+],
+"body": "Melee Weapon Attack: +6 to hit, reach 10ft., one target. Hit: 7 (ld6 + 4) bludgeoning damage plus 3 (1d6) piercing damage. Medium monstrosity (shapechangerj, neutral"
+},
+"actions // _intro": {
+"mons": [
+"Aboleth",
+"Death Tyrant"
+],
+"body": "NOTFOUND:actions/_intro"
+},
+"legendary // Detect": {
+"mons": [
+"Adult Blue Dracolich"
+],
+"body": "The dracolich makes a Wisdom (Perception) check."
+},
+"legendary // Psychic Drain": {
+"mons": [
+"Aboleth"
+],
+"body": "One creature charmed by the aboleth takes 10 (3d6) psychic damage, and the aboleth regains hit points equal to the damage the creature takes. Now THERE'S A CHILLING THOUGHT . TliE FAR REALM: REAL YET UNREAL AUTHOR OF"
+},
+"legendary // Tail Swipe": {
+"mons": [
+"Aboleth"
+],
+"body": "The aboleth makes one tail attack."
+},
+"legendaryIntro // ": {
+"mons": [
+"Solar"
+],
+"body": "The solar can take 3 legendary actions, choosing from the \noptions below. Only one legendary action option can be used \nat a time and only at the end of another creature's turn. The \nsolar regains spe"
+},
+"regionalEffects // An angel slays evil creatures without remorse": {
+"mons": [
+"Aboleth"
+],
+"body": "NOTFOUND:regionalEffects/An angel slays evil creatures without remorse"
+},
+"regionalEffects // Fallen Angels": {
+"mons": [
+"Aboleth"
+],
+"body": "NOTFOUND:regionalEffects/Fallen Angels"
+},
+"regionalEffects // Immortal Nature": {
+"mons": [
+"Aboleth"
+],
+"body": "NOTFOUND:regionalEffects/Immortal Nature"
+},
+"regionalEffects // Shards of the Divine": {
+"mons": [
+"Aboleth"
+],
+"body": "NOTFOUND:regionalEffects/Shards of the Divine"
+},
+"traits // Amphibious": {
+"mons": [
+"Chuul"
+],
+"body": "The chuul can breathe air and water."
+},
+"traits // Mucous Cloud": {
+"mons": [
+"Aboleth"
+],
+"body": "While underwater, the aboleth is surrounded by transformative mucus. A creature that touches the aboleth or that hits it with a melee attack while within 5 feet of it must make a DC 14 Constitution saving throw. On a failure, the creature is diseased for 1d4 hours. The diseased creature can breathe "
+},
+"traits // Probing Telepathy": {
+"mons": [
+"Aboleth"
+],
+"body": "If a creature communicates telepathically with the aboleth, the aboleth learns the creature's greatest desires if the aboleth ca n see the creature."
+},
+"legendary // Tail Attack": {
+"mons": [
+"Adult Blue Dracolich"
+],
+"body": "The dracolich makes a tail attack."
+},
+"legendary // Wing Attack": {
+"mons": [
+"Ancient Black Dragon"
+],
+"body": "The dragon beats its wings. Each creature within 15 feet of the dragon must succeed on a DC 23 Dexterity saving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed. Huge dragon, chaotic evil"
+},
+"traits // Acid Breath": {
+"mons": [
+"Young Black Dragon"
+],
+"body": "The dragon exhales acid in a 30-foot line that is 5 feet wide. Each creature in that line must make a DC 14 Dexterity saving throw, taking 49 (11d8) acid damage on a failed save, or half as much damage on a successful one."
+},
+"traits // Bite": {
+"mons": [
+"Young Black Dragon"
+],
+"body": "Melee Weapon Attack: +7 to hit, reach 10ft., one target. Hit: 15 (2d10 + 4) piercing damage plus 4 (1d8) acid damage."
+},
+"traits // Claw": {
+"mons": [
+"Young Black Dragon"
+],
+"body": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+},
+"traits // Frightful Presence": {
+"mons": [
+"Adult Black Dragon"
+],
+"body": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 16 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's "
+},
+"traits // Legendary Resistance": {
+"mons": [
+"Demilich"
+],
+"body": "If the demilich fails a saving throw, it can choose to succeed instead."
+},
+"traits // Multiattack": {
+"mons": [
+"Young Black Dragon"
+],
+"body": "The dragon makes three attacks: one with its bite and two with its claws."
+},
+"traits // Tail": {
+"mons": [
+"Adult Black Dragon"
+],
+"body": "Melee Weapon Attack:+ 11 to hit, reach 15 ft., one target. Hit: 15 (2d8 + 6) bludgeoning damage."
+},
+"actions // Bite": {
+"mons": [
+"Young Red Shadow Dragon"
+],
+"body": "Melee Weapon Attack: +10 to hit, reach 10ft., one target. Hit: 17 (2d10 + 6) piercing damage plus 3 (1d6) necrotic damage."
+},
+"actions // Claw": {
+"mons": [
+"Young Red Shadow Dragon"
+],
+"body": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage. Shadow Breath (Recharge 5-6}. The dragon exhales shadowy fire in a 30-foot cone. Each creature in that area must make a DC 18 Dexterity saving throw, taking 56 (16d6) necrotic damage on a failed save, or hal"
+},
+"actions // Frightful Presence": {
+"mons": [
+"Ancient Black Dragon"
+],
+"body": "Each creature of the dragon's choice that is within 120 feet ofthe dragon and aware of it must succeed on a DC 19 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's s"
+},
+"actions // Lightning Breath": {
+"mons": [
+"Behir"
+],
+"body": "The behir exhales a line of lightning that is 20 feet long and 5 feet wide. Each creature in that line must make a DC 16 Dexterity saving throw, taking 66 (12d10) lightning damage on a failed save, or half as much damage on a successful one."
+},
+"traits // Magic Resistance": {
+"mons": [
+"Yochlol"
+],
+"body": "The yochlol has advantage on saving throws against spells and other magical effects."
+},
+"traits // Pounce": {
+"mons": [
+"Allosaurus"
+],
+"body": "If the allosaurus moves at least 30 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the allosaurus can make one bite attack against it as a bonus action."
+},
+"actions // Acid Breath": {
+"mons": [
+"Black Dragon Wyrmling"
+],
+"body": "The dragon exhales acid in a 15-foot line that is 5 feet wide. Each creature in that line must make a DC 11 Dexterity saving throw, taking 22 (Sd8) acid damage on a failed save, or half as much damage on a successful one."
+},
+"actions // Slam": {
+"mons": [
+"Doppelganger"
+],
+"body": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage."
+},
+"traits // Antimagic Susceptibility": {
+"mons": [
+"Rug of Smothering"
+],
+"body": "The rug is incapacitated while in the area of an anti magic field. If targeted by dispel magic, the rug must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
+},
+"traits // False Appearance": {
+"mons": [
+"Vine Blight"
+],
+"body": "While the blight remains motionless, it is indistinguishable from a tangle of vines."
+},
+"actions // Acid Spray": {
+"mons": [
+"Ankheg"
+],
+"body": "The ankheg spits acid in a line that is 30 feet long and 5 feet wide, provided that it has no creature grappled. Each creature in that line must make a DC 13 Dexterity saving throw, taking 10 (3d6) acid damage on a failed save, or half as much damage on a successful one."
+},
+"traits // Heated Body": {
+"mons": [
+"Azer"
+],
+"body": "A creature that touches the azer or hits it with a melee attack while within 5 feet of it takes 5 (1d10) fire damage."
+},
+"traits // Heated Weapons": {
+"mons": [
+"Azer"
+],
+"body": "When the azer hits with a metal melee weapon, it deals an extra 3 (1d6) fire damage (included in the attack)."
+},
+"traits // Illumination": {
+"mons": [
+"Azer"
+],
+"body": "The azer sheds bright light in a 10-foot radius and dim light for an additional10 feet."
+},
+"traits // Warhammer": {
+"mons": [
+"Azer"
+],
+"body": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) bludgeoning damage, or 8 (1d10 + 3) bludgeoning damage if used with two hands to make a melee attack, plus 3 (1d6) fire damage. mast~r crafters, expert miners, and sworn foes of the efreet. In appearance and manner, an azer re"
+},
+"actions // Longsword": {
+"mons": [
+"Marilith"
+],
+"body": "Melee Weapon Attack: +9 to hit, reach 5 ft. , one target. Hit: 13 (2d8 + 4) slashing damage."
+},
+"actions // Teleport": {
+"mons": [
+"Nalfeshnee"
+],
+"body": "The nalfeshnee magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see. VARIANT: QUASIT fAMILIAR Mortal spellcasters interested in extraplanar familiars find quasits easy to summon and eager to serve. The quasit plays the part of the "
+},
+"actions // Whip": {
+"mons": [
+"Balor"
+],
+"body": "Melee Weapon Attack: +14 to hit, reach 30ft., one target. Hit: 15 (2d6 + 8) slashing damage plus 10 (3d6) fire damage, and the target must succeed on a DC 20 Strength saving throw or be pulled up to 25 feet toward the balor."
+},
+"traits // Death Throes": {
+"mons": [
+"Balor"
+],
+"body": "When the balor dies, it explodes, and each creature within 30 feet of it must make a DC 20 Dexterity saving throw, taking 70 (20d6) fire damage on a failed save, or half as much damage on a successful one. The explosion ignites flammable objects in that area that aren't being worn or carried, and it"
+},
+"traits // Fire Aura": {
+"mons": [
+"Balor"
+],
+"body": "At the start of each of the balor's turns, each creature within 5 feet of it takes 10 (3d6) fire damage, and flammable objects in the aura that aren't being worn or carried ignite. A creature that touches the balor or hits it with a melee attack while within 5 feet of it takes 10 (3d6) fire damage."
+},
+"traits // Magic Weapons": {
+"mons": [
+"Pit Fiend"
+],
+"body": "The pit fiend's weapon attacks are magical."
+},
+"actions // Corrupting Touch": {
+"mons": [
+"Banshee"
+],
+"body": "Melee Spell Attack: +4 to hit, reach 5 ft., one target. Hit: 12 (3d6 + 2) necrotic damage."
+},
+"actions // Horrifying Visage": {
+"mons": [
+"Banshee"
+],
+"body": "Each non-undead creature within 60 feet of the banshee that can see her must succeed on a DC 13 Wisdom saving throw or be frightened for 1 minute. A frightened target can repeat the saving throw at the end of each of its turns, with disadvantage if the banshee is within line of sight, ending the eff"
+},
+"actions // Wail": {
+"mons": [
+"Banshee"
+],
+"body": "The banshee releases a mournful wail, provided that she isn't in sunlight. This wail has no effect on constructs and undead. All other creatures within 30 feet of her that can hear her must make a DC 13 Constitution saving throw. On a failure, a creature drops to 0 hit points. On a success, a creatu"
+},
+"traits // Detect Life": {
+"mons": [
+"Banshee"
+],
+"body": "The banshee can magically sense the presence of living creatures up to 5 miles away. She knows the general direction they're in but not their exact locations. I I ---/5 sc;:;:, $##5i Incorporeal Movem.ent. The banshee can move through 0ther creatures and objects as if they were difficult terrain. Sh"
+},
+"actions // Hurl Flame": {
+"mons": [
+"Horned Devil"
+],
+"body": "Ranged Spell Attack: +7 to hit, range 150 ft., one target. Hit: 14 (4d6) fire damage. If the target is a flammable object that isn't being worn or carried, it also catches fire. Large fiend (devil), lawful evil"
+},
+"traits // Barbed Hide": {
+"mons": [
+"Barbed Devil"
+],
+"body": "At the start of each of its turns, the barbed devi l deals 5 (1dl0) piercing damage to any creature grappling it."
+},
+"traits // Devil's Sight": {
+"mons": [
+"Lemure"
+],
+"body": "Magical darkness doesn't impede the lemure's darkvision."
+},
+"actions // Fist": {
+"mons": [
+"Lemure"
+],
+"body": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage. Large fiend (devil), lawful evil"
+},
+"traits // Innate Spellcasting": {
+"mons": [
+"Yochlol"
+],
+"body": "The yochlol's spellcasting ability is Charisma (spell save DC 14). The yochlol can innately cast the following spells, requiring no material components: At will: detect thoughts, web 1fday: dominate person"
+},
+"traits // Reckless": {
+"mons": [
+"Barlgura"
+],
+"body": "At the start of its turn, the barlgura can gain advantage on all melee weapon attack rolls it makes during that turn, but attack rolls against it have advantage until the start of its next turn."
+},
+"traits // Running Leap": {
+"mons": [
+"Barlgura"
+],
+"body": "The barlgura's long jump is up to 40 feet and its high jump is up to 20 feet when it has a running start."
+},
+"traits // Petrifying Gaze": {
+"mons": [
+"Basilisk"
+],
+"body": "If a creature starts its turn within 30 feet of the basilisk and the two of them can see each other, the basilisk can force the creature to make a DC 12 Constitution saving throw if the basilisk isn't incapacitated. On a failed save, the creature magically begins to turn to stone and is restrained. "
+},
+"actions // Beard": {
+"mons": [
+"Bearded Devil"
+],
+"body": "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 6 (1d8 + 2) piercing damage, and the target must succeed on a DC 12 Constitution saving throw or be poisoned for 1 minute. While poisoned in this way, the target can't regain hit points. The target can repeat the saving throw at the end"
+},
+"actions // Glaive": {
+"mons": [
+"Bearded Devil"
+],
+"body": "Melee Weapon Attack: +5 to hit, reach 10ft., one target. Hit: 8 (1dl0 + 3) slashing damage. If the target is a creature other than an undead or a construct, it must succeed on a DC 12 Constitution saving throw or lose 5 (1dl0) hit points at the start of each of its turns due to an infernal wound. Ea"
+},
+"actions // Hooked Polearm": {
+"mons": [
+"Bearded Devil"
+],
+"body": "Melee Weapon Attack: +8 to hit, reach 10ft., one target. Hit: 17 (2d1 2 + 4) piercing damage. If the target is a Huge or smaller creature, it is grappled (escape DC 14). Until this grapple ends, the devil can't use its polearm on another target."
+},
+"traits // Steadfast": {
+"mons": [
+"Bearded Devil"
+],
+"body": "The devil can't be frightened while it can see an allied creature within 30 feet of it."
+},
+"actions // Constrict": {
+"mons": [
+"Vine Blight"
+],
+"body": "Melee Weapon Attack: +4 to hit, reach 10ft., one target. Hit: 9 (2d6 + 2) bludgeoning damage, and a Large or smaller target is grappled (escape DC 12). Until this grapple ends, the target is restrained, and the blight can't constrict another target."
+},
+"actions // Large or smaller creature": {
+"mons": [
+"Behir"
+],
+"body": "Hit: 17 (2d10 + 6) bludgeoning damage plus 17 (2d10 + 6) slashing damage. The target is grappled (escape DC 16) if the behir isn't already constricting a creature, and the target is restrained until this grapple ends."
+},
+"actions // Swallow": {
+"mons": [
+"Behir"
+],
+"body": "The behir makes one bite attack against a Medium or smaller target it is grappling. If the attack hits, the target is also swallowed, and the grapple ends. While swallowed, the target is blinded and restrained, it has total cover against attacks and other effects outside the behir, and it takes 21 ("
+},
+"actions // Charm Ray": {
+"mons": [
+"Death Tyrant"
+],
+"body": "The targeted creature must succeed on a DC 17 Wisdom saving throw or be charmed by the tyrant for 1 hour, or until the beholder harms the creature."
+},
+"actions // Death Ray": {
+"mons": [
+"Death Tyrant"
+],
+"body": "The targeted creature must succeed on a DC 17 Dexterity saving throw or take 55 (10d10) necrotic damage. The target dies if the ray reduces it to 0 hit points."
+},
+"actions // Disintegration Ray": {
+"mons": [
+"Death Tyrant"
+],
+"body": "If the target is a creature, it must succeed on a DC 17 Dexterity saving throw or take 45 (l0d8) force damage. If this damage reduces the creature to 0 hit points, its body becomes a pile of fine gray dust. If the target is a Large or smaller non magical object or creation of magical force, it is di"
+},
+"actions // Enervation Ray": {
+"mons": [
+"Death Tyrant"
+],
+"body": "The targeted creature must make a DC 17 Constitution saving throw, taking 36 (8d8) necrotic damage on a failed save, or half as much damage on a successful one."
+},
+"actions // Eye Rays": {
+"mons": [
+"Death Tyrant"
+],
+"body": "The death tyrant shoots three of the following magical eye rays at random (reroll duplicates), choosing one to three targets it can see within 120 feet of it:"
+},
+"actions // Fear Ray": {
+"mons": [
+"Death Tyrant"
+],
+"body": "The targeted creature must succeed on a DC 17 Wisdom saving throw or be frightened for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+},
+"actions // Paralyzing Ray": {
+"mons": [
+"Death Tyrant"
+],
+"body": "The targeted creature must succeed on a DC 17 Constitution saving throw or be paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+},
+"actions // Petrification Ray": {
+"mons": [
+"Death Tyrant"
+],
+"body": "The targeted creature must make a DC 17 Dexterity saving throw. On a failed save, the creature begins to turn to stone and is restrained. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is petrified until freed by the greater res"
+},
+"actions // Sleep Ray": {
+"mons": [
+"Death Tyrant"
+],
+"body": "The targeted creature must succeed on a DC 17 Wisdom saving throw or fall asleep and remain unconscious for 1 minute. The target awakens if it takes damage or another creature takes an action to wake it. This ray has no effect on constructs and undead."
+},
+"actions // Slowing Ray": {
+"mons": [
+"Death Tyrant"
+],
+"body": "The targeted creature must succeed on a DC 17 Dexterity saving throw. On a failed save, the target's speed is halved for 1 minute. In addition, the creature can't take reactions, and it can take either an action or a bonus action on its turn, not both. The creature can repeat the saving throw at the"
+},
+"actions // Telekinetic Ray": {
+"mons": [
+"Death Tyrant"
+],
+"body": "If the target is a creature, it must succeed on a DC 17 Strength saving throw or the tyrant moves it up to 30 feet in any direction. The target is restrained by the ray's telekinetic grip until the start of the tyrant's next turn or until the tyrant is incapacitated. If the target is an object weigh"
+},
+"legendary // Eye Ray": {
+"mons": [
+"Beholder"
+],
+"body": "The beholder uses one random eye ray. Large undead, lawful evil"
+},
+"traits // Antimagic Cone": {
+"mons": [
+"Beholder"
+],
+"body": "The beholder's central eye creates an area of antimagic, as in the anti magic field spell, in a 150-foot cone. At the start of each of its turns, the beholder decides which way the cone faces and whether the cone is active. The area works against the beholder's own eye rays."
+},
+"actions // Sting": {
+"mons": [
+"Bone Devil"
+],
+"body": "Melee Weapon Attack: +8 to hit, reach 10ft., one target. Hit: 13 (2d8 + 4) piercing damage plus 17 (5d6) poison damage, and the target must succeed on a DC 14 Constitution saving throw or become poisoned for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the"
+},
+"actions // Morningstar": {
+"mons": [
+"Bugbear"
+],
+"body": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: ll (2d8 + 2) piercing damage. javelin. Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 9 (2d6 + 2) piercing damage in melee or 5 (1d6 + 2) piercing damage at range. Medium humanoid (goblinoid), "
+},
+"traits // Brute": {
+"mons": [
+"Bugbear Chief",
+"Bugbear"
+],
+"body": "A melee weapon deals one extra die of its damage when the bugbear hits with it (included in the attack)."
+},
+"traits // Heart ofHruggek": {
+"mons": [
+"Bugbear Chief"
+],
+"body": "The bugbear has advantage on saving throws against being charmed, frightened , paralyzed, poisoned, stunned, or put to sleep."
+},
+"traits // Surprise Attack": {
+"mons": [
+"Doppelganger"
+],
+"body": "If the doppelganger surprises a creature and hits it with an attack during the first round of combat, the target takes an extra 10 (3d6) damage from the attack."
+},
+"actions // Deadly Leap": {
+"mons": [
+"Bulette"
+],
+"body": "If the bulette jumps at least 15 feet as part of its movement, it can then use this action to land on its feet in a space that contains one or more other creatures. Each of those creatures must succeed on a DC 16 Strength or Dexterity saving throw (target's choice) or be knocked prone and take 14 (3"
+},
+"traits // Standing Leap": {
+"mons": [
+"Bullywug"
+],
+"body": "The bullywug's long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start."
+},
+"actions // Spear": {
+"mons": [
+"Cambion"
+],
+"body": "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 7 (1d6 + 4) piercing damage, or 8 (1 d8 + 4) piercing damage if used with two hands to make a melee attack, plus 3 (1 d6) fire damage."
+},
+"traits // Speak with Frogs and Toads": {
+"mons": [
+"Bullywug"
+],
+"body": "The bullywug can communicate simple concepts to frogs and toads when it speaks in Bullywug."
+},
+"traits // Swamp Camouflage": {
+"mons": [
+"Bullywug"
+],
+"body": "The bullywug has advantage on Dexterity (Stealth) checks made to hide in swampy terrain."
+},
+"actions // Fiendish Charm": {
+"mons": [
+"Cambion"
+],
+"body": "One humanoid the cambion can see within 30 feet of it must succeed on a DC 14 Wisdom saving throw or be magically charmed for 1 day. The charmed target obeys the cambion's spoken commands. If the target suffers any harm from the cambion or another creature or receives a suicidal command from the cam"
+},
+"actions // Fire Ray": {
+"mons": [
+"Cambion"
+],
+"body": "Ranged Spell Attack: +7 to hit, range 120ft., one target. Hit: 10 (3d6) fire damage."
+},
+"traits // Fiendish Blessing": {
+"mons": [
+"Cambion"
+],
+"body": "The AC of the cambion includes its Charisma bonus."
+},
+"actions // Tentacles": {
+"mons": [
+"Chuul"
+],
+"body": "One creature grappled by the chuul must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. Until this poison ends, the target is paralyzed. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+},
+"traits // Keen Smell": {
+"mons": [
+"Carrion Crawler"
+],
+"body": "The carrion crawler has advantage on Wisdom (Perception) checks that rely on smell."
+},
+"traits // Spider Climb": {
+"mons": [
+"Yochlol"
+],
+"body": "The yochlol can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+},
+"traits // Charge": {
+"mons": [
+"Goristro"
+],
+"body": "If the goristro moves at least 15 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 38 (7d10) piercing damage. If the target is a creature, it must succeed on a DC 2~ St~ength saving thww or be pushed up to 20 feet.away and knocked prone."
+},
+"traits // Hooves": {
+"mons": [
+"Centaur"
+],
+"body": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage."
+},
+"traits // Longbow": {
+"mons": [
+"Centaur"
+],
+"body": "Ranged Weapon Attack: +4 to hit, range 150/600 ft ., one target. Hit: 6 (1d8 + 2) piercing damage."
+},
+"traits // Pike": {
+"mons": [
+"Centaur"
+],
+"body": "Melee Weapon Attack: +6 to hit, reach 10ft., one target. Hit: 9 (1d10 + 4) piercing damage."
+},
+"reactions // Unnerving Mask": {
+"mons": [
+"Chain Devil"
+],
+"body": "When a creature the devil can see starts its turn within 30 feet of the devil, the devil can create the illusion that it looks like one of the creature's departed loved o.nes or bitter enemies. If the creature can see the devil, it must succeed on a DC 14 Wisdom saving throw or be frightened until t"
+},
+"traits // Animate Chains": {
+"mons": [
+"Chain Devil"
+],
+"body": "Up to four chains the devil can see within 60 feet of it magically sp.rout razor-edged barbs and animate under the devil's control, provided that the chains aren't being worn or carried. Each animated chain is an object with AC 20, 20 hit points, resistance to piercing damage, and immunity to psychi"
+},
+"traits // Chain": {
+"mons": [
+"Chain Devil"
+],
+"body": "Melee Weapon Attack: +8 to hit, reach 10ft., one target. Hit: 11 (2d6 + 4) slashing damage. The target is grappled (escape DC 14) if the devil isn't already grappling a creature. Until this grapple ends, the target is restrained and takes 7 (2d6) piercing damage at the start of each of its turns."
+},
+"actions // Proboscis": {
+"mons": [
+"Chasme"
+],
+"body": "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 16 (4d6 + 2) piercing damage plus 24 (7d6) necrotic damage, and the target's hit point maximum is reduced by an amount equal to the necrotic damage taken. If this effect reduces a creature's hit point maximum to 0, the creature dies. Th"
+},
+"traits // Drone": {
+"mons": [
+"Chasme"
+],
+"body": "The chasme produces a horrid droning sound to which demons are immune. Any other creature that starts its turn within 30 feet of the chasme must succeed on a DC 12 Constitution saving throw or fall unconscious for 10 minutes. A creature that can't hear the drone automatically succeeds on the save. T"
+},
+"actions // Claws": {
+"mons": [
+"Twig Blight"
+],
+"body": "Melee Weapon Attack: +3 to hit, reach 5 ft. , one target. Hit: 3 (1d4 + 1) piercing damage. Medium plant, neutral evil"
+},
+"actions // Fire Breath": {
+"mons": [
+"Chimera"
+],
+"body": "The dragon head exhales fire in a 15-foot cone. Each creature in that area must make a DC 15 Dexterity saving throw, taking 31 (7d8) fire damage on a failed save, or half as much damage on a successful one."
+},
+"actions // Horns": {
+"mons": [
+"Chimera"
+],
+"body": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) bludgeoning damage."
+},
+"actions // Pincer": {
+"mons": [
+"Glabrezu"
+],
+"body": "Melee Weapon Attack: +9 to hit, reach 10ft., one target. Hit: 16 (2d10 + 5) bludgeoning damage. If the target is a Medium or smaller creature, it is grappled (escape DC 15). The glabrezu has two pincers, each of which can grapple only one target."
+},
+"traits // Sense Magic": {
+"mons": [
+"Chuul"
+],
+"body": "The chuul senses magic within 120 feet of it at will. This trait otherwise works like the detect magic spell but isn't itself magical."
+},
+"actions // Moan": {
+"mons": [
+"Cloaker"
+],
+"body": "Each creature within 60 feet of the cloaker that can hear its moan and that isn't an aberration must succeed on a DC 13 Wisdom saving throw or become frightened until the end of the cloaker's next turn. If a creature's saving throw is successful, the creature is immune to the cloaker's moan for the "
+},
+"actions // Phantasms": {
+"mons": [
+"Cloaker"
+],
+"body": "The cloaker magically creates three illusory duplicates of itself if it isn't in bright light. The duplicates move with it and mimic its actions, shifting position so as to make it impossible to track which cloaker is the real one. If the cloaker is ever in an area of bright light, the duplicates di"
+},
+"traits // Damage Transfer": {
+"mons": [
+"Rug of Smothering"
+],
+"body": "While it is grappling a creature, the rug takes only half the damage dealt to it, and the creature grappled by the rug takes the other half."
+},
+"traits // Light Sensitivity": {
+"mons": [
+"Shadow Demon"
+],
+"body": "While in bright light, the demon has disadvantage on attack roll s, as well as on Wisdom (Perception) checks that rely on sight."
+},
+"actions // Change Shape": {
+"mons": [
+"Deva"
+],
+"body": "The deva magica lly polymorphs into a humanoid or beast that has a challenge rating equal to or less than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the deva's choice). In a new fo rm, the"
+},
+"actions // Medium or smaller creature": {
+"mons": [
+"Couatl"
+],
+"body": "Hit: 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 15). Until this grapple ends, the target is restrained, and the couatl can't constrict another target."
+},
+"traits // Shielded Mind": {
+"mons": [
+"Couatl"
+],
+"body": "The couatl is immune to scrying and to any effect that would sense its emotions, read its thoughts, or detect its location."
+},
+"traits // Turn Immunity": {
+"mons": [
+"Demilich"
+],
+"body": "The demilich is immune to effects that turn undead."
+},
+"actions // Greatclub": {
+"mons": [
+"Cyclops"
+],
+"body": "Melee Weapon Attack: +9 to hit, reach 10ft., one target. Hit: 19 (3d8 + 6) bludgeoning damage."
+},
+"actions // Rock": {
+"mons": [
+"Cyclops"
+],
+"body": "Ranged Weapon Attack: +9 to hit, range 30/120 ft. , one target. Hit: 28 (4d10 + 6) bludgeoning damage. Small monstrosity, unaligned"
+},
+"traits // Poor Depth Perception": {
+"mons": [
+"Cyclops"
+],
+"body": "The cyclops has disadvantage on any attack roll against a target more than 30 feet away."
+},
+"actions // Crush": {
+"mons": [
+"Darkmantle"
+],
+"body": "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 6 (ld6 + 3) bludgeoning damage, and the darkmantle attaches to the target. If the target is Medium or smaller and the darkmantle has advantage on the attack roll, it attaches by engulfing the target's head, and the target is also blinde"
+},
+"actions // Darkness Aura": {
+"mons": [
+"Darkmantle"
+],
+"body": "A 15-foot radius of magical darkness extends out from the darkmantle, moves with it, and spreads around corners. The darkness lasts as long as the darkmantle maintains concentration, up to 10 minutes (as if concentrating on a spell). Darkvision can't penetrate this darkness, and no natural light can"
+},
+"traits // Echolocation": {
+"mons": [
+"Darkmantle"
+],
+"body": "The darkmantle can't use its blindsight while deafened."
+},
+"actions // Hellfire Orb": {
+"mons": [
+"Death Knight"
+],
+"body": "The death knight hurls a magical ball of fire that explodes at a poi nt it can see within 120 feet of it. Each creature in a 20-foot·radius sphere centered on that point must make a DC 18 Dexterity saving throw. The sphere spreads around corners. A creature takes 35 (10d6) fire damage and 35 (10d6) "
+},
+"reactions // Parry": {
+"mons": [
+"Marilith"
+],
+"body": "The marilith adds 5 to its AC against one melee attack that would hit it. To do so, the marilith must see the attacker and be wielding a melee weapon. 6r Large fiend (demon), chaotic evil"
+},
+"traits // Marshal Undead": {
+"mons": [
+"Death Knight"
+],
+"body": "Unless the death knight is incapacitated, it and undead creatures of its choice within 60 feet of it have advantage on saving throws aga inst features that turn undead."
+},
+"traits // Spellcasting": {
+"mons": [
+"Death Knight"
+],
+"body": "The death knight is a 19th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 18, +10 to hit with spell attacks). It has the followin g paladin spells prepared: 1st level (4 slots): command, compelled duel, searing smite 2nd level (3 slots): hold per-son, magic weapon 3rd level ("
+},
+"legendary // Ray option below": {
+"mons": [
+"Death Tyrant"
+],
+"body": "It can take only one legendary action at a time and only at the end of another creature's turn. The tyrant regains spent legendary actions at the start of its turn. Medium aberration, lawful neutral"
+},
+"traits // Any creature in that area can't regain hit points": {
+"mons": [
+"Death Tyrant"
+],
+"body": "Any humanoid that dies there becomes a zombie under the tyrant's command. The dead humanoid retains its place in the initiative order and animates at the start of its next turn, provided that its body hasn't been completely destroyed."
+},
+"traits // Negative Energy Cone": {
+"mons": [
+"Death Tyrant"
+],
+"body": "The death tyrant's central eye emits an invisible, magical150-foot cone of negative energy. At the start of each of its turns, the tyrant decides which way the cone faces and whether the cone is active."
+},
+"actions // Howl": {
+"mons": [
+"Demilich"
+],
+"body": "The demilich emits a bloodcurdling howl. Each creature within 30 feet of the demilich that can hear ''I, A CE RERAK TH E E T E RNA L, BECKON YO U TO YO UR DO O M C ~=:~L ~E IVO;E N , AND YOU R BO NE S WILL CAR P E T MY the howl must succeed on a DC 15 Constitution saving throw or drop to 0 hit point"
+},
+"actions // Life Drain": {
+"mons": [
+"Demilich"
+],
+"body": "The demilich targets up to three creatures that it can see within 10 feet of it. Each target must succeed on a DC 19 Constitution saving throw or take 21 (6d6) necrotic damage, and the demilich regains hit points equal to the total damage dealt to all targets."
+},
+"actions // The tomb trembles violently for a moment": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:actions/The tomb trembles violently for a moment"
+},
+"legendary // Energy Drain": {
+"mons": [
+"Demilich"
+],
+"body": "Each creature within 30 feet of the demilich must make a DC 15 Constitution saving throw. On a fa iled save, the creature's hit point maximum is magically reduced by 10 (3d6). If a creature's hit point maximum is reduced to 0 by this effect, the creature dies. A creature's hit point maximum can be r"
+},
+"legendary // Flight": {
+"mons": [
+"Demilich"
+],
+"body": "The demilich flies up to half its flying speed. Cloud of Dust. The demilich magically swirls its dusty remains. Each creature within 10 feet of the demilich, including around a corner, must succeed on a DC 15 Constitution saving throw or be blinded until the end of the demilich's next turn. A creatu"
+},
+"legendary // Vile Curse": {
+"mons": [
+"Demilich"
+],
+"body": "The demilich targets one creature it can see within 30 feet of it. The target must succeed on a DC 15 Wisdom saving throw or be magically cursed. Until the curse ends, the target has disadvantage on attack rolls and saving throws. The target can repeat the saving throw at the end of each of its turn"
+},
+"regionalEffects // Abyssal Invasions": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Abyssal Invasions"
+},
+"regionalEffects // Bound Demons": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Bound Demons"
+},
+"regionalEffects // Capricious Elevation": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Capricious Elevation"
+},
+"regionalEffects // Demon Summoning": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Demon Summoning"
+},
+"regionalEffects // Demonic Cults": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Demonic Cults"
+},
+"regionalEffects // Eternal Evil": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Eternal Evil"
+},
+"regionalEffects // Power and Control": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Power and Control"
+},
+"regionalEffects // Protected Essence": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Protected Essence"
+},
+"regionalEffects // Reward for Outsiders": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Reward for Outsiders"
+},
+"regionalEffects // Signs of Corruption": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Signs of Corruption"
+},
+"regionalEffects // Spawn of Chaos": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Spawn of Chaos"
+},
+"regionalEffects // Trap Soul": {
+"mons": [
+"Demilich"
+],
+"body": "NOTFOUND:regionalEffects/Trap Soul"
+},
+"traits // Avoidance": {
+"mons": [
+"Displacer Beast"
+],
+"body": "If the displacer beast is subjected to an effect that allows it to make a saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw, and only half damage if it fails."
+},
+"actions // Healing Touch": {
+"mons": [
+"Planetar"
+],
+"body": "The planetar touches another creature. The target magically regains 30 (6d8 + 3) hit points and is freed from any curse, disease, poison, blindness, or deafness."
+},
+"actions // Mace": {
+"mons": [
+"Pit Fiend"
+],
+"body": "Melee Weapon Attack: +14 to hit, reach 10ft., one target. Hit: 15 (2d6 + 8) bludgeoning damage plus 21 (6d6) fire damage."
+},
+"traits // Angelic Weapons": {
+"mons": [
+"Solar"
+],
+"body": "The solar's weapon attacks are magical. When the solar hits with any weapon, the weapon deal s an extra 6d8 radiant damage (included in the attack)."
+},
+"traits // Displacement": {
+"mons": [
+"Displacer Beast"
+],
+"body": "The displacer beast projects a magical illusion that makes it appear to be standing near its actual location, causing attack rolls against it to have disadvantage. If it is hit by an attack, this trait is disrupted until the end of its next turn. This trait is also disrupted while the displacer beas"
+},
+"actions // Read Thoughts": {
+"mons": [
+"Doppelganger"
+],
+"body": "The doppelganger magically reads the surface thoughts of one creature within 60 feet of it. The effect can penetrate barriers, but 3 feet of wood or dirt, 2 feet of stone, 2 inches of metal, or a thin sheet of lead blocks it. While the target is in range, the doppelganger can continue reading its th"
+},
+"traits // Ambusher": {
+"mons": [
+"Doppelganger"
+],
+"body": "The doppelganger has advantage on attack rolls against any creature it has surprised."
+},
+"traits // Shapechanger": {
+"mons": [
+"Yochlol"
+],
+"body": "The yochlol can use its action to polymorph into a form that resembles a female drow or giant spider, or back into its true form . Its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+},
+"actions // Fetid Cloud": {
+"mons": [
+"Dretch"
+],
+"body": "A 10-foot radius of disgusting green gas extends out from the dretch. The gas spreads around corners, and its area is lightly obscured. It lasts for 1 minute or until a strong wind disperses it. Any creature that starts its turn in that area must succeed on a DC 11 Constitution saving throw or be po"
+},
+"actions // Longbow": {
+"mons": [
+"Erinyes"
+],
+"body": "Ranged Weapon Attack: +7 to hit, range 1 SOJ600 ft., one target. Hit: 7 (1 d8 + 3) piercing damage plus 13 (3d8) poison damage, and the target must succeed on a DC 14 Constitution saving throw or be poisoned. The poison lasts until it is removed by the lesser restoration spell or similar magic."
+},
+"traits // Hellish Weapons": {
+"mons": [
+"Erinyes"
+],
+"body": "The eri nyes's weapon attacks are magical and deal an extra 13 (3d8) poison damage on a hit (included in the attacks)."
+},
+"traits // Longsword": {
+"mons": [
+"Flying Sword"
+],
+"body": "Melee Weapon Attack: +3 to hit, reach S ft., one target. Hit: S (1d8 + 1) slashing damage."
+},
+"actions // Gore": {
+"mons": [
+"Triceratops"
+],
+"body": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 24 (4d8 + 6) piercing damage."
+},
+"traits // Labyrinthine Recall": {
+"mons": [
+"Goristro"
+],
+"body": "The goristro can perfectly recall any path it has traveled."
+},
+"traits // Siege Monster": {
+"mons": [
+"Goristro"
+],
+"body": "The goristro deals double damage to objects and structures."
+},
+"traits // Stench": {
+"mons": [
+"Hezrou"
+],
+"body": "Any creature that starts its turn within 10 feet of the hezrou must succeed on a DC 14 Constitution saving throw or be poisoned until the start of its next turn. On a successful saving throw, the creature is immune to the hezrou's stench for 24 hours."
+},
+"actions // Fork": {
+"mons": [
+"Horned Devil"
+],
+"body": "Melee Weapon Attack: +10 to hit, reach 10ft., one target. Hit: 15 (2d8 + 6) piercing damage."
+},
+"actions // Ice Spear": {
+"mons": [
+"Ice Devil"
+],
+"body": "Melee Weapon Attack:+ 10 to hit, reach 10ft., one target. Hit: 14 (2d8 + 5) piercing damage plus 10 (3d6) cold damage. If the target is a creature, it must succeed on a DC 15 Constitution saving throw, or for 1 minute, its speed is reduced by 10 feet; it can take either an action or a bonus action o"
+},
+"actions // Wall of ice": {
+"mons": [
+"Ice Devil"
+],
+"body": "The devil magically forms an opaque wa ll of ice on a solid surface it can see within 60 feet of it. The wa ll is 1 foot thick and up to 30 feet long and 10 feet high, or it's a hemispherical dome up to 20 feet in diameter. When the wall appears, each creature in its space is pushed out of it by the"
+},
+"actions // Invisibility": {
+"mons": [
+"Quasit"
+],
+"body": "The quasit magically turns invisible until it attacks or uses Scare, or until its concentration ends (as if concentrating on a spel l). Any equipment the quasit wears or carries is invisible with it."
+},
+"actions // Sting (Bite in Beast Form)": {
+"mons": [
+"Imp"
+],
+"body": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage, and the target must make on a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one."
+},
+"traits // Hellish Rejuvenation": {
+"mons": [
+"Lemure"
+],
+"body": "A lemure that dies in the Nine Hells comes back to life with all its hit points in 1d10 days unless it is killed by a good·aligned creature with a bless spell cast on that creature or its remains are sprinkled with holy water."
+},
+"traits // Reactive": {
+"mons": [
+"Marilith"
+],
+"body": "The marilith can take one reaction on every turn in a combat."
+},
+"actions // Familiar": {
+"mons": [
+"Yochlol"
+],
+"body": "The imp can enter into a contract to serve an<;>ther creature as a familiar, forming a telepathic bond with its willing master. While the two are bonded, the master can sense what the imp senses as long as they are within l mile of each other. While the imp is within 10 feet of its master, the maste"
+},
+"actions // Horror Nimbus": {
+"mons": [
+"Nalfeshnee"
+],
+"body": "The nalfeshnee magically emits scintillating, multicolored light. Each creature within 15 feet of the nalfeshnee that can see the light must succeed on a DC 15 Wisdom saving throw or be frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect"
+},
+"actions // Needles": {
+"mons": [
+"Needle Blight"
+],
+"body": "Ranged Weapon Attack: +3 to hit, range 30/60 ft., one target. Hit: 8 (2d6 + 1) piercing damage. Small plant, neutral evil"
+},
+"traits // Fear Aura": {
+"mons": [
+"Pit Fiend"
+],
+"body": "Any creature hostile to the pit fiend that starts its turn within 20 feet of the pit fiend must make a DC 21 Wisdom saving throw, unless the pit fiend is incapacitated. On a failed save, the creature is frightened until the start of its next turn. If a creature's saving throw is successful, the crea"
+},
+"traits // Innate Spel/casting": {
+"mons": [
+"Pit Fiend"
+],
+"body": "The pit fiend's spellcasting ability is Charisma (spell save DC 21). The pit fiend can innately cast the following spells, requiring no material components: At will: detect magic, fireball 3fday each: hold monster, wall of fire"
+},
+"actions // Greatsword": {
+"mons": [
+"Planetar"
+],
+"body": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 21 (4d6 + 7) slashing damage plus 22 (5d8) radiant damage."
+},
+"traits // Hold Breath": {
+"mons": [
+"Plesiosaurus"
+],
+"body": "The plesiosaurus can hold its breath for 1 hour."
+},
+"traits // Flyby": {
+"mons": [
+"Spined Devil"
+],
+"body": "The devil doesn't provoke an opportunity attack when it flies out of an enemy's reach."
+},
+"actions // Claws (Bite in Beast Form)": {
+"mons": [
+"Quasit"
+],
+"body": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage, and the target must succeed on a DC 10 Constitution saving throw or take 5 (2d4) poison damage and become poisoned for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending t"
+},
+"actions // Scare": {
+"mons": [
+"Quasit"
+],
+"body": "One creature ofthe quasit's choice within 20 feet of it must succeed on a DC 10 Wisdom saving throw or be frightened for 1 minute. The target can repeat the saving throw at the end of each of its turns, with disadvantage if the quasit is within line of sight, ending the effect on itself on a success"
+},
+"actions // Smother": {
+"mons": [
+"Rug of Smothering"
+],
+"body": "Melee Weapon Attack: +S to hit, reach S ft., one Medium or smaller creature. Hit: The creature is grappled (escape DC 13). Until this grapple ends, the target is restrained, blinded, and at risk of suffocating, and the rug can't smother another target. In addition, at the start of each of the target"
+},
+"traits // Incorporeal Movement": {
+"mons": [
+"Shadow Demon"
+],
+"body": "The demon can move through other creatures and objects as if they were difficult terrain. It takes 5 (1 d1 0) force damage if it ends its turn inside an object."
+},
+"traits // Shadow Stealth": {
+"mons": [
+"Young Red Shadow Dragon"
+],
+"body": "While in dim light or darkness, the dragon can take the Hide action as a bonus action."
+},
+"legendary // Blinding Gaze": {
+"mons": [
+"Solar"
+],
+"body": "The solar targets one creature it can see within 30 feet of it. If the target can see it, the target must succeed on a DC 15 Constitution saving throw or be blinded until magic such as the lesser restoration spell removes the blindness. Medium construct, unaligned"
+},
+"legendary // Searing Burst": {
+"mons": [
+"Solar"
+],
+"body": "The solar emits magical, divine energy. Each creature of its choice in a 10-foot radius must make a DC 23 Dexterity saving throw, taking 14 (4d6) fire damage plus 14 (4d6) radiant damage on a failed save, or half as much damage on a successful one."
+},
+"legendary // Teleport": {
+"mons": [
+"Solar"
+],
+"body": "The solar magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see."
+},
+"traits // Divine Awareness": {
+"mons": [
+"Solar"
+],
+"body": "The solar knows if it hears a lie."
+},
+"traits // Flying Sword": {
+"mons": [
+"Solar"
+],
+"body": "The solar releases its greatsword to hover magically in an unoccupied space within 5 feet of it. If the solar can see the sword, the solar can mentally command it as a bonus action to fly up to 50 feet and either make one attack against a target or return to the solar's hands. If the hovering sword "
+},
+"traits // Greatsword": {
+"mons": [
+"Solar"
+],
+"body": "Melee Weapon Attack: +15 to hit, reaah 5 ft. , one. target. Hit: 22 (4d6 + 8) slashing damage plus 27 (6d8) radiant damage."
+},
+"traits // Healing Touch": {
+"mons": [
+"Solar"
+],
+"body": "The solar touches another creature. The target magically regains 40 (8d8 + 4) hit points and is freed from any cu rse, disease, poison, blindness, or deafness. lEGENDARY"
+},
+"traits // Slaying Longbow": {
+"mons": [
+"Solar"
+],
+"body": "Ranged Weapon Attack: +13 to hit, range 120/600 ft., one target. Hit: 15 (2d8 + 6) piercing damage plus 27 (6d8) radiant damage. If the target is a creature that has 190 hit points or fewer, it must succeed on a DC 15 Constitution saving throw or die."
+},
+"reactions // Spell Reflection": {
+"mons": [
+"Spectator"
+],
+"body": "If the spectator makes a successful saving throw against a spell, or a spell attack misses it, the spectator can choose another creature (including the spellcaster) it can see within 30 feet of it. The spell targets the chosen creature instead of the spectator. If the spell forced a saving throw, th"
+},
+"traits // Confusion Ray": {
+"mons": [
+"Spectator"
+],
+"body": "The target must succeed on a DC 13 Wisdom saving throw, or it can't take reactions until the end of its next turn. On its turn, the target can't move, and it uses its action to make a melee or ranged attack agaiAst a randomly determined creature within range. If the target can't attack, it does noth"
+},
+"traits // Create Food and Water": {
+"mons": [
+"Spectator"
+],
+"body": "The spectator magically creates enough food and water to sustain itself for 24 hours."
+},
+"traits // Eye Rays": {
+"mons": [
+"Spectator"
+],
+"body": "The spectator shoots up to two of the following magical eye rays at one or two creatures it can see within 90 feet of it. It can use each ray only once on a turn."
+},
+"traits // Fear Ray": {
+"mons": [
+"Spectator"
+],
+"body": "The target must succeed on a DC 13 Wisdom saving throw or be frightened for 1 minute. The target can repeat the saving throw at the end of each of its turns, with disadvantage if the spectator is visible to the target, ending the effect on itself on a success."
+},
+"traits // Paralyzing Ray": {
+"mons": [
+"Spectator"
+],
+"body": "The target must succeed on a DC 13 Constitution saving throw or be paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+},
+"traits // Wounding Ray": {
+"mons": [
+"Spectator"
+],
+"body": "The target must make a DC 13 Constitution saving throw, taking 16 (3d10) necrotic damage on a failed save, or half as much damage on a successful one."
+},
+"traits // Devi/'s Sight": {
+"mons": [
+"Spined Devil"
+],
+"body": "Magical darkness doesn't impede the devil's darkvision."
+},
+"traits // Fork": {
+"mons": [
+"Spined Devil"
+],
+"body": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (ld6) piercing damage."
+},
+"traits // Limited Spines": {
+"mons": [
+"Spined Devil"
+],
+"body": "The devil has twelve tail spines. Used spines regrow by the time the devil finishes a long rest."
+},
+"traits // Tail Spine": {
+"mons": [
+"Spined Devil"
+],
+"body": "Ranged Weapon Attack: +4 to hit, range 20/80 ft., one target. Hit: 4 (1d4 + 2) piercing damage plus 3 (ld6) fire damage. Large beast, unaligned"
+},
+"actions // Stomp": {
+"mons": [
+"Triceratops"
+],
+"body": "Melee Weapon Attack: +9 to hit, reach 5 ft., one prone creature. Hit: 22 (3d10 + 6) bludgeoning damage DINOSAURS 8o"
+},
+"traits // Trampling Charge": {
+"mons": [
+"Triceratops"
+],
+"body": "If the triceratops moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the triceratops can make one stomp attack against it as a bonus action ."
+},
+"actions // Entangling Plants": {
+"mons": [
+"Vine Blight"
+],
+"body": "Grasping roots and vines sprout in a 15-foot radius centered on the blight, withering away after 1 minute. For the duration, that area is difficult terrain for non plant creatures. In addition, each creature of the blight's choice in that area when the plants appear must succeed on a DC 12 Strength "
+},
+"actions // Beak": {
+"mons": [
+"Vrock"
+],
+"body": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage."
+},
+"actions // Spores": {
+"mons": [
+"Vrock"
+],
+"body": "A 15-foot-radius cloud of toxic spores extends out from the vrock. The spores spread around corners. Each creature in that area must succeed on a DC 14 Constitution saving throw or become poisoned. While poisoned in this way, a target takes 5 (1d10) poison damage at the start of each of its turns. A"
+},
+"actions // Stunning Screech": {
+"mons": [
+"Vrock"
+],
+"body": "The vrock emits a horrific screech. Each creature within 20 feet of it that can hear it and that isn't a demon must succeed on a DC 14 Constitution saving throw or be stunned until the end of the vrock's next turn. Medium fiend (demon, shapechanger), chaotic evil"
+},
+"actions // Talons": {
+"mons": [
+"Vrock"
+],
+"body": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) slashing damage."
+},
+"actions // Mist Form": {
+"mons": [
+"Yochlol"
+],
+"body": "The yochlol transforms into toxic mist or reverts to its true form. Any equipment it is wearing or carrying is also transformed. It reverts to its true form if it dies. While in mist form, the yochlol is incapacitated and can't speak. It has a flying speed of 30 feet, can hover, and can pass through"
+},
+"actions // Slam (Bite in Spider Form)": {
+"mons": [
+"Yochlol"
+],
+"body": "Melee Weapon Attack: +6 to hit, reach 5 ft. (10ft. in demon form}, one target. Hit: 5 (1d6 + 2) bludgeoning (piercing in spider form) damage plus 21 (6d6) poison damage."
+},
+"actions // Summon Devil": {
+"mons": [
+"Yochlol"
+],
+"body": "The devil chooses what to summon and attempts a magical summoning. • A barbed devil has a 30 percent chance of summoning one barbed devil. • A bearded devil has a 30 percent chance of summoning one bearded devil. • A bone devil has a 40 percent chance of summoning 2d6 spined devils or one bone devil"
+},
+"traits // Web Walker": {
+"mons": [
+"Yochlol"
+],
+"body": "The yochlol ignores movement restrictions caused by webbing."
+},
+"traits // Living Shadow": {
+"mons": [
+"Young Red Shadow Dragon"
+],
+"body": "While in dim light or darkness, the dragon has resistance to damage that isn't force, psychic, or radiant."
+},
+"traits // Sunlight Sensitivity": {
+"mons": [
+"Young Red Shadow Dragon"
+],
+"body": "While in sunlight, the dragon has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+}
+}

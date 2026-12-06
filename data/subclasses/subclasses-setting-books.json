@@ -1,0 +1,828 @@
+{
+ "unit": "subclasses-setting-books",
+ "category": "subclasses",
+ "books": [
+  "sword-coast-adventurer-s-guide",
+  "guildmasters-guide-to-ravnica",
+  "wayfinders-guide-to-eberron",
+  "mordenkainen-s-tome-of-foes",
+  "volo-s-guide-to-monsters",
+  "dungeon-master-s-guide",
+  "the-tortle-package"
+ ],
+ "expected": [
+  "Arcana Domain",
+  "Bladesinging",
+  "Circle of Spores",
+  "Death Domain",
+  "Mastermind",
+  "Oath of the Crown",
+  "Oathbreaker",
+  "Order Domain",
+  "Path of the Battlerager",
+  "Purple Dragon Knight",
+  "Storm Sorcery",
+  "Swashbuckler",
+  "The Undying",
+  "Way of the Long Death",
+  "Way of the Sun Soul"
+ ],
+ "entries": [
+  {
+   "name": "Arcana Domain",
+   "className": "Cleric",
+   "features": [
+    {
+     "level": 1,
+     "name": "Arcane Initiate",
+     "text": "Gain proficiency in Arcana and two wizard cantrips of your choice, which count as cleric cantrips for you."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Arcane Abjuration",
+     "text": "Turn one celestial, elemental, fey, or fiend within 30 feet that can see or hear you; from 5th level, banish extraplanar targets of low challenge rating instead of turning them."
+    },
+    {
+     "level": 6,
+     "name": "Spell Breaker",
+     "text": "When you restore hit points with a spell of 1st level or higher, also end one spell on the target of equal or lower level."
+    },
+    {
+     "level": 8,
+     "name": "Potent Spellcasting",
+     "text": "Add your Wisdom modifier to the damage of any cleric cantrip you cast."
+    },
+    {
+     "level": 17,
+     "name": "Arcane Mastery",
+     "text": "Add one wizard spell each of 6th, 7th, 8th, and 9th level to your always-prepared domain list; they count as cleric spells."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "detect magic",
+      "magic missile"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "magic weapon",
+      "nystul's magic aura"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "dispel magic",
+      "magic circle"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "arcane eye",
+      "leomund's secret chest"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "planar binding",
+      "teleportation circle"
+     ]
+    }
+   ],
+   "summary": "Scholar-priests of magic itself who blend stolen wizard cantrips with wards against otherworldly beings and late mastery of high arcana.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 126
+   }
+  },
+  {
+   "name": "Bladesinging",
+   "className": "Wizard",
+   "features": [
+    {
+     "level": 2,
+     "name": "Bladesong",
+     "text": "Bonus-action trance adding Intelligence to AC and concentration saves, plus speed and Acrobatics edge; usable twice per short or long rest."
+    },
+    {
+     "level": 2,
+     "name": "Training in War and Song",
+     "text": "Gain proficiency with light armor, one one-handed melee weapon of your choice, and Performance."
+    },
+    {
+     "level": 6,
+     "name": "Extra Attack",
+     "text": "Attack twice whenever you take the Attack action on your turn."
+    },
+    {
+     "level": 10,
+     "name": "Song of Defense",
+     "text": "While bladesinging, spend a spell slot as a reaction to reduce incoming damage by five times its level."
+    },
+    {
+     "level": 14,
+     "name": "Song of Victory",
+     "text": "Add your Intelligence modifier to melee weapon damage while your bladesong is active."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Elven sword-mage whose secret bladesong grants blinding speed, arcane wards, and strikes charged with intellect.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 142
+   }
+  },
+  {
+   "name": "Circle of Spores",
+   "className": "Druid",
+   "features": [
+    {
+     "level": 2,
+     "name": "Halo of Spores",
+     "text": "As a reaction, deal necrotic damage that grows with druid level to a creature moving within 10 feet of you unless it saves."
+    },
+    {
+     "level": 2,
+     "name": "Symbiotic Entity",
+     "text": "Expend a Wild Shape use for temporary hit points, doubled halo damage, and extra poison on melee weapon hits for 10 minutes."
+    },
+    {
+     "level": 6,
+     "name": "Fungal Infestation",
+     "text": "Animate a fallen Small or Medium beast or humanoid within 10 feet as a zombie servant for an hour, usable Wisdom-modifier times per long rest."
+    },
+    {
+     "level": 10,
+     "name": "Spreading Spores",
+     "text": "Hurl a 10-foot cube of spores up to 30 feet that deals your halo damage to intruders while your symbiotic entity lasts."
+    },
+    {
+     "level": 14,
+     "name": "Fungal Body",
+     "text": "You cannot be blinded, deafened, frightened, or poisoned, and critical hits against you land as normal hits unless you are incapacitated."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 2,
+     "spells": [
+      "chill touch"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "blindness/deafness",
+      "gentle repose"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "animate dead",
+      "gaseous form"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "blight",
+      "confusion"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "cloudkill",
+      "contagion"
+     ]
+    }
+   ],
+   "summary": "Shepherd of rot who wears a halo of necrotic spores, wakes the fallen as zombies, and seeds the battlefield with death.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 27
+   }
+  },
+  {
+   "name": "Death Domain",
+   "className": "Cleric",
+   "features": [
+    {
+     "level": 1,
+     "name": "Bonus Proficiency",
+     "text": "Gain proficiency with martial weapons when you choose this domain."
+    },
+    {
+     "level": 1,
+     "name": "Reaper",
+     "text": "Learn one necromancy cantrip; single-target necromancy cantrips you cast can strike two adjacent creatures."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Touch of Death",
+     "text": "Add extra necrotic damage equal to 5 plus your cleric level to one melee hit."
+    },
+    {
+     "level": 6,
+     "name": "Inescapable Destruction",
+     "text": "Your cleric spells and Channel Divinity options ignore resistance to necrotic damage."
+    },
+    {
+     "level": 8,
+     "name": "Divine Strike",
+     "text": "Once per turn, infuse a weapon hit with extra necrotic damage, rising from 1d8 to 2d8 at 14th level."
+    },
+    {
+     "level": 17,
+     "name": "Improved Reaper",
+     "text": "Necromancy spells of 1st through 5th level that target one creature can target two creatures instead."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "false life",
+      "ray of sickness"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "blindness/deafness",
+      "ray of enfeeblement"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "animate dead",
+      "vampiric touch"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "blight",
+      "death ward"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "antilife shell",
+      "cloudkill"
+     ]
+    }
+   ],
+   "summary": "Priest of murder, plague, and the grave who doubles necromancy across two victims and punches through resistance.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 96
+   }
+  },
+  {
+   "name": "Mastermind",
+   "className": "Rogue",
+   "features": [
+    {
+     "level": 3,
+     "name": "Master of Intrigue",
+     "text": "Gain disguise and forgery kits, a gaming set, two languages, and flawless mimicry of speech you have heard for a minute."
+    },
+    {
+     "level": 3,
+     "name": "Master of Tactics",
+     "text": "Use the Help action as a bonus action, aiding an ally's attack against a target within 30 feet of you."
+    },
+    {
+     "level": 9,
+     "name": "Insightful Manipulator",
+     "text": "After a minute of study outside combat, learn whether a creature is your equal, superior, or inferior in two chosen abilities or levels."
+    },
+    {
+     "level": 13,
+     "name": "Misdirection",
+     "text": "When a creature within 5 feet grants you cover, redirect an attack targeting you onto it as a reaction."
+    },
+    {
+     "level": 17,
+     "name": "Soul of Deceit",
+     "text": "Your thoughts cannot be read, you may present false thoughts, and magic cannot reveal or compel your truthfulness."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Spy, courtier, and schemer who wins with forged papers, borrowed tongues, battlefield direction, and an unreadable mind.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 136
+   }
+  },
+  {
+   "name": "Oath of the Crown",
+   "className": "Paladin",
+   "features": [
+    {
+     "level": 3,
+     "name": "Channel Divinity: Champion Challenge",
+     "text": "Compel chosen creatures within 30 feet to save or be unable to willingly move more than 30 feet from you."
+    },
+    {
+     "level": 3,
+     "name": "Channel Divinity: Turn the Tide",
+     "text": "As a bonus action, let bloodied creatures of your choice within 30 feet regain 1d6 plus your Charisma modifier."
+    },
+    {
+     "level": 7,
+     "name": "Divine Allegiance",
+     "text": "Use your reaction to take the damage of a creature within 5 feet; the redirected damage cannot be reduced."
+    },
+    {
+     "level": 15,
+     "name": "Unyielding Spirit",
+     "text": "You have advantage on saving throws against becoming paralyzed or stunned."
+    },
+    {
+     "level": 20,
+     "name": "Exalted Champion",
+     "text": "Hour-long aura grants resistance to nonmagical weapons, advantage on Wisdom saves, and nearby allies advantage on death saves."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "command",
+      "compelled duel"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "warding bond",
+      "zone of truth"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "aura of vitality",
+      "spirit guardians"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "banishment",
+      "guardian of faith"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "circle of power",
+      "geas"
+     ]
+    }
+   ],
+   "summary": "Champion of law and civilization who pins foes in place, shields comrades with her own flesh, and stands unbroken.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 133
+   }
+  },
+  {
+   "name": "Oathbreaker",
+   "className": "Paladin",
+   "features": [
+    {
+     "level": 3,
+     "name": "Channel Divinity: Control Undead",
+     "text": "Bend one undead you can see within 30 feet to your commands for a day, unless its challenge rating matches your level."
+    },
+    {
+     "level": 3,
+     "name": "Channel Divinity: Dreadful Aspect",
+     "text": "Frighten chosen creatures within 30 feet that can see you for a minute, with chances to shake it off at range."
+    },
+    {
+     "level": 7,
+     "name": "Aura of Hate",
+     "text": "You and nearby fiends and undead add your Charisma modifier to melee weapon damage; the aura's range grows at 18th level."
+    },
+    {
+     "level": 15,
+     "name": "Supernatural Resistance",
+     "text": "Gain resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons."
+    },
+    {
+     "level": 20,
+     "name": "Dread Lord",
+     "text": "Minute-long aura dims light, deals psychic damage to frightened foes inside, cloaks chosen creatures, and lets you lash out with shadow."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "hellish rebuke",
+      "inflict wounds"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "crown of madness",
+      "darkness"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "animate dead",
+      "bestow curse"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "blight",
+      "confusion"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "contagion",
+      "dominate person"
+     ]
+    }
+   ],
+   "summary": "Fallen knight wreathed in gloom who commands undead, pours hatred into nearby blades, and melts into shadow.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 97
+   }
+  },
+  {
+   "name": "Order Domain",
+   "className": "Cleric",
+   "features": [
+    {
+     "level": 1,
+     "name": "Bonus Proficiencies",
+     "text": "Gain proficiency with heavy armor and with Intimidation or Persuasion, your choice."
+    },
+    {
+     "level": 1,
+     "name": "Voice of Authority",
+     "text": "An ally you target with a leveled spell can immediately make one weapon attack as a reaction."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Order's Demand",
+     "text": "Force chosen creatures within 30 feet to save or be charmed, dropping what they hold at your word."
+    },
+    {
+     "level": 6,
+     "name": "Embodiment of the Law",
+     "text": "Cast enchantment spells with a 1-action casting time as a bonus action, Wisdom-modifier times per long rest."
+    },
+    {
+     "level": 8,
+     "name": "Divine Strike",
+     "text": "Once per turn, infuse a weapon hit with extra psychic damage, rising from 1d8 to 2d8 at 14th level."
+    },
+    {
+     "level": 17,
+     "name": "Order's Wrath",
+     "text": "A creature you strike with Divine Strike is cursed so the next ally to hit it deals extra psychic damage."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "command",
+      "heroism"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "hold person",
+      "zone of truth"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "mass healing word",
+      "slow"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "compulsion",
+      "locate creature"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "commune",
+      "dominate person"
+     ]
+    }
+   ],
+   "summary": "Voice of law itself, driving allies to strike, barking crowds into charmed obedience, and marking the condemned.",
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 26
+   }
+  },
+  {
+   "name": "Path of the Battlerager",
+   "className": "Barbarian",
+   "features": [
+    {
+     "level": 3,
+     "name": "Battlerager Armor",
+     "text": "Use spiked armor as a weapon; while raging, make a bonus-action spike attack for 1d4 piercing and deal damage on successful grapples."
+    },
+    {
+     "level": 6,
+     "name": "Reckless Abandon",
+     "text": "Using Reckless Attack while raging grants temporary hit points equal to your Constitution modifier until rage ends."
+    },
+    {
+     "level": 10,
+     "name": "Battlerager Charge",
+     "text": "While raging, you can take the Dash action as a bonus action."
+    },
+    {
+     "level": 14,
+     "name": "Spiked Retribution",
+     "text": "While raging in spiked armor, a creature within 5 feet that hits you with a melee attack takes piercing damage."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Dwarf-only path of spiked-armor shock troops who hurl themselves into melee, fight on through pain, and punish anyone who strikes them.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 122
+   }
+  },
+  {
+   "name": "Purple Dragon Knight",
+   "className": "Fighter",
+   "features": [
+    {
+     "level": 3,
+     "name": "Rallying Cry",
+     "text": "When you use Second Wind, up to three allies within 60 feet that can see or hear you regain hit points equal to your fighter level."
+    },
+    {
+     "level": 7,
+     "name": "Royal Envoy",
+     "text": "Gain Persuasion proficiency, or another social skill if already proficient, and double your proficiency bonus on Persuasion checks."
+    },
+    {
+     "level": 10,
+     "name": "Inspiring Surge",
+     "text": "When you use Action Surge, one ally within 60 feet makes a weapon attack as a reaction; two allies from 17th level."
+    },
+    {
+     "level": 15,
+     "name": "Bulwark",
+     "text": "When you use Indomitable on a mental save, extend the reroll to an ally within 60 feet who failed the same effect."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Cormyrean knight-errant who leads from the front, spending personal reserves of stamina and action to lift allies alongside.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 129
+   }
+  },
+  {
+   "name": "Storm Sorcery",
+   "className": "Sorcerer",
+   "features": [
+    {
+     "level": 1,
+     "name": "Tempestuous Magic",
+     "text": "Fly up to 10 feet without provoking opportunity attacks immediately before or after casting a 1st-level or higher spell."
+    },
+    {
+     "level": 1,
+     "name": "Wind Speaker",
+     "text": "Learn to speak, read, and write Primordial, including its Aquan, Auran, Ignan, and Terran dialects."
+    },
+    {
+     "level": 6,
+     "name": "Heart of the Storm",
+     "text": "Gain lightning and thunder resistance; casting such a spell erupts storm damage onto chosen creatures within 10 feet."
+    },
+    {
+     "level": 6,
+     "name": "Storm Guide",
+     "text": "Calm rain in a 20-foot sphere or steer the wind's direction in a 100-foot sphere with minimal effort."
+    },
+    {
+     "level": 14,
+     "name": "Storm's Fury",
+     "text": "Answer a melee hit with a reaction dealing your sorcerer level in lightning and possibly hurling the attacker 20 feet."
+    },
+    {
+     "level": 18,
+     "name": "Wind Soul",
+     "text": "Become immune to lightning and thunder, gain a 60-foot fly speed, and briefly share flight with allies."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Storm-touched soul wreathed in elemental air who rides the wind, shrugs off lightning, and answers blows with thunder.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 138
+   }
+  },
+  {
+   "name": "Swashbuckler",
+   "className": "Rogue",
+   "features": [
+    {
+     "level": 3,
+     "name": "Fancy Footwork",
+     "text": "Creatures you make a melee attack against cannot make opportunity attacks against you for the rest of your turn."
+    },
+    {
+     "level": 3,
+     "name": "Rakish Audacity",
+     "text": "Add Charisma to initiative; Sneak Attack applies without advantage if no other creature stands near your target."
+    },
+    {
+     "level": 9,
+     "name": "Panache",
+     "text": "A contested Persuasion check taunts a hostile creature into dueling you or charms a friendly one for a minute."
+    },
+    {
+     "level": 13,
+     "name": "Elegant Maneuver",
+     "text": "Use a bonus action to gain advantage on your next Acrobatics or Athletics check this turn."
+    },
+    {
+     "level": 17,
+     "name": "Master Duelist",
+     "text": "Reroll a missed attack roll with advantage; once used, recharge on a short or long rest."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Dueling showblade who slips away from every strike, talks foes into duels or devotion, and turns misses into hits.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 137
+   }
+  },
+  {
+   "name": "The Undying",
+   "className": "Warlock",
+   "features": [
+    {
+     "level": 1,
+     "name": "Among the Dead",
+     "text": "Learn spare the dying, resist disease, and force undead to save or be unable to target you directly."
+    },
+    {
+     "level": 6,
+     "name": "Defy Death",
+     "text": "Regain hit points when you succeed on a death save or stabilize a creature, once per long rest."
+    },
+    {
+     "level": 10,
+     "name": "Undying Nature",
+     "text": "Need no breath, food, water, or sleep; age one year per decade and ignore magical aging."
+    },
+    {
+     "level": 14,
+     "name": "Indestructible Life",
+     "text": "As a bonus action, heal and reattach severed body parts, once per long rest."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "false life",
+      "ray of sickness"
+     ]
+    },
+    {
+     "level": 2,
+     "spells": [
+      "blindness/deafness",
+      "silence"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "feign death",
+      "speak with dead"
+     ]
+    },
+    {
+     "level": 4,
+     "spells": [
+      "aura of life",
+      "death ward"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "contagion",
+      "legend lore"
+     ]
+    }
+   ],
+   "summary": "Servant of a death-cheating patron who turns undeath aside, feeds on survival, and knits severed flesh.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 140
+   }
+  },
+  {
+   "name": "Way of the Long Death",
+   "className": "Monk",
+   "features": [
+    {
+     "level": 3,
+     "name": "Touch of Death",
+     "text": "Reducing a creature within 5 feet to 0 hit points grants temporary hit points equal to your Wisdom modifier plus monk level."
+    },
+    {
+     "level": 6,
+     "name": "Hour of Reaping",
+     "text": "As an action, force creatures within 30 feet that can see you to save or be frightened of you until your next turn."
+    },
+    {
+     "level": 11,
+     "name": "Mastery of Death",
+     "text": "When reduced to 0 hit points, spend 1 ki point with no action to drop to 1 hit point instead."
+    },
+    {
+     "level": 17,
+     "name": "Touch of the Long Death",
+     "text": "Touch a creature and spend up to 10 ki; it saves or takes 2d10 necrotic per ki spent, half on success."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Scholars of dying who feed on nearby deaths, wear death's shadow to frighten crowds, and refuse to fall.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 131
+   }
+  },
+  {
+   "name": "Way of the Sun Soul",
+   "className": "Monk",
+   "features": [
+    {
+     "level": 3,
+     "name": "Radiant Sun Bolt",
+     "text": "Hurl 30-foot radiant bolts using your martial arts die; spend 1 ki for two extra bolts as a bonus action after attacking."
+    },
+    {
+     "level": 6,
+     "name": "Searing Arc Strike",
+     "text": "After taking the Attack action, spend 2 ki to cast burning hands as a bonus action, augable with extra ki."
+    },
+    {
+     "level": 11,
+     "name": "Searing Sunburst",
+     "text": "Hurl an orb up to 150 feet that bursts in a 20-foot sphere for radiant damage, increasable with ki."
+    },
+    {
+     "level": 17,
+     "name": "Sun Shield",
+     "text": "While wreathed in light, use a reaction to burn a melee attacker with radiant damage."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Ascetics who kindle the inner light into bolts of radiance, sweeping arcs of fire, and a burning shield.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 132
+   }
+  }
+ ]
+}

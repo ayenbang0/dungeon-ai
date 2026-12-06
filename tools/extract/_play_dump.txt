@@ -1,0 +1,1145 @@
+== PAGE 182
+CHAPTER 8: ADVENTURING
+ELVING INTO THE ANCIENT TOMB or HORRORS. slipping through the back alleys of Waterdeep, hacking a fresh trail through the thick jungles on the Isle of Dread-these are the things that DUNGEONS& DRAGONS adventures are made of. Your character in the game might explore forgotten ruins and uncharted lands, uncover dark secrets and sinister plots, and slay foul monsters. And if ali goes well, your character will survive to claim rich rewards before embarking on a new adventure. This chapter covers the basics of the adventuring life, from the mechanics of movement to the complexities of social interaction. The rules for resting are also in this chapter, along with a discussion of the activities your character might pursue between adventures. Whether adventurers are exploring a dusty dungeon or the complex relationships of a royal court, the game follows a natural rhythm, as outlined in the book's introduction:
+I. The DM describes the environmenl. 2. The players describe what they want to do. 3. The DM narrates the results of their actions.
+Typically, the DM uses a map as an outline of the adventure, tracking the characters' progress as they explore dungeon corridors or wilderness regions. The DM's notes, including a key to thc map, describe what the adventurers lind as they enter each new area. Sometimes, the passage of time and the adventurers' actions determine what happens, so the DM might use a timeline or a flowchart to track their progress instead of a map.
+TIME
+In situations where keeping track of the passage of time is important, the DM determines the time a task requires. The DM might use a different time scale depending on the context of the situation at hand. In a dungeon environment, the adventurers' movement happens on a scale of minutes. lt takes them about a minute to creep down a long hallway, another minute to check for traps on the door at the end of the hall, and a good ten minutes to search the chamber beyond for anything interesting or valuable. In a city or wilderness, a scale of hours is often more appropriate. Adventurers eager to rcach the lonely tower at the heart of the forest hurry across those fifteen miles in just under four hours' time.
+For long journeys, a scale of days works besl. Following the road from Baldur's Gate to Waterdeep, the adventurers spend four uneventful days before a goblin ambush interrupts their journey. In combat and other fast-paced situations, the game relies on rounds, a 6-second span of time described in chapter 9.
+MOVEMENT
+Swimming across a rushing river, sneaking down a dungeon corridor, scaling a treacherous mountain slope- ali sorts of movement play a key role in D&D adventures.
+The DM can summarize the adventurers' movement without calculating exact distances or traveI times: "You travei through the forest and find the dungeon entrance late in the evening of the third day." Even in a dungeon, particularlya large dungeon or a cave network, the DM can summarize movement between encounters: "After killing the guardian at the entrance to the ancient dwarven stronghold, you consult your map, which leads you through miJes of echoing corridors to a chasm bridged bya narrow stone arch."
+Sometimes it's important, though, to know how long it takes to get from one spot to another, whether the answer is in days, hours, or minutes. The rules for determining traveI time depend on two factors: the speed and traveI pace of the creatures moving and the terrain they're moving over.
+SPEED
+Every character and monster has a speed, which is the distance in feet that the character or monster can walk in 1 round. This number assumes short bursts of energetic movement in the midst of a life- threatening situation. The following rules determine how far a character or monster can move in a minute, an hour, or a day.
+TRAVEL PACE While traveling, a group of adventurers can move at a normal, fast, or slow pace, as shown on the Travei Pace table. The table states how far the party can move in a period of time and whether the pace has any effecl. A fast pace makes characters less perceptive, while a slow pace makes it possible to sneak around and to search an area more carefully (see the "Activity While Traveling" section later in this chapter for more information).
+Forced March. The Travei Pace table assumes that characters traveI for 8 hours in day. They can push on beyond that limit, at the risk of exhaustion.
+For each additional hour of traveI beyond 8 hours, the characters cover the distance shown in the Hour column for their pace, and each character must make a Constitution saving throw at the end of the hour. The DC is 10 + 1 for each hour past 8 hours. On a failed saving throw, a character suffers one leveI of exhaustion (see appendix A).
+Mounts and Vehicles. For short spans of time (up to an hour), many animaIs move much faster than humanoids. A mounted character can ride at a gallop for about an hour, covering twice the usual distance for a fast pace. If fresh mounts are available every 8 to 10 miles, characters can cover larger distances at this pace, but this is very rare except in uensely populated areas.
+PAR1 2 I ADVEN1URINC 181
+== PAGE 183
+times your height. Normal
+300 feel 3 miles 24 miles 200 feel 2 miles 18 miles Able lo use stealth ACTIVITY WHILE TRAVELING
+Characters in wagons, carriages, or other land vehicles choose a pace as normal. Characters in a waterborne vessel are limited to the speed of the vessel (see chapter 5), and they don't suffer penalties for a fast pace or gain benefits from a slow pace, Depending on the vessel and the size of the crew, ships might be able to travei for up to 24 hours per day,
+Certain speciai mounts, such as a pegasus or griffon, or special vehicles, such as a carpet of f!ying, allow you to traveI more swiftly, The Dungeon Master's Cuide contains more information on special methods of traveI.
+TRAVEL PACE
+Distance Traveled per, , .
+Minute Hour Day
+Effect
+Pace
+400 feet 4 miles 30 miles
+Fast
+-5 penalty to passive Wisdom
+(Perception) scores
+Slow
+DIFFICULT TERRAIN The traveI speeds given in the Travei Pace table assume relatively simple terrain: roads, open plains, or clear dungeon corridors. But adventurers often face dense forests, deep swamps, rubble-filled ruins, steep mountains, and ice-covered ground-all considered difficult terrain.
+Vou move at half speed in difficult terrain-moving 1 foot in difficult terrain costs 2 feet of speed-so you can cover only half the normal distance in a minute. an hour, or a day.
+SPECIAL TYPES OF MOVEMENT
+Movement through dangerous dungeons or wilderness areas often involves more than simply walking. Adventurers might have to climb, crawl. swim, or jump
+to get where they need to go.
+CUMBING, SWIMMING. AND CRAWUNG While climbing or swimming, each foot of movement costs 1 extra foot (2 extra feet in difficult terrain). unless a creature has a climbing or swimming speed. At the DM's option, climbing a slippery vertical surface or one with few handholds requires a successful Strength (Athletics) check. Similarly, gaining any distance in rough water might require a successful Strength (Athletics) check.
+jUMPING
+Your Strength determines how far you can jump.
+LongJump. When you make a 10ngjump. you cover a number of feet up to your Strength score if you move at leasl 10 feet 011fool immedialely before the jump. When you make a standing long jump, you can leap only half that distance. Eilher way, each fool you clear on the jump costs a foot of movement.
+This rule assumes that the heighl of your jump doesn't maller. such as a jump across a stream or chasm. Atyour DM's option, you must succeed on a
+PART 2 I ADVENTURINO
+DC 10 Strength (Athletics) check to clear a low obstacle (no taller than a quarter of the jump's distance), such as a hedge or low wall. Otherwise. you hit it.
+When you land in difficult terrain. you must succeed on a DC 10 Dexterity (Acrobatics) check to land on your feet. Otherwise. you land prone.
+HighJump. When you make a high jump. you leap into the air a number of feet equal to 3 + your Strength modifier ifyou move at least 10 feet on foot immediately before the jump. When you make a standing high jump, you can jump only half that distance. Either way, each
+foot you clear on the jump costs a foot of movement. In some circumstances. your DM might allow you to make a Strength (Athletics) check tojump higher than you normally cano
+Voucan extend your arms half your height above yourself during the jump. Thus. you can reach above you a distance equal to the height of the jump plus 1Vi
+As adventurers travei through a dungeon or the wilderness, they need to remain alert for danger, and some characters might perform other tasks to help the group's journey.
+MARCHING ORDER The adventurers should establish a marching order. A marching order makes it easier to determine which characters are affected by traps. which ones can spot hidden enemies, and which ones are the closest to those enemies when a fight breaks out.
+A character might occupy the front rank. one or more middle ranks. or the back rank. Characters in the front and back ranks need enough room to travei side by side with others in their rank. When space is toa tight, the marching order must change, usually by moving characters to a middle rank.
+Fewer Than Three Ranks. If an adventuring party arranges its marching order with only two ranks, they are a front rank and a back rank. If there's only one rank, it's considered a front rank.
+STEALTH While traveling at a slow pace. the characters can move stealthily. As long as they're not in the open, they can try to surprise or sneak by other creatures they encounter. See the rules for hiding in chapter 7.
+NOTICING THREATS Use the passive Wisdom (Perception) scores of the characters to determine whether anyone in the group notices a hidden threat. The DM might decide that a threat can be noticed only by characters in a particular rank. For example, as the characters are exploring a maze of tunnels. the DM might decide that only those characters in the back rank have a chance to hear or spot a stealthy creature following the group, while characters in the front and middle ranks cannot.
+While traveling at a fast pace. characters take a -5 penalty to their passive Wisdom (Perception) scores to notice hidden threats.
+== PAGE 184
+Encountering Creatures. If the DM determines that the adventurers eneounter other ereatures while they're traveling, it's up to both groups to decide what happens next. Either group might decide to attaek, initiate a eonversation, run away, or wait to see what the other group does.
+Surprising Foes. If the adventurers eneounter a hostile ereature or group, the DM determines whether the adventurers or their foes might be surprised when eombat erupts. See ehapter 9 for more about surprise.
+OTHER ACTIVITIES Charaeters who turn their attention to other tasks as the group travels are not foeused on watehing for danger. These eharaeters don't eontribute their passive Wisdom (Pereeption) seores to the group's chance of noticing hidden threats. However, a eharaeter not watehing for danger ean do one of the following aetivities instead, or some other aetivity with the DM's permission.
+Navigate. The eharaeter ean try to prevent the group from beeoming 10st, making a Wisdom (Survival) eheek when the DM ealls for it. (The Dungeon Master's Cuide has rules to determine whether the group gets lost.) Drawa Map. The eharaeter ean draw a map that reeords the group's progress and helps the eharaeters get baek on eourse if they get 10st. No ability eheek is required.
+Track. A eharaeter ean follow the traeks of another ereature, making a Wisdom (Survival) eheek when the
+DM ealls for it. (The Dungeon Master's Cuide has rules for traeking.)
+Forage. The eharaeter ean keep an eye out for ready sourees of food and water, making a Wisdom (Survival) eheek when the DM ealls for it. (The Dungeon Master's Cuide has rules for foraging.)
+THE ENVIRONMENT
+By its nature, adventuring involves delving into plaees that are dark, dangerous, and full of mysteries to be explored. The rules in this seetion eover some of the most important ways in whieh adventurers interaet with the environment in sueh plaees. The Dungeon Master's Cuide has rules eovering more unusual situations.
+FALLING
+A fali from a great height is one of the most eommon hazards facing an adventurer. At the end of a fali, a ereature takes Id6 bludgeoning damage for every 10 feet it fell, to a maximum of 20d6. The ereature lands prone, unless it avoids taking damage from the fali.
+SUFFOCATING
+A ereature ean hold its breath for a number of minutes equal to I + its Constitution modifier (minimum of 30 seeonds).
+When a ereature runs out of breath, it ean survive for a number of rounds equal to its Constitution modifier (minimum I round). At the start of its next turn, it drops to Ohit points and is dying.
+4 •
+SPLITTING Up THE PARTY
+Sometimes, it makes sense to split an adventuring party, espeeially if you wanl one or more eharaelers lo seoul ahead. You ean form mulliple parties, eaeh moving at a different speed. Eaeh group has ils own fronl, middle, and baek ranks. lhe drawbaek lo lhis approaeh is lhal lhe party will be splil inlo several smaller groups in lhe evenl of an allack. lhe advanlage is lhal a small group of sleallhy eharaelers moving slowly mighl be able lO sneak pasl enemies lhal c1umsier eharaelers would alerl. A rogue and a monk moving at a slow paee are mueh harder to deteel when lhey leave lheir dwarf paladin friend behind. ...•--------------------- ..•.
+For example, a ereature with a Constitution of 14 ean hold its breath for 3 minutes. If it starts suffoeating. it has 2 rounds to reaeh air before it drops to Ohit points.
+VISION AND LIGHT
+The most fundamental tasks of adventuring-noticing danger, finding hidden objeets, hitting an enemy in eombat, and targeting a spell, to name just a few- rely heavily on a eharaeter's ability to see. Darkness and other effeets that obseure vision can prove a signifieant hindranee.
+A given area might be Iightly or heavily obseured. In a Iightly obscured area, sueh as dim light, patehy fog, or moderate foliage, ereatures have disadvantage on Wisdom (Pereeption) eheeks that rely on sight.
+A heavi1y obscured area-sueh as darkness, opaque fog, or dense foliage-bloeks vision entireIy. A ereature in a heavily obseured area effeetively suffers from the blinded eondition (see appendix A).
+The presenee or absenee of Iight in an environment ereates three eategories of illumination: bright Iight, dim Iight, and darkness.
+Bright Iight lets most ereatures see normally. Even gloomy days provide bright light, as do torehes, lanterns, fires, and other sourees of illumination within a specifie radius.
+Dim Iight, also ealled shadows, ereates a Iightly obseured area. An area of dim Iight is usually a boundary between a souree of bright Iight, sueh as a toreh, and surrounding darkness. The soft Iight of twilight and dawn also eounts as dim Iight. A particularly brilliant full moon might bathe the land in dim Iight.
+Darkness ereates a heavily obseured area. Charaeters face darkness outdoors at night (even most moonlit nights). within the confines of an unlit dungeon or a subterranean vault, or in an area of magieal darkness.
+BLlNDSIGHT A ereature with blindsight ean pereeive its surroundings without relying on sight, within a specifie radius. Creatures without eyes, sue h as oozes, and ereatures with eeholoeation or heightened senses, sueh as bats and true dragons, have this sense.
+DARKVISION Many ereatures in the worlds of O&D, espeeially those that dwell underground. have darkvision. Within a specified range, a ereature with darkvision ean see in
+PART 2 I ADVEN""l URING
+== PAGE 185
+== PAGE 186
+darkness as if the darkness were dim light, so areas of darkness are only lightly obscured as far as that creature is concerned. However, the creature can't discern color in darkness, only shades of gray.
+TRUESIGHT A creature with truesight can, out to a specific range, see in normal and magical darkness, see invisible creatures and objects, automatically detect visual illusions and succeed on saving throws against them, and perceives the original form of a shapechanger or a creature that is transformed by magic. Furthermore, the creature can see into the Ethereal Plane.
+FOOD AND WATER
+Characters who don't eat or drink suffer the effects of exhaustion (see appendix A). Exhaustion caused by lack of food or water can't be removed until the character eats and drinks the full required amount.
+FOOD A character needs one pound of food per day and can make food last longer by subsisting on half rations. Eating half a pound of food in a day counts as half a day without food.
+A character can go without food for a number of days equal to 3 + his or her Constitution modifier (minimum I). At the end of each day beyond that limit, a character automatically suffers one levei of exhaustion.
+A normal day of eating resets the count of days without food to zero.
+WATER A character needs one gallon of water per day, or two gallons per day if the weather is hot. A character who drinks only half that much water must succeed on a DC 15 Constitution saving throw or suffer one leveI of exhaustion at the end of the day. A character with access to even Icss watcr automatically suffers one levei of exhaustion at the end of the day. If the character already has one or more leveis of exhaustion, the character takes two leveis in either case.
+INTERACTING WITH OBJECTS
+A character's interaction with objects in an environment is often simple to resolve in the game. The player tells the DM that his or her character is doing something, such a moving a lever, and the DM describes what, if anything happens.
+For example, a character might decide to pull a lever, which might, in turn, raise a portcullis, cause a room to
+fiood with water, or open a secret door in a nearby wall. If the lever is rusted in position, though, a character might need to force it. In such a situation, the DM might call for a Strength check to see whether the character can wrench the lever into place. The DM sets the DC for any such check based on the difficulty of the task.
+Characters can also damage objects with their weapons and spells. Objects are immune to poison and psychic damage, but otherwise they can be affected by physical and magical attacks much like creatures
+cano The DM determines an object's Armor Class and hit points, and might decide that certain objects have resistance or immunity to certain kinds of attacks. (lt's hard to cut a rope with a club, for example.) Objects always fail Strength and Dexterity saving throws, and they are immune to effects that require other saves. When an object drops to O hit points, it breaks.
+A character can also attempt a Strength check to break an object. The DM sets the DC for any such check.
+SOCIAL INTERACTION
+Exploring dungeons, overcoming obstacles, and slaying monsters are key parts of D&D adventures. No less important, though, are the social interactions that adventurers have with other inhabitants of the world. Interaction takes on many forms. Vou might need to convince an unscrupulous thief to confess to some malfeasance, or you might try to fialter a dragon so that it will spare your life. The DM assumes the roles of any characters who are participating in the interaction that don't belong to another player at the table. Any such character is called a nonplayer character (NPC). In general terms, an NPC's altitude toward you is described as friendly, indifferent, or hostile. Friendly NPCs are predisposed to help you, and hostile ones are inclined to get in your way. It's easier to get what you want from a friendly NPC, of course.
+Social interactions have two primary aspects: roleplaying and ability checks.
+ROLEPLAYING
+Roleplaying is, literally, the act of playing out a role. In this case, it'syou as a player determining how your character thinks, acts, and talks. Roleplaying is a part of every aspect of the game, and it comes to the fore during social interactions. Your character's quirks, mannerisms, and personality infiuence how interactions resolve. There are two styles you can use when roleplaying your character: the descriptive approach and the active approach. Most players use a combination of the two styles. Use whichever mix of the two works best for YOU.
+DESCRIPTIVE ApPROACH TO ROLEPLAYING With this approach, you describe your character's words and actions to the DM and the other players. Drawing on your mental image of your character, you tell everyone
+what your character does and how he or she does it. For instance, Chris plays Tordek the dwarf. Tordek has a quick tem per and blames the elves of the Cloakwood for his family's misfortune. At a tavern. an obnoxious elf minstrel sits at Tordek's table and tries to strike up a conversation with the dwarf. Chris says, "Tordek spits on the fioor, growls an insult at the bard, and stomps over to the bar. He sits on a stool and glares at the minstrei before ordering another drink."
+In this example, Chris has conveyed Tordek's mood and given the DM a clear idca of his character's altitude and actions.
+PAR r:.: <\DVL Tl;RI NG
+185
+== PAGE 187
+When using descriptive roleplaying, keep the following things in mind:
+Describe your character's emotions and altitude. Focus on your character's intent and how others might perceive it. Provide as much embellishment as you feel comfortable with.
+Don't worry about getting things exactly right.Just focus on thinking about what your character would do and describing what you see in your mind.
+ACTIVE ApPROACH TO ROLEPLAYING If descriptive roleplaying teUs your DM and your fellow players what your character thinks and does, active roleplaying shows them.
+When you use active roleplaying, you speak with your character's voice, like an actor taking on a role. Voumight even echo your character's movements and body language. This approach is more immersive than descriptive roleplaying, though you still need to describe things that can't be reasonably acted out. Going back to the example of Chris roleplaying Tordek above, here's how the scene might play out if Chris used active roleplaying:
+Speaking as Tordek, Chris says in a gruff, deep voice, "I was wondering why it suddenly smelled awful in here. If I wanted to hear anything out of you, l'd snap your arm and enjoy your screams." In his normal voice, Chris then adds, "I get up, glare at the elf, and head to the bar."
+RESULTS OF ROLEPLAYING The DM uses your character's actions and attitudes to determine how an NPC reacts. A cowardly NPC buckles under threats of violence. A stubborn dwarf refuses to let anyone badger her. A vain dragon laps up f1attery.
+When interacting with an NPC, pay close attention to the DM's portrayal of the NPC's mood, dialogue, and personality. Vou might be able to determine an NPC's personality traits, ideais, f1aws, and bonds, then play on them to influence the NPC's attitude.
+Interactions in 0&0 are much like interactions in reallife. Ifyou can offer NPCs something they want, threaten them with something they fear, or play on their sympathies and goals, you can use words to get almost anything you want. On the other hand, if you insult a proud warrior or speak ill of a noble's allies, your efforts to convince or deceive will fali short.
+ABILITY CHECKS
+In addition to roleplaying, ability checks are key in determining the outcome of an interaction. Your roleplaying efforts can alter an NPC's altitude, but there might still be an element of chance in the situation. For example, your DM can call for a Charisma check at any point during an interaction if he or she wants the dice to play a role in determining an NPC's reactions. Other checks might be appropriate in certain situations, at your DM's discretion. Pay attention to your skill proficiencies when thinking of how you want to interact with an NPC, and stack the deck in your favor by using an approach that relies
+PART 2 I ADVENTURING
+186
+on your best bonuses and skills. If the group needs to trick a guard into letting them into a castle, the rogue who is proficient in Deception is the best bet to lead the discussion. When negotiating for a hostage's release, the cleric with Persuasion should do most of the talking.
+RESTING
+Heroic though they might be, adventurers can't spend every hour of the day in the thick of exploration, social interaction, and combato They need rest-time to sleep and eat, tend their wounds, refresh their minds and spirits for spellcasting, and brace themselves for further adventure.
+Adventurers can take short rests in the midst of an adventuring day and a long rest to end the day.
+SHORT REST
+A short rest is a period of downtime, at least I hour long, during which a character does nothing more strenuous than eating, drinking, reading, and tending to wounds.
+A character can spend one or more Hit Dice at the end of a short rest, up to the character's maximum number of Hit Dice, which is equal to the character's leveI. For each Hit Die spent in this way, the player rolls the die and adds the character's Constitution modifier to it. The character regains hit points equal to the total. The player can decide to spend an additional Hit Die after each roll. A character regains some spent Hit Dice upon finishing a long rest, as explained below.
+LONG REST
+A long rest is a period of extended downtime, at least 8 hours long, during which a character sleeps or performs light activity: reading, talking, eating, or standing watch for no more than 2 hours. If the rest is interrupted by a period of strenuous activity-at least 1 hour of walking, fighting, casting spells, or similar adventuring activity- the characters must begin the rest again to gain any benefit from it.
+At the end of a long rest, a character regains alllost hit points. The character also regains spent Hit Dice, up to a number of dice equal to half of the character's total number of them. For example, if a character has eight Hit Dice, he or she can regain four spent Hit Dice upon finishing a long resto
+A character can't benefit from more than one long rest in a 24-hour period, and a character must have at least 1 hit point at the start of the rest to gain its benefits.
+BETWEEN AnVENTURES
+Between trips to dungeons and battles against ancient evils, adventurers need time to rest, recuperate, and prepare for their next adventure. Many adventurers also use this time to perform other tasks, such as crafting arms and armor, performing research, or spending their hard-earned gold. In some cases, the passage of time is something that occurs with little fanfare or description. When starting a new adventure, the DM might simply declare that a certain amount oftime has passed and allowyou to
+== PAGE 188
+describe in general terms what your character has been doing. At other times, the DM might want to keep track ofjust how much time is passing as events beyond your perception stay in motion.
+LIFESTYLE EXPENSES
+Between adventures, you choose a particular quality of !ife and pay the cost of maintaining that lifestyle, as described in chapter 5. Living a particular lifestyle doesn't have a huge effect on your character, but your lifestyle can affect the way other individuais and groups react to you. For example, when you lead an aristocratic lifestyle, it might be easier for you to influence the nobles of the city than if you live in poverty.
+DOWNTIME ACTIVITIES
+Between adventures, the DM might ask you what your character is doing during his or her downtime. Periods of downtime can vary in duration, but each downtime activity requires a certain number of days to complete before you gain any benefit, and at least 8 hours of each day must be spent on the downtime activity for the day to count. The days do not need to be consecutive. Ir you have more than the minimum amount of days to spend, you can keep doing the same thing for a longer period of time, or switch to a new downtime activity.
+Downtime activities other than the ones presented below are possible. If you want your character to spend his or her downtime performing an activity not covered here, discuss it with your DM.
+CRAFTING Vou can craft nonmagical objects, including adventuring equipment and works of art. Vou must be proficient with tools related to the object you are trying to create (typically artisan's tools). Vou might also need aeeess to special materiais or locations necessary to create it. For example, someone proficient with smith's tools needs a forge in order to craft a sword or suit of armor.
+For every day of downtime you spend crafting, you can craft one or more items with a total market value not exceeding 5 gp, and you must expend raw materiaIs worth half the total market value. Ir something you want to craft has a market value greater than 5 gp, you make progress every day in 5-gp increments until you reach the market value of the item. For example, a suit of plate armor (market value 1,500 gp) takes 300 days to craft by yourself.
+Multiple characters can combine their efforts toward the crafting of a single item, provided that the characters ali have proficiency with the requisite tools and are working together in the same place. Each character contributes 5 gp worth of effort for every day spent helping to craft the item. For example, three characters with the requisite to01 proficiency and the proper
+facilities can craft a suit of plate armor in 100 days, at a total cost of 750 gp.
+While crafting. you can maintain a modest !ifestyle without having to pay 1 gp per day. or a comfortable lifestyle at half the normal cost (see chapter 5 for more information on lifestyle expenses).
+PRACTICING A PROFESSION Vou can work between adventures. allowing you to maintain a modest lifestyle without having to pay 1 gp per day (see chapter 5 for more information on lifestyle expenses). This benefit lasts as long you continue to practice your profession.
+Ir you are a member of an organization that can provide gainful employment, such as a tem pIe or a thieves' guild. you earo enough to support a comfortable lifestyle instead.
+Ir you have proficiency in the Performance skill and put your performance skill to use during your downtime, you earn enough to support a wealthy !ifestyle instead.
+RECUPERATING Vou can use downtime between adventures to recover from a debilitating injury, disease, or poison.
+After three days of downtime spent recuperating, you can make a DC 15 Constitution saving throw. On a successful save, you can choose one of the following results:
+End one effect on you that prevents you from regain- ing hit points. For the next 24 hours, gain advantage on saving throws against one disease or poison currently affecting YOU.
+RESEARCHING The time between adventures is a great chance to perform research, gaining insight into mysteries that have unfurled over the course of the campaign. Research can include poring over dusty tomes and crumbling scrolls in a library or buying drinks for the locais to pry rumors and gossip from their lips.
+When you begin your research, the DM determines whether the information is available, how many days of downtime it will take to find it, and whether there are any restrictions on your research (such as needing to seek out a specific individual, tome. or location). The DM might also require you to make one or more ability checks. such as an Intelligence (Investigation) check to find clues pointing toward the information you seek. or a Charisma (Persuasion) check to secure someone's aid. Once those conditions are met, you learn the information if it is available.
+For each day of research. you must spend 1 gp to cover your expenses. This cost is in addition to your normallifestyle expenses (as discussed in chapter 5).
+TRAINING Vou can spend time between adventures learning a new language or training with a set of tooIs. Your DM might allow additional training options.
+First, you must find an instructor willing to teach you. The DM determines how long it takes. and whether one or more ability checks are required.
+The training lasts for 250 days and eosts 1 gp per day. After you spend the requisite amount of time and money, you learn the new language or gain proficieney with
+the new tool.
+PART 2 I '\OVENTURI. 'G
+== PAGE 189
+== PAGE 190
+CHAPTER 9: COMBAT
+HE CLATTER OF A SWORD STRIKING AGAINST a shield. The terrible rending sound as monstrous claws tear through armor. A brilliant flash of light as a ball of f1ame blossoms from a wizard's spell. The sharp tang of blood in the air, cutting through the stench of vile monsters. Roars of fury, shouts of triumph, cries of pain. Combat in 0&0 can be chaotic, deadly, and thrilling.
+This chapter provides the rules you need for your characters and monsters to engage in combat, whether it is a brief skirmish or an extended conflict in a dungeon or on a field of battle. Throughout this chapter, the rules address you, the player or Dungeon Master. The Dungeon Master controls ali the monsters and nonplayer characters involved in combat, and each other player controls an adventurer. "You" can also mean the character or monster that you control.
+THE ORDER OF COMBAT
+A typical combat encounter is a clash between two sides, a f1urry of weapon swings, feints, parries, footwork, and spellcasting. The game organizes the chaos of combat into a cycle of rounds and turns. A round represents about 6 seconds in the game world. During a round, each participant in a battle takes a turno The order of turns is determined at the beginning of a combat encounter, when everyone rolls initiative. Once everyone has taken a turn, the fight continues to the next round if neither side has defeated the other.
+SURPRISE
+A band of adventurers sneaks up on a bandit camp, springing from the trees to attack them. A gelatinous cube glides down a dungeon passage, unnoticed by the adventurers until the cube engulfs one of them. In these situations, one side of the battle gains surprise over the other.
+The DM determines who might be surprised. If neither side tries to be stealthy, they automatically notice each other. Otherwise, the DM compares the Dexterity (Stealth) checks of anyone hiding with the passive Wisdom (Perception) score of each creature on the
+••
+••• COMBAT STEP BY STEP 1.Delermine surprise. The DMdelermines whelher anyone involvedin lhe combal encounler is surprised. 2.Eslablishposilions.The DMdecides where alilhe characlers and monslers are localed. Givenlhe advenlurers' marching arder ar lheir slaled posilions in lhe roam ar olher localion,lhe DMfiguresoul where lhe adversaries are-how far awayand in whal direclion. 3.RolIinilialive.Everyoneinvolvedin lhe combal encounler rolls inilialive,delermining lhe arder of combalanls' lurns. 4.Takelurns. Eachparlicipanl in lhe ballle lakes a lum in initiative arder. 5.Beginlhe nexl round. Wheneveryoneinvolvedin lhe combal has had a lurn, lhe round ends. Repealslep 4 unlil lhe fighlingslops. ....• r----------------------~,.-
+opposing side. Any character or monster that doesn't notice a threat is surprised at the start of the encounter. If you're surprised, you can't move or take an aclion on your first turn of the combat, and you can't take a reaction until that turn ends. A member of a group can be surprised even if the other members aren't.
+INITIATIVE
+Initiative determines the order of turns during combat. When combat starts, every participant makes a Dexterity check lOdetermine their place in the initiative order. The DM makes one roll for an entire group of identical creatures, so each member of the group acts at the same time.
+The DM ranks the combatants in order from the one with the highest Dexterity check total to the one with the lowest. This is the order (called the initiative order) in which they act during each round. The initiative order remains the same from round to round.
+If a tie occurs, the DM decides the order among tied DM-controlled creatures, and the players decide the order among their tied characters. The DM can decide the order if the tie is between a monster and a player character. Optionally, the DM can have the tied characters and monsters each roll a d20 to determine the order, highest roll going first.
+YOUR TURN
+On your turn, you can move a distance up to your speed and take one aetion. Vou decide whether to move first or take your action first. Your speed-sometimes ealled your walking speed-is noted on your eharacter sheet. The most common actions you can take are described in the "Actions in Combat" section later in this chapter. Many class features and other abilities provide additional options for your action.
+The "Movement and Position" section later in this chapter gives the ru les for your move.
+Vou can forgo moving, taking an action, or doing anything at ali on your turn.lfyou can't decide what to do on your turn, consider taking the Dodge or Ready action, as described in "Actions in Combat."
+BONUS ACTIONS Various class features, spells, and other abilities let you take an additional action on your turn called a bonus action. The Cunning Action feature, for example, allows a rogue to take a bonus action. Vou can take a bonus action only when a special ability, spell, or other feature of the game states that you can do something as a bonus action. Vou otherwise don't have a bonus action to take. Vou can take only one bonus action on your turn, so you must choose which bonus action to use when you
+have more than one available.
+Vou choose when to take a bonus action during your turn, unless the bonlls action's timing is specified, and anything that deprives you ofyour ability to take actions also prevents you from taking a bonus action.
+PART 2 I COMBAT
+== PAGE 191
+OTHER ACTI VITY ON YOUR TuRN Your turn can include a variety of f10urishes that require neither your action nor your move.
+Vou can communicate however you are abIe, through brief utterances and gestures, as you take your turno Vou can also interact with one object ar feature of the enviranment for free, during either your move ar your action. For example. you could open a doar during your move as you stride toward a foe, ar you could draw your weapon as part of the same action you use to attack.
+If you want to interact with a second object, you need to use your action. Some magic items and other special objects always require an action to use, as stated in their descriptions.
+The DM might require you to use an action for any of these activities when it needs special care ar when it presents an unusual obstacle. For instance, the DM could reasonably expect you to use an action to open a stuck doar ar turn a crank to lower a drawbridge.
+REACTIONS
+Certain special abilities, spells, and situations allow you to take a special action called a reaction. A reaction
+is an instant response to a trigger of some kind, which can occur on your turn ar on someone else's. The opportunity attack, described later in this chapter, is the most common type of reaction.
+When you take a reaction, you can't take another one until the start of your next turno If the reaction interrupts another creature's turn, that creature can continue its turn right after the reaction.
+MOVEMENT AND POSITION
+In combato characters and monsters are in constant motion, often using movement and position to gain the upper hand.
+•• INTERACTlNG WITH OBIECTS AROUND Vou
+•••
+Here are a few examples of the sorts of thing you can do in tandem with your movement and action:
+draw or sheathe a sword open or close a door withdrawa potion fram your backpack pick up a dropped axe take a bauble from a table remove a ring fram your finger stuff some food into your mouth plant a banner in the ground fish a few coins from your belt pouch drink ali the ale in a lIagon throwa lever or a switch pull a torch fram a sconce take a book from a shelf you can reach extinguish a small liame don a mask pull the hood of your c10ak up and over your head put your ear to a door kick a small stone tum a key in a lock tap the lIoor with a 10.foot pole
+,.
+hand an item to another character ••
+19° PART 2 I COMBAT
+On your turn, you can move a distance up to your speed. Vou can use as much ar as little of your speed as you Iike on your turn, following the rules here.
+Your movement can includejumping, c1imbing, and swimming. These different modes of movement can be combined with walking, ar they can constitute your entire move. However you're moving, you deduct the distance of each part of your move fram your speed until it is used up ar until you are dane moving.
+The "Special Types of Movement" section in chapter 8 gives the particulars for jumping, c1imbing, and swimming.
+BREAKING Dp YOUR MOVE
+Vou can break up your movement on your turn, using some of your speed before and after your action. For example, if you have a speed of 30 feet, you can move
+10 feet, take your action, and then move 20 feel.
+MOVING BETWEEN ATTACKS If you take an action that includes more than one weapon attack, you can break up your movement even further by moving between those attacks. For example, a fighter who can make two attacks with the Extra Attack feature and who has a speed of 25 feet could move 10 feet, make an attack, move 15 feet, and then attack again.
+USING DIFFERENT SPEEDS If you have more than one speed, such as your walking speed and a f1yingspeed, you can switch back and forth between your speeds during your move. Whenever you switch, subtract the distance you've already moved fram the new speed. The result determines how much farther you can move. If the result is O ar less. you can't use the
+new speed during the current move.
+For example, if you have a speed of 30 and a flying speed of 60 beca use a wizard cast the fly spell on you, you could fly 20 feet, then walk 10 feet, and then leap
+into the air to fly 30 feet more.
+DIFFICULT TERRAIN
+Combat rarely takes place in bare rooms or on featureless plains. Boulder-strewn caverns, briar- choked forests, treacherous staircases-the setting of a typical fight contains difficult terrain.
+Every foot of movement in difficult terrain costs 1 extra fool. This ruIe is true even if multiple things in a space count as difficult terrain.
+Low furniture, rubble, undergrawth, steep stairs, snow, and shallow bogs are examples of difficult terrain. The space of another creature, whether hostile or not, also counts as difficult terrain.
+BEING PRONE
+Combatants often find themselves Iying on the ground, either because they are knocked down ar because they thraw themselves down. In the game, they are prane, a condition described in appendix A. Vou can drop prone without using any of your speed. Standing up takes more effort; doing so costs
+== PAGE 192
+an amount of movement equal to half your speed. For •.• example, if your speed is 30 feet, you must spend 15 feet of movement to stand up. Vou can't stand up if you don't have enough movement left or if your speed is O.
+To move while prone, you must crawl or use magic such as teleportation. Every foot of movement while crawling costs 1 extra fool. Crawling 1 foot in difficult terrain, therefore, costs 3 feet of movement.
+MOVING AROUND OTHER CREATURES
+Vou can move through a nonhostile creature's space. In contrast, you can move through a hostile creature's space only if the creature is at least two sizes larger or smaller than you. Remember that another creature's space is difficult terrain for you.
+Whether a creature is a friend or an enemy, you can't willingly end your move in its space.
+lfyou leave a hostil e creature's reach during your move, you provoke an opportunity attack, as explained later in the chapter.
+FLYING MOVEMENT
+Flying creatures enjoy many benetits of mobility, but they must also deal with the danger of falling. lf a flying creature is knocked prone, has its speed reduced to à, or is otherwise deprived of the ability to move, the creature falls, unless it has the ability to hover or it is being held aloft by magic, such as by the fly spell.
+CREATURE SIZE
+Each creature takes up a different amount of space. The Size Categories table shows how much space a creature of a particular size controls in combal. Objects sometimes use the same size categories.
+SIZE CATEGORIES
+Size
+Space
+2'/2 by 2'1, fI.
+Tiny
+Small
+5 by Sfl. SbySft.
+Medium
+10 by 10 ft. lSbylSft.
+Large
+Huge
+20 by 20 ft. or larger
+Gargantuan
+SPACE A creature's space is the area in feet that it effectively controls in combat, not an expression of its physical dimensions. A typical Medium creature isn't 5 feet wide, for example, but it does control a space that wide. lf a Medium hobgoblin stands in a 5-foot-wide doorway, other creatures can't get through unless the hobgoblin lets them.
+A creature's space also reflects the area it needs to tight effeetively. For that reason, there's a limit to lhe number of ereatures that can surround another creature in combal. Assuming Medium combatants, eight creatures can tit in a 5-foot radius around another one. Because larger creatures take up more space, fewer of them can surround a creature. If tive Large creatures
+== PAGE 193
+4 •
+VARIANT: PLAYING ON A CRIO Ifyou play oul a combat using a square grid and minialures ar olher lokens, follow lhese rules.
+Squares. Each square on lhe grid represents 5 feel. Speed. Ralher lhan moving fool by fool, move square by square on lhe grid. This means you use your speed in 5.foot segments. This is particularly easy if you lranslate your speed inlo squares by dividing the speed by 5. For example, a speed of 30 feel lranslales inlo a speed of 6 squares. Ifyou use a grid often, consider wriling your speed in squares on your characler sheel.
+Enlering a Square. To enler a square, you musl have ai leasl 1 square of movement left, even if lhe square is diagonally adjacenl lo lhe square you're in. (The rule for diagonal movemenl sacrifices realism for lhe sake of smoolh play. The Dungeon Mas!er's Cuide provides guidance on using a more realislic approach.)
+If a square cosls exlra movemenl, as a square of diflicult lerrain does, you musl have enough movemenl lefl lo pay for enlering it. For example, you musl have ai leasl 2 squares of movemenl lefl lo enler a square of diflicull lerrain. Corners. Diagonal movemenl can'l cross lhe comer of a wall, large lree, ar olher lerrain fealure lhal fills its space.
+Ranges. To delermine the range on a grid belween two lhings-whelher crealures ar objecls-start counling squares from a square adjacent lo one of lhem and slop counling in lhe space of the olher one. Counl by lhe shortesl raule. ~ ~
+crowd around a Medium or smaller one, there's little room for anyone else. In contrast, as many as twenty Medium creatures can surround a Gargantuan one.
+SQUEEZING INTO A SMALLER SPACE A crealure can squeeze lhrough a space that is large enough for a creature one size smaller than il. Thus, a Large creature can squeeze through a passage that's only 5 feet wide. While squeezing through a space, a creature must spend 1 extra foot for every foot it moves there, and it has disadvantage on attack rolls and Dexlerily saving throws. Attack rolls against the creature have advantage while it's in the smaller space.
+ACTIONS IN COMBAT
+When you take your action on your turn, you can take one of the actions presented here, an action you gained from your class or a special feature, or an action that you improvise. Many monsters have action options of
+their own in their stat blocks.
+When you describe an action not detailed elsewhere in the roles, the DM tells you whether that action is possible and what kind of roll you need to make, if any, to determine success or failure.
+ATTACK
+The most common action to take in combat is the Attack action, whether you are swinging a sword, Iiring an arrow fram a bow, or brawling with your fists.
+With this action, you make one melee or ranged attack. See the "Making an Attack" section for the rules that govern attacks.
+Certa in features, such as the Extra Attack feature of the Iighter, allow you to make more than one attack with this action.
+PART 2 I COMBAT
+CAST A SPELL
+Spellcasters such as wizards and clerics, as well as many monsters, have access to spells and can use them to great effect in combal. Each spell has a casting time, which specilies whether the caster must use an action, a reaction, minutes, or even hours to cast the spell. Casting a spell is, therefore, not necessarily an action. Most spells do have a casting time of 1 action, so a spellcaster often uses his or her action in combat to cast such a spell. See chapter 10 for the rules on spellcasting.
+DASH
+When you take the Dash action, you gain extra movement for the current turn. The increase equals your speed, after applying any modiliers. With a speed
+of 30 feet, for example, you can move up to 60 feet on your turn ifyou dash.
+Any increase or decrease to your speed changes this additional movement by the same amounl. lf your speed of 30 feet is reduced to 15 feet, for instance, you can move up to 30 feel this turn if you dash.
+DISENGAGE
+lfyou take the Disengage action, your movement doesn't provoke opportunity attacks for the rest of the turn.
+DODGE
+When you take the Dodge action, you focus entirely on avoiding attacks. Until the start of your next turn, any attack roll made againsl you has disadvantage if you can see the attacker, and you make Dexterity saving throws with advantage. Vou lose this benelit if you are incapacitated (as explained in appendix A) or if your speed drops to O.
+HELP
+Vou can lend your aid to another creature in the completion of a task. When you take the Help action, the creature you aid gains advantage on the next ability check it makes to perform the task you are helping with, provided that it makes the check before the start of your next turno
+Alternatively, you can aid a friendly creature in attacking a creature within 5 feet of you. Vou feint, distract the target, or in some other way team up to make your ally's attack more effective. lf your ally attacks the target before your next turn, the Iirst attack roll is made with advantage.
+HIDE
+When you take the Hide action, you make a Dexterity (Stealth) check in an attempt to hide, following the rules in chapter 7 for hiding. lfyou succeed, you gain certain benelits, as described in the "Unseen Attackers and Targets" section later in this chapter.
+== PAGE 194
+4 ,
+IMPROVISING AN ACTION
+Your character can do things not covered by the actions in this chapter, such as breaking down doors, intimidating enemies, sensing weaknesses in magical defenses, or calling for a parley with a foe. The only limits to the actions you can attempt are your imagination and your character's ability scores. See the descriptions of the ability scores in chapter 7 for inspiration as you improvise.
+When you describe an action not detailed elsewhere in the rules, the DM tells you whether that action is possible and what kind of roll you need to make, if any, to determine success ar failure. ~ r
+READY
+Sometimes you want to get the jump on a foe or wait for a particular circumstance before you act. To do so, you can take lhe Ready action on your turn so that you can act later in the round using your reaction.
+First, you decide what perceivable circumstance will trigger your reaction. Then, you choose lhe action you will take in response to that trigger, or you choose to move up to your speed in response to it. Examples include "lf lhe cultist steps on the trapdoor, 1'11pull the lever that opens it," and "If the goblin steps next to me, I move away."
+When the lrigger occurs, you can either take your reaction right after the trigger finishes or ignore the trigger. Remember that you can take only one reaction per round.
+When you ready a spell, you cast it as normal but hold its energy, which you release with your reaction when the trigger occurs. To be readied, a spell must' have a casting time of 1 action, and holding onto the spell's magic requires concenlration (explained in chapter 10). If your concentration is broken, the spell dissipates without taking effect. For example, if you are concentrating on the web spell and ready magic missiJe, your web spell ends, and if you take damage before you release magie missiJe with your reaction, your concentration might be broken.
+SEARCH
+When you take the Search action, you devote your attention to finding something. Depending on the nature of your search, the DM might have you make a Wisdom (Perception) check or an lntelligence (Investigation) check.
+USE AN OBJECT
+Vou normally interact with an object while doing something else, such as when you draw a sword as part of an attack. When an object requires your action for its use, you take the Use an Object action. This action is also useful when you want to interact with more than one object on your turno
+MAKING AN ATTACK
+Whether you're striking with a melee weapon, firing a weapon aI range, or making an attack roll as part of a spell, an attack has a simple structure.
+== PAGE 195
+1. Choose a target. Pick a target within your attack's range: a creature, an object, ar a location. 2. Determine modifiers. The DM determines whether the target has cover and whether you have advantage ar disadvantage against the target. In addition, spel1s, special abilities. and other effects can apply penalties ar bonuses to your attack rol1. 3. Resolve the attack. Vou make the attack roll. On a hit, you rol1damage, unless the particular attack has rules that specify otherwise. Some attacks cause special effects in addition to ar instead of damage.
+If there's ever any question whether something you're doing counts as an attack, the rule is simple: if you're making an attack rol1,you're making an attack.
+ATTACK ROLLS
+When you make an attack, your attack roll determines whether the attack hits ar misses. To make an attack rol1,rol1a d20 and add the appropriate modifiers. lf the total of the roll plus modifiers equals ar exceeds the target's Armar Class (AC),the attack hits. The AC of a character is determined at character creation. whereas the ACof a monster is in its stat block.
+MODIFIERS TO THE ROLL When a character makes an attack rol1,the two most common modifiers to the rol1are an ability modifier and the character's proficiency bonus. When a monster makes an attack roll, it uses whatever modifier is provided in its stat block.
+Ability Modifier. The ability modifier used for a melee weapon attack is Strength, and the ability modifier used for a ranged weapon attack is Dexterity. Weapons that have the finesse ar thrown property break this rule.
+Some spel1s also require an attack roll. The ability modifier used for a spel1attack depends on the spellcasting ability of the spel1caster, as explained in chapter 10.
+Proficiency Bonus. Vou add your proficiency bonus to your attack rol1when you attack using a weapon with which you have proficiency, as well as when you attack with a spell.
+ROLLING I OR 20 Sometimes fate blesses ar curses a combatant, causing the novice to hit and the veteran to miss.
+If the d20 rol1for an attack is a 20, the attack hits regardless of any modifiers ar the target's AC. In addition, the attack is a criticai hit, as explained later in this chapter.
+If the d20 roll for an attack is a I, the attack misses regardless of any modifiers ar the target's AC.
+UNSEEN ATTACKERS AND TARGETS
+Combatants often try to escape their foes' notice by hiding, casting the invisibility spel1,ar lurking in darkness.
+When you attack a target that you can't see, you have disadvantage on the attack roll. This is true whether you're guessing the target's location ar you're targeting
+a creature you can hear but not see. If the target isn't in
+== PAGE 196
+the location you targeted, you automatically miss, but the DM typically just says that the attack missed, not whether you guessed the target's location correctly.
+When a creature can't see you, you have advantage on attack rolls against il.
+lf you are hidden-both unseen and unheard-when you make an attack, you give away your location when the attack hits or misses.
+RANGED ATTACKS
+When you make a ranged attack, you fire a bow or a crossbow, huri a handaxe, or otherwise send projectiles to strike a foe at a distance. A monster might shoot spines from its taii. Many spells also involve making a ranged atlack.
+RANGE Vou can make ranged attacks only against targets within a specified range.
+If a ranged attack, such as one made with a spell, has a single range, you can't attack a target beyond this range.
+Some ranged attacks, such as those made with a longbow or a shortbow, have two ranges. The smaller number is the normal range, and the larger number is the long range. Your attack roll has disadvantage when your target is beyond normal range, and you can't attack
+a target beyond the long range.
+RANGED ATTACKS IN CLOSE COMBAT Aiming a ranged attack is more difficult when a foe is next to you. When you make a ranged atlack with a weapon, a spell, or some other means, you have disadvantage on the attack roll if you are within 5 feet of a hostil e creature who can see you and who isn't incapacitated.
+MELEE ATTACKS
+Used in hand-to-hand combat, a meIee atlack allows you to attack a foe within your reach. A melee attack
+typically uses a handheld weapon such as a sword, a warhammer, or an axe. A typical monster makes a melee attack when it strikes with its daws, horns, teeth, tentades, or other body parI. A few spells also involve making a mele e atlack.
+Most creatures have a 5-foot reach and can thus attack targets within 5 feet of them when making a melee attack. Certain creatures (typically those larger than Medium) have melee attacks with a greater reach than 5 feet, as noted in their descriptions.
+When you are unarmed, you can fight in melee by making an unarmed strike, as shown in the weapon table in chapter 5.
+OPPORTUNITY ATTACKS In a fight, everyone is constantly watching for enemies to drop their guardo Vou can rarely move heedlessly past your foes without putting yourself in danger; doing so
+provokes an opportunity attack. Vou can make an opportunity attack when a hostile creature that you can see moves out of your reach. To make the opportunity attack, you use your reaction to make one melee atlack against the provoking
+4 ,
+CONTESTS IN COMBAT
+Sattle often involves pítting your prowess against that of your foe. Such a challenge is represented by a contes!. This section includes the most common contests that require an actíon in combat: grappling and shoving a creature. The DM can use these contests as models for improvising others. ~ ~
+creature. The atlack interrupts the provoking creature's movement, occurring right before the creature leaves your reach.
+Vou can avoid provoking an opportunity attack by taking the Disengage action. Vou also don't provoke an opportunity attack when you teleport or when someone or something moves you without using your movement, action, or reaction. For example, you don't provoke an opportunity atlack if an explosion huris you out of a foe's reach or if gravity causes you to fall past an enemy.
+TWO-WEAPON FIGHTING When you take the Attack action and attack with a light melee weapon that you're holding in one hand, you can use a bonus action to atlack with a different light melee weapon that you're holding in the other hand. Vou don't add your ability modifier to the damage of the bonus atlack, unless that modifier is negative.
+If either weapon has the thrown property, you can throw the weapon, instead of making a melee atlack with il.
+GRAPPLING When you want to grab a creature or wrestle with it, you can use the Attack action to make a special melee
+attack, a grapple. If you're able to make multiple attacks with the Atlack action, this atlack replaces one of them.
+The target of your grapple must be no more than one size larger than you, and it must be within your reach. Using at least one free hand, you try to seize the target by making a grapple check, a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check (the target chooses the ability to use). If you succeed, you subject the target to the grappled condition (see appendix A). The condition specifies the things that end it, and you can release the target whenever you like (no action required).
+Escaping a Grapple. A grappled creature can use its action to escape. To do so, it must succeed on a Strength (Athletics) or Dexterity (Acrobatics) check contested by your Strength (Athletics) check. Moving a Grappled Creature. When you move, you can drag or carry the grappled creature with you, but your speed is halved, unless the creature is two or more sizes smaller than you.
+SHOVING A CREATURE Using the Attack action, you can make a special melee atlack to shove a creature, either to knock it prone or push it away from you. Ifyou're able to make multiple atlacks with the Attack action, this atlack replaces one ofthem.
+The target of your shove must bc no more than one size larger than you, and it must be within your reach. Vou make a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics)
+PART 2 1 COMBA r
+195
+== PAGE 197
+check (the target chooses the ability to use). If you win the contest, you either knock the target prone or push it 5 feet away from you.
+COVER
+Walls, trees, creatures, and other obstacles can provide cover during combat, making a target more difficult to harm. A target can benetit from cover only when an attack or other effect originates on the opposite side of the cover.
+There are three degrees of cover. If a target is behind multi pIe sources of cover, only the most protective degree of cover applies; the degrees aren't added together. For example, if a target is behind a creature that gives half cover and a tree trunk that gives three- quarters cover, the target has three-quarters cover. A target with half cover has a +2 bonus to AC and Oexterity saving throws. A target has half cover if an obstacle blocks at least half of its body. The obstacle might be a low wall. a large piece of furniture, a narrow tree trunk, or a creature, whether that creature is an enemy or a friend.
+A target with three-quarters cover has a +5 bonus to AC and Oexterity saving throws. A target has three- quarters cover if about three-quarters of it is covered by an obstacle. The obstacle might be a portcullis. an arrow slit, or a thick tree trunk.
+A target with total cover can't be targeted directly by an attack or a spell, although some spells can reach such a target by including it in an area of effect. A target has total cover if it is completely concealed by an obstacle.
+DAMAGE AND HEALING
+Injury and the risk of death are constant companions of those who explore the worlds of 0&0. The thrust of a sword. a well-placed arrow, or a blast of f1ame from a firebaJl spell ali have the potential to damage. or even
+kill. the hardiest of creatures.
+HIT POINTS
+Hit points represent a combination of physical and mental durability. the will to live, and luck. Creatures with more hit points are more difficult to kill. Those with fewer hit points are more fragile.
+A creature's current hit points (usually just called hit points) can be any number from the creature's hit point maximum down to O. This number changes frequently as a creature takes damage ar receives healing. Whenever a creature takes damage, that damage is subtracted from its hit points. The loss of hit points has no effect on a creature's capabilities until the creature drops to O hit points.
+DAMAGE ROLLS
+Each weapon. spell. and harmful monster ability specifies the damage it deals. Vou roll the damage die or dice, add any modifiers, and apply the damage to your target. Magic weapons, special abilities, and other
+factors can grant a bonus to damage.
+PART 2 I COMBAT
+When attacking with a weapon. you add your ability modifier-the same modifier used for the attack roll- to the damage. A spell tells you which dice to roll for damage and whether to add any modifiers.
+If a spell ar other effect deals damage to more than one target at the same time, roll the damage once for ali of them. For example, when a wizard casts firebaJl or a cleric casts liame strike, the spell's damage is rolled once for ali creatures caught in the blast.
+CRITICAL HITS When you score a criticai hit, you get to roll extra dice for the attack's damage against the target. RolI ali of the attack's damage dice twice and add them together. Then add any relevant modifiers as normal. To speed up play. you can roll ali the damage dice alonce.
+For example, if you score a criticai hit with a dagger, roll 2d4 for the damage, rather than Id4, and then add your relevant ability modifier. If the attack involves other
+damage dice, such as from the rogue's Sneak Attack feature, you roll those dice twice as well.
+DAMAGE TYPES Oifferent attacks. damaging spells, and other harmful effects deal different types of damage. Oamage types have no rules of their own, but other rules, such as damage resistance, rely on the types. The damage types follow, with examples to help a DM assign a damage type to a new effect.
+Acid. The corrosive spray of a black dragon's breath and the dissolving enzymes secreted by a black pudding deal acid damage.
+Bludgeoning. Slunt force attacks-hammers. falling, constriction. and the like-deal bludgeoning damage. Cold. The infernal chill radiating from an ice devil's spear and the frigid blast of a white dragon's breath deal cold damage.
+Fire. Red dragons breathe fire, and many spells conjure f1ames to deal fire damage,
+Force. Force is pure magical energy focused into a damaging formo Most effects that deal force damage are spells, including magic missile and spirituaJ weapon.
+Lightning. A Jightning bolt spell and a blue dragon's breath deallightning damage. Necrotic. Necrotic damage. dealt by certain undead and a spell such as chilJ touch. withers matter and even the soul.
+Piercing. Puncturing and impaling attacks, including spears and monsters' bites, deal piercing damage. Poison. Venomous stings and the toxic gas of a green dragon's breath deal poison damage.
+Psychic. Mental abilities such as a mind f1ayer's psionic blast deal psychic damage.
+Radiant. Radiant damage. dealt bya cleric's liame strike spell or an angel's smiting weapon, sears the f1esh Iike fire and overloads the spirit with powcr.
+Slashing. Swords. axes. and monsters' claws deal slashing damage.
+Thunder. A concussive burst of sound. such as the effect of lhe thunderwave spell, deals lhunder damage.
+== PAGE 198
+••• DAMAGE RESISTANCE AND VULNERABILITY
+Some creatures and objects are exceedingly difficult or unusually easy to hurt with certain types of damage.
+lf a creature or an object has resistance to a damage type, damage of that type is halved against it. If a creature or an object has vulnerability to a damage type, damage of that type is doubled against it.
+Resistance and then vulnerability are applied after ali other modifiers to damage. For example, a creature has resistance to bludgeoning damage and is hit byan altack that deals 25 bludgeoning damage. The creature is also within a magical aura that reduces ali damage by 5. The 25 damage is first reduced by 5 and then halved, so the creature takes 10 damage. Multiple instances of resistance or vulnerability that affect the same damage type count as only one instance. For example, if a creature has resistance to fire damage as well as resistance to ali nonmagical damage, the damage of a nonmagical fire is reduced by half against the creature, not reduced by three-quarters.
+HEALING
+Unless it results in death, damage isn't permanent. Even death is reversible through powerful magic. Rest can restore a creature's hit points (as explained in chapter 8), and magical methods such as a cure wOllnds spell or a potion of healing can remove damage in an instant.
+When a creature receives healing of any kind, hit points regained are added to its current hit points. A creature's hit points can't exceed its hit point maximum, so any hit points regained in excess of this number are lost. For example, a druid granls a ranger 8 hit points of healing. If the ranger has 14 current hit points and has a hit point maximum of 20, the ranger regains 6 hit points from the druid, not 8.
+A creature that has died can't regain hit points until magic such as the revivify spell has restored it to life.
+DROPPING TO O HIT POINTS
+When you drop to O hit points, you either die outright or fali unconscious, as explained in the following sections.
+INSTANT DEATH Massive damage can kill you instantly. When damage reduces you to O hit points and there is damage remaining, you die if the remaining damage equals or exceeds your hit point maximum.
+For example, a cleric with a maximum of 12 hit points currently has 6 hit points. If she takes 18 damage from an attack, she is reduced to O hit points, but 12 damage remains. Because the remaining damage equals her hit point maximum, the cleric dies.
+FALLING UNCONSCIOUS lf damage reduces you to O hit points and fails to kill you, you fali unconscious (see appendix A). This unconsciousness ends if you regain any hit points.
+"'"DESCRIBING THE EFFECTS OF DAMAGE
+Dungeon Masters deseribe hit pointloss in different ways. When your eurrent hit pointtotal is half or more of your hit point maximum. you lypieally show no signs of injury. When you drop below half your hit point maximum, you show signs of wear, sueh as euts and bruises. An attaek that reduees you to O hit points strikes you direetly, leaving a bleeding injury or other trauma, or it simply knoeks you uneonseious. ~ ~
+DEATH SAVING THROWS Whenever you start your tum with O hit points, you must make a special saving throw, called a death saving throw, to determine whether you creep closer to death or hang onto life. Unlike other saving throws, this one isn't tied to any ability score. Vou are in the hands of fate now, aided only by spells and features that improve your chances of succeeding on a saving throw. Roll a d20. If lhe roll is 10 or higher, you succeed. Otherwise, you fai!' A success or failure has no effect by itself. On your third success. you become stable (see below). On your third failure, you die. The successes and failures don't need to be consecutive; keep track of both until you collect three of a kind. The number of both is reset to zero when you regain any hit points or become stable.
+Ro/ling 1 or 20. When you make a death saving throw and roll a 1 on the d20, it counts as two failures. lf you roll a 20 on the d20, you regain 1 hit point.
+Damageat OHit Points. lfyou take any damage while you have O hit points, you suffer a death saving throw
+failure. If the damage is from a criticai hit, you suffcr two failures instead. lf lhe damage equals or exceeds your hit point maximum, you suffer instant death.
+STABILIZING A CREATURE The best way to save a creature with O hit points is to heal it. If healing is unavailable, the creature can at least be stabilized so that it isn't killed by a failed death saving throw.
+Vou can use your action to administer first aid to an unconscious creature and altempt to stabilize it, which requires a successful De 10 Wisdom (Medicine) check.
+A stab1e creature doesn't make death saving throws, even though it has O hit points, but it does remain unconscious. The creature stops being stable, and must
+== PAGE 199
+start making death saving throws again, if it takes any damage. A stable creature that isn't healed regains I hit point after Id4 hours.
+MONSTERS AND DEATH Most DMs have a monster die the instant it drops to Ohit points, rather than having it fali unconscious and make death saving throws.
+Mighty villains and special nonplayer characters are common exceptions; the DM might have them fali unconscious and follow the same rules as player characters.
+KNOCKING A CREATURE OUT
+Sometimes an attacker wants to incapacitate a foe, rather than deal a killing blow. When an attacker reduces a creature to Ohit points with a melee attack, the attacker can knock the creature out. The attacker can make this choice the instant the damage is dealt. The creature falls unconscious and is stable.
+TEMPORARY HIT POINTS
+Some spells and special abilities confer temporary hit points to a creature. Temporary hit points aren't actual hit points: they are a buffer against damage, a pool of hit points that protect you from injury.
+When you have temporary hit points and take damage, the temporary hit points are lost first, and any leftover damage carries over to your normal hit points. For example, if you have 5 temporary hit points and take 7 damage, you lose the temporary hit points and then take 2 damage.
+Because temporary hit points are separate from your actual hit points, they can exceed your hit point
+maximum. A character can, therefore, be at full hit points and receive temporary hit points.
+Healing can't restore temporary hit points, and they can't be added together. If you have temporary hit points and receive more of them, you decide whether to keep the ones you have or to gain the new ones. For example, if a spell grants you 12 temporary hit points when you already have lO, you can have 12 or lO, not 22.
+lf you have Ohit points, receiving temporary hit points doesn't restore you to consciousness or stabilize you. They can still absorb damage directed at you while you're in that state, but only true healing can save you.
+Unless a feature that grants you temporary hit points has a duration, they last until they're depleted or you finish a long resto
+MOUNTED COMBAT
+A knight charging into battle on a warhorse, a wizard casting spells from the back of a griffon, or a c1eric soaring through the sky on a pegasus ali enjoy the benefits of speed and mobility that a mount can provide.
+A willing creature that is at least one size larger than you and that has an appropriate anatomy can serve as a mount, using the following rules.
+PART 2 I COMBAT
+MOUNTING AND DISMOUNTING
+Once during your move, you can mount a creature that is within 5 feet of you or dismount. Doing so costs an amount of movement equal to half your speed. For example, if your speed is 30 feet, you must spend 15 feet of movement to mount a horse. Therefore, you can't mount it if you don't have 15 feet of movement left or if your speed is O.
+If an effect moves your mount against its will while you're on it, you must succeed on a DC 10 Dexterity saving throw or fali off the mount, landing prone in a space within 5 feet of it. If you're knocked prone while mounted, you must make the same saving throw.
+1fyour mount is knocked prone, you can use your reaction to dismount it as it falls and land on your feet. Otherwise, you are dismounted and fali prone in a space within 5 feet it.
+CONTROLLING A MOUNT
+While you're mounted, you have two options. Vou can either control the mount or allow it to act independently. Intelligent creatures, such as dragons, act independently.
+Vou can controI a mount only if it has been trained to accept a rider. Domesticated horses, donkeys, and similar creatures are assumed to have such training. The initiative of a controlled mount changes to match yours when you mount it. 1t moves as you direct it, and
+it has only three action options; Dash, Disengage, and Dodge. A controlled mount can move and act even on the tu rn that you mount it.
+An independent mount retains its place in the initiative order. Bearing a rider puts no restrictions on the actions the mount can take, and it moves and acts as it wishes. 1tmight flee from combat, rush to attack and devour a badly injured foe, or otherwise act against your wishes.
+In either case, if the mount provokes an opportunity attack while you're on it, the attacker can target you or the mount.
+UNDERWATER COMBAT
+When adventurers pursue sahuagin back to their undersea homes, fight off sharks in an ancient shipwreck, or find themselves in a flooded dungeon room, they must fight in a challenging environment. Underwater the following rules apply. When making a me1ee weapon attack, a creature that doesn't have a swimming speed (either natural or granted by magic) has disadvantage on the attack roll unless the weapon is a dagger, javelin, shortsword, spear, or trident.
+A ranged weapon attack automatically misses a target beyond the weapon's normal range. Even against a target within normal range, the attack roll has disadvantage unless the weapon is a crossbow, a net, or a weapon that is thrown like a javelin (including a spear, trident, or dart).
+Creatures and objects that are fully immersed in water have resistance to fire damage.
+== PAGE 200
+PARI 3
+The Rules af Magic .
+PART 3 I Til E RULES OF MAGIC
+== PAGE 201
+== PAGE 202
+CHAPTER 10: SPELLCASTING
+AGIC PERMEATES THE WORLDS OF D&D AND most often appears in the form of a spell. This chapter provides the rules for casting spells. Different character classes have distinctive ways of learning and preparing their spells, and monsters use spells in unique ways. Regardless of its source, a spell follows the rules here.
+WHAT 1s A SPELL?
+A spell is a discrete magical effect, a single shaping of the magical energies that suffuse the multiverse into a specific, limited expression. In casting a spell, a character carefully plucks at the invisible strands of raw magic suffusing the world, pins them in place in a particular pattern, sets them vibrating in a specific way, and then releases them to unleash the desired effect-in most cases, ali in the span of seconds.
+Spells can be versatile tools, weapons, or protective wards. They can deal damage or undo it, impose or remove conditions (see appendix A), drain life energy away, and restore life to the dead.
+Uncounted thousands of spells have been created over the course of the multiverse's history, and many of them are long forgotten. Some might yet lie recorded in crumbling spellbooks hidden in ancient ruins or trapped in the minds of dead gods. Or they might someday be reinvented by a character who has amassed enough power and wisdom to do sO.
+SPELL LEVEL
+Every spell has a levei from O to 9. A spell's levei is a general indicator of how powerful it is. with the lowly (but still impressive) magic missile at 1st levei and the earth-shaking wish at 9th. Cantrips-simple but powerful spells that characters can cast almost by rote- are levei O. The higher a spell's levei, the higher levei a spellcaster must be to use that spell. Spelllevel and character levei don't correspond directly. Typically, a character has to be at least 17th levei, not 9th levei, to cast a 9th-leveI spell.
+KNOWN AND PREPARED SPELLS
+Before a spellcaster can use a spell, he or she must have the spell firmly fixed in mind, or must have access to the spell in a magic item. Members of a few classes, including bards and sorcerers, have a limited list of spells they know that are always fixed in mind. The same thing is true of many magic-using monsters. Other spellcasters, such as clerics and wizards, undergo a process of preparing spells. This process varies for different classes, as detailed in their descriptions.
+4 • CASTING IN ARMOR
+Because ofthe mental focus and precise gestures required for spellcasting, you must be proncient with the armor you are wearing to cast a spell. Vou are otherwise too distracted and physically hampered by your armor for spellcasting. ~ r
+In every case, the number of spells a caster can have fixed in mind at any given time depends on the character's leveI.
+SPELL SLOTS
+Regardless of how many spells a caster knows or prepares, he or she can cast only a limited number of spells before resting. Manipulating the fabric of magic and channeling its energy into even a simple spell is physically and mentally taxing, and higher-Ievel spells are even more so. Thus, each spellcasting class's description (except that of the warlock) includes a table showing how many spell slots of each spelllevel a character can use at each character leveI. For example, the 3rd-level wizard Umara has four 1st-levei spell slots and two 2nd-levei slots.
+When a character casts a spell, he or she expends a slot of that spell's levei or higher, effectively "filling" a slot with the spell. Vou can think of a spell slot as a groove of a certain size-small for a 1st-levei slot,larger for a spell of higher leveI. A 1st-levei spell fits into a slot of any size, but a 9th-levei spell fits only in a 9th-levei si01. So when Umara casts magic missile, a 1st-levei spell, she spends one of her four 1st-levei slots and has three remaining.
+Finishing a long rest restores any expended spell slots (see chapter 8 for the rules on resting).
+Some characters and monsters have special abilities that let them cast spells without using spell slots. For example, a monk who follows the Way of the Four Elements, a warlock who chooses certain eldritch invocations, and a pit fiend from the Nine Hells can ali cast spells in such a way.
+CASTlNG A SPELL AT A HIGHER LEVEL When a spellcaster casts a spell using a slot that is of a higher levei than the spell, the spell assumes the higher levei for that casting. For instance, if Umara casts magic missile using one of her 2nd-levei slots, that magic missile is 2nd leveI. Effectively, the spell expands to fill the slot it is put into.
+Some spells, sue h as magic missile and cure wounds, have more powerful effects when cast at a higher levei, as detailed in a spell's description.
+CANTRIPS
+A cantrip is a spell that can be cast at will, without using a spell slot and without being prepared in advance. Repeated practice has fixed the spell in the caster's mind and infused the caster with the magic needed to produce the effect over and over. A cantrip's spelllevel is O.
+RITUALS
+Certain spells have a special tag: ritual. Such a spell ean be cast following the normal rules for spelleasting, or the spell can be cast as a ritual. The ritual version of a spell takes 10 minutes longer to cast than normal.
+PART 3 SPELU...\STI "G
+20
+== PAGE 203
+It also doesn't expend a spell slot, which means the ritual version of a spell can't be cast at a higher leveI.
+To cast a spell as a ritual, a spellcaster must have a feature that grants the ability to do so. The cleric and the druid, for example, have such a feature. The caster must also have the spell prepared or on his or her list of spells known, unless the character's ritual feature specifies otherwise, as the wizard's does.
+CASTING A SPELL
+When a character casts any spell, the same basic rules are followed, regardless of the character's class or the spell's effects.
+Each spell description in chapter li begins with a block of information, including the spell's name, levei,school of magic, casting time, range, components, and duration. The rest of a spell entry describes the spell's effect.
+CASTING TIME
+Most spells require a single action to cast, but some spells require a bonus action, a reaction, or much more time to cast.
+BONUS ACTION A spell cast with a bonus action is especially swift. Vou must use a bonus action on your turn to cast the spell, provided that you haven't already taken a bonus action this turno Vou can't cast another spell during the same turn, except for a cantrip with a casting time of I action.
+REACTIONS Some spells can be cast as reactions. These spells take a fraction of a second to bring about and are cast in response to some event. If a spell can be cast as a reaction, the spell description tells you exactly when you can do sO.
+LONGE R CASTING TIMES Certain spells (including spells cast as rituais) require more time to cast: minutes or even hours. When you cast a spell with a casting time longer than a single action or reaction, you must spend your action each turn casting the spell, and you must maintain your concentration while you do so (see "Concentration" below). ]f your concentration is broken, the spell fails, but you don't expend a spell slot. ]f you want to try casting the spell again, you must start over.
+RANGE
+The target of a spell must be within the spell's range. For a spelllike magic missile, the target is a creature. For a spelllike firebaJl, the target is the point in space where the ball of fire erupts.
+Most spells have ranges expressed in feet. Some spells can target only a creature (including you) that you touch. Other spells. such as the shield spell, affect only you. These spells have a range of self.
+Spells that create cones or lines of effect that originate from you also have a range of self, indicating that the origin point af the spell's effect must be yau (see "Areas af Effect" later in the this chapter).
+== PAGE 204
+Once a spell is cast, its effects aren't limited by its range, unless the spell's description says otherwise.
+COMPONENTS
+A spell's components are the physical requirements you must meet in order to cast it. Each spell's description indicates whether it requires verbal (V), somatic (S), or material (M) components. Ifyou can't provide one or more of a spell's components, you are unable to cast the spell.
+VERBAL (V)
+Most spells require the chanting of mystic words. The words themselves aren't the source of the spell's power; rather, the particular combination of sounds, with specific pitch and resonance, sets the threads of magic in molion. Thus, a character who is gagged or in an area of silence, such as one created by the siJence spell, can't cast a spell with a verbal component.
+SOMATIC (S) Spellcasting gestures might include a forceful gesticulation or an intricate set of gestures. If a spell requires a somalic component, the caster must have free use of at least one hand to perform these gestures.
+MATERIAL (M) Casting some spells requires particular objects, specified in parentheses in the component entry. A character can use a component pouch or a speIlcasting focus (found in chapter 5) in place of the components specified for a spell. But if a cost is indicated for a component, a character must have that specific component before he or she can cast the spell.
+If a spell states that a material component is consumed by the spell, the caster must provide this component for each casting of the spell.
+A spellcaster must have a hand free to access these components, but it can be the same hand that he or she uses to perform somatic components.
+DURATION
+A spell's duration is the length of time the spell persists. A duration can be expressed in rounds, minutes, hours, or even years. Some spells specify that their effects last until the spells are dispelled or destroyed.
+INSTANTANEOUS Many spells are instantaneous. The spell harms, heals, creates, or alters a creature or an object in a way that can't be dispelled, beca use its magic exists only for an instant.
+CONCENTRATION Some spells require you to maintain concentration in order to keep their magic active. If you lose concentration, such a spell ends.
+If a spell must be maintained with concentralion, that fact appears in its Duration entry, and lhe spell specifics how long you can concentrate on it. Voucan end concentration at any time (no action required).
+••
+4
+THE SCHOOLS OF MAGIC
+Academies of magic group spells into eight categories called
+schools of magic. Scholars, particularly wizards, apply these categories to ali spells, believing that ali magic functions in essentially the same way, whether it derives from rigorous study ar is bestowed by a deity.
+The schools of magic help describe spells; they have no rules oftheir own, although some rules refer to the schools.
+Abjuration spells are protective in nature, though some of them have aggressive uses. They create magical barriers, negate harmful effects, harm trespassers, ar banish creatures to other planes of existence.
+Conjuration spells involve the transportation of objects and creatures from one location to another. Some spells summon creatures ar objects to the caster's side, whereas others allow the caster to teleport to another location. Some conjurations create objects or effects out of nothing. Divinalion spells reveal information, whether in the form of secrets long forgoUen, glimpses of the future, the locations of hidden things, the truth behind illusions, ar visions of dislanl people or places.
+Enchanlmenl spells affecl lhe minds of olhers, influencing ar controlling lheir behavior. Such spells can make enemies see lhe casler as a friend, force crealures lo lake a course of aclion, ar even conlrol anolher crealure like a puppet.
+Evocalion spells manipulate magical energy lo produce a desired eITect. Some call up blasts offire ar lighlning. Olhers channel posilive energy to heal wounds.
+JIIusion spells deceive lhe senses ar minds of olhers. They cause people lo see lhings lhal are nol lhere, lo miss lhings lhat are there, to hear phanlom noises, ar lo remember lhings lhal never happened. Some illusions creale phanlom images lhal any creature can see, but lhe mosl insidious illusions planl an image direclly in lhe mind of a crealure.
+Necromancy spells manipulale the energies oflife and dealh. Such spells can granl an exlra reserve oflife force, drain the life energy from anolher crealure, create the undead, ar even bring the dead back to life.
+Creating the undead lhrough lhe use of necromancy spells such as animate dead is not a good acl, and only evil caslers use such spells frequenlly.
+Transmulalion spells change lhe properties of a crealure, object, ar environmenl. They mighl lum an enemy inlo a harmless creature. bolsler the slrength of an ally,make an object move aI the casler's command, ar enhance a crealure's innale healing abililies lo rapidly recover from injury.
+••
+•••
+Normal activity, such as moving and attacking, doesn't interfere with concentration. The following factors can break concentration:
+Casting another speIl that requires concentration. Vou lose concentration on a spell ifyou cast another spell that requires concentration. Vou can't concen- trate on two spells at once. Taking damage. Whenever you take damage while you are concentrating on a spell, you must make a
+Constitution saving throw to maintain your concentra- tion. The DC equals 10 or half the damage you take, whichever number is higher.lfyou take damage from multiple sources, such as an arrow and a dragon's breath, you make a separate saving throw for each source of damage. Being incapacilated or kilIed. Vou lose concentration on a spell if you are incapacitated or ifyou die.
+PART 3 I SrF.l LCASTI NG
+203
+== PAGE 205
+The DM might also decide that certain environmental phenomena, such as a wave crashing over you while you're on a storm-tossed ship, require you to succeed on a DC 10 Constitution saving throw to maintain concentration on a spell.
+TARGETS
+A typical spell requires you to pick one or more targets
+to be affected by the spell's magic. A spell's description tells you whether the spell targets creatures, objects, or a point of origin for an area of effect (described below).
+Unless a spell has a perceptible effect, a creature might not know it was targeted by a spell at alI. An effect like crackling lightning is obvious, but a more subtle effect, such as an attempt to read a creature's thoughts, typically goes unnoticed, unless a spell says otherwise.
+A CLEAR PATH TO THE TARGET To target something, you must have a clear path to it, so it can't be behind total cover.
+lf you place an area of effect at a point that you can't see and an obstruction. such as a wall, is between you and that point, the point of origin comes into being on the near side of that obstruction.
+TARGETING YOURSELF lf a spell targets a creature of your choice, you can choose yourself, unless the creature must be hostile or speciticallya creature other than you. lf you are in the area of effect of a spell you cast, you can target yourself.
+AREAS OF EFFECT
+Spells such as burning hands and cone of cald cover an area, allawing them to affect multiple creatures at ance. A spell's description specities its area af effect, which typically has ane of tive different shapes: cone, cube, cylinder, line, ar sphere. Every area of effect has a paint of origin, a locatian fram which the spell's energy erupts. The roles for each shape specify how yau
+PART 3 I SPELLCASTINO
+204
+pasition its point of origino Typically, a point of origin is a point in space, but some spells have an area whose origin is a creature or an object. A spell's effect expands in straight lines fram the point of origino If no unblocked straight line extends from the point of origin to a location within the area of effect, that location isn't included in the spell's area. To block one of these imaginary lines, an obstruction must provi de total cover, as explained in chapter 9.
+CONE A cone extends in a direction you choose fram its point af origino A cone's width at a given point along its length is equal to that point's distance from the point of origino A cone's area of effect specities its maximum length.
+A cone's point of origin is not included in the cone's area of effect, unless you decide otherwise.
+CUBE Vou select a cube's point of origin, which lies anywhere on a face of the cubic effect. The cube's size is expressed as the length of each side.
+A cube's point of origin is not included in the cube's area of effect, unless you decide otherwise.
+CYLINDER A cylinder's point of origin is the center of a circle of a particular radius, as given in the spell description. The circle must either be on the graund or at the height of the spell effect. The energy in a cylinder expands in straight lines from the point of origin to the perimeter of the circle, forming the base of the cylinder. The spell's effect then shoots up fram the base or down fram the top, to a distance equal to the height of the cylinder.
+A cylinder's point of origin is included in the cylinder's area of effect.
+== PAGE 206
+4 •• LINE Aline extends from its point of origin in a straight path up to its length and covers an area defined by its width. A line's point of origin is not included in the line's area of effect, unless you decide otherwise.
+SPHERE Vou select a sphere's point of origin, and the sphere extends outward from that point. The sphere's size is expressed as a radius in feet that extends from the point.
+A sphere's point of origin is included in the sphere's area of effect.
+SAVING THROWS
+Many spells specify that a target can make a saving throw to avoid some or ali of a spell's effects. The spell specifies the ability that the target uses for the save and what happens on a success or failure. The De to resist one of your spells equals 8 + your spellcasting ability modifier + your proficiency bonus + any special modifiers.
+ATTACK ROLLS
+Some spells require the caster to make an attack roll to determine whether the spell effect hits the intended target. Your attack bonus with a spell attack equals your spellcasting ability modifier + your proficiency bonus. Most spells that require attack rolls involve ranged attacks. Remember that you have disadvantage on a ranged attack roll if you are within 5 feet of a hostile creature that can see you and that isn't incapacitated (see chapter 9).
+COMBINING MAGICAL EFFECTS
+The effects of different spells add together while the durations of those spells overlap. The effects of the same spell cast multi pie times don't combine, however. lnstead, the most potent effect-such as the highest bonus-from those castings applies while their durations overlap. For example, if two clerics cast bless on the same target, that character gains the spell's benefit only once; he or she doesn't get to roll two bonus dice.
+lHE WEAVE OF MAGIC
+lhe worlds within the D&D multiverse are magical places. Aliexistence is suffused with magical power, and potential energy lies untapped in every rock, stream, and living creature, and even in the air itself. Raw magic is the stuff of creation, the mute and mindless will of existence, permeating every bit of malter and present in every manifestation of energy throughout the multiverse. Mortais can't directly shape this raw magic. Instead, they make use of a fabric of magic, a kind of interface between the will of a spellcaster and the stuff of raw magic. lhe spellcasters of the Forgotten Realms call it the Weave and recagnize its essence as the goddess Mystra, but casters have varied ways of naming and visualizing this interface. Sy any name, without the Weave, raw magic is locked away and inaccessible;the most powerful archmage can't light a candle with magic in an area where the Weave has been tom. Sut surrounded by the Weave, a spellcaster can shape lightning to blast foes, transport hundreds of miles in the blink of an eye, or even reverse death itself.
+Ali magic depends on the Weave, though different kinds of magic access it in a variety of ways. lhe spells of wizards, warlocks, sorcerers, and bards are commonly called arcane magic. lhese spells rely on an understanding-Iearned or intuitive-of the workings of the Weave. lhe caster plucks directly at the strands of the Weave to create the desired effect. Eldritch knights and arcane tricksters also use arcane magic. lhe spells of derics, druids, paladins, and rangers are called divine magic. lhese spellcasters' access to the Weave is mediated by divine power-gods, the divine forces of nature, or the sacred weight of a paladin's oath.
+Whenever a magic effect is created, the threads of the Weave intertwine, twist, and fold to make the effect possible. When characters use divination spells such as detect magic or identify, they glimpse the Weave. A spell such as dispel magic smooths the Weave. Spells such as antimagic field rearrange the Weave 50 that magic fiows around, rather than through, the area affected by the spell. And in places where the Weave is damaged or tom, magic works in unpredictable ways-or not at alI.
+== PAGE 207
+== PAGE 291
+ApPENDIX A: CONDITIONS
+ONDITIONS ALTER A CREATURE'S CAPABIUTlES IN a variety of ways and can arise as a result of a spell, a class feature, a monster's attack, or other effect, Most conditions, such as blinded, are impairments, but a few, such as invisible, can be advantageous, A condition lasts either until it is countered (the prone condition is countered by standing up, for example) or for a duration specified by the effect that imposed the condition,
+If multipie effects impose the same condition on a creature, each instance of the condition has its own duration, but the condition's effects don't get worse, A creature either has a condition or doesn't.
+The following definitions specify what happens to a creature while it is subjected to a condition,
+BUNDED
+A blinded creature can't see and automatically fails any ability check that requires sight. Atlack rolls against the creature have advantage. and
+the creature's atlack ralls have disadvantage,
+CHARMED
+A charmed creature can't attack the charmer or target the charmer with harmful abilities or magical effects,
+The charmer has advantage on any ability check to interact socially with the creature,
+DEAFENED • A deafened creature can't hear and automatically fails any ability check that requires hearing,
+FRIGHTENED
+A frightened creature has disadvantage on ability checks and attack rolls while the source of its fear is within line of sight. The creature can't willingly move closer to the source of its fear,
+GRAPPLED
+A grappled creature's speed becomes O,and it can't benefit from any bonus to its speed. The condition ends if the grappler is incapacitated (see the condition), The condition also ends if an effect removes the grappled creature fram the reach of the grappler or grappling effect,such as when a creature is hurled away by the thunderwave spell.
+INCAPACITATED
+An incapacitated creature can't take actions or
+reactions.
+== PAGE 292
+INVISIBLE
+An invisible creature is impossible to see without the aid of magic or a special sense. For the purpose of hiding, the creature is heavily obscured. The crea- ture's location can be detected by any noise it makes or any tracks it leaves. Attack rolls against the creature have disadvantage, and the creature's attack rolls have advantage.
+PARALYZED
+A paralyzed creature is incapacitated (see the condi- tion) and can't move or speak. The creature aulomatically fails Strength and Dexterity saving throws. Attack rolls against the creature have advantage. Any attack that hits the creature is a criticai hit if the attacker is within 5 feet of the creature.
+PETRIFIED
+A petrified creature is transformed, along with any nonmagical object it is wearing or carrying, into a solid inanimate substance (usually stone). Its weight increases by a factor of ten, and it ceases aging. The creature is incapacitated (see the condition), can't move or speak, and is unaware of its surroundings. Attack rolls against the creature have advantage. The creature automatically fails Strength and
+Dexterity saving throws. The creature has resistance to ali damage. The creature is immune to poison and disease, although a poison or disease already in its system is suspended, not neutralized.
+INVISIBLE
+DEAFENEO
+•• EXHAUSTION
+•••
+Some special abilities and environmental hazards, such as starvation and the long-term effects offreezing or scorching temperatures, can lead to a special condition called exhaustion. Exhaustion is measured in six leveis. An effect can give a creature one or more leveis Df exhaustion, as specified in the effect's description.
+Levei Elfeel 1 Disadvantage on ability checks 2 Speed halved 3 Disadvantage on attack rolls and saving throws 4 Hit point maximum halved 5 Speed reduced to O 6 Death
+If an already exhausted creature suffers another effeet that causes exhaustion, its current levei af exhaustion increases by the amount specified in the effect's description. A creature suffers the effect ofits current levei of exhaustion as well as alllower leveis. For example, a creature suffering levei 2 exhaustion has its speed halved and has disadvantage on ability checks. An effect that removes exhaustion reduces its levei as specified in the effect's description, with ali exhaustion effects ending if a creature's exhaustion levei is reduced below 1.
+Finishing a long rest reduces a creature's exhaustion levei by 1, provided that the creature has also ingested some food and drink.
+APPENDIX A. CONDITIONS
+== PAGE 293
+PorSONED
+A poisoned creature has disadvantage on attack rolls and ability checks.
+PRONE
+A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition. The creature has disadvantage on attack rolls. An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage.
+RESTRAINED
+A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed. Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage. The creature has disadvantage on Dexterity saving throws.
+STUNNED
+A stunned creature is incapacitated (see the condition), can't move, and can speak only falteringly. The creature automatica11y fails Strength and Dexterity saving throws. Attack ro11sagainst the creature have advantage.
+UNCONSCIOUS
+An unconscious creature is incapacitated (see the condition), can't move or speak, and is unaware of its surroundings The creature drops whatever it's holding and fa11s prone. The creature automatica11y fails Strength and Dexterity saving throws. Attack ro11sagainst the creature have advantage. Any altack that hits the creature is a criti. cal hit if the attacker is within 5 feet of the creature.
+UNCONSCIOUS
+APPENDIX A I CONDITIONS
+PRONE
+ReSTRAINEO
+o• •
+• •• o
+o ()
+STUNNEO
+== PAGE 294
+ApPENDIX B: GODS OF THE MULTIVERSE
+ELIGION ISAN IMPORTANT PART OF LIFE IN
+THE worlds of the D&D multiverse. When gods walk the world, clerics channel divine power, evil cults perform dark sacrifices in subterranean lairs, and shining paladins stand Iike beacons against the darkness, it's hard to be ambivalent about the deities and deny thei r existence. Many people in the worlds of D&D worship different gods at different times and eircumstances. People in the Forgotten Realms, for example. might pray to Sune for luck in love, make an offering to Waukeen before heading to the market, and pray to appease Talos when a severe storm blows in-ali in the same day. Many people have a favorite among the gods, one whose ideais and teachings they make their own. And a few people dedicate themselves entirely to a single god, usually serving as a priest or champion of lhat god's ideais.
+Your DM determines which gods, if any, are worshiped in his or her campaign. From among the gods available, you can choose a single deity for your character to serve, worship, or pay Iip service to. ar you can pick a few that your character prays to most often. ar just make a mental note of lhe gods who are revered in your DM's campaign so you can invoke their names when appropriate. ]f you're playing a deric or a character with the Acolyte background, decide which god your deity serves or served, and consider the deity's suggested domains when selecting your character's domain.
+D&D PANTHEONS
+Each world in the D&D multiverse has its own pantheons of deities, ranging in size from the teeming pantheons of the Forgotten Realms and Greyhawk to the more focused religions of Eberron and Dragonlance. Many of the nonhuman races worship the same gods on different worlds-Moradin, for example, is revered by dwarves of the Forgotten Realms, Greyhawk, and many other worlds.
+THE FORGOTTEN REALMS Dozens of deities are revered, worshiped, and feared throughout the world of the Forgotten Realms. At least thirly deities are widely known across the Realms, and many more are worshiped locally, by individual tribes, small cults, or certain sects of larger religious tem pies.
+•••
+"""THE lIFE ANO DEATH DOMAINS
+Many deities in this section suggest the Life domain, particularly if they are dosely associated with healing, protection, childbirth, nurturing, ar fertility. As described in the chapter 3, though, the Life domain is incredibly broad, and a deric of any non-evil deity can choose il. A number of other deities, mostly evil ones, suggest the Death domain, which is detailed in the Dungeon Mas!er's Cuide. Most derics who choose this domain are evil N PCs, but if you want to worship a god af death, consult your Dungeon Master . ••
+••
+GREYHAWK The gods of Greyhawk come from at least four different pantheons, representing the faiths of the various ethnic groups that populated lhe continent of Oerik over the ages. As a result, there's a great deal of overlap in lheir portfolios: Pelor is the Flan god of the sun and Pholtus is the Oeridian sun god, for example.
+DRAGONLANCE The gods of the world of Krynn are three families: seven gods of good headed by Paladine and Mishakal, seven of neutrality headed by Gilean, and seven of evil headed by Takhisis and Sargonnas. These deities have been called by many different names and held in varying leveis of esteem by different peoples and cultures through the world's history, but they are the only gods of this world- their place fixed in the stars as constellations.
+EBERRON The world of Eberron has many different religions, but the most important revolves around a pantheon called the Sovereign Host and their malign shadow, the Dark Six. The gods of the Sovereign Host are thought to have dominion over every aspect of existence, and to speak with a unified voice. But the Dark Six are the primitive, bloody, and cruel gods who offer a dissenting voice. Eberron's other religions are very different from the traditional D&D pantheons. The monotheistic Church of the Silver Flame is devoted to fighting against evil in the world, but plagued by corruption in its own ranks. The philosophy of the Blood of Vol teaches that divinity Iies within ali mortal beings and reveres the undead who have secured lhat immortality. Various mad cults are devoted to the demons and horrors imprisoned in Eberron's Underdark (called Khyber, lhe Dragon Below). The followers of the Path of Light believe that the world is heading toward a glorious future where the shadows that cloud this world will be transformed into Iight. And two relaled nations of e1ves revere their ancestral spirits: lhe Undying Court, preserved as spirits or even undead forms, and the glorified Spirits of the Past, the great heroes of aneient wars.
+NONHUMAN DEITIES Certain gods closely associated with nonhuman races are revered on many different worlds, though not always in the same way. The nonhuman races of the Forgotten Realms and Greyhawk share these deities.
+Nonhuman races often have whole pantheons of their own. Besides Moradin, for example, the dwarf gods include Moradin's wife, Berronar Truesilver, and a number of other gods thought to be their children and grandchildren: Abbathor, Clangeddin Silverbeard, Dugmaren Brightmantle, Dumathoin, Gorm Gullhyn, Haela Brightaxe, Marthammor Duin, Sharindlar, Thard Harr, and Vergadain. Individual dans and kingdoms of dwarves might revere some, ali, or none of these deities, and some have other gods unknown (or known by other names) to outsiders.
+APPENOIX B I CO os OF THE MULTIVERSE 293
+== PAGE 295
+DEITIES OF THE FORGOTTEN REALMS
+Deity
+Alignment
+Suggested Domains
+Auril, goddess of winter
+NE
+Nature, Tempest
+Azuth, god of wizards
+Knowledge
+LN
+LE
+Bane, god of tyranny
+War
+Beshaba, goddess of misfortune
+CE NE
+Trickery
+Bhaal, god of murder
+Death
+Chauntea, goddess of agriculture
+Life
+NG
+Cyric, god of lies
+CE
+Trickery
+Deneir, god ofwriting
+Knowiedge
+NG NG
+Eldath, goddess of peace
+Life, Nature
+Gond, god of craft
+N
+Knowledge
+Helm, god of protection
+Life, Light
+LN
+limater, god of endurance
+Life
+LG
+Kelemvor, god of the dead
+Death
+LN
+Lathander, god of birth and renewal
+Life, Light
+NG CN CG
+Leira, goddess of i1lusion
+Trickery
+L1iira, goddess of joy
+Life
+LE
+Loviatar, goddess of pain
+Death
+Malar, god of the hunt
+CE CN
+Nature
+Mask, god of thieves
+Trickery
+Mielikki, goddess of forests
+Nature
+NG NG
+Milil, god of poetry and song
+Light
+Myrkul, god of death
+NE NG
+Death
+Mystra, goddess of magic
+Knowledge
+Oghma, god of knowledge
+N
+Knowledge
+Savras, god of divination and fate
+Knowledge
+LN CG
+SelOne, goddess of the moon
+Knowledge, Life
+NE
+Shar, goddess of darkness and 1055
+Death, Trickery
+Silvanus, god of wild nature
+Nature
+N CG
+Sune, goddess of love and beauty
+Life, Light
+Talona, goddess of disease and poison
+CE
+Death
+Talos, god of storms
+CE
+Tempest
+Tempus, god of war
+War
+N
+Torm, god of courage and self.sacrifice
+War
+LG CG
+Tymora, goddess of good fortune
+Trickery
+Tyr, god of justice
+War
+LG
+Umberlee, goddess of the sea
+CE
+Tempest
+Waukeen, goddess of trade
+Knowledge, Trickery
+N
+APPEN[)IX B i OODS OF TIIE MULTIVERSE
+294
+Symbol
+Six.pointed snowflake
+Left hand pointing upward, outlined in fire
+Upright black right hand, thumb and fingers together
+Black antlers
+Skull surrounded bya ring of blood droplets
+Sheaf of grain or a blooming rose over grain
+White jawless skull on black or purple sunburst
+Lit candle above an open eye
+Waterfall plunging into still pool
+Toothed cog with four spokes
+Staring eye on upright left gauntlet
+Hands bound at the wrist with red cord
+Upright skeletal arm holding balanced scales
+Road traveling into a sunrise
+Point.down triangle containing a swirl of mist
+Triangle of three six.pointed stars
+Nine.tailed barbed scourge
+Clawed paw
+Black mask
+Unicorn's head
+Five.stringed harp made of leaves
+White human skull
+Orcle af seven stars, or nine stars encircling a
+flowing red mist, or a single star
+Blank scroll
+Crystal ball containing many kinds of eyes
+Pair of eyes surrounded by seven stars
+Black disk encircled with a border
+Oak leaf
+Face of a beautiful red.haired woman
+Three teardrops on a triangle
+Three lightning bolts radiating from a central point
+Upright flaming sword
+White right gauntlet
+Face.up coin
+Balanced scales resting on a warhammer
+Wave curling left and right
+Upright coin with Waukeen's profile facing left
+\
+== PAGE 296
+Deity Alignment Suggested Domains Symbol
+Beory, goddess of nature N Nature Green disk
+Boccob, god of magic N Knowledge Eye within a pentagram
+Ce[estian, god of stars and wanderers N Knowledge Arc of seven stars inside a cirele
+Ehlonna, goddess of woodlands NG Life, Nature Unicorn horn
+Erythnul, god of envy and slaughter CE War Blood drop
+Fharlanghn, god ofhorizons and travei NG Know[edge, lrickery Cirele crossed by a curved horizon line
+Heironeous, god of chivalry and valor LG War Lightning bolt
+Hextor, god of war and discord LE War Six arrows facing downward in a fan
+Kord, god of athletics and sport CG lempest, War Four spears and four maces radiating out
+Incabulos, god of plague and famine NE Death Reptilian eye with a horizontal diamond
+Istus, goddess of fate and destiny N Know[edge Weaver's spindle with three strands
+luz, god of pain and oppression CE Death Grinning human skull
+Nerull, god of death NE Death Skull with either a sickle or a scythe
+Obad.Hai, god of nature N Nature Oak leaf and acorn
+Olidammara, god of revelry CN lrickery Laughing mask
+Pelor, god ofthe sun and hea[ing NG Life, Light Sun
+Pholtus, god of [ight and law LG Light Silver sun or fu[1 moon partia[ly eelipsed bya
+Ralishaz, god of illluck and insanity CN Trickery Three bone fate.casting sticks
+Rao, god of peace and reason LG Know[edge White heart
+St. Cuthbert, god of common sense and zeal LN Knowledge Cirele at the center of a starburst of [ines
+lharizdun, god of eterna[ darkness CE Trickery Dark spiral or inverted ziggurat
+Trithereon, god ofliberty and retribution CG War lriskelion
+Ulaa, goddess of hills and mountains LG Life, War Mountain with a cirele at its heart
+Vecna, god of evil secrets NE Knowledge Hand with eye in the paim
+Wee las, goddess of magic and death LN Death, Knowledge Red skull in front of fireba[1
+lhe Gods of Good Alignment Suggested Domains Symbol
+Paladine, god of rulers and guardians LG War Silver triangle
+Branchala, god of music NG Light Bard's harp
+Habbakuk, god of animal rife and the sea NG Nature, Tempest Blue bird
+Kiri.Jolith, god ofhonor and war LG War Bison's horns
+Majere, god of meditation and order LG Knowledge Copper spider
+Mishakal, goddess of healing LG Knowledge, Life B[ue infinity sign
+Solinari, god of good magic LG no c1erics White circle or sphere
+lhe Gods of Neutrality Alignment Suggested Domains Symbol
+Gilean, god ofknowledge N Knowledge Open book
+Chis[ev, goddess of nature N Nature Feather
+Reorx, god of craft N Know[edge Forging hammer
+Shinare, goddess of wea[th and trade N Knowledge, Trickery Griffon's wing
+Sirrion, god offire and change N Nature Mu[ti.colored fire
+Zivilyn, god of wisdom N Knowledge Great green or gold tree
+Lunitari, goddess of neutral magic N no c1erics Red circ[e or sphere
+lhe Gods of Evil Alignment Suggested Domains Symbol
+Takhisis, goddess of night and hatred LE Death B[ack crescent
+Chemosh, god of the undead LE Death Ye[low skull
+Hiddukel, god oflies and greed CE Trickery Broken merchant's scales
+Morgion, god of disease and secrecy NE Death Hood with two red eyes
+Sargonnas, god ofvengeance and fire LE War Sty[ized red condor
+Zeboim, goddess of the sea and storms CE Tempest Turtle shell
+Nuitari, god of evil magic LE no derics Black cirele or sphere
+DElllES OF GREYHAWK
+DElllES OF DRAGONLANCE
+from a central point
+smaller crescent moon
+APPENDIX B I GODS OF THE MULTI" ERSE 295
+== PAGE 297
+The Sovereign Hosl Alignmenl Suggesled Domains Symbol
+Arawai, goddess offerlilily NG Life, Nalure Sheaf of wheallied wilh green ribbon Aureon, god oflaw and knowledge LN Knowledge Open lome Balinor, god ofbeasls and lhe hunl N Life, Nalure Pair of anllers Boldrei, goddess of communily and home LG Life Fire in a slone hearlh Doi Arrah, goddess of sunlighl and honor LG Lighl, War Rising sun
+Doi Dorn, god of slrenglh aI arms CG War Longsword crossed over a shield Kol Korran, god of Irade and weallh N Trickery Nine-sided gold coin
+Olladra, goddess of good forlune NG Life, Trickery Domino Onalar, god of crafl NG Knowledge Crossed hammer and tongs
+The Dark Si. Alignmenl Suggesled Domains Symbol
+The Devourer, god of nature's wralh NE Tempest Bundle of five sharpened bones
+The Fury, goddess ofwralh and madness NE War Winged wyrm wilh woman's head and
+The Keeper, god of greed and dealh NE Death Dragonshard stone in the shape of a fang
+The Mockery, god of violence and treachery NE War Five blood-spatlered tools
+The Shadow, god of dark magic CE Knowledge Obsidian tower The Traveler, deity of chaos and change CN Knowledge, Trickery Four crossed, rune-inscribed bones
+Olher Failhs of Eberron Alignmenl Suggesled Domains Symbol
+The Silver Flame, deily of protection and good LG Life, Light, War Flame drawn on silver or molded from silver
+The Blood ofVol, philosophy ofimmortality LN Death, Life Slylized dragon skull on red teardrop gem
+Cults of the Dragon Below, deities of madness NE Trickery Varies
+The PaI h of Light, philosophy of light and LN Life, Lighl Brilliant cryslal
+The Undying Courl, elven ancestors NG Knowledge, Life Varies
+The Spirits of the Past, elven ancestors CG War Varies
+Deily Alignmenl Suggesled Domains Symbol
+Bahamut, dragon god of good LG Life, War Dragon's head in profile
+Blibdoolpoolp, kuo-toa goddess NE Death Lobster head or black pearl
+Corellon Larethian, elf deity of art and magic CG Light Quarter moon or starburst
+Deep Sashelas, elf god of the sea CG Nature, Tempest Dolphin
+Eadro, merfolk deity ofthe sea N Nature, Tempest Spiral design
+Gari Glitlergold, gnome god oflrickery and wiles LG Trickery Gold nugget
+Grolantor, hill giant god of war CE War Wooden c1ub
+Gruumsh, ore god of storms and war CE Tempest, War Unblinking eye
+Hruggek, bugbear god ofviolence CE War Morningstar
+Kurtulmak, kobold god of war and mining LE War Gnome skull
+Laogzed, troglodyte god ofhunger CE Death Image ofthe lizardjload god
+Lolth, drow goddess of spiders CE Trickery Spider
+Maglubiyel, goblinoid god of war LE War Bloodyaxe
+Moradin, dwarf god of crealion LG Knowledge Hammer and anvil
+Rillifane Rallathil, wood elf god of nature CG Nature Oak
+Sehanine Moonbow, elf goddess of the moon CG Knowledge Crescent moon
+Sekolah, sahuagin god of lhe hunt LE Nature, Tempesl Shark
+Semuanya, lizardfolk deity of survival N Life Egg
+Skerrit, centaur and satyr god of nature N Nature Oak growing from acorn
+Skoraeus Stonebones, god of stone gianls and arl N Knowledge Slalactite
+Surlur, god offire giants and craft LE Knowledge, War Flaming sword
+Thrym, god of frost giants and strength CE War White double-bladed axe
+Tiamat, dragon goddess of evil LE Trickery Dragon head with five claw marks Yondalla, halfling goddess of ferlility and protection LG Life Shield
+DEITIES OF EBERRON
+and undeath
+self-improvemenl
+NONHUMAN DEITIES
+296 APPEND1X B I GODS or THE MU LTIVERSE
+upper body
+== PAGE 298
+FANTASy-HISTORICAL PANTHEONS
+The Celtic, Egyptian, Greek, and Norse pantheons are fantasy interpretations of historical religions from our world's ancient times. They include deities tha! are most appropriate for use in a 0&0 game, divorced from their historical context in the real world and united into pantheons that serve the needs of the game.
+THE CELTlC PANTHEON It's said that something wild lurks in the heart of every soul, a space that thrills to the sound of geese calling aI night, to the whispering wind through the pines, to the unexpected red of mistletoe on an oak-and it is in this space that the Celtic gods dwell. They sprang from the brook and stream, their might heighlened by lhe strength of the oak and lhe beauty of the woodlands and open moor. When the first forester dared put a name to the face seen in the bole of a tree or the voice babbling in a brook, these gods forced themselves into being. The Celtic gods are as often served by druids as by c1erics. for they are c10sely aligned with the forces of nature lhat druids revere.
+THE GREEK PANTHEON The gods of Olympus make lhemselves known wilh the gentle lap of waves against the shores and lhe crash of the thunder among the c1oud-enshrouded peaks. The thick boar-infested woods and the sere, olive-covered hillsides hold evidence of their passing. Everyaspect of nature echoes with their presence, and they've made a place for themselves inside the human hearl, 100.
+THE EGYPTIAN PANTHEON These gods are a young dynasty of an ancienl divine family, heirs to the rulership of lhe cosmos and lhe mainlenance of the divine principie of Ma'al-lhe fundamental order of lrulh, juslice, law, and order lhal puts gods, mortal pharaohs, and ordinary men and women in lhcir logical and rightful place in lhe universe.
+The Egyptian panlheon is unusual in having lhree gods wilh the Dealh domain of differenl alignmenls. Anubis is lhe lawful neulral god of lhe aflerlife, who
+== PAGE 299
+judges lhe souls of lhe dead. Set is a chaotic evil god of murder, perhaps besl known for killing his brother Osiris. And Nephlhys is a chaolic good goddess of mourning. Thus, allhough most c1erics of lhe Dealh domain (found in lhe Dungeon Master's Cuide) are villainous characlers, c1erics who serve Anubis or Nephlhys need nol be.
+THE NORSE PANTHEON Where lhe land plummels from the snowy hills inlo lhe icy fjords below, where lhe longboals draw up on lo lhe beach, where the glaciers flow forward and relreal wilh every fali and spring-lhis is lhe land of the Vikings, the home of lhe Norse panlheon. It's a brulal clime, and one lhal calls for brulalliving. The warriors of the land have had lo adapl lo lhe harsh condilions in order lO survive, but lhey haven't been 100 lwisled by
+CELTIC DEITIES
+Deity
+Alignment
+CG
+The Daghdha, god of wealher and crops Arawn, god oflife and dealh
+NE NG
+Belenus, god of sun, light, and warmth
+Briganlia, goddess of rivers and livestock Diancecht, god of medicine and healing
+NG
+LG
+Dunatis, god of mountains and peaks Goibhniu, god of smiths and healing
+N
+NG CN
+Lugh, god of arts, travei, and commerce
+Manannan mac Lir, god of oceans and sea creatures
+LN
+Math Mathonwy, god of magic Morrigan, goddess ofbattle
+NE
+CE
+Nuada, god of war and warriors Oghma, god of speech and writing
+N NG
+Silvanus, god of nature and forests
+N
+GREEK DEITlES
+Deity
+Alignment
+Zeus, god of the sky, ruler of the gods
+N CG CG
+Aphrodite, goddess of love and beauty Apollo, god of light, music, and healing
+CE NG
+Ares, god of war and strife Artemis, goddess ofhunting and childbirth Athena, goddess of wisdom and civilization
+LG NG CN
+Demeter, goddess of agriculture Dionysus, god of mirth and wine Hades, god ofthe underworld
+LE
+Hecale, goddess of magic and the moon Hephaestus, god of smithing and craft
+CE
+NG CN CG CG NG
+Hera, goddess of marriage and intrigue Hercules, god of strength and adventure
+Hermes, god cf travei and commerce Hestia, goddess of home and family Nike, goddess of victory Pan, god of nature Poseidon, god of the sea and earthquakes Tyche, goddess of good fortune
+LN CN CN
+N
+APPENDlX B I GOuS OFTHE MULTIVERSE
+lhe needs of lheir environment. Given lhe necessity of raiding for food and wealth, il's surprising lhe mortais lurned out as well as lhey did. Their powers reflecl the need lhese warriors had for slrong leadership and decisive action. Thus, lhey see lheir deities in every bend of a river, hear them in lhe crash of lhe thunder and lhe booming of lhe glaciers, and smell them in lhe smoke of a burning longhouse. The Norse pantheon includes two main families, the Aesir (deilies of war and destiny) and lhe Vanir (gods of ferlilily and prosperily). Once enemies, these lwo families are now c10sely allied againsl lheir common enemies, the gianls (including lhe gods Surlur and Thrym). Like lhe gods of Greyhawk, gods in different families somelimes have overlap in their spheres of influence: Frey (of lhe Vanir) and Odur (of the Aesir) are both associated with lhe sun, for example.
+Suggested Domains
+Symbol
+Nature, Trickery Life, Death
+Bubbling cauldron or shield
+Black star on gray background Solar disk and standing stones Footbridge Crossed oak and mistletoe branches
+Light Life Life
+Nature Knowledge, Life
+Red sun-capped mountain peak Giant mallet over sword
+Knowledge, Life Nature, Tempest
+Pair of long hands
+Wave of white water on green Staff Two crossed spears
+Knowledge
+War War
+Silver hand on black background Unfurled scroll
+Knowledge Nature
+Summer oak tree
+Suggested Domains
+Symbol
+Fist full of lightning bolts Sea shell
+Tempest
+Light Knowledge, Life, Light War
+Lyre Spear
+Life, Nature
+Bow and arrow on lunar disk
+Knowledge, War Life Life
+Owl
+Mare's head
+Thyrsus (staff tipped with pine cone)
+Death
+Black ram
+Knowledge, Trickery Knowledge Trickery Tempest, War Trickery
+Setting moon Hammer and anvil Fan of peacock feathers Lion's head Caduceus (winged staff and serpents) Hearth Winged woman Syrinx (pan pipes) Trident
+Life War
+Nature Tempest Trickery
+Red pentagram
+== PAGE 300
+Deity Alignment Suggested Domains Symbol
+Re-Horakhty, god ofthe sun, ruler ofthe gods LG Life, Light Solar dísk encírcled by serpent
+Anubis, god of judgment and death LN Death Black jackal
+Apep, god of evil, fire, and serpents NE Trickery Flaming snake
+Bast, goddess of cats and vengeance CG War Cat
+Bes, god of luck and musíc CN Tríckery Image ofthe misshapen deíty
+Hathor, goddess of love, music, and NG Life, Light Horned cow's head with lunar disk
+Imhotep, god of crafts and medicine NG Knowledge Step pyramid
+Isis, goddess of fertilíty and magíc NG Knowledge, Life Ankh and star
+Nephthys, goddess of death and grief CG Death Horns around a lunar dísk
+Osiris, god of nature and the underworld LG Life, Nature Crook and fiail
+Ptah, god of crafts, knowledge, and secrets LN Knowledge Buli
+Set, god of darkness and desert storms CE Death, Tempest, Coiled cobra
+Sobek, god of water and crocodiles LE Nature, Tempest Crocodile head with horns and plumes
+Thoth, god of knowledge and wisdom N Knowledge Ibis
+Deity Alignment Suggested Domains Symbol
+Odin, god ofknowledge and war NG Knowledge, War Watching blue eye
+Aegir, god of the sea and storms NE Tempest Rough ocean waves Balder, god of beauty and poetry NG Life, Light Gem-encrusted silver chalice Forsetí, god ofjustice and law N Light Head of a bearded man
+Frey, god of fertilíty and the sun NG Life, Light Ice-blue greatsword
+Freya, goddess of fertility and love NG Life Falcon
+Frigga, goddess ofbirth and fertility N Life, Light Cat
+Heimdall, god of watchfulness and loyalty LG Light, War Curling musical horn
+Hei, goddess of the underworld NE Death Woman's face, rottíng on one side
+Hermod, god of luck CN Trickery Winged scroll Loki, god of thíeves and trickery CE Trickery Flame
+Njord, god of sea and wind NG Nature, Tempest Gold coin
+Odur, god oflíght and the sun CG Light Solar disk Síf, goddess of war CG War Upraísed sword Skadi, god of earth and mountains N Nature Mountain peak Surtur, god of fire giants and war LE War Flaming sword
+Thor, god of storms and thunder CG Tempest, War Hammer Thrym, god of fire giants and cold CE War White double-bladed axe Tyr, god of courage and strategy LN Knowledge, War Sword Uller, god ofhunting and winter CN Nature Longbow
+ECYPTlAN DEITIEs
+motherhood
+NORSE DEITIES
+J
+f
+Trickery
+APPENOIX B I CO os OF THE MULTIVfRSE
+299
+== PAGE 301
+ApPENDIX c: THE PLANES OF EXISTENCE
+NCREDlBLYVAST lS THE COSMOS OF THE DUNGEONS& DRAGONSgame, which teems with a multitude of worlds as weJl as myriad alternate dimensions of reality, calIed the planes of existence. lt encompasses every world where Dungeon Masters run their adventures, alI within the relatively mundane realm of the Material Plane. Beyond lhat plane are domains of raw elemental matter and energy, realms of pure thought and ethos, the homes of demons and angels, and the dominions of the gods.
+r
+Many spelIs and magic items can draw energy from these planes, summon the creatures that dwelI there, communicate with their denizens, and alIow advenlurers to travei there. As your character achieves greater power and higher leveIs, you might undertake a quest to rescue a friend fram the horrific depths of the Abyss, or find yourself hoisting a tankard with lhe friendly giants of Ysgard. Vou might walk on streets made of solid fire or lest your mettle on a battlefield where lhe falIen are resurrected with each dawn.
+THE MATERIAL PLANE
+The Material Plane is the nexus where the philosophical and elemental forces tha! define the other planes colIide in lhe jumbled existence of mortal life and mundane matter. AlI the worlds of 0&0 exist within the Material Plane, making it the starting point for most campaigns and adventures. The rest of the multiverse is defined in relation to the Material Plane.
+The worlds of the Material Plane are infinitely diverse, for lhey reflect the creative imagination of the DMs who set their games there, as weJl as the players whose heroes adventure there. They include magic-wasled desert planets and island-dotted waler worlds, worlds where magic combines with advanced technology and others trapped in an endless Stone Age, worlds where the gods walk and places they have abandoned.
+POSITIVE PLANE
+OUTER PLANES
+APPENDIX C I THE PLANES OF EXISTENCE
+300
+The best-known worlds in lhe multiverse are lhe ones lha! have been published as official campaign settings for the 0&0 game over the years-Greyhawk, Blackmoor, Dragonlance, the Forgotten Realms, Mystara, Birthright, Dark Sun, and Eberron, among others. Each of these worlds boasts its own cast of heroic adventurers and scheming villains, its own ancient ruins and forgotten artifacts, its own dungeons and its own dragons. But if your campaign takes place on one of these worlds, it belongs to your DM-you mighl imagine it as one of thousands of paralIel versions of the world, which might diverge wildly from the published version.
+MATERIAL ECHOES
+The Material Plane is a richly magical place, and its magical nalure is reflected in the two planes that share its central place in the multiverse. The Feywild and the ShadowfelI are paralIel dimensions occupying the same cosmological space, so they are often calIed echo planes or mirrar planes to the Material Plane. The worlds and landscapes of these planes mirror lhe natural world of the Material Plane but reflect those fealures into different forms-more marvelous and magical in the Feywild, distorted and colorless in the Shadowfell. Where a volcano stands in the Malerial Plane, a mountain topped with skyscraper-sized crystals that glow with internai fire towers in lhe Feywild, and a jagged rock outcrapping resembling a skuJl marks the spot on the Shadowfell.
+The Feywild, also calIed the Plane of Faerie, is a land of soft lights and wonder, a country of little people with great desires, a place of music and death. lt is a realm of eternal twilight, with slow lanterns bobbing in the gentle breeze and huge fireflies buzzing through graves and fields. The sky is alight with the faded colors of lhe setting, or perhaps rising, sun. But, in fact, the sun neve r truly sets or rises; it remains stationary, dusky and low in the sky. Away fram the settled areas ruled by the Seelie Court, lhe land is a tangle of sharp-toothed brambles and syrupy fens-perfect territory for the Unseelie to hunt their prey. Fey creatures, such as those brought to the world by conjure woad/and beings and similar spelIs, dwelI in the Feywild.
+The Shadowfell, also calIed the Plane af Shadaw, is a darkly lighted dimension, a world af black and white where colar has been leached fram everything. lt is a place af taxic darkness that hates the light, where the sky is a black vault with neither sun nor stars.
+••
+••• POSITIVE ANO NEGATIVE PLANES Like a dome above the other planes, the Positive Plane is the source of radianl energy and lhe raw life force lhal suffuses allliving beings, from lhe puny lo lhe sublime, Ils dark refleclion is lhe Negative Plane, lhe source of necrolic energy lhal deslroys lhe Iiving and animales lhe undead . ....•-----------------------..
+== PAGE 302
+BEYOND THE MATERIAL
+Beyond the Material Plane. the various planes of existence are realms of myth and mystery. They're not simply other worlds. but different qualities of being, formed and governed by spiritual and elemental principIes abstracted fram the ordinary world.
+PLANAR TRAVEL
+When adventurers travei into other planes of existence, they are undertaking a legendary journey acrass the thresholds of existence to a mythic destination where they strive to complete their quest. Such a journey is the stuff of legend. Braving the realms of the dead. seeking out the celestial servants of a deity. or bargaining with an efreeti in its home city will be the subject of song and story for years to come.
+TraveI to the planes beyond the Material Plane can be accomplished in two ways: by casting a spell or by using a planar portal.
+SpeJls. A number of spells allow direct or indirect access to other planes of existence. Plane shift and gate can transport adventurers directly to any other plane of existence. with different degrees of precision. Etherealness allows adventurers to enter the Ethereal Plane and traveI fram there to any of the planes it touches-the Shadowfell. the Feywild. or the Elemental Planes. And the astral projection spelllets adventurers praject themselves into the Astral Plane and traveI to the Outer Planes.
+Porta/s. A portal is a general term for a stationary interplanar connection that links a specific location on one plane to a specific location on another. Some portaIs are like doorways, a clear window, or a fog- shrauded passage, and simply stepping through it effects the interplanar traveI. Others are locations- circles of standing stones, soaring towers. sailing ships, or even whole towns-that exist in multiple planes at once or flicker from one plane to another in turno Some are vortices, typically joining an Elemental Plane with a very similar location on the Material Plane. such as the heart of a voleano (leading to the Plane of Fire) or the depths of the ocean (to the Plane of Water).
+TRANSITIVE PLANES
+The Ethereal Plane and the Astral Plane are called the Transitive Planes. They are mostly featureless realms that serve primarily as ways to traveI from one plane to another. Spells such as etherealness and astral projection allow characters to enter these planes and traverse them to reach the planes beyond.
+The Ethereal Plane is a misty, fog-bound dimension that is sometimes described as a great oceano Its shores, called the Border Ethereal. overlap the Material Plane and the lnner Planes, so that every location on those planes has a corresponding location on the Ethereal Plane. Certain creatures can see into the Border Ethereal. and the see invisibility and true seeing spell grunt that ability. Some magical effects also extend fram the Material Plane into the Border Ethereal. particularly effects that use force energy such as forcecage and wall
+of force. The depths of the plane, the Deep Ethereal, are a region of swirling mists and colorful fogs.
+The Astral Plane is the realm of thought and dream. where visitors traveI as disembodied souls to reach the planes of the divine and demonic. It is a great, silvery sea. the same above and below, with swirling wisps of white and gray streaking among motes of light resembling distant stars. Erratic whirlpools of color flicker in midair like spinning coins. Occasional bits of solid matter can be found here, but most of the Astral
+Plane is an endless. open domain.
+INNER PLANES
+The Inner Planes surround and enfold the Material Plane and its echoes, providing the raw elemental substance from which ali the worlds were made. The four Elemental Planes-Ai r, Earth. Fire, and Water- form a ring araund the Material Plane. suspended within the churning Elemental Chaos. At their innermost edges. where they are closest to the Material Plane (in a conceptual if not a literal geographical sense). the four Elemental Planes resemble a world in the Material Plane. The four elements mingle together as they do in the Material
+Plane. forming land. sea. and sky. Farther from the Material Plane. though, the Elemental Planes are both alien and hostile. Here, the elements exist in their purest form-great expanses of solid earth. blazing fire. crystal-clear water, and unsullied air. These regions are little-known. so when discussing the Plane of Fire. for example, a speaker usually means just the border region. At the farthest extents of the Inner Planes, the pure elements dissolve and bleed together into an unending tumult of clashing energies and colliding substance, the Elemental Chaos.
+OUTER PLANES
+If the Inner Planes are the raw matter and energy that makes up the multiverse, the Outer Planes are the direction. thought and purpose for such construction. Accordingly. many sages refer to the Outer Planes as divine planes, spiritual planes. or godly planes, for the Outer Planes are best known as the homes of deities.
+When discussing anything to do with deities, the language used must be highly metaphorical. Their actual homes are not literally "places" at ali, but exemplify the idea that the Outer Planes are realms of thought and spirit. As with the Elemental Planes, one can imagine the perceptible part of the Outer Planes as a sort of border region, while extensive spiritual regions lie beyond ordinary sensory experience.
+Even in those perceptible regions, appearances can be deceptive. Initially. many of the Outer Planes appear hospitable and familiar to natives of the Material Plane. But the landscape can change at the whims of the powerful forces that live on the Outer
+Planes. The desires of the mighty forces that dwell on these planes can remake them completely, effectively erasing and rebuilding existence itself to bettcr fulfill their own needs.
+APPENDlx C I THE PL~NES Df FXISTENCE
+3°1
+== PAGE 303
+Distance is a virtually meaningless concept on the Outer Planes. The perceptible regions of the planes often seem quite small, but they can also stretch on to what seems like infinity. It might be possible to take a guided tour of the Nine Hells, from the first layer to the ninth, in a single day-if the powers of the Hells desire il. Or it could take weeks for travelers to make a grueling trek across a single layer.
+The most well-known Outer Planes are a group of sixteen planes that correspond to the eight alignments (excluding neutrality) and the shades of distinction between them.
+OUTER PLANES
+Alignment
+Outer Plane
+Mount Celestia, the Seven Heavens of
+LG
+NG, LG NG
+Bytopia, the Twin Paradises of
+Elysium, the Blessed Fields of
+NG,CG CG
+The Beastlands, the Wilderness of
+Arborea, the Olympian Glades of
+CN,CG CN
+Ysgard, the Heroie Domains of
+Limbo, the Ever-Changing Chaos of
+CN,CE
+Pandemonium, the Windswept Depths of
+CE
+The Abyss, the Innnite Layers of
+NE, CE
+Careeri, the Tarterian Depths of
+NE
+Hades, the Gray Waste of
+NE, LE
+Gehenna, the Bleak Eternity of
+LE
+The Nine Hells (of Baator)
+LN, LE
+Aeheron, the Innnite Battleneld of
+Meehanus, the Cloekwork Nirvana of
+LN
+LN, LG
+Areadia, the Peaeeable Kingdoms of
+The planes with some element of good in their nature are called the Upper Planes. Celestial creatures such as angels and pegasi dwell in the Upper Planes. Planes with some element of evil are the Lower Planes. Fiends such as demons, devils, and yugoloths dwell in the Lower Planes. A plane's alignment is its essence, and a character whose alignment doesn't match the plane's experiences a profound sense of dissonance there. When a good creature visits Elysium, for example, it feels in tune with the plane, but an evil creature feels out of tune and more than a little uncomfortable.
+OTHER PLANES
+Existing somehow between or beyond the known planes of existence are a variety of other realms.
+SIGIL AND THE OUTLANDS The Outlands is the plane between the Outer Planes, a
+plane of neutrality, but not the neutrality of nothingness. Instead it incorporates a little of everything, keeping it ali in a paradoxical balance-simultaneously concordant and in opposition. It is a broad region of varied terrain, with open prairies, towering mountains, and twisting, shallow rivers, strongly resembling an ordinary world of the Material Plane.
+The Outlands is circular, like a great wheel-in fact, Ihose who envlsion the Ouler Planes as a wheel point to the Outlands as proof, calling il a microcosm of the
+302 APPENDIX C I THE PLANES OF EXISTENCE
+planes. That argument might be circular, however, for it is possible that the arrangement of the Outlands inspired the idea of the Great Wheel in the first place.
+Around the outside edge of the circle, evenly spaced, are the gate-towns: sixleen settlements, each built around a portal leading to one of the Outer Planes. Each town shares many of the characteristics of the plane where its gate leads.
+At the center of the Outlands, like the axle of the planar wheel, the Spire shoots impossibly high into the sky. Above this thin peak floats the ring-shaped city of Sigil, the City of Doors. This bustling planar metropolis holds countless portais to other planes and worlds.
+Sigil is a trader's city. Goods, merchandise, and information come to it from across the planes. There is a brisk trade in information about the planes, in particular in the command words or items required for the operation of particular portais. These portal keys are highly sought after, and many travelers within the city are looking for a particular portal or a portal key to allow them to continue on their way.
+DEMIPLANES Demiplanes are small extradimensional spaces with their own unique rules. They are pieces of reality that don't seem to fit anywhere else. Demiplanes come into being by a variety of means. Some are created by spells, such as demiplane, or generated at the desire of a powerful deity or other force. They may exist naturally, as a fold of existing reality that has been pinched olf from the rest of the multiverse, or as a baby universe growing in power. A given demiplane can be entered through a single point where it touches another plane. Theoretically, a plane shift spell can also carry travelers to a demiplane, but the proper frequency required for the tuning fork is extremely hard to acquire. The gate spell is more reliable, assuming the caster knows
+of the demiplane.
+THE FAR REALM The Far Realm is beyond the known muItiverse. In fact, it might be an entirely separate multiverse with its own physical and magical laws. Where stray energies from the Far Realm leak onto another plane, life and matter are warped and twisted into alien shapes that defy ordinary geometry and biology.
+The entities that abide in the Far Realm are toa alien for a normal mind to accept without damage. Titanic creatures swim through nothingness, preoccupied with madness. Unspeakable things whisper awful truths to those who dare listen. For mortais, knowledge of the Far Realm Is a triumph of mind over the rude boundaries of matter, space, and eventually sanity.
+There are no known portaIs lo the Far Realm, or at least none that are still viable. Ancient elves once pierced the boundary of eons with a vast portal to the Far Realm within a mountain called Firestorm Peak, but their civilization imploded in bloody terror and the portaI's location-even its home world-is long- forgotten. Other portaIs might still exist, marked by the alien forces leaking through to corrupt the Material Plane around them.
+== PAGE 304
+pOSITIVE PLANE
+APPENDIX C THE PL\NES OF EXISTENCE
+'103
+== PAGE 305
+ApPENDIX D: CREATURE STATISTICS
+Bite. Melee Weapon Attaek: +0 to hit, reach 5 ft., one creature. Hit: 1 piercing damage. BROWNBEAR Large beasl, una/igned
+PELLS AND CLASS FEATURES ALLOW CHARACTERS to transform into animaIs, summon creatures to serve as familiars, and create undead. Statistics for such creatures are grouped in this appendix for your convenience. For information on how to read a stat block, see the Monster Manual.
+BAT Tiny beasl, unaligned
+Armar Class 12
+Hit Points 1 (ld4 - 1) Speed 5 ft., fly 30 ft.
+CHA 4 (-3) WIS 12 (+1) INT 2 (-4) CON 8 (-1) DEX 15 (+2)
+STR 2 (-4)
+Senses blindsight 60 ft., passive Perception 11 Languages- Challenge 0(10 XP)
+Echolocation. While it can't hear, the bat has no blindsight.
+Keen Heoring. The bat has advantage on Wisdom (Perception) checks that rely on hearing.
+ACTlONS
+BLACKBEAR Medium beasl, unaligned
+Armor Class 11 (natural armor) Hit Points 19 (3d8 + 6) Speed 40 ft., climb 30 ft.
+STR 15 (+2) DEX 10 (+0) CON 14 (+2) INT 2 (-4) WIS 12 (+1) CHA 7 (-2)
+Skills Perception +3 Senses passive Perception 13 Languages - Challenge 1/2 (100 XP)
+Keen Smell. The bear has advantage on Wisdom (Perception) checks that rely on smel!.
+ACTIONS
+Multiattack. The bear makes two attacks, one with its bite and one with its c1aws.
+Bite. Melee Weapon Attaek: +3 to hit, reach 5 ft., one target.
+H/t: 5 (ld6 + 2) piercing damage.
+Claws. Melee Weapon Atlaek: +3 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) slashing damage.
+3°4 APPENDIX o I CREATURE STATISTICS
+BOAR Medium beasl, unaligned
+Armor Class 11 (natural armor) Hit Points 11 (2d8 + 2) Speed 40 ft.
+CHA 5 (-3) WIS 9 (-1) INT 2 (-4) CON 12 (+1) DEX 11 (+0) STR 13 (+1)
+Senses passive Perception 9 Languages - Challenge 1/4 (50 XP)
+Charge. If the boar moves at least 20 feet straight toward a creature right before hitting it with a tusk attack, the target takes an extra 3 (1d6) slashing damage and must succeed on a De 11 5trength saving throw or be knocked prone.
+Relentless (Recharges after the Boar Finishes a Short ar Long Rest). If the boar takes damage that reduces it to O hit points, unless the damage is 7 or more or from a criticai hit, it drops to 1 hit point instead.
+ACTlONS
+Tusk. Melee Weopon Atlack: +3 to hit, reach 5 ft., one target. Hit: 4 (ld6 + 1) slashing damage.
+Armor Class 11 (natural armor) Hit Points 34 (4d10 + 12) Speed 40 ft., c1imb 30 ft.
+STR 19 (+4) DEX 10 (+0) CON 16 (+3) INT 2 (-4) WIS 13 (+1) CHA 7 (-2)
+Skills Perception +3 Senses passive Perception 13 Languages - Challenge 1 (200 XP)
+Keen Smell. The bear has advantage on Wisdom (Perception) checks that rely on smel!.
+ACTIONS
+Multiattack. The bear makes two attacks, one with its bite and one with its c1aws.
+Bite. Melee Weapon Attack: +5 to hit, reach 5 ft., one target.
+H/t: 8 (ld8 + 4) piercing damage.
+Claws. Melee Weapon Attock: +5 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.

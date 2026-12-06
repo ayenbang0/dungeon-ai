@@ -1,0 +1,1506 @@
+{
+ "unit": "items-xgte-tasha-scag-eepc",
+ "category": "items",
+ "books": [
+  "xanathar-s-guide-to-everything",
+  "tasha-s-cauldron-of-everything",
+  "sword-coast-adventurer-s-guide",
+  "elemental-evil-player-s-companion"
+ ],
+ "expected": [
+  "Absorbing Tattoo",
+  "Alchemical Compendium",
+  "All-Purpose Tool",
+  "Amulet of the Devout",
+  "Arcane Grimoire",
+  "Armor of gleaming",
+  "Astral Shard",
+  "Astromancy Archive",
+  "Atlas of Endless Horizons",
+  "Baba Yaga's Mortar and Pestle",
+  "Barrier Tattoo",
+  "Bead of nourishment",
+  "Bead of refreshment",
+  "Bell Branch",
+  "Birdpipes",
+  "Blood Fury Tattoo",
+  "Bloodwell Vial",
+  "Boots of false tracks",
+  "Candle of the deep",
+  "Cast-off armor",
+  "Cauldron of Rebirth",
+  "Charlatan's die",
+  "Cloak of billowing",
+  "Cloak of many fashions",
+  "Clockwork amulet",
+  "Clothes of mending",
+  "Coiling Grasp Tattoo",
+  "Crook of Rao",
+  "Crystalline Chronicle",
+  "Dark shard amulet",
+  "Demonomicon of Iggwilv",
+  "Devotee's Censer",
+  "Dread helm",
+  "Duplicitous Manuscript",
+  "Ear horn of hearing",
+  "Eldritch Claw Tattoo",
+  "Elemental Essence Shard",
+  "Enduring spellbook",
+  "Ersatz eye",
+  "Far Realm Shard",
+  "Feywild Shard",
+  "Fulminating Treatise",
+  "Ghost Step Tattoo",
+  "Glaur",
+  "Guardian Emblem",
+  "Hand Drum",
+  "Hat of vermin",
+  "Hat of wizardry",
+  "Heart Weaver's Primer",
+  "Heward's Handy Spice Pouch",
+  "Horn of silent alarm",
+  "Illuminator's Tattoo",
+  "Instrument of illusions",
+  "Instrument of scribing",
+  "Libram of Souls and Flesh",
+  "Lifewell Tattoo",
+  "Lock of trickery",
+  "Longhorn",
+  "Luba's Tarokka of Souls",
+  "Lyre of Building",
+  "Masquerade Tattoo",
+  "Mighty Servant of Leuk-o",
+  "Moon Sickle",
+  "Moon-touched sword",
+  "Mystery key",
+  "Nature's Mantle",
+  "Orb of direction",
+  "Orb of time",
+  "Outer Essence Shard",
+  "Perfume of bewitching",
+  "Pipe of smoke monsters",
+  "Planecaller's Codex",
+  "Pole of angling",
+  "Pole of collapsing",
+  "Pot of awakening",
+  "Prosthetic Limb",
+  "Protective Verses",
+  "Reveler's Concertina",
+  "Rhythm-Maker's Drum",
+  "Rope of mending",
+  "Ruby of the war mage",
+  "Shadowfell Brand Tattoo",
+  "Shadowfell Shard",
+  "Shawm",
+  "Shield of expression",
+  "Smoldering armor",
+  "Songhorn",
+  "Spellwrought Tattoo",
+  "Spiked Armor",
+  "Staff of adornment",
+  "Staff of birdcalls",
+  "Staff of flowers",
+  "Talking doll",
+  "Tankard of sobriety",
+  "Tantan",
+  "Teeth of Dahlver-Nar",
+  "Thelarr",
+  "Tocken",
+  "Unbreakable arrow",
+  "Veteran's cane",
+  "Walloping ammunition",
+  "Wand of conducting",
+  "Wand of pyrotechnics",
+  "Wand of scowls",
+  "Wand of smiles",
+  "Wargong",
+  "Yarting",
+  "Zulkoon"
+ ],
+ "entries": [
+  {
+   "name": "Absorbing Tattoo",
+   "kind": "wondrous",
+   "summary": "Tattoo holding one damage type chosen by the DM. As a reaction to taking that damage, become immune to it and regain hit points equal to half the damage. Once per dawn.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 120
+   },
+   "rarity": "very rare"
+  },
+  {
+   "name": "Alchemical Compendium",
+   "kind": "wondrous",
+   "summary": "Spellbook holding six transmutation spells that lets a wizard swap a prepared spell for a book spell and transmute a small unattended object into another of equal value using charges.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 120
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "All-Purpose Tool",
+   "kind": "wondrous",
+   "summary": "Artificer screwdriver that becomes any artisan tool you are proficient with, boosts artificer spell attacks and save DCs, and grants one unknown cantrip for 8 hours once per dawn.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 120
+   },
+   "rarity": "varies"
+  },
+  {
+   "name": "Amulet of the Devout",
+   "kind": "wondrous",
+   "summary": "Holy symbol boosting cleric or paladin spell attacks and save DCs, and letting you use Channel Divinity without spending a use once per dawn.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 120
+   },
+   "rarity": "varies"
+  },
+  {
+   "name": "Arcane Grimoire",
+   "kind": "wondrous",
+   "summary": "Spellbook boosting wizard spell attacks and save DCs and adding one extra spell level regained through Arcane Recovery.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 121
+   },
+   "rarity": "varies"
+  },
+  {
+   "name": "Armor of Gleaming",
+   "kind": "magic-armor",
+   "summary": "Any medium or heavy armor that never gets dirty, no matter the grime it passes through.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 137
+   },
+   "rarity": "common",
+   "magic": {
+    "baseItem": "any medium or heavy"
+   }
+  },
+  {
+   "name": "Astral Shard",
+   "kind": "wondrous",
+   "summary": "Sorcerer focus crystal that lets you teleport 30 feet to a visible spot right after casting a spell with Metamagic.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 121
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Astromancy Archive",
+   "kind": "wondrous",
+   "summary": "Spellbook of six divination spells that swaps prepared spells, and spends charges to tilt a nearby creature's roll with a d4 bonus or penalty.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 121
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Atlas of Endless Horizons",
+   "kind": "wondrous",
+   "summary": "Spellbook of seven travel conjuration spells that swaps prepared spells and lets you teleport 10 feet away as a reaction when hit.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 121
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Baba Yaga's Mortar and Pestle",
+   "kind": "wondrous",
+   "summary": "Artifact mortar that resizes to hold a Large creature, conjures 10 gp of mundane materials, and doubles as alchemist tools; pestle is a +3 quarterstaff dealing extra force damage and flies you across planes.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 122
+   },
+   "rarity": "artifact",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 12,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Barrier Tattoo",
+   "kind": "wondrous",
+   "summary": "Magical tattoo granting an armor bonus while unarmored that scales with rarity, usable with a shield.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 123
+   },
+   "rarity": "varies"
+  },
+  {
+   "name": "Bead of Nourishment",
+   "kind": "wondrous",
+   "summary": "Flavorless bead that dissolves on the tongue and provides a full day of nourishment.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 137
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Bead of Refreshment",
+   "kind": "wondrous",
+   "summary": "Flavorless bead that dissolves in liquid and turns up to a pint of it into fresh cold drinking water.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 137
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Bell Branch",
+   "kind": "wondrous",
+   "summary": "Silver branch focus that detects aberrations, celestials, constructs, elementals, fey, fiends, and undead nearby, and casts protection from evil and good.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 123
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Birdpipes",
+   "kind": "instrument",
+   "summary": "Pan-pipe-like shalm sacred to Lliira, favored by wood elf and wild elf bards.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  },
+  {
+   "name": "Blood Fury Tattoo",
+   "kind": "wondrous",
+   "summary": "Legendary tattoo with charges that add necrotic damage and healing to weapon hits and let you counterattack attackers with advantage.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 123
+   },
+   "rarity": "legendary",
+   "magic": {
+    "charges": {
+     "max": 10,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Bloodwell Vial",
+   "kind": "wondrous",
+   "summary": "Sorcerer focus vial filled with your blood that boosts spell attacks and save DCs and restores sorcery points when you spend Hit Dice.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 123
+   },
+   "rarity": "varies"
+  },
+  {
+   "name": "Boots of False Tracks",
+   "kind": "wondrous",
+   "summary": "Boots that let a humanoid wearer leave tracks resembling another humanoid of their size.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 137
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Candle of the Deep",
+   "kind": "wondrous",
+   "summary": "Candle whose flame keeps burning underwater, giving normal light and heat.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 137
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Cast-Off Armor",
+   "kind": "magic-armor",
+   "summary": "Armor of any weight class that you can remove entirely as a single action.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 137
+   },
+   "rarity": "common",
+   "magic": {
+    "baseItem": "light, medium, or heavy"
+   }
+  },
+  {
+   "name": "Cauldron of Rebirth",
+   "kind": "wondrous",
+   "summary": "Tiny pot focus that brews a daily greater healing potion, grows to hold a Medium creature, and can raise the dead given a salt-covered corpse and time.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 123
+   },
+   "rarity": "very rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Charlatan's Die",
+   "kind": "wondrous",
+   "summary": "Attuned six-sided die whose rolled result you dictate every time you roll it.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 137
+   },
+   "rarity": "common",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Cloak of Billowing",
+   "kind": "wondrous",
+   "summary": "Cloak that billows dramatically on command as a bonus action.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 137
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Cloak of Many Fashions",
+   "kind": "wondrous",
+   "summary": "Cloak that changes style, color, and apparent quality as a bonus action while always remaining a cloak.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 137
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Clockwork Amulet",
+   "kind": "wondrous",
+   "summary": "Copper amulet that lets you take 10 on one attack roll instead of rolling, recharging at dawn.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Clothes of Mending",
+   "kind": "wondrous",
+   "summary": "Fine traveler's outfit that repairs daily wear on its own, though destroyed pieces stay destroyed.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Coiling Grasp Tattoo",
+   "kind": "wondrous",
+   "summary": "Tattoo that extrudes inky tendrils to damage and grapple a nearby creature until it escapes or moves too far.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 124
+   },
+   "rarity": "uncommon"
+  },
+  {
+   "name": "Crook of Rao",
+   "kind": "wondrous",
+   "summary": "Artifact crook casting protective and banishing spells, able to exile nearly all fiends within a mile, but risking extraplanar backlashes and Iggwilv's curse.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 124
+   },
+   "rarity": "artifact",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Crystalline Chronicle",
+   "kind": "wondrous",
+   "summary": "Crystal spellbook of mind-themed spells granting extra cantrips, letting you swap prepared spells and cast a spell without verbal, somatic, or cheap material components.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 125
+   },
+   "rarity": "very rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Dark Shard Amulet",
+   "kind": "wondrous",
+   "summary": "Warlock focus amulet letting you attempt an unknown warlock cantrip with an Arcana check once per long rest.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Demonomicon of Iggwilv",
+   "kind": "wondrous",
+   "summary": "Artifact treatise on the Abyss that empowers spells against fiends, upgrades binding magic, and can trap fiends in its blank pages at the risk of possession.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 126
+   },
+   "rarity": "artifact",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 8,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Devotee's Censer",
+   "kind": "magic-weapon",
+   "summary": "Magic flail doubling as a holy symbol, dealing extra radiant damage and able to exude healing incense for a minute.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 127
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "cleric"
+   },
+   "magic": {
+    "baseItem": "flail"
+   }
+  },
+  {
+   "name": "Dread Helm",
+   "kind": "wondrous",
+   "summary": "Steel helm that makes your eyes glow red while worn.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Duplicitous Manuscript",
+   "kind": "wondrous",
+   "summary": "Spellbook of seven illusion spells disguised as a romance novel, letting you swap prepared spells and impose disadvantage against your illusions.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 127
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Ear Horn of Hearing",
+   "kind": "wondrous",
+   "summary": "Horn that, held to the ear, suppresses the deafened condition so you hear normally.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Eldritch Claw Tattoo",
+   "kind": "wondrous",
+   "summary": "Tattoo making unarmed strikes magical with a bonus to hits and damage, and able to extend reach with extra force damage for a minute.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 127
+   },
+   "rarity": "uncommon",
+   "magic": {
+    "bonus": 1
+   }
+  },
+  {
+   "name": "Elemental Essence Shard",
+   "kind": "wondrous",
+   "summary": "Sorcerer focus crystal attuned to one element that grants flight, resistance, burning fire, or a cold knockback wave when you use Metamagic.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 128
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Enduring Spellbook",
+   "kind": "wondrous",
+   "summary": "Spellbook immune to fire, water, aging, and damage from anything written in it.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Ersatz Eye",
+   "kind": "wondrous",
+   "summary": "Artificial eye replacing a lost one, removable only by you, through which you see normally.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Far Realm Shard",
+   "kind": "wondrous",
+   "summary": "Sorcerer focus crystal that rips a tentacle through reality to damage and frighten a creature when you use Metamagic.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 128
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Feywild Shard",
+   "kind": "wondrous",
+   "summary": "Sorcerer focus crystal that can trigger a Wild Magic Surge when you use Metamagic.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 128
+   },
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Fulminating Treatise",
+   "kind": "wondrous",
+   "summary": "Spellbook of fiery evocations that swaps prepared spells and adds force damage plus knockdown to a damaged foe.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 129
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Ghost Step Tattoo",
+   "kind": "wondrous",
+   "summary": "Tattoo letting you turn incorporeal briefly, resisting mundane weapon damage, ignoring grapples, and passing through objects and creatures.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 129
+   },
+   "rarity": "very rare",
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Glaur",
+   "kind": "instrument",
+   "summary": "Short curved horn played with valves like a trumpet, or valveless as a mournful gloon.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  },
+  {
+   "name": "Guardian Emblem",
+   "kind": "wondrous",
+   "summary": "Holy symbol emblem affixed to armor or shield that turns a nearby suffered critical hit into a normal hit.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 129
+   },
+   "rarity": "uncommon",
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Hand Drum",
+   "kind": "instrument",
+   "summary": "Double-headed skin drum fitted with handles along its side.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  },
+  {
+   "name": "Hat of Vermin",
+   "kind": "wondrous",
+   "summary": "Hat with charges that summons a bat, frog, or rat that promptly tries to escape and vanishes within an hour.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common",
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Hat of Wizardry",
+   "kind": "wondrous",
+   "summary": "Wizard focus hat letting you attempt an unknown wizard cantrip with an Arcana check once per long rest.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Heart Weaver's Primer",
+   "kind": "wondrous",
+   "summary": "Spellbook of seven enchantments that swaps prepared spells and imposes disadvantage on a target's first save against your enchantment.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 129
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Heward's Handy Spice Pouch",
+   "kind": "wondrous",
+   "summary": "Belt pouch with charges producing pinches of any mundane seasoning, enough to flavor a single meal.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common",
+   "magic": {
+    "charges": {
+     "max": 10,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Horn of Silent Alarm",
+   "kind": "wondrous",
+   "summary": "Horn with charges whose blare only one chosen creature within range can hear.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common",
+   "magic": {
+    "charges": {
+     "max": 4,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Illuminator's Tattoo",
+   "kind": "wondrous",
+   "summary": "Tattoo letting you write with your fingertip in endless ink and turn a page of writing invisible to all but you and one named creature.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 130
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Instrument of Illusions",
+   "kind": "wondrous",
+   "summary": "Attuned instrument that weaves harmless illusory visuals around itself while played, wider for bards.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 138
+   },
+   "rarity": "common",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Instrument of Scribing",
+   "kind": "wondrous",
+   "summary": "Attuned instrument with charges that inscribes short magical messages on nearby surfaces, longer and glowing for bards.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common",
+   "attunement": {
+    "required": true
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Libram of Souls and Flesh",
+   "kind": "wondrous",
+   "summary": "Grim spellbook of seven necromancy spells that swaps prepared spells and cloaks you in seeming undeath that calms mindless undead.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 130
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Lifewell Tattoo",
+   "kind": "wondrous",
+   "summary": "Tattoo granting necrotic resistance and dropping you to 1 hit point instead of 0 once per dawn.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 130
+   },
+   "rarity": "very rare"
+  },
+  {
+   "name": "Lock of Trickery",
+   "kind": "wondrous",
+   "summary": "Lock with a single key whose tumblers magically resist picking, imposing disadvantage on thieves' tools checks.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Longhorn",
+   "kind": "instrument",
+   "summary": "Sophisticated Faerunian flute found only where skilled artisans work.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  },
+  {
+   "name": "Luba's Tarokka of Souls",
+   "kind": "wondrous",
+   "summary": "Artifact fortune deck casting detection spells, twisting a creature's fate toward weal or woe, and risking the escape of a trapped soul each time.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 130
+   },
+   "rarity": "artifact",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Lyre of Building",
+   "kind": "wondrous",
+   "summary": "Bard lyre that casts mending, shields damaged structures as a reaction, and can raise fabrications, walls, passages, or a construct once per dawn.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 132
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Masquerade Tattoo",
+   "kind": "wondrous",
+   "summary": "Tattoo you can reshape and relocate at will that also casts disguise self once per dawn.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 132
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Mighty Servant of Leuk-o",
+   "kind": "wondrous",
+   "summary": "Artifact ten-foot war machine piloted by two attuned crew, with devastating fists, leaping crush attacks, self-repair, and a catastrophic self-destruct.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 132
+   },
+   "rarity": "artifact",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Moon Sickle",
+   "kind": "magic-weapon",
+   "summary": "Magic sickle boosting attack, damage, and druid or ranger spell power, and adding a small bonus whenever you restore hit points with a spell.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 134
+   },
+   "rarity": "varies",
+   "magic": {
+    "baseItem": "sickle"
+   }
+  },
+  {
+   "name": "Moon-Touched Sword",
+   "kind": "magic-weapon",
+   "summary": "Any sword whose unsheathed blade sheds moonlight as bright and dim light in darkness.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common",
+   "magic": {
+    "baseItem": "any sword"
+   }
+  },
+  {
+   "name": "Mystery Key",
+   "kind": "wondrous",
+   "summary": "Key with a small chance to unlock anything, vanishing after it succeeds once.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Nature's Mantle",
+   "kind": "wondrous",
+   "summary": "Druid and ranger cloak focus that lets you hide as a bonus action while lightly obscured, even when observed.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 134
+   },
+   "rarity": "uncommon",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Orb of Direction",
+   "kind": "wondrous",
+   "summary": "Orb that reveals which way is north while held, on the Material Plane only.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Orb of Time",
+   "kind": "wondrous",
+   "summary": "Orb that reveals the time of day outside while held, on the Material Plane only.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Outer Essence Shard",
+   "kind": "wondrous",
+   "summary": "Sorcerer focus crystal channeling law, chaos, good, or evil to cleanse, weaken, shield, or wound when you use Metamagic.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 134
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Perfume of Bewitching",
+   "kind": "wondrous",
+   "summary": "Single-use perfume granting advantage on Charisma checks against weak humanoids for an hour, unnoticed by them.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Pipe of Smoke Monsters",
+   "kind": "wondrous",
+   "summary": "Pipe whose exhaled smoke briefly takes the shape of a small creature before dissolving.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Planecaller's Codex",
+   "kind": "wondrous",
+   "summary": "Fiend-hide spellbook of six conjurations that swaps prepared spells and grants advantage to a summoned creature's attacks.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 135
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Pole of Angling",
+   "kind": "wondrous",
+   "summary": "Ten-foot pole that turns into a full fishing pole on command and back again.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Pole of Collapsing",
+   "kind": "wondrous",
+   "summary": "Ten-foot pole that shrinks to a one-foot rod for storage and extends again where space allows.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Pot of Awakening",
+   "kind": "wondrous",
+   "summary": "Clay pot that awakens a shrub planted in it for a month into a friendly awakened shrub, breaking the pot.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Prosthetic Limb",
+   "kind": "wondrous",
+   "summary": "Replacement limb that functions exactly like the original, detachable at will and irremovable by others.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 135
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Protective Verses",
+   "kind": "wondrous",
+   "summary": "Lockable spellbook of seven abjurations that swaps prepared spells and grants temporary hit points when you cast abjurations.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 135
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   },
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Reveler's Concertina",
+   "kind": "wondrous",
+   "summary": "Concertina boosting bard spell save DCs that casts Otto's irresistible dance once per dawn.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 135
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Rhythm-Maker's Drum",
+   "kind": "wondrous",
+   "summary": "Bard drum boosting spell attacks and save DCs that restores one Bardic Inspiration use per dawn.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 135
+   },
+   "rarity": "varies"
+  },
+  {
+   "name": "Rope of Mending",
+   "kind": "wondrous",
+   "summary": "Hemp rope you can cut apart and knit whole again with a command word, shortened only by lost pieces.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Ruby of the War Mage",
+   "kind": "wondrous",
+   "summary": "Ruby affixed to a weapon turning it into a spellcasting focus, staying put through antimagic until attunement ends.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 139
+   },
+   "rarity": "common",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Shadowfell Brand Tattoo",
+   "kind": "wondrous",
+   "summary": "Tattoo granting darkvision and stealth advantage, letting you halve one instance of damage as a reaction.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 135
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Shadowfell Shard",
+   "kind": "wondrous",
+   "summary": "Sorcerer focus crystal that curses a spell target with disadvantage on one ability's checks and saves.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 136
+   },
+   "rarity": "rare",
+   "attunement": {
+    "required": true,
+    "by": "a"
+   }
+  },
+  {
+   "name": "Shawm",
+   "kind": "instrument",
+   "summary": "Double-reed instrument like an oboe, with gnomish bellows-powered versions.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  },
+  {
+   "name": "Shield of Expression",
+   "kind": "magic-armor",
+   "summary": "Shield bearing a face whose expression you can change as a bonus action.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 140
+   },
+   "rarity": "common",
+   "magic": {
+    "baseItem": "shield"
+   }
+  },
+  {
+   "name": "Smoldering Armor",
+   "kind": "magic-armor",
+   "summary": "Any armor that rises harmless odorless wisps of smoke while worn.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 140
+   },
+   "rarity": "common",
+   "magic": {
+    "baseItem": "any"
+   }
+  },
+  {
+   "name": "Songhorn",
+   "kind": "instrument",
+   "summary": "Simple wooden recorder-like flute.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  },
+  {
+   "name": "Spellwrought Tattoo",
+   "kind": "wondrous",
+   "summary": "Single-use tattoo inked with one spell up to 5th level that anyone can cast once, with potency set by the spell's level.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 136
+   },
+   "rarity": "varies"
+  },
+  {
+   "name": "Spiked Armor",
+   "kind": "armor",
+   "cost": {
+    "amount": 75,
+    "unit": "gp"
+   },
+   "weight": 45,
+   "armor": {
+    "category": "medium",
+    "baseAc": 14,
+    "dexCap": 2,
+    "stealthDisadvantage": true
+   },
+   "summary": "Scarce dwarven medium armor of spiked leather granting solid protection, used by battleragers as a weapon.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 122
+   }
+  },
+  {
+   "name": "Staff of Adornment",
+   "kind": "staff",
+   "summary": "Staff that levitates up to three tiny objects above its tip, which you can spin in place.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 140
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Staff of Birdcalls",
+   "kind": "staff",
+   "summary": "Staff with charges that projects the calls of ten different birds out to range, risking a feathery explosion on its last charge.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 140
+   },
+   "rarity": "common",
+   "magic": {
+    "charges": {
+     "max": 10,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Staff of Flowers",
+   "kind": "staff",
+   "summary": "Staff with charges that sprouts harmless flowers from soil or itself, risking dissolution into petals on its last charge.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 140
+   },
+   "rarity": "common",
+   "magic": {
+    "charges": {
+     "max": 10
+    }
+   }
+  },
+  {
+   "name": "Talking Doll",
+   "kind": "wondrous",
+   "summary": "Attuned stuffed doll that speaks set phrases on set triggers within a few feet, reprogrammable over a short rest.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 140
+   },
+   "rarity": "common",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Tankard of Sobriety",
+   "kind": "wondrous",
+   "summary": "Stern-faced tankard letting you drink mundane alcohol without ever getting drunk.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 140
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Tantan",
+   "kind": "instrument",
+   "summary": "Tambourine popular with halflings and humans south of the Dalelands.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  },
+  {
+   "name": "Teeth of Dahlver-Nar",
+   "kind": "wondrous",
+   "summary": "Artifact pouch of storied teeth that can be sown to summon their tale's creatures or implanted for strange powers, each usable once.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 136
+   },
+   "rarity": "artifact",
+   "attunement": {
+    "required": true
+   }
+  },
+  {
+   "name": "Thelarr",
+   "kind": "instrument",
+   "summary": "Simple reed whistlecane easily made and often given away to children.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  },
+  {
+   "name": "Tocken",
+   "kind": "instrument",
+   "summary": "Hanging set of carved oval bells played with light hammers, common underground.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  },
+  {
+   "name": "Unbreakable Arrow",
+   "kind": "magic-weapon",
+   "summary": "Arrow that cannot be broken except inside an antimagic field.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 140
+   },
+   "rarity": "common",
+   "magic": {
+    "baseItem": "arrow"
+   }
+  },
+  {
+   "name": "Veteran's Cane",
+   "kind": "wondrous",
+   "summary": "Walking cane that transforms into an ordinary longsword on command.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 140
+   },
+   "rarity": "common"
+  },
+  {
+   "name": "Walloping Ammunition",
+   "kind": "magic-weapon",
+   "summary": "Ammunition that can knock its target prone on a failed Strength save.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 140
+   },
+   "rarity": "common",
+   "magic": {
+    "baseItem": "any ammunition"
+   }
+  },
+  {
+   "name": "Wand of Conducting",
+   "kind": "wand",
+   "summary": "Wand with charges that conjures orchestral music while waved, crumbling to a sad tuba note on its last charge.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 141
+   },
+   "rarity": "common",
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Wand of Pyrotechnics",
+   "kind": "wand",
+   "summary": "Wand with charges that fires harmless noisy bursts of multicolored light, destroyed in a pyrotechnic display on its last charge.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 141
+   },
+   "magic": {
+    "charges": {
+     "max": 7,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Wand of Scowls",
+   "kind": "wand",
+   "summary": "Wand forcing a nearby humanoid to scowl uncontrollably on a failed save, turning into a wand of smiles on its last charge.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 141
+   },
+   "rarity": "common",
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Wand of Smiles",
+   "kind": "wand",
+   "summary": "Wand forcing a nearby humanoid to smile uncontrollably on a failed save, turning into a wand of scowls on its last charge.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 141
+   },
+   "rarity": "common",
+   "magic": {
+    "charges": {
+     "max": 3,
+     "recharge": "dawn"
+    }
+   }
+  },
+  {
+   "name": "Wargong",
+   "kind": "instrument",
+   "summary": "Metal gong traditionally forged from an enemy's shield, made by goblins and dwarves.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  },
+  {
+   "name": "Yarting",
+   "kind": "instrument",
+   "summary": "Southern guitar-like instrument from Amn and Calimshan with many continental variants.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  },
+  {
+   "name": "Zulkoon",
+   "kind": "instrument",
+   "summary": "Complex Thayvian pump organ with a dramatic, sinister sound used in spellcasting.",
+   "source": {
+    "book": "sword-coast-adventurer-s-guide",
+    "page": 125
+   }
+  }
+ ]
+}

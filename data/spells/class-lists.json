@@ -1,0 +1,370 @@
+{
+ "bard": {
+  "0": [
+   "Thunderclap"
+  ],
+  "1": [
+   "Earth tremor"
+  ],
+  "2": [
+   "Pyrotechnics",
+   "Skywrite",
+   "Warding wind"
+  ],
+  "3": [
+   "Catnap",
+   "Enemies abound"
+  ],
+  "4": [
+   "Charm monster"
+  ],
+  "5": [
+   "Skill empowerment",
+   "Synaptic static"
+  ],
+  "9": [
+   "Mass polymorph",
+   "Psychic scream"
+  ]
+ },
+ "cleric": {
+  "0": [
+   "Toll the dead",
+   "Word of radiance"
+  ],
+  "1": [
+   "Ceremony"
+  ],
+  "3": [
+   "Life transference"
+  ],
+  "5": [
+   "Dawn",
+   "Holy weapon"
+  ],
+  "7": [
+   "Temple of the gods"
+  ]
+ },
+ "druid": {
+  "0": [
+   "Control flames",
+   "Create bonfire",
+   "Frostbite",
+   "Gust",
+   "Infestation",
+   "Magic stone",
+   "Mold earth",
+   "Primal savagery",
+   "Shape water",
+   "Thunderclap"
+  ],
+  "1": [
+   "Absorb elements",
+   "Beast bond",
+   "Earth tremor",
+   "Ice knife",
+   "Snare"
+  ],
+  "2": [
+   "Dust devil",
+   "Earthbind",
+   "Healing spirit",
+   "Skywrite",
+   "Warding wind"
+  ],
+  "3": [
+   "Erupting earth",
+   "Flame arrows",
+   "Tidal wave",
+   "Wall of water"
+  ],
+  "4": [
+   "Charm monster",
+   "Elemental bane",
+   "Guardian of nature",
+   "Watery sphere"
+  ],
+  "5": [
+   "Control winds",
+   "Maelstrom",
+   "Transmute rock",
+   "Wrath of nature"
+  ],
+  "6": [
+   "Bones of the earth",
+   "Druid grove",
+   "Investiture of flame",
+   "Investiture of ice",
+   "Investiture of stone",
+   "Investiture of wind",
+   "Primordial ward"
+  ],
+  "7": [
+   "Whirlwind"
+  ]
+ },
+ "paladin": {
+  "1": [
+   "Ceremony"
+  ],
+  "4": [
+   "Find greater steed"
+  ],
+  "5": [
+   "Holy weapon"
+  ]
+ },
+ "ranger": {
+  "1": [
+   "Absorb elements",
+   "Beast bond",
+   "Snare",
+   "Zephyr strike"
+  ],
+  "2": [
+   "Healing spirit"
+  ],
+  "3": [
+   "Flame arrows"
+  ],
+  "4": [
+   "Guardian of nature"
+  ],
+  "5": [
+   "Steel wind strike",
+   "Wrath of nature"
+  ]
+ },
+ "sorcerer": {
+  "0": [
+   "Control flames",
+   "Create bonfire",
+   "Frostbite",
+   "Gust",
+   "Infestation",
+   "Mold earth",
+   "Shape water",
+   "Thunderclap"
+  ],
+  "1": [
+   "Absorb elements",
+   "Catapult",
+   "Chaos bolt",
+   "Earth tremor",
+   "Ice knife"
+  ],
+  "2": [
+   "Aganazzar's scorcher",
+   "Dragon's breath",
+   "Dust devil",
+   "Earthbind",
+   "Mind spike",
+   "Pyrotechnics",
+   "Shadow blade",
+   "Snilloc's snowball swarm",
+   "Warding wind"
+  ],
+  "3": [
+   "Catnap",
+   "Enemies abound",
+   "Erupting earth",
+   "Flame arrows",
+   "Melfs minute meteors",
+   "Thunder step",
+   "Tidal wave",
+   "Wall of water"
+  ],
+  "4": [
+   "Charm monster",
+   "Sickening radiance",
+   "Storm sphere",
+   "Vitriolic sphere",
+   "Watery sphere"
+  ],
+  "5": [
+   "Control winds",
+   "Enervation",
+   "Far step",
+   "Immolation",
+   "Skill empowerment",
+   "Synaptic static",
+   "Wall of light"
+  ],
+  "6": [
+   "Investiture of flame",
+   "Investiture of ice",
+   "Investiture of stone",
+   "Investiture of wind",
+   "Mental prison",
+   "Scatter"
+  ],
+  "7": [
+   "Crown of stars",
+   "Power word pain",
+   "Whirlwind"
+  ],
+  "8": [
+   "Abi-Dalzim's horrid wilting"
+  ],
+  "9": [
+   "Mass polymorph",
+   "Psychic scream"
+  ]
+ },
+ "warlock": {
+  "0": [
+   "Create bonfire",
+   "Frostbite",
+   "Infestation",
+   "Magic stone",
+   "Thunderclap",
+   "Toll the dead"
+  ],
+  "1": [
+   "Cause fear"
+  ],
+  "2": [
+   "Earthbind",
+   "Mind spike",
+   "Shadow blade"
+  ],
+  "3": [
+   "Enemies abound",
+   "Summon lesser demons",
+   "Thunder step"
+  ],
+  "4": [
+   "Charm monster",
+   "Elemental bane",
+   "Shadow of moil",
+   "Sickening radiance",
+   "Summon greater demon"
+  ],
+  "5": [
+   "Danse macabre",
+   "Enervation",
+   "Far step",
+   "Infernal calling",
+   "Negative energy flood",
+   "Synaptic static",
+   "Wall of light"
+  ],
+  "6": [
+   "Investiture of flame",
+   "Investiture of ice",
+   "Investiture of stone",
+   "Investiture of wind",
+   "Mental prison",
+   "Scatter",
+   "Soul cage"
+  ],
+  "7": [
+   "Crown of stars",
+   "Power word pain"
+  ],
+  "8": [
+   "Maddening darkness"
+  ],
+  "9": [
+   "Psychic scream"
+  ]
+ },
+ "wizard": {
+  "0": [
+   "Control flames",
+   "Create bonfire",
+   "Frostbite",
+   "Gust",
+   "Infestation",
+   "Mold earth",
+   "Shape water",
+   "Thunderclap",
+   "Toll the dead"
+  ],
+  "1": [
+   "Absorb elements",
+   "Catapult",
+   "Cause fear",
+   "Earth tremor",
+   "Ice knife",
+   "Snare"
+  ],
+  "2": [
+   "Aganazzar's scorcher",
+   "Dragon's breath",
+   "Dust devil",
+   "Earthbind",
+   "Mind spike",
+   "Pyrotechnics",
+   "Shadow blade",
+   "Skywrite",
+   "Snilloc's snowball swarm"
+  ],
+  "3": [
+   "Catnap",
+   "Enemies abound",
+   "Erupting earth",
+   "Flame arrows",
+   "Life transference",
+   "Melfs minute meteors",
+   "Summon lesser demons",
+   "Thunder step",
+   "Tidal wave",
+   "Tiny servant",
+   "Wall of sand",
+   "Wall of water"
+  ],
+  "4": [
+   "Charm monster",
+   "Elemental bane",
+   "Sickening radiance",
+   "Storm sphere",
+   "Summon greater demon",
+   "Vitriolic sphere",
+   "Watery sphere"
+  ],
+  "5": [
+   "Control winds",
+   "Danse macabre",
+   "Dawn",
+   "Enervation",
+   "Far step",
+   "Immolation",
+   "Infernal calling",
+   "Negative energy flood",
+   "Skill empowerment",
+   "Steel wind strike",
+   "Synaptic static",
+   "Transmute rock",
+   "Wall of light"
+  ],
+  "6": [
+   "Create homunculus",
+   "Investiture of flame",
+   "Investiture of ice",
+   "Investiture of stone",
+   "Investiture of wind",
+   "Mental prison",
+   "Scatter",
+   "Soul cage",
+   "Tenser's transformation"
+  ],
+  "7": [
+   "Crown of stars",
+   "Power word pain",
+   "Whirlwind"
+  ],
+  "8": [
+   "Abi-Dalzim's horrid wilting",
+   "Illusory dragon",
+   "Maddening darkness",
+   "Mighty fortress"
+  ],
+  "9": [
+   "Invulnerability",
+   "Mass polymorph",
+   "Psychic scream"
+  ]
+ }
+}

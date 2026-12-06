@@ -1,0 +1,2364 @@
+{
+ "unit": "subclasses-phb",
+ "category": "subclasses",
+ "books": [
+  "player-s-handbook",
+  "elemental-evil-player-s-companion"
+ ],
+ "expected": [
+  "Arcane Trickster",
+  "Assassin",
+  "Battle Master",
+  "Beast Master",
+  "Champion",
+  "Circle of the Land",
+  "Circle of the Moon",
+  "College of Lore",
+  "College of Valor",
+  "Draconic Bloodline",
+  "Eldritch Knight",
+  "Hunter",
+  "Knowledge Domain",
+  "Life Domain",
+  "Light Domain",
+  "Nature Domain",
+  "Oath of Devotion",
+  "Oath of the Ancients",
+  "Oath of Vengeance",
+  "Path of the Berserker",
+  "Path of the Totem Warrior",
+  "School of Abjuration",
+  "School of Conjuration",
+  "School of Divination",
+  "School of Enchantment",
+  "School of Evocation",
+  "School of Illusion",
+  "School of Necromancy",
+  "School of Transmutation",
+  "Tempest Domain",
+  "The Archfey",
+  "The Fiend",
+  "The Great Old One",
+  "Thief",
+  "Trickery Domain",
+  "War Domain",
+  "Way of Shadow",
+  "Way of the Four Elements",
+  "Way of the Open Hand",
+  "Wild Magic"
+ ],
+ "entries": [
+  {
+   "name": "Arcane Trickster",
+   "className": "Rogue",
+   "features": [
+    {
+     "level": 3,
+     "name": "Spellcasting",
+     "text": "Cast Intelligence-based wizard spells: three cantrips including mage hand (a fourth at 10th) and three 1st-level spells, two from enchantment or illusion. Learn more per the table, always enchantment or illusion except free picks at 8th, 14th, and 20th; swap one per rogue level. Slots refresh on a long rest."
+    },
+    {
+     "level": 3,
+     "name": "Mage Hand Legerdemain",
+     "text": "Your mage hand turns invisible and can stow or retrieve objects on others, pick locks and disarm traps at range, unnoticed on a contested Sleight of Hand versus Perception; control it with Cunning Action's bonus action."
+    },
+    {
+     "level": 9,
+     "name": "Magical Ambush",
+     "text": "Hidden casters impose disadvantage on saves against their spells cast that turn."
+    },
+    {
+     "level": 13,
+     "name": "Versatile Trickster",
+     "text": "As a bonus action, distract a creature within 5 feet of your spectral hand to gain advantage on attacks against it until the turn ends."
+    },
+    {
+     "level": 17,
+     "name": "Spell Thief",
+     "text": "When a spell targets you or includes you, use your reaction to force the caster to save against your spell save DC: on failure negate it against you and cast it yourself within 8 hours using your slots if of a level you can cast, while the thief cannot cast it for 8 hours. Usable again after a long rest."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Roguish mages blending pickpocket grace with enchantment and illusion, ambushing through spells and stealing enemy magic itself.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 98
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 99
+    }
+   ]
+  },
+  {
+   "name": "Assassin",
+   "className": "Rogue",
+   "features": [
+    {
+     "level": 3,
+     "name": "Bonus Proficiencies",
+     "text": "Gain proficiency with the disguise kit and poisoner's kit."
+    },
+    {
+     "level": 3,
+     "name": "Assassinate",
+     "text": "Gain advantage on attacks against creatures that have not yet acted, and score critical hits against surprised creatures."
+    },
+    {
+     "level": 9,
+     "name": "Infiltration Expertise",
+     "text": "Spend 7 days and 25 gp to build a false identity no one else owns; while disguised as it, others believe you unless given obvious reason not to."
+    },
+    {
+     "level": 13,
+     "name": "Impostor",
+     "text": "After three hours studying speech, handwriting, and mannerisms, mimic a person indistinguishably to casual observers, with advantage on Charisma (Deception) to sustain the ruse against the suspicious."
+    },
+    {
+     "level": 17,
+     "name": "Death Strike",
+     "text": "When you hit a surprised creature, force a Constitution save (DC 8 + Dexterity + proficiency) or double your attack's damage."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Killers, spies, and bounty hunters who strike from false faces, murder the surprised, and wear other people's lives.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 98
+   },
+   "also": []
+  },
+  {
+   "name": "Battle Master",
+   "className": "Fighter",
+   "features": [
+    {
+     "level": 3,
+     "name": "Combat Superiority",
+     "text": "Learn three maneuvers, two more at 7th, 10th, and 15th level, swapping one known maneuver each time you learn more; only one maneuver per attack. You hold four d8 superiority dice, regained on a short or long rest, gaining one more die at 7th and 15th. Maneuver save DC equals 8 + proficiency + Strength or Dexterity modifier (your choice)."
+    },
+    {
+     "level": 3,
+     "name": "Student of War",
+     "text": "Gain proficiency with one type of artisan's tools."
+    },
+    {
+     "level": 3,
+     "name": "Commander's Strike",
+     "text": "When you take the Attack action, forgo one attack and spend a die as a bonus action to let an ally who can see or hear you attack with its reaction, adding the die to its damage."
+    },
+    {
+     "level": 3,
+     "name": "Disarming Attack",
+     "text": "On a weapon hit, spend a die to add it to damage and force a Strength save or the target drops one held object at its feet."
+    },
+    {
+     "level": 3,
+     "name": "Distracting Strike",
+     "text": "On a weapon hit, spend a die to add it to damage; the next attack against the target by someone else before your next turn has advantage."
+    },
+    {
+     "level": 3,
+     "name": "Evasive Footwork",
+     "text": "When you move, spend a die and add the roll to your AC until you stop moving."
+    },
+    {
+     "level": 3,
+     "name": "Feinting Attack",
+     "text": "Spend a die and use a bonus action to feint at a creature within 5 feet, gaining advantage on your next attack against it; add the die to damage on a hit."
+    },
+    {
+     "level": 3,
+     "name": "Goading Attack",
+     "text": "On a weapon hit, spend a die to add it to damage and force a Wisdom save or the target has disadvantage on attacks against anyone but you until your next turn ends."
+    },
+    {
+     "level": 3,
+     "name": "Lunging Attack",
+     "text": "When you make a melee weapon attack, spend a die to extend reach by 5 feet and add the die to damage on a hit."
+    },
+    {
+     "level": 3,
+     "name": "Maneuvering Attack",
+     "text": "On a weapon hit, spend a die to add it to damage and let an ally who can see or hear you move up to half its speed as a reaction without provoking opportunity attacks from your target."
+    },
+    {
+     "level": 3,
+     "name": "Menacing Attack",
+     "text": "On a weapon hit, spend a die to add it to damage and force a Wisdom save or the target is frightened of you until your next turn ends."
+    },
+    {
+     "level": 3,
+     "name": "Parry",
+     "text": "When damaged by a melee attack, use your reaction and spend a die to reduce the damage by the die roll plus your Dexterity modifier."
+    },
+    {
+     "level": 3,
+     "name": "Precision Attack",
+     "text": "When you make a weapon attack roll, spend a die to add it to the roll, before or after rolling but before effects apply."
+    },
+    {
+     "level": 3,
+     "name": "Pushing Attack",
+     "text": "On a weapon hit, spend a die to add it to damage and force a Large or smaller target to make a Strength save or be pushed 15 feet away."
+    },
+    {
+     "level": 3,
+     "name": "Rally",
+     "text": "Use a bonus action and spend a die to grant an ally who can see or hear you temporary hit points equal to the die roll plus your Charisma modifier."
+    },
+    {
+     "level": 3,
+     "name": "Riposte",
+     "text": "When a creature misses you with a melee attack, use your reaction and spend a die to attack it, adding the die to damage on a hit."
+    },
+    {
+     "level": 3,
+     "name": "Sweeping Attack",
+     "text": "On a melee weapon hit, spend a die to also damage another creature within 5 feet of the target and within your reach, if your original roll would hit it, for the die's damage of the same type."
+    },
+    {
+     "level": 3,
+     "name": "Trip Attack",
+     "text": "On a weapon hit, spend a die to add it to damage and force a Large or smaller target to make a Strength save or fall prone."
+    },
+    {
+     "level": 7,
+     "name": "Know Your Enemy",
+     "text": "After observing or interacting with a creature for 1 minute outside combat, learn whether it is inferior, equal, or superior to you in two chosen traits: Strength, Dexterity, Constitution, Armor Class, current hit points, total class levels, or fighter levels."
+    },
+    {
+     "level": 10,
+     "name": "Improved Combat Superiority",
+     "text": "Superiority dice become d10s, then d12s at 18th level."
+    },
+    {
+     "level": 15,
+     "name": "Relentless",
+     "text": "When you roll initiative with no superiority dice left, regain one."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Tacticians trained in generations of martial technique who spend superiority dice on maneuvers, study foes, and fight on when spent.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 74
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 75
+    }
+   ]
+  },
+  {
+   "name": "Beast Master",
+   "className": "Ranger",
+   "features": [
+    {
+     "level": 3,
+     "name": "Ranger's Companion",
+     "text": "Gain a Medium or smaller beast of CR 1/4 or lower; add your proficiency bonus to its AC, attack and damage rolls, and proficient saves and skills, with hit points equal to its normal maximum or four times your ranger level. It acts on your initiative, moving freely, but attacks, dashes, disengages, dodges, or helps only on your verbal command using your action (you gain one personal attack alongside it once you have Extra Attack). Replace a fallen companion over 8 bonded hours."
+    },
+    {
+     "level": 7,
+     "name": "Exceptional Training",
+     "text": "On turns your companion does not attack, use a bonus action to command it to Dash, Disengage, Dodge, or Help."
+    },
+    {
+     "level": 11,
+     "name": "Bestial Fury",
+     "text": "Your companion attacks twice when commanded to take the Attack action."
+    },
+    {
+     "level": 15,
+     "name": "Share Spells",
+     "text": "Spells you cast on yourself also affect your companion within 30 feet."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Rangers bonded in friendship with a beast companion, fighting as one until spells and fury are shared.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 94
+   },
+   "also": []
+  },
+  {
+   "name": "Champion",
+   "className": "Fighter",
+   "features": [
+    {
+     "level": 3,
+     "name": "Improved Critical",
+     "text": "Weapon attacks critically hit on 19 or 20."
+    },
+    {
+     "level": 7,
+     "name": "Remarkable Athlete",
+     "text": "Add half your proficiency bonus rounded up to Strength, Dexterity, or Constitution checks lacking proficiency, and extend running long jumps by your Strength modifier in feet."
+    },
+    {
+     "level": 10,
+     "name": "Additional Fighting Style",
+     "text": "Choose a second Fighting Style option."
+    },
+    {
+     "level": 15,
+     "name": "Superior Critical",
+     "text": "Weapon attacks critically hit on 18, 19, or 20."
+    },
+    {
+     "level": 18,
+     "name": "Survivor",
+     "text": "At the start of each turn with half hit points or fewer, but not zero, regain 5 + Constitution modifier hit points."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Paragons of raw physical perfection whose every blow lands true. Simple, relentless, and nearly unkillable.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 73
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 74
+    }
+   ]
+  },
+  {
+   "name": "Circle of the Land",
+   "className": "Druid",
+   "features": [
+    {
+     "level": 2,
+     "name": "Bonus Cantrip",
+     "text": "Learn one additional druid cantrip of your choice."
+    },
+    {
+     "level": 2,
+     "name": "Natural Recovery",
+     "text": "During a short rest, recover expended spell slots totaling half your druid level rounded up, none 6th level or higher. Usable again after a long rest."
+    },
+    {
+     "level": 3,
+     "name": "Circle Spells",
+     "text": "Your homeland (arctic, coast, desert, forest, grassland, mountain, swamp, or Underdark) grants bonus prepared spells at 3rd, 5th, 7th, and 9th level that do not count against your prepared total; off-list spells count as druid spells for you."
+    },
+    {
+     "level": 6,
+     "name": "Land's Stride",
+     "text": "Move through nonmagical difficult terrain freely and through nonmagical plants without harm, with advantage on saves against magically manipulated movement-impeding plants."
+    },
+    {
+     "level": 10,
+     "name": "Nature's Ward",
+     "text": "Cannot be charmed or frightened by elementals or fey, and gain immunity to poison and disease."
+    },
+    {
+     "level": 14,
+     "name": "Nature's Sanctuary",
+     "text": "When a beast or plant attacks you, it must pass a Wisdom save against your spell save DC or pick another target or miss automatically; success grants 24-hour immunity, and the attacker senses the effect first."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "hold person",
+      "spike growth",
+      "mirror image",
+      "misty step",
+      "blur",
+      "silence",
+      "barkskin",
+      "spider climb",
+      "invisibility",
+      "pass without trace",
+      "darkness",
+      "Melf's acid arrow",
+      "web"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "sleet storm",
+      "slow",
+      "water breathing",
+      "water walk",
+      "create food and water",
+      "protection from energy",
+      "call lightning",
+      "plant growth",
+      "daylight",
+      "haste",
+      "lightning bolt",
+      "meld into stone",
+      "stinking cloud",
+      "gaseous form"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "freedom of movement",
+      "ice storm",
+      "control water",
+      "blight",
+      "hallucinatory terrain",
+      "divination",
+      "stone shape",
+      "stoneskin",
+      "locate creature",
+      "greater invisibility"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "commune with nature",
+      "cone of cold",
+      "conjure elemental",
+      "scrying",
+      "insect plague",
+      "wall of stone",
+      "dream",
+      "tree stride",
+      "passwall",
+      "cloudkill"
+     ]
+    }
+   ],
+   "summary": "Mystic keepers of sacred groves and the Old Faith whose magic mirrors their homeland's terrain. They recover spells in meditation, stride unhindered, and turn beasts aside.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 69
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 70
+    }
+   ]
+  },
+  {
+   "name": "Circle of the Moon",
+   "className": "Druid",
+   "features": [
+    {
+     "level": 2,
+     "name": "Combat Wild Shape",
+     "text": "Use Wild Shape as a bonus action, and spend a spell slot as a bonus action while transformed to regain 1d8 hit points per slot level."
+    },
+    {
+     "level": 2,
+     "name": "Circle Forms",
+     "text": "Wild Shape ignores the Beast Shapes max-CR column up to CR 1, then up to one-third your druid level rounded down from 6th level, still honoring other limits."
+    },
+    {
+     "level": 6,
+     "name": "Primal Strike",
+     "text": "Your beast-form attacks count as magical against resistance and immunity."
+    },
+    {
+     "level": 10,
+     "name": "Elemental Wild Shape",
+     "text": "Expend two Wild Shape uses at once to become an air, earth, fire, or water elemental."
+    },
+    {
+     "level": 14,
+     "name": "Thousand Forms",
+     "text": "Cast alter self at will."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Fierce shapechanging guardians who gather under the full moon, taking ever deadlier beast and elemental forms and shrugging off blows with spell-fueled healing.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 70
+   },
+   "also": []
+  },
+  {
+   "name": "College of Lore",
+   "className": "Bard",
+   "features": [
+    {
+     "level": 3,
+     "name": "Bonus Proficiencies",
+     "text": "Gain proficiency with any three skills of your choice."
+    },
+    {
+     "level": 3,
+     "name": "Cutting Words",
+     "text": "When a creature you can see within 60 feet makes an attack roll, ability check, or damage roll, use your reaction to expend Bardic Inspiration and subtract the die result. Decide after the roll but before the outcome is known. Targets immune to charm or unable to hear you are unaffected."
+    },
+    {
+     "level": 6,
+     "name": "Additional Magical Secrets",
+     "text": "Learn two spells of your choice from any class, of a level you can cast or cantrips. They count as bard spells for you but not against your number of bard spells known."
+    },
+    {
+     "level": 14,
+     "name": "Peerless Skill",
+     "text": "When you make an ability check, expend Bardic Inspiration and add the die to the roll. You may decide after rolling but before learning the outcome."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Bards who hoard lore from books and ballads, exposing lies and pomposity. They master extra skills, turn mockery into a weapon, steal spells from any class, and bend luck itself.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 55
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 56
+    }
+   ]
+  },
+  {
+   "name": "College of Valor",
+   "className": "Bard",
+   "features": [
+    {
+     "level": 3,
+     "name": "Bonus Proficiencies",
+     "text": "Gain proficiency with medium armor, shields, and martial weapons."
+    },
+    {
+     "level": 3,
+     "name": "Combat Inspiration",
+     "text": "A creature holding your Bardic Inspiration die can add it to a weapon damage roll just made, or roll it as a reaction when attacked and add the result to AC against that attack, after seeing the roll but before knowing a hit."
+    },
+    {
+     "level": 6,
+     "name": "Extra Attack",
+     "text": "When you take the Attack action, attack twice instead of once."
+    },
+    {
+     "level": 14,
+     "name": "Battle Magic",
+     "text": "When you use your action to cast a bard spell, make one weapon attack as a bonus action."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Dashing warrior-skalds who keep heroic sagas alive in mead halls and on battlefields, inspiring allies to match the heroes of old through armor, arms, and battle magic.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 56
+   },
+   "also": []
+  },
+  {
+   "name": "Draconic Bloodline",
+   "className": "Sorcerer",
+   "features": [
+    {
+     "level": 1,
+     "name": "Dragon Ancestor",
+     "text": "Choose a draconic ancestor (black/acid, blue/lightning, brass/fire, bronze/lightning, copper/acid, gold/fire, green/poison, red/fire, silver/cold, white/cold). You speak, read, and write Draconic and double proficiency on Charisma checks with dragons."
+    },
+    {
+     "level": 1,
+     "name": "Draconic Resilience",
+     "text": "Gain 1 extra maximum hit point per sorcerer level, and unarmored AC of 13 + Dexterity as dragon-like scales emerge."
+    },
+    {
+     "level": 6,
+     "name": "Elemental Affinity",
+     "text": "Add your Charisma modifier to damage of spells matching your ancestry, and spend 1 sorcery point to gain resistance to that type for 1 hour."
+    },
+    {
+     "level": 14,
+     "name": "Dragon Wings",
+     "text": "Sprout wings as a bonus action for flight at your walking speed, dismissed the same way; incompatible armor and clothing may be destroyed."
+    },
+    {
+     "level": 18,
+     "name": "Draconic Presence",
+     "text": "Spend 5 sorcery points as an action to radiate awe or fear for 1 minute with concentration: hostile creatures starting in the 60-foot aura must pass a Wisdom save or be charmed or frightened until it ends, with 24-hour immunity on success."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Sorcerers carrying a dragon ancestor's blood, growing scales, wings, and elemental command.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 103
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 104
+    }
+   ]
+  },
+  {
+   "name": "Eldritch Knight",
+   "className": "Fighter",
+   "features": [
+    {
+     "level": 3,
+     "name": "Spellcasting",
+     "text": "Cast wizard spells with Intelligence from the wizard list, starting with two cantrips (a third at 10th) and three 1st-level spells, two from abjuration or evocation. Learn more per the table, always abjuration or evocation except the free picks at 8th, 14th, and 20th; swap one known spell per fighter level. Slots refresh on a long rest."
+    },
+    {
+     "level": 3,
+     "name": "Weapon Bond",
+     "text": "Over an hour (such as a short rest), bond up to two weapons: you cannot be disarmed while conscious, and can summon a bonded weapon on the same plane to your hand as a bonus action. Bonding a third breaks an old bond."
+    },
+    {
+     "level": 7,
+     "name": "War Magic",
+     "text": "When you use your action to cast a cantrip, make one weapon attack as a bonus action."
+    },
+    {
+     "level": 10,
+     "name": "Eldritch Strike",
+     "text": "A creature hit by your weapon attack has disadvantage on its next save against your spells before your next turn ends."
+    },
+    {
+     "level": 15,
+     "name": "Arcane Charge",
+     "text": "When you use Action Surge, teleport up to 30 feet to an unoccupied space you can see before or after the extra action."
+    },
+    {
+     "level": 18,
+     "name": "Improved War Magic",
+     "text": "When you use your action to cast any spell, make one weapon attack as a bonus action."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Warrior-mages blending swordplay with abjuration and evocation, bonding weapons, striking through spells, and charging across the battlefield.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 75
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 76
+    }
+   ]
+  },
+  {
+   "name": "Hunter",
+   "className": "Ranger",
+   "features": [
+    {
+     "level": 3,
+     "name": "Hunter's Prey",
+     "text": "Choose Colossus Slayer (once per turn, +1d8 against a wounded target), Giant Killer (use your reaction to strike a Large or larger creature within 5 feet that hits or misses you), or Horde Breaker (once per turn, attack a second creature within 5 feet of your first target and in range)."
+    },
+    {
+     "level": 7,
+     "name": "Defensive Tactics",
+     "text": "Choose Escape the Horde (opportunity attacks against you have disadvantage), Multiattack Defense (+4 AC against further attacks from a creature that hit you until the turn ends), or Steel Will (advantage on saves against being frightened)."
+    },
+    {
+     "level": 11,
+     "name": "Multiattack",
+     "text": "Choose Volley (attack any number of creatures within 10 feet of a point in range, with ammunition for each) or Whirlwind Attack (attack any number of creatures within 5 feet of you), rolling separately per target."
+    },
+    {
+     "level": 15,
+     "name": "Superior Hunter's Defense",
+     "text": "Choose Evasion (no damage on passed Dexterity saves for half, half on failure), Stand Against the Tide (redirect a missed melee attack against you onto another creature), or Uncanny Dodge (halve one visible attack's damage as a reaction)."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Bulwark rangers standing between civilization and the wilds, tailoring prey lore, defenses, volleys, and evasions to whatever horrors they face.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 94
+   },
+   "also": []
+  },
+  {
+   "name": "Knowledge Domain",
+   "className": "Cleric",
+   "features": [
+    {
+     "level": 1,
+     "name": "Blessings of Knowledge",
+     "text": "Learn two languages of your choice and gain proficiency in two of Arcana, History, Nature, or Religion, with doubled proficiency bonus on checks using those skills."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Knowledge of the Ages",
+     "text": "As an action, gain proficiency with one skill or tool of your choice for 10 minutes."
+    },
+    {
+     "level": 6,
+     "name": "Channel Divinity: Read Thoughts",
+     "text": "As an action, force one creature you can see within 60 feet to make a Wisdom save. On failure you read its surface thoughts for 1 minute while within 60 feet; you can end the effect with your action to cast suggestion without a slot, which it fails automatically. Success grants immunity until your next long rest."
+    },
+    {
+     "level": 8,
+     "name": "Potent Spellcasting",
+     "text": "Add your Wisdom modifier to damage dealt by any cleric cantrip."
+    },
+    {
+     "level": 17,
+     "name": "Visions of the Past",
+     "text": "Meditate at least 1 minute to receive dreamlike visions of an object's owners or of events in a 50-foot cube around you, going back days equal to your Wisdom score, learning one owner or event per minute while concentrating. Usable again after a short or long rest."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "command",
+      "identify"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "augury",
+      "suggestion"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "nondetection",
+      "speak with dead"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "arcane eye",
+      "confusion"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "legend lore",
+      "scrying"
+     ]
+    }
+   ],
+   "summary": "Scholar-clerics of learning gods such as Oghma and Aureon who gather lore in libraries and expose hidden truths. Experts in recall and interrogation who eventually read the past itself.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 60
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 61
+    }
+   ]
+  },
+  {
+   "name": "Life Domain",
+   "className": "Cleric",
+   "features": [
+    {
+     "level": 1,
+     "name": "Bonus Proficiency",
+     "text": "Gain proficiency with heavy armor."
+    },
+    {
+     "level": 1,
+     "name": "Disciple of Life",
+     "text": "Whenever you use a 1st-level or higher spell to restore hit points, the target regains extra hit points equal to 2 + the spell's level."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Preserve Life",
+     "text": "As an action, channel healing equal to five times your cleric level among creatures within 30 feet, restoring none above half its maximum. Cannot target undead or constructs."
+    },
+    {
+     "level": 6,
+     "name": "Blessed Healer",
+     "text": "When you cast a 1st-level or higher healing spell on another creature, you also regain hit points equal to 2 + the spell's level."
+    },
+    {
+     "level": 8,
+     "name": "Divine Strike",
+     "text": "Once per turn when you hit with a weapon attack, deal an extra 1d8 radiant damage, rising to 2d8 at 14th level."
+    },
+    {
+     "level": 17,
+     "name": "Supreme Healing",
+     "text": "When you roll dice to restore hit points with a spell, use the highest possible result on every die."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "bless",
+      "cure wounds"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "lesser restoration",
+      "spiritual weapon"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "beacon of hope",
+      "revivify"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "death ward",
+      "guardian of faith"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "mass cure wounds",
+      "raise dead"
+     ]
+    }
+   ],
+   "summary": "Clerics of vitality, healing, and harvest gods like Chauntea and Lathar who mend the wounded, smite with radiant power, and at their peak heal with perfect rolls.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 61
+   },
+   "also": []
+  },
+  {
+   "name": "Light Domain",
+   "className": "Cleric",
+   "features": [
+    {
+     "level": 1,
+     "name": "Bonus Cantrip",
+     "text": "You learn the light cantrip if you do not already know it."
+    },
+    {
+     "level": 1,
+     "name": "Warding Flare",
+     "text": "When attacked by a creature you can see within 30 feet, use your reaction to impose disadvantage on the attack roll with a flare of light. Attackers immune to blindness are unaffected. Uses equal your Wisdom modifier (minimum 1), regained on a long rest."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Radiance of the Dawn",
+     "text": "As an action, dispel magical darkness within 30 feet and force each hostile creature there to make a Constitution save, taking 2d10 + cleric level radiant damage on failure or half on success. Creatures with total cover are unaffected."
+    },
+    {
+     "level": 6,
+     "name": "Improved Flare",
+     "text": "You can also use Warding Flare when a creature you can see within 30 feet attacks someone other than you."
+    },
+    {
+     "level": 8,
+     "name": "Potent Spellcasting",
+     "text": "Add your Wisdom modifier to damage dealt by any cleric cantrip."
+    },
+    {
+     "level": 17,
+     "name": "Corona of Light",
+     "text": "As an action, radiate sunlight for 1 minute: bright light 60 feet plus dim 30 feet beyond, and enemies in bright light have disadvantage on saves against spells dealing fire or radiant damage. Dismiss with an action."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "burning hands",
+      "faerie fire"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "flaming sphere",
+      "scorching ray"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "daylight",
+      "fireball"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "guardian of faith",
+      "wall of fire"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "flame strike",
+      "scrying"
+     ]
+    }
+   ],
+   "summary": "Clerics of sun, fire, and dawn gods like Lathander and Pelor who burn back darkness, rebuke attackers with flares, and blaze with sunlight.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 61
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 62
+    }
+   ]
+  },
+  {
+   "name": "Nature Domain",
+   "className": "Cleric",
+   "features": [
+    {
+     "level": 1,
+     "name": "Acolyte of Nature",
+     "text": "Learn one druid cantrip of your choice and gain proficiency in Animal Handling, Nature, or Survival."
+    },
+    {
+     "level": 1,
+     "name": "Bonus Proficiency",
+     "text": "Gain proficiency with heavy armor."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Charm Animals and Plants",
+     "text": "As an action, force each beast or plant you can see within 30 feet to make a Wisdom save or be charmed by you for 1 minute or until it takes damage, becoming friendly to you and your chosen creatures."
+    },
+    {
+     "level": 6,
+     "name": "Dampen Elements",
+     "text": "When you or a creature within 30 feet takes acid, cold, fire, lightning, or thunder damage, use your reaction to grant resistance against that instance."
+    },
+    {
+     "level": 8,
+     "name": "Divine Strike",
+     "text": "Once per turn, add 1d8 cold, fire, or lightning damage (your choice) to a weapon hit, rising to 2d8 at 14th level."
+    },
+    {
+     "level": 17,
+     "name": "Master of Nature",
+     "text": "As a bonus action, verbally command creatures charmed by your Charm Animals and Plants, directing their next turn."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "animal friendship",
+      "speak with animals"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "barkskin",
+      "spike growth"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "plant growth",
+      "wind wall"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "dominate beast",
+      "grasping vine"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "insect plague",
+      "tree stride"
+     ]
+    }
+   ],
+   "summary": "Champions of nature gods like Silvanus and Eldath who hunt those who despoil the wilds, charm beasts and plants, and resist the elements.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 62
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 63
+    }
+   ]
+  },
+  {
+   "name": "Oath of Devotion",
+   "className": "Paladin",
+   "features": [
+    {
+     "level": 3,
+     "name": "Channel Divinity: Sacred Weapon",
+     "text": "As an action, imbue a held weapon for 1 minute: add your Charisma modifier (minimum +1) to its attack rolls, shed bright light 20 feet plus dim 20 feet, and count as magical. Ends if you drop it, fall unconscious, or end it on your turn."
+    },
+    {
+     "level": 3,
+     "name": "Channel Divinity: Turn the Unholy",
+     "text": "As an action, force each fiend or undead that can see or hear you within 30 feet to make a Wisdom save or be turned for 1 minute or until damaged, fleeing and limited to Dash, escape, or Dodge."
+    },
+    {
+     "level": 7,
+     "name": "Aura of Devotion",
+     "text": "You and friendly creatures within 10 feet (30 at 18th) cannot be charmed while you are conscious."
+    },
+    {
+     "level": 15,
+     "name": "Purity of Spirit",
+     "text": "You are permanently under protection from evil and good."
+    },
+    {
+     "level": 20,
+     "name": "Holy Nimbus",
+     "text": "As an action, blaze for 1 minute: bright light 30 feet plus dim 30 feet beyond, 10 radiant damage to enemies starting in the bright light, and advantage on saves against fiend or undead spells. Usable again after a long rest."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "protection from evil and good",
+      "sanctuary"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "lesser restoration",
+      "zone of truth"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "beacon of hope",
+      "dispel magic"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "freedom of movement",
+      "guardian of faith"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "commune",
+      "flame strike"
+     ]
+    }
+   ],
+   "summary": "White knights of justice and virtue who hold angels as their ideal, turning the unholy, shielding allies from charm, and blazing with holy light.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 86
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 87
+    }
+   ]
+  },
+  {
+   "name": "Oath of the Ancients",
+   "className": "Paladin",
+   "features": [
+    {
+     "level": 3,
+     "name": "Channel Divinity: Nature's Wrath",
+     "text": "As an action, snare a visible creature within 10 feet with spectral vines: it must pass Strength or Dexterity (its choice) or be restrained, repeating the save at each turn's end to break free."
+    },
+    {
+     "level": 3,
+     "name": "Channel Divinity: Turn the Faithless",
+     "text": "As an action, force each fey or fiend within 30 feet that can hear you to make a Wisdom save or be turned for 1 minute or until damaged, its true form revealed while turned."
+    },
+    {
+     "level": 7,
+     "name": "Aura of Warding",
+     "text": "You and allies within 10 feet (30 at 18th) have resistance to spell damage."
+    },
+    {
+     "level": 15,
+     "name": "Undying Sentinel",
+     "text": "When reduced to 0 without dying outright, drop to 1 instead; usable again after a long rest. You also stop aging and cannot age magically."
+    },
+    {
+     "level": 20,
+     "name": "Elder Champion",
+     "text": "As an action, transform for 1 minute: regain 10 hit points each turn, cast 1-action paladin spells as bonus actions, and impose disadvantage on saves against your spells and Channel Divinity within 10 feet. Usable again after a long rest."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "ensnaring strike",
+      "speak with animals"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "misty step",
+      "moonbeam"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "plant growth",
+      "protection from energy"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "ice storm",
+      "stoneskin"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "commune with nature",
+      "tree stride"
+     ]
+    }
+   ],
+   "summary": "Fey knights and green wardens who defend beauty and life itself, resisting spells, cheating death, and blooming into elder champions.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 87
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 88
+    }
+   ]
+  },
+  {
+   "name": "Oath of Vengeance",
+   "className": "Paladin",
+   "features": [
+    {
+     "level": 3,
+     "name": "Channel Divinity: Abjure Enemy",
+     "text": "As an action, denounce one visible creature within 60 feet: Wisdom save or frightened with 0 speed for 1 minute or until damaged; success halves speed instead for the same duration. Fiends and undead roll with disadvantage; the immune are unaffected."
+    },
+    {
+     "level": 3,
+     "name": "Channel Divinity: Vow of Enmity",
+     "text": "As a bonus action, swear enmity against a visible creature within 10 feet, gaining advantage on attacks against it for 1 minute or until it drops to 0 or falls unconscious."
+    },
+    {
+     "level": 7,
+     "name": "Relentless Avenger",
+     "text": "When your opportunity attack hits, move up to half your speed as part of the same reaction without provoking opportunity attacks."
+    },
+    {
+     "level": 15,
+     "name": "Soul of Vengeance",
+     "text": "When a creature under your Vow of Enmity attacks, use your reaction to make a melee weapon attack against it if in range."
+    },
+    {
+     "level": 20,
+     "name": "Avenging Angel",
+     "text": "As an action, assume avenging form for 1 hour: 60-foot fly speed and a 30-foot aura of menace whose unresisted entrants or lingerers must pass a Wisdom save or be frightened for 1 minute or until damaged, granting advantage to attacks against them. Usable again after a long rest."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "bane",
+      "hunter's mark"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "hold person",
+      "misty step"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "haste",
+      "protection from energy"
+     ]
+    },
+    {
+     "level": 13,
+     "spells": [
+      "banishment",
+      "dimension door"
+     ]
+    },
+    {
+     "level": 17,
+     "spells": [
+      "hold monster",
+      "scrying"
+     ]
+    }
+   ],
+   "summary": "Avengers who swear to punish the wicked by any means, abjuring enemies, hunting the fleeing, and rising as angels of retribution.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 88
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 89
+    }
+   ]
+  },
+  {
+   "name": "Path of the Berserker",
+   "className": "Barbarian",
+   "features": [
+    {
+     "level": 3,
+     "name": "Frenzy",
+     "text": "When you rage, you can choose to frenzy. For the rage's duration, you make one extra melee weapon attack as a bonus action on each of your turns after this one. When the rage ends, you suffer one level of exhaustion."
+    },
+    {
+     "level": 6,
+     "name": "Mindless Rage",
+     "text": "While raging you cannot be charmed or frightened. If you are already charmed or frightened when you enter a rage, that effect is suspended for the rage's duration."
+    },
+    {
+     "level": 10,
+     "name": "Intimidating Presence",
+     "text": "As an action, menace one creature you can see within 30 feet that can see or hear you. It must pass a Wisdom save (DC 8 + proficiency + Charisma) or be frightened of you until the end of your next turn; you can extend it each turn with your action. It ends early if the target ends a turn out of sight or over 60 feet away. Success grants 24-hour immunity."
+    },
+    {
+     "level": 14,
+     "name": "Retaliation",
+     "text": "When you take damage from a creature within 5 feet of you, you can use your reaction to make a melee weapon attack against that creature."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Barbarians who channel rage into pure violence, heedless of personal safety. They strike relentlessly, shrug off fear, menace foes, and retaliate when struck.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 50
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 51
+    }
+   ]
+  },
+  {
+   "name": "Path of the Totem Warrior",
+   "className": "Barbarian",
+   "features": [
+    {
+     "level": 3,
+     "name": "Spirit Seeker",
+     "text": "Your path attunes you to beasts. You can cast beast sense and speak with animals, but only as rituals."
+    },
+    {
+     "level": 3,
+     "name": "Totem Spirit",
+     "text": "Choose a bear, eagle, or wolf spirit and craft a physical totem object. While raging you gain its gift. Bear grants resistance to all damage except psychic. Eagle makes others' opportunity attacks against you disadvantaged and lets you Dash as a bonus action while unarmored. Wolf gives your allies advantage on melee attacks against hostile creatures within 5 feet of you. Your totem beast may reflect your homeland."
+    },
+    {
+     "level": 6,
+     "name": "Aspect of the Beast",
+     "text": "Gain a gift from a totem animal, the same as your Totem Spirit or different. Bear doubles your carrying capacity and grants advantage on Strength checks to push, pull, lift, or break. Eagle grants mile-long keen sight and negates dim-light disadvantage on Wisdom (Perception). Wolf lets you track at a fast pace and sneak at a normal pace."
+    },
+    {
+     "level": 10,
+     "name": "Spirit Walker",
+     "text": "You can cast commune with nature as a ritual. A spiritual version of one of your chosen animals appears to deliver the answers."
+    },
+    {
+     "level": 14,
+     "name": "Totemic Attunement",
+     "text": "Gain a gift from a totem animal of your choice. Bear imposes disadvantage on attacks by nearby hostile creatures against targets other than you unless they cannot see, hear, or be frightened. Eagle grants a flying speed equal to your walk, falling if you end your turn airborne. Wolf lets you use a bonus action to knock a Large or smaller creature prone when you hit it with a melee attack."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Barbarians who walk a spiritual journey with a totem animal guide, gaining beast-like resilience, senses, and communion with nature. They choose or mix bear, eagle, and wolf gifts at several levels.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 51
+   },
+   "also": []
+  },
+  {
+   "name": "School of Abjuration",
+   "className": "Wizard",
+   "features": [
+    {
+     "level": 2,
+     "name": "Abjuration Savant",
+     "text": "Halve the gold and time to copy abjuration spells into your spellbook."
+    },
+    {
+     "level": 2,
+     "name": "Arcane Ward",
+     "text": "When you cast a 1st-level or higher abjuration spell, raise a ward lasting until a long rest with hit points equal to twice your wizard level plus Intelligence, absorbing your damage first and recharging by twice each later abjuration spell's level. Create it only once per rest cycle."
+    },
+    {
+     "level": 6,
+     "name": "Projected Ward",
+     "text": "Use your reaction to extend your Arcane Ward over a visible creature within 30 feet taking damage."
+    },
+    {
+     "level": 10,
+     "name": "Improved Abjuration",
+     "text": "Add your proficiency bonus to ability checks made to cast abjuration spells such as counterspell or dispel magic."
+    },
+    {
+     "level": 14,
+     "name": "Spell Resistance",
+     "text": "Gain advantage on saves against spells and resistance to spell damage."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Wardens who block, banish, and protect, sheltering themselves and allies behind arcane wards.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 116
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 117
+    }
+   ]
+  },
+  {
+   "name": "School of Conjuration",
+   "className": "Wizard",
+   "features": [
+    {
+     "level": 2,
+     "name": "Conjuration Savant",
+     "text": "Halve the gold and time to copy conjuration spells into your spellbook."
+    },
+    {
+     "level": 2,
+     "name": "Minor Conjuration",
+     "text": "As an action, conjure a seen, nonmagical object up to 3 feet and 10 pounds in hand or within 10 feet; it glows dimly for 5 feet and vanishes after an hour, on damage, or on reuse."
+    },
+    {
+     "level": 6,
+     "name": "Benign Transposition",
+     "text": "As an action, teleport up to 30 feet to a visible unoccupied space, or swap places with a willing Small or Medium creature there. Recharge with a long rest or any 1st-level or higher conjuration spell."
+    },
+    {
+     "level": 10,
+     "name": "Focused Conjuration",
+     "text": "Damage cannot break your concentration on conjuration spells."
+    },
+    {
+     "level": 14,
+     "name": "Durable Summons",
+     "text": "Beings you summon or create with conjuration spells gain 30 temporary hit points."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Summoners pulling objects and creatures from thin air, then stepping across space themselves.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 117
+   },
+   "also": []
+  },
+  {
+   "name": "School of Divination",
+   "className": "Wizard",
+   "features": [
+    {
+     "level": 2,
+     "name": "Divination Savant",
+     "text": "Halve the gold and time to copy divination spells into your spellbook."
+    },
+    {
+     "level": 2,
+     "name": "Portent",
+     "text": "After each long rest, roll two d20s and record them; before any visible attack, save, or check is rolled, substitute one foretelling roll, each usable once and expiring on your next rest."
+    },
+    {
+     "level": 6,
+     "name": "Expert Divination",
+     "text": "Casting a 2nd-level or higher divination spell with a slot refunds one lower-level expended slot up to 5th level."
+    },
+    {
+     "level": 10,
+     "name": "The Third Eye",
+     "text": "As an action, gain until rest or incapacitation one of: 60-foot darkvision, sight into the Ethereal Plane within 60 feet, reading any language, or seeing invisible creatures and objects within 10 feet."
+    },
+    {
+     "level": 14,
+     "name": "Greater Portent",
+     "text": "Roll three foretelling dice instead of two."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Seers parting time's veil, dictating foretold dice and mastering discernment.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 117
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 118
+    }
+   ]
+  },
+  {
+   "name": "School of Enchantment",
+   "className": "Wizard",
+   "features": [
+    {
+     "level": 2,
+     "name": "Enchantment Savant",
+     "text": "Halve the gold and time to copy enchantment spells into your spellbook."
+    },
+    {
+     "level": 2,
+     "name": "Hypnotic Gaze",
+     "text": "As an action, charm a visible creature within 5 feet that can see or hear you (Wisdom negates), dropping its speed to 0 and incapacitating it in a daze until your next turn ends; maintain it each turn with your action while staying within 5 feet, perceptible, and harmless. Immunity after resisting or enduring until a long rest."
+    },
+    {
+     "level": 6,
+     "name": "Instinctive Charm",
+     "text": "When a visible attacker within 30 feet attacks you and another target is in range, use your reaction to force a Wisdom save or redirect the attack to the nearest other creature; success grants immunity until a long rest. Mindless-to-charm creatures are immune; decide before knowing the hit."
+    },
+    {
+     "level": 10,
+     "name": "Split Enchantment",
+     "text": "Single-target enchantment spells of 1st level or higher can target a second creature."
+    },
+    {
+     "level": 14,
+     "name": "Alter Memories",
+     "text": "Victims of your charming enchantments need not know they were charmed; once per spell you can force an Intelligence save or erase 1 + Charisma modifier hours (minimum 1) of the charmed interval, within the spell's duration."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Beguilers entrancing the violent into peace or the unwilling into service.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 118
+   },
+   "also": []
+  },
+  {
+   "name": "School of Evocation",
+   "className": "Wizard",
+   "features": [
+    {
+     "level": 2,
+     "name": "Evocation Savant",
+     "text": "Halve the gold and time to copy evocation spells into your spellbook."
+    },
+    {
+     "level": 2,
+     "name": "Sculpt Spells",
+     "text": "Your evocation spells spare 1 + spell level visible creatures: they save automatically and take no damage on a would-be half-damage save."
+    },
+    {
+     "level": 6,
+     "name": "Potent Cantrip",
+     "text": "Creatures that save against your damaging cantrips still take half damage with no extra effect."
+    },
+    {
+     "level": 10,
+     "name": "Empowered Evocation",
+     "text": "Add your Intelligence modifier to damage of wizard evocation spells."
+    },
+    {
+     "level": 14,
+     "name": "Overchannel",
+     "text": "Deal maximum damage with a damaging wizard spell of 5th level or lower; the first use per rest is free, then each reuse before a long rest costs 2d12 necrotic per spell level (plus 1d12 per prior reuse), ignoring resistance and immunity."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Artillery mages sculpting cold, flame, and lightning around their friends.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 118
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 119
+    }
+   ]
+  },
+  {
+   "name": "School of Illusion",
+   "className": "Wizard",
+   "features": [
+    {
+     "level": 2,
+     "name": "Illusion Savant",
+     "text": "Halve the gold and time to copy illusion spells into your spellbook."
+    },
+    {
+     "level": 2,
+     "name": "Improved Minor Illusion",
+     "text": "Learn minor illusion (or another wizard cantrip if known) outside your cantrip count; one casting creates both sound and image."
+    },
+    {
+     "level": 6,
+     "name": "Malleable Illusions",
+     "text": "As an action, reshape a visible illusion spell of 1 minute or longer within its normal parameters."
+    },
+    {
+     "level": 10,
+     "name": "Illusory Self",
+     "text": "When attacked, use your reaction to interpose a duplicate that takes the hit, then dissipates. Recharge on a short or long rest."
+    },
+    {
+     "level": 14,
+     "name": "Illusory Reality",
+     "text": "As a bonus action during an ongoing 1st-level or higher illusion spell, make one inanimate nonmagical illusory object real for 1 minute; it cannot directly harm anyone."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Weavers of sense-defying phantasms, making the impossible briefly real.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 119
+   },
+   "also": []
+  },
+  {
+   "name": "School of Necromancy",
+   "className": "Wizard",
+   "features": [
+    {
+     "level": 2,
+     "name": "Necromancy Savant",
+     "text": "Halve the gold and time to copy necromancy spells into your spellbook."
+    },
+    {
+     "level": 2,
+     "name": "Grim Harvest",
+     "text": "Once per turn when your 1st-level or higher spell kills, regain hit points equal to twice the spell's level, or thrice for necromancy spells; constructs and undead yield nothing."
+    },
+    {
+     "level": 6,
+     "name": "Undead Thralls",
+     "text": "Add animate dead to your spellbook; castings raise one extra corpse, and undead you create with necromancy gain bonus maximum hit points equal to your wizard level plus your proficiency bonus to weapon damage."
+    },
+    {
+     "level": 10,
+     "name": "Inured to Undeath",
+     "text": "Gain resistance to necrotic damage and immunity to maximum hit point reduction."
+    },
+    {
+     "level": 14,
+     "name": "Command Undead",
+     "text": "As an action, force a visible undead within 60 feet to make a Charisma save or serve you until you command another; Intelligence 8+ rolls with advantage, and Intelligence 12+ retries hourly."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Scholars of life, death, and undeath who harvest the slain and command the risen.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 119
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 120
+    }
+   ]
+  },
+  {
+   "name": "School of Transmutation",
+   "className": "Wizard",
+   "features": [
+    {
+     "level": 2,
+     "name": "Transmutation Savant",
+     "text": "Halve the gold and time to copy transmutation spells into your spellbook."
+    },
+    {
+     "level": 2,
+     "name": "Minor Alchemy",
+     "text": "Over 10 minutes per cubic foot, transform wood, stone (not gems), iron, copper, or silver into another of those materials, reverting after an hour or lost concentration."
+    },
+    {
+     "level": 6,
+     "name": "Transmuter's Stone",
+     "text": "Spend 8 hours to craft a stone granting its holder your choice of 60-foot darkvision, +10 speed unencumbered, Constitution save proficiency, or acid, cold, fire, lightning, or thunder resistance; change the benefit when you cast a 1st-level or higher transmutation spell while carrying it. One stone at a time."
+    },
+    {
+     "level": 10,
+     "name": "Shapechanger",
+     "text": "Add polymorph to your spellbook; cast it slot-free on yourself as a CR 1 or lower beast, recharging on a short or long rest."
+    },
+    {
+     "level": 14,
+     "name": "Master Transmuter",
+     "text": "As an action, destroy your carried stone (remade after a long rest) for one effect: transmute a 5-foot nonmagical object over 10 minutes, cleanse and fully heal a touched creature of curses, disease, and poison, cast raise dead slot-free on a touch, or de-age a willing creature by 3d10 years to a minimum of 13 without extending life."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Reality-smiths transmuting matter, flesh, age, and death itself.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 120
+   },
+   "also": []
+  },
+  {
+   "name": "Tempest Domain",
+   "className": "Cleric",
+   "features": [
+    {
+     "level": 1,
+     "name": "Bonus Proficiencies",
+     "text": "Gain proficiency with martial weapons and heavy armor."
+    },
+    {
+     "level": 1,
+     "name": "Wrath of the Storm",
+     "text": "When a creature within 5 feet that you can see hits you, use your reaction to force a Dexterity save: 2d8 lightning or thunder damage (your choice) on failure, half on success. Uses equal your Wisdom modifier (minimum 1), regained on a long rest."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Destructive Wrath",
+     "text": "When you roll lightning or thunder damage, spend Channel Divinity to deal maximum damage instead of rolling."
+    },
+    {
+     "level": 6,
+     "name": "Thunderbolt Strike",
+     "text": "When you deal lightning damage to a Large or smaller creature, push it up to 10 feet away from you."
+    },
+    {
+     "level": 8,
+     "name": "Divine Strike",
+     "text": "Once per turn, add 1d8 thunder damage to a weapon hit, rising to 2d8 at 14th level."
+    },
+    {
+     "level": 17,
+     "name": "Stormborn",
+     "text": "Gain a flying speed equal to your walking speed whenever you are outdoors."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "fog cloud",
+      "thunderwave"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "gust of wind",
+      "shatter"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "call lightning",
+      "sleet storm"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "control water",
+      "ice storm"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "destructive wave",
+      "insect plague"
+     ]
+    }
+   ],
+   "summary": "Herald-priests of storm gods like Talos and Thor who answer defiance with thunder, rebuke attackers, maximize lightning, and finally take wing.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 63
+   },
+   "also": []
+  },
+  {
+   "name": "The Archfey",
+   "className": "Warlock",
+   "features": [
+    {
+     "level": 1,
+     "name": "Fey Presence",
+     "text": "As an action, force creatures in a 10-foot cube from you to make a Wisdom save or be charmed or frightened (your choice) until your next turn ends. Usable again after a short or long rest."
+    },
+    {
+     "level": 6,
+     "name": "Misty Escape",
+     "text": "When you take damage, use your reaction to turn invisible and teleport up to 60 feet to a visible unoccupied space, staying invisible until your next turn starts or you attack or cast. Usable again after a short or long rest."
+    },
+    {
+     "level": 10,
+     "name": "Beguiling Defenses",
+     "text": "Become immune to charm; when a creature tries to charm you, use your reaction to force a Wisdom save or be charmed by you for 1 minute or until damaged."
+    },
+    {
+     "level": 14,
+     "name": "Dark Delirium",
+     "text": "As an action, force a visible creature within 60 feet to make a Wisdom save or be charmed or frightened for 1 minute with your maintained concentration, perceiving only you and an illusory misty realm of your design; ends early on damage. Usable again after a short or long rest."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "faerie fire",
+      "sleep"
+     ]
+    },
+    {
+     "level": 2,
+     "spells": [
+      "calm emotions",
+      "phantasmal force"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "blink",
+      "plant growth"
+     ]
+    },
+    {
+     "level": 4,
+     "spells": [
+      "dominate beast",
+      "greater invisibility"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "dominate person",
+      "seeming"
+     ]
+    }
+   ],
+   "summary": "Warlocks bound to capricious lords of Faerie like Titania or the Queen of Air and Darkness, beguiling minds and slipping away in mist.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 109
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 110
+    }
+   ]
+  },
+  {
+   "name": "The Fiend",
+   "className": "Warlock",
+   "features": [
+    {
+     "level": 1,
+     "name": "Dark One's Blessing",
+     "text": "Dropping a hostile creature to 0 grants temporary hit points equal to your Charisma modifier plus warlock level (minimum 1)."
+    },
+    {
+     "level": 6,
+     "name": "Dark One's Own Luck",
+     "text": "After rolling an ability check or save, add 1d10 before effects resolve. Usable again after a short or long rest."
+    },
+    {
+     "level": 10,
+     "name": "Fiendish Resilience",
+     "text": "After a short or long rest, choose a damage type to resist until you change it; magical and silver weapons bypass it."
+    },
+    {
+     "level": 14,
+     "name": "Hurl Through Hell",
+     "text": "When you hit with an attack, banish the target through the lower planes until your next turn ends, returning to its space or nearby; non-fiends suffer 10d10 psychic damage. Usable again after a long rest."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "burning hands",
+      "command"
+     ]
+    },
+    {
+     "level": 2,
+     "spells": [
+      "blindness/deafness",
+      "scorching ray"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "fireball",
+      "stinking cloud"
+     ]
+    },
+    {
+     "level": 4,
+     "spells": [
+      "fire shield",
+      "wall of fire"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "flame strike",
+      "hallow"
+     ]
+    }
+   ],
+   "summary": "Warlocks pacted with archdevils and demon lords like Asmodeus or Orcus, feeding on kills, twisting fate, and hurling foes through Hell itself.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 110
+   },
+   "also": []
+  },
+  {
+   "name": "The Great Old One",
+   "className": "Warlock",
+   "features": [
+    {
+     "level": 1,
+     "name": "Awakened Mind",
+     "text": "Speak telepathically to any creature you can see within 30 feet that understands at least one language, no shared tongue needed."
+    },
+    {
+     "level": 6,
+     "name": "Entropic Ward",
+     "text": "When attacked, use your reaction to impose disadvantage; if it misses, your next attack against that creature before your next turn ends has advantage. Usable again after a short or long rest."
+    },
+    {
+     "level": 10,
+     "name": "Thought Shield",
+     "text": "Your thoughts cannot be read without permission; you resist psychic damage and reflect it back equally onto the dealer."
+    },
+    {
+     "level": 14,
+     "name": "Create Thrall",
+     "text": "Touch an incapacitated humanoid to charm it indefinitely until remove curse, the condition ends, or you charm another; speak telepathically with it across the same plane."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "dissonant whispers",
+      "Tasha's hideous laughter"
+     ]
+    },
+    {
+     "level": 2,
+     "spells": [
+      "detect thoughts",
+      "phantasmal force"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "clairvoyance",
+      "sending"
+     ]
+    },
+    {
+     "level": 4,
+     "spells": [
+      "dominate beast",
+      "Evard's black tentacles"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "dominate person",
+      "telekinesis"
+     ]
+    }
+   ],
+   "summary": "Warlocks drinking alien lore from entities like Tharizdun or Cthulhu, shielded in thought and enthroning thralls.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 110
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 111
+    }
+   ]
+  },
+  {
+   "name": "Thief",
+   "className": "Rogue",
+   "features": [
+    {
+     "level": 3,
+     "name": "Fast Hands",
+     "text": "Use Cunning Action's bonus action for Dexterity (Sleight of Hand), thieves' tools to pick locks or disarm traps, or the Use an Object action."
+    },
+    {
+     "level": 3,
+     "name": "Second-Story Work",
+     "text": "Climbing costs no extra movement, and running jumps extend by your Dexterity modifier in feet."
+    },
+    {
+     "level": 9,
+     "name": "Supreme Sneak",
+     "text": "Gain advantage on Dexterity (Stealth) checks when moving no more than half your speed that turn."
+    },
+    {
+     "level": 13,
+     "name": "Use Magic Device",
+     "text": "Ignore all class, race, and level requirements for magic items."
+    },
+    {
+     "level": 17,
+     "name": "Thief's Reflexes",
+     "text": "Take two turns in the first round of combat at your initiative and initiative minus 10; not while surprised."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Burglary artists and relic hunters who climb like cats, fade into crowds, and wield any magic item ever made.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 98
+   },
+   "also": []
+  },
+  {
+   "name": "Trickery Domain",
+   "className": "Cleric",
+   "features": [
+    {
+     "level": 1,
+     "name": "Blessing of the Trickster",
+     "text": "Touch a willing creature other than yourself to grant advantage on Dexterity (Stealth) checks for 1 hour or until you use this feature again."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Invoke Duplicity",
+     "text": "As an action, create a perfect illusory duplicate within 30 feet lasting 1 minute with concentration. As a bonus action move it 30 feet (within 120 feet of you). You can cast spells as if from its space, and you have advantage on attacks against creatures within 5 feet of both you and the illusion."
+    },
+    {
+     "level": 6,
+     "name": "Channel Divinity: Cloak of Shadows",
+     "text": "As an action, turn invisible until the end of your next turn, ending early if you attack or cast."
+    },
+    {
+     "level": 8,
+     "name": "Divine Strike",
+     "text": "Once per turn, add 1d8 poison damage to a weapon hit, rising to 2d8 at 14th level."
+    },
+    {
+     "level": 17,
+     "name": "Improved Duplicity",
+     "text": "Invoke Duplicity creates up to four duplicates, and your bonus action can move any number of them 30 feet each within 120 feet."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "charm person",
+      "disguise self"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "mirror image",
+      "pass without trace"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "blink",
+      "dispel magic"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "dimension door",
+      "polymorph"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "dominate person",
+      "modify memory"
+     ]
+    }
+   ],
+   "summary": "Agent-provocateurs of mischief gods like Tymora and Loki who bless allies with stealth, fight through illusory doubles, and vanish from sight.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 63
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 64
+    }
+   ]
+  },
+  {
+   "name": "War Domain",
+   "className": "Cleric",
+   "features": [
+    {
+     "level": 1,
+     "name": "Bonus Proficiencies",
+     "text": "Gain proficiency with martial weapons and heavy armor."
+    },
+    {
+     "level": 1,
+     "name": "War Priest",
+     "text": "When you take the Attack action, make one weapon attack as a bonus action. Uses equal your Wisdom modifier (minimum 1), regained on a long rest."
+    },
+    {
+     "level": 2,
+     "name": "Channel Divinity: Guided Strike",
+     "text": "When you make an attack roll, add +10 after seeing the roll but before knowing the outcome."
+    },
+    {
+     "level": 6,
+     "name": "Channel Divinity: War God's Blessing",
+     "text": "When a creature within 30 feet makes an attack roll, use your reaction to grant +10, decided after the roll but before the outcome."
+    },
+    {
+     "level": 8,
+     "name": "Divine Strike",
+     "text": "Once per turn, add 1d8 damage of the weapon's own type to a weapon hit, rising to 2d8 at 14th level."
+    },
+    {
+     "level": 17,
+     "name": "Avatar of Battle",
+     "text": "Gain resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 1,
+     "spells": [
+      "divine favor",
+      "shield of faith"
+     ]
+    },
+    {
+     "level": 3,
+     "spells": [
+      "magic weapon",
+      "spiritual weapon"
+     ]
+    },
+    {
+     "level": 5,
+     "spells": [
+      "crusader's mantle",
+      "spirit guardians"
+     ]
+    },
+    {
+     "level": 7,
+     "spells": [
+      "freedom of movement",
+      "stoneskin"
+     ]
+    },
+    {
+     "level": 9,
+     "spells": [
+      "flame strike",
+      "hold monster"
+     ]
+    }
+   ],
+   "summary": "Chaplains of war gods like Tempus and Bane who lead from the front, strike with guided precision, and become nearly immune to mundane steel.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 64
+   },
+   "also": []
+  },
+  {
+   "name": "Way of Shadow",
+   "className": "Monk",
+   "features": [
+    {
+     "level": 3,
+     "name": "Shadow Arts",
+     "text": "Spend 2 ki as an action to cast darkness, darkvision, pass without trace, or silence without material components; you also learn minor illusion if you lack it."
+    },
+    {
+     "level": 6,
+     "name": "Shadow Step",
+     "text": "In dim light or darkness, teleport as a bonus action up to 60 feet to an unoccupied space you can see in dim light or darkness, gaining advantage on your first melee attack before the turn ends."
+    },
+    {
+     "level": 11,
+     "name": "Cloak of Shadows",
+     "text": "In dim light or darkness, use your action to turn invisible until you attack, cast, or enter bright light."
+    },
+    {
+     "level": 17,
+     "name": "Opportunist",
+     "text": "When a creature within 5 feet of you is hit by someone else's attack, use your reaction to make a melee attack against it."
+    }
+   ],
+   "grantedSpells": [
+    {
+     "level": 3,
+     "spells": [
+      "minor illusion",
+      "darkness",
+      "darkvision",
+      "pass without trace",
+      "silence"
+     ]
+    }
+   ],
+   "summary": "Infiltrators serving clans or the highest bidder, striking from darkness with borrowed shadow magic.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 81
+   },
+   "also": []
+  },
+  {
+   "name": "Way of the Four Elements",
+   "className": "Monk",
+   "features": [
+    {
+     "level": 3,
+     "name": "Disciple of the Elements",
+     "text": "Learn Elemental Attunement plus one other discipline of your choice, another at 6th, 11th, and 17th level, swapping one old discipline per new one. Spell disciplines follow normal casting without material components; from 5th level you may raise a discipline spell's level by spending extra ki, capped per the Spells and Ki Points table (3 ki at 5th-8th up to 6 ki at 17th-20th)."
+    },
+    {
+     "level": 3,
+     "name": "Elemental Attunement",
+     "text": "As an action, shape nearby elements for one of four parlor effects: a harmless sensory display, lighting or snuffing a candle or campfire, warming or chilling a pound of nonliving matter for an hour, or sculpting a 1-foot cube of element for a minute."
+    },
+    {
+     "level": 3,
+     "name": "Fangs of the Fire Snake",
+     "text": "When you take the Attack action, spend 1 ki to stretch fiery tendrils from fists and feet, adding 10 feet of reach for the action and turn; hits deal fire instead of bludgeoning, and you may spend 1 ki on a hit for +1d10 fire."
+    },
+    {
+     "level": 3,
+     "name": "Fist of Four Thunders",
+     "text": "Spend 2 ki to cast thunderwave."
+    },
+    {
+     "level": 3,
+     "name": "Fist of Unbroken Air",
+     "text": "As an action, spend 2 ki to blast a creature within 30 feet: Strength save or 3d10 bludgeoning plus 1d10 per extra ki, pushed 20 feet and knocked prone; half damage and no push on success."
+    },
+    {
+     "level": 3,
+     "name": "Rush of the Gale Spirits",
+     "text": "Spend 2 ki to cast gust of wind."
+    },
+    {
+     "level": 3,
+     "name": "Shape the Flowing River",
+     "text": "As an action, spend 1 ki to freeze, melt, or reshape ice or water in a 30-foot area within 120 feet for up to half the area's dimension, never trapping or harming creatures."
+    },
+    {
+     "level": 3,
+     "name": "Sweeping Cinder Strike",
+     "text": "Spend 2 ki to cast burning hands."
+    },
+    {
+     "level": 3,
+     "name": "Water Whip",
+     "text": "As a bonus action, spend 2 ki to lash a visible creature within 30 feet: Dexterity save or 3d10 bludgeoning plus 1d10 per extra ki, knocking prone or pulling 25 feet closer; half damage and no move on success."
+    },
+    {
+     "level": 6,
+     "name": "Clench of the North Wind",
+     "text": "Spend 3 ki to cast hold person."
+    },
+    {
+     "level": 6,
+     "name": "Gong of the Summit",
+     "text": "Spend 3 ki to cast shatter."
+    },
+    {
+     "level": 11,
+     "name": "Eternal Mountain Defense",
+     "text": "Spend 5 ki to cast stoneskin on yourself."
+    },
+    {
+     "level": 11,
+     "name": "Flames of the Phoenix",
+     "text": "Spend 4 ki to cast fireball."
+    },
+    {
+     "level": 11,
+     "name": "Mist Stance",
+     "text": "Spend 4 ki to cast gaseous form on yourself."
+    },
+    {
+     "level": 11,
+     "name": "Ride the Wind",
+     "text": "Spend 4 ki to cast fly on yourself."
+    },
+    {
+     "level": 17,
+     "name": "Breath of Winter",
+     "text": "Spend 6 ki to cast cone of cold."
+    },
+    {
+     "level": 17,
+     "name": "River of Hungry Flame",
+     "text": "Spend 5 ki to cast wall of fire."
+    },
+    {
+     "level": 17,
+     "name": "Wave of Rolling Earth",
+     "text": "Spend 6 ki to cast wall of stone."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Ascetics who bend air, earth, fire, and water with ki, learning elemental disciplines instead of new techniques.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 81
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 82
+    }
+   ]
+  },
+  {
+   "name": "Way of the Open Hand",
+   "className": "Monk",
+   "features": [
+    {
+     "level": 3,
+     "name": "Open Hand Technique",
+     "text": "Creatures hit by your Flurry of Blows suffer one effect: fail a Dexterity save and fall prone, fail a Strength save and be pushed 15 feet, or lose reactions until your next turn ends."
+    },
+    {
+     "level": 6,
+     "name": "Wholeness of Body",
+     "text": "As an action, regain hit points equal to three times your monk level. Usable again after a long rest."
+    },
+    {
+     "level": 11,
+     "name": "Tranquility",
+     "text": "After a long rest, gain sanctuary until your next long rest begins (DC 8 + Wisdom + proficiency), ending early as normal."
+    },
+    {
+     "level": 17,
+     "name": "Quivering Palm",
+     "text": "When you hit with an unarmed strike, spend 3 ki to start imperceptible vibrations lasting your monk level in days. As an action on the same plane, end them to force a Constitution save: death or 0 hit points on failure, 10d10 necrotic on success. One victim at a time."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Ultimate martial artists who turn every flurry into trips and pushes, knit their own wounds, and kill with a touch.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 80
+   },
+   "also": [
+    {
+     "book": "player-s-handbook",
+     "page": 81
+    }
+   ]
+  },
+  {
+   "name": "Wild Magic",
+   "className": "Sorcerer",
+   "features": [
+    {
+     "level": 1,
+     "name": "Wild Magic Surge",
+     "text": "After casting a 1st-level or higher sorcerer spell, the DM may have you roll d20; a 1 triggers a random Wild Magic Surge table effect."
+    },
+    {
+     "level": 1,
+     "name": "Tides of Chaos",
+     "text": "Gain advantage on one attack roll, ability check, or save; recharge by long rest, or earlier when the DM calls a surge for you after a 1st-level or higher spell."
+    },
+    {
+     "level": 6,
+     "name": "Bend Luck",
+     "text": "When a visible creature rolls an attack, check, or save, spend 2 sorcery points as a reaction to add or subtract 1d4 after the roll but before its effects."
+    },
+    {
+     "level": 14,
+     "name": "Controlled Chaos",
+     "text": "When you roll on the Wild Magic Surge table, roll twice and use either result."
+    },
+    {
+     "level": 18,
+     "name": "Spell Bombardment",
+     "text": "Once per turn when damaging with a spell, reroll one die showing its maximum and add the new roll."
+    }
+   ],
+   "grantedSpells": [],
+   "summary": "Sorcerers touched by raw chaos from Limbo, the Far Realm, or fey blessing, surfing surges of random magic.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 104
+   },
+   "also": []
+  }
+ ]
+}

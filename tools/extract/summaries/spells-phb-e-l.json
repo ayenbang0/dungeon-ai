@@ -1,0 +1,474 @@
+{
+ "Earthquake": {
+  "summary": "You shake a 100-foot-radius patch of ground you can see for up to a minute. The area becomes difficult terrain; concentrating creatures risk losing focus, and creatures on the ground must keep Dexterity saves or fall prone while structures can collapse.",
+  "mechanics": {
+   "save": "dex"
+  }
+ },
+ "Eldritch Blast": {
+  "higher": "The spell fires two beams at 5th level, three at 11th, and four at 17th.",
+  "summary": "You hurl a beam of crackling force at a creature in range. Make a ranged spell attack; on a hit it deals 1d10 force damage.",
+  "mechanics": {
+   "scaling": {
+    "cantripTiers": [
+     "1d10",
+     "1d10",
+     "1d10"
+    ]
+   }
+  }
+ },
+ "Elemental Weapon": {
+  "higher": "A 5th-6th level slot grants +2 to hit and 2d4 extra damage; 7th or higher grants +3 and 3d4.",
+  "summary": "A nonmagical weapon you touch becomes magical for up to an hour, gaining +1 to attack rolls and 1d4 extra damage of one chosen type: acid, cold, fire, lightning, or thunder."
+ },
+ "Enhance Ability": {
+  "summary": "You touch a creature and grant one animal-inspired vigor for up to an hour: advantage on checks of one ability, plus a rider such as 2d6 temporary hit points, doubled carrying, safe short falls, or doubled breath and no need to eat.",
+  "mechanics": {},
+  "higher": "You can target one more creature for each slot level above 2nd."
+ },
+ "Enlarge/Reduce": {
+  "summary": "A creature or loose object you can see grows to twice its size or shrinks to half for up to a minute. Growing adds a size category, advantage on Strength checks and saves, and 1d4 extra weapon damage; shrinking halves weight and imposes disadvantage on Strength checks."
+ },
+ "Ensnaring Strike": {
+  "higher": "The piercing damage rises by 1d6 for each slot level above 1st.",
+  "summary": "The next weapon hit before the spell ends sprouts restraining vines. The target saves with Strength or is restrained, taking 1d6 piercing at the start of its turns until it or an ally breaks free against your save DC."
+ },
+ "Entangle": {
+  "summary": "Weeds erupt in a 20-foot square, making difficult terrain for up to a minute. Creatures inside save with Strength or are restrained until they break free against your save DC, after which the plants wilt.",
+  "mechanics": {
+   "area": "20-foot square starting on ground"
+  }
+ },
+ "Enthrall": {
+  "summary": "You spin distracting words at creatures of your choice in range that can hear you. Those failing a Wisdom save have disadvantage noticing anyone but you while they hear you; the spell ends if you are silenced or incapacitated.",
+  "mechanics": {}
+ },
+ "Etherealness": {
+  "summary": "You slip into the Border Ethereal for up to 8 hours, moving freely up or down at extra cost. You see the old plane in gray within 60 feet but can only affect, and be affected by, fellow Ethereal travelers."
+ },
+ "Evard's Black Tentacles": {
+  "summary": "Squirming tentacles fill a 20-foot square for up to a minute, making difficult terrain. Creatures entering or starting there save with Dexterity or take 3d6 bludgeoning and are restrained; the restrained can break out with Strength or Dexterity against your save DC.",
+  "mechanics": {
+   "area": "20-foot square"
+  }
+ },
+ "Expeditious Retreat": {
+  "summary": "You move at a blurring pace for up to 10 minutes: when you cast it and each turn after, you can Dash as a bonus action."
+ },
+ "Eyebite": {
+  "summary": "Your eyes become dread voids for up to a minute. Each turn you force one creature you see within 60 feet to save with Wisdom or suffer your choice of magical sleep, fear of you, or sickness; a creature that saves is immune to this casting."
+ },
+ "Fabricate": {
+  "summary": "You turn raw materials you can see into a finished product of the same stuff: a Large or smaller object, or a Medium one when working metal, stone, or minerals. Quality follows the materials, and creatures or magic items cannot be made."
+ },
+ "Faerie Fire": {
+  "summary": "Light outlines every object in a 20-foot cube, and creatures there that fail a Dexterity save glow too. Attacks against lit targets have advantage while visible, and they gain no benefit from invisibility.",
+  "mechanics": {
+   "area": "20-foot cube"
+  }
+ },
+ "False Life": {
+  "higher": "You gain 5 more temporary hit points for each slot level above 1st.",
+  "summary": "Necromantic vigor grants you 1d4 + 4 temporary hit points for an hour."
+ },
+ "Fear": {
+  "summary": "You project pure dread in a 30-foot cone. Creatures failing a Wisdom save drop what they hold and flee by the safest route, Dashing while they see you; one that ends a turn out of your sight may save again to shake it off.",
+  "mechanics": {
+   "area": "30-foot cone",
+   "saveEffect": "negates"
+  }
+ },
+ "Feather Fall": {
+  "summary": "As a reaction to falling, you slow up to five creatures within 60 feet to a gentle 60 feet per round. Any that lands before the minute ends takes no falling damage and lands on its feet."
+ },
+ "Feeblemind": {
+  "summary": "You blast one mind you can see: 4d6 psychic damage plus an Intelligence save, or its Intellect and personality collapse to 1 with no speech, spells, or comprehension. It may retry the save every 30 days, and only powerful healing ends it early."
+ },
+ "Feign Death": {
+  "summary": "A willing touch turns deathlike for an hour: it seems dead to eyes and divination, is blinded and still, resists all but psychic damage, and ongoing disease or poison is held in check until the spell ends.",
+  "mechanics": {
+   "conditions": [
+    "blinded",
+    "incapacitated"
+   ]
+  }
+ },
+ "Find Familiar": {
+  "summary": "An hour-long rite conjures a loyal spirit in a beast form of your choice that serves, scouts through its senses, and can deliver your touch spells, though it cannot attack. Costly incense and herbs burn away in a brass brazier."
+ },
+ "Find Steed": {
+  "summary": "Ten minutes of calling bind an unusually loyal celestial, fey, or fiend steed to your service until dismissed. It fights beside you, understands a language you speak, and returns to you across distance."
+ },
+ "Find the Path": {
+  "summary": "You learn the shortest direct route to a familiar fixed place on your plane, sensing distance and direction for up to a day. Moving targets, vague goals, and other planes defeat the spell."
+ },
+ "Find Traps": {
+  "summary": "You instantly sense deliberately set harmful traps within 120 feet in your sight, learning the general nature of each danger but not its exact place; natural hazards do not register."
+ },
+ "Finger of Death": {
+  "summary": "Negative energy grips a creature you see: 7d8 + 30 necrotic damage, halved on a successful Constitution save. A humanoid slain this way rises on your next turn as a zombie bound to your verbal orders."
+ },
+ "Fireball": {
+  "higher": "Damage rises by 1d6 for each slot level above 3rd.",
+  "summary": "A streak bursts into flame at a point you choose: creatures in a 20-foot-radius sphere save with Dexterity or take 8d6 fire, halved on success. Flames curl around corners and ignite exposed flammables.",
+  "mechanics": {
+   "area": "20-foot-radius sphere"
+  }
+ },
+ "Fire Bolt": {
+  "higher": "Damage grows to 2d10 at 5th level, 3d10 at 11th, and 4d10 at 17th.",
+  "summary": "You hurl a mote of flame with a ranged spell attack; on a hit it deals 1d10 fire and can set unattended flammables alight."
+ },
+ "Fire Shield": {
+  "summary": "Wispy flames wreath you for 10 minutes as a warm shield resisting cold or a chill shield resisting fire. Any melee attacker within 5 feet that hits you takes 2d8 matching fire or cold damage.",
+  "mechanics": {}
+ },
+ "Fire Storm": {
+  "summary": "Roaring flame fills up to ten connected 10-foot cubes you arrange in range. Creatures inside save with Dexterity or take 7d10 fire, halved on success; you may spare the plant life.",
+  "mechanics": {
+   "area": "up to ten 10-foot cubes"
+  }
+ },
+ "Flame Blade": {
+  "higher": "Damage rises by 1d6 for every two slot levels above 2nd.",
+  "summary": "A fiery scimitar fills your free hand for up to 10 minutes. You can strike with it as a melee spell attack for 3d6 fire, and resummon it with a bonus action if dropped."
+ },
+ "Flame Strike": {
+  "higher": "Using a 6th-level or higher slot adds 1d6 to the fire or the radiant share for each level above 5th.",
+  "summary": "A divine column engulfs a 10-foot-radius, 40-foot-high cylinder: Dexterity save or take 4d6 fire plus 4d6 radiant, halved on success.",
+  "mechanics": {
+   "area": "10-foot-radius 40-foot-high cylinder"
+  }
+ },
+ "Flaming Sphere": {
+  "summary": "A 5-foot sphere of fire rolls where you direct for up to a minute. Creatures ending near it or rammed by it save with Dexterity or take 2d6 fire, halved on success; you slide it 30 feet as a bonus action.",
+  "mechanics": {
+   "area": "5-foot-diameter sphere"
+  },
+  "higher": "Damage rises by 1d6 for each slot level above 2nd."
+ },
+ "Flesh To Stone": {
+  "summary": "You test one flesh creature against Constitution: failure restrains it as stone creeps over it, with repeated saves each turn. Three failures petrify it for the spell's duration; three successes end the spell.",
+  "mechanics": {
+   "saveEffect": "negates"
+  }
+ },
+ "Fly": {
+  "higher": "Each slot level above 3rd lets you lift one more creature.",
+  "summary": "A willing creature you touch gains a 60-foot flying speed for up to 10 minutes, falling only if still aloft and helpless when the magic ends."
+ },
+ "Fog Cloud": {
+  "higher": "The fog's radius grows by 20 feet for each slot level above 1st.",
+  "summary": "A 20-foot-radius sphere of thick fog centers where you choose for up to an hour, heavily obscuring all inside until a fair wind scatters it.",
+  "mechanics": {
+   "area": "20-foot-radius sphere"
+  }
+ },
+ "Forbiddance": {
+  "summary": "A day-long rite seals up to 40,000 square feet against teleportation and planar entry for a day, and chosen foes among celestials, elementals, fey, fiends, or undead take 5d10 radiant or necrotic on entering unless they speak your password. Repeated daily for a month, the ward becomes permanent.",
+  "mechanics": {
+   "damage": [
+    {
+     "dice": "5d10",
+     "type": "radiant"
+    },
+    {
+     "dice": "5d10",
+     "type": "necrotic"
+    }
+   ]
+  }
+ },
+ "Forcecage": {
+  "summary": "An invisible prison of force traps everything fully inside for an hour: a barred cage up to 20 feet across, or a sealed 10-foot box that bars matter and spells both ways. Only teleportation, planar travel, or a disintegrating effect reliably escapes it, and the ruby dust is consumed.",
+  "mechanics": {}
+ },
+ "Foresight": {
+  "summary": "One minute of casting grants a willing creature eight hours of near-prescience. It cannot be surprised, rolls attacks, checks, and saves with advantage, and foes attack it with disadvantage."
+ },
+ "Freedom of Movement": {
+  "summary": "For an hour a willing creature ignores difficult terrain, cannot have its speed cut or be paralyzed or restrained by magic, slips free of mundane bonds with a few feet of effort, and moves and fights freely underwater.",
+  "mechanics": {}
+ },
+ "Friends": {
+  "summary": "For up to a minute you press advantage on Charisma checks against one non-hostile creature of your choice; when the charm fades it knows you used magic and turns hostile.",
+  "mechanics": {}
+ },
+ "Gaseous Form": {
+  "summary": "A willing creature melts into mist for up to an hour: flying slowly, slipping through cracks, resisting mundane harm, and holding advantage on Strength, Dexterity, and Constitution saves, but unable to attack or cast.",
+  "mechanics": {}
+ },
+ "Gate": {
+  "summary": "You open a 5- to 20-foot portal to another plane for up to a minute, usable only front-to-front and barred by gods from their domains. Speaking a true name yanks that creature to your side, though it owes you no obedience."
+ },
+ "Geas": {
+  "summary": "A minute of command lays a month-long charm on an understanding creature that fails a Wisdom save: each day it defies you it suffers 5d10 psychic damage. Suicidal orders break the spell, as do remove curse, greater restoration, or wish.",
+  "higher": "Damage rises by 1d10 per slot above 5th, to at most 10d10."
+ },
+ "Gentle Repose": {
+  "summary": "Your touch holds a corpse undecayed and safe from undeath for 10 days, and that time does not count against the limits of spells that raise the dead."
+ },
+ "Giant Insect": {
+  "summary": "You swell up to ten centipedes, three spiders, five wasps, or one scorpion into giant obedient warriors for up to 10 minutes, directing them with your words until they fall or you release them."
+ },
+ "Glibness": {
+  "summary": "For an hour every Charisma check you make can use a 15 on the die, and any magic probing your honesty reports that you speak truth."
+ },
+ "Globe of Invulnerability": {
+  "higher": "Each slot level above 6th lets the barrier stop spells one level higher.",
+  "summary": "A shimmering 10-foot barrier hovers around you for up to a minute, and spells of 5th level or lower cast from outside cannot touch anyone or anything inside.",
+  "mechanics": {
+   "area": "10-foot-radius sphere"
+  }
+ },
+ "Glyph of Warding": {
+  "higher": "Explosive damage rises by 1d8 per slot above 3rd, and a spell glyph can hold a spell up to the slot's own level.",
+  "summary": "An hour of inscribing hides a triggered ward on a surface or inside an object, lasting until dispelled or sprung. It erupts for 5d8 elemental damage in a 20-foot sphere or unleashes a stored spell of 3rd level or lower on whoever trips it.",
+  "mechanics": {
+   "damage": [
+    {
+     "dice": "5d8",
+     "type": "acid"
+    },
+    {
+     "dice": "5d8",
+     "type": "cold"
+    },
+    {
+     "dice": "5d8",
+     "type": "fire"
+    },
+    {
+     "dice": "5d8",
+     "type": "lightning"
+    },
+    {
+     "dice": "5d8",
+     "type": "thunder"
+    }
+   ]
+  }
+ },
+ "Goodberry": {
+  "summary": "Ten magic berries bloom in your hand: each restores 1 hit point and feeds a creature for a day, but the magic fades after 24 hours."
+ },
+ "Grasping Vine": {
+  "summary": "A bonus action conjures a lashing vine within 30 feet for up to a minute. On casting and each turn after you can whip it at a creature near it, dragging it 20 feet closer on a failed Dexterity save."
+ },
+ "Grease": {
+  "summary": "Slick grease coats a 10-foot square for a minute, making difficult ground where creatures must save with Dexterity or fall prone, again whenever they enter or end a turn there."
+ },
+ "Greater Invisibility": {
+  "summary": "You or a touched creature vanishes completely for up to a minute, staying unseen even while attacking or casting."
+ },
+ "Greater Restoration": {
+  "summary": "A touch ends a major affliction: one charm or petrification, curse, ability-score or hit-point reduction, or drop of a carrier to 0 hit points cures exhaustion."
+ },
+ "Guardian of Faith": {
+  "summary": "A spectral guardian with sword and shield hovers for 8 hours. The first hostile creature each turn to close within 10 feet saves with Dexterity or takes 20 radiant damage, halved on success; the guardian dissolves after dealing 60 damage total.",
+  "mechanics": {
+   "damage": [
+    {
+     "dice": "20",
+     "type": "radiant"
+    }
+   ]
+  }
+ },
+ "Guards and Wards": {
+  "summary": "Ten minutes of warding seals up to 2,500 square feet of stronghold for a day: fogged corridors that mislead, locked and disguised doors, webbed stairs, plus your pick of lights, whispering mouths, stinking vapors, wind, or a suggestion trap. A spoken password grants immunity, and year-long casting makes it permanent."
+ },
+ "Guidance": {
+  "summary": "A touch of foresight lets one willing creature add a d4 to a single ability check within the next minute."
+ },
+ "Guiding Bolt": {
+  "higher": "Damage rises by 1d6 for each slot level above 1st.",
+  "summary": "A bolt of light streaks to a foe with a ranged spell attack for 4d6 radiant, and the next attack against that glimmering target before your next turn ends has advantage."
+ },
+ "Gust of Wind": {
+  "summary": "A 60-foot line of gale blasts from you for up to a minute, hurling creatures that fail Strength saves 15 feet back, doubling the cost of approaching steps, and scattering vapors and open flames.",
+  "mechanics": {
+   "saveEffect": "negates"
+  }
+ },
+ "Hail of Thorns": {
+  "higher": "Damage rises by 1d10 per slot above 1st, to at most 6d10.",
+  "summary": "Your next ranged weapon hit bursts into thorns: the target and everyone within 5 feet save with Dexterity or take 1d10 piercing, halved on success."
+ },
+ "Hallow": {
+  "summary": "A day of rites hallows a 60-foot radius until dispelled, barring celestials, elementals, fey, fiends, and undead and shielding minds inside from their charm, fear, and possession. You may also lay a lasting blessing or blight upon the ground.",
+  "mechanics": {
+   "conditions": [
+    "frightened"
+   ]
+  }
+ },
+ "Hallucinatory Terrain": {
+  "summary": "Ten minutes of weaving make a 150-foot cube of wild land look, sound, and smell like another natural terrain for a day. Touch and close study can betray it, since the ground itself never changes.",
+  "mechanics": {
+   "area": "150-foot cube"
+  }
+ },
+ "Harm": {
+  "summary": "Disease grips a creature you see: 14d6 necrotic on a failed Constitution save, halved on success, never dropping it below 1 hit point. Failure also shrinks its hit-point maximum by the damage taken for an hour."
+ },
+ "Haste": {
+  "summary": "A willing creature doubles its speed, gains +2 AC and advantage on Dexterity saves, and takes an extra limited action each turn for up to a minute. When the rush ends it stands drained and helpless until its next turn.",
+  "mechanics": {}
+ },
+ "Heal": {
+  "higher": "Healing grows by 10 for each slot level above 6th.",
+  "summary": "Living flesh you see knits for 70 hit points, and blindness, deafness, and disease fall away. Constructs and undead gain nothing."
+ },
+ "Healing Word": {
+  "higher": "Healing grows by 1d4 for each slot level above 1st.",
+  "summary": "A bonus-action prayer restores 1d4 plus your magic's strength to a creature you see, though never to the undead or constructs."
+ },
+ "Heat Metal": {
+  "summary": "A metal object you see glows red-hot: 2d8 fire to whoever touches it, repeated with your bonus action each turn. A holder that takes the burns saves with Constitution or drops it, else strikes and labors with disadvantage."
+ },
+ "Hellish Rebuke": {
+  "higher": "Damage rises by 1d10 for each slot level above 1st.",
+  "summary": "As a reaction to taking harm, you wreathe your attacker in flame: Dexterity save or 2d10 fire, halved on success."
+ },
+ "Heroes' Feast": {
+  "summary": "Ten minutes and a precious bowl conjure an hour-long feast for twelve. Diners are cured of poison and disease, immune to poison and fear, hold advantage on Wisdom saves, and gain 2d10 to their maximum and current vigor for a day.",
+  "mechanics": {}
+ },
+ "Heroism": {
+  "higher": "Each slot level above 1st lets you hearten one more creature.",
+  "summary": "A willing touch fills a creature with courage for up to a minute: it cannot be frightened and gains your magic's strength in temporary vigor at the start of each of its turns.",
+  "mechanics": {}
+ },
+ "Hex": {
+  "higher": "A 3rd-4th level slot stretches the curse to 8 hours; 5th or higher stretches it to a full day.",
+  "summary": "You curse a creature you see for up to an hour: your hits deal 1d6 extra necrotic, and it holds disadvantage on checks with one ability of your choice. If it falls, you can shift the curse to a new foe."
+ },
+ "Hold Monster": {
+  "higher": "Each slot level above 5th lets you grip one more creature within 30 feet of another.",
+  "summary": "A creature you see must save with Wisdom or stand paralyzed, though the unliving are immune. It may retry the save at the end of each of its turns."
+ },
+ "Hold Person": {
+  "higher": "Each slot level above 2nd lets you grip one more humanoid within 30 feet of another.",
+  "summary": "A humanoid you see must save with Wisdom or stand paralyzed, retrying the save at the end of each of its turns.",
+  "mechanics": {
+   "saveEffect": "negates"
+  }
+ },
+ "Holy Aura": {
+  "summary": "Radiance wraps chosen creatures around you for up to a minute: advantage on all saves and disadvantage to their attackers. A fiend or undead that lands a melee blow must save with Constitution or be blinded until the light fades.",
+  "mechanics": {
+   "area": "30-foot radius"
+  }
+ },
+ "Hunger of Hadar": {
+  "summary": "You open a 20-foot sphere of lightless, whispering cold that blinds all fully inside and tangles movement. Creatures starting there take 2d6 cold, and those ending there save with Dexterity or suffer 2d6 acid from unseen tentacles.",
+  "mechanics": {
+   "area": "20-foot-radius sphere"
+  }
+ },
+ "Hunter's Mark": {
+  "higher": "A 3rd-4th level slot stretches the mark to 8 hours; 5th or higher stretches it to a full day.",
+  "summary": "You mark quarry you see for up to an hour: your weapon hits deal 1d6 extra damage and you track it with advantage. If it falls, you can shift the mark to new prey."
+ },
+ "Hypnotic Pattern": {
+  "summary": "Colors twist through a 30-foot cube, and all who see them save with Wisdom or stand charmed, helpless, and still. Pain or a comrade's shaking hand breaks the trance.",
+  "mechanics": {
+   "area": "30-foot cube",
+   "saveEffect": "negates"
+  }
+ },
+ "Ice Storm": {
+  "higher": "The bludgeoning share rises by 1d8 for each slot level above 4th.",
+  "summary": "Hail pounds a 20-foot-radius, 40-foot-high cylinder: Dexterity save or 2d8 bludgeoning plus 4d6 cold, halved on success, and the ground stays treacherous until your next turn ends.",
+  "mechanics": {
+   "area": "20-foot-radius 40-foot-high cylinder"
+  }
+ },
+ "Identify": {
+  "summary": "A minute of handling reveals a touched object's magic: its powers, use, attunement, charges, and any spells upon it or that made it. Touched creatures likewise betray what magic currently grips them."
+ },
+ "Illusory Script": {
+  "summary": "You ink a page with a ten-day illusion: chosen readers see your true hand and meaning while all others see gibberish or a false message you plant. Dispelling exposes the real words beneath."
+ },
+ "Imprisonment": {
+  "summary": "A costly effigy binds a creature you see that fails a Wisdom save until dispelled: it neither eats, breathes, nor ages, and no divination can find it. You choose the prison's shape, from deep burial to gem-bound slumber.",
+  "mechanics": {
+   "saveEffect": "negates"
+  }
+ },
+ "Incendiary Cloud": {
+  "summary": "A 20-foot sphere of ember-shot smoke chokes the field for up to a minute, heavily obscuring all within. Creatures appearing, entering, or ending there save with Dexterity or take 10d8 fire, halved on success, as the cloud crawls away from you.",
+  "mechanics": {
+   "area": "20-foot-radius sphere"
+  }
+ },
+ "Inflict Wounds": {
+  "higher": "Damage rises by 1d10 for each slot level above 1st.",
+  "summary": "Your touch channels rot through a melee spell attack for 3d10 necrotic on a hit."
+ },
+ "Insect Plague": {
+  "higher": "Damage rises by 1d10 for each slot level above 5th.",
+  "summary": "Locusts swarm a 20-foot sphere for up to 10 minutes, lightly veiling and tangling it. Creatures appearing, entering, or ending there save with Constitution or take 4d10 piercing, halved on success.",
+  "mechanics": {
+   "area": "20-foot-radius sphere"
+  }
+ },
+ "Invisibility": {
+  "higher": "Each slot level above 2nd lets you vanish one more creature.",
+  "summary": "A touch turns a creature unseen with all it wears for up to an hour, until it attacks or casts."
+ },
+ "Jump": {
+  "summary": "A touch triples one creature's jumping reach for a minute."
+ },
+ "Knock": {
+  "summary": "You spring open a stuck, barred, or locked object you see, one lock at a time, and suppress an arcane lock for 10 minutes, but the spell booms a knock heard 300 feet away."
+ },
+ "Legend Lore": {
+  "summary": "Ten minutes and burnt offerings draw up the significant tales of a legendary person, place, or thing you name; the more you already know, the truer and deeper the telling, though it may speak in riddles."
+ },
+ "Leomund's Secret Chest": {
+  "summary": "You stash a fitted chest and its goods on the Ethereal Plane, recalling it to an empty patch beside you or banishing it again with a touch on its tiny replica."
+ },
+ "Leomund's Tiny Hut": {
+  "summary": "A minute of ritual raises an immobile dome of force for 8 hours sheltering you and nine companions; those inside pass freely while all else, including spells, is barred. Leaving ends the spell for you.",
+  "mechanics": {
+   "area": "10-foot-radius hemisphere"
+  }
+ },
+ "Lesser Restoration": {
+  "summary": "A touch ends one disease or one blinding, deafening, paralyzing, or poisoning affliction.",
+  "mechanics": {}
+ },
+ "Levitate": {
+  "summary": "A creature or smallish object you see floats up to 20 feet and hangs for up to 10 minutes, drifting only by pushing off solid things while you may raise or lower it on your turn. The unwilling resist with Constitution."
+ },
+ "Light": {
+  "summary": "An object you touch glows for an hour, bright for 20 feet and dim for 20 more, in any color you like; cover it to hide the shine. A hostile bearer may save with Dexterity to refuse the mark.",
+  "mechanics": {
+   "saveEffect": "negates"
+  }
+ },
+ "Lightning Arrow": {
+  "higher": "Both the strike and the splash gain 1d8 for each slot level above 3rd.",
+  "summary": "Your next ranged weapon shot becomes lightning: the target takes 4d8 instead of its normal harm, halved on a miss, and all within 10 feet save with Dexterity or take 2d8 lightning, halved on success."
+ },
+ "Lightning Bolt": {
+  "higher": "Damage rises by 1d6 for each slot level above 3rd.",
+  "summary": "Lightning rakes a 100-foot line: Dexterity save or 8d6 lightning, halved on success, and exposed flammables catch fire."
+ },
+ "Locate Animals or Plants": {
+  "summary": "You learn the direction and distance to the nearest beast or plant of a named kind within 5 miles, if any walks or grows there."
+ },
+ "Locate Creature": {
+  "summary": "You sense the direction and travel of a familiar creature or the nearest of a known kind within 1,000 feet for up to an hour, unless it wears a new shape, hides behind running water, or has left your plane."
+ },
+ "Locate Object": {
+  "summary": "You sense the direction and travel of a familiar object or the nearest of a known kind within 1,000 feet for up to 10 minutes, unless lead bars the path."
+ },
+ "Longstrider": {
+  "higher": "Each slot level above 1st lets you quicken one more creature.",
+  "summary": "A touch lends a creature 10 extra feet of speed for an hour."
+ }
+}

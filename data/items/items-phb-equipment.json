@@ -1,0 +1,5455 @@
+{
+ "unit": "items-phb-equipment",
+ "category": "items",
+ "books": [
+  "player-s-handbook",
+  "dungeon-master-s-guide"
+ ],
+ "expected": [
+  "Abacus",
+  "Acid (vial)",
+  "Airship",
+  "Alchemist's fire (flask)",
+  "Alchemist's supplies",
+  "Ale (gallon)",
+  "Ale (mug)",
+  "Amulet (holy symbol)",
+  "Antimatter rifle",
+  "Antitoxin (vial)",
+  "Aristocratic",
+  "Arrows (20)",
+  "Assassin's blood",
+  "Backpack",
+  "Bagpipes",
+  "Ball bearings (bag of 1,000)",
+  "Ballista",
+  "Banquet (per person)",
+  "Barding",
+  "Barrel",
+  "Basket",
+  "Battleaxe",
+  "Bedroll",
+  "Bell",
+  "Bit and bridle",
+  "Blanket",
+  "Block and tackle",
+  "Blowgun",
+  "Blowgun needles (50)",
+  "Bomb",
+  "Book",
+  "Bottle, glass",
+  "Bread (loaf)",
+  "Breastplate",
+  "Brewer's supplies",
+  "Bucket",
+  "Bullets (10, modern)",
+  "Bullets (10, renaissance)",
+  "Burglar's pack",
+  "Burnt othur fumes",
+  "Calligrapher's supplies",
+  "Caltrops (bag of 20)",
+  "Camel",
+  "Candle",
+  "Cannon",
+  "Carpenter's tools",
+  "Carriage",
+  "Carrion crawler mucus",
+  "Cart",
+  "Cartographer's tools",
+  "Case, crossbow bolt",
+  "Case, map or scroll",
+  "Cauldron, suspended",
+  "Chain (10 feet)",
+  "Chain mail",
+  "Chain shirt",
+  "Chalk (1 piece)",
+  "Chariot",
+  "Cheese (hunk)",
+  "Chest",
+  "Cinnamon or pepper (1 lb.) or sheep",
+  "Climber's kit",
+  "Clothes, common",
+  "Clothes, costume",
+  "Clothes, fine",
+  "Clothes, traveler's",
+  "Cloves (1 lb.) or pig",
+  "Club",
+  "Coach cab",
+  "Cobbler's tools",
+  "Comfortable",
+  "Component pouch",
+  "Cook's utensils",
+  "Copper (1 lb.) or cotton cloth (1 sq. yd.)",
+  "Crossbow bolts (20)",
+  "Crowbar",
+  "Crystal (arcane focus)",
+  "Dagger",
+  "Dart",
+  "Dice set",
+  "Diplomat's pack",
+  "Disguise kit",
+  "Donkey or mule",
+  "Dragonchess set",
+  "Drow poison",
+  "Drum",
+  "Dulcimer",
+  "Dungeoneer's pack",
+  "Dynamite (stick)",
+  "Elephant",
+  "Emblem (holy symbol)",
+  "Energy cell",
+  "Entertainer's pack",
+  "Essence of ether",
+  "Explorer's pack",
+  "Feed (per day)",
+  "Fishing tackle",
+  "Flail",
+  "Flask or tankard",
+  "Flour (1 lb.) or chicken",
+  "Flute",
+  "Forgery kit",
+  "Galley",
+  "Ginger (1 lb.) or goat",
+  "Glaive",
+  "Glassblower's tools",
+  "Gold (1 lb.)",
+  "Grappling hook",
+  "Greataxe",
+  "Greatclub",
+  "Greatsword",
+  "Grenade launcher",
+  "Grenade, fragmentation",
+  "Grenade, smoke",
+  "Gunpowder, keg",
+  "Gunpowder, powder horn",
+  "Halberd",
+  "Half plate",
+  "Hammer",
+  "Hand crossbow",
+  "Handaxe",
+  "Healer's kit",
+  "Heavy crossbow",
+  "Herbalism kit",
+  "Hide armor",
+  "Holy water (flask)",
+  "Horn",
+  "Horse, draft",
+  "Horse, riding",
+  "Hourglass",
+  "Hunting trap",
+  "Ink (1 ounce bottle)",
+  "Ink pen",
+  "Inn stay (aristocratic)",
+  "Inn stay (comfortable)",
+  "Inn stay (modest)",
+  "Inn stay (poor)",
+  "Inn stay (squalid)",
+  "Inn stay (wealthy)",
+  "Iron (1 lb.) or canvas (1 sq. yd.)",
+  "Javelin",
+  "Jeweler's tools",
+  "Jug or pitcher",
+  "Keelboat",
+  "Ladder (10-foot)",
+  "Lamp",
+  "Lance",
+  "Lantern, bullseye",
+  "Lantern, hooded",
+  "Laser pistol",
+  "Laser rifle",
+  "Leather armor",
+  "Leatherworker's tools",
+  "Light crossbow",
+  "Light hammer",
+  "Lock",
+  "Longbow",
+  "Longship",
+  "Longsword",
+  "Lute",
+  "Lyre",
+  "Mace",
+  "Magnifying glass",
+  "Malice",
+  "Manacles",
+  "Mangonel",
+  "Mason's tools",
+  "Mastiff",
+  "Maul",
+  "Meals (aristocratic)",
+  "Meals (comfortable)",
+  "Meals (modest)",
+  "Meals (poor)",
+  "Meals (squalid)",
+  "Meals (wealthy)",
+  "Meat (chunk)",
+  "Mess kit",
+  "Messenger",
+  "Midnight tears",
+  "Mirror, steel",
+  "Modest",
+  "Morningstar",
+  "Musket",
+  "Navigator's tools",
+  "Net",
+  "Oil (flask)",
+  "Oil of taggit",
+  "Orb (arcane focus)",
+  "Padded armor",
+  "Painter's supplies",
+  "Pale tincture",
+  "Pan flute",
+  "Paper (one sheet)",
+  "Parchment (one sheet)",
+  "Perfume (vial)",
+  "Pick, miner's",
+  "Pike",
+  "Pistol",
+  "Pistol, automatic",
+  "Piton",
+  "Plate armor",
+  "Platinum (1 lb.)",
+  "Playing card set",
+  "Poison, basic (vial)",
+  "Poisoner's kit",
+  "Pole (10-foot)",
+  "Pony",
+  "Poor",
+  "Pot, iron",
+  "Potion of healing",
+  "Potter's tools",
+  "Pouch",
+  "Priest's pack",
+  "Purple worm poison",
+  "Quarterstaff",
+  "Quiver",
+  "Ram (siege)",
+  "Ram, portable",
+  "Rapier",
+  "Rations (1 day)",
+  "Reliquary (holy symbol)",
+  "Revolver",
+  "Rifle, automatic",
+  "Rifle, hunting",
+  "Ring mail",
+  "Robes",
+  "Rod (arcane focus)",
+  "Rope, hempen (50 feet)",
+  "Rope, silk (50 feet)",
+  "Rowboat",
+  "Sack",
+  "Saddle, exotic",
+  "Saddle, military",
+  "Saddle, pack",
+  "Saddle, riding",
+  "Saddlebags",
+  "Saffron (1 lb.) or ox",
+  "Sailing ship",
+  "Salt (1 lb.)",
+  "Scale mail",
+  "Scale, merchant's",
+  "Scholar's pack",
+  "Scimitar",
+  "Sealing wax",
+  "Serpent venom",
+  "Shawm",
+  "Shield",
+  "Ship's passage",
+  "Shortbow",
+  "Shortsword",
+  "Shotgun",
+  "Shovel",
+  "Sickle",
+  "Siege tower",
+  "Signal whistle",
+  "Signet ring",
+  "Silk (1 sq. yd.) or cow",
+  "Silver (1 lb.) or linen (1 sq. yd.)",
+  "Skilled hireling",
+  "Sled",
+  "Sling",
+  "Sling bullets (20)",
+  "Smith's tools",
+  "Soap",
+  "Spear",
+  "Spellbook",
+  "Spellcasting services",
+  "Spikes, iron (10)",
+  "Splint armor",
+  "Sprig of mistletoe (druidic focus)",
+  "Spyglass",
+  "Squalid",
+  "Stabling (per day)",
+  "Staff (arcane focus)",
+  "Studded leather armor",
+  "Tent, two-person",
+  "Thieves' tools",
+  "Three-Dragon Ante set",
+  "Tinderbox",
+  "Tinker's tools",
+  "Toll, road or gate",
+  "Torch",
+  "Torpor",
+  "Totem (druidic focus)",
+  "Trebuchet",
+  "Trident",
+  "Truth serum",
+  "Unarmed strike",
+  "Untrained hireling",
+  "Vial",
+  "Viol",
+  "Wagon",
+  "Wand (arcane focus)",
+  "War pick",
+  "Warhammer",
+  "Warhorse",
+  "Warship",
+  "Waterskin",
+  "Wealthy",
+  "Weaver's tools",
+  "Wheat (1 lb.)",
+  "Whetstone",
+  "Whip",
+  "Wine, common (pitcher)",
+  "Wine, fine (bottle)",
+  "Woodcarver's tools",
+  "Wooden staff (druidic focus)",
+  "Wretched",
+  "Wyvern poison",
+  "Yew wand (druidic focus)"
+ ],
+ "entries": [
+  {
+   "name": "Abacus",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Framed beads for counting coin and tallying sums faster than head math.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Acid (vial)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Thrown or splashed vial that burns flesh for acid damage on a hit.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Airship",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Rare flying vessel sailing the skies on bound elementals or gas.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 119
+   },
+   "cost": {
+    "amount": 20000,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Alchemist's fire (flask)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Thrown flask that ignites on air, burning the target round after round.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Alchemist's supplies",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Glassware, burners, and reagents for brewing potions, acids, and tinctures.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   },
+   "weight": 8
+  },
+  {
+   "name": "Ale (gallon)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A full gallon of everyday tavern ale.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Ale (mug)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A single mug of everyday tavern ale.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 4,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Amulet (holy symbol)",
+   "aliases": [
+    "Amulet"
+   ],
+   "kind": "focus",
+   "summary": "Worn holy symbol marking a cleric or paladin's faith as a spell focus.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Antimatter rifle",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Futuristic rifle firing annihilation bolts; reloads rarely and hits from extreme range.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 10,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "reload (2 shots)",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "6d8",
+     "type": "necrotic"
+    },
+    "range": "120/360"
+   }
+  },
+  {
+   "name": "Antitoxin (vial)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Drunk vial granting advantage against poison for one hour.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Aristocratic",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Life among nobles with mansions, servants, and political entanglements.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Arrows (20)",
+   "aliases": [],
+   "kind": "ammunition",
+   "summary": "Bundle of twenty bow shafts.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Assassin's blood",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Ingested poison dealing damage and poisoning the victim for a day.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 150,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Backpack",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Leather or canvas pack carrying a traveler's daily gear.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Bagpipes",
+   "aliases": [],
+   "kind": "instrument",
+   "summary": "Loud reed instrument with bag reservoir, heard across battlefields.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 30,
+    "unit": "gp"
+   },
+   "weight": 6
+  },
+  {
+   "name": "Ball bearings (bag of 1,000)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Spilled balls that trip runners crossing the scattered patch.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Ballista",
+   "aliases": [],
+   "kind": "other",
+   "summary": "Massive crew-served crossbow hurling heavy bolts through fortifications.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 255
+   }
+  },
+  {
+   "name": "Banquet (per person)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A lavish feast served per guest.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Barding",
+   "aliases": [],
+   "kind": "tack",
+   "summary": "Custom-fitted armor for a mount, costing four times human rates.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   }
+  },
+  {
+   "name": "Barrel",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Large wooden cask holding forty gallons of liquid or bulk goods.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 70
+  },
+  {
+   "name": "Basket",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Woven carrier holding two cubic feet of goods.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "sp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Battleaxe",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Martial axe equally deadly swung one- or two-handed.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 4,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "versatile"
+    ],
+    "damage": {
+     "dice": "1d8",
+     "type": "slashing"
+    },
+    "versatile": "1d10"
+   }
+  },
+  {
+   "name": "Bedroll",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Padded roll for sleeping rough in reasonable comfort.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 7
+  },
+  {
+   "name": "Bell",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Small signal bell for alarms and calls.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Bit and bridle",
+   "aliases": [],
+   "kind": "tack",
+   "summary": "Straps and metal guiding a mount's head and mouth.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Blanket",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Heavy wool cover against cold nights.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   },
+   "weight": 3
+  },
+  {
+   "name": "Block and tackle",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Pulleys and cable that quadruple the weight one can hoist.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Blowgun",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Quiet tube firing needles; short-ranged and slow to load.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 1,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "loading"
+    ],
+    "damage": {
+     "dice": "1",
+     "type": "piercing"
+    },
+    "range": "25/100"
+   }
+  },
+  {
+   "name": "Blowgun needles (50)",
+   "aliases": [],
+   "kind": "ammunition",
+   "summary": "Case of fifty tiny darts for a blowgun.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Bomb",
+   "aliases": [],
+   "kind": "other",
+   "summary": "Lit explosive hurled up to sixty feet, bursting into fire.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "cost": {
+    "amount": 150,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Book",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Bound volume of lore, poetry, or diagrams; not a spellbook.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Bottle, glass",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Sturdy glass container for liquids and specimens.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Bread (loaf)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A fresh daily loaf.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Breastplate",
+   "aliases": [],
+   "kind": "armor",
+   "summary": "Fitted metal chest guard leaving limbs free for stealthy movement.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 400,
+    "unit": "gp"
+   },
+   "weight": 20,
+   "armor": {
+    "category": "medium",
+    "baseAc": 14,
+    "stealthDisadvantage": false,
+    "dexCap": 2
+   }
+  },
+  {
+   "name": "Brewer's supplies",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Vats, mash, and measures for fermenting ale and spirits.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 20,
+    "unit": "gp"
+   },
+   "weight": 9
+  },
+  {
+   "name": "Bucket",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Wooden pail for water, sand, or feed.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "cp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Bullets (10, modern)",
+   "aliases": [],
+   "kind": "ammunition",
+   "summary": "Ten modern cartridges for firearms.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 1
+  },
+  {
+   "name": "Bullets (10, renaissance)",
+   "aliases": [],
+   "kind": "ammunition",
+   "summary": "Ten lead balls for a pistol or musket.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "cost": {
+    "amount": 3,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Burglar's pack",
+   "aliases": [],
+   "kind": "container",
+   "summary": "Kit with bearings, string, bell, candles, crowbar, hammer, pitons, hooded lantern, oil, rations, tinderbox, rope, and backpack.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 152
+   },
+   "cost": {
+    "amount": 16,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Burnt othur fumes",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Inhaled poison that keeps burning the victim until resisted thrice.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 500,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Calligrapher's supplies",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Fine brushes and inks for elegant script.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Caltrops (bag of 20)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Scattered spikes that halt and wound careless crossers.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Camel",
+   "aliases": [],
+   "kind": "mount",
+   "summary": "Spiteful desert mount carrying heavy loads through arid wastes.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Candle",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Tallow dip giving an hour of small light.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Cannon",
+   "aliases": [],
+   "kind": "other",
+   "summary": "Gunpowder siege piece smashing walls and ranks with iron shot.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 255
+   }
+  },
+  {
+   "name": "Carpenter's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Saws and planes for timber, furniture, and frames.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 8,
+    "unit": "gp"
+   },
+   "weight": 6
+  },
+  {
+   "name": "Carriage",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Enclosed four-wheeled coach for gentlefolk and their luggage.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 100,
+    "unit": "gp"
+   },
+   "weight": 600
+  },
+  {
+   "name": "Carrion crawler mucus",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Contact poison harvested from the beast that paralyzes its victims.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 200,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Cart",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Simple two-wheeled farm wagon for hauling goods.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 15,
+    "unit": "gp"
+   },
+   "weight": 200
+  },
+  {
+   "name": "Cartographer's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Compasses and inks for drafting true maps.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 15,
+    "unit": "gp"
+   },
+   "weight": 6
+  },
+  {
+   "name": "Case, crossbow bolt",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Wooden case holding up to twenty bolts.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Case, map or scroll",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Leather tube protecting rolled charts and papers.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Cauldron, suspended",
+   "aliases": [],
+   "kind": "other",
+   "summary": "Tippable iron pot drenching attackers below with boiling oil.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 255
+   }
+  },
+  {
+   "name": "Chain (10 feet)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Stout links, breakable only by great strength.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 10
+  },
+  {
+   "name": "Chain mail",
+   "aliases": [],
+   "kind": "armor",
+   "summary": "Interlocking rings over quilting; heavy but dependable protection.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 75,
+    "unit": "gp"
+   },
+   "weight": 55,
+   "armor": {
+    "category": "heavy",
+    "baseAc": 16,
+    "stealthDisadvantage": true,
+    "strengthRequired": 13
+   }
+  },
+  {
+   "name": "Chain shirt",
+   "aliases": [],
+   "kind": "armor",
+   "summary": "Light mail worn under clothes, muffled and modest in cover.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   },
+   "weight": 20,
+   "armor": {
+    "category": "medium",
+    "baseAc": 13,
+    "stealthDisadvantage": false,
+    "dexCap": 2
+   }
+  },
+  {
+   "name": "Chalk (1 piece)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Marking stick for dungeon doors and secret signs.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Chariot",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Fast two-wheeled war car pulled by trained teams.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 250,
+    "unit": "gp"
+   },
+   "weight": 100
+  },
+  {
+   "name": "Cheese (hunk)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A solid hunk of travel-worthy cheese.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Chest",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Lockable strongbox guarding twelve cubic feet of valuables.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 25
+  },
+  {
+   "name": "Cinnamon or pepper (1 lb.) or sheep",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "Spice pound or live sheep, each worth two gold in trade.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Climber's kit",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Pitons, harness, and boot tips anchoring falls and aiding ascents.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 12
+  },
+  {
+   "name": "Clothes, common",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Plain garb of laborers and travelers.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   },
+   "weight": 3
+  },
+  {
+   "name": "Clothes, costume",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Flamboyant disguise suitable for stage or infiltration.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 4
+  },
+  {
+   "name": "Clothes, fine",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Tailored wear fit for courts and wealthy merchants.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 15,
+    "unit": "gp"
+   },
+   "weight": 6
+  },
+  {
+   "name": "Clothes, traveler's",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Sturdy road clothing built for weather and wear.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 4
+  },
+  {
+   "name": "Cloves (1 lb.) or pig",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "Spice pound or live pig, each worth three gold in trade.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 3,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Club",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Simple light cudgel, handy paired with another weapon.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "sp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": [
+     "light"
+    ],
+    "damage": {
+     "dice": "1d4",
+     "type": "bludgeoning"
+    }
+   }
+  },
+  {
+   "name": "Coach cab",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Horse-drawn ride: a copper within a city, three coppers per mile between towns.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 160
+   }
+  },
+  {
+   "name": "Cobbler's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Lasts and awls for making and mending shoes.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Comfortable",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Cottage or fine inn room with good food and kept gear.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Component pouch",
+   "aliases": [],
+   "kind": "focus",
+   "summary": "Belt pouch stocked with the petty bits spells consume.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Cook's utensils",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Pots, knives, and spices feeding a party well.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 8
+  },
+  {
+   "name": "Copper (1 lb.) or cotton cloth (1 sq. yd.)",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "Trade copper or woven cotton worth five silver.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Crossbow bolts (20)",
+   "aliases": [],
+   "kind": "ammunition",
+   "summary": "Bundle of twenty short quarrels.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 1.5
+  },
+  {
+   "name": "Crowbar",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Iron lever granting advantage where leverage applies.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Crystal (arcane focus)",
+   "aliases": [
+    "Crystal"
+   ],
+   "kind": "focus",
+   "summary": "Faceted crystal channeling arcane spells.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Dagger",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Small finesse blade, throwable and useful off-hand.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 1,
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": [
+     "finesse",
+     "light",
+     "thrown"
+    ],
+    "damage": {
+     "dice": "1d4",
+     "type": "piercing"
+    },
+    "range": "20/60"
+   }
+  },
+  {
+   "name": "Dart",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Tiny finesse dart thrown farther than it looks.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "cp"
+   },
+   "weight": 0.25,
+   "weapon": {
+    "category": "simple",
+    "melee": false,
+    "properties": [
+     "finesse",
+     "thrown"
+    ],
+    "damage": {
+     "dice": "1d4",
+     "type": "piercing"
+    },
+    "range": "20/60"
+   }
+  },
+  {
+   "name": "Dice set",
+   "aliases": [],
+   "kind": "gaming-set",
+   "summary": "Cups and bone dice for taverns and downtime wagers.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Diplomat's pack",
+   "aliases": [],
+   "kind": "container",
+   "summary": "Kit with chest, map cases, fine clothes, ink and pen, lamp, oil, paper, perfume, wax, and soap.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 152
+   },
+   "cost": {
+    "amount": 39,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Disguise kit",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Cosmetics, dye, and props for changing one's face.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 3
+  },
+  {
+   "name": "Donkey or mule",
+   "aliases": [],
+   "kind": "mount",
+   "summary": "Stubborn, steady pack animal carrying heavy loads cheaply.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 8,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Dragonchess set",
+   "aliases": [],
+   "kind": "gaming-set",
+   "summary": "Three-board strategy game of Faerun, beloved by the learned.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 0.5
+  },
+  {
+   "name": "Drow poison",
+   "aliases": [
+    "Draw poison"
+   ],
+   "kind": "poison",
+   "summary": "Draw-crafted toxin that knocks victims unconscious for an hour.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 200,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Drum",
+   "aliases": [],
+   "kind": "instrument",
+   "summary": "Skin-headed marching drum marking time and signals.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 6,
+    "unit": "gp"
+   },
+   "weight": 3
+  },
+  {
+   "name": "Dulcimer",
+   "aliases": [],
+   "kind": "instrument",
+   "summary": "Hammered string box played with small mallets.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 10
+  },
+  {
+   "name": "Dungeoneer's pack",
+   "aliases": [],
+   "kind": "container",
+   "summary": "Kit with crowbar, hammer, pitons, torches, tinderbox, rations, waterskin, rope, and backpack.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 152
+   },
+   "cost": {
+    "amount": 12,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Dynamite (stick)",
+   "aliases": [],
+   "kind": "other",
+   "summary": "Modern explosive stick throwable or fusable, combinable for bigger blasts.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 1
+  },
+  {
+   "name": "Elephant",
+   "aliases": [],
+   "kind": "mount",
+   "summary": "Enormous beast of burden and war, costly to feed and house.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 200,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Emblem (holy symbol)",
+   "aliases": [
+    "Emblem"
+   ],
+   "kind": "focus",
+   "summary": "Faith's badge engraved on a shield or worn openly as a focus.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Energy cell",
+   "aliases": [],
+   "kind": "ammunition",
+   "summary": "Compact power source pack feeding futuristic energy weapons.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 0.3125
+  },
+  {
+   "name": "Entertainer's pack",
+   "aliases": [],
+   "kind": "container",
+   "summary": "Kit with bedroll, costumes, candles, rations, waterskin, and disguise kit.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 152
+   },
+   "cost": {
+    "amount": 40,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Essence of ether",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Inhaled vapor that knocks victims into long unconsciousness.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 300,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Explorer's pack",
+   "aliases": [],
+   "kind": "container",
+   "summary": "Kit with bedroll, mess kit, tinderbox, torches, rations, waterskin, rope, and backpack.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 152
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Feed (per day)",
+   "aliases": [],
+   "kind": "tack",
+   "summary": "Daily grain ration keeping a mount fed and working.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "cp"
+   },
+   "weight": 10
+  },
+  {
+   "name": "Fishing tackle",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Rod, line, hooks, and lures for catching dinner.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 4
+  },
+  {
+   "name": "Flail",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Spiked head on a hinge, swinging around shields.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [],
+    "damage": {
+     "dice": "1d8",
+     "type": "bludgeoning"
+    }
+   }
+  },
+  {
+   "name": "Flask or tankard",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Personal vessel for drink and drafts.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "cp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Flour (1 lb.) or chicken",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "Milled flour or live bird, each worth two copper in trade.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Flute",
+   "aliases": [],
+   "kind": "instrument",
+   "summary": "Simple woodwind for songs on the march.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Forgery kit",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Papers, inks, seals, and leaf for crafting false documents.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 15,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Galley",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Large oared warship carrying troops and cargo along coasts.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 30000,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Ginger (1 lb.) or goat",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "Spice pound or live goat, each worth one gold in trade.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Glaive",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Long heavy polearm striking from beyond sword's reach.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 20,
+    "unit": "gp"
+   },
+   "weight": 6,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "heavy",
+     "reach",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "1d10",
+     "type": "slashing"
+    }
+   }
+  },
+  {
+   "name": "Glassblower's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Pipes and furnace gear for shaping glass vessels.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 30,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Gold (1 lb.)",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "A pound of trade gold worth fifty gold pieces.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Grappling hook",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Pronged anchor for scaling walls with rope.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 4
+  },
+  {
+   "name": "Greataxe",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Huge two-handed axe dealing grievous wounds.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 30,
+    "unit": "gp"
+   },
+   "weight": 7,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "heavy",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "1d12",
+     "type": "slashing"
+    }
+   }
+  },
+  {
+   "name": "Greatclub",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Oversized two-handed cudgel hitting like a young tree.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "sp"
+   },
+   "weight": 10,
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": [
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "1d8",
+     "type": "bludgeoning"
+    }
+   }
+  },
+  {
+   "name": "Greatsword",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Massive two-handed blade striking in heavy arcs.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   },
+   "weight": 6,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "heavy",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "2d6",
+     "type": "slashing"
+    }
+   }
+  },
+  {
+   "name": "Grenade launcher",
+   "aliases": [],
+   "kind": "other",
+   "summary": "Shoulder tube hurling grenades twice as far as a thrown arm.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 7
+  },
+  {
+   "name": "Grenade, fragmentation",
+   "aliases": [],
+   "kind": "other",
+   "summary": "Modern shell shredding everything nearby with shrapnel.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 1
+  },
+  {
+   "name": "Grenade, smoke",
+   "aliases": [],
+   "kind": "other",
+   "summary": "Canister blooming into a wide obscuring smoke cloud.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 2
+  },
+  {
+   "name": "Gunpowder, keg",
+   "aliases": [],
+   "kind": "other",
+   "summary": "Twenty-pound powder barrel blasting walls and ships.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "cost": {
+    "amount": 250,
+    "unit": "gp"
+   },
+   "weight": 20
+  },
+  {
+   "name": "Gunpowder, powder horn",
+   "aliases": [],
+   "kind": "other",
+   "summary": "Two-pound portable powder flask for pistols and rifles.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "cost": {
+    "amount": 35,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Halberd",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Heavy polearm blending axe blade and spear point at reach.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 20,
+    "unit": "gp"
+   },
+   "weight": 6,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "heavy",
+     "reach",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "1d10",
+     "type": "slashing"
+    }
+   }
+  },
+  {
+   "name": "Half plate",
+   "aliases": [
+    "Half plate armor"
+   ],
+   "kind": "armor",
+   "summary": "Shaped plates over vital areas, balancing strong cover with mobility.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 750,
+    "unit": "gp"
+   },
+   "weight": 40,
+   "armor": {
+    "category": "medium",
+    "baseAc": 15,
+    "stealthDisadvantage": true,
+    "dexCap": 2
+   }
+  },
+  {
+   "name": "Hammer",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Workaday tool for pitons, nails, and repairs.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 3
+  },
+  {
+   "name": "Hand crossbow",
+   "aliases": [
+    "Crossbow, hand"
+   ],
+   "kind": "weapon",
+   "summary": "One-handed light crossbow, quick to load and hide.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 75,
+    "unit": "gp"
+   },
+   "weight": 3,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "light",
+     "loading"
+    ],
+    "damage": {
+     "dice": "1d6",
+     "type": "piercing"
+    },
+    "range": "30/120"
+   }
+  },
+  {
+   "name": "Handaxe",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Light chopping axe equally fit for throwing.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": [
+     "light",
+     "thrown"
+    ],
+    "damage": {
+     "dice": "1d6",
+     "type": "slashing"
+    },
+    "range": "20/60"
+   }
+  },
+  {
+   "name": "Healer's kit",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Ten-use pouch of bandages and salves for stabilizing the dying.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 3
+  },
+  {
+   "name": "Heavy crossbow",
+   "aliases": [
+    "Crossbow, heavy"
+   ],
+   "kind": "weapon",
+   "summary": "Long-range two-handed crossbow with punishingly slow loading.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   },
+   "weight": 18,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "heavy",
+     "loading",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "1d10",
+     "type": "piercing"
+    },
+    "range": "100/400"
+   }
+  },
+  {
+   "name": "Herbalism kit",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Clippers, mortar, and vials for identifying herbs and brewing remedies.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 3
+  },
+  {
+   "name": "Hide armor",
+   "aliases": [
+    "Hide"
+   ],
+   "kind": "armor",
+   "summary": "Crude pelts and furs worn by tribes and outcasts.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 12,
+   "armor": {
+    "category": "medium",
+    "baseAc": 12,
+    "stealthDisadvantage": false,
+    "dexCap": 2
+   }
+  },
+  {
+   "name": "Holy water (flask)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Blessed water splashed to sear fiends and undead.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Horn",
+   "aliases": [],
+   "kind": "instrument",
+   "summary": "Brass signal horn for calls across field and hall.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 3,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Horse, draft",
+   "aliases": [],
+   "kind": "mount",
+   "summary": "Heavy hauler bred for carts, plows, and wagons.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Horse, riding",
+   "aliases": [],
+   "kind": "mount",
+   "summary": "Swift saddle horse for travel and couriers.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 75,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Hourglass",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Timed glass marking the hour's passage.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Hunting trap",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Chained steel jaws that grip and hold whatever steps in.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 25
+  },
+  {
+   "name": "Ink (1 ounce bottle)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Dark fluid for quills and record-keeping.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Ink pen",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Quill or nib for writing scrolls and letters.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Inn stay (aristocratic)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A night in the finest house in town.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 4,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Inn stay (comfortable)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A private room at a fine inn.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 8,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Inn stay (modest)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A clean boarding-house room.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Inn stay (poor)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A flophouse bunk or tavern common room.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Inn stay (squalid)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A leaking stable or vermin-ridden boarding bed.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 7,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Inn stay (wealthy)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A suite at a respected establishment.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Iron (1 lb.) or canvas (1 sq. yd.)",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "Trade iron or sailcloth worth one silver.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Javelin",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Light spear meant for throwing before closing.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": [
+     "thrown"
+    ],
+    "damage": {
+     "dice": "1d6",
+     "type": "piercing"
+    },
+    "range": "30/120"
+   }
+  },
+  {
+   "name": "Jeweler's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Fine picks and lenses for cutting gems and settings.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Jug or pitcher",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Gallon vessel for drink and pouring.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "cp"
+   },
+   "weight": 4
+  },
+  {
+   "name": "Keelboat",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Shallow lake-and-river boat, rowable or walkable upstream.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 3000,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Ladder (10-foot)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Wooden climber for walls and pits.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "sp"
+   },
+   "weight": 25
+  },
+  {
+   "name": "Lamp",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Simple oil lamp lighting a room for hours.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Lance",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Long cavalry spear with reach, awkward against adjacent foes.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 6,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "reach",
+     "special"
+    ],
+    "damage": {
+     "dice": "1d12",
+     "type": "piercing"
+    }
+   }
+  },
+  {
+   "name": "Lantern, bullseye",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Shuttered lantern throwing a long bright cone ahead.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Lantern, hooded",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Shuttered lantern whose glow can be dimmed to a spark.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Laser pistol",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Futuristic sidearm firing radiant bolts with many shots per cell.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "reload (50 shots)"
+    ],
+    "damage": {
+     "dice": "3d6",
+     "type": "radiant"
+    },
+    "range": "40/120"
+   }
+  },
+  {
+   "name": "Laser rifle",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Futuristic longarm firing radiant bolts far and often.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 7,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "reload (30 shots)",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "3d8",
+     "type": "radiant"
+    },
+    "range": "100/300"
+   }
+  },
+  {
+   "name": "Leather armor",
+   "aliases": [
+    "Leather"
+   ],
+   "kind": "armor",
+   "summary": "Boiled-leather guards over supple hide, quiet and light.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 10,
+   "armor": {
+    "category": "light",
+    "baseAc": 11,
+    "stealthDisadvantage": false
+   }
+  },
+  {
+   "name": "Leatherworker's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Awls and dyes for cutting and stitching hides.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Light crossbow",
+   "aliases": [
+    "Crossbow, light"
+   ],
+   "kind": "weapon",
+   "summary": "Simple two-handed ranged weapon with strong reach.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 5,
+   "weapon": {
+    "category": "simple",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "loading",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "1d8",
+     "type": "piercing"
+    },
+    "range": "80/320"
+   }
+  },
+  {
+   "name": "Light hammer",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Small throwing hammer favoring priests and dwarves.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": [
+     "light",
+     "thrown"
+    ],
+    "damage": {
+     "dice": "1d4",
+     "type": "bludgeoning"
+    },
+    "range": "20/60"
+   }
+  },
+  {
+   "name": "Lock",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Keyed iron lock, pickable by skilled thieves' tools.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Longbow",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Tall heavy war bow with unmatched range.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "heavy",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "1d8",
+     "type": "piercing"
+    },
+    "range": "150/600"
+   }
+  },
+  {
+   "name": "Longship",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Swift narrow raider carrying warriors and cargo.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 10000,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Longsword",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Classic versatile martial blade for one or two hands.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 15,
+    "unit": "gp"
+   },
+   "weight": 3,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "versatile"
+    ],
+    "damage": {
+     "dice": "1d8",
+     "type": "slashing"
+    },
+    "versatile": "1d10"
+   }
+  },
+  {
+   "name": "Lute",
+   "aliases": [],
+   "kind": "instrument",
+   "summary": "Fre boardroom favorite with sweet, carrying tone.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 35,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Lyre",
+   "aliases": [],
+   "kind": "instrument",
+   "summary": "Small harp for songs and stories.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 30,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Mace",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Plain heavy head that crushes through armor.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 4,
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": [],
+    "damage": {
+     "dice": "1d6",
+     "type": "bludgeoning"
+    }
+   }
+  },
+  {
+   "name": "Magnifying glass",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Lens for fine detail that can also kindle flame in sunlight.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 100,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Malice",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Inhaled powder that blinds its victims for an hour.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 250,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Manacles",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Iron restraints for prisoners, escapable only by skill or force.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 6
+  },
+  {
+   "name": "Mangonel",
+   "aliases": [],
+   "kind": "other",
+   "summary": "High-arcing catapult lobbing stones over walls.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 255
+   }
+  },
+  {
+   "name": "Mason's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Chisels and lines for cutting and laying stone.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 8
+  },
+  {
+   "name": "Mastiff",
+   "aliases": [],
+   "kind": "mount",
+   "summary": "Powerful war dog that can serve small riders as a mount.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Maul",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Huge two-handed hammer crushing plate and bone.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 10,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "heavy",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "2d6",
+     "type": "bludgeoning"
+    }
+   }
+  },
+  {
+   "name": "Meals (aristocratic)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A day dining at the city's best tables.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Meals (comfortable)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A day of hearty, well-cooked fare.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Meals (modest)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A day of simple filling food.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 3,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Meals (poor)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A day of scraps and tavern leavings.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 6,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Meals (squalid)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A day scavenged from gutters and charity.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 3,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Meals (wealthy)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A day of rich dishes and good wine.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 8,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Meat (chunk)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A portable chunk of cooked meat.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 3,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Mess kit",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Tin plate, cup, and cutlery doubling as a cook pan.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "sp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Messenger",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Runner carrying messages, charging two coppers per mile traveled.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 160
+   }
+  },
+  {
+   "name": "Midnight tears",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Ingested poison that waits silent until midnight's stroke.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 1500,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Mirror, steel",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Polished steel for signals, peeking corners, and vanity.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 0.5
+  },
+  {
+   "name": "Modest",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Clean boarding-house life keeping gear sound and belly full.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Morningstar",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Spiked martial head dealing piercing wounds.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 15,
+    "unit": "gp"
+   },
+   "weight": 4,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [],
+    "damage": {
+     "dice": "1d8",
+     "type": "piercing"
+    }
+   }
+  },
+  {
+   "name": "Musket",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Long gunpowder arm with superior range, slow to load.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "cost": {
+    "amount": 500,
+    "unit": "gp"
+   },
+   "weight": 10,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "loading",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "1d12",
+     "type": "piercing"
+    },
+    "range": "40/120"
+   }
+  },
+  {
+   "name": "Navigator's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Charts, compass, and sextant for guiding ships at sea.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Net",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Entangling thrown mesh that restrains but deals no wound.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 3,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "special",
+     "thrown"
+    ],
+    "range": "5/15"
+   }
+  },
+  {
+   "name": "Oil (flask)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Flammable pint for lamps, fire traps, or burning foes.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "sp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Oil of taggit",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Contact poison that drops victims into deep unconsciousness.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 400,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Orb (arcane focus)",
+   "aliases": [
+    "Orb"
+   ],
+   "kind": "focus",
+   "summary": "Heavy crystal sphere channeling arcane spells.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 20,
+    "unit": "gp"
+   },
+   "weight": 3
+  },
+  {
+   "name": "Padded armor",
+   "aliases": [
+    "Padded"
+   ],
+   "kind": "armor",
+   "summary": "Quilted layers that cushion blows but snag and rustle.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 8,
+   "armor": {
+    "category": "light",
+    "baseAc": 11,
+    "stealthDisadvantage": false
+   }
+  },
+  {
+   "name": "Painter's supplies",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Brushes and pigments for portraits, signs, and maps.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Pale tincture",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Ingested poison that wastes victims daily until cured by repeated saves.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 250,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Pan flute",
+   "aliases": [],
+   "kind": "instrument",
+   "summary": "Bound reed pipes played by shepherds and satyrs.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 12,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Paper (one sheet)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Cut sheet for letters, maps, and spell notes.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Parchment (one sheet)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Treated skin holding ink better than paper in damp climes.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Perfume (vial)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Scented oils masking the road's honest stink.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Pick, miner's",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Heavy digging pick for rock and rubble.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 10
+  },
+  {
+   "name": "Pike",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Very long heavy spear holding foes at bay.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 18,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "heavy",
+     "reach",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "1d10",
+     "type": "piercing"
+    }
+   }
+  },
+  {
+   "name": "Pistol",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Short gunpowder arm with good punch, slow to reload.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "cost": {
+    "amount": 250,
+    "unit": "gp"
+   },
+   "weight": 3,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "loading"
+    ],
+    "damage": {
+     "dice": "1d10",
+     "type": "piercing"
+    },
+    "range": "30/90"
+   }
+  },
+  {
+   "name": "Pistol, automatic",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Modern rapid-fire pistol spraying bullets in bursts at modest range.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 3,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "reload (15 shots)"
+    ],
+    "damage": {
+     "dice": "2d6",
+     "type": "piercing"
+    },
+    "range": "50/150"
+   }
+  },
+  {
+   "name": "Piton",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Iron spike anchoring ropes and climbers.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "cp"
+   },
+   "weight": 0.25
+  },
+  {
+   "name": "Plate armor",
+   "aliases": [
+    "Plate"
+   ],
+   "kind": "armor",
+   "summary": "Full interlocking steel harness, the finest mundane protection.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 1500,
+    "unit": "gp"
+   },
+   "weight": 65,
+   "armor": {
+    "category": "heavy",
+    "baseAc": 18,
+    "stealthDisadvantage": true,
+    "strengthRequired": 15
+   }
+  },
+  {
+   "name": "Platinum (1 lb.)",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "A pound of trade platinum worth five hundred gold.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 500,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Playing card set",
+   "aliases": [],
+   "kind": "gaming-set",
+   "summary": "Marked deck for Three-Dragon Ante and tavern games.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Poison, basic (vial)",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Coats a blade or three arrows, sickening those it bites.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 100,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Poisoner's kit",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Vials and reagents for brewing and handling poisons safely.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Pole (10-foot)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Long probe for pits, traps, and distant levers.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "cp"
+   },
+   "weight": 7
+  },
+  {
+   "name": "Pony",
+   "aliases": [],
+   "kind": "mount",
+   "summary": "Small sturdy mount well suited to halflings and gnomes.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 30,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Poor",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Threadbare rooms and plain food with few legal comforts.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Pot, iron",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Heavy cookpot for stews over campfire.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 10
+  },
+  {
+   "name": "Potion of healing",
+   "aliases": [],
+   "kind": "potion",
+   "summary": "Magical red draught restoring health when drunk.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   },
+   "weight": 0.5
+  },
+  {
+   "name": "Potter's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Wheel and kiln gear for shaping clay vessels.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 3
+  },
+  {
+   "name": "Pouch",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Cloth purse holding coins, bullets, or small bits.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Priest's pack",
+   "aliases": [],
+   "kind": "container",
+   "summary": "Kit with blanket, candles, tinderbox, alms box, incense, censer, vestments, rations, waterskin, and backpack.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 152
+   },
+   "cost": {
+    "amount": 19,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Purple worm poison",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Harvested venom dealing massive harm through wounds.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 2000,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Quarterstaff",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Versatile walking staff, wieldable one- or two-handed.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "sp"
+   },
+   "weight": 4,
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": [
+     "versatile"
+    ],
+    "damage": {
+     "dice": "1d6",
+     "type": "bludgeoning"
+    },
+    "versatile": "1d8"
+   }
+  },
+  {
+   "name": "Quiver",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Leather case holding twenty arrows at the hip.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Ram (siege)",
+   "aliases": [
+    "Ram"
+   ],
+   "kind": "other",
+   "summary": "Roofed rolling gallery battering gates with an iron-shod log.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 255
+   }
+  },
+  {
+   "name": "Ram, portable",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Iron-shod beam granting leverage to smash doors.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 4,
+    "unit": "gp"
+   },
+   "weight": 35
+  },
+  {
+   "name": "Rapier",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Slender duelist's blade striking with precision.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "finesse"
+    ],
+    "damage": {
+     "dice": "1d8",
+     "type": "piercing"
+    }
+   }
+  },
+  {
+   "name": "Rations (1 day)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Dried jerky, hardtack, and fruit for a day on the trail.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Reliquary (holy symbol)",
+   "aliases": [
+    "Reliquary"
+   ],
+   "kind": "focus",
+   "summary": "Tiny shrine-box holding a sacred relic as a focus.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Revolver",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Dependable modern six-shooter with solid range.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 3,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "reload (6 shots)"
+    ],
+    "damage": {
+     "dice": "2d8",
+     "type": "piercing"
+    },
+    "range": "40/120"
+   }
+  },
+  {
+   "name": "Rifle, automatic",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Modern rifle that fires single shots or sweeping bursts at long range.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 8,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "burst fire",
+     "reload (30 shots)",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "2d8",
+     "type": "piercing"
+    },
+    "range": "80/240"
+   }
+  },
+  {
+   "name": "Rifle, hunting",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Modern longarm prized for accuracy at great distance.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 8,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "reload (5 shots)",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "2d10",
+     "type": "piercing"
+    },
+    "range": "80/240"
+   }
+  },
+  {
+   "name": "Ring mail",
+   "aliases": [],
+   "kind": "armor",
+   "summary": "Leather studded with heavy rings, cheap but clumsy.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 30,
+    "unit": "gp"
+   },
+   "weight": 40,
+   "armor": {
+    "category": "heavy",
+    "baseAc": 14,
+    "stealthDisadvantage": true
+   }
+  },
+  {
+   "name": "Robes",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Loose ceremonial or scholarly garb.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 4
+  },
+  {
+   "name": "Rod (arcane focus)",
+   "aliases": [
+    "Rod"
+   ],
+   "kind": "focus",
+   "summary": "Short rune-carved rod channeling arcane spells.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 2
+  },
+  {
+   "name": "Rope, hempen (50 feet)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Standard cord for climbing, binding, and hauling.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 10
+  },
+  {
+   "name": "Rope, silk (50 feet)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Light strong line favored by burglars and sailors.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Rowboat",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Tiny shore boat light enough to carry overland.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Sack",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Cloth bag holding a cubic foot of loot or goods.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "cp"
+   },
+   "weight": 0.5
+  },
+  {
+   "name": "Saddle, exotic",
+   "aliases": [],
+   "kind": "tack",
+   "summary": "Rig for flying or swimming mounts that defy normal tack.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 60,
+    "unit": "gp"
+   },
+   "weight": 40
+  },
+  {
+   "name": "Saddle, military",
+   "aliases": [],
+   "kind": "tack",
+   "summary": "Battle saddle bracing the rider against being unhorsed.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 20,
+    "unit": "gp"
+   },
+   "weight": 30
+  },
+  {
+   "name": "Saddle, pack",
+   "aliases": [],
+   "kind": "tack",
+   "summary": "Frame rig maximizing a beast's cargo load.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 15
+  },
+  {
+   "name": "Saddle, riding",
+   "aliases": [],
+   "kind": "tack",
+   "summary": "Standard leather seat for everyday horsemanship.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 25
+  },
+  {
+   "name": "Saddlebags",
+   "aliases": [],
+   "kind": "tack",
+   "summary": "Paired pouches slung over a mount's flanks.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 4,
+    "unit": "gp"
+   },
+   "weight": 8
+  },
+  {
+   "name": "Saffron (1 lb.) or ox",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "Precious spice pound or draft ox, each worth fifteen gold.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 15,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Sailing ship",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Ocean-going vessel running on wind and full crew.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 10000,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Salt (1 lb.)",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "Preserving mineral pound worth five copper.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Scale mail",
+   "aliases": [],
+   "kind": "armor",
+   "summary": "Leather coat armored with overlapping metal scales.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   },
+   "weight": 45,
+   "armor": {
+    "category": "medium",
+    "baseAc": 14,
+    "stealthDisadvantage": true,
+    "dexCap": 2
+   }
+  },
+  {
+   "name": "Scale, merchant's",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Balance and weights for weighing coins and small valuables.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 3
+  },
+  {
+   "name": "Scholar's pack",
+   "aliases": [],
+   "kind": "container",
+   "summary": "Kit with book, ink and pen, parchment, sand, small knife, and backpack.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 152
+   },
+   "cost": {
+    "amount": 40,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Scimitar",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Curved light blade slashing with finesse.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 3,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "finesse",
+     "light"
+    ],
+    "damage": {
+     "dice": "1d6",
+     "type": "slashing"
+    }
+   }
+  },
+  {
+   "name": "Sealing wax",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Dripped seal proving letters unopened.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Serpent venom",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Harvested snake poison burning through wounds.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 200,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Shawm",
+   "aliases": [],
+   "kind": "instrument",
+   "summary": "Loud double-reed pipe for dances and marches.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Shield",
+   "aliases": [],
+   "kind": "shield",
+   "summary": "Carried wall of wood or metal adding two to Armor Class.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 6,
+   "armor": {
+    "category": "shield",
+    "baseAc": 2,
+    "stealthDisadvantage": false
+   }
+  },
+  {
+   "name": "Ship's passage",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Bunk and board aboard a working vessel, one silver per mile sailed.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 160
+   }
+  },
+  {
+   "name": "Shortbow",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Simple two-handed bow with dependable range.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "simple",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "1d6",
+     "type": "piercing"
+    },
+    "range": "80/320"
+   }
+  },
+  {
+   "name": "Shortsword",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Light close blade equally fit for stabbing.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "finesse",
+     "light"
+    ],
+    "damage": {
+     "dice": "1d6",
+     "type": "piercing"
+    }
+   }
+  },
+  {
+   "name": "Shotgun",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Modern scattergun devastating up close, quick to empty.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "weight": 7,
+   "weapon": {
+    "category": "martial",
+    "melee": false,
+    "properties": [
+     "ammunition",
+     "reload (2 shots)",
+     "two-handed"
+    ],
+    "damage": {
+     "dice": "2d8",
+     "type": "piercing"
+    },
+    "range": "30/90"
+   }
+  },
+  {
+   "name": "Shovel",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Digging tool for graves, trenches, and treasure.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Sickle",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Light curved farm blade turned to war.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": [
+     "light"
+    ],
+    "damage": {
+     "dice": "1d4",
+     "type": "slashing"
+    }
+   }
+  },
+  {
+   "name": "Siege tower",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Rolling wooden fortress delivering troops onto enemy walls.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 256
+   }
+  },
+  {
+   "name": "Signal whistle",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Shrill pipe for alarms and coordinated signals.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Signet ring",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Engraved seal ring stamping one's authority.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Silk (1 sq. yd.) or cow",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "Fine silk or live cow, each worth ten gold in trade.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Silver (1 lb.) or linen (1 sq. yd.)",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "Trade silver or fine linen worth five gold.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Skilled hireling",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Trained hand, from mercenary to scribe, paid by the day.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 160
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Sled",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Runners for hauling loads over snow and ice.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 20,
+    "unit": "gp"
+   },
+   "weight": 300
+  },
+  {
+   "name": "Sling",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Leather strap hurling lead bullets farther than thrown stones.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "sp"
+   },
+   "weapon": {
+    "category": "simple",
+    "melee": false,
+    "properties": [
+     "ammunition"
+    ],
+    "damage": {
+     "dice": "1d4",
+     "type": "bludgeoning"
+    },
+    "range": "30/120"
+   }
+  },
+  {
+   "name": "Sling bullets (20)",
+   "aliases": [],
+   "kind": "ammunition",
+   "summary": "Twenty lead pellets for a sling.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 4,
+    "unit": "cp"
+   },
+   "weight": 1.5
+  },
+  {
+   "name": "Smith's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Hammer, tongs, and forge gear for working metal.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 20,
+    "unit": "gp"
+   },
+   "weight": 8
+  },
+  {
+   "name": "Soap",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Lye cake for washing away road and battle.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Spear",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Versatile shaft equally at home thrown or set for charge.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 3,
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": [
+     "thrown",
+     "versatile"
+    ],
+    "damage": {
+     "dice": "1d6",
+     "type": "piercing"
+    },
+    "versatile": "1d8",
+    "range": "20/60"
+   }
+  },
+  {
+   "name": "Spellbook",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Hundred-page vellum tome where wizards ink their spells.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   },
+   "weight": 3
+  },
+  {
+   "name": "Spellcasting services",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Hired spell of low level bought with coin; greater magic demands quests, not gold.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 160
+   }
+  },
+  {
+   "name": "Spikes, iron (10)",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Ten wedges for spiking doors and anchoring lines.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Splint armor",
+   "aliases": [
+    "Splint"
+   ],
+   "kind": "armor",
+   "summary": "Narrow metal strips riveted to leather over padding.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 200,
+    "unit": "gp"
+   },
+   "weight": 60,
+   "armor": {
+    "category": "heavy",
+    "baseAc": 17,
+    "stealthDisadvantage": true,
+    "strengthRequired": 15
+   }
+  },
+  {
+   "name": "Sprig of mistletoe (druidic focus)",
+   "aliases": [
+    "Sprig of mistletoe"
+   ],
+   "kind": "focus",
+   "summary": "Sacred sprig channeling druidic spells.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Spyglass",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Far-seeing tube magnifying distant sails and scouts.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1000,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Squalid",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Vermin-ridden shelter amid disease and violence.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Stabling (per day)",
+   "aliases": [],
+   "kind": "service",
+   "summary": "A night's shelter, feed, and grooming for a mount.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Staff (arcane focus)",
+   "aliases": [
+    "Staff"
+   ],
+   "kind": "focus",
+   "summary": "Shod walking staff channeling arcane spells.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 4
+  },
+  {
+   "name": "Studded leather armor",
+   "aliases": [
+    "Studded leather"
+   ],
+   "kind": "armor",
+   "summary": "Supple leather set with rivets, quiet and protective.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 146
+   },
+   "cost": {
+    "amount": 45,
+    "unit": "gp"
+   },
+   "weight": 13,
+   "armor": {
+    "category": "light",
+    "baseAc": 12,
+    "stealthDisadvantage": false
+   }
+  },
+  {
+   "name": "Tent, two-person",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Canvas shelter sleeping two against wind and rain.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 20
+  },
+  {
+   "name": "Thieves' tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Picks, files, and mirrors for defeating locks and traps.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 25,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Three-Dragon Ante set",
+   "aliases": [],
+   "kind": "gaming-set",
+   "summary": "Card-and-counter game of dragons and wagers.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Tinderbox",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Flint, steel, and tinder for kindling torches and fires.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "sp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Tinker's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Fine tools for mending gears, traps, and clockwork.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 50,
+    "unit": "gp"
+   },
+   "weight": 10
+  },
+  {
+   "name": "Toll, road or gate",
+   "aliases": [],
+   "kind": "service",
+   "summary": "A copper paid to pass a guarded way.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 160
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Torch",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Pitch-soaked brand burning an hour and doubling as a weapon.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "cp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Torpor",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Ingested poison that leaves victims long incapacitated.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 600,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Totem (druidic focus)",
+   "aliases": [
+    "Totem"
+   ],
+   "kind": "focus",
+   "summary": "Sacred feathers, fur, and bone channeling druidic magic.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Trebuchet",
+   "aliases": [],
+   "kind": "other",
+   "summary": "Great counterweight engine hurling boulders over castle walls.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 256
+   }
+  },
+  {
+   "name": "Trident",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Three-pronged spear, throwable and versatile.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 4,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "thrown",
+     "versatile"
+    ],
+    "damage": {
+     "dice": "1d6",
+     "type": "piercing"
+    },
+    "versatile": "1d8",
+    "range": "20/60"
+   }
+  },
+  {
+   "name": "Truth serum",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Ingested poison compelling victims to speak only truth for an hour.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 150,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Unarmed strike",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Fists, elbows, and kicks dealing minor bludgeoning harm.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "weapon": {
+    "category": "simple",
+    "melee": true,
+    "properties": [],
+    "damage": {
+     "dice": "1",
+     "type": "bludgeoning"
+    }
+   }
+  },
+  {
+   "name": "Untrained hireling",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Common laborer for hauling, digging, and menial work.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 160
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Vial",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Small glass tube for potions, inks, and samples.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Viol",
+   "aliases": [],
+   "kind": "instrument",
+   "summary": "Bowed strings played upright like a small cello.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 30,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Wagon",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Big four-wheeled hauler for freight and families.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 35,
+    "unit": "gp"
+   },
+   "weight": 400
+  },
+  {
+   "name": "Wand (arcane focus)",
+   "aliases": [
+    "Wand"
+   ],
+   "kind": "focus",
+   "summary": "Wand-length arcane channel, light and quick.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "War pick",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Armor-piercing martial pick for close work.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [],
+    "damage": {
+     "dice": "1d8",
+     "type": "piercing"
+    }
+   }
+  },
+  {
+   "name": "Warhammer",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Versatile martial hammer balancing heft and speed.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 15,
+    "unit": "gp"
+   },
+   "weight": 2,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "versatile"
+    ],
+    "damage": {
+     "dice": "1d8",
+     "type": "bludgeoning"
+    },
+    "versatile": "1d10"
+   }
+  },
+  {
+   "name": "Warhorse",
+   "aliases": [],
+   "kind": "mount",
+   "summary": "Trained destrier carrying knights fearlessly into battle.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 400,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Warship",
+   "aliases": [],
+   "kind": "vehicle",
+   "summary": "Heavy floating fortress built for line battle at sea.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 25000,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Waterskin",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Leather bag carrying four pints of water.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "sp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Wealthy",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Luxury lodgings and servants without old nobility's name.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 4,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Weaver's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Loom gear for cloth, canvas, and tapestry.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Wheat (1 lb.)",
+   "aliases": [],
+   "kind": "trade-good",
+   "summary": "Staple grain pound worth a single copper.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "cp"
+   }
+  },
+  {
+   "name": "Whetstone",
+   "aliases": [],
+   "kind": "adventuring-gear",
+   "summary": "Oiled stone keeping edges keen.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "cp"
+   },
+   "weight": 1
+  },
+  {
+   "name": "Whip",
+   "aliases": [],
+   "kind": "weapon",
+   "summary": "Long finesse lash cutting at surprising reach.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 150
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "gp"
+   },
+   "weight": 3,
+   "weapon": {
+    "category": "martial",
+    "melee": true,
+    "properties": [
+     "finesse",
+     "reach"
+    ],
+    "damage": {
+     "dice": "1d4",
+     "type": "slashing"
+    }
+   }
+  },
+  {
+   "name": "Wine, common (pitcher)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A pitcher of ordinary table wine.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 2,
+    "unit": "sp"
+   }
+  },
+  {
+   "name": "Wine, fine (bottle)",
+   "aliases": [],
+   "kind": "food-lodging",
+   "summary": "A bottle of vintage for nobles and celebrations.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 159
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Woodcarver's tools",
+   "aliases": [],
+   "kind": "tool",
+   "summary": "Knives and gouges for shaping arrows, figurines, and staves.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 155
+   },
+   "cost": {
+    "amount": 1,
+    "unit": "gp"
+   },
+   "weight": 5
+  },
+  {
+   "name": "Wooden staff (druidic focus)",
+   "aliases": [],
+   "kind": "focus",
+   "summary": "Living-wood staff channeling druidic spells.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 5,
+    "unit": "gp"
+   },
+   "weight": 4
+  },
+  {
+   "name": "Wretched",
+   "aliases": [],
+   "kind": "service",
+   "summary": "Homeless scraping by on charity and shelter found by chance.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 158
+   }
+  },
+  {
+   "name": "Wyvern poison",
+   "aliases": [],
+   "kind": "poison",
+   "summary": "Harvested sting venom dealing grievous harm through wounds.",
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "cost": {
+    "amount": 1200,
+    "unit": "gp"
+   }
+  },
+  {
+   "name": "Yew wand (druidic focus)",
+   "aliases": [],
+   "kind": "focus",
+   "summary": "Special yew wand channeling druidic spells.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 151
+   },
+   "cost": {
+    "amount": 10,
+    "unit": "gp"
+   },
+   "weight": 1
+  }
+ ]
+}

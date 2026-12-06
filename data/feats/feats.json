@@ -1,0 +1,1113 @@
+{
+ "unit": "feats",
+ "category": "feats",
+ "books": [
+  "player-s-handbook",
+  "xanathar-s-guide-to-everything",
+  "tasha-s-cauldron-of-everything",
+  "wayfinders-guide-to-eberron",
+  "sword-coast-adventurer-s-guide",
+  "elemental-evil-player-s-companion",
+  "mordenkainen-s-tome-of-foes"
+ ],
+ "expected": [
+  "Aberrant Dragonmark",
+  "Actor",
+  "Alert",
+  "Artificer Initiate",
+  "Athlete",
+  "Bountiful Luck",
+  "Charger",
+  "Chef",
+  "Crossbow Expert",
+  "Crusher",
+  "Defensive Duelist",
+  "Dragon Fear",
+  "Dragon Hide",
+  "Drow High Magic",
+  "Dual Wielder",
+  "Dungeon Delver",
+  "Durable",
+  "Dwarven Fortitude",
+  "Eldritch Adept",
+  "Elemental Adept",
+  "Elven Accuracy",
+  "Fade Away",
+  "Fey Teleportation",
+  "Fey Touched",
+  "Fighting Initiate",
+  "Flames of Phlegethos",
+  "Grappler",
+  "Great Weapon Master",
+  "Greater Dragonmark",
+  "Gunner",
+  "Healer",
+  "Heavily Armored",
+  "Heavy Armor Master",
+  "Infernal Constitution",
+  "Inspiring Leader",
+  "Keen Mind",
+  "Lightly Armored",
+  "Linguist",
+  "Lucky",
+  "Mage Slayer",
+  "Magic Initiate",
+  "Martial Adept",
+  "Medium Armor Master",
+  "Metamagic Adept",
+  "Mobile",
+  "Moderately Armored",
+  "Mounted Combatant",
+  "Observant",
+  "Orcish Fury",
+  "Piercer",
+  "Poisoner",
+  "Polearm Master",
+  "Prodigy",
+  "Resilient",
+  "Ritual Caster",
+  "Savage Attacker",
+  "Second Chance",
+  "Sentinel",
+  "Shadow Touched",
+  "Sharpshooter",
+  "Shield Master",
+  "Skill Expert",
+  "Skilled",
+  "Skulker",
+  "Slasher",
+  "Spell Sniper",
+  "Squat Nimbleness",
+  "Svirfneblin Magic",
+  "Tavern Brawler",
+  "Telekinetic",
+  "Telepathic",
+  "Tough",
+  "War Caster",
+  "Weapon Master",
+  "Wood Elf Magic"
+ ],
+ "entries": [
+  {
+   "name": "Aberrant Dragonmark",
+   "benefits": [
+    "Raise Constitution by 1, to 20 at most.",
+    "Learn one sorcerer cantrip plus one 1st-level sorcerer spell; cast the 1st-level spell once per long rest at its lowest level with Constitution.",
+    "Spend one Hit Die when casting a mark spell to raise its level by 1, then roll that die and take damage equal to the roll."
+   ],
+   "summary": "Unstable dragonmark that grants sorcerer magic fueled by your own vitality.",
+   "source": {
+    "book": "wayfinders-guide-to-eberron",
+    "page": 112
+   },
+   "prerequisite": "No dragonmark",
+   "abilityIncrease": "Increase Constitution by 1"
+  },
+  {
+   "name": "Actor",
+   "benefits": [
+    "Raise Charisma by 1, to 20 at most.",
+    "Gain advantage on Deception and Performance checks when passing as someone else.",
+    "Mimic a heard voice or creature sound after at least 1 minute of listening; a listener can pierce it with contested Insight against your Deception."
+   ],
+   "summary": "Master mimic who passes as others and copies voices almost perfectly.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 166
+   },
+   "abilityIncrease": "Increase Charisma by 1"
+  },
+  {
+   "name": "Alert",
+   "benefits": [
+    "Gain a +5 bonus to initiative.",
+    "Cannot be surprised while conscious.",
+    "Hidden attackers gain no advantage on attack rolls against you."
+   ],
+   "summary": "Ever-watchful combatant who reacts fast and is never caught off guard.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 166
+   }
+  },
+  {
+   "name": "Artificer Initiate",
+   "benefits": [
+    "Learn one artificer cantrip and one 1st-level artificer spell with Intelligence as the ability.",
+    "Cast the 1st-level spell once per long rest free, or with any spell slots you have.",
+    "Gain one artisan's tool proficiency and use it as a spell focus for Intelligence spells."
+   ],
+   "summary": "Dabble in artifice: a cantrip, a daily 1st-level spell, and a tool focus.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 80
+   }
+  },
+  {
+   "name": "Athlete",
+   "benefits": [
+    "Raise Strength or Dexterity by 1, to 20 at most.",
+    "Standing from prone costs only 5 feet of movement.",
+    "Climbing costs no extra movement.",
+    "Running jumps need only a 5-foot start instead of 10 feet."
+   ],
+   "summary": "Trained body that rises fast, climbs freely, and jumps from a short run.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 166
+   },
+   "abilityIncrease": "Increase Strength or Dexterity by 1"
+  },
+  {
+   "name": "Bountiful Luck",
+   "benefits": [
+    "When an ally within 30 feet rolls a 1 on an attack, check, or save, use your reaction to let them reroll and keep the new result.",
+    "Locks out your Lucky racial trait until the end of your next turn."
+   ],
+   "summary": "Share halfling luck, letting an ally reroll a natural 1 nearby.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 74
+   },
+   "prerequisite": "Halfling"
+  },
+  {
+   "name": "Charger",
+   "benefits": [
+    "After Dashing, use a bonus action to make one melee attack or shove.",
+    "If you moved 10+ feet straight before it, a hit deals +5 damage or a successful shove pushes 10 feet."
+   ],
+   "summary": "Turn a charge into a harder hit or a driving shove.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 166
+   }
+  },
+  {
+   "name": "Chef",
+   "benefits": [
+    "Raise Constitution or Wisdom by 1, to 20 at most, and gain cook's utensils proficiency.",
+    "During a short rest, cook for 4 + proficiency bonus eaters; each who spends Hit Dice regains +1d8.",
+    "With 1 hour or a finished long rest, make proficiency bonus treats lasting 8 hours; eating one as a bonus action grants temporary hit points equal to your proficiency bonus."
+   ],
+   "summary": "Camp cook whose meals heal extra and whose treats shield allies.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 80
+   },
+   "abilityIncrease": "Increase Constitution or Wisdom by 1"
+  },
+  {
+   "name": "Crossbow Expert",
+   "benefits": [
+    "Ignore the loading property of proficient crossbows.",
+    "No disadvantage on ranged attacks from being within 5 feet of a foe.",
+    "After attacking with a one-handed weapon, use a bonus action to fire a loaded hand crossbow."
+   ],
+   "summary": "Crossbow specialist who shoots point-blank and fires a bonus bolt.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 166
+   }
+  },
+  {
+   "name": "Crusher",
+   "benefits": [
+    "Raise Strength or Constitution by 1, to 20 at most.",
+    "Once per turn, shift a creature up to one size larger 5 feet when bludgeoning damage hits it.",
+    "Crits with bludgeoning give all attacks advantage against that target until your next turn."
+   ],
+   "summary": "Heavy hitter whose bludgeoning blows shove foes and set them up.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 80
+   },
+   "abilityIncrease": "Increase Strength or Constitution by 1"
+  },
+  {
+   "name": "Defensive Duelist",
+   "benefits": [
+    "When a melee attack hits you while you wield a proficient finesse weapon, use your reaction to add proficiency bonus to AC against that attack."
+   ],
+   "summary": "Finesse duelist who parries a hit with a reaction.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 166
+   },
+   "prerequisite": "Dexterity 13 or higher"
+  },
+  {
+   "name": "Dragon Fear",
+   "benefits": [
+    "Raise Strength, Constitution, or Charisma by 1, to 20 at most.",
+    "Spend a Breath Weapon use to roar instead: creatures of your choice within 30 feet save (DC 8 + proficiency + Charisma) or become frightened for 1 minute; deaf or blind-immune targets auto-succeed; a damaged victim can retry each time it takes damage."
+   ],
+   "summary": "Dragonborn whose roar replaces breath with a frightening bellow.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 75
+   },
+   "prerequisite": "Dragonborn",
+   "abilityIncrease": "Increase Strength, Constitution, or Charisma by 1"
+  },
+  {
+   "name": "Dragon Hide",
+   "benefits": [
+    "Raise Strength, Constitution, or Charisma by 1, to 20 at most.",
+    "Without armor, AC equals 13 + Dexterity; shields still work.",
+    "Grow retractable claws as natural weapons dealing 1d4 + Strength slashing on unarmed hits."
+   ],
+   "summary": "Dragonborn with armored scales and slashing claws.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 75
+   },
+   "prerequisite": "Dragonborn",
+   "abilityIncrease": "Increase Strength, Constitution, or Charisma by 1"
+  },
+  {
+   "name": "Drow High Magic",
+   "benefits": [
+    "Cast detect magic at will.",
+    "Cast levitate and dispel magic once each per long rest; Charisma is the ability for all three."
+   ],
+   "summary": "Drow steeped in Underdark magic with at-will detection and daily levitation.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 75
+   },
+   "prerequisite": "Elf (drow)"
+  },
+  {
+   "name": "Dual Wielder",
+   "benefits": [
+    "Gain +1 AC while wielding a separate melee weapon in each hand.",
+    "Fight with two weapons even when neither is light.",
+    "Draw or stow two one-handed weapons at once."
+   ],
+   "summary": "Two-weapon fighter who hits harder, defends better, and draws fast.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 166
+   }
+  },
+  {
+   "name": "Dungeon Delver",
+   "benefits": [
+    "Advantage on Perception and Investigation checks to find secret doors.",
+    "Advantage on saves against traps and resistance to trap damage.",
+    "Search for traps at normal travel pace."
+   ],
+   "summary": "Trap-wise explorer who finds doors, dodges traps, and shrugs off their damage.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 167
+   }
+  },
+  {
+   "name": "Durable",
+   "benefits": [
+    "Raise Constitution by 1, to 20 at most.",
+    "When rolling a Hit Die to heal, regain at least twice your Constitution modifier, minimum 2."
+   ],
+   "summary": "Hardy survivor whose Hit Dice always heal a solid minimum.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 167
+   },
+   "abilityIncrease": "Increase Constitution by 1"
+  },
+  {
+   "name": "Dwarven Fortitude",
+   "benefits": [
+    "Raise Constitution by 1, to 20 at most.",
+    "When you Dodge, spend one Hit Die to heal its roll + Constitution modifier, minimum 1."
+   ],
+   "summary": "Dwarf who catches a breath mid-dodge to patch wounds.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 75
+   },
+   "prerequisite": "Dwarf",
+   "abilityIncrease": "Increase Constitution by 1"
+  },
+  {
+   "name": "Eldritch Adept",
+   "benefits": [
+    "Learn one warlock Eldritch Invocation of your choice.",
+    "Take an invocation with prerequisites only if you are a warlock who meets them.",
+    "Swap it for another invocation whenever you gain a level."
+   ],
+   "summary": "Borrow one warlock invocation through occult study.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 80
+   },
+   "prerequisite": "Spellcasting or Pact Magic feature"
+  },
+  {
+   "name": "Elemental Adept",
+   "benefits": [
+    "Pick acid, cold, fire, lightning, or thunder when taken.",
+    "Your spells ignore resistance to that type.",
+    "Treat damage-die 1s as 2s for that type. Repeatable for a new type each time."
+   ],
+   "summary": "Specialist whose chosen element pierces resistance and rolls stronger.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 167
+   },
+   "prerequisite": "The ability to cast at least one spell"
+  },
+  {
+   "name": "Elven Accuracy",
+   "benefits": [
+    "Raise Dexterity, Intelligence, Wisdom, or Charisma by 1, to 20 at most.",
+    "When you have advantage on an attack using those abilities, reroll one die once."
+   ],
+   "summary": "Elven precision that turns advantage into a near-certain strike.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 75
+   },
+   "prerequisite": "Elf or half-elf",
+   "abilityIncrease": "Increase Dexterity, Intelligence, Wisdom, or Charisma by 1"
+  },
+  {
+   "name": "Fade Away",
+   "benefits": [
+    "Raise Dexterity or Intelligence by 1, to 20 at most.",
+    "After taking damage, use a reaction to turn invisible until your next turn ends or until you attack, deal damage, or force a save; once per short or long rest."
+   ],
+   "summary": "Gnome trickster who vanishes the instant harm lands.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 75
+   },
+   "prerequisite": "Gnome",
+   "abilityIncrease": "Increase Dexterity or Intelligence by 1"
+  },
+  {
+   "name": "Fey Teleportation",
+   "benefits": [
+    "Raise Intelligence or Charisma by 1, to 20 at most.",
+    "Learn to read, speak, and write Sylvan.",
+    "Cast misty step once per short or long rest with Intelligence."
+   ],
+   "summary": "High elf who slips through the Feywild with a short-rest misty step.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 75
+   },
+   "prerequisite": "Elf (high)",
+   "abilityIncrease": "Increase Intelligence or Charisma by 1"
+  },
+  {
+   "name": "Fey Touched",
+   "benefits": [
+    "Raise Intelligence, Wisdom, or Charisma by 1, to 20 at most.",
+    "Learn misty step plus one 1st-level divination or enchantment spell; cast each free once per long rest or with slots, using the raised ability."
+   ],
+   "summary": "Fey-kissed caster with a free teleport and a free mind-magic spell.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 80
+   },
+   "abilityIncrease": "Increase Intelligence, Wisdom, or Charisma by 1"
+  },
+  {
+   "name": "Fighting Initiate",
+   "benefits": [
+    "Learn one fighter Fighting Style; it must differ from any you have.",
+    "Swap it for another style whenever you gain Ability Score Improvement."
+   ],
+   "summary": "Martial student who adopts one fighter fighting style.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 81
+   },
+   "prerequisite": "Proficiency with a martial weapon"
+  },
+  {
+   "name": "Flames of Phlegethos",
+   "benefits": [
+    "Raise Intelligence or Charisma by 1, to 20 at most.",
+    "Reroll 1s on fire damage dice of spells you cast, keeping the new roll.",
+    "When you cast a fire-damage spell, wreath yourself in flame until next turn: bright light 30 feet plus dim 30 more, and attackers within 5 feet take 1d4 fire on a hit."
+   ],
+   "summary": "Tiefling wreathed in hellfire that punishes melee attackers.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 75
+   },
+   "prerequisite": "Tiefling",
+   "abilityIncrease": "Increase Intelligence or Charisma by 1"
+  },
+  {
+   "name": "Grappler",
+   "benefits": [
+    "Advantage on attacks against a creature you grapple.",
+    "Pin a grappled foe with a second grapple check, restraining you both until the grapple ends.",
+    "Larger foes no longer escape your grapples automatically."
+   ],
+   "summary": "Close-quarters wrestler who pins foes and holds bigger prey.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 168
+   },
+   "prerequisite": "Strength 13 or higher"
+  },
+  {
+   "name": "Great Weapon Master",
+   "benefits": [
+    "On a crit or a kill with a melee weapon, make one bonus-action melee attack.",
+    "Before a proficient heavy-weapon melee attack, take -5 to hit for +10 damage on a hit."
+   ],
+   "summary": "Heavy-weapon bruiser trading accuracy for crushing damage.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 168
+   }
+  },
+  {
+   "name": "Greater Dragonmark",
+   "benefits": [
+    "Step your dragonmark Intuition Die up one size, e.g. d4 to d6.",
+    "Raise one ability tied to your mark by 1, to 20 at most.",
+    "Cast each of your mark's listed spells once without slot or material; recharge on the listed rest with the listed ability; Warding's chest needs a 100+ gp Siberys shard in hand."
+   ],
+   "summary": "Heir whose dragonmark grows, granting stronger intuition and daily mark spells.",
+   "source": {
+    "book": "wayfinders-guide-to-eberron",
+    "page": 110
+   },
+   "prerequisite": "Dragonmark",
+   "abilityIncrease": "Increase one ability tied to your mark by 1"
+  },
+  {
+   "name": "Gunner",
+   "benefits": [
+    "Raise Dexterity by 1, to 20 at most.",
+    "Gain firearm proficiency and ignore the loading property.",
+    "No disadvantage on ranged attacks within 5 feet of a hostile creature."
+   ],
+   "summary": "Fast-handed gunslinger who reloads freely and shoots point-blank.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 81
+   },
+   "abilityIncrease": "Increase Dexterity by 1"
+  },
+  {
+   "name": "Healer",
+   "benefits": [
+    "A healer's kit stabilization also restores 1 hit point.",
+    "As an action spend one kit use to restore 1d6 + 4 plus the target's Hit Dice count; the target cannot benefit again until a short or long rest."
+   ],
+   "summary": "Battlefield medic who turns a kit into real healing.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 168
+   }
+  },
+  {
+   "name": "Heavily Armored",
+   "benefits": [
+    "Raise Strength by 1, to 20 at most.",
+    "Gain heavy armor proficiency."
+   ],
+   "summary": "Medium-armor veteran trained up to full plate.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 168
+   },
+   "prerequisite": "Proficiency with medium armor",
+   "abilityIncrease": "Increase Strength by 1"
+  },
+  {
+   "name": "Heavy Armor Master",
+   "benefits": [
+    "Raise Strength by 1, to 20 at most.",
+    "In heavy armor, reduce nonmagical bludgeoning, piercing, and slashing damage by 3."
+   ],
+   "summary": "Walking bulwark whose plate blunts mundane weapon blows.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 168
+   },
+   "prerequisite": "Proficiency with heavy armor",
+   "abilityIncrease": "Increase Strength by 1"
+  },
+  {
+   "name": "Infernal Constitution",
+   "benefits": [
+    "Raise Constitution by 1, to 20 at most.",
+    "Resist cold and poison damage.",
+    "Advantage on saves against being poisoned."
+   ],
+   "summary": "Tiefling with fiendish resilience to cold and poison.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 76
+   },
+   "prerequisite": "Tiefling",
+   "abilityIncrease": "Increase Constitution by 1"
+  },
+  {
+   "name": "Inspiring Leader",
+   "benefits": [
+    "Spend 10 minutes to grant up to six friendly creatures within 30 feet temporary hit points equal to your level + Charisma modifier.",
+    "No repeat benefit until a short or long rest."
+   ],
+   "summary": "Commander whose speech arms allies with temporary resolve.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 168
+   },
+   "prerequisite": "Charisma 13 or higher"
+  },
+  {
+   "name": "Keen Mind",
+   "benefits": [
+    "Raise Intelligence by 1, to 20 at most.",
+    "Always know north and the hours until next sunrise or sunset.",
+    "Recall anything seen or heard in the past month."
+   ],
+   "summary": "Perfect memory for direction, time, and a month of detail.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 168
+   },
+   "abilityIncrease": "Increase Intelligence by 1"
+  },
+  {
+   "name": "Lightly Armored",
+   "benefits": [
+    "Raise Strength or Dexterity by 1, to 20 at most.",
+    "Gain light armor proficiency."
+   ],
+   "summary": "Basic armor training plus a physical edge.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 168
+   },
+   "abilityIncrease": "Increase Strength or Dexterity by 1"
+  },
+  {
+   "name": "Linguist",
+   "benefits": [
+    "Raise Intelligence by 1, to 20 at most.",
+    "Learn three languages.",
+    "Create written ciphers breakable only by teaching, an Intelligence check against your Intelligence + proficiency, or magic."
+   ],
+   "summary": "Polyglot code-maker fluent in three tongues with unbreakable ciphers.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 168
+   },
+   "abilityIncrease": "Increase Intelligence by 1"
+  },
+  {
+   "name": "Lucky",
+   "benefits": [
+    "Hold 3 luck points, regained on a long rest.",
+    "Spend one after rolling an attack, check, or save to roll an extra d20 and pick either.",
+    "Spend one when attacked to roll a d20 and force the attacker to use yours or theirs; opposing luck points cancel."
+   ],
+   "summary": "Fate-bent survivor who re-rolls fortune three times a day.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 168
+   }
+  },
+  {
+   "name": "Mage Slayer",
+   "benefits": [
+    "Reaction melee attack against a caster within 5 feet who casts.",
+    "Your damage gives concentrating casters disadvantage on the upkeep save.",
+    "Advantage on saves against spells from casters within 5 feet."
+   ],
+   "summary": "Spell-hunter who punishes, disrupts, and resists nearby casters.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 169
+   }
+  },
+  {
+   "name": "Magic Initiate",
+   "benefits": [
+    "Pick bard, cleric, druid, sorcerer, warlock, or wizard; learn two cantrips from its list.",
+    "Learn one 1st-level spell from the same list, castable once per long rest at its lowest level.",
+    "Use that class's spellcasting ability: Charisma, Wisdom, or Intelligence."
+   ],
+   "summary": "Apprentice of one class with two cantrips and a daily 1st-level spell.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 169
+   }
+  },
+  {
+   "name": "Martial Adept",
+   "benefits": [
+    "Learn two Battle Master maneuvers with a save DC of 8 + proficiency + Strength or Dexterity.",
+    "Gain one d6 superiority die, or one more if you have them; regained on short or long rest."
+   ],
+   "summary": "Part-time Blade Master with two maneuvers and a superiority die.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 169
+   }
+  },
+  {
+   "name": "Medium Armor Master",
+   "benefits": [
+    "Medium armor imposes no Stealth disadvantage.",
+    "Add up to +3 Dexterity to AC in medium armor instead of +2."
+   ],
+   "summary": "Agile soldier silent in medium armor with a higher Dexterity cap.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 169
+   },
+   "prerequisite": "Proficiency with medium armor"
+  },
+  {
+   "name": "Metamagic Adept",
+   "benefits": [
+    "Learn two sorcerer Metamagic options, using one per spell unless allowed; swap one on each Ability Score Improvement.",
+    "Gain 2 sorcery points usable only on Metamagic, restored on a long rest."
+   ],
+   "summary": "Borrowed sorcery: two Metamagic tricks fueled by 2 daily points.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 81
+   },
+   "prerequisite": "Spellcasting or Pact Magic feature"
+  },
+  {
+   "name": "Mobile",
+   "benefits": [
+    "Speed rises by 10 feet.",
+    "Difficult terrain costs no extra movement while Dashing.",
+    "Melee attacks you make shut off that target's opportunity attacks for the turn, hit or miss."
+   ],
+   "summary": "Blur of speed that darts past foes without reprisal.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 169
+   }
+  },
+  {
+   "name": "Moderately Armored",
+   "benefits": [
+    "Raise Strength or Dexterity by 1, to 20 at most.",
+    "Gain medium armor and shield proficiency."
+   ],
+   "summary": "Light-armor wearer stepping up to medium armor and shields.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 169
+   },
+   "prerequisite": "Proficiency with light armor",
+   "abilityIncrease": "Increase Strength or Dexterity by 1"
+  },
+  {
+   "name": "Mounted Combatant",
+   "benefits": [
+    "Advantage on melee attacks against unmounted smaller creatures while mounted and able.",
+    "Redirect attacks from your mount to yourself.",
+    "A mount's successful Dexterity-save-for-half becomes no damage, failure becomes half."
+   ],
+   "summary": "Cavalry terror who guards the mount and strikes down smaller foes.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 169
+   }
+  },
+  {
+   "name": "Observant",
+   "benefits": [
+    "Raise Intelligence or Wisdom by 1, to 20 at most.",
+    "Read lips of a visible speaker in a known language.",
+    "+5 to passive Perception and passive Investigation."
+   ],
+   "summary": "Sharp-eyed watcher who reads lips and rarely misses a clue.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 169
+   },
+   "abilityIncrease": "Increase Intelligence or Wisdom by 1"
+  },
+  {
+   "name": "Orcish Fury",
+   "benefits": [
+    "Raise Strength or Constitution by 1, to 20 at most.",
+    "Once per rest, reroll one weapon damage die on a hit and add it as extra damage.",
+    "After using Relentless Endurance, react with one weapon attack."
+   ],
+   "summary": "Half-orc whose fury adds weapon damage and answers near-death with a strike.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 76
+   },
+   "prerequisite": "Half-orc",
+   "abilityIncrease": "Increase Strength or Constitution by 1"
+  },
+  {
+   "name": "Piercer",
+   "benefits": [
+    "Raise Strength or Dexterity by 1, to 20 at most.",
+    "Once per turn, reroll one piercing damage die on a hit and keep the new roll.",
+    "On a piercing crit, roll one extra damage die for the bonus damage."
+   ],
+   "summary": "Precise striker whose piercing hits reroll low and crit harder.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 81
+   },
+   "abilityIncrease": "Increase Strength or Dexterity by 1"
+  },
+  {
+   "name": "Poisoner",
+   "benefits": [
+    "Your poison damage ignores resistance.",
+    "Apply poison as a bonus action instead of an action.",
+    "With a poisoner's kit, 1 hour, and 50 gp of materials, brew proficiency bonus doses lasting 1 minute on a weapon; victims save DC 14 Constitution or take 2d8 poison and stay poisoned until your next turn ends."
+   ],
+   "summary": "Toxicologist who coats blades fast and brews potent doses.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 81
+   }
+  },
+  {
+   "name": "Polearm Master",
+   "benefits": [
+    "Attacking with a glaive, halberd, or quarterstaff lets you bonus-action strike with the butt for 1d4 bludgeoning.",
+    "Wielding a glaive, halberd, pike, or quarterstaff, foes entering your reach provoke opportunity attacks."
+   ],
+   "summary": "Reach-weapon master with a bonus butt-strike and a wide threat zone.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 169
+   }
+  },
+  {
+   "name": "Prodigy",
+   "benefits": [
+    "Gain one skill, one tool, and one language.",
+    "Gain expertise in one proficient skill that lacks it, doubling proficiency on its checks."
+   ],
+   "summary": "Fast learner with new proficiencies and doubled skill mastery.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 76
+   },
+   "prerequisite": "Half-elf, half-orc, or human"
+  },
+  {
+   "name": "Resilient",
+   "benefits": [
+    "Raise one ability by 1, to 20 at most.",
+    "Gain saving-throw proficiency in that ability."
+   ],
+   "summary": "Toughened hero with a raised stat and its saving throws mastered.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 169
+   },
+   "abilityIncrease": "Increase the chosen ability score by 1"
+  },
+  {
+   "name": "Ritual Caster",
+   "benefits": [
+    "Gain a ritual book with two 1st-level ritual spells from one chosen class list.",
+    "Copy found written rituals of that class at half your level or lower for 2 hours and 50 gp per level.",
+    "Hold the book in hand to cast; use that class's spellcasting ability."
+   ],
+   "summary": "Ritualist building a book of ceremonies from one class list.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 170
+   },
+   "prerequisite": "Intelligence or Wisdom 13 or higher"
+  },
+  {
+   "name": "Savage Attacker",
+   "benefits": [
+    "Once per turn, reroll a melee weapon's damage dice and use either total."
+   ],
+   "summary": "Brutal striker who rerolls melee damage once a turn.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 170
+   }
+  },
+  {
+   "name": "Second Chance",
+   "benefits": [
+    "Raise Dexterity, Constitution, or Charisma by 1, to 20 at most.",
+    "When a visible creature hits you, use your reaction to force a reroll; once per combat roll or per short or long rest."
+   ],
+   "summary": "Halfling who forces an attacker's hit into a reroll.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 76
+   },
+   "prerequisite": "Halfling",
+   "abilityIncrease": "Increase Dexterity, Constitution, or Charisma by 1"
+  },
+  {
+   "name": "Sentinel",
+   "benefits": [
+    "Opportunity hits drop the target's speed to 0 for the turn.",
+    "Creatures within 5 feet provoke even when Disengaging.",
+    "When a nearby foe attacks someone else lacking this feat, react with a melee strike."
+   ],
+   "summary": "Immovable guard who pins skirmishers and punishes bullies.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 170
+   }
+  },
+  {
+   "name": "Shadow Touched",
+   "benefits": [
+    "Raise Intelligence, Wisdom, or Charisma by 1, to 20 at most.",
+    "Learn invisibility plus one 1st-level illusion or necromancy spell; cast each free once per long rest or with slots, using the raised ability."
+   ],
+   "summary": "Shadow-marked caster with free invisibility and a dark 1st-level spell.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 81
+   },
+   "abilityIncrease": "Increase Intelligence, Wisdom, or Charisma by 1"
+  },
+  {
+   "name": "Sharpshooter",
+   "benefits": [
+    "No disadvantage at long range.",
+    "Ignore half and three-quarters cover.",
+    "Before a proficient ranged attack, take -5 to hit for +10 damage on a hit."
+   ],
+   "summary": "Deadeye archer who threads cover at any range for massive hits.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 171
+   }
+  },
+  {
+   "name": "Shield Master",
+   "benefits": [
+    "Bonus-action shove after Attacking with a shield ready.",
+    "Add shield AC to Dexterity saves against effects targeting only you.",
+    "Use a reaction to take no damage on a successful Dexterity half-damage save."
+   ],
+   "summary": "Shield fighter who bashes, blocks blasts, and shrugs off breath.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 171
+   }
+  },
+  {
+   "name": "Skill Expert",
+   "benefits": [
+    "Raise one ability by 1, to 20 at most.",
+    "Gain one skill proficiency.",
+    "Gain expertise in one proficient non-expert skill, doubling its proficiency bonus."
+   ],
+   "summary": "Focused training: a raised stat, a new skill, and true expertise.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 81
+   },
+   "abilityIncrease": "Increase one ability score of your choice by 1"
+  },
+  {
+   "name": "Skilled",
+   "benefits": [
+    "Gain proficiency in any three skills or tools combined."
+   ],
+   "summary": "Jack of trades with three new skill or tool proficiencies.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 171
+   }
+  },
+  {
+   "name": "Skulker",
+   "benefits": [
+    "Hide when only lightly obscured.",
+    "Missing with a hidden ranged attack does not reveal you.",
+    "Dim light imposes no Perception disadvantage relying on sight."
+   ],
+   "summary": "Shadow-dweller who hides in scraps of cover and shoots unseen.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 171
+   },
+   "prerequisite": "Dexterity 13 or higher"
+  },
+  {
+   "name": "Slasher",
+   "benefits": [
+    "Raise Strength or Dexterity by 1, to 20 at most.",
+    "Once per turn, a slashing hit cuts the target's speed by 10 feet until your next turn.",
+    "A slashing crit gives the victim disadvantage on all attacks until your next turn."
+   ],
+   "summary": "Vicious cutter who slows foes and ruins a crit victim's aim.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 82
+   },
+   "abilityIncrease": "Increase Strength or Dexterity by 1"
+  },
+  {
+   "name": "Spell Sniper",
+   "benefits": [
+    "Double the range of attack-roll spells.",
+    "Ranged spell attacks ignore half and three-quarters cover.",
+    "Learn one attack cantrip from bard, cleric, druid, sorcerer, warlock, or wizard with that list's ability."
+   ],
+   "summary": "Long-range spellcaster whose rays ignore cover and fly twice as far.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 171
+   },
+   "prerequisite": "The ability to cast at least one spell"
+  },
+  {
+   "name": "Squat Nimbleness",
+   "benefits": [
+    "Raise Strength or Dexterity by 1, to 20 at most.",
+    "Speed rises by 5 feet.",
+    "Gain Acrobatics or Athletics proficiency and advantage escaping grapples with either."
+   ],
+   "summary": "Small or dwarven scrapper with extra speed and a grappler's slipperiness.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 76
+   },
+   "prerequisite": "Dwarf or a Small race",
+   "abilityIncrease": "Increase Strength or Dexterity by 1"
+  },
+  {
+   "name": "Svirfneblin Magic",
+   "benefits": [
+    "Cast nondetection on yourself at will with no material component.",
+    "Cast blindness/deafness, blur, and disguise self once each per long rest.",
+    "Intelligence is the ability; cast at the lowest possible level."
+   ],
+   "summary": "Deep gnome birthright: at-will nondetection plus three daily illusions.",
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 7
+   },
+   "prerequisite": "Gnome (deep gnome)",
+   "also": [
+    {
+     "book": "sword-coast-adventurer-s-guide",
+     "page": 116
+    },
+    {
+     "book": "mordenkainen-s-tome-of-foes",
+     "page": 115
+    }
+   ]
+  },
+  {
+   "name": "Tavern Brawler",
+   "benefits": [
+    "Raise Strength or Constitution by 1, to 20 at most.",
+    "Proficient with improvised weapons and unarmed strikes using 1d4.",
+    "After hitting with an unarmed or improvised attack, bonus-action grapple the target."
+   ],
+   "summary": "Barroom brawler with hard fists and a grappling follow-up.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 171
+   },
+   "abilityIncrease": "Increase Strength or Constitution by 1"
+  },
+  {
+   "name": "Telekinetic",
+   "benefits": [
+    "Raise Intelligence, Wisdom, or Charisma by 1, to 20 at most.",
+    "Learn mage hand without verbal or somatic parts, optionally invisible, +30 feet if known.",
+    "As a bonus action, push or pull a visible creature within 30 feet 5 feet on a failed Strength save (DC 8 + proficiency + raised modifier); willing targets can fail freely."
+   ],
+   "summary": "Mind-mover with a silent invisible hand and a shoving thought.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 82
+   },
+   "abilityIncrease": "Increase Intelligence, Wisdom, or Charisma by 1"
+  },
+  {
+   "name": "Telepathic",
+   "benefits": [
+    "Raise Intelligence, Wisdom, or Charisma by 1, to 20 at most.",
+    "Speak telepathically to a seen creature within 60 feet in a shared language, one-way.",
+    "Cast detect thoughts free once per long rest, or with 2nd+ slots; uses the raised ability."
+   ],
+   "summary": "Awakened mind with one-way telepathy and a daily thought-read.",
+   "source": {
+    "book": "tasha-s-cauldron-of-everything",
+    "page": 82
+   },
+   "abilityIncrease": "Increase Intelligence, Wisdom, or Charisma by 1"
+  },
+  {
+   "name": "Tough",
+   "benefits": [
+    "Hit point maximum rises by twice your level on taking this feat.",
+    "Each later level adds 2 more maximum hit points."
+   ],
+   "summary": "Thick-skinned survivor carrying far more hit points than peers.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 171
+   }
+  },
+  {
+   "name": "War Caster",
+   "benefits": [
+    "Advantage on Concentration saves from damage.",
+    "Cast somatic spells with hands full of weapons or a shield.",
+    "Cast a 1-action single-target spell as a reaction to a provoking move instead of an opportunity attack."
+   ],
+   "summary": "Battle caster who holds focus, gestures freely, and duels with spells.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 171
+   },
+   "prerequisite": "The ability to cast at least one spell"
+  },
+  {
+   "name": "Weapon Master",
+   "benefits": [
+    "Raise Strength or Dexterity by 1, to 20 at most.",
+    "Gain proficiency with four weapons of your choice."
+   ],
+   "summary": "Weapons student mastering four arms plus a physical edge.",
+   "source": {
+    "book": "player-s-handbook",
+    "page": 171
+   },
+   "abilityIncrease": "Increase Strength or Dexterity by 1"
+  },
+  {
+   "name": "Wood Elf Magic",
+   "benefits": [
+    "Learn one druid cantrip.",
+    "Cast longstrider and pass without trace once each per long rest; Wisdom is the ability."
+   ],
+   "summary": "Wood elf warden with a druid cantrip and two daily wilds spells.",
+   "source": {
+    "book": "xanathar-s-guide-to-everything",
+    "page": 76
+   },
+   "prerequisite": "Elf (wood)"
+  }
+ ]
+}

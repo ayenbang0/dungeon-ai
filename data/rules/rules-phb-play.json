@@ -1,0 +1,2915 @@
+{
+ "unit": "rules-phb-play",
+ "category": "rules",
+ "books": [
+  "player-s-handbook"
+ ],
+ "expected": [
+  "Actions in Combat",
+  "Appendix A: Conditions",
+  "Appendix B: Gods of the Multiverse",
+  "Appendix C: The Planes of Existence",
+  "Appendix D: Creature Statistics",
+  "Between Adventures",
+  "Beyond the Material",
+  "Blinded",
+  "Casting a Spell",
+  "Charmed",
+  "Cover",
+  "Damage and Healing",
+  "Deafened",
+  "Exhaustion",
+  "Frightened",
+  "Grappled",
+  "Incapacitated",
+  "Invisible",
+  "Making an Attack",
+  "Mounted Combat",
+  "Movement",
+  "Movement and Position",
+  "Paralyzed",
+  "Petrified",
+  "Poisoned",
+  "Prone",
+  "Resting",
+  "Restrained",
+  "Social Interaction",
+  "Stunned",
+  "The Environment",
+  "The Material Plane",
+  "The Order of Combat",
+  "Time",
+  "Unconscious",
+  "Underwater Combat",
+  "What Is a Spell?"
+ ],
+ "entries": [
+  {
+   "id": "ability-checks",
+   "title": "Ability Checks",
+   "tags": [
+    "adventuring",
+    "social"
+   ],
+   "text": "Ability checks add chance to an interaction even when roleplaying is good. Choose the approach that uses your best skills, for example a proficient Deception user to trick a guard.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "actions-in-combat",
+   "title": "Actions in Combat",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "On your turn you take one action: one of those below, a class or feature action, or an improvised action the DM rules on.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 192
+   },
+   "also": []
+  },
+  {
+   "id": "active-approach-to-roleplaying",
+   "title": "Active Approach to Roleplaying",
+   "tags": [
+    "adventuring",
+    "social"
+   ],
+   "text": "Speak and move as your character, like an actor, while describing what cannot reasonably be acted out. This is more immersive than descriptive play.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "appendix-a-conditions",
+   "title": "Appendix A: Conditions",
+   "tags": [
+    "conditions",
+    "appendix"
+   ],
+   "text": "Conditions alter a creature's capabilities. Most are impairments; a few, such as invisible, can help. A condition lasts until countered or for its specified duration. Multiple instances of the same condition each have their own duration, but its effects do not get worse. A creature either has a condition or does not.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "appendix-b-gods-of-the-multiverse",
+   "title": "Appendix B: Gods of the Multiverse",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "Religion is part of life across the multiverse. Your DM decides which gods are worshiped in the campaign. You may pick one deity to serve or a few to pray to, and a deric or Acolyte should choose a deity whose domains suit the character.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 294
+   },
+   "also": []
+  },
+  {
+   "id": "appendix-c-the-planes-of-existence",
+   "title": "Appendix C: The Planes of Existence",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "The cosmos of D&D includes many worlds and alternate dimensions called the planes of existence. Beyond the Material Plane lie realms of elemental matter, pure thought, demons, angels and the dominions of the gods.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 301
+   },
+   "also": []
+  },
+  {
+   "id": "appendix-d-creature-statistics",
+   "title": "Appendix D: Creature Statistics",
+   "tags": [
+    "creature",
+    "appendix"
+   ],
+   "text": "Statistics for creatures that spells, class features and familiars create are grouped here, such as bats, black bears, brown bears and boars, for convenience. Read stat blocks as explained in the Monster Manual.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 305
+   },
+   "also": []
+  },
+  {
+   "id": "areas-of-effect",
+   "title": "Areas of Effect",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "A spell's area of effect is one of five shapes: cone, cube, cylinder, line or sphere. Each has a point of origin from which effects expand in straight lines; an unblocked line must reach a location for it to be included. Only total cover blocks these lines.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 205
+   },
+   "also": []
+  },
+  {
+   "id": "attack",
+   "title": "Attack",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "Make one melee or ranged attack. Features such as Extra Attack let you make more than one attack with this action.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 193
+   },
+   "also": []
+  },
+  {
+   "id": "attack-rolls",
+   "title": "Attack Rolls",
+   "tags": [
+    "combat",
+    "attack"
+   ],
+   "text": "Roll a d20 and add modifiers; if the total equals or exceeds the target's Armor Class the attack hits. A natural 20 always hits and is a critical hit. A natural 1 always misses. Melee attacks use Strength and ranged attacks use Dexterity unless the weapon is finesse or thrown; add proficiency bonus with a proficient weapon or spell.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 194
+   },
+   "also": []
+  },
+  {
+   "id": "attack-rolls-spells",
+   "title": "Attack Rolls (Spells)",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "A spell attack bonus equals spellcasting ability modifier + proficiency bonus. Most spell attacks are ranged, so you have disadvantage if you are within 5 feet of a hostile creature that can see you and is not incapacitated.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 206
+   },
+   "also": []
+  },
+  {
+   "id": "being-prone",
+   "title": "Being Prone",
+   "tags": [
+    "combat"
+   ],
+   "text": "You can drop prone for no speed cost. Standing up costs half your speed and is impossible with no movement or a speed of 0. While prone you crawl, costing 1 extra foot per foot moved, so crawling 1 foot in difficult terrain costs 3 feet.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 191
+   },
+   "also": []
+  },
+  {
+   "id": "between-adventures",
+   "title": "Between Adventures",
+   "tags": [
+    "adventuring",
+    "downtime"
+   ],
+   "text": "Between adventures you rest, recuperate, craft, research and train. The DM may skip time or track it. Downtime activities need a set number of days, each needing at least 8 hours.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "beyond-the-material",
+   "title": "Beyond the Material",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "Beyond the Material Plane lie realms of myth and mystery, qualities of being shaped by spiritual and elemental principles rather than ordinary worlds.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 302
+   },
+   "also": []
+  },
+  {
+   "id": "blinded",
+   "title": "Blinded",
+   "tags": [
+    "condition"
+   ],
+   "text": "A blinded creature can't see and automatically fails any ability check that requires sight. Attack rolls against it have advantage, and its own attack rolls have disadvantage.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "blindsight",
+   "title": "Blindsight",
+   "tags": [
+    "adventuring",
+    "vision"
+   ],
+   "text": "A creature with blindsight perceives its surroundings without sight within a specific radius. Oozes, and creatures with echolocation or heightened senses such as bats and true dragons, have it.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 185
+   },
+   "also": []
+  },
+  {
+   "id": "bonus-actions",
+   "title": "Bonus Actions",
+   "tags": [
+    "combat"
+   ],
+   "text": "A bonus action is available only when a feature, spell or ability says so. You can take only one bonus action per turn and choose its timing unless the timing is specified.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 190
+   },
+   "also": []
+  },
+  {
+   "id": "breaking-up-your-move",
+   "title": "Breaking Up Your Move",
+   "tags": [
+    "combat"
+   ],
+   "text": "You can move before and after your action. With a 30 foot speed you might move 10 feet, act, then move 20 feet. Moving between attacks of an action with multiple attacks is also allowed.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 191
+   },
+   "also": []
+  },
+  {
+   "id": "cantrips",
+   "title": "Cantrips",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "A cantrip is a level 0 spell that can be cast at will without a spell slot or advance preparation.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 202
+   },
+   "also": []
+  },
+  {
+   "id": "cast-a-spell",
+   "title": "Cast a Spell",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "Casting a spell does not always use an action; each spell's casting time states whether it needs an action, bonus action, reaction, or more time. Most spells take one action. See chapter 10.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 193
+   },
+   "also": []
+  },
+  {
+   "id": "casting-a-spell",
+   "title": "Casting a Spell",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "The spell's entry gives its name, level, school, casting time, range, components and duration, then its effect. Casting follows the same basic rules whatever the class. Spell level runs from 0 (cantrip) to 9.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 203
+   },
+   "also": []
+  },
+  {
+   "id": "casting-a-spell-at-a-higher-level",
+   "title": "Casting a Spell at a Higher Level",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "When you cast a spell with a higher-level slot, it takes the higher level for that casting. Some spells, such as magic missile and cure wounds, get stronger at higher levels as their description states.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 202
+   },
+   "also": []
+  },
+  {
+   "id": "casting-in-armor",
+   "title": "Casting in Armor",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "You must be proficient with the armor you wear to cast a spell. Otherwise the armor distracts and hampers spellcasting.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 202
+   },
+   "also": []
+  },
+  {
+   "id": "casting-time",
+   "title": "Casting Time",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "Most spells need one action. A bonus action spell can be cast only if you have not taken a bonus action this turn, and then you cannot cast another spell except a 1-action cantrip. A reaction spell is cast in response to a stated trigger. Longer casting times require your action each turn and maintained concentration; a broken concentration ends the spell without using a slot.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 203
+   },
+   "also": []
+  },
+  {
+   "id": "charmed",
+   "title": "Charmed",
+   "tags": [
+    "condition"
+   ],
+   "text": "A charmed creature can't attack the charmer or target the charmer with harmful abilities or magical effects. The charmer has advantage on any ability check to interact socially with the creature.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "climbing-swimming-and-crawling",
+   "title": "Climbing, Swimming, and Crawling",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "Each foot of climbing or swimming costs 1 extra foot (2 in difficult terrain) unless the creature has a climbing or swimming speed. The DM may call for a Strength (Athletics) check on a slippery or rough surface.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 183
+   },
+   "also": []
+  },
+  {
+   "id": "combining-magical-effects",
+   "title": "Combining Magical Effects",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "Effects from different spells add together while their durations overlap. Repeated casts of the same spell do not combine; the most potent effect applies while they overlap. Two clerics casting bless on one target grant the bonus only once.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 206
+   },
+   "also": []
+  },
+  {
+   "id": "components",
+   "title": "Components",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "Verbal (V) requires speech, so a gagged caster or one in silence cannot cast it. Somatic (S) requires at least one free hand. Material (M) needs the listed object, or a component pouch or spellcasting focus unless a cost is given; a consumed material must be supplied each casting. A caster needs a free hand to reach material components.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 204
+   },
+   "also": []
+  },
+  {
+   "id": "concentration",
+   "title": "Concentration",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "Concentration spells end if you lose it. Normal movement and attacks do not break it. Casting another concentration spell, being incapacitated or dying ends it. Taking damage requires a Constitution save, DC equal to 10 or half the damage, whichever is higher, separately for each source. You may end concentration at any time without an action.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 204
+   },
+   "also": []
+  },
+  {
+   "id": "cone",
+   "title": "Cone",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "A cone extends in a direction you choose from its point of origin. Its width at any point equals that point's distance from the origin. Its area states the maximum length. The origin point is not included unless you decide otherwise.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 205
+   },
+   "also": []
+  },
+  {
+   "id": "contests-in-combat",
+   "title": "Contests in Combat",
+   "tags": [
+    "combat",
+    "attack"
+   ],
+   "text": "Contests in combat are contested checks. Grappling and shoving use the Attack action and replace one of your attacks if you have several.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 195
+   },
+   "also": []
+  },
+  {
+   "id": "controlling-a-mount",
+   "title": "Controlling a Mount",
+   "tags": [
+    "combat",
+    "mount"
+   ],
+   "text": "You control a trained mount such as a horse; its initiative changes to match yours and it has only Dash, Disengage and Dodge. An independent mount keeps its initiative and acts as it wishes. Opportunity attacks against a mounted creature may target you or the mount.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 199
+   },
+   "also": []
+  },
+  {
+   "id": "cover",
+   "title": "Cover",
+   "tags": [
+    "combat",
+    "cover"
+   ],
+   "text": "Obstacles give cover only when an attack or effect originates on the other side. Cover degrees do not stack; only the most protective applies.",
+   "tables": [
+    {
+     "name": "Cover",
+     "columns": [
+      "Degree",
+      "Bonus to AC and Dexterity saves",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Half cover",
+       "+2",
+       "Low wall, large furniture, narrow tree trunk, another creature"
+      ],
+      [
+       "Three-quarters cover",
+       "+5",
+       "Portcullis, arrow slit, thick tree trunk"
+      ],
+      [
+       "Total cover",
+       "Cannot be targeted directly",
+       "Completely concealed; may be hit only by an area of effect"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 196
+   },
+   "also": []
+  },
+  {
+   "id": "crafting",
+   "title": "Crafting",
+   "tags": [
+    "adventuring",
+    "downtime"
+   ],
+   "text": "You craft nonmagical items with proficiency in the required tools and access to materials and facilities. Each day you can craft items worth up to 5 gp of market value, consuming raw materials worth half that value. Multiple characters contribute 5 gp of effort per day each.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 188
+   },
+   "also": []
+  },
+  {
+   "id": "creature-size",
+   "title": "Creature Size",
+   "tags": [
+    "combat"
+   ],
+   "text": "A creature's size sets the space it controls in combat. Eight Medium creatures fit around one Medium creature; up to twenty Medium creatures can surround a Gargantuan one.",
+   "tables": [
+    {
+     "name": "Size Categories",
+     "columns": [
+      "Size",
+      "Space"
+     ],
+     "rows": [
+      [
+       "Tiny",
+       "2½ by 2½ ft."
+      ],
+      [
+       "Small",
+       "5 by 5 ft."
+      ],
+      [
+       "Medium",
+       "5 by 5 ft."
+      ],
+      [
+       "Large",
+       "10 by 10 ft."
+      ],
+      [
+       "Huge",
+       "15 by 15 ft."
+      ],
+      [
+       "Gargantuan",
+       "20 by 20 ft. or larger"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 192
+   },
+   "also": []
+  },
+  {
+   "id": "critical-hits",
+   "title": "Critical Hits",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "On a critical hit roll all of the attack's damage dice twice and add them together, then add modifiers once. Sneak Attack and similar extra dice are doubled too. You may roll all dice once for speed.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 196
+   },
+   "also": []
+  },
+  {
+   "id": "cube",
+   "title": "Cube",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "You select the cube's point of origin on any face. Its size is the side length. The origin point is not included in the area unless you decide otherwise.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 205
+   },
+   "also": []
+  },
+  {
+   "id": "cylinder",
+   "title": "Cylinder",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "The point of origin is the center of a circle of the stated radius on the ground or at effect height. The effect spreads from its base up or down by the cylinder's height. The origin point is included.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 205
+   },
+   "also": []
+  },
+  {
+   "id": "dandd-pantheons",
+   "title": "D&D Pantheons",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "Each world has its own pantheons, from the teeming Forgotten Realms and Greyhawk to the focused religions of Eberron and Dragonlance. Many nonhuman races worship the same gods across worlds, such as Moradin for dwarves.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 294
+   },
+   "also": []
+  },
+  {
+   "id": "damage-and-healing",
+   "title": "Damage and Healing",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "Injury and death threaten everyone. Damage is subtracted from hit points; healing adds to them, never above the hit point maximum. Resistance and vulnerability are applied after other modifiers.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 196
+   },
+   "also": []
+  },
+  {
+   "id": "damage-resistance-and-vulnerability",
+   "title": "Damage Resistance and Vulnerability",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "Resistance halves damage of that type; vulnerability doubles it. These apply after all other modifiers. Multiple instances affecting the same damage type count only once, so resistance to fire and to all nonmagical damage does not stack for nonmagical fire.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 198
+   },
+   "also": []
+  },
+  {
+   "id": "damage-rolls",
+   "title": "Damage Rolls",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "Each weapon, spell or ability specifies its damage dice. Add modifiers. With a weapon, add the ability modifier used for the attack. A spell that hits several targets rolls the damage once for all of them.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 196
+   },
+   "also": []
+  },
+  {
+   "id": "damage-types",
+   "title": "Damage Types",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "Damage types have no rules on their own; resistance and vulnerability rely on them.",
+   "tables": [
+    {
+     "name": "Damage Types",
+     "columns": [
+      "Type",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Acid",
+       "Black dragon's breath, black pudding's enzymes"
+      ],
+      [
+       "Bludgeoning",
+       "Hammers, falling, constriction"
+      ],
+      [
+       "Cold",
+       "Ice devil's spear, white dragon's breath"
+      ],
+      [
+       "Fire",
+       "Red dragon's breath, fire spells"
+      ],
+      [
+       "Force",
+       "Magic missile, spiritual weapon"
+      ],
+      [
+       "Lightning",
+       "Lightning bolt, blue dragon's breath"
+      ],
+      [
+       "Necrotic",
+       "Certain undead, chill touch"
+      ],
+      [
+       "Piercing",
+       "Spears, monsters' bites"
+      ],
+      [
+       "Poison",
+       "Green dragon's breath, venomous stings"
+      ],
+      [
+       "Psychic",
+       "Mind flayer's psionic blast"
+      ],
+      [
+       "Radiant",
+       "Flame strike, angel's smiting weapon"
+      ],
+      [
+       "Slashing",
+       "Swords, axes, claws"
+      ],
+      [
+       "Thunder",
+       "Thunderwave, concussive sound"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 197
+   },
+   "also": []
+  },
+  {
+   "id": "darkvision",
+   "title": "Darkvision",
+   "tags": [
+    "adventuring",
+    "vision"
+   ],
+   "text": "Within a range, a creature with darkvision sees in darkness as if it were dim light, so darkness is only lightly obscured for it. It cannot discern color in darkness, only shades of gray.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 185
+   },
+   "also": []
+  },
+  {
+   "id": "dash",
+   "title": "Dash",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "You gain extra movement equal to your speed for this turn, after modifiers. Changes to your speed change this extra movement by the same amount.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 193
+   },
+   "also": []
+  },
+  {
+   "id": "deafened",
+   "title": "Deafened",
+   "tags": [
+    "condition"
+   ],
+   "text": "A deafened creature can't hear and automatically fails any ability check that requires hearing.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "death-saving-throws",
+   "title": "Death Saving Throws",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "At the start of your turn at 0 hit points, roll a d20 with no ability modifier. 10 or higher is a success, below 10 a failure. Three successes make you stable; three failures kill you. A natural 1 counts as two failures; a natural 20 regains 1 hit point. Damage at 0 hit points is a failure, or two from a critical hit; damage equal to or above max is instant death.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 198
+   },
+   "also": []
+  },
+  {
+   "id": "demiplanes",
+   "title": "Demiplanes",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "Demiplanes are small extradimensional spaces with unique rules. They can be created by spells such as demiplane or by a deity, and are entered at a single point where they touch another plane.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 303
+   },
+   "also": []
+  },
+  {
+   "id": "describing-the-effects-of-damage",
+   "title": "Describing the Effects of Damage",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "The DM describes damage by how much hit point loss remains. At half hit points or more you usually show no injury. Below half you show wear. A hit that drops you to 0 may leave a bleeding wound or simply knock you out.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 198
+   },
+   "also": []
+  },
+  {
+   "id": "descriptive-approach-to-roleplaying",
+   "title": "Descriptive Approach to Roleplaying",
+   "tags": [
+    "adventuring",
+    "social"
+   ],
+   "text": "Describe your character's words and actions, emotions and attitude to the DM and players. Focus on intent and do not worry about getting every detail exact.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 185
+   },
+   "also": []
+  },
+  {
+   "id": "difficult-terrain",
+   "title": "Difficult Terrain",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "Dense forest, deep swamp, rubble, steep mountains and ice are difficult terrain. Moving 1 foot costs 2 feet of speed, so only half the normal distance is covered.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 183
+   },
+   "also": []
+  },
+  {
+   "id": "difficult-terrain-combat",
+   "title": "Difficult Terrain (Combat)",
+   "tags": [
+    "combat"
+   ],
+   "text": "Each foot of movement in difficult terrain costs 1 extra foot, even if several effects overlap. Low furniture, rubble, undergrowth, steep stairs, snow and shallow bogs qualify. A space occupied by another creature also counts as difficult terrain.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 191
+   },
+   "also": []
+  },
+  {
+   "id": "disengage",
+   "title": "Disengage",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "Your movement does not provoke opportunity attacks for the rest of the turn.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 193
+   },
+   "also": []
+  },
+  {
+   "id": "dodge",
+   "title": "Dodge",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "Until your next turn, attack rolls against you have disadvantage if the attacker can see you, and you make Dexterity saves with advantage. You lose this if you are incapacitated or your speed drops to 0.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 193
+   },
+   "also": []
+  },
+  {
+   "id": "downtime-activities",
+   "title": "Downtime Activities",
+   "tags": [
+    "adventuring",
+    "downtime"
+   ],
+   "text": "Downtime activities need a set number of days. Each day counts only with at least 8 hours spent on the activity, and days need not be consecutive. Activities not listed here can be arranged with the DM.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 188
+   },
+   "also": []
+  },
+  {
+   "id": "dragonlance",
+   "title": "Dragonlance",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "Krynn's gods are three families: seven of good under Paladine and Mishakal, seven of neutrality under Gilean, and seven of evil under Takhisis and Sargonnas. They are the only gods of that world and are fixed as constellations.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 294
+   },
+   "also": []
+  },
+  {
+   "id": "dropping-to-0-hit-points",
+   "title": "Dropping to 0 Hit Points",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "At 0 hit points you die outright or fall unconscious. Instant death happens when remaining damage equals or exceeds your hit point maximum.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 198
+   },
+   "also": []
+  },
+  {
+   "id": "duration",
+   "title": "Duration",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "A spell's duration may be instantaneous, measured in rounds, minutes, hours or years, or until dispelled. Instantaneous spells cannot be dispelled because their magic exists only for an instant.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 204
+   },
+   "also": []
+  },
+  {
+   "id": "eberron",
+   "title": "Eberron",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "The main Eberron religion is the Sovereign Host, a pantheon with the Dark Six as its malign shadow. Other faiths include the monotheistic Church of the Silver Flame, the Blood of Vol, and the Dragon Below's cults of madness.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 294
+   },
+   "also": []
+  },
+  {
+   "id": "encountering-creatures",
+   "title": "Encountering Creatures",
+   "tags": [
+    "adventuring",
+    "encounter"
+   ],
+   "text": "When the party meets other creatures while traveling, both groups decide what happens: attack, talk, run or wait.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 184
+   },
+   "also": []
+  },
+  {
+   "id": "exhaustion",
+   "title": "Exhaustion",
+   "tags": [
+    "condition"
+   ],
+   "text": "Exhaustion is measured in six levels and comes from effects such as starvation or extreme temperature. A creature suffers the effects of its current level and all lower levels. Another exhaustion effect adds to the current level. A long rest with food and drink reduces the level by 1; below level 1 all effects end.",
+   "tables": [
+    {
+     "name": "Exhaustion Levels",
+     "columns": [
+      "Level",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "1",
+       "Disadvantage on ability checks"
+      ],
+      [
+       "2",
+       "Speed halved"
+      ],
+      [
+       "3",
+       "Disadvantage on attack rolls and saving throws"
+      ],
+      [
+       "4",
+       "Hit point maximum halved"
+      ],
+      [
+       "5",
+       "Speed reduced to 0"
+      ],
+      [
+       "6",
+       "Death"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 292
+   },
+   "also": []
+  },
+  {
+   "id": "falling",
+   "title": "Falling",
+   "tags": [
+    "adventuring",
+    "environment",
+    "damage"
+   ],
+   "text": "At the end of a fall a creature takes 1d6 bludgeoning damage per 10 feet fallen, to a maximum of 20d6, and lands prone unless it avoids the damage.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 184
+   },
+   "also": []
+  },
+  {
+   "id": "falling-unconscious",
+   "title": "Falling Unconscious",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "If damage reduces you to 0 hit points without killing you, you fall unconscious. Regaining any hit points ends this unconsciousness.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 198
+   },
+   "also": []
+  },
+  {
+   "id": "fantasy-historical-pantheons",
+   "title": "Fantasy-Historical Pantheons",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "The Celtic, Egyptian, Greek and Norse pantheons are fantasy interpretations of historical religions, separated from their real context and united into pantheons for game use.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 298
+   },
+   "also": []
+  },
+  {
+   "id": "flying-movement",
+   "title": "Flying Movement",
+   "tags": [
+    "combat"
+   ],
+   "text": "A flying creature that is knocked prone, has its speed reduced to 0 or is otherwise unable to move falls, unless it can hover or magic holds it aloft.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 192
+   },
+   "also": []
+  },
+  {
+   "id": "food",
+   "title": "Food",
+   "tags": [
+    "adventuring",
+    "survival"
+   ],
+   "text": "A character needs one pound of food per day; half rations count as half a day without food. A character can go 3 + Constitution modifier days (minimum 1) without food; each day beyond that gives one level of exhaustion. A normal day of eating resets the count.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "food-and-water",
+   "title": "Food and Water",
+   "tags": [
+    "adventuring",
+    "survival"
+   ],
+   "text": "A creature that does not eat or drink suffers exhaustion. Exhaustion from lack of food or water cannot be removed until the creature eats and drinks the full required amount.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "forced-march",
+   "title": "Forced March",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "The pace table assumes eight hours of travel per day. Each extra hour covers the Hour distance for the pace; at the end of it every character makes a Constitution save, DC 10 +1 per hour past eight. A failure gives one level of exhaustion.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 182
+   },
+   "also": []
+  },
+  {
+   "id": "frightened",
+   "title": "Frightened",
+   "tags": [
+    "condition"
+   ],
+   "text": "A frightened creature has disadvantage on ability checks and attack rolls while the source of its fear is within line of sight. It can't willingly move closer to the source of its fear.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "grappled",
+   "title": "Grappled",
+   "tags": [
+    "condition"
+   ],
+   "text": "A grappled creature's speed becomes 0 and it can't benefit from any bonus to speed. The condition ends if the grappler is incapacitated, or if an effect removes the creature from the grappler's reach, such as thunderwave.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "grappling",
+   "title": "Grappling",
+   "tags": [
+    "combat",
+    "attack"
+   ],
+   "text": "Using a free hand, make a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check. Target must be no more than one size larger and within reach. Success applies the grappled condition. A grappled creature escapes by winning a contest; dragging it halves your speed unless it is two or more sizes smaller.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 195
+   },
+   "also": []
+  },
+  {
+   "id": "greyhawk",
+   "title": "Greyhawk",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "Greyhawk's gods come from at least four pantheons reflecting the peoples of Oerik, so their portfolios overlap. For example, Pelor is the Flan sun god and Pholtus the Oeridian sun god.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 294
+   },
+   "also": []
+  },
+  {
+   "id": "healing",
+   "title": "Healing",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "Damage is not permanent unless it kills. Rest and magic such as cure wounds or healing potions restore hit points. Healing cannot exceed the hit point maximum. A creature that has died can regain hit points only after revivify or similar magic.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 198
+   },
+   "also": []
+  },
+  {
+   "id": "help",
+   "title": "Help",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "Give an ally advantage on its next ability check for a task you are helping with, if it checks before your next turn. Or distract a creature within 5 feet of you so an ally's first attack on it before your next turn has advantage.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 193
+   },
+   "also": []
+  },
+  {
+   "id": "hide",
+   "title": "Hide",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "Make a Dexterity (Stealth) check to hide, following chapter 7. A success grants the benefits described under Unseen Attackers and Targets.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 193
+   },
+   "also": []
+  },
+  {
+   "id": "hit-points",
+   "title": "Hit Points",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "Hit points represent durability, will and luck. Current hit points range from 0 to the maximum. A creature's capabilities are unaffected until it drops to 0 hit points.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 196
+   },
+   "also": []
+  },
+  {
+   "id": "improvising-an-action",
+   "title": "Improvising an Action",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "Anything the actions do not cover, such as breaking down a door or intimidating a foe, is possible if the DM says so. The DM names the roll and the ability score that applies.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 194
+   },
+   "also": []
+  },
+  {
+   "id": "incapacitated",
+   "title": "Incapacitated",
+   "tags": [
+    "condition"
+   ],
+   "text": "An incapacitated creature can't take actions or reactions.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "initiative",
+   "title": "Initiative",
+   "tags": [
+    "combat"
+   ],
+   "text": "Each participant rolls a Dexterity check to set the order of turns from highest to lowest; the order stays the same each round. The DM rolls once for a group of identical creatures. Ties are broken by the DM or players, or by rolling a d20.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 190
+   },
+   "also": []
+  },
+  {
+   "id": "inner-planes",
+   "title": "Inner Planes",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "The Inner Planes surround the Material Plane and supply its raw elemental substance. Air, Earth, Fire and Water form a ring around it, set within the Elemental Chaos, where the pure elements blend into clashing energies.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 302
+   },
+   "also": []
+  },
+  {
+   "id": "instant-death",
+   "title": "Instant Death",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "When damage reduces you to 0 hit points and damage remains, you die if the remaining damage equals or exceeds your hit point maximum. A cleric with max 12 and 6 hit points who takes 18 damage has 12 remaining and dies.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 198
+   },
+   "also": []
+  },
+  {
+   "id": "interacting-with-objects",
+   "title": "Interacting with Objects",
+   "tags": [
+    "adventuring",
+    "objects"
+   ],
+   "text": "Simple object interaction is resolved by describing it. Stuck or difficult objects may need a Strength check with a DC set by the DM. Objects are immune to poison and psychic damage and always fail Strength and Dexterity saves; at 0 hit points an object breaks.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "invisible",
+   "title": "Invisible",
+   "tags": [
+    "condition"
+   ],
+   "text": "An invisible creature is impossible to see without magic or a special sense. For hiding it counts as heavily obscured, though noise or tracks can reveal its location. Attack rolls against it have disadvantage, and its own attack rolls have advantage.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 292
+   },
+   "also": []
+  },
+  {
+   "id": "jumping",
+   "title": "Jumping",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "A long jump covers up to your Strength score in feet after a 10-foot running start (half that standing). A high jump reaches 3 + Strength modifier feet after a 10-foot run (half standing). Each foot cleared costs one foot of movement. Landing in difficult terrain needs a DC 10 Dexterity (Acrobatics) check or you land prone.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 183
+   },
+   "also": []
+  },
+  {
+   "id": "knocking-a-creature-out",
+   "title": "Knocking a Creature Out",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "When a melee attack reduces a creature to 0 hit points, the attacker may choose to knock it out at the moment the damage is dealt. The creature falls unconscious and is stable.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 199
+   },
+   "also": []
+  },
+  {
+   "id": "known-and-prepared-spells",
+   "title": "Known and Prepared Spells",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "Before casting, a caster must have the spell fixed in mind or in a magic item. Bards and sorcerers have a limited list of always-known spells; clerics and wizards prepare spells as their class describes.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 202
+   },
+   "also": []
+  },
+  {
+   "id": "lifestyle-expenses",
+   "title": "Lifestyle Expenses",
+   "tags": [
+    "adventuring",
+    "downtime"
+   ],
+   "text": "Between adventures you choose a lifestyle and pay its cost as in chapter 5. Lifestyle does not change your character's abilities but affects how NPCs and groups react to you.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 188
+   },
+   "also": []
+  },
+  {
+   "id": "line",
+   "title": "Line",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "A line extends from its origin in a straight path up to its length, with an area defined by its width. The origin is not included unless you decide otherwise.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 206
+   },
+   "also": []
+  },
+  {
+   "id": "long-rest",
+   "title": "Long Rest",
+   "tags": [
+    "adventuring",
+    "rest"
+   ],
+   "text": "A long rest is at least 8 hours of sleep or light activity, with no more than 2 hours of standing watch. One hour of strenuous activity interrupts it and it must restart. You regain all lost hit points and up to half your total Hit Dice (minimum 1 die). You can benefit from only one long rest in 24 hours and need at least 1 hit point to gain its benefits.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "making-an-attack",
+   "title": "Making an Attack",
+   "tags": [
+    "combat",
+    "attack"
+   ],
+   "text": "An attack has three steps: choose a target in range, determine modifiers (cover, advantage, disadvantage, spell effects), then resolve the attack roll and, on a hit, roll damage. Any attack roll counts as an attack.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 194
+   },
+   "also": []
+  },
+  {
+   "id": "marching-order",
+   "title": "Marching Order",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "A party arranges front, middle and back ranks. The order shows who is affected by traps, who can spot hidden enemies and who is nearest an enemy when a fight starts. Two ranks are front and back; one rank counts as front.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 183
+   },
+   "also": []
+  },
+  {
+   "id": "material-echoes",
+   "title": "Material Echoes",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "The Feywild and Shadowfell are parallel echo planes that mirror the Material Plane, more marvelous in the Feywild and distorted and colorless in the Shadowfell.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 302
+   },
+   "also": []
+  },
+  {
+   "id": "melee-attacks",
+   "title": "Melee Attacks",
+   "tags": [
+    "combat",
+    "attack"
+   ],
+   "text": "Melee attacks reach foes within your reach, normally 5 feet. Unarmed strikes count as melee attacks. Creatures larger than Medium may have greater reach as stated in their descriptions.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 195
+   },
+   "also": []
+  },
+  {
+   "id": "monsters-and-death",
+   "title": "Monsters and Death",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "Most monsters die the instant they drop to 0 hit points. Mighty villains and special NPCs may instead fall unconscious and make death saving throws like player characters.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 199
+   },
+   "also": []
+  },
+  {
+   "id": "mounted-combat",
+   "title": "Mounted Combat",
+   "tags": [
+    "combat",
+    "mount"
+   ],
+   "text": "A willing creature at least one size larger with suitable anatomy can serve as a mount. Mounting and dismounting costs half your speed once per move, and a mount knocked prone lets you dismount as a reaction.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 199
+   },
+   "also": []
+  },
+  {
+   "id": "mounting-and-dismounting",
+   "title": "Mounting and Dismounting",
+   "tags": [
+    "combat",
+    "mount"
+   ],
+   "text": "Once per move, mount a creature within 5 feet or dismount, costing half your speed (15 feet of a 30-foot speed). If an effect moves your mount against its will, or you are knocked prone while mounted, make a DC 10 Dexterity save or fall prone within 5 feet of the mount.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 199
+   },
+   "also": []
+  },
+  {
+   "id": "mounts-and-vehicles",
+   "title": "Mounts and Vehicles",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "A mounted character can gallop for about an hour, covering twice the fast-pace distance; fresh mounts every 8 to 10 miles allow longer rides, but this is rare outside populated areas.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 182
+   },
+   "also": []
+  },
+  {
+   "id": "movement",
+   "title": "Movement",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "The DM can summarize movement without exact distances. When travel time matters, it depends on the speed of each creature and on the terrain crossed.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 182
+   },
+   "also": []
+  },
+  {
+   "id": "movement-and-position",
+   "title": "Movement and Position",
+   "tags": [
+    "combat"
+   ],
+   "text": "In combat you move up to your speed, can split your move around actions and attacks, and can switch between speeds. Movement may include jumping, climbing and swimming, and difficult terrain, prone, squeezing and flight apply.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 191
+   },
+   "also": []
+  },
+  {
+   "id": "moving-around-other-creatures",
+   "title": "Moving Around Other Creatures",
+   "tags": [
+    "combat"
+   ],
+   "text": "You can move through a non-hostile creature's space. A hostile creature's space can be entered only if it is at least two sizes larger or smaller than you. You cannot end a move in another creature's space. Leaving a hostile creature's reach provokes an opportunity attack.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 192
+   },
+   "also": []
+  },
+  {
+   "id": "nonhuman-deities",
+   "title": "Nonhuman Deities",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "Some gods are linked to nonhuman races and revered on many worlds, though not always the same way. Dwarf gods include Moradin, his wife Berronar Truesilver, and their children and grandchildren such as Abbathor and Vergadain.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 294
+   },
+   "also": []
+  },
+  {
+   "id": "noticing-threats",
+   "title": "Noticing Threats",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "Use the passive Wisdom (Perception) scores of the characters to see whether a hidden threat is noticed. The DM may limit a threat to characters in particular ranks. A fast pace imposes a -5 penalty to these passive scores.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 183
+   },
+   "also": []
+  },
+  {
+   "id": "opportunity-attacks",
+   "title": "Opportunity Attacks",
+   "tags": [
+    "combat",
+    "attack",
+    "reaction"
+   ],
+   "text": "When a hostile creature you can see leaves your reach, you can use your reaction to make one melee attack against it, timed just before it leaves. Disengage, teleportation, and forced movement without using movement, action or reaction do not provoke.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 195
+   },
+   "also": []
+  },
+  {
+   "id": "other-activities",
+   "title": "Other Activities",
+   "tags": [
+    "adventuring",
+    "encounter"
+   ],
+   "text": "A character not watching for danger does not add passive Perception to the group. Instead the character can navigate (Wisdom (Survival) check when called for), draw a map (no check), track (Wisdom (Survival)) or forage (Wisdom (Survival)), or do another activity with the DM's permission.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 184
+   },
+   "also": []
+  },
+  {
+   "id": "other-activity-on-your-turn",
+   "title": "Other Activity on Your Turn",
+   "tags": [
+    "combat"
+   ],
+   "text": "During your turn you can speak or gesture briefly and interact with one object or feature for free during your move or action. A second object requires your action. The DM may require an action for an unusual obstacle.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 191
+   },
+   "also": []
+  },
+  {
+   "id": "other-planes",
+   "title": "Other Planes",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "Some realms exist between or beyond the known planes. The Outlands lie between the Outer Planes; sixteen gate-towns surround them, and the city of Sigil, the City of Doors, floats at their center.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 303
+   },
+   "also": []
+  },
+  {
+   "id": "outer-planes",
+   "title": "Outer Planes",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "The Outer Planes are the direction, thought and purpose behind the multiverse and are best known as the homes of deities. Their descriptions are metaphorical; distances may be meaningless and landscapes may change with their powerful residents.",
+   "tables": [
+    {
+     "name": "Outer Planes",
+     "columns": [
+      "Outer Plane",
+      "Alignment"
+     ],
+     "rows": [
+      [
+       "Mount Celestia, the Seven Heavens",
+       "LG"
+      ],
+      [
+       "Bytopia, the Twin Paradises",
+       "NG, LG"
+      ],
+      [
+       "Elysium, the Blessed Fields",
+       "NG, CG"
+      ],
+      [
+       "The Beastlands, the Wilderness",
+       "CG"
+      ],
+      [
+       "Arborea, the Olympian Glades",
+       "CG, CN"
+      ],
+      [
+       "Ysgard, the Heroic Domains",
+       "CN"
+      ],
+      [
+       "Limbo, the Ever-Changing Chaos",
+       "CN, CE"
+      ],
+      [
+       "Pandemonium, the Windswept Depths",
+       "CE"
+      ],
+      [
+       "The Abyss, the Infinite Layers",
+       "CE, NE"
+      ],
+      [
+       "Carceri, the Tarterian Depths",
+       "NE"
+      ],
+      [
+       "Hades, the Gray Waste",
+       "NE"
+      ],
+      [
+       "Gehenna, the Bleak Eternity",
+       "NE, LE"
+      ],
+      [
+       "The Nine Hells (of Baator)",
+       "LE"
+      ],
+      [
+       "Acheron, the Infinite Battlefield",
+       "LE, LN"
+      ],
+      [
+       "Mechanus, the Clockwork Nirvana",
+       "LN"
+      ],
+      [
+       "Arcadia, the Peaceable Kingdoms",
+       "LN, LG"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 302
+   },
+   "also": []
+  },
+  {
+   "id": "paralyzed",
+   "title": "Paralyzed",
+   "tags": [
+    "condition"
+   ],
+   "text": "A paralyzed creature is incapacitated and can't move or speak. It automatically fails Strength and Dexterity saves. Attack rolls against it have advantage, and a hit from an attacker within 5 feet is a critical hit.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 292
+   },
+   "also": []
+  },
+  {
+   "id": "petrified",
+   "title": "Petrified",
+   "tags": [
+    "condition"
+   ],
+   "text": "A petrified creature and its nonmagical possessions become a solid inanimate substance, usually stone. Its weight increases tenfold and it stops aging. It is incapacitated, can't move or speak, is unaware of surroundings, and has resistance to all damage. Attacks against it have advantage, it automatically fails Strength and Dexterity saves, and it is immune to poison and disease; any poison already present is suspended, not neutralized.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 292
+   },
+   "also": []
+  },
+  {
+   "id": "planar-travel",
+   "title": "Planar Travel",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "Travel to other planes happens by spell or by a planar portal. Plane shift and gate reach other planes; etherealness reaches the Ethereal Plane and astral projection reaches the Astral Plane.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 302
+   },
+   "also": []
+  },
+  {
+   "id": "poisoned",
+   "title": "Poisoned",
+   "tags": [
+    "condition"
+   ],
+   "text": "A poisoned creature has disadvantage on attack rolls and ability checks.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 293
+   },
+   "also": []
+  },
+  {
+   "id": "positive-and-negative-planes",
+   "title": "Positive and Negative Planes",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "Above the other planes the Positive Plane is the source of radiant energy and life force. Its reflection is the Negative Plane, the source of necrotic energy that destroys the living and animates the undead.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 302
+   },
+   "also": []
+  },
+  {
+   "id": "practicing-a-profession",
+   "title": "Practicing a Profession",
+   "tags": [
+    "adventuring",
+    "downtime"
+   ],
+   "text": "Working between adventures lets you live a modest lifestyle without paying 1 gp per day. Membership in an employing organization gives comfortable living, and Performance proficiency used in downtime gives a wealthy lifestyle.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 188
+   },
+   "also": []
+  },
+  {
+   "id": "prone",
+   "title": "Prone",
+   "tags": [
+    "condition"
+   ],
+   "text": "A prone creature's only movement option is to crawl, unless it stands up and ends the condition. It has disadvantage on attack rolls. Attacks against it have advantage from within 5 feet and disadvantage otherwise.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 293
+   },
+   "also": []
+  },
+  {
+   "id": "range",
+   "title": "Range",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "The target must be within the spell's range. Spells with range self affect only you, and cones and lines starting from you also have range self. Once cast, a spell's effect is not limited by range unless its description says so.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 203
+   },
+   "also": []
+  },
+  {
+   "id": "ranged-attacks",
+   "title": "Ranged Attacks",
+   "tags": [
+    "combat",
+    "attack"
+   ],
+   "text": "Ranged attacks have a normal range and, for weapons with two ranges, a long range. Beyond normal range you have disadvantage; you cannot attack beyond long range. Within 5 feet of a hostile creature that can see you and is not incapacitated, a ranged attack has disadvantage.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 195
+   },
+   "also": []
+  },
+  {
+   "id": "reactions",
+   "title": "Reactions",
+   "tags": [
+    "combat"
+   ],
+   "text": "A reaction is an instant response to a trigger, on your turn or someone else's. You can take one reaction per round, and it renews at the start of your next turn. The opportunity attack is the most common reaction.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 191
+   },
+   "also": []
+  },
+  {
+   "id": "ready",
+   "title": "Ready",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "Choose a perceivable trigger and an action or move to take in response. When the trigger occurs you may take your reaction right after it, or ignore it. A readied spell must have a 1-action casting time and keeps its concentration; if concentration breaks it dissipates.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 194
+   },
+   "also": []
+  },
+  {
+   "id": "recuperating",
+   "title": "Recuperating",
+   "tags": [
+    "adventuring",
+    "downtime"
+   ],
+   "text": "After three days of recuperating from a debilitating injury, disease or poison, make a DC 15 Constitution save. On success, end one effect that blocks hit point regain, or gain advantage for 24 hours on saves against one disease or poison.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 188
+   },
+   "also": []
+  },
+  {
+   "id": "researching",
+   "title": "Researching",
+   "tags": [
+    "adventuring",
+    "downtime"
+   ],
+   "text": "Research takes the number of downtime days the DM sets. It may need ability checks such as Intelligence (Investigation) or Charisma (Persuasion). Each research day costs 1 gp on top of lifestyle expenses.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 188
+   },
+   "also": []
+  },
+  {
+   "id": "resting",
+   "title": "Resting",
+   "tags": [
+    "adventuring",
+    "rest"
+   ],
+   "text": "Adventurers take short rests during the day and a long rest to end it. Rest restores hit points and spell slots and recovers exhaustion.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "restrained",
+   "title": "Restrained",
+   "tags": [
+    "condition"
+   ],
+   "text": "A restrained creature's speed becomes 0 and it can't benefit from speed bonuses. Attacks against it have advantage, its own attack rolls have disadvantage, and it has disadvantage on Dexterity saves.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 293
+   },
+   "also": []
+  },
+  {
+   "id": "results-of-roleplaying",
+   "title": "Results of Roleplaying",
+   "tags": [
+    "adventuring",
+    "social"
+   ],
+   "text": "The DM uses your character's actions and attitudes to decide how an NPC reacts. Offering something an NPC wants or threatening something it fears helps; insulting a proud NPC makes persuasion fail.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "rituals",
+   "title": "Rituals",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "A spell tagged ritual may be cast as a ritual, which takes 10 minutes longer and uses no spell slot, so it cannot be cast at a higher level. The caster needs a ritual feature and the spell prepared or known, unless the ritual feature says otherwise.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 202
+   },
+   "also": []
+  },
+  {
+   "id": "roleplaying",
+   "title": "Roleplaying",
+   "tags": [
+    "adventuring",
+    "social"
+   ],
+   "text": "Roleplaying is playing out how your character thinks, acts and talks. Players use a descriptive style, an active style, or a mix of the two.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 185
+   },
+   "also": []
+  },
+  {
+   "id": "saving-throws",
+   "title": "Saving Throws",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "A target may save to avoid some or all of a spell's effects. Spell save DC equals 8 + spellcasting ability modifier + proficiency bonus + special modifiers.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 206
+   },
+   "also": []
+  },
+  {
+   "id": "search",
+   "title": "Search",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "Devote attention to finding something. The DM may call for a Wisdom (Perception) or Intelligence (Investigation) check depending on the search.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 194
+   },
+   "also": []
+  },
+  {
+   "id": "short-rest",
+   "title": "Short Rest",
+   "tags": [
+    "adventuring",
+    "rest"
+   ],
+   "text": "A short rest is at least 1 hour of eating, drinking, reading or tending wounds. You may spend Hit Dice up to your level; each die rolled adds Constitution modifier and regains that total in hit points. You may spend more dice after each roll.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "shoving-a-creature",
+   "title": "Shoving a Creature",
+   "tags": [
+    "combat",
+    "attack"
+   ],
+   "text": "Make a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics), target no more than one size larger and within reach. Success knocks the target prone or pushes it 5 feet away.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 196
+   },
+   "also": []
+  },
+  {
+   "id": "sigil-and-the-outlands",
+   "title": "Sigil and the Outlands",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "The Outlands are a circular plane of neutrality in balance, with varied terrain. Sixteen gate-towns sit on the edge, each by a portal to an Outer Plane. Sigil, the trader city of portals and information, floats above the Spire at the center.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 303
+   },
+   "also": []
+  },
+  {
+   "id": "social-interaction",
+   "title": "Social Interaction",
+   "tags": [
+    "adventuring",
+    "social"
+   ],
+   "text": "Social interaction with NPCs has two parts: roleplaying and ability checks. NPC attitudes are friendly, indifferent or hostile, and the DM may call a Charisma check at any point.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 185
+   },
+   "also": []
+  },
+  {
+   "id": "special-types-of-movement",
+   "title": "Special Types of Movement",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "Climbing, swimming, crawling and jumping may be needed to move through dangerous areas. Their costs are given in the subsections that follow.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 183
+   },
+   "also": []
+  },
+  {
+   "id": "speed",
+   "title": "Speed",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "A creature's speed is the distance in feet it can walk in one round. The minute, hour and day distances come from the Travel Pace table.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 182
+   },
+   "also": []
+  },
+  {
+   "id": "spell-level",
+   "title": "Spell Level",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "Each spell has a level from 0 to 9 indicating its power. Cantrips are level 0. Spell level and character level do not correspond directly; a character typically needs 17th level to cast a 9th-level spell.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 202
+   },
+   "also": []
+  },
+  {
+   "id": "spell-slots",
+   "title": "Spell Slots",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "Each spellcasting class has a table of spell slots by level. Casting a spell expends a slot of that spell's level or higher. Finishing a long rest restores all expended slots. Warlock slots are the exception to the class table and recover on a short rest.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 202
+   },
+   "also": []
+  },
+  {
+   "id": "sphere",
+   "title": "Sphere",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "You select a sphere's point of origin, and it extends outward a radius in feet from that point. The origin point is included.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 206
+   },
+   "also": []
+  },
+  {
+   "id": "splitting-up-the-party",
+   "title": "Splitting Up the Party",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "A party can split into several groups moving at different speeds, each with its own front, middle and back ranks. The risk is that the party is divided when attacked; the benefit is that a small stealthy group can sneak past enemies.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 184
+   },
+   "also": []
+  },
+  {
+   "id": "squeezing-into-a-smaller-space",
+   "title": "Squeezing into a Smaller Space",
+   "tags": [
+    "combat"
+   ],
+   "text": "A creature can squeeze through a space large enough for one size smaller. Each foot moved costs 1 extra foot, the creature has disadvantage on attack rolls and Dexterity saves, and attacks against it have advantage.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 192
+   },
+   "also": []
+  },
+  {
+   "id": "stabilizing-a-creature",
+   "title": "Stabilizing a Creature",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "Use your action to administer first aid to an unconscious creature with a DC 10 Wisdom (Medicine) check. A stable creature makes no death saves but stays unconscious. It stops being stable if it takes damage, and an unhealed stable creature regains 1 hit point after 1d4 hours.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 199
+   },
+   "also": []
+  },
+  {
+   "id": "stealth",
+   "title": "Stealth",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "At a slow pace the party can move stealthily and try to surprise or sneak past creatures, as long as it is not in the open. Hiding follows the rules in chapter 7.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 183
+   },
+   "also": []
+  },
+  {
+   "id": "stunned",
+   "title": "Stunned",
+   "tags": [
+    "condition"
+   ],
+   "text": "A stunned creature is incapacitated, can't move, and can speak only falteringly. It automatically fails Strength and Dexterity saves, and attacks against it have advantage.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 293
+   },
+   "also": []
+  },
+  {
+   "id": "suffocating",
+   "title": "Suffocating",
+   "tags": [
+    "adventuring",
+    "environment"
+   ],
+   "text": "A creature can hold its breath for 1 + its Constitution modifier in minutes (minimum 30 seconds). When out of breath it survives a number of rounds equal to its Constitution modifier (minimum 1), then at the start of its next turn drops to 0 hit points and is dying.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 184
+   },
+   "also": []
+  },
+  {
+   "id": "surprise",
+   "title": "Surprise",
+   "tags": [
+    "combat"
+   ],
+   "text": "If neither side is stealthy both notice each other. Otherwise the DM compares Dexterity (Stealth) checks with passive Wisdom (Perception). A surprised creature cannot move or act on its first turn and cannot take a reaction until that turn ends.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 190
+   },
+   "also": []
+  },
+  {
+   "id": "surprising-foes",
+   "title": "Surprising Foes",
+   "tags": [
+    "adventuring",
+    "encounter"
+   ],
+   "text": "If the party meets a hostile creature or group, the DM decides whether either side is surprised when combat begins. See chapter 9 for surprise.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 184
+   },
+   "also": []
+  },
+  {
+   "id": "targets",
+   "title": "Targets",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "A spell targets creatures, objects, or an origin point for an area of effect. You need a clear path to the target, so it cannot be behind total cover. A creature you can choose may be yourself unless the spell specifies hostile or another creature.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 205
+   },
+   "also": []
+  },
+  {
+   "id": "temporary-hit-points",
+   "title": "Temporary Hit Points",
+   "tags": [
+    "combat",
+    "damage"
+   ],
+   "text": "Temporary hit points act as a buffer: damage removes them first, and leftover damage carries to normal hit points. They can exceed the maximum, cannot be healed, do not add together (keep the higher total), and do not restore consciousness. Unless a duration is given they last until depleted or a long rest ends.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 199
+   },
+   "also": []
+  },
+  {
+   "id": "the-celtic-pantheon",
+   "title": "The Celtic Pantheon",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "Celtic gods sprang from brook, stream, oak and moor, and are as often served by druids as by clerics because they align with nature.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 298
+   },
+   "also": []
+  },
+  {
+   "id": "the-egyptian-pantheon",
+   "title": "The Egyptian Pantheon",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "The Egyptian gods are a young dynasty of an ancient divine family, maintaining Ma'at, the order of truth and justice. Three gods hold the Death domain with different alignments: Anubis (lawful neutral), Set (chaotic evil) and Nephthys (chaotic good).",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 298
+   },
+   "also": []
+  },
+  {
+   "id": "the-environment",
+   "title": "The Environment",
+   "tags": [
+    "adventuring",
+    "environment"
+   ],
+   "text": "Adventuring places are dark, dangerous and full of mysteries. The rules here cover falling, suffocation, splitting the party, and how creatures perceive light and darkness.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 184
+   },
+   "also": []
+  },
+  {
+   "id": "the-far-realm",
+   "title": "The Far Realm",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "The Far Realm lies beyond the known multiverse and may follow different physical and magical laws. Its entities are too alien for a normal mind to accept without harm. No known portals remain viable, though ancient elves once opened one in Firestorm Peak.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 303
+   },
+   "also": []
+  },
+  {
+   "id": "the-forgotten-realms",
+   "title": "The Forgotten Realms",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "Dozens of deities are revered in the Forgotten Realms; at least thirty are widely known, and many more are local. The Realms pantheon includes gods of good, neutrality and evil, with Mystra, Oghma and Torm among the best known.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 294
+   },
+   "also": []
+  },
+  {
+   "id": "the-greek-pantheon",
+   "title": "The Greek Pantheon",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "The gods of Olympus show themselves through the sea, the thunder on the peaks and the olive hillsides. They live in the human heart as well as on the mountain.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 298
+   },
+   "also": []
+  },
+  {
+   "id": "the-life-and-death-domains",
+   "title": "The Life and Death Domains",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "Many deities suggest the Life domain, which is broad; any non-evil deity's clerics may choose it. Several mostly evil deities suggest the Death domain, described in the Dungeon Master's Guide.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 294
+   },
+   "also": []
+  },
+  {
+   "id": "the-material-plane",
+   "title": "The Material Plane",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "The Material Plane is where the forces defining the other planes collide. All D&D worlds exist here, making it the starting point for most campaigns.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 301
+   },
+   "also": []
+  },
+  {
+   "id": "the-norse-pantheon",
+   "title": "The Norse Pantheon",
+   "tags": [
+    "lore",
+    "appendix"
+   ],
+   "text": "The Norse pantheon serves a harsh land of longboats and glaciers. It has two families, the Aesir (war and destiny) and the Vanir (fertility and prosperity), now allied against the giants such as Surtur and Thrym.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 299
+   },
+   "also": []
+  },
+  {
+   "id": "the-order-of-combat",
+   "title": "The Order of Combat",
+   "tags": [
+    "combat"
+   ],
+   "text": "Combat is a series of rounds of about 6 seconds, each giving every participant one turn. Combat steps: determine surprise, establish positions, roll initiative, take turns, begin the next round until fighting stops.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 190
+   },
+   "also": []
+  },
+  {
+   "id": "the-schools-of-magic",
+   "title": "The Schools of Magic",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "Spells belong to eight schools, which describe spells but have no rules of their own: Abjuration (protection and banishment), Conjuration (transport and summoning), Divination (information), Enchantment (minds), Evocation (energy blasts and healing), Illusion (deception), Necromancy (life and death) and Transmutation (changing properties).",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 204
+   },
+   "also": []
+  },
+  {
+   "id": "the-weave-of-magic",
+   "title": "The Weave of Magic",
+   "tags": [
+    "magic",
+    "lore"
+   ],
+   "text": "Raw magic is shaped through the Weave, a fabric of magic that spellcasters access. Arcane magic (wizards, warlocks, sorcerers, bards, eldritch knights, arcane tricksters) plucks the Weave directly. Divine magic (clerics, druids, paladins, rangers) is mediated by gods, nature or oaths. Damaged or torn Weave makes magic unpredictable.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 206
+   },
+   "also": []
+  },
+  {
+   "id": "time",
+   "title": "Time",
+   "tags": [
+    "adventuring",
+    "time"
+   ],
+   "text": "The DM sets the time scale for a task. Dungeon movement is counted in minutes, city or wilderness travel in hours, long journeys in days. Combat and other fast situations use rounds of about 6 seconds.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 182
+   },
+   "also": []
+  },
+  {
+   "id": "training",
+   "title": "Training",
+   "tags": [
+    "adventuring",
+    "downtime"
+   ],
+   "text": "Learning a language or gaining a tool proficiency takes 250 days and costs 1 gp per day, after finding an instructor. The DM sets how long finding one takes and whether checks are needed.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 188
+   },
+   "also": []
+  },
+  {
+   "id": "transitive-planes",
+   "title": "Transitive Planes",
+   "tags": [
+    "planes",
+    "appendix"
+   ],
+   "text": "The Ethereal and Astral Planes are the Transitive Planes, mostly featureless ways between planes. The Ethereal is a misty ocean whose shores overlap every location of the Material Plane; the Astral is a silvery sea of thought and dream.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 302
+   },
+   "also": []
+  },
+  {
+   "id": "travel-pace",
+   "title": "Travel Pace",
+   "tags": [
+    "adventuring",
+    "movement"
+   ],
+   "text": "A group travels at a normal, fast or slow pace. Fast pace gives a -5 penalty to passive Wisdom (Perception); slow pace allows stealth. Land vehicles choose a pace; waterborne travel is limited to the vessel's speed.",
+   "tables": [
+    {
+     "name": "Travel Pace",
+     "columns": [
+      "Pace",
+      "Distance per Minute",
+      "Distance per Hour",
+      "Distance per Day",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Fast",
+       "400 feet",
+       "4 miles",
+       "30 miles",
+       "-5 penalty to passive Wisdom (Perception) scores"
+      ],
+      [
+       "Normal",
+       "300 feet",
+       "3 miles",
+       "24 miles",
+       "-"
+      ],
+      [
+       "Slow",
+       "200 feet",
+       "2 miles",
+       "18 miles",
+       "Able to use stealth"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 183
+   },
+   "also": []
+  },
+  {
+   "id": "truesight",
+   "title": "Truesight",
+   "tags": [
+    "adventuring",
+    "vision"
+   ],
+   "text": "Within a range, a creature with truesight sees in normal and magical darkness, sees invisible creatures and objects, automatically detects visual illusions and succeeds on saves against them, sees the true form of shapechangers, and sees into the Ethereal Plane.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "two-weapon-fighting",
+   "title": "Two-Weapon Fighting",
+   "tags": [
+    "combat",
+    "attack"
+   ],
+   "text": "After taking the Attack action with a light melee weapon in one hand, use a bonus action to attack with a different light melee weapon in the other. Do not add your ability modifier to the bonus attack's damage unless it is negative.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 195
+   },
+   "also": []
+  },
+  {
+   "id": "unconscious",
+   "title": "Unconscious",
+   "tags": [
+    "condition"
+   ],
+   "text": "An unconscious creature is incapacitated, can't move or speak, and is unaware of surroundings. It drops whatever it holds and falls prone, automatically fails Strength and Dexterity saves, and attacks against it have advantage. A hit from an attacker within 5 feet is a critical hit.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 293
+   },
+   "also": []
+  },
+  {
+   "id": "underwater-combat",
+   "title": "Underwater Combat",
+   "tags": [
+    "combat",
+    "environment"
+   ],
+   "text": "Creatures without a swimming speed have disadvantage on melee attacks unless the weapon is a dagger, javelin, shortsword, spear or trident. Ranged attacks beyond normal range automatically miss; within normal range they have disadvantage unless the weapon is a crossbow, net or javelin-thrown weapon. Fully immersed creatures have resistance to fire damage.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 199
+   },
+   "also": []
+  },
+  {
+   "id": "unseen-attackers-and-targets",
+   "title": "Unseen Attackers and Targets",
+   "tags": [
+    "combat",
+    "attack"
+   ],
+   "text": "If you attack a target you cannot see, you have disadvantage. If you guess a location and miss it you automatically miss. Attacks against a creature that cannot see you have advantage. When you hit or miss while hidden, you reveal your location.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 195
+   },
+   "also": []
+  },
+  {
+   "id": "use-an-object",
+   "title": "Use an Object",
+   "tags": [
+    "combat",
+    "actions"
+   ],
+   "text": "Use this action when an object requires your action to use, or when you want to interact with more than one object in a turn.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 194
+   },
+   "also": []
+  },
+  {
+   "id": "using-different-speeds",
+   "title": "Using Different Speeds",
+   "tags": [
+    "combat"
+   ],
+   "text": "With more than one speed, you can switch between them during a move. Subtract distance already moved from the new speed; if the result is 0 or less you cannot use it this move.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 191
+   },
+   "also": []
+  },
+  {
+   "id": "variant-playing-on-a-grid",
+   "title": "Variant: Playing on a Grid",
+   "tags": [
+    "combat",
+    "variant"
+   ],
+   "text": "On a square grid each square is 5 feet and speed is counted in squares (30 feet = 6 squares). Entering any square needs at least 1 square of movement, and difficult terrain needs 2. Diagonal movement cannot cut a wall corner. Ranges count the shortest route in squares.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 193
+   },
+   "also": []
+  },
+  {
+   "id": "vision-and-light",
+   "title": "Vision and Light",
+   "tags": [
+    "adventuring",
+    "vision"
+   ],
+   "text": "Areas are bright light, dim light (lightly obscured: disadvantage on sight-based Wisdom (Perception)), or darkness (heavily obscured: the creature is effectively blinded). Heavily obscured areas include darkness, opaque fog and dense foliage.",
+   "tables": [
+    {
+     "name": "Light and Vision",
+     "columns": [
+      "Condition",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Bright light",
+       "Most creatures see normally"
+      ],
+      [
+       "Dim light (lightly obscured)",
+       "Disadvantage on Wisdom (Perception) checks relying on sight"
+      ],
+      [
+       "Darkness (heavily obscured)",
+       "Vision blocked entirely; creature effectively blinded"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 184
+   },
+   "also": []
+  },
+  {
+   "id": "water",
+   "title": "Water",
+   "tags": [
+    "adventuring",
+    "survival"
+   ],
+   "text": "A character needs one gallon of water per day, or two in hot weather. A character who drinks only half must succeed on a DC 15 Constitution save or gain one level of exhaustion at day's end. With less than that, one level of exhaustion automatically; with existing exhaustion, two levels instead.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 186
+   },
+   "also": []
+  },
+  {
+   "id": "what-is-a-spell",
+   "title": "What Is a Spell?",
+   "tags": [
+    "magic",
+    "spells"
+   ],
+   "text": "A spell is a discrete magical effect that shapes the magical energy suffusing the multiverse into a limited expression. Spells may deal or undo damage, impose or remove conditions, drain life or restore the dead.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 202
+   },
+   "also": []
+  },
+  {
+   "id": "your-turn",
+   "title": "Your Turn",
+   "tags": [
+    "combat"
+   ],
+   "text": "On your turn you may move up to your speed and take one action, in whichever order you choose. You may forgo move or action. If unsure, consider the Dodge or Ready action.",
+   "tables": [],
+   "source": {
+    "book": "player-s-handbook",
+    "page": 190
+   },
+   "also": []
+  }
+ ]
+}

@@ -1,0 +1,1699 @@
+{
+ "a-magical-world": {
+  "details": [
+   {
+    "name": "Wide magic, not high magic",
+    "text": "Low-level magic is everyday tech: streetlamps, cleansing stones, airships. True high-level casters are rare, so PCs with real power stand out."
+   }
+  ],
+  "summary": "Eberron treats low-level magic as everyday technology woven into daily life, while genuinely powerful magic stays rare and wondrous.",
+  "tags": [
+   "eberron",
+   "tone",
+   "magic"
+  ]
+ },
+ "a-quick-sharn-story": {
+  "summary": "A worked example showing pulp-noir Sharn play: a simple job spirals through syndicates, houses, and towers.",
+  "tags": [
+   "eberron",
+   "sharn"
+  ],
+  "details": []
+ },
+ "aberrant-dragonmarks": {
+  "details": [
+   {
+    "name": "The War of the Mark",
+    "text": "Long ago the dragonmarked houses hunted aberrant bearers to extinction in the War of the Mark, ending the threat of the tyrant Halas Tarkanan."
+   },
+   {
+    "name": "House Tarkanan legacy",
+    "text": "Surviving aberrants hide; in Sharn some shelter with House Tarkanan, a criminal alliance of assassins and thieves."
+   }
+  ],
+  "summary": "Unstable marks granting destructive powers; bearers were purged in the War of the Mark, and survivors still hide or join House Tarkanan.",
+  "tags": [
+   "eberron",
+   "dragonmark",
+   "history"
+  ]
+ },
+ "adar": {
+  "summary": "Mountain sanctuary of the kalashtar, holding out against endless Riedran siege with monastic discipline and psionic light.",
+  "tags": [
+   "eberron",
+   "sarlona",
+   "kalashtar"
+  ],
+  "details": [
+   {
+    "name": "The siege",
+    "text": "Riedra's Inspired besiege Adar physically and spiritually; kalashtar monasteries guard the passes and the dream-front alike."
+   }
+  ]
+ },
+ "aerenal": {
+  "details": [
+   {
+    "name": "The Undying Court",
+    "text": "Deathless heroes sustained by Irian energy and descendant devotion walk among the living; the Court hunts Mabar-born undead like vampires."
+   },
+   {
+    "name": "Adventure hooks",
+    "text": "Consult an ancestor mage dead twenty thousand years, battle Mabar forces from the Endless Night, or steal arcane secrets unknown on Khorvaire."
+   }
+  ],
+  "summary": "Ancient island kingdom of the elves where honored deathless dead walk among the living and necromancy is a revered tradition.",
+  "tags": [
+   "eberron",
+   "continent",
+   "elves"
+  ]
+ },
+ "ancient-mysteries": {
+  "details": [
+   {
+    "name": "The daelkyr",
+    "text": "Alien lords from Xoriat that shattered civilizations and were bound in Khyber by druidic magic; they still breed aberrations below."
+   },
+   {
+    "name": "The Draconic Prophecy",
+    "text": "A shifting record of signs studied by dragons and the Undying Court; mortal choices can change its meaning."
+   }
+  ],
+  "summary": "Eberron hides world-shaking secrets: bound daelkyr, demon overlords, giant ruins, and the shifting Draconic Prophecy.",
+  "tags": [
+   "eberron",
+   "mystery",
+   "prophecy"
+  ]
+ },
+ "argonnessen": {
+  "details": [
+   {
+    "name": "The Seren barbarians",
+    "text": "Coastal tribes of many humanoid races worship dragons and guard the shores; no Five Nations explorer has returned from the interior."
+   },
+   {
+    "name": "Adventure hooks",
+    "text": "Clash with dragon-worshipping tribes, explore a dragon city, or recover epic artifacts and spells."
+   }
+  ],
+  "summary": "Dragon-ruled continent shielded against divination and teleportation; its interior is death to explorers.",
+  "tags": [
+   "eberron",
+   "continent",
+   "dragons"
+  ]
+ },
+ "aundair": {
+  "details": [
+   {
+    "name": "Rule and faith",
+    "text": "Ruled by Queen Aurala ir'Wynarn, who still dreams of a reunited Galifar under her crown. The Sovereign Host dominates, especially Aureon; the Silver Flame has zealous followers."
+   },
+   {
+    "name": "Characters",
+    "text": "Aundairian PCs value wit and learning; arcane talent is common, and the Royal Eyes run a feared intelligence service."
+   }
+  ],
+  "summary": "Realm of grand cities amid fertile farmland, famed for arcane magic, fine wine, education, and witty, learned people.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "aurum": {
+  "details": [
+   {
+    "name": "Methods",
+    "text": "Members trade favors, fund expeditions, and buy leverage; the conspiracy tests whether wealth alone can rule without crowns or gods."
+   }
+  ],
+  "summary": "A secret conspiracy of wealthy would-be kingmakers who believe gold, not birth or faith, should decide who rules.",
+  "tags": [
+   "eberron",
+   "faction",
+   "conspiracy"
+  ]
+ },
+ "blood-of-vol": {
+  "details": [
+   {
+    "name": "The Divinity Within",
+    "text": "Blood is sacred; undeath is a tool, and seekers hope to conquer death itself. Emerald Claw extremists twist the faith toward violence."
+   }
+  ],
+  "summary": "A grim faith holding that death is oblivion and divinity sleeps in mortal blood; its Seekers defy death, some through undeath.",
+  "tags": [
+   "eberron",
+   "religion"
+  ]
+ },
+ "boromar-clan": {
+  "details": [
+   {
+    "name": "Methods",
+    "text": "Gambling, theft, smuggling, and hired muscle backed by halfling family loyalty; they feud with monstrous Daask."
+   }
+  ],
+  "summary": "Sharn's oldest and most powerful criminal family, a halfling-run syndicate rooted in the lower wards.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "crime"
+  ]
+ },
+ "breland": {
+  "details": [
+   {
+    "name": "Rule and faith",
+    "text": "King Boranel ir'Wynarn rules with an elected parliament. The Sovereign Host leads but Brelish devotion is casual; cynicism runs deep."
+   },
+   {
+    "name": "Interesting things",
+    "text": "Sharn the City of Towers; the Boromar Clan crime syndicate; cosmopolitan monster-tolerant cities; New Cyre refugee town housing Cyrans under Prince Oargev."
+   }
+  ],
+  "summary": "The most powerful postwar nation: industrial, pragmatic, intrigue-loving Brelish lands crowned by the city of Sharn.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "callestan": {
+  "details": [
+   {
+    "name": "Tone",
+    "text": "Gritty lower-ward starting ground of gangs, refugees, and cheap rooms above dangerous streets."
+   }
+  ],
+  "summary": "A rough lower Tavick's Landing district and classic starting point for new Sharn adventurers.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "district"
+  ]
+ },
+ "celestials-gods-and-fiends": {
+  "summary": "Eberron's gods are omnipresent but never appear; fiends and celestials exist but mostly stay bound to their planes, leaving mortals to judge triumphs as divine hands.",
+  "tags": [
+   "eberron",
+   "cosmology",
+   "religion"
+  ],
+  "details": [
+   {
+    "name": "Native immortals",
+    "text": "Overlords, rakshasa, and couatl-descended forces like the Silver Flame matter more to play than distant planar powers."
+   }
+  ]
+ },
+ "central-plateau-quarter": {
+  "details": [
+   {
+    "name": "Why adventurers come",
+    "text": "Government work, dragonmarked enclaves, wealthy patrons, and missions that start in Highhold or the embassy district."
+   }
+  ],
+  "summary": "Sharn's seat of power and wealth: government halls, dragonmarked enclaves, and the richest towers.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "district"
+  ]
+ },
+ "city-of-the-dead": {
+  "details": [
+   {
+    "name": "Why adventurers come",
+    "text": "Hauntings, smuggling through crypts, and rites of the Blood of Vol practiced among the tombs."
+   }
+  ],
+  "summary": "Sharn's vast walled necropolis district where the dead rest above the tumult of the living city.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "district"
+  ]
+ },
+ "clifftop": {
+  "details": [
+   {
+    "name": "Tone",
+    "text": "Adventurers' quarter near the heights: guildhalls, airship access, and patrons hiring blade-ready crews."
+   }
+  ],
+  "summary": "An upper-district adventurers' hub and starting point, close to the towers' guildhalls and sky docks.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "district"
+  ]
+ },
+ "criminal-activities-in-sharn": {
+  "details": [
+   {
+    "name": "The big players",
+    "text": "Boromar Clan, monstrous Daask, House Tarkanan, and the Tyrants divide theft, smuggling, and murder-for-hire."
+   }
+  ],
+  "summary": "Sharn runs on organized crime: gambling, smuggling, theft, and assassination divided among rival syndicates.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "crime"
+  ]
+ },
+ "cults-of-the-dragon-below": {
+  "details": [
+   {
+    "name": "Variety",
+    "text": "Fiend cults, daelkyr servants, and mad prophets all get lumped under one name, though none see themselves as one faith."
+   }
+  ],
+  "summary": "Outsiders' blanket name for Khyber-madness cults: demon worshippers, daelkyr servants, and apocalyptic prophets.",
+  "tags": [
+   "eberron",
+   "religion",
+   "khyber"
+  ]
+ },
+ "cyre-the-mournland": {
+  "details": [
+   {
+    "name": "Interesting things",
+    "text": "Cannith vaults full of war secrets; rumored warforged communities, including the insurgent Lord of Blades, holding territory inside."
+   },
+   {
+    "name": "Characters",
+    "text": "Cyran PCs are versatile and proud, clinging to the dream of restoration or building new lives; Prince Oargev leads refugees from New Cyre."
+   }
+  ],
+  "summary": "A proud kingdom of culture and versatility annihilated on the Day of Mourning; its survivors dream of restoration.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "daanvi-the-perfect-order": {
+  "details": [
+   {
+    "name": "Manifest zones",
+    "text": "Daanvi zones enforce law and order, prized for courts, contracts, and binding extraplanar deals."
+   }
+  ],
+  "summary": "Plane of law and civilization: perfect cities and endless archives holding every law ever imagined.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "daask": {
+  "details": [
+   {
+    "name": "Methods",
+    "text": "Monster muscle for hire: extortion, smuggling, and street war with the Boromar Clan from monstrous warrens."
+   }
+  ],
+  "summary": "A monstrous crime syndicate of Droaam expatriates selling muscle, violence, and fear in Sharn.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "crime"
+  ]
+ },
+ "dal-quor-the-region-of-dreams": {
+  "details": [
+   {
+    "name": "The Dreaming Dark",
+    "text": "A nightmare force at the plane's heart rules Riedra through the Inspired and besieges Adar's kalashtar."
+   },
+   {
+    "name": "Planar trait",
+    "text": "Always remote; mortals touch it only in dreams, except elves, kalashtar, and warforged who dream differently."
+   }
+  ],
+  "summary": "The plane mortals touch in dreams, its dark core ruled by the nightmare Dreaming Dark.",
+  "tags": [
+   "eberron",
+   "plane",
+   "quori"
+  ]
+ },
+ "darguun": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "Ruled from Rhukaan Draal by Lhesh Haruuc's successors; goblin mercenary legions hire out across Khorvaire."
+   },
+   {
+    "name": "Characters",
+    "text": "Goblin, hobgoblin, and bugbear PCs come from disciplined Ghaal'dar clans that prize constant struggle."
+   }
+  ],
+  "summary": "Goblinoid nation carved from Cyran territory by warlord Haruuc, famed for disciplined mercenary legions.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "dark-six": {
+  "details": [
+   {
+    "name": "The Six",
+    "text": "The Shadow, the Mockery, the Devourer, the Fury, the Keeper, and the Traveler: dark mirrors of the Host's virtues."
+   }
+  ],
+  "summary": "The hostile gods cast out of the Sovereign Host: six feared powers of envy, murder, greed, and dark bargains.",
+  "tags": [
+   "eberron",
+   "religion"
+  ]
+ },
+ "daughters-of-sora-kell": {
+  "details": [
+   {
+    "name": "Sora Kell",
+    "text": "Three legendary hags whose daughters rule Droaam; their will holds monsters, warlords, and ambitious chancers together."
+   }
+  ],
+  "summary": "The hag rulers of Droaam, whose monstrous nation bargains with the Five Nations as near-equals.",
+  "tags": [
+   "eberron",
+   "faction",
+   "droaam"
+  ]
+ },
+ "distant-lands": {
+  "details": [
+   {
+    "name": "The lands",
+    "text": "Aerenal, Argonnessen, Everice and the Frostfell, Sarlona, and Xen'drik, each with hooks for exploration."
+   }
+  ],
+  "summary": "An overview of Eberron beyond Khorvaire: elf isles, dragon continent, frozen poles, Sarlona, and giant-ruined Xen'drik.",
+  "tags": [
+   "eberron",
+   "lands"
+  ]
+ },
+ "dolurrh-the-realm-of-the-dead": {
+  "details": [
+   {
+    "name": "Planar trait",
+    "text": "When remote, resurrection is impossible; when coterminous, ghosts multiply and raising the dead risks bringing back wrong spirits."
+   },
+   {
+    "name": "Faith",
+    "text": "Most religions teach Dolurrh is a gateway, not the end: souls dissolve onward to join the Sovereigns, the Flame, or life's cycle."
+   }
+  ],
+  "summary": "The grey plane where mortal souls fade into husks, gateway to whatever lies beyond death.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "draconic-prophecy": {
+  "summary": "The shifting record of signs across stone, sky, and dragonmark that dragons and the Undying Court study; mortal choices can rewrite it.",
+  "tags": [
+   "eberron",
+   "prophecy",
+   "dragons"
+  ],
+  "details": [
+   {
+    "name": "At the table",
+    "text": "The Prophecy lets the DM foreshadow and improvise: signs point at the party, and villains like the Lords of Dust work to twist readings."
+   }
+  ]
+ },
+ "dreaming-dark": {
+  "details": [
+   {
+    "name": "The Inspired",
+    "text": "Chosen human vessels host quori spirits and rule Riedra as god-kings while hunting the kalashtar."
+   },
+   {
+    "name": "Methods",
+    "text": "Possession, psychic surveillance, monoliths that steer dreams, and endless siege of Adar."
+   }
+  ],
+  "summary": "The nightmare quori conspiracy ruling Riedra through the Inspired and hunting the kalashtar across Eberron.",
+  "tags": [
+   "eberron",
+   "faction",
+   "quori"
+  ]
+ },
+ "droaam": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "Ruled by the Daughters of Sora Kell; unrecognized by the Treaty of Thronehold, it hires monstrous soldiers and sells byeshk ore through House Tharashk."
+   },
+   {
+    "name": "Characters",
+    "text": "Monster PCs of many kinds hail from Droaam; harsh lands breed mercenaries, outcasts, and criminals with free rein."
+   }
+  ],
+  "summary": "Monstrous nation of ogres, gnolls, and warlords under hag queens, still expanding outside the Thronehold peace.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "dura-quarter": {
+  "details": [
+   {
+    "name": "Why adventurers come",
+    "text": "Cheap muscle, criminal hires, refugee troubles, and missions into the Cogs below."
+   }
+  ],
+  "summary": "Sharn's poorest, most dangerous quarter: tenements, gangs, and gates down to the Cogs.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "district"
+  ]
+ },
+ "eberron-above-and-beyond": {
+  "details": [
+   {
+    "name": "Cosmology in brief",
+    "text": "Thirteen planes orbit the material world, shifting between remote, coterminous, and manifest-zone influence; the Astral and Ethereal enfold them all."
+   }
+  ],
+  "summary": "Eberron's cosmology: a material heart ringed by the Siberys shards, enfolded by thirteen shifting planes.",
+  "tags": [
+   "eberron",
+   "cosmology"
+  ]
+ },
+ "emerald-claw": {
+  "details": [
+   {
+    "name": "Methods",
+    "text": "Terror, necromancy, and Karrnathi emigre networks; cells pursue artifacts and the liberation of Karrnath's undead legions."
+   }
+  ],
+  "summary": "Karrnathi ultranationalist order turned death cult, serving whispers of the Blood of Vol and the lich Vol.",
+  "tags": [
+   "eberron",
+   "faction"
+  ]
+ },
+ "everyday-life-in-khorvaire": {
+  "details": [
+   {
+    "name": "Calendar",
+    "text": "Twelve months of twenty-eight days; the year 998 YK dates from the founding of Galifar's kingdom."
+   },
+   {
+    "name": "Currency and tongues",
+    "text": "Galifar coins and letters of credit move trade; Common, Goblin, and house cants share streets with Draconic and Riedran."
+   }
+  ],
+  "summary": "Daily life across the Five Nations: shared calendar and coin, mixed tongues, common comforts, and wartime scars.",
+  "tags": [
+   "eberron",
+   "culture"
+  ]
+ },
+ "everice-and-the-frostfell": {
+  "details": [
+   {
+    "name": "Adventure hooks",
+    "text": "Find a civilization buried under ice, rescue a lost expedition, or trace a mysterious mystical signal."
+   }
+  ],
+  "summary": "Eberron's frozen poles, source of dwarf origin legends and tales of icebound horrors and lost expeditions.",
+  "tags": [
+   "eberron",
+   "lands"
+  ]
+ },
+ "faiths-of-khorvaire": {
+  "details": [
+   {
+    "name": "The roster",
+    "text": "Sovereign Host, Dark Six, Silver Flame, Blood of Vol, Path of Light, Undying Court, druid sects, Spirits of the Past, and Dragon Below cults."
+   }
+  ],
+  "summary": "Khorvaire's crowded faiths: nine Sovereigns, six dark gods, the Flame, the Blood, kalashtar Light, elven ancestors, and mad cults.",
+  "tags": [
+   "eberron",
+   "religion"
+  ]
+ },
+ "fernia-the-sea-of-fire": {
+  "details": [],
+  "summary": "Plane of fire and purifying flame: home of fire elementals and fiends embodying war, destruction, and change.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "greater-dragonmarks": {
+  "details": [
+   {
+    "name": "Heirs of Siberys",
+    "text": "Rare greater marks grant stronger powers and mark destined leaders of their houses."
+   }
+  ],
+  "summary": "Rare, potent dragonmarks naming destined house leaders with powers beyond lesser heirs.",
+  "tags": [
+   "eberron",
+   "dragonmark"
+  ]
+ },
+ "house-cannith": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "Fabricators, Tinkers, and Cannith artificers craft arms, warforged-era wonders, and everyday magic."
+   }
+  ],
+  "summary": "The house of Making, shattered by the Mourning that destroyed its Cyran heart; artificers and fabricators for hire.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-deneith": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "The Defenders and Blademarks sell disciplined mercenaries and bodyguards across Khorvaire."
+   }
+  ],
+  "summary": "The house of the Mark of Sentinel: mercenaries, bodyguards, and the law of contract.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-ghallanda": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "Hospitality guilds run inns, hostels, and the roadside waystations binding the Five Nations."
+   }
+  ],
+  "summary": "The halfling house of Hospitality: innkeepers and hosts whose welcome is sanctuary under the Mark.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-jorasco": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "Healers' guilds sell mundane and magical healing from city clinics and traveling chirurgeons."
+   }
+  ],
+  "summary": "The halfling house of Healing: physicians and chirurgeons selling cures to all who can pay.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-kundarak": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "Banking and Warding guilds guard vaults, deeds, and the extradimensional Kundarak vaults."
+   }
+  ],
+  "summary": "The dwarf house of Warding: bankers and vault-keepers whose locks never break.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-lyrandar": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "Windwrights fly airships and Raincallers coax weather; island outposts serve storm-tossed ships."
+   }
+  ],
+  "summary": "The half-elf house of Storm: airship pilots and weather-callers ruling the skies.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-medani": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "Warning Guild sentries and inquisitives sell foresight, security, and investigation."
+   }
+  ],
+  "summary": "The half-elf house of Detection: seers, sentries, and inquisitives warning of dangers to come.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-orien": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "The Courier's Guild and transport concerns run the lightning rail and caravan roads."
+   }
+  ],
+  "summary": "The human house of Passage: couriers and lightning-rail masters binding the continent together.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-phiarlan": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "Entertainers, spies, and the Demesnes of Shadow sell stories, secrets, and secrets about secrets."
+   }
+  ],
+  "summary": "The elder elf house of Shadow: entertainers and spies who trade in stories and secrets.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-sivis": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "Scribes, barristers, and the speaking-stone network carry messages, law, and binding contracts."
+   }
+  ],
+  "summary": "The gnome house of Scribing: notaries, translators, and message-station keepers of law and word.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-tarkanan": {
+  "details": [
+   {
+    "name": "Aberrant kin",
+    "text": "Bearers of unstable aberrant marks find shelter and criminal work among Tarkanan's killers and thieves."
+   }
+  ],
+  "summary": "Sharn's alliance of aberrant-marked assassins and thieves, hunted heirs of the War of the Mark.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "crime"
+  ]
+ },
+ "house-tharashk": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "Finders' Guild prospectors, inquisitives, and bounty hunters track dragonshards, fugitives, and monsters."
+   }
+  ],
+  "summary": "The half-orc and human house of Finding: prospectors, bounty hunters, and Droaam monster brokers.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-thuranni": {
+  "details": [
+   {
+    "name": "Split from Phiarlan",
+    "text": "Shadow Network spies and assassins born of the schism that divided the Mark of Shadow."
+   }
+  ],
+  "summary": "The younger elf house of Shadow, split from Phiarlan: spies and assassins of the Shadow Network.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "house-vadalis": {
+  "details": [
+   {
+    "name": "Guilds",
+    "text": "Beast handlers breed magebred animals and train griffons, hippogriffs, and warhorses."
+   }
+  ],
+  "summary": "The human house of Handling: breeders of magebred beasts and trainers of griffons.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house"
+  ]
+ },
+ "irian-the-eternal-dawn": {
+  "details": [],
+  "summary": "Plane of light and hope, source of positive energy; its radiance sustains Aerenal's deathless and foils Mabar's dark.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "jaela-daran": {
+  "details": [
+   {
+    "name": "The Keeper's burden",
+    "text": "An eleven-year-old peasant girl wielding the Flame's full might in Flamekeep, counseled by priests and courted by powers."
+   }
+  ],
+  "summary": "Child Keeper of the Silver Flame in Thrane, channeling a godlike power through innocent hands.",
+  "tags": [
+   "eberron",
+   "npc",
+   "thrane"
+  ]
+ },
+ "karrnath": {
+  "details": [
+   {
+    "name": "Rule and faith",
+    "text": "King Kaius III rules a stoic, militarist land; some whisper he is secretly the vampire Kaius I. The Sovereign Host is honored with grim discipline."
+   },
+   {
+    "name": "Interesting things",
+    "text": "Undead legions raised in the war; the Emerald Claw's homeland; harsh winters breeding harder soldiers."
+   }
+  ],
+  "summary": "Grim militarist nation of stoic soldiers, undead legions, and harsh winters under King Kaius.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "khorvaire": {
+  "details": [
+   {
+    "name": "The Five Nations and beyond",
+    "text": "Breland, Aundair, Karrnath, Thrane, and the Mournland's corpse, ringed by Darguun, Droaam, and smaller realms."
+   }
+  ],
+  "summary": "The main continent: Five Nations scarred by the Last War, ringed by goblin, monstrous, and wild frontier lands.",
+  "tags": [
+   "eberron",
+   "continent"
+  ]
+ },
+ "kythri-the-churning-chaos": {
+  "details": [],
+  "summary": "Morphic plane of chaos and change in constant flux, where laws of nature rewrite themselves moment to moment.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "lamannia-the-twilight-forest": {
+  "details": [
+   {
+    "name": "Manifest zones",
+    "text": "Lamannia zones breed wild growth and strengthen druidic magic; Wardens of the Wood guard their gates."
+   }
+  ],
+  "summary": "Plane of primordial nature holding every wilderness at once, home to great beasts, lycanthropes, and elementals.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "lord-of-blades": {
+  "details": [
+   {
+    "name": "The Mournland warlord",
+    "text": "A charismatic warforged warlord holding Mournland territory and preaching warforged supremacy and vengeance on flesh."
+   }
+  ],
+  "summary": "Militant warforged prophet in the Mournland preaching that his people must conquer or be scrapped.",
+  "tags": [
+   "eberron",
+   "npc",
+   "faction"
+  ]
+ },
+ "lords-of-dust": {
+  "details": [
+   {
+    "name": "The rakshasa",
+    "text": "Immortal fiend-epigones still scheming in shadows to free their bound Overlords."
+   }
+  ],
+  "summary": "Ancient rakshasa cabal serving the bound Overlords and patiently unwinding the chains of the First Age.",
+  "tags": [
+   "eberron",
+   "faction",
+   "fiends"
+  ]
+ },
+ "mabar-the-endless-night": {
+  "details": [
+   {
+    "name": "The Shadowfell parallel",
+    "text": "Mabar fills the role of the Shadowfell: dark mirror, source of shadows and hungry dead."
+   }
+  ],
+  "summary": "Plane of devouring darkness and source of negative energy, hungering to swallow light and life.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "magewrights": {
+  "details": [
+   {
+    "name": "At the table",
+    "text": "Magewrights let DMs put useful low-level magic in every village without minting archmages."
+   }
+  ],
+  "summary": "Working-class casters trained in a narrow band of practical spells that keep Eberron's magical economy humming.",
+  "tags": [
+   "eberron",
+   "magic",
+   "culture"
+  ]
+ },
+ "magic-in-khorvaire": {
+  "details": [
+   {
+    "name": "Everyday wonders",
+    "text": "Speaking stones, cleansing stones, everbright lanterns, and bound-elemental transport are commonplace comforts."
+   }
+  ],
+  "summary": "Commonplace low-level magic: bound elementals, speaking stones, and magewright comforts in every town.",
+  "tags": [
+   "eberron",
+   "magic"
+  ]
+ },
+ "material-plane": {
+  "details": [
+   {
+    "name": "The Ring of Siberys",
+    "text": "A band of golden dragonshards rings the world; twelve moons hang beyond, unexplored and perhaps tied to the planes."
+   },
+   {
+    "name": "Khyber below",
+    "text": "The underworld honeycombs with demiplanes where demons, aberrations, and adapted horrors wait."
+   }
+  ],
+  "summary": "Eberron itself: a world ringed by dragonshards and twelve mysterious moons, hollowed below by Khyber's demiplanes.",
+  "tags": [
+   "eberron",
+   "cosmology"
+  ]
+ },
+ "menthis-plateau-quarter": {
+  "details": [
+   {
+    "name": "Why adventurers come",
+    "text": "Morgrave expeditions, theater intrigues, and patrons among professors, artists, and spies."
+   }
+  ],
+  "summary": "Sharn's cultural heart of theaters, university halls, and Morgrave's adventurer-scholars.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "district"
+  ]
+ },
+ "morgrave-university": {
+  "details": [
+   {
+    "name": "Why adventurers come",
+    "text": "Expedition funding, forged provenances, ancient maps, and professors who pay for fieldwork."
+   }
+  ],
+  "summary": "Sharn's adventurer-funded university bankrolling expeditions into Xen'drik ruins and Galifar history.",
+  "tags": [
+   "eberron",
+   "sharn"
+  ]
+ },
+ "mournland": {
+  "details": [
+   {
+    "name": "Dangers",
+    "text": "Living spells, warped terrain, and unrotting battlefields; healing fails strangely and the dead do not decay."
+   },
+   {
+    "name": "Factions",
+    "text": "The Lord of Blades holds warforged territory; Cannith vaults, scavengers, and Cyran loyalists pick the corpse."
+   }
+  ],
+  "summary": "The wizard-blasted wasteland where Cyre stood: living spells, frozen battlefields, and the warforged prophet's realm.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "region"
+  ]
+ },
+ "nations-of-eberron": {
+  "details": [
+   {
+    "name": "The roster",
+    "text": "Sixteen lands from Aundair to Zilargo, plus the Mournland's corpse and the recognized peace of Thronehold."
+   }
+  ],
+  "summary": "Sixteen realms of Khorvaire, from the Five Nations to goblin, monstrous, and wild frontier lands.",
+  "tags": [
+   "eberron",
+   "khorvaire"
+  ]
+ },
+ "neo-noir-intrigue": {
+  "details": [
+   {
+    "name": "At the table",
+    "text": "Spies, double-crosses, and moral fog in Sharn's towers; every patron lies a little and every clue costs."
+   }
+  ],
+  "summary": "Eberron's default adventure style after pulp: spies, crime, and moral ambiguity in towers and back alleys.",
+  "tags": [
+   "eberron",
+   "tone"
+  ]
+ },
+ "northedge-quarter": {
+  "details": [
+   {
+    "name": "Why adventurers come",
+    "text": "Heists, smuggling, and quiet meetings far from the watchful towers of the center."
+   }
+  ],
+  "summary": "A quiet residential and trade quarter of Sharn where secrets move behind respectable doors.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "district"
+  ]
+ },
+ "overlords": {
+  "details": [
+   {
+    "name": "The known three",
+    "text": "Bel Shalor the Shadow in the Flame whispers corruption in Flamekeep; Rak Tulkhesh the Rage of War feeds on hatred; Sul Khatesh the Keeper of Secrets hoards ruinous lore."
+   },
+   {
+    "name": "Native celestials",
+    "text": "The couatl sacrificed themselves to bind the Overlords; their remnant, the Silver Flame, needs mortal champions."
+   }
+  ],
+  "summary": "Bound fiend-gods of Khyber, the ultimate evils behind rakshasa schemes; only couatl sacrifice and mortal heroes hold them.",
+  "tags": [
+   "eberron",
+   "fiends",
+   "history"
+  ]
+ },
+ "path-of-light": {
+  "details": [
+   {
+    "name": "The kalashtar",
+    "text": "Kalashtar monks and soulknives resist the Dreaming Dark, lighting the way for a future turn of the age."
+   }
+  ],
+  "summary": "The kalashtar faith of Adar: disciplined meditation and light warring spiritually against the Dreaming Dark.",
+  "tags": [
+   "eberron",
+   "religion",
+   "kalashtar"
+  ]
+ },
+ "pulp-adventure": {
+  "details": [
+   {
+    "name": "At the table",
+    "text": "Cliffhangers, airship chases, and two-fisted exploration in Xen'drik ruins and lightning-rail heists."
+   }
+  ],
+  "summary": "Eberron's core adventure style: fast pulp action, daring exploration, and cliffhanger heroics.",
+  "tags": [
+   "eberron",
+   "tone"
+  ]
+ },
+ "queen-aurala": {
+  "details": [
+   {
+    "name": "The dream of Galifar",
+    "text": "Aurala has never abandoned reuniting Galifar under her rule, and her spies, the Royal Eyes, work toward it."
+   }
+  ],
+  "summary": "Just and ambitious queen of Aundair who still dreams of reuniting Galifar beneath her crown.",
+  "tags": [
+   "eberron",
+   "npc",
+   "aundair"
+  ]
+ },
+ "riedra": {
+  "details": [
+   {
+    "name": "The Inspired",
+    "text": "God-king vessels of Dreaming Dark quori rule with psychic might and besiege Adar's kalashtar."
+   },
+   {
+    "name": "Adventure hooks",
+    "text": "Defy psychic overlords, defend a mountain monastery, or shatter a dream-controlling monolith."
+   }
+  ],
+  "summary": "Sarlonan empire of the Inspired: psychic god-kings ruling a controlled utopia that besieges free Adar.",
+  "tags": [
+   "eberron",
+   "sarlona",
+   "quori"
+  ]
+ },
+ "risia-the-plain-of-ice": {
+  "details": [],
+  "summary": "Counterpart of Fernia: plane of water, winter, and ice, embodying every idea cold can carry.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "sarlona": {
+  "details": [
+   {
+    "name": "Two nations remain",
+    "text": "The empire of Riedra and the mountain sanctuary of Adar, homeland of the kalashtar, locked in endless siege."
+   },
+   {
+    "name": "History",
+    "text": "Cradle of humanity tens of thousands of years old; three colonization waves from Sarlona seeded Khorvaire."
+   }
+  ],
+  "summary": "Ancient cradle of humanity, now split between psychic-ruled Riedra and free Adar.",
+  "tags": [
+   "eberron",
+   "continent"
+  ]
+ },
+ "sharn-above-and-below": {
+  "details": [
+   {
+    "name": "Skyway",
+    "text": "Cloud palaces and sky docks of the ultra-rich floating above the highest towers."
+   },
+   {
+    "name": "The Cogs",
+    "text": "The furnace depths: foundries, warforged laborers, cults, and gates to things best left buried."
+   }
+  ],
+  "summary": "Sharn's extremes: the floating luxury of Skyway above and the industrial hell of the Cogs below.",
+  "tags": [
+   "eberron",
+   "sharn"
+  ]
+ },
+ "sharn-city-of-towers": {
+  "details": [
+   {
+    "name": "Powers",
+    "text": "The Twelve, the houses, the Citadel, the criminal syndicates, and Morgrave all pull the city's strings."
+   },
+   {
+    "name": "Population",
+    "text": "About 210,000 souls: a third human, a sixth dwarf, and every other Khorvaire people mixed in."
+   }
+  ],
+  "summary": "Khorvaire's greatest city: a towering vertical metropolis of commerce, crime, and intrigue in Breland.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "settlement"
+  ]
+ },
+ "shavarath-the-battleground": {
+  "details": [],
+  "summary": "The eternal battlefield plane where archon and devil armies assert their struggle mirrors good and evil across reality.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "silver-flame": {
+  "details": [
+   {
+    "name": "The Church",
+    "text": "Based in Thrane under eleven-year-old Keeper Jaela Daran; paladins and inquisitors hunt lycanthropes, undead, and overlord cults."
+   },
+   {
+    "name": "Zeal and schism",
+    "text": "Crusading past and puritan wings embarrass moderates, but the Flame's light genuinely burns fiends."
+   }
+  ],
+  "summary": "The crusading church of the Silver Flame binding a couatl sacrifice; zealous Thrane guardians against fiends and undead.",
+  "tags": [
+   "eberron",
+   "religion"
+  ]
+ },
+ "sora-kell": {
+  "details": [
+   {
+    "name": "The three",
+    "text": "Sora Maenya, Sora Katra, and Sora Teraza: warlord, enchanter, and oracle whose combined will no warlord defies."
+   }
+  ],
+  "summary": "The three hag queens of Droaam whose combined might founded a monstrous nation.",
+  "tags": [
+   "eberron",
+   "npc",
+   "droaam"
+  ]
+ },
+ "sovereign-host": {
+  "details": [
+   {
+    "name": "The Nine",
+    "text": "Arawai, Aureon, Balinor, Boldrei, Dol Arrah, Dol Dorn, Kol Korran, Olladra, and Onatar: patrons of civilization's pillars."
+   },
+   {
+    "name": "Worship",
+    "text": "Omnipresent but distant gods felt in every craft and battle; Vassals see triumphs as the Host's hand, never expecting avatars."
+   }
+  ],
+  "summary": "The dominant faith of the Five Nations: nine omnipresent Sovereigns guiding civilization, worshipped through daily devotion.",
+  "tags": [
+   "eberron",
+   "religion"
+  ]
+ },
+ "starting-points": {
+  "details": [
+   {
+    "name": "The three",
+    "text": "Callestan's gritty streets, Clifftop's adventurer halls, and Morgrave's funded expeditions offer ready campaign launches."
+   }
+  ],
+  "summary": "Ready-made campaign launches across Sharn's districts, matching party style to starting neighborhood.",
+  "tags": [
+   "eberron",
+   "sharn"
+  ]
+ },
+ "stormreach": {
+  "details": [
+   {
+    "name": "Powers",
+    "text": "Dragonmarked houses, Storm Lords, and giant-ruin prospectors share an uneasy frontier peace."
+   }
+  ],
+  "summary": "Xen'drik's gateway port: a rough colonial city serving prospectors, houses, and treasure hunters.",
+  "tags": [
+   "eberron",
+   "xendrik",
+   "settlement"
+  ]
+ },
+ "syrania-the-azure-sky": {
+  "details": [
+   {
+    "name": "The Immeasurable Market",
+    "text": "Syrania's extraplanar bazaar draws merchants from across reality in times of peace."
+   },
+   {
+    "name": "Sharn's foundation",
+    "text": "A Syrania manifest zone holds Sharn's towers aloft, the secret of the City of Towers."
+   }
+  ],
+  "summary": "Plane of peace, commerce, and clear skies whose manifest zone lifts Sharn's towers.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "thelanis-the-faerie-court": {
+  "details": [
+   {
+    "name": "Reaching it",
+    "text": "One of the easiest planes to reach; unwary travelers blunder into stories and owe the telling a price."
+   }
+  ],
+  "summary": "The plane of story and fey, Eberron's Feywild, where tales come alive and heroes stray inside.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "things-to-do-in-sharn": {
+  "details": [
+   {
+    "name": "Downtime and trouble",
+    "text": "Shopping, patronage, research, and carousing all lead to hooks; Sharn never lets heroes rest."
+   }
+  ],
+  "summary": "Downtime and diversion in the City of Towers: every pleasure and errand hides an adventure hook.",
+  "tags": [
+   "eberron",
+   "sharn"
+  ]
+ },
+ "thrane": {
+  "details": [
+   {
+    "name": "Rule and faith",
+    "text": "A theocracy under child Keeper Jaela Daran; the Silver Flame is law, zeal, and Silver Crusade memory."
+   },
+   {
+    "name": "Characters",
+    "text": "Devout paladins, inquisitors, and crusaders; Thranes wrestle with zeal, guilt, and righteous purpose."
+   }
+  ],
+  "summary": "The theocracy of the Silver Flame: devout, crusading, and ruled through a child Keeper.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "trust-of-zilargo": {
+  "details": [
+   {
+    "name": "Methods",
+    "text": "Blackmail files, staged accidents, and smiling inquisitives; the Trust knows what you did."
+   }
+  ],
+  "summary": "Zilargo's secret police of gnome inquisitives: blackmail, spies, and order behind a smiling face.",
+  "tags": [
+   "eberron",
+   "faction",
+   "zilargo"
+  ]
+ },
+ "undying-court": {
+  "details": [
+   {
+    "name": "The deathless",
+    "text": "Ancestor-heroes sustained by Irian light and living devotion counsel Aerenal; their agents destroy Mabar undead."
+   }
+  ],
+  "summary": "Aerenal's council of deathless ancestors: the good necromancy of Irian light and living devotion.",
+  "tags": [
+   "eberron",
+   "religion",
+   "aerenal"
+  ]
+ },
+ "valenar": {
+  "details": [
+   {
+    "name": "Rule and faith",
+    "text": "Warclan patron-ancestors are worshipped through emulation; elven cavalry serve as mercenaries while raiding rivals."
+   },
+   {
+    "name": "Characters",
+    "text": "Elven warriors bonded to patron ancestors, seeking glory to honor past and future incarnations."
+   }
+  ],
+  "summary": "Elven warrior realm of ancestor-worshipping cavalry clans holding the southeastern steppes.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "war-of-the-mark": {
+  "details": [
+   {
+    "name": "Halas Tarkanan",
+    "text": "The aberrant tyrant whose defeat ended the war; his name lives on in Sharn's criminal house."
+   }
+  ],
+  "summary": "The ancient purge in which the dragonmarked houses destroyed aberrant bearers and their warlord.",
+  "tags": [
+   "eberron",
+   "dragonmark",
+   "history"
+  ]
+ },
+ "wandslingers": {
+  "details": [
+   {
+    "name": "At the table",
+    "text": "Wandslingers give Eberron its arcane gunslingers: quick-draw spell duels on lightning rails and tower bridges."
+   }
+  ],
+  "summary": "Arcane duelists and battle-casters for hire, Eberron's answer to gunslingers with wands instead of six-guns.",
+  "tags": [
+   "eberron",
+   "magic",
+   "culture"
+  ]
+ },
+ "xoriat-the-realm-of-madness": {
+  "details": [
+   {
+    "name": "The daelkyr",
+    "text": "Alien lords who invaded long ago, were bound by Gatekeepers, and still breed aberrations from Khyber's dark."
+   }
+  ],
+  "summary": "The alien plane of madness whose daelkyr lords broke reality and still spawn aberrations.",
+  "tags": [
+   "eberron",
+   "plane"
+  ]
+ },
+ "zilargo": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "The Triumvirate rules with the Trust's secret eyes; Korranberg's libraries and elemental binders lead the world."
+   },
+   {
+    "name": "Characters",
+    "text": "Gnome PCs: curious scholars, spies, and binders backed by libraries, alchemy, and blackmail."
+   }
+  ],
+  "summary": "Gnome homeland of libraries, alchemy, elemental binding, and the smiling secret police called the Trust.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "the-last-war": {
+  "details": [
+   {
+    "name": "The price",
+    "text": "A century of shifting alliances, siege magic, warforged soldiers, and Karrnathi undead, ending only when the Mourning terrified all sides."
+   },
+   {
+    "name": "Adventuring the war",
+    "text": "Veterans, spies, and war criminals walk the peace; old battlefields, debts, and living spells remain."
+   }
+  ],
+  "summary": "A century-long war of succession after Galifar's collapse that shattered armies and ended with the Day of Mourning.",
+  "tags": [
+   "eberron",
+   "history"
+  ]
+ },
+ "the-mourning": {
+  "details": [
+   {
+    "name": "The Day of Mourning",
+    "text": "On 20 Olarune 994 YK a grey mist swallowed Cyre; all inside died or changed, and the land has stayed wrong ever since."
+   },
+   {
+    "name": "Theories",
+    "text": "Escaped Cannith superweapon, broken prophecy, overlord stirring: no explanation is proven, and nations fear a second Mourning."
+   }
+  ],
+  "summary": "The apocalyptic grey mist that devoured Cyre in 994 YK and shocked the nations into ending the Last War.",
+  "tags": [
+   "eberron",
+   "history"
+  ]
+ },
+ "there-s-a-place-for-it-in-eberron": {
+  "details": [
+   {
+    "name": "The rule",
+    "text": "If it exists in D&D it has a place in Eberron, reskinned to fit: exotic monsters become Dragon Below horrors or distant-land wonders."
+   }
+  ],
+  "summary": "Eberron's conversion rule: every D&D monster and option fits somewhere, remixed into prophecy, planes, or far lands.",
+  "tags": [
+   "eberron",
+   "tone"
+  ]
+ },
+ "king-boranel": {
+  "details": [
+   {
+    "name": "The succession question",
+    "text": "Boranel's children have yet to prove themselves, and a growing movement wants an elected ruler to replace the crown when he passes."
+   }
+  ],
+  "summary": "Popular warrior-king of Breland, celebrated for Last War exploits, ruling alongside an elected parliament.",
+  "tags": [
+   "eberron",
+   "npc",
+   "breland"
+  ]
+ },
+ "the-demon-wastes": {
+  "details": [
+   {
+    "name": "Peoples",
+    "text": "Carrion Tribes of demon-worshipping barbarians, the Ghaash'kala orc exiles hunting fiends, and wandering horrors."
+   },
+   {
+    "name": "Characters",
+    "text": "Demon Wastes PCs are strangers to civilization with survival skills, or sworn fiend-hunters with grim purpose."
+   }
+  ],
+  "summary": "Blasted land of lava, pestilence, and bound fiends, home to demon cults and the fiend-hunting Ghaash'kala orcs.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "region"
+  ]
+ },
+ "the-eldeen-reaches": {
+  "details": [
+   {
+    "name": "Sects and faith",
+    "text": "Wardens of the Wood guard the woods; the Ashbound hate arcane magic, the Children of Winter embrace death's cycle, the Greensingers revel with the fey."
+   },
+   {
+    "name": "Characters",
+    "text": "Druid and ranger PCs from shifter tribes and human hamlets, wary of cities and dragonmarked meddling."
+   }
+  ],
+  "summary": "Woodland realm of druid sects, shifters, and rangers defending the Towering Wood against arcane and extraplanar threats.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "king-kaius-iii": {
+  "details": [
+   {
+    "name": "The succession riddle",
+    "text": "Some whisper the king who treats with Aundair is not Kaius III but his vampire ancestor Kaius I wearing the crown's face."
+   }
+  ],
+  "summary": "Young king of Karrnath ruling a grim militarist nation while rumors whisper he is his undead grandsire.",
+  "tags": [
+   "eberron",
+   "npc",
+   "karrnath"
+  ]
+ },
+ "the-lhazaar-principalities": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "No king rules; pirate princes and merchant admirals hold rival ports, united only against outsiders."
+   },
+   {
+    "name": "Characters",
+    "text": "Sailors, pirates, and traders at home on deck; Lhazaar PCs chase horizons and rich prizes."
+   }
+  ],
+  "summary": "A loose confederacy of pirate princes and sea traders ruling the eastern seas and island ports.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "the-mror-holds": {
+  "details": [
+   {
+    "name": "Rule",
+    "text": "Iron Council of clan lords; Kol Korran is honored and wealth is virtue among the dwarf clans."
+   },
+   {
+    "name": "Characters",
+    "text": "Exiled clan heirs, bounty hunters, and mercenaries proud of clan, gold, and grudges."
+   }
+  ],
+  "summary": "Dwarf clan confederacy of mines, mercenaries, and bankers beneath the Ironroot Mountains.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "q-barra": {
+  "details": [
+   {
+    "name": "Rule and peoples",
+    "text": "A struggling frontier colony of settlers, Lhazaar refugees, dragonborn, and lizardfolk around Newthrone."
+   },
+   {
+    "name": "Characters",
+    "text": "Frontiersmen, dragonborn exiles, and idealists building a nation in a hostile jungle."
+   }
+  ],
+  "summary": "A young jungle frontier of settlers and dragonborn clinging to hope around the colony of Newthrone.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "the-shadow-marches": {
+  "details": [
+   {
+    "name": "Peoples and faith",
+    "text": "Orc Gatekeeper druids bind the daelkyr; human clans traffic with aberrations; Cults of the Dragon Below fester."
+   },
+   {
+    "name": "Characters",
+    "text": "Gatekeeper druids, swamp guides, and investigators holding back horrors the world forgot."
+   }
+  ],
+  "summary": "Orc-druid swamplands guarding bound daelkyr above, drug and artifact smuggling below.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "the-talenta-plains": {
+  "details": [
+   {
+    "name": "The halflings",
+    "text": "Dinosaur-riding nomads following the Spirits of the Past; Gatherhold gathers the tribes in uneasy peace."
+   },
+   {
+    "name": "Characters",
+    "text": "Halfling barbarians, rangers, and dinosaur riders loyal to tribe and ancestor-spirit."
+   }
+  ],
+  "summary": "Sea of grass roamed by halfling dinosaur-riding nomads honoring ancestor spirits.",
+  "tags": [
+   "eberron",
+   "khorvaire",
+   "nation"
+  ]
+ },
+ "the-magical-economy": {
+  "details": [
+   {
+    "name": "Dragonshards",
+    "text": "Eberron, Siberys, and Khyber shards fuel foci, airships, and experiments; Siberys shards from Xen'drik are dearest."
+   },
+   {
+    "name": "Houses and guilds",
+    "text": "The dragonmarked houses monopolize transport, healing, messages, and making, shaping prices and politics."
+   }
+  ],
+  "summary": "An economy built on dragonshards, bound elementals, and dragonmarked guild monopolies over travel, word, and work.",
+  "tags": [
+   "eberron",
+   "economy",
+   "magic"
+  ]
+ },
+ "the-chamber": {
+  "details": [
+   {
+    "name": "The Prophecy",
+    "text": "Chamber agents nudge events to fulfill favorable readings of the Draconic Prophecy, even when mortals pay the price."
+   }
+  ],
+  "summary": "A hidden conspiracy of dragons and their agents shaping history to serve the Draconic Prophecy.",
+  "tags": [
+   "eberron",
+   "faction",
+   "dragons"
+  ]
+ },
+ "xen-drik": {
+  "details": [
+   {
+    "name": "Dangers and peoples",
+    "text": "Savage giants, enigmatic drow, and warped space-time guard the richest Siberys dragonshard fields."
+   },
+   {
+    "name": "Stormreach",
+    "text": "The port of Stormreach serves house colonies and prospectors; the Last War's end fuels new exploration."
+   }
+  ],
+  "summary": "Fallen giant continent of warped magic, savage giants, drow, and the richest dragonshards on Eberron.",
+  "tags": [
+   "eberron",
+   "continent"
+  ]
+ },
+ "the-twelve": {
+  "details": [
+   {
+    "name": "Purpose",
+    "text": "Neutral ground for rival houses to share research, settle disputes, and face threats like aberrants together."
+   }
+  ],
+  "summary": "The neutral council of the dragonmarked houses, funding shared research beyond house rivalries.",
+  "tags": [
+   "eberron",
+   "dragonmarked-house",
+   "organization"
+  ]
+ },
+ "the-shape-of-sharn": {
+  "details": [
+   {
+    "name": "Verticality",
+    "text": "Upper wards touch the sky, middle wards do the work, lower wards drown in shadow; wealth rises with altitude."
+   },
+   {
+    "name": "The foundation",
+    "text": "Core towers grown from bedrock hold the city up; below them the Cogs furnace-district burns day and night."
+   }
+  ],
+  "summary": "A mile-high vertical city of towers held aloft by a Syrania manifest zone, from shining Skyway to the sunless Cogs.",
+  "tags": [
+   "eberron",
+   "sharn"
+  ]
+ },
+ "tavick-s-landing-quarter": {
+  "details": [
+   {
+    "name": "Why adventurers come",
+    "text": "Lower-ward grit: Callestan starts, Terminus lightning-rail station, and the descent toward the Cogs."
+   }
+  ],
+  "summary": "Sharn's working quarter of rail stations, lower wards, and starting-point grit.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "district"
+  ]
+ },
+ "the-tyrants": {
+  "details": [
+   {
+    "name": "Methods",
+    "text": "Changeling infiltration, blackmail, and murder wearing trusted faces across the towers."
+   }
+  ],
+  "summary": "A changeling-led criminal cabal of doubles and whisperers haunting Sharn's high society.",
+  "tags": [
+   "eberron",
+   "sharn",
+   "crime"
+  ]
+ }
+}

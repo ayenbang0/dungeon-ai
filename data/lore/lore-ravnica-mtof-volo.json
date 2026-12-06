@@ -1,0 +1,2860 @@
+{
+ "unit": "lore-ravnica-mtof-volo",
+ "category": "lore",
+ "books": [
+  "guildmasters-guide-to-ravnica",
+  "mordenkainen-s-tome-of-foes",
+  "volo-s-guide-to-monsters",
+  "elemental-evil-player-s-companion",
+  "dungeon-master-s-guide",
+  "the-tortle-package"
+ ],
+ "expected": [
+  "Asmodeus",
+  "Aurelia",
+  "Azorius Senate",
+  "Baalzebul",
+  "Baphomet",
+  "Beholders",
+  "Beneath the Streets",
+  "Borborygmos",
+  "Boros Legion",
+  "Cult of Rakdos",
+  "Dangwaru",
+  "Demogorgon",
+  "Dispater",
+  "Dwarven Religion",
+  "Elemental Evil",
+  "Fierna and Belial",
+  "Fraz-Urb'luu",
+  "Geryon",
+  "Giants of the Realms",
+  "Glasya",
+  "Gnolls",
+  "Gnome Gods",
+  "Gnomes",
+  "Goblinoids",
+  "Gods and Pantheons",
+  "Golgari Swarm",
+  "Graz'zt",
+  "Gruul Clans",
+  "Guild-Based Adventures",
+  "Hags",
+  "Halfling Gods",
+  "Halflings",
+  "History of Ravnica",
+  "House Dimir",
+  "Imix",
+  "Isperia the Infallible",
+  "Izzet League",
+  "Jarad vod Savo",
+  "Juiblex",
+  "Kobolds",
+  "Krenko's Way",
+  "Lazav",
+  "Levistus",
+  "Life in the Big City",
+  "Living in Reverie",
+  "Mammon",
+  "Mephistopheles",
+  "Mind Flayers",
+  "Niv-Mizzet",
+  "Ogremoch",
+  "Olhydra",
+  "Orcs",
+  "Orcus",
+  "Orzhov Syndicate",
+  "Planeswalkers on Ravnica",
+  "Precinct Five",
+  "Precinct Four",
+  "Precinct One",
+  "Precinct Six",
+  "Precinct Three",
+  "Precinct Two",
+  "Rakdos",
+  "Ravnica, City of Guilds",
+  "Selesnya Conclave",
+  "Sigil, the City of Doors",
+  "Simic Combine",
+  "The Abyss",
+  "The Astral Plane",
+  "The Blood War",
+  "The Deep Roots of War",
+  "The Drow",
+  "The Duergar",
+  "The Elven Diaspora",
+  "The Ethereal Plane",
+  "The Feywild",
+  "The Gith and Their Endless War",
+  "The Githyanki",
+  "The Githzerai",
+  "The Guildpact",
+  "The Inner Planes",
+  "The Material Plane",
+  "The Multiverse",
+  "The Nine Hells",
+  "The Obzedat",
+  "The Outer Planes",
+  "The Raven Queen and the Shadar-kai",
+  "The Seldarine",
+  "The Shadowfell",
+  "The Snout of Omgar",
+  "The Tenth District",
+  "Tortle Customs and Beliefs",
+  "Tortle Guides",
+  "Trostani",
+  "Yan-C-Bin",
+  "Yeenoghu",
+  "Yuan-ti",
+  "Zariel",
+  "Zegana",
+  "Zuggtmoy"
+ ],
+ "entries": [
+  {
+   "id": "asmodeus",
+   "name": "Asmodeus",
+   "kind": "deity",
+   "setting": "general",
+   "summary": "Supreme archdevil of the Nine Hells, a patient schemer who harvests mortal souls to win the Blood War.",
+   "details": [
+    {
+     "name": "Lord of the Nine",
+     "text": "Asmodeus rules the Hells from Nessus, scheming to dominate the cosmos through contracts."
+    },
+    {
+     "name": "The Ruby Rod",
+     "text": "He wields godlike power yet plays the Blood War patiently, corrupting mortals by the thousand."
+    }
+   ],
+   "tags": [
+    "archdevil",
+    "asmodeus",
+    "hells"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 10
+   },
+   "also": []
+  },
+  {
+   "id": "aurelia",
+   "name": "Aurelia",
+   "kind": "npc",
+   "setting": "ravnica",
+   "summary": "Archangel Aurelia commands the Boros Legion, embodying righteous fury and martial honor.",
+   "details": [
+    {
+     "name": "Warleader",
+     "text": "Archangel Aurelia leads the Boros as guildmaster, a paragon of righteous war and honor."
+    }
+   ],
+   "tags": [
+    "boros",
+    "angel",
+    "guildmaster"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 39
+   },
+   "also": []
+  },
+  {
+   "id": "azorius-senate",
+   "name": "Azorius Senate",
+   "kind": "faction",
+   "setting": "ravnica",
+   "summary": "Ravnica's lawmakers and judges, the Azorius Senate maintains order through exhaustive legislation and magical enforcement.",
+   "details": [
+    {
+     "name": "Function",
+     "text": "The Azorius write and enforce Ravnica's laws, staffing courts, prisons, and legislative chambers."
+    },
+    {
+     "name": "Structure",
+     "text": "Led by the sphinx Isperia, organized into strict hierarchies of judges, advocates, and arresters."
+    },
+    {
+     "name": "Reputation",
+     "text": "Seen as aloof bureaucrats; their magic binds lawbreakers and stalls foes in legal procedure."
+    }
+   ],
+   "tags": [
+    "azorius",
+    "law",
+    "guild"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 32
+   },
+   "also": []
+  },
+  {
+   "id": "baalzebul",
+   "name": "Baalzebul",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Fallen archdevil of lies and envy, Baalzebul schemes from Maladomini in debased slug form.",
+   "details": [
+    {
+     "name": "The Slug Archduke",
+     "text": "Cursed into slug form, Baalzebul rules Maladomini and plots obsessively to regain favor."
+    },
+    {
+     "name": "Cult",
+     "text": "His mortal cultists envy the successful and corrupt them through lies and flattery."
+    }
+   ],
+   "tags": [
+    "archdevil",
+    "baalzebul",
+    "lies"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 16
+   },
+   "also": []
+  },
+  {
+   "id": "baphomet",
+   "name": "Baphomet",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Bestial demon lord of labyrinths and slaughter, patron of minotaurs and the hunt-maddened.",
+   "details": [
+    {
+     "name": "The Horned King",
+     "text": "Bestial demon lord of mazes and savagery, worshipped by minotaurs and gnolls."
+    },
+    {
+     "name": "The Endless Maze",
+     "text": "His abyssal layer traps victims in labyrinths where his cults hunt them."
+    }
+   ],
+   "tags": [
+    "demon-lord",
+    "baphomet",
+    "maze"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 28
+   },
+   "also": []
+  },
+  {
+   "id": "beholders",
+   "name": "Beholders",
+   "kind": "creature-lore",
+   "setting": "forgotten-realms",
+   "summary": "Paranoid floating tyrants whose dreams spawn kin and whose eyes unmake armies.",
+   "details": [
+    {
+     "name": "Dreams Made Real",
+     "text": "Each beholder believes itself the perfect form and dreams lesser beholders into being."
+    },
+    {
+     "name": "Paranoia",
+     "text": "Its alien mind plots against imagined betrayals while its eye rays disintegrate real foes."
+    },
+    {
+     "name": "Lairs",
+     "text": "Vertical labyrinths of traps, charmed minions, and trophies guard its lonely throne."
+    }
+   ],
+   "tags": [
+    "beholders",
+    "aberrations",
+    "volo"
+   ],
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 6
+   },
+   "also": []
+  },
+  {
+   "id": "beneath-the-streets",
+   "name": "Beneath the Streets",
+   "kind": "location",
+   "setting": "ravnica",
+   "summary": "Below Ravnica's streets lies a lightless underworld of sewers, ruins, and Golgari warrens few dare explore.",
+   "details": [
+    {
+     "name": "The Undercity",
+     "text": "Sewers, Oceti Sakina? No: ancient ruins, Golgari tunnels, and forgotten wards honeycomb the depths."
+    },
+    {
+     "name": "Dangers",
+     "text": "Monsters, deserters, and guild secrets hide below; few patrols venture far down."
+    }
+   ],
+   "tags": [
+    "undercity",
+    "underground",
+    "ravnica"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 100
+   },
+   "also": []
+  },
+  {
+   "id": "borborygmos",
+   "name": "Borborygmos",
+   "kind": "npc",
+   "setting": "ravnica",
+   "summary": "Ancient cyclops warlord of the Gruul Clans, personifying untamed rage against civilization.",
+   "details": [
+    {
+     "name": "Alpha of the Clans",
+     "text": "Ancient cyclops Borborygmos unites the Gruul through raw rage and contempt for civilization."
+    }
+   ],
+   "tags": [
+    "gruul",
+    "cyclops",
+    "guildmaster"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 59
+   },
+   "also": []
+  },
+  {
+   "id": "boros-legion",
+   "name": "Boros Legion",
+   "kind": "faction",
+   "setting": "ravnica",
+   "summary": "Ravnica's militant righteous army, the Boros Legion enforces justice with angelic zeal and disciplined soldiers.",
+   "details": [
+    {
+     "name": "Function",
+     "text": "The Boros serve as Ravnica's standing army, police, and righteous crusaders against disorder."
+    },
+    {
+     "name": "Structure",
+     "text": "Angels command humans, minotaurs, and goblins in disciplined garrisons across the districts."
+    },
+    {
+     "name": "Belief",
+     "text": "They hold that righteous force justly wielded protects the innocent and redeems the wielder."
+    }
+   ],
+   "tags": [
+    "boros",
+    "army",
+    "justice"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 38
+   },
+   "also": []
+  },
+  {
+   "id": "cult-of-rakdos",
+   "name": "Cult of Rakdos",
+   "kind": "faction",
+   "setting": "ravnica",
+   "summary": "A murder-carnival cult worshipping the demon Rakdos through spectacle, hedonism, and gleeful violence.",
+   "details": [
+    {
+     "name": "Function",
+     "text": "The Rakdos stage bloody carnivals and performances that blend entertainment with murder."
+    },
+    {
+     "name": "Structure",
+     "text": "The demon Rakdos sleeps mostly, waking to revel; his cultists crave spectacle, pain, and applause."
+    },
+    {
+     "name": "Role",
+     "text": "They provide the city's dark amusement and a violent outlet other guilds quietly tolerate."
+    }
+   ],
+   "tags": [
+    "rakdos",
+    "cult",
+    "entertainment"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 77
+   },
+   "also": []
+  },
+  {
+   "id": "dangwaru",
+   "name": "Dangwaru",
+   "kind": "location",
+   "setting": "forgotten-realms",
+   "summary": "A fallen seaside palace of the Snout, holy ruin and proving ground of young tortles.",
+   "details": [
+    {
+     "name": "The Palace",
+     "text": "A ruined cliffside palace built for a sea goddess, now monster-haunted and overgrown."
+    },
+    {
+     "name": "Rite",
+     "text": "Young tortles brave its halls as a rite of passage; few return unchanged."
+    }
+   ],
+   "tags": [
+    "dangwaru",
+    "ruin",
+    "snout"
+   ],
+   "source": {
+    "book": "the-tortle-package",
+    "page": 8
+   },
+   "also": []
+  },
+  {
+   "id": "demogorgon",
+   "name": "Demogorgon",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Two-headed self-proclaimed Prince of Demons, whose gaze and cults spread madness and ruin.",
+   "details": [
+    {
+     "name": "Prince of Demons",
+     "text": "Two-headed Demogorgon claims the title of greatest demon, driving followers mad."
+    },
+    {
+     "name": "Gaping Maw",
+     "text": "His twin heads scheme against each other even as his cults drown worlds in madness."
+    }
+   ],
+   "tags": [
+    "demon-lord",
+    "demogorgon",
+    "madness"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 28
+   },
+   "also": []
+  },
+  {
+   "id": "dispater",
+   "name": "Dispater",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Paranoid archdevil of the iron city Dis, master of fortification and cautious schemes.",
+   "details": [
+    {
+     "name": "Iron Duke",
+     "text": "Paranoid archdevil Dispater rules Dis, the iron city, from his unassailable Iron Tower."
+    },
+    {
+     "name": "Defense",
+     "text": "He trusts no one and fortifies obsessively, yet his cults peddle security to the fearful."
+    }
+   ],
+   "tags": [
+    "archdevil",
+    "dispater",
+    "dis"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 12
+   },
+   "also": []
+  },
+  {
+   "id": "dwarven-religion",
+   "name": "Dwarven Religion",
+   "kind": "other",
+   "setting": "general",
+   "summary": "Dwarves worship Moradin and a clan-focused pantheon that sanctifies craft, courage, and kin.",
+   "details": [
+    {
+     "name": "Moradin",
+     "text": "The Soul-Forger fathers the dwarven gods and teaches creation through patient craft."
+    },
+    {
+     "name": "The Pantheon",
+     "text": "Berronar, Clangeddin, and others each guard a facet of clan life; Abbathor tempts with greed."
+    }
+   ],
+   "tags": [
+    "dwarves",
+    "gods",
+    "moradin"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 73
+   },
+   "also": []
+  },
+  {
+   "id": "elemental-evil",
+   "name": "Elemental Evil",
+   "kind": "other",
+   "setting": "forgotten-realms",
+   "summary": "Ancient cults bent on unleashing elemental princes to drown, burn, and bury the Realms.",
+   "details": [
+    {
+     "name": "The Threat",
+     "text": "Cults of the Elder Elemental Eye summon princes of fire, water, earth, and air."
+    },
+    {
+     "name": "Princes",
+     "text": "Olhydra, Yan-C-Bin, Imix, and Ogremoch each promise devastation through their element."
+    }
+   ],
+   "tags": [
+    "elemental-evil",
+    "cults",
+    "princes"
+   ],
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 2
+   },
+   "also": []
+  },
+  {
+   "id": "fierna-and-belial",
+   "name": "Fierna and Belial",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Co-ruling archdevils of burning Phlegethos, blending seduction, fire, and political corruption.",
+   "details": [
+    {
+     "name": "Co-rulers",
+     "text": "Succubus-like Fierna and schemer Belial jointly rule Phlegethos, flame and manipulation combined."
+    },
+    {
+     "name": "Cult",
+     "text": "Their cultists seduce and corrupt the powerful, trading favors for souls."
+    }
+   ],
+   "tags": [
+    "archdevil",
+    "fierna",
+    "belial"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 13
+   },
+   "also": []
+  },
+  {
+   "id": "fraz-urb-luu",
+   "name": "Fraz-Urb'luu",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Demon lord of deception whose compulsive lies rot the minds of followers and victims alike.",
+   "details": [
+    {
+     "name": "Prince of Deception",
+     "text": "Winged demon lord Fraz-Urb'luu lies pathologically, deluding even himself and his cults."
+    },
+    {
+     "name": "Hollow Plate",
+     "text": "His realm reflects his deceit: everything there is a lie made flesh."
+    }
+   ],
+   "tags": [
+    "demon-lord",
+    "deception",
+    "lies"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 29
+   },
+   "also": []
+  },
+  {
+   "id": "geryon",
+   "name": "Geryon",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Exiled former archdevil, a loyal brute plotting to reclaim his lost station in the Hells.",
+   "details": [
+    {
+     "name": "The Fallen Steward",
+     "text": "Deposed archdevil Geryon, once Asmodeus's herald, plots restoration from exile."
+    },
+    {
+     "name": "Cult",
+     "text": "His few cultists prize loyalty and strength, awaiting their master's return to power."
+    }
+   ],
+   "tags": [
+    "archdevil",
+    "geryon",
+    "exile"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 15
+   },
+   "also": []
+  },
+  {
+   "id": "giants-of-the-realms",
+   "name": "Giants of the Realms",
+   "kind": "creature-lore",
+   "setting": "forgotten-realms",
+   "summary": "Proud hierarchical giantfolk ranked by the ordning, dreaming of their fallen empire Ostoria.",
+   "details": [
+    {
+     "name": "The Ordning",
+     "text": "Giants rank by ordning: storm, cloud, fire, frost, stone, then hill at the bottom."
+    },
+    {
+     "name": "Annam's Children",
+     "text": "They trace all lines to Annam and dream of restoring lost Ostoria."
+    },
+    {
+     "name": "Lairs",
+     "text": "Cloud castles, volcanic forges, and glacial halls each breed distinct customs and threats."
+    }
+   ],
+   "tags": [
+    "giants",
+    "ordning",
+    "ostoria"
+   ],
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 19
+   },
+   "also": []
+  },
+  {
+   "id": "glasya",
+   "name": "Glasya",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Asmodeus's daughter and archdevil of Malbolge, mistress of crime, blackmail, and indulgence.",
+   "details": [
+    {
+     "name": "Princess of Hell",
+     "text": "Asmodeus's daughter Glasya rules Malbolge, weaponizing scam, blackmail, and pampered cruelty."
+    },
+    {
+     "name": "Cult",
+     "text": "Her cultists run criminal networks, trading secrets and ruin with a smile."
+    }
+   ],
+   "tags": [
+    "archdevil",
+    "glasya",
+    "crime"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 15
+   },
+   "also": []
+  },
+  {
+   "id": "gnolls",
+   "name": "Gnolls",
+   "kind": "creature-lore",
+   "setting": "forgotten-realms",
+   "summary": "Demon-spawned hyena raiders whose bottomless hunger scours whole regions clean.",
+   "details": [
+    {
+     "name": "Demonic Hunger",
+     "text": "Gnolls are Yeenoghu's hyena-spawn, driven by an endless supernatural hunger."
+    },
+    {
+     "name": "Packs",
+     "text": "War bands strip lands bare, led by fangs of Yeenoghu and bloated devourers."
+    }
+   ],
+   "tags": [
+    "gnolls",
+    "yeenoghu",
+    "demons"
+   ],
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 33
+   },
+   "also": []
+  },
+  {
+   "id": "gnome-gods",
+   "name": "Gnome Gods",
+   "kind": "other",
+   "setting": "general",
+   "summary": "Garl Glittergold and his burrow-pantheon, guarding gnomekind with wit and hidden ways.",
+   "details": [
+    {
+     "name": "Garl Glittergold",
+     "text": "The watchful protector shields gnomes with trickery, humor, and hidden tunnels."
+    },
+    {
+     "name": "The Others",
+     "text": "Baervan, Segojan, and Urdlen each guard wilderness, earth, and darker hungers."
+    }
+   ],
+   "tags": [
+    "gnomes",
+    "gods",
+    "garl"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 111
+   },
+   "also": []
+  },
+  {
+   "id": "gnomes",
+   "name": "Gnomes",
+   "kind": "culture",
+   "setting": "general",
+   "summary": "Small curious tunnel-folk whose humor, craft, and secrecy keep them safe and delighted.",
+   "details": [
+    {
+     "name": "Burrowers",
+     "text": "Curious, secretive folk of hills and tunnels who prize gems, jokes, and clever craft."
+    },
+    {
+     "name": "Kinds",
+     "text": "Rock, forest, and deep gnomes each hide differently, but all love wonder."
+    }
+   ],
+   "tags": [
+    "gnomes",
+    "culture",
+    "burrows"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 107
+   },
+   "also": []
+  },
+  {
+   "id": "goblinoids",
+   "name": "Goblinoids",
+   "kind": "creature-lore",
+   "setting": "forgotten-realms",
+   "summary": "The conquering goblin host: disciplined hobgoblin legions, sneaky goblins, and brutal bugbears.",
+   "details": [
+    {
+     "name": "Maglubiyet's Host",
+     "text": "Goblins, hobgoblins, and bugbears serve war-god Maglubiyet in brutal legions."
+    },
+    {
+     "name": "War Camps",
+     "text": "Fortified camps forge them into disciplined armies that swallow borderlands."
+    }
+   ],
+   "tags": [
+    "goblinoids",
+    "maglubiyet",
+    "war"
+   ],
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 40
+   },
+   "also": []
+  },
+  {
+   "id": "gods-and-pantheons",
+   "name": "Gods and Pantheons",
+   "kind": "other",
+   "setting": "general",
+   "summary": "How gods, faiths, and pantheons shape worlds and how DMs wield them in play.",
+   "details": [
+    {
+     "name": "Many Gods",
+     "text": "Worlds host overlapping pantheons: racial gods, regional faiths, and cosmic powers."
+    },
+    {
+     "name": "Using Gods",
+     "text": "Dungeon Masters choose which gods answer prayers and what they demand in return."
+    }
+   ],
+   "tags": [
+    "gods",
+    "religion",
+    "cosmology"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 10
+   },
+   "also": []
+  },
+  {
+   "id": "golgari-swarm",
+   "name": "Golgari Swarm",
+   "kind": "faction",
+   "setting": "ravnica",
+   "summary": "Ravnica's undercity nation of rot-farmers and necromancers, turning death and waste into new growth.",
+   "details": [
+    {
+     "name": "Function",
+     "text": "The Golgari manage waste, rot, and the dead, farming the undercity and raising zombie laborers."
+    },
+    {
+     "name": "Structure",
+     "text": "Led by the elf-lich Jarad, shamans and assassins rule a teeming hidden nation below."
+    },
+    {
+     "name": "Belief",
+     "text": "They revere the cycle of life and death: nothing is wasted, everything returns and regrows."
+    }
+   ],
+   "tags": [
+    "golgari",
+    "undercity",
+    "death"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 51
+   },
+   "also": []
+  },
+  {
+   "id": "graz-zt",
+   "name": "Graz'zt",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Charismatic demon lord of seduction and treachery, ruling triple-layered Azzagrat in decadent splendor.",
+   "details": [
+    {
+     "name": "The Dark Prince",
+     "text": "Seductive demon lord Graz'zt rules a triple realm, corrupting through pleasure and decadence."
+    },
+    {
+     "name": "Treachery",
+     "text": "He betrays demon and devil alike, collecting lovers, spies, and triple-crossing schemes."
+    }
+   ],
+   "tags": [
+    "demon-lord",
+    "grazzt",
+    "seduction"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 29
+   },
+   "also": []
+  },
+  {
+   "id": "gruul-clans",
+   "name": "Gruul Clans",
+   "kind": "faction",
+   "setting": "ravnica",
+   "summary": "Savage clans of the wild places, the Gruul rage against civilization and seek to shatter its walls.",
+   "details": [
+    {
+     "name": "Function",
+     "text": "The Gruul are Ravnica's wild raiders, smashing civilization's edges and raiding guild holdings."
+    },
+    {
+     "name": "Structure",
+     "text": "Loose clans of ogres, goblins, and humans follow alpha Borborygmos in primal rites."
+    },
+    {
+     "name": "Belief",
+     "text": "They claim the city is a cage over wild land and seek to tear it down to free nature's fury."
+    }
+   ],
+   "tags": [
+    "gruul",
+    "wild",
+    "raiders"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 58
+   },
+   "also": []
+  },
+  {
+   "id": "guild-based-adventures",
+   "name": "Guild-Based Adventures",
+   "kind": "other",
+   "setting": "ravnica",
+   "summary": "Adventure frameworks for each guild, with missions, complications, and hooks for mixed parties.",
+   "details": [
+    {
+     "name": "Hooks by guild",
+     "text": "Each guild offers missions: Azorius trials, Boros patrols, Dimir secrets, Golgari delves."
+    },
+    {
+     "name": "Complications",
+     "text": "Rival guilds, bystanders, and magic gone wrong complicate every job."
+    },
+    {
+     "name": "Renown",
+     "text": "Success earns guild favor and advancement; failure draws rival attention."
+    }
+   ],
+   "tags": [
+    "adventures",
+    "hooks",
+    "guilds"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 123
+   },
+   "also": []
+  },
+  {
+   "id": "hags",
+   "name": "Hags",
+   "kind": "creature-lore",
+   "setting": "forgotten-realms",
+   "summary": "Coven-bound crones whose ancient curses and bargains rot lives and bloodlines.",
+   "details": [
+    {
+     "name": "Dark Sisterhood",
+     "text": "Hags gather in covens of three, weaving curses that blight families for generations."
+    },
+    {
+     "name": "Kinds",
+     "text": "Night, green, sea, and bheur hags each haunt different wilds with distinct cruelties."
+    },
+    {
+     "name": "Lairs",
+     "text": "Twisted huts and fey crossings hide their bargains, sacrifices, and stolen children."
+    }
+   ],
+   "tags": [
+    "hags",
+    "covens",
+    "fey"
+   ],
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 52
+   },
+   "also": []
+  },
+  {
+   "id": "halfling-gods",
+   "name": "Halfling Gods",
+   "kind": "other",
+   "setting": "general",
+   "summary": "A warm hearth-pantheon led by Yondalla, blessing halfling home, luck, and community.",
+   "details": [
+    {
+     "name": "Yondalla",
+     "text": "The Provider shields halflings; her cornucopia promises safety, plenty, and home."
+    },
+    {
+     "name": "The Others",
+     "text": "Arvoreen the defender, Cyrrollalee of fellowship, and Sheela of beauty guide daily life."
+    }
+   ],
+   "tags": [
+    "halflings",
+    "gods",
+    "yondalla"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 103
+   },
+   "also": []
+  },
+  {
+   "id": "halflings",
+   "name": "Halflings",
+   "kind": "culture",
+   "setting": "general",
+   "summary": "Small comfort-loving folk whose luck, loyalty, and unnoticed courage carry them through danger.",
+   "details": [
+    {
+     "name": "Quiet Folk",
+     "text": "Halflings favor comfort, kin, and good cheer, avoiding notice while thriving everywhere."
+    },
+    {
+     "name": "Luck",
+     "text": "Their gods' blessing and sheer pluck see them through dangers that fell greater folk."
+    }
+   ],
+   "tags": [
+    "halflings",
+    "culture",
+    "luck"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 100
+   },
+   "also": []
+  },
+  {
+   "id": "history-of-ravnica",
+   "name": "History of Ravnica",
+   "kind": "history",
+   "setting": "ravnica",
+   "summary": "Ten guilds founded Ravnica under a magical Guildpact; centuries of rivalry, war, and broken peace followed.",
+   "details": [
+    {
+     "name": "The Paruns",
+     "text": "Ten ancient founders signed the original Guildpact, each leading one of the ten guilds."
+    },
+    {
+     "name": "Guildpact eras",
+     "text": "The Living Guildpact later embodied the pact's magic, keeping an uneasy ten-guild peace."
+    },
+    {
+     "name": "Today",
+     "text": "Guild rivalries simmer constantly, erupting into turf wars, coups, and arcane disasters."
+    }
+   ],
+   "tags": [
+    "history",
+    "guildpact",
+    "paruns"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 7
+   },
+   "also": []
+  },
+  {
+   "id": "house-dimir",
+   "name": "House Dimir",
+   "kind": "faction",
+   "setting": "ravnica",
+   "summary": "Ravnica's hidden guild of spies and assassins, secretly puppeteering events while denying its own existence.",
+   "details": [
+    {
+     "name": "Function",
+     "text": "Officially couriers and journalists, secretly Ravnica's spies, assassins, and mind-stealers."
+    },
+    {
+     "name": "Structure",
+     "text": "The shapeshifter Lazav commands hidden cells; few members know the guild's true shape."
+    },
+    {
+     "name": "Methods",
+     "text": "Memory theft, impersonation, and blackmail let them manipulate every other guild unseen."
+    }
+   ],
+   "tags": [
+    "dimir",
+    "spies",
+    "secrets"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 45
+   },
+   "also": []
+  },
+  {
+   "id": "imix",
+   "name": "Imix",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Elemental Prince of Evil Fire, a living inferno worshipped by ash-bringing cultists.",
+   "details": [
+    {
+     "name": "Prince of Fire",
+     "text": "Imix the Fire Lord dreams of a world consumed in endless flame."
+    },
+    {
+     "name": "Cult",
+     "text": "His Eternal Flame cultists burn villages as offerings to their cinder prince."
+    }
+   ],
+   "tags": [
+    "imix",
+    "fire",
+    "prince"
+   ],
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 2
+   },
+   "also": []
+  },
+  {
+   "id": "isperia-the-infallible",
+   "name": "Isperia the Infallible",
+   "kind": "npc",
+   "setting": "ravnica",
+   "summary": "Sphinx supreme judge of the Azorius Senate, ruling Ravnica's law with cold infallible wisdom.",
+   "details": [
+    {
+     "name": "Supreme Judge",
+     "text": "Sphinx Isperia leads the Azorius, dispensing flawless legal judgment from on high."
+    }
+   ],
+   "tags": [
+    "azorius",
+    "sphinx",
+    "guildmaster"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 33
+   },
+   "also": []
+  },
+  {
+   "id": "izzet-league",
+   "name": "Izzet League",
+   "kind": "faction",
+   "setting": "ravnica",
+   "summary": "Mad geniuses of civic magic and reckless experiment, the Izzet League powers Ravnica's infrastructure.",
+   "details": [
+    {
+     "name": "Function",
+     "text": "The Izzet build Ravnica's civic works, roads, sewers, and wild arcane experiments."
+    },
+    {
+     "name": "Structure",
+     "text": "Dragon Niv-Mizzet directs chemisters, engineers, and weird-science mages in rival laboratories."
+    },
+    {
+     "name": "Reputation",
+     "text": "Brilliant and reckless, their experiments explode as often as they enlighten."
+    }
+   ],
+   "tags": [
+    "izzet",
+    "science",
+    "magic"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 64
+   },
+   "also": []
+  },
+  {
+   "id": "jarad-vod-savo",
+   "name": "Jarad vod Savo",
+   "kind": "npc",
+   "setting": "ravnica",
+   "summary": "Undead elven lord of the Golgari Swarm, ruling the undercity's cycle of rot and rebirth.",
+   "details": [
+    {
+     "name": "Elf-Lich Lord",
+     "text": "Jarad rules the Golgari Swarm, slain and reanimated yet still scheming for power."
+    }
+   ],
+   "tags": [
+    "golgari",
+    "lich",
+    "guildmaster"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 52
+   },
+   "also": []
+  },
+  {
+   "id": "juiblex",
+   "name": "Juiblex",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Mindless oozing demon lord, a living sea of slime worshipped by oozes and mad cultists.",
+   "details": [
+    {
+     "name": "The Faceless Lord",
+     "text": "Oozing demon lord Juiblex dreams in slime, barely sentient yet worshipped by oozes."
+    },
+    {
+     "name": "Slime Pits",
+     "text": "His cults dissolve victims into vats, feeding the lord's endless hunger."
+    }
+   ],
+   "tags": [
+    "demon-lord",
+    "juiblex",
+    "ooze"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 30
+   },
+   "also": []
+  },
+  {
+   "id": "kobolds",
+   "name": "Kobolds",
+   "kind": "creature-lore",
+   "setting": "forgotten-realms",
+   "summary": "Trap-digging dragon-worshippers whose cowardice turns to fanatical courage in the pack.",
+   "details": [
+    {
+     "name": "Little Dragons",
+     "text": "Kobolds revere dragons, digging warrens and traps to serve and emulate them."
+    },
+    {
+     "name": "Cunning",
+     "text": "Weak alone, they overwhelm foes with tunnels, ambushes, and fanatical numbers."
+    }
+   ],
+   "tags": [
+    "kobolds",
+    "dragons",
+    "traps"
+   ],
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 63
+   },
+   "also": []
+  },
+  {
+   "id": "krenko-s-way",
+   "name": "Krenko's Way",
+   "kind": "other",
+   "setting": "ravnica",
+   "summary": "Introductory Ravnica adventure where goblin boss Krenko's gang war drags heroes into guild politics.",
+   "details": [
+    {
+     "name": "Premise",
+     "text": "Goblin boss Krenko hires the party, then betrays them; guild agents entangle the fallout."
+    },
+    {
+     "name": "Structure",
+     "text": "A street-level introductory adventure through the Tenth District's gangs and guilds."
+    },
+    {
+     "name": "Villain",
+     "text": "Krenko leads a goblin mob whose ambitions spark gang war in the precincts."
+    }
+   ],
+   "tags": [
+    "adventure",
+    "krenko",
+    "goblins"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 161
+   },
+   "also": []
+  },
+  {
+   "id": "lazav",
+   "name": "Lazav",
+   "kind": "npc",
+   "setting": "ravnica",
+   "summary": "Enigmatic shapeshifter guildmaster of House Dimir, Ravnica's master of secrets and faces.",
+   "details": [
+    {
+     "name": "Master of Faces",
+     "text": "Shapeshifter Lazav leads House Dimir, trading in secrets and stolen identities."
+    }
+   ],
+   "tags": [
+    "dimir",
+    "shapeshifter",
+    "guildmaster"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 50
+   },
+   "also": []
+  },
+  {
+   "id": "levistus",
+   "name": "Levistus",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Archdevil entombed in Stygian ice, scheming through mortal agents to free himself and rise.",
+   "details": [
+    {
+     "name": "Frozen Prince",
+     "text": "Archdevil Levistus, sealed in ice on Stygia, plots through agents while unable to move."
+    },
+    {
+     "name": "Cult",
+     "text": "His cultists offer desperate souls rescue from ruin, at a ruinous price."
+    }
+   ],
+   "tags": [
+    "archdevil",
+    "levistus",
+    "stygia"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 14
+   },
+   "also": []
+  },
+  {
+   "id": "life-in-the-big-city",
+   "name": "Life in the Big City",
+   "kind": "culture",
+   "setting": "ravnica",
+   "summary": "Ordinary Ravnicans live crowded vertical lives under guild rule, amid constant turf wars and wonders.",
+   "details": [
+    {
+     "name": "Daily life",
+     "text": "Citizens live stacked in spires and warrens, relying on guild services for food, water, and safety."
+    },
+    {
+     "name": "Currency",
+     "text": "Zibs and zinos change hands; guild membership shapes work, worship, and status."
+    },
+    {
+     "name": "Dangers",
+     "text": "Guild turf wars, weird science accidents, and undercity horrors threaten ordinary folk."
+    }
+   ],
+   "tags": [
+    "daily-life",
+    "city",
+    "culture"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 8
+   },
+   "also": []
+  },
+  {
+   "id": "living-in-reverie",
+   "name": "Living in Reverie",
+   "kind": "culture",
+   "setting": "general",
+   "summary": "Elven trance-meditation that replaces sleep, steeping elves in memory and long perspective.",
+   "details": [
+    {
+     "name": "Trance",
+     "text": "Elves meditate in reverie instead of sleeping, reliving memories across centuries."
+    },
+    {
+     "name": "Effect",
+     "text": "Reverie shapes elven patience, melancholy, and their strange relationship with time."
+    }
+   ],
+   "tags": [
+    "elves",
+    "trance",
+    "reverie"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 36
+   },
+   "also": []
+  },
+  {
+   "id": "mammon",
+   "name": "Mammon",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Serpentine archdevil of greed ruling swampy Minauros, counting souls as coin.",
+   "details": [
+    {
+     "name": "Lord of Greed",
+     "text": "Serpentine archdevil Mammon rules Minauros, hoarding wealth and buying souls wholesale."
+    },
+    {
+     "name": "Cult",
+     "text": "His cultists preach that gold is virtue and debt is devotion."
+    }
+   ],
+   "tags": [
+    "archdevil",
+    "mammon",
+    "greed"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 13
+   },
+   "also": []
+  },
+  {
+   "id": "mephistopheles",
+   "name": "Mephistopheles",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Cold, brilliant archdevil of Cania and hellfire magic, forever plotting against Asmodeus.",
+   "details": [
+    {
+     "name": "Lord of Hellfire",
+     "text": "Archdevil Mephistopheles rules Cania's frozen hells and masters infernal magic."
+    },
+    {
+     "name": "Rivalry",
+     "text": "He covets Asmodeus's throne and arms his cults with devastating hellfire lore."
+    }
+   ],
+   "tags": [
+    "archdevil",
+    "mephistopheles",
+    "hellfire"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 17
+   },
+   "also": []
+  },
+  {
+   "id": "mind-flayers",
+   "name": "Mind Flayers",
+   "kind": "creature-lore",
+   "setting": "forgotten-realms",
+   "summary": "Brain-devouring illithids rebuilding a lost empire of thralls under their elder brains.",
+   "details": [
+    {
+     "name": "Scourge of Worlds",
+     "text": "Illithids fled a fallen future empire, now scheming to restore dominion over minds."
+    },
+    {
+     "name": "Colonies",
+     "text": "Elder-brain-led colonies enslave thralls, farm brains, and plot across the planes."
+    },
+    {
+     "name": "Ceremorphosis",
+     "text": "Tadpoles hollow out hosts, transforming victims into new mind flayers."
+    }
+   ],
+   "tags": [
+    "mind-flayers",
+    "illithids",
+    "colonies"
+   ],
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 71
+   },
+   "also": []
+  },
+  {
+   "id": "niv-mizzet",
+   "name": "Niv-Mizzet",
+   "kind": "npc",
+   "setting": "ravnica",
+   "summary": "Ancient dragon founder of the Izzet League, a genius whose experiments shape Ravnica's fate.",
+   "details": [
+    {
+     "name": "The Firemind",
+     "text": "Ancient dragon parun Niv-Mizzet founded the Izzet and plots schemes spanning millennia."
+    },
+    {
+     "name": "Ambition",
+     "text": "His intellect rivals gods; he studies the Guildpact itself to transcend it."
+    }
+   ],
+   "tags": [
+    "izzet",
+    "dragon",
+    "guildmaster"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 65
+   },
+   "also": []
+  },
+  {
+   "id": "ogremoch",
+   "name": "Ogremoch",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Elemental Prince of Evil Earth, a mountain of malice worshipped by quake-bringing cultists.",
+   "details": [
+    {
+     "name": "Prince of Earth",
+     "text": "Ogremoch the Stone Tyrant grinds kingdoms beneath avalanches and quakes."
+    },
+    {
+     "name": "Cult",
+     "text": "His Black Earth cultists topple keeps and bury the surface world."
+    }
+   ],
+   "tags": [
+    "ogremoch",
+    "earth",
+    "prince"
+   ],
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 2
+   },
+   "also": []
+  },
+  {
+   "id": "olhydra",
+   "name": "Olhydra",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Elemental Princess of Evil Water, a drowning tide worshipped by flood-bringing cultists.",
+   "details": [
+    {
+     "name": "Princess of Water",
+     "text": "Olhydra the Crushing Wave dreams of drowning the world in endless ocean."
+    },
+    {
+     "name": "Cult",
+     "text": "Her Crushing Wave cultists flood valleys and sacrifice sailors to the deep."
+    }
+   ],
+   "tags": [
+    "olhydra",
+    "water",
+    "princess"
+   ],
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 2
+   },
+   "also": []
+  },
+  {
+   "id": "orcs",
+   "name": "Orcs",
+   "kind": "creature-lore",
+   "setting": "forgotten-realms",
+   "summary": "War-driven tribes bound to Gruumsh's wrath, raiding to prove strength and claim the world.",
+   "details": [
+    {
+     "name": "Godsworn",
+     "text": "Orcs live under Gruumsh's curse, sworn to endless war against elves and all rivals."
+    },
+    {
+     "name": "Strongholds",
+     "text": "Tribal strongholds breed warriors who raid to prove strength and feed the horde."
+    }
+   ],
+   "tags": [
+    "orcs",
+    "gruumsh",
+    "tribes"
+   ],
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 82
+   },
+   "also": []
+  },
+  {
+   "id": "orcus",
+   "name": "Orcus",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Demon lord of undeath whose cults raise graveyards into armies under his skeletal wand.",
+   "details": [
+    {
+     "name": "Prince of Undeath",
+     "text": "Bloated demon lord Orcus promises eternal unlife, commanding legions of undead."
+    },
+    {
+     "name": "Thanatos",
+     "text": "His wand slays and raises; his cults empty graveyards into armies."
+    }
+   ],
+   "tags": [
+    "demon-lord",
+    "orcus",
+    "undeath"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 30
+   },
+   "also": []
+  },
+  {
+   "id": "orzhov-syndicate",
+   "name": "Orzhov Syndicate",
+   "kind": "faction",
+   "setting": "ravnica",
+   "summary": "A corrupt church-bank of ghosts and oligarchs, the Orzhov Syndicate owns Ravnica's debts and souls.",
+   "details": [
+    {
+     "name": "Function",
+     "text": "The Orzhov are Ravnica's bankers, lenders, and debt-collectors, trading in coin and souls."
+    },
+    {
+     "name": "Structure",
+     "text": "Ghostly oligarchs and pontiffs bind debtors with contracts that outlast death itself."
+    },
+    {
+     "name": "Reputation",
+     "text": "Pious and predatory, they sell salvation while chaining families in eternal debt."
+    }
+   ],
+   "tags": [
+    "orzhov",
+    "debt",
+    "church"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 71
+   },
+   "also": []
+  },
+  {
+   "id": "planeswalkers-on-ravnica",
+   "name": "Planeswalkers on Ravnica",
+   "kind": "other",
+   "setting": "ravnica",
+   "summary": "Wandering planeswalkers, including the Living Guildpact, entangle Ravnica in multiversal schemes.",
+   "details": [
+    {
+     "name": "The Living Guildpact",
+     "text": "Planeswalker Jace Beleren once embodied the Guildpact, judging guild disputes."
+    },
+    {
+     "name": "Visitors",
+     "text": "Walkers like Vraska, Ral Zarek, and Kaya meddle in guild politics for hidden masters."
+    },
+    {
+     "name": "Danger",
+     "text": "Planar travelers bring cosmic threats that dwarf ordinary guild rivalries."
+    }
+   ],
+   "tags": [
+    "planeswalkers",
+    "jace",
+    "guildpact"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 8
+   },
+   "also": []
+  },
+  {
+   "id": "precinct-five",
+   "name": "Precinct Five",
+   "kind": "settlement",
+   "setting": "ravnica",
+   "summary": "Ravnica's green residential precinct, home to Selesnya gardens and the Simic guildhall Zameck.",
+   "details": [
+    {
+     "name": "Character",
+     "text": "A greener, residential precinct of parks, Selesnya enclaves, and Simic Zonot Seven."
+    },
+    {
+     "name": "Guildhall",
+     "text": "The Simic guildhall Zameck rises here, half-drowned in its zonot sinkhole."
+    }
+   ],
+   "tags": [
+    "precinct",
+    "tenth-district",
+    "simic"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 115
+   },
+   "also": []
+  },
+  {
+   "id": "precinct-four",
+   "name": "Precinct Four",
+   "kind": "settlement",
+   "setting": "ravnica",
+   "summary": "Industrial working precinct of forges and markets where Boros order meets Gruul chaos.",
+   "details": [
+    {
+     "name": "Character",
+     "text": "A working-class precinct of foundries, markets, and Gruul rubble zones."
+    },
+    {
+     "name": "Factions",
+     "text": "Boros patrols clash with Gruul gangs and Rakdos revels in its rough streets."
+    }
+   ],
+   "tags": [
+    "precinct",
+    "tenth-district",
+    "industry"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 112
+   },
+   "also": []
+  },
+  {
+   "id": "precinct-one",
+   "name": "Precinct One",
+   "kind": "settlement",
+   "setting": "ravnica",
+   "summary": "Ravnica's civic crown of courts and plazas, where Azorius law and Orzhov wealth hold sway.",
+   "details": [
+    {
+     "name": "Character",
+     "text": "The grand civic heart: Azorius courts, plazas, and old parun monuments."
+    },
+    {
+     "name": "Factions",
+     "text": "Azorius and Orzhov dominate its halls of law and vaults of wealth."
+    }
+   ],
+   "tags": [
+    "precinct",
+    "tenth-district",
+    "azorius"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 103
+   },
+   "also": []
+  },
+  {
+   "id": "precinct-six",
+   "name": "Precinct Six",
+   "kind": "settlement",
+   "setting": "ravnica",
+   "summary": "Ravnica's shattered wild fringe, a Gruul-haunted rubble zone beyond guild control.",
+   "details": [
+    {
+     "name": "Character",
+     "text": "The wild edge: rubble zones, Gruul territories, and crumbling ruins."
+    },
+    {
+     "name": "Danger",
+     "text": "Few patrols enter; monsters, deserters, and ancient things rule the broken streets."
+    }
+   ],
+   "tags": [
+    "precinct",
+    "tenth-district",
+    "gruul"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 119
+   },
+   "also": []
+  },
+  {
+   "id": "precinct-three",
+   "name": "Precinct Three",
+   "kind": "settlement",
+   "setting": "ravnica",
+   "summary": "Bustling entertainment and trade precinct of theaters, markets, and Rakdos stages.",
+   "details": [
+    {
+     "name": "Character",
+     "text": "A dense commercial precinct of shops, theaters, and Rakdos cabarets."
+    },
+    {
+     "name": "Factions",
+     "text": "Orzhov lenders, Rakdos performers, and Dimir agents crowd its busy streets."
+    }
+   ],
+   "tags": [
+    "precinct",
+    "tenth-district",
+    "rakdos"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 109
+   },
+   "also": []
+  },
+  {
+   "id": "precinct-two",
+   "name": "Precinct Two",
+   "kind": "settlement",
+   "setting": "ravnica",
+   "summary": "Ravnica's learned precinct of Izzet labs and libraries, humming with risky experiments.",
+   "details": [
+    {
+     "name": "Character",
+     "text": "A scholarly precinct of Izzet laboratories, libraries, and lecture halls."
+    },
+    {
+     "name": "Danger",
+     "text": "Experiments escape often; weird science mishaps are a local hazard."
+    }
+   ],
+   "tags": [
+    "precinct",
+    "tenth-district",
+    "izzet"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 106
+   },
+   "also": []
+  },
+  {
+   "id": "rakdos",
+   "name": "Rakdos",
+   "kind": "npc",
+   "setting": "ravnica",
+   "summary": "Demon parun and namesake of the Rakdos cult, a slumbering engine of bloody spectacle.",
+   "details": [
+    {
+     "name": "The Defiler",
+     "text": "Ancient demon parun Rakdos slumbers mostly, waking to revel in blood and applause."
+    },
+    {
+     "name": "Cult",
+     "text": "His performers murder for art; his waking moments level city blocks."
+    }
+   ],
+   "tags": [
+    "rakdos",
+    "demon",
+    "guildmaster"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 78
+   },
+   "also": []
+  },
+  {
+   "id": "ravnica-city-of-guilds",
+   "name": "Ravnica, City of Guilds",
+   "kind": "setting",
+   "setting": "ravnica",
+   "summary": "A plane-spanning city ruled by ten rival guilds bound under the magical Guildpact.",
+   "details": [
+    {
+     "name": "The World-City",
+     "text": "An endless metropolis covers the entire plane, stacked high with spires and sunken warrens."
+    },
+    {
+     "name": "The Ten Guilds",
+     "text": "Ten rival guilds divide all civic life, each with its own magic, army, and philosophy."
+    },
+    {
+     "name": "Tenth District",
+     "text": "The campaign's heart: six precincts where guild intrigue and street life collide."
+    }
+   ],
+   "tags": [
+    "ravnica",
+    "setting",
+    "city"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 6
+   },
+   "also": []
+  },
+  {
+   "id": "selesnya-conclave",
+   "name": "Selesnya Conclave",
+   "kind": "faction",
+   "setting": "ravnica",
+   "summary": "A nurturing nature-commune, the Selesnya Conclave seeks to unite all Ravnica into one living song.",
+   "details": [
+    {
+     "name": "Function",
+     "text": "The Selesnya unite citizens in communes, healing, growing food, and singing the Worldsoul's song."
+    },
+    {
+     "name": "Structure",
+     "text": "Dryad Trostani speaks for Mat'Selesnya, guiding wolf-riders, healers, and evangelists."
+    },
+    {
+     "name": "Belief",
+     "text": "They teach that all beings are one organism, and individuality is an illusion to shed."
+    }
+   ],
+   "tags": [
+    "selesnya",
+    "nature",
+    "community"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 84
+   },
+   "also": []
+  },
+  {
+   "id": "sigil-the-city-of-doors",
+   "name": "Sigil, the City of Doors",
+   "kind": "location",
+   "setting": "general",
+   "summary": "The portal-city at reality's center, neutral ground ruled by the enigmatic Lady of Pain.",
+   "details": [
+    {
+     "name": "The Cage",
+     "text": "A torus city floating above the Spire, pierced by portals to everywhere."
+    },
+    {
+     "name": "The Lady",
+     "text": "The silent Lady of Pain bars gods and keeps Sigil's uneasy neutrality."
+    }
+   ],
+   "tags": [
+    "sigil",
+    "portals",
+    "planes"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 67
+   },
+   "also": []
+  },
+  {
+   "id": "simic-combine",
+   "name": "Simic Combine",
+   "kind": "faction",
+   "setting": "ravnica",
+   "summary": "Bio-engineers of the deep zonots, the Simic Combine adapts and perfects all living things.",
+   "details": [
+    {
+     "name": "Function",
+     "text": "The Simic study and improve life itself, engineering hybrids in flooded zonot laboratories."
+    },
+    {
+     "name": "Structure",
+     "text": "Nine zonot Speakers elect Prime Speaker Zegana to guide the combine's research."
+    },
+    {
+     "name": "Philosophy",
+     "text": "Holdfast roots them in nature while Upwelling pushes constant adaptive transformation."
+    }
+   ],
+   "tags": [
+    "simic",
+    "biology",
+    "adaptation"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 91
+   },
+   "also": []
+  },
+  {
+   "id": "the-abyss",
+   "name": "The Abyss",
+   "kind": "plane",
+   "setting": "general",
+   "summary": "The infinite chaotic pit of demons, spawning endless horror across its countless layers.",
+   "details": [
+    {
+     "name": "Infinite Depths",
+     "text": "Endless demon-haunted layers spiral down, each more horrific than the last."
+    },
+    {
+     "name": "Demon Lords",
+     "text": "Rival princes rule layers and hurl hordes at each other and the Blood War."
+    }
+   ],
+   "tags": [
+    "abyss",
+    "demons",
+    "planes"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 62
+   },
+   "also": []
+  },
+  {
+   "id": "the-astral-plane",
+   "name": "The Astral Plane",
+   "kind": "plane",
+   "setting": "general",
+   "summary": "The timeless silver void between worlds, road to the Outer Planes and graveyard of gods.",
+   "details": [
+    {
+     "name": "Silver Void",
+     "text": "A timeless silver expanse where travelers' minds project and dead gods drift."
+    },
+    {
+     "name": "Travel",
+     "text": "Color pools and astral projection carry voyagers to the Outer Planes."
+    }
+   ],
+   "tags": [
+    "astral",
+    "travel",
+    "planes"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 47
+   },
+   "also": []
+  },
+  {
+   "id": "the-blood-war",
+   "name": "The Blood War",
+   "kind": "plane",
+   "setting": "general",
+   "summary": "The endless cosmic war between demons and devils that grinds across the Lower Planes.",
+   "details": [
+    {
+     "name": "Eternal Clash",
+     "text": "Demon hordes of the Abyss battle devil legions of the Hells across the Lower Planes."
+    },
+    {
+     "name": "Stakes",
+     "text": "Neither side may ever win; mortal souls fuel both armies, and collateral ruin spreads wide."
+    },
+    {
+     "name": "Views",
+     "text": "Devils see a cosmic duty; demons see slaughter; celestials watch and sometimes meddle."
+    }
+   ],
+   "tags": [
+    "blood-war",
+    "fiends",
+    "cosmos"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 6
+   },
+   "also": []
+  },
+  {
+   "id": "the-deep-roots-of-war",
+   "name": "The Deep Roots of War",
+   "kind": "history",
+   "setting": "general",
+   "summary": "The ancient sundering of dwarf and duergar under mind-flayer chains, and their endless mutual hatred.",
+   "details": [
+    {
+     "name": "One People",
+     "text": "Dwarves and duergar were once one folk until mind-flayer enslavement split them forever."
+    },
+    {
+     "name": "Hatred",
+     "text": "Each side calls the other traitor; their war of raids and grudges never truly ends."
+    }
+   ],
+   "tags": [
+    "dwarves",
+    "duergar",
+    "history"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 66
+   },
+   "also": []
+  },
+  {
+   "id": "the-drow",
+   "name": "The Drow",
+   "kind": "creature-lore",
+   "setting": "general",
+   "summary": "Lolth-worshipping dark elves of the Underdark, ruled by priestess-matarchs through terror and treachery.",
+   "details": [
+    {
+     "name": "Exile",
+     "text": "Lolth's chosen fled below, building cruel matriarchal cities in the Underdark."
+    },
+    {
+     "name": "Society",
+     "text": "Priestesses of Lolth rule; males, slaves, and rival houses survive by treachery."
+    },
+    {
+     "name": "Hope",
+     "text": "A few escape Lolth's web, seeking Eilistraee's moonlight or a life beyond her reach."
+    }
+   ],
+   "tags": [
+    "drow",
+    "lolth",
+    "underdark"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 51
+   },
+   "also": []
+  },
+  {
+   "id": "the-duergar",
+   "name": "The Duergar",
+   "kind": "creature-lore",
+   "setting": "general",
+   "summary": "Grim psionic gray dwarves, forged by slavery into joyless raiders who trust no one.",
+   "details": [
+    {
+     "name": "Gray Dwarves",
+     "text": "Enslaved and twisted by mind flayers, duergar emerged cold, psionic, and merciless."
+    },
+    {
+     "name": "Creed",
+     "text": "They worship Laduguer, toil without joy, and raid all neighbors for slaves and goods."
+    }
+   ],
+   "tags": [
+    "duergar",
+    "underdark",
+    "psionics"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 78
+   },
+   "also": []
+  },
+  {
+   "id": "the-elven-diaspora",
+   "name": "The Elven Diaspora",
+   "kind": "history",
+   "setting": "general",
+   "summary": "The fall and scattering of the ancient elven empires that shaped every elven people today.",
+   "details": [
+    {
+     "name": "Sundering",
+     "text": "Elven empires fell to wars and divine wrath, scattering elves across worlds."
+    },
+    {
+     "name": "Result",
+     "text": "High, wood, and dark elves each carry fragments of a lost golden age."
+    }
+   ],
+   "tags": [
+    "elves",
+    "history",
+    "diaspora"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 36
+   },
+   "also": []
+  },
+  {
+   "id": "the-ethereal-plane",
+   "name": "The Ethereal Plane",
+   "kind": "plane",
+   "setting": "general",
+   "summary": "The misty veil beside the material world, haunt of ghosts and shortcut to the elements.",
+   "details": [
+    {
+     "name": "Mist Between",
+     "text": "Foggy borderlands overlap the Material Plane, hiding ghosts and phase spiders."
+    },
+    {
+     "name": "Travel",
+     "text": "Its Deep reaches touch the Inner Planes, letting clever travelers slip between worlds."
+    }
+   ],
+   "tags": [
+    "ethereal",
+    "ghosts",
+    "planes"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 48
+   },
+   "also": []
+  },
+  {
+   "id": "the-feywild",
+   "name": "The Feywild",
+   "kind": "plane",
+   "setting": "general",
+   "summary": "The bright enchanted echo of the world, beautiful, capricious, and perilous to mortals.",
+   "details": [
+    {
+     "name": "Mirror Bright",
+     "text": "A luminous echo of the world where emotion warps the wilds and archfey rule."
+    },
+    {
+     "name": "Danger",
+     "text": "Its beauty enslaves: time, memory, and bargains all twist against unwary visitors."
+    }
+   ],
+   "tags": [
+    "feywild",
+    "fey",
+    "planes"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 48
+   },
+   "also": []
+  },
+  {
+   "id": "the-gith-and-their-endless-war",
+   "name": "The Gith and Their Endless War",
+   "kind": "history",
+   "setting": "general",
+   "summary": "The gith liberation from illithid chains under Gith, and the schism that keeps her people at war.",
+   "details": [
+    {
+     "name": "Rebellion",
+     "text": "Gith freed her people from mind-flayer slavery, then split them in a schism of philosophy."
+    },
+    {
+     "name": "Endless War",
+     "text": "Githyanki and githzerai have raided and feuded across the planes ever since."
+    }
+   ],
+   "tags": [
+    "gith",
+    "illithids",
+    "history"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 86
+   },
+   "also": []
+  },
+  {
+   "id": "the-githyanki",
+   "name": "The Githyanki",
+   "kind": "creature-lore",
+   "setting": "general",
+   "summary": "Pirate-knights of the Astral Plane, raiding worlds astride red dragons for their lich-queen.",
+   "details": [
+    {
+     "name": "Raiders",
+     "text": "Militaristic plane-raiders serving lich-queen Vlaakith, riding red dragons into battle."
+    },
+    {
+     "name": "Creed",
+     "text": "They revere Gith's conquest-dream and devour their own elders to feed the queen."
+    }
+   ],
+   "tags": [
+    "githyanki",
+    "astral",
+    "raiders"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 88
+   },
+   "also": []
+  },
+  {
+   "id": "the-githzerai",
+   "name": "The Githzerai",
+   "kind": "creature-lore",
+   "setting": "general",
+   "summary": "Ascetic plane-shapers of Limbo who oppose both illithids and their githyanki kin.",
+   "details": [
+    {
+     "name": "Discipline",
+     "text": "Monastic anarchs of Limbo, shaping chaos with iron minds and martial order."
+    },
+    {
+     "name": "Creed",
+     "text": "They reject Vlaakith's tyranny, seeking freedom through self-mastery and vigilance."
+    }
+   ],
+   "tags": [
+    "githzerai",
+    "limbo",
+    "monks"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 94
+   },
+   "also": []
+  },
+  {
+   "id": "the-guildpact",
+   "name": "The Guildpact",
+   "kind": "other",
+   "setting": "ravnica",
+   "summary": "Living magical law that binds Ravnica's ten guilds to an uneasy enforced peace.",
+   "details": [
+    {
+     "name": "The Spell",
+     "text": "An ancient living magic binds the ten guilds to peace and defines each guild's role."
+    },
+    {
+     "name": "The Living Guildpact",
+     "text": "A planeswalker once embodied the pact, judging disputes and punishing violators."
+    },
+    {
+     "name": "Breaking it",
+     "text": "When the pact fails, open guild war follows; every guild schemes to exploit the cracks."
+    }
+   ],
+   "tags": [
+    "guildpact",
+    "law",
+    "magic"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 7
+   },
+   "also": []
+  },
+  {
+   "id": "the-inner-planes",
+   "name": "The Inner Planes",
+   "kind": "plane",
+   "setting": "general",
+   "summary": "The raw elemental foundations of reality: four planes and the chaos where they collide.",
+   "details": [
+    {
+     "name": "Raw Elements",
+     "text": "Four elemental planes of Air, Earth, Fire, and Water surround a churning Elemental Chaos."
+    },
+    {
+     "name": "Hazard",
+     "text": "Unprotected travelers burn, drown, crush, or dissolve within heartbeats."
+    }
+   ],
+   "tags": [
+    "inner-planes",
+    "elements",
+    "planes"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 52
+   },
+   "also": []
+  },
+  {
+   "id": "the-material-plane",
+   "name": "The Material Plane",
+   "kind": "plane",
+   "setting": "general",
+   "summary": "The mortal world at the multiverse's heart, where all planar forces meet in ordinary life.",
+   "details": [
+    {
+     "name": "Nexus",
+     "text": "The natural world where mortals live, touched by every other plane."
+    },
+    {
+     "name": "Echoes",
+     "text": "The Feywild and Shadowfell mirror it; most campaigns begin and end here."
+    }
+   ],
+   "tags": [
+    "material-plane",
+    "mortals",
+    "planes"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 44
+   },
+   "also": []
+  },
+  {
+   "id": "the-multiverse",
+   "name": "The Multiverse",
+   "kind": "plane",
+   "setting": "general",
+   "summary": "The full D&D cosmos of worlds and planes, framed by rival sage-models like the Great Wheel.",
+   "details": [
+    {
+     "name": "Many Worlds",
+     "text": "Countless worlds and planes form the D&D cosmos, linked by magic and mystery."
+    },
+    {
+     "name": "Models",
+     "text": "Sages picture it as the Great Wheel, the World Tree, or the World Axis."
+    }
+   ],
+   "tags": [
+    "multiverse",
+    "cosmology",
+    "planes"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 43
+   },
+   "also": []
+  },
+  {
+   "id": "the-nine-hells",
+   "name": "The Nine Hells",
+   "kind": "plane",
+   "setting": "general",
+   "summary": "The lawful-evil prison-plane of devils, a nine-layered engine of torment and contracts.",
+   "details": [
+    {
+     "name": "Nine Layers",
+     "text": "From Avernus to Nessus, devils torment souls and muster for the Blood War."
+    },
+    {
+     "name": "Contracts",
+     "text": "Archdevils trade power for signatures, harvesting mortals layer by layer."
+    }
+   ],
+   "tags": [
+    "nine-hells",
+    "devils",
+    "planes"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 64
+   },
+   "also": []
+  },
+  {
+   "id": "the-obzedat",
+   "name": "The Obzedat",
+   "kind": "npc",
+   "setting": "ravnica",
+   "summary": "Ghostly council of dead Orzhov patriarchs whose contracts chained generations in debt.",
+   "details": [
+    {
+     "name": "Ghost Council",
+     "text": "Dead Orzhov oligarchs rule as spirits, signing contracts from beyond the grave."
+    },
+    {
+     "name": "Fall",
+     "text": "The assassin Kaya broke their grip, leaving the Syndicate's leadership in turmoil."
+    }
+   ],
+   "tags": [
+    "orzhov",
+    "ghosts",
+    "guildmaster"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 72
+   },
+   "also": []
+  },
+  {
+   "id": "the-outer-planes",
+   "name": "The Outer Planes",
+   "kind": "plane",
+   "setting": "general",
+   "summary": "Sixteen planes of alignment and afterlife, home to gods and the judged dead.",
+   "details": [
+    {
+     "name": "Belief Made Real",
+     "text": "Sixteen alignment-planes embody every shade of good, evil, law, and chaos."
+    },
+    {
+     "name": "Powers",
+     "text": "Gods dwell here, and mortal souls journey here after death for judgment."
+    }
+   ],
+   "tags": [
+    "outer-planes",
+    "gods",
+    "afterlife"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 57
+   },
+   "also": []
+  },
+  {
+   "id": "the-raven-queen-and-the-shadar-kai",
+   "name": "The Raven Queen and the Shadar-kai",
+   "kind": "deity",
+   "setting": "general",
+   "summary": "The sorrowful death-goddess of the Shadowfell and her devoted shadar-kai servants.",
+   "details": [
+    {
+     "name": "The Queen",
+     "text": "A mysterious ex-elven goddess of death and memory rules the Shadowfell, opposing Vecna."
+    },
+    {
+     "name": "Servants",
+     "text": "The shadar-kai serve her fiercely, raiding for memories to stave off their fading."
+    }
+   ],
+   "tags": [
+    "raven-queen",
+    "shadar-kai",
+    "shadowfell"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 59
+   },
+   "also": []
+  },
+  {
+   "id": "the-seldarine",
+   "name": "The Seldarine",
+   "kind": "other",
+   "setting": "general",
+   "summary": "The elven pantheon led by Corellon, patrons of magic, beauty, and the elven spirit.",
+   "details": [
+    {
+     "name": "The Fellowship",
+     "text": "Corellon and kin: Sehanine, Aerdrie, Deep Sashelas, and others guide elven souls."
+    },
+    {
+     "name": "Arvandor",
+     "text": "Their heaven welcomes elves who lived with grace, magic, and joy."
+    }
+   ],
+   "tags": [
+    "seldarine",
+    "elves",
+    "gods"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 43
+   },
+   "also": []
+  },
+  {
+   "id": "the-shadowfell",
+   "name": "The Shadowfell",
+   "kind": "plane",
+   "setting": "general",
+   "summary": "The grim shadow-echo of the world, steeped in sorrow and ruled by the Raven Queen.",
+   "details": [
+    {
+     "name": "Mirror Dark",
+     "text": "A bleak echo of the world where sorrow pools and the Raven Queen reigns."
+    },
+    {
+     "name": "Danger",
+     "text": "Despair clings; undead and worse stalk its gray wastes."
+    }
+   ],
+   "tags": [
+    "shadowfell",
+    "undead",
+    "planes"
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 51
+   },
+   "also": []
+  },
+  {
+   "id": "the-snout-of-omgar",
+   "name": "The Snout of Omgar",
+   "kind": "region",
+   "setting": "forgotten-realms",
+   "summary": "A remote Chultan island haven of the tortles, shaped by shipwrecks and a fallen goddess cult.",
+   "details": [
+    {
+     "name": "The Island",
+     "text": "A Chultan isle cut off by upheaval, where tortles built a quiet haven."
+    },
+    {
+     "name": "History",
+     "text": "Tortles sheltered shipwrecked strangers, then watched a sea-goddess cult rise and fall."
+    }
+   ],
+   "tags": [
+    "snout",
+    "chult",
+    "island"
+   ],
+   "source": {
+    "book": "the-tortle-package",
+    "page": 2
+   },
+   "also": []
+  },
+  {
+   "id": "the-tenth-district",
+   "name": "The Tenth District",
+   "kind": "region",
+   "setting": "ravnica",
+   "summary": "Ravnica's campaign heart: six precincts of guild intrigue, markets, and undercity secrets.",
+   "details": [
+    {
+     "name": "The Six Precincts",
+     "text": "Six wards divide the district, each with its own guilds, markets, and dangers."
+    },
+    {
+     "name": "Trade Ways",
+     "text": "Great roads and transit lines link the precincts and carry the city's commerce."
+    },
+    {
+     "name": "Beneath",
+     "text": "Sewers and ruins below hide Golgari warrens and things best left alone."
+    }
+   ],
+   "tags": [
+    "tenth-district",
+    "ravnica",
+    "setting"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 99
+   },
+   "also": []
+  },
+  {
+   "id": "tortle-customs-and-beliefs",
+   "name": "Tortle Customs and Beliefs",
+   "kind": "culture",
+   "setting": "forgotten-realms",
+   "summary": "Tortle life of wandering youth, hospitable adulthood, and reverence for sun, sea, and kin.",
+   "details": [
+    {
+     "name": "Wanderlust",
+     "text": "Young tortles roam far to test themselves, returning home to raise families."
+    },
+    {
+     "name": "Faith",
+     "text": "They honor kindly gods of sun and sea, valuing hospitality and simple courage."
+    }
+   ],
+   "tags": [
+    "tortles",
+    "customs",
+    "beliefs"
+   ],
+   "source": {
+    "book": "the-tortle-package",
+    "page": 3
+   },
+   "also": []
+  },
+  {
+   "id": "tortle-guides",
+   "name": "Tortle Guides",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Veteran tortle wilderness guides for hire in Chult, wise in jungle ways and monster lore.",
+   "details": [
+    {
+     "name": "Helpers",
+     "text": "Three veteran tortle guides aid jungle expeditions with lore, muscle, and steady calm."
+    },
+    {
+     "name": "Role",
+     "text": "They serve parties exploring Chult and the Snout as wilderness guides and guards."
+    }
+   ],
+   "tags": [
+    "tortles",
+    "npcs",
+    "guides"
+   ],
+   "source": {
+    "book": "the-tortle-package",
+    "page": 4
+   },
+   "also": []
+  },
+  {
+   "id": "trostani",
+   "name": "Trostani",
+   "kind": "npc",
+   "setting": "ravnica",
+   "summary": "Triple dryad matriarch of the Selesnya Conclave, voice of the living Worldsoul.",
+   "details": [
+    {
+     "name": "Voice of Mat'Selesnya",
+     "text": "Three dryads in one, Trostani speaks for the Worldsoul and guides the conclave."
+    }
+   ],
+   "tags": [
+    "selesnya",
+    "dryad",
+    "guildmaster"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 85
+   },
+   "also": []
+  },
+  {
+   "id": "yan-c-bin",
+   "name": "Yan-C-Bin",
+   "kind": "npc",
+   "setting": "forgotten-realms",
+   "summary": "Elemental Prince of Evil Air, a storm of malice worshipped by sky-reaving cultists.",
+   "details": [
+    {
+     "name": "Prince of Air",
+     "text": "Yan-C-Bin the Howling Hatred scours the earth with endless storms."
+    },
+    {
+     "name": "Cult",
+     "text": "His Howling Hatred cultists raze steadings with wind, lightning, and flying terror."
+    }
+   ],
+   "tags": [
+    "yan-c-bin",
+    "air",
+    "prince"
+   ],
+   "source": {
+    "book": "elemental-evil-player-s-companion",
+    "page": 2
+   },
+   "also": []
+  },
+  {
+   "id": "yeenoghu",
+   "name": "Yeenoghu",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Savage demon lord of gnolls, a hunger given fangs that devours entire lands.",
+   "details": [
+    {
+     "name": "Gnoll Lord",
+     "text": "Bestial demon lord Yeenoghu sires gnolls through abyssal hunger and slaughter."
+    },
+    {
+     "name": "Rampage",
+     "text": "His cults and packs devour whole villages, leaving gnawed bones and silence."
+    }
+   ],
+   "tags": [
+    "demon-lord",
+    "yeenoghu",
+    "gnolls"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 30
+   },
+   "also": []
+  },
+  {
+   "id": "yuan-ti",
+   "name": "Yuan-ti",
+   "kind": "creature-lore",
+   "setting": "forgotten-realms",
+   "summary": "Serpentfolk breeding toward cold perfection, infiltrating cities for their sleeping god.",
+   "details": [
+    {
+     "name": "Snake People",
+     "text": "Serpent cultists breed toward reptilian perfection, shedding human weakness."
+    },
+    {
+     "name": "Merrshaulk",
+     "text": "They serve the sleeping serpent god, sacrificing captives to hasten his return."
+    },
+    {
+     "name": "Society",
+     "text": "Abominations rule; purebloods infiltrate human cities as spies and agents."
+    }
+   ],
+   "tags": [
+    "yuan-ti",
+    "serpents",
+    "infiltration"
+   ],
+   "source": {
+    "book": "volo-s-guide-to-monsters",
+    "page": 92
+   },
+   "also": []
+  },
+  {
+   "id": "zariel",
+   "name": "Zariel",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Fallen-angel archdevil ruling Avernus, leading the Hells' front line of the Blood War.",
+   "details": [
+    {
+     "name": "Fallen Angel",
+     "text": "Once celestial, Zariel chose the Hells and now rules Avernus as its ruthless warlord."
+    },
+    {
+     "name": "Blood War",
+     "text": "She hurls legions at the demonic tide, burning to prove her choice was right."
+    }
+   ],
+   "tags": [
+    "archdevil",
+    "zariel",
+    "avernus"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 11
+   },
+   "also": []
+  },
+  {
+   "id": "zegana",
+   "name": "Zegana",
+   "kind": "npc",
+   "setting": "ravnica",
+   "summary": "Prime Speaker of the Simic Combine, guiding its bio-magical research toward utopian adaptation.",
+   "details": [
+    {
+     "name": "Prime Speaker",
+     "text": "Speaker of Zonot One Zegana leads the Simic Combine as its elected Prime Speaker."
+    }
+   ],
+   "tags": [
+    "simic",
+    "guildmaster",
+    "speaker"
+   ],
+   "source": {
+    "book": "guildmasters-guide-to-ravnica",
+    "page": 92
+   },
+   "also": []
+  },
+  {
+   "id": "zuggtmoy",
+   "name": "Zuggtmoy",
+   "kind": "npc",
+   "setting": "general",
+   "summary": "Demonic lady of rot and spores, seeding worlds with mind-thralling fungus.",
+   "details": [
+    {
+     "name": "Lady of Fungi",
+     "text": "Demon lady Zuggtmoy spreads spores that enslave minds and rot kingdoms into gardens."
+    },
+    {
+     "name": "Spore Servants",
+     "text": "Her infected thralls tend ever-growing fungal blooms in her honor."
+    }
+   ],
+   "tags": [
+    "demon-lord",
+    "zuggtmoy",
+    "fungus"
+   ],
+   "source": {
+    "book": "mordenkainen-s-tome-of-foes",
+    "page": 30
+   },
+   "also": []
+  }
+ ]
+}

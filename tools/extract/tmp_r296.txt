@@ -1,0 +1,1685 @@
+=== PAGE 296 ===
+CHAMBER CONTENTS
+Once you have a sense of the purpose of the various 
+dungeon chambers, you can think about the contents 
+of those areas. The Dungeon Chamber Contents table 
+allows you to randomly roll contents for a chamber, or 
+you can choose contents for specific areas. If you choose 
+contents, be sure to include an interesting, colorful 
+assortment of things. In addition to the contents shown 
+on this table, refer to "Dungeon Dressing" later in this 
+appendix for additional items and elements to fill rooms.
+In the Dungeon Chamber Contents table, a "dominant 
+inhabitant" is a creature that controls an area. Pets 
+and allied creatures are subservient to the dominant 
+inhabitant. "Random creatures" are scavengers or 
+nuisances, usually lone monsters or small groups 
+passing through the area. They include such creatures 
+as carrion crawlers, dire rats, gelatinous cubes, and rust 
+monsters. See chapter 3, "Creating Adventures," for 
+more information on random encounters.
+DUNGEON CHAMBER CONTENTS
+dlOO
+Contents
+01-08 
+09-15 
+16-27 
+28-33 
+34-42
+Monster (dominant inhabitant) 
+Monster (dominant inhabitant) with treasure
+Monster (pet or allied creature)
+Monster (pet or allied creature) guarding treasure
+Monster (random creature)
+43-50
+Monster (random creature) with treasure
+51-58
+Dungeon hazard (see "Random Dungeon
+Hazards") with incidental treasure
+59-63 
+64-73
+Obstacle (see "Random Obstacles")
+Trap (see "Random Traps")
+74-76 
+77-80
+Trap (see "Random Traps") protecting treasure
+Trick (see "Random Tricks") 
+81-88 
+Empty room 
+89-94 
+Empty room with dungeon hazard (see "Random
+Dungeon Hazards") 
+95-00 
+Empty room with treasure
+MONSTERS AND MOTIVATIONS
+See chapter 3, "Creating Adventures," for guidance on 
+creating encounters with monsters. To foster variety 
+and suspense, be sure to include encounters of varying 
+difficulty.
+A powerful creature encountered early in the dungeon 
+sets an exciting tone and forces the adventurers to 
+rely on their wits. For example, an ancient red dragon
+APPENDIX A I RANDOM DUNGEONS
+might slumber on the first level of a dungeon, a pall of 
+smoke and the sound of its heavy breathing filling the 
+chambers near its lair. Clever characters will do their 
+utmost to avoid the dragon, even as the party's brave 
+thief makes off with a few coins from its hoard.
+Not all monsters are automatically hostile. When 
+placing monsters in your dungeon, consider their 
+relationships to nearby creatures and their attitudes 
+toward adventurers. Characters might be able to 
+appease a hungry beast by offering it food, and smarter 
+creatures have complex motivations. The Monster 
+Motivation table lets you use a monster's goals to define 
+its presence in the dungeon.
+For large groups of monsters encountered across 
+multiple chambers, motivation could apply to the entire 
+group, or each subgroup could have conflicting goals.
+MONSTER MOTIVATION
+d20 
+Goals 
+d20 
+Goals
+1-2 
+Find a sanctuary 
+12-13 
+Hide from 
+3-5 
+Conquer the 
+enemies
+dungeon 
+14-15 
+Recover from a 
+6-8 
+Seek an item in 
+battle
+the dungeon 
+16-17 
+Avoid danger
+9-11 
+Slay a rival 
+18-20 
+Seek wealth
+RANDOM DUNGEON HAZARDS
+Hazards are rarely found in inhabited areas, because 
+monsters either clear them away or avoid them.
+Shriekers and violet fungi are described in the 
+Monster Manual. The other hazards on the table are 
+described in chapter 5, "Adventure Environments."
+DUNGEON HAZARDS
+d20 
+Hazard 
+d20 
+Hazard
+1-3 
+Brown mold 
+11-15 
+Spiderwebs 
+4-8 
+Green slime 
+16-17 
+Violet fungus 
+9-10 
+Shrieker 
+18-20 
+Yellow mold
+RANDOM OBSTACLES
+Obstacles block progress through the dungeon. In some 
+cases, what adventurers consider an obstacle is an 
+easy path for the dungeon's inhabitants. For example, 
+a flooded chamber is a barrier to many characters but 
+easily navigated by water-breathing creatures.
+Obstacles can affect more than one room. A chasm 
+might run through several passages and chambers, 
+or send cracks through the stonework in a wider area 
+around it. An area of battering winds that emanates 
+from a magic altar could stir the air less dangerously for 
+hundreds of feet in all directions.
+=== PAGE 297 ===
+d20 
+Obstacle
+Antilife aura ."c" a r,;o usof1d1 0 x 10ft.; while in 
+the aura, li ·ng crea-Jres can't regain hit points
+2
+Battering winos re uce speed by half, impose
+disadvantage on ranged attack rolls
+Blade barrier blocks oassage
+4-8 
+9-12
+Cave-in
+Chasm 1d4 x 10 . vide and 2d6 x 10ft. deep, 
+possibly connec ed to other levels of the dungeon
+Flooding leaves 2d10 ft. of water in the area; create
+13-14
+nearby upward-sloping passages, raised floors, or
+rising stairs to contain the water
+15
+Lava flows through the area (50 percent chance of
+a stone bridge crossing it)
+16
+Overgrown mushrooms block progress and must
+be hacked down (25 percent chance of a mold or
+fungus du ngeon hazard hidden among them)
+17
+Poisonous gas (deals 1d6 poison damage per 
+minute of exposure) 
+Reverse gravity effect causes creatures to fall toward 
+the ceiling 
+Wall of fire blocks passage
+18
+19
+20 
+Wall of force blocks passage
+RANDOM TRAPS
+If you need a trap quickly or want to drop random 
+traps into a dungeon, use the sample traps presented 
+in chapter 5, "Adventure Environments" or the tables 
+below. If you use the tables, start with the Trap Effects 
+and Trap Trigger tables to decide the type of trap, 
+then use the Trap Damage Severity tables to decide 
+how deadly it should be. For more information on trap 
+damage severity, see chapter 5.
+TRAP TRIGGER
+d6 
+Trigger
+Stepped on (floor, stairs)
+2 
+Moved through (doorway, hallway)
+3 
+Touched (doorknob, statue)
+4 
+Opened (door, treasure chest)
+5 
+Looked at (mural, arcane symbol)
+6 
+Moved (cart, stone block)
+TRAP DAMAGE SEVERITY
+d6 
+Damage Severity
+1- 2 
+Setback 
+3-5 
+Dangerous
+6 
+Deadly
+I 
+/
+TRAP EFFECTS
+dlOO
+Effect
+01-04 
+05-07
+Magic missiles shoot from a statue or object
+Collapsing staircase creates a ramp that deposits
+characters into a pit at its lower end
+08-10
+Ceiling block falls , or entire ceiling collapses
+11-12
+Ceiling lowers slowly in locked room
+,13-14
+Chute opens in floor
+15-16
+Clanging noise attracts nearby monsters
+17- 19 
+20-23 
+24-27
+Touching an object triggers a disintegrate spell
+Door or other object is coated with contact poison
+Fire shoots out from wall, floor, or object
+28-30
+Touching an object triggers a flesh to stone spell
+31-33 
+34-36
+Floor collapses or is an illusion
+Vent releases gas: blinding, acidic, obscuring,
+paralyzing, poisonous, or sleep-inducing
+37-39 
+40-43 
+44-46
+Floor tiles are electrified 
+Glyph of warding
+Huge wheeled statue rolls down corridor 
+Lightning bolt shoots from wall or object
+47-49 
+50-52
+Locked room floods with water or acid
+53-56
+Darts shoot out of an opened chest
+57- 59
+A weapon, suit of armor, or rug animates and
+attacks when touched (see "Animated Objects" in 
+the Monster Manual)
+60-62
+Pendulum , either bladed or weighted as a maul , 
+swings across the room or hall
+63-67
+Hidden pit opens beneath characters (25 percent
+chance that a black pudding or gelatinous cube
+fills the bottom of the pit)
+68-70
+Hidden pit floods with acid or fire
+71-73 
+74-77
+Locking pit floods with water
+Scything blade emerges from wall or object
+78-81 
+82-84 
+85-88 
+89-91 
+92-94 
+95-97 
+98-00
+Spears (possibly poisoned) spring out
+Brittle stairs collapse over spikes 
+Thunderwave knocks characters into a pit or spikes
+Steel or stone jaws restrain a character
+Stone block smashes across hallway 
+Symbol
+Walls slide together
+RANDOM TRICKS
+Tricks are quirkier and less deadly than traps. Some 
+are effects left behind by the dungeon's creators, while 
+others might be manifestations of the strange magical 
+energy suffusing the dungeon.
+The following tables allow you to generate random 
+tricks. Roll first to determine an object that the trick 
+is placed on, then roll to determine the nature of the 
+trick. Some tricks are permanent effects that can't be 
+dispelled; others are temporary or can be neutralized 
+with a dispel magic spell. You decide which is which.
+APPENDIX A I RANDOM DUNGEONS
+297
+=== PAGE 298 ===
+TRICK OBJECTS 
+RANDOM TREASURES 
+d20 
+Object 
+d20 
+Object 
+Use the tables and guidelines in chapter 7, "Treasure" to 
+Book 
+12 
+Pool of water 
+determine the treasure in each area of your dungeon. 
+2 
+Brain preserved 
+13 
+Runes engraved
+in a jar 
+on wall or floor 
+EMPTY ROOMS
+3 
+Burning fire 
+14 
+Skull 
+An empty room can be a godsend for characters who 
+4 
+Cracked gem 
+15 
+Sphere of magical 
+need a safe place to take a short rest. Characters can 
+5 
+Door 
+energy 
+also barricade themselves there and take a long rest. 
+6 
+Fresco 
+16 
+Statue 
+Sometimes such a room isn't as empty as it appears. If
+7 
+Furniture 
+17 
+Stone obelisk 
+the characters search a room carefully, you can reward
+8 
+Glass sculpture 
+18 
+Suit of armor 
+them with a secret compartment containing a journal
+9 
+Mushroom field 
+19 
+Tapestry or rug 
+belonging to a previous inhabitant, a map leading to
+10 
+Painting 
+20 
+Target dummy 
+another dungeon, or some other discovery.
+11 
+Plant or tree 
+DUNGEON DRESSING
+TRICKS 
+The tables in this section provide miscellaneous
+items and points of interest that can be placed in your 
+dungeon. Dungeon dressing can help establish the 
+01-03 
+Ages the first person to touch the object 
+atmosphere of a dungeon, give clues about its creators 
+04-06 
+The touched object animates, or it animates other 
+and history, provide the basis for tricks and traps, or 
+objects nearby 
+encourage exploration.
+07-10 
+Asks three skill-testing questions (if all three are 
+To generate dungeon dressing at random, roll once on
+answered correctly, a reward appears) 
+each of the following tables: Noises, Air, and Odors. Roll
+11 - 13 
+Bestows resistance or vulnerability 
+as often as you like on the other tables in this section, or
+14-16 
+Changes a character's alignment, personality, size, 
+choose appropriate furnishings for the area.
+appearance, or sex when touched 
+NOISES 
+17-19 
+Changes one substance to another, such as gold
+to lead or metal to brittle crystal 
+dlOO 
+Effect 
+dlOO 
+Effect
+20- 22 
+Creates a force field 
+01-05 
+Bang or slam 
+49 
+Jingling
+23-26 
+Creates an illusion 
+06 
+Bellowing 
+50-53 
+Knocking
+27-29 
+Suppresses magic items for a time 
+07 
+Buzzing 
+54-55 
+Laughter
+30-32 
+Enlarges or reduces characters 
+08-10 
+Chanting 
+56-57 
+Moaning
+33-35 
+Magic mouth speaks a riddle 
+11 
+Chiming 
+58-60 
+Murmuring
+36-38 
+Confusion (targets all creatures within 10ft.) 
+12 
+Chirping 
+61-62 
+Music
+39-41 
+Gives directions (true or false) 
+13 
+Clanking 
+63 
+Rattling
+42-44 
+Grants a wish 
+14 
+Clashing 
+64 
+Ringing
+45-47 
+Flies about to avoid being touched 
+15 
+Clicking 
+65-68 
+Rustling
+48- 50 
+Casts geas on the characters 
+16 
+Coughing 
+69-72 
+Scratching or
+51-53 
+Increases, reduces, negates, or reverses gravity 
+17-18 
+Creaking 
+scrabbling
+54-56 
+Induces greed 
+19 
+Drumming 
+73-74 
+Screaming
+57-59 
+Contains an imprisoned creature 
+20-23 
+Footsteps ahead 
+75-77 
+Scuttling
+60-62 
+Locks or unlocks exits 
+24-26 
+Footsteps 
+78 
+Shuffling
+63-65 
+Offers a game of chance, with the promise of a 
+approaching 
+79-80 
+Slithering
+reward or valuable information 
+27-29 
+Footsteps behind 
+81 
+Snapping
+66- 68 
+Helps or harms certain types of creatures 
+30-31 
+Footsteps 
+82 
+Sneezing
+69-71 
+Casts polymorph on the characters (lasts 1 hour) 
+receding 
+83 
+Sobbing
+72-75 
+Presents a puzzle or riddle 
+32-33 
+Footsteps to the 
+84 
+Splashing
+76-78 
+Prevents movement 
+side 
+85 
+Splintering
+79-81 
+Releases coins, false coins, gems, false gems, a 
+34-35 
+Giggling (faint) 
+86-87 
+Squeaking
+magic item, or a map 
+36 
+Gong 
+88 
+Squealing
+82-84 
+Releases, summons, or turns into a monster 
+37-39 
+Grating 
+89-90 
+Tapping
+85- 87 
+Casts suggestion on the characters 
+40-41 
+Groaning 
+91-92 
+Thud
+88-90 
+Wails loudly when touched 
+42 
+Grunting 
+93- 94 
+Thumping
+91-93 
+Talks (normal speech, nonsense, poetry and 
+43-44 
+Hissing 
+95 
+Tinkling
+rhymes, singing, spellcasting, or screaming) 
+45 
+Horn or trumpet 
+96 
+Twanging
+94-97 
+Teleports characters to another place 
+sounding 
+97 
+Whining
+98-00 
+Swaps two or more characters' minds 
+46 
+Howling 
+98 
+Whispering 
+47-48 
+Humming 
+99-00 
+Whistling
+dlOO 
+Trick Effect
+298 
+APPENDIX A I RANDOM DUNGEONS
+=== PAGE 299 ===
+AIR
+Effect
+Effect
+dlOO 
+01-60
+dlOO 
+86-90
+Clear and damp
+Clear and warm
+61-70 
+71-80
+Clear and drafty
+91 - 93 
+94-96
+Hazy and humid
+Clear but cold
+Smoky or steamy
+81-83
+Foggy or misty
+97-98
+Clear, with smoke
+covering ceiling
+and cold
+84-85
+Clear, with mist
+99-00
+Clear and windy
+covering floor
+ODORS
+Effect
+Effect
+dlOO
+dlOO
+01-03 
+04-05 
+06-39 
+40-49
+Acrid
+66-70
+Putrid
+71-75
+Chlorine
+Rotting vegetation
+76-77 
+78-82 
+83-89 
+90-95 
+96-00
+Dank or moldy
+Salty and wet
+Earthy
+Smoky
+S0-57 
+58-61 
+62-65
+Manure
+Stale
+Metallic 
+Ozone
+Sulfurous
+Urine
+GENERAL FEATURES
+dlOO 
+Item
+dlOO 
+Item
+01 
+Arrow, broken 
+02-04 
+Ashes 
+05-06
+62-64 
+Leaves and twigs
+65- 68 
+Mold (common)
+Bones
+Pick handle
+69
+Bottle, broken
+07
+70
+Pole, broken
+Chain, corroded
+(5 ft. long)
+08
+09
+Club, splintered
+71
+Pottery shards
+10-19
+72-73
+Cobwebs
+Rags
+20 
+21-22 
+23-24
+Coin, copper
+74
+Rope, rotten
+Cracks, ceiling
+75-76
+Rubble and dirt
+Cracks, floor
+77 
+78-80
+Sack, torn
+25-26
+Cracks, wall
+Slime (harmless)
+27 
+28-29 
+30-33
+Dagger hilt
+81
+Spike, rusted
+Damp ceiling 
+Dampness, wall
+82- 83
+Sticks 
+Stones, small
+84
+34 
+35-41
+Dried blood
+85
+Straw
+Dripping blood
+Sword blade,
+86
+broken
+42-44 
+45-49 
+so
+Dung
+Dust
+87
+Teeth or fangs ,
+scattered
+Flask, cracked
+51
+Food scraps
+To rch stub
+88
+52
+Fungi (common)
+Wall scratchings
+89
+53-SS
+Guano
+90-91
+Water, large
+56
+Hair or fur
+puddle
+Hammer head,
+57
+92-93
+Water, small
+cracked
+puddle
+58
+Helmet, badly
+94-95
+Water, trickle
+dented
+Wax blob
+96
+I ron bar, bent
+59
+(candle stub)
+and rusted
+97 
+98-00
+Wax drippings
+60
+Javelin head,
+Wood pieces,
+blunt
+rotting
+61 
+Leather boot
+GENERAL FURNISHINGS AND APPOINTMENTS
+d100
+dlOO
+Item
+Item
+so
+01
+Altar
+Hogshead (large
+02
+Armchair
+cask, 65 gallons)
+03
+Armoire
+51
+Idol (large)
+04
+Arras or curtain
+52
+Keg (small barrel,
+OS
+Bag
+20 gallons)
+Barrel (40 gallons)
+06
+53
+Loom
+07-08
+Bed
+54
+Mat
+09
+Bench
+55
+Mattress
+10
+Blanket
+Pail
+56
+11
+Box (large)
+57 
+58-60
+Painting
+12·
+Brazier and
+Pallet
+charcoal
+61 
+62-64
+Pedestal
+13
+Bucket
+Pegs
+14
+Buffet cabinet
+65
+Pillow
+15
+Bunks
+66
+Pipe (large cask,
+16
+Butt (huge cask,
+105 gallons)
+125 gallons)
+67
+Quilt
+17
+Cabinet
+68-70 
+Rug (small or
+18
+Candelabrum
+medium)
+19
+Carpet (large)
+71 
+Rushes
+20
+Cask (40 gallons) 
+Chandelier
+72 
+Sack
+21
+73 
+Sconce
+22 
+23-24
+Charcoal
+74 
+Screen
+Chair, plain
+75
+Sheet
+25
+Chair, padded
+76-77
+Shelf
+26
+Chair, padded,
+78
+Shrine
+or divan
+79
+Sideboard
+27
+Chest, large
+80
+Sofa
+28
+Chest, medium
+81
+Staff, normal
+29
+Chest of drawers
+82
+Stand
+30
+Closet (wardrobe)
+83
+Statue
+31
+Coal
+84
+Stool , high
+32-33
+Couch
+85
+Stool, normal
+34
+Crate 
+Cresset
+86
+Table, large
+35
+87
+Table, long
+36
+Cupboard
+88
+Table, low
+37
+Cushion
+89
+Table, round
+38
+Dais
+90
+Table, sma ll
+Desk
+39 
+40-42
+91
+Table, trestle
+Fireplace and
+92
+Tapestry 
+Throne
+wood
+93
+43
+Fireplace with
+94
+Trunk
+mantle
+95
+Tub
+44
+Firkin (small
+96
+Tun (huge cask,
+cask, 10 gallons)
+250 gal lons)
+45
+Fountain
+97
+Urn
+46
+Fresco 
+Grindstone
+Wa ll basin
+98
+47
+and font
+48
+Hamper
+99
+Wood billets
+49
+Hassock
+Workbench
+00
+APPENDTX A I RANDOM DUNGEONS
+=== PAGE 300 ===
+RELIGIOUS ARTICLES AND FURNISHINGS
+dlOO 
+Item 
+01-05 
+Altar 
+06- 08 
+Bells 
+09-ll 
+Brazier 
+12 
+Candelabra
+dlOO 
+Item 
+54 
+Lectern 
+55 
+Mosaic 
+56-58 
+Offertory
+container
+13-14 
+Candles 
+15 
+16 
+17 
+18-19 
+20-23
+59 
+Paintings or
+Candlesticks
+frescoes 
+60-61 
+Pews 
+62 
+63 
+64 
+65 
+66-69 
+70-71 
+72-76 
+77 
+78- 79 
+80-82 
+83 
+84-85 
+86- 90 
+91-97 
+98-99 
+00
+Cassocks
+Chimes
+Pipes, musical
+Cloth, altar
+Prayer rug
+Columns or
+Pulpit
+pillars
+Rail
+24
+Curtain or
+Robes
+tapestry
+Screen
+25 
+26-27 
+28- 29 
+30- 35
+Drum
+Shrine
+Font
+Side chairs
+Stand
+Gong
+Holy or unholy
+Statue
+symbol
+Throne
+36- 37
+Holy or unholy
+Thurible
+writings 
+38-43 
+Idol 
+44- 48 
+Incense burner 
+49 
+Kneeling bench 
+50-53 
+Lamp
+Tripod
+Vestments
+Votive light
+Whistle
+MAGE FURNISHINGS
+dlOO 
+01-03 
+04-05
+Item
+dlOO
+Item
+54 
+55 
+56 
+57- 58 
+59 
+60
+Alembic
+Magic circle
+Balance and
+Mortar and pestle
+Pan
+weights
+06-09 
+10 
+ll-14 
+15-16 
+17 
+18 
+19-22 
+23 
+24 
+25-26 
+27- 28 
+29-30 
+31-32 
+33 
+34 
+35 
+36 
+37- 40
+Parchment
+Beaker
+Bellows
+Pentacle
+Book
+Pentagram
+61 
+62 
+63 
+64-65 
+66-68 
+69
+Bottle
+Pipe, smoking
+Bowl
+Pot
+Box
+Prism
+Brazier
+Quill
+Retort
+Cage
+Candle
+Rod, mixing or
+Candlestick
+stirring
+70-72 
+73 
+74-75 
+76 
+77 
+78 
+79 
+80
+Cauldron
+Scroll
+Chalk
+Sexton
+Crucible
+Skull
+Crystal ball
+Spatula
+Decanter
+Spoon, measuring
+Desk
+Stand
+Stool
+Dish
+Stuffed animal
+Flask or jar
+41 
+42 
+43-44 
+45
+81 
+82 
+83 
+84
+Funnel
+Tank (container)
+Furnace
+Tongs
+Herbs
+Tripod
+Horn
+Tube (container)
+APPENDIX A I RANDOM DUNGEONS
+300
+dlOO 
+46- 47 
+48-49 
+50
+Item
+dlOO 
+85-86 
+87 
+88-90
+Item
+Hourglass
+Tube (piping)
+Tweezers
+jug
+Kettle
+Vial
+51 
+52 
+53
+91 
+92 
+93-00
+Water clock
+Ladle
+Lamp or lantern
+Wire
+Lens (concave
+Workbench
+or convex)
+UTENSILS AND PERSONAL ITEMS
+Item
+dlOO 
+Item
+dlOO 
+47-48 
+49 
+50
+01 
+Awl 
+02 
+Bandages 
+03 
+Basin 
+04-05 
+Basket 
+06-07 
+Book 
+08-09 
+Bottle 
+10 
+Bowl
+Mirror
+Needle(s)
+Oil, cooking
+51 
+52 
+53 
+54-55 
+56 
+57 
+58
+Oil, fuel
+Oil, scented
+Pan
+Parchment
+11 
+Box 
+12-13 
+Brush 
+14 
+Candle 
+15 
+16 
+17
+Pipe, musical
+Pipe, smoking
+Plate, platter,
+or saucer
+Candle snuffer
+59 
+60-61 
+62 
+63 
+64 
+65 
+66 
+67-68 
+69 
+70 
+71-72 
+73 
+74
+Candlestick
+Pot
+Pouch
+Cane or walking
+stick
+Powder puff
+18 
+19
+Case
+Quill
+Casket (small) 
+20-21 
+Coffer 
+22
+Razor
+Rope
+Salve or unguent
+Cologne or
+Scroll
+perfume
+23 
+24 
+25 
+26-27 
+28 
+29 
+30
+Shaker
+Comb
+Sifter or strainer
+Cup
+Decanter
+Soap
+Dish
+Spigot
+Ear spoon
+Spoon
+75 
+76-77
+Ewer
+Stopper
+Statuette or
+Flagon, mug, or
+tankard
+figurine
+31-32 
+33 
+34 
+35 
+36 
+37 
+38 
+39 
+40
+78-79 
+80-82
+Flask or jar
+Thread
+Tinderbox (with
+Food
+flint and steel)
+Fork
+83 
+84 
+85 
+86 
+87-88 
+90 
+91-92 
+93 
+94 
+95-96 
+97-98 
+99-00
+Towel
+Grater
+Grinder
+Tray
+Horn, drinking
+Trivet or tripod
+Hourglass
+Tureen
+Twine
+jug or pitcher
+Kettle
+Vase
+41 
+42 
+43
+Vial
+Key
+Washcloth
+Knife
+Whetstone
+Knucklebones
+or dice
+Wig
+44 
+45-46
+Ladle
+Wool
+Lamp or lantern
+Yarn
+=== PAGE 301 ===
+CONTAINER CONTENTS
+dlOO 
+Item 
+dlOO 
+Item 
+01-03 
+Ash 
+60-61 
+Lumps, 
+04-06 
+Bark 
+unidentifiable 
+07-09 
+Bodily organs 
+62-64 
+Oil 
+10-14 
+Bones 
+65-68 
+Paste 
+15-17 
+Cinders 
+69-71 
+Pellets 
+18-22 
+Crystals 
+72-84 
+Powder 
+23-26 
+Dust 
+85-86 
+Semiliquid 
+27-28 
+Fibers 
+suspension 
+29-31 
+Gelatin 
+87-88 
+Skin or hide 
+32-35 
+Grains 
+89-90 
+Spheres (metal, 
+36-38 
+Grease 
+stone, or wood) 
+39-41 
+Husks 
+91-92 
+Splinters 
+42-46 
+Leaves 
+93-94 
+Stalks 
+47-54 
+Liquid, thin 
+95-97 
+Strands 
+55-59 
+Liquid, viscous 
+98-00 
+Strips
+BOOKS, SCROLLS, AND TOMES
+dlOO 
+Contents 
+dlOO 
+c;:ontents 
+01-02 
+Account records 
+63-64 
+Novel 
+03-04 
+Alchemist's 
+65 
+Painting
+notebook 
+66-67 
+Poetry 
+05-06 
+Almanac 
+68-69 
+Prayer book 
+07-08 
+Bestiary 
+70 
+Property deed 
+09-11 
+Biography 
+71-74 
+Recipe book or 
+12-14 
+Book of heraldry 
+cookbook
+15 
+Book of myths 
+75 
+Record of a 
+16 
+Book of pressed 
+criminal trial
+flowers 
+76 
+Royal 
+17 
+Calendar 
+proclamation 
+18-22 
+Catalog 
+77-78 
+Sheet music 
+23-24 
+Contract 
+79 
+Spell book 
+25-27 
+Diary 
+80 
+Text on armor 
+28-29 
+Dictionary 
+making 
+30-32 
+Doodles or 
+81-82 
+Text on astrology
+sketches 
+83-84 
+Text on brewing 
+33 
+Forged document 
+85-86 
+Text on exotic 
+34 
+Grammar 
+flora or fauna
+workbook 
+87-88 
+Text on herbalism 
+35-36 
+Heretical text 
+89-90 
+Text on local flora 
+37-41 
+Historical text 
+91-92 
+Text on 
+42-43 
+Last will and 
+mathematics
+testament 
+93 
+Text on masonry 
+44-45 
+Legal code 
+94 
+Text on medicine 
+46-53 
+Letter 
+95 
+Theological text 
+54 
+Lunatic's ravings 
+96 
+Tome of 
+55 
+Magic tricks (not 
+forbidden lore
+a spellbook) 
+97-99 
+Travelogue for an 
+56 
+Magic scroll 
+exotic land 
+57-59 
+Map or atlas 
+00 
+Travelogue of the 
+60 
+Memoir 
+planes
+61-62 
+Navigational
+chart or star chart
+APPENDIX A I RANDOM DUNGEONS
+301
+=== PAGE 302 ===
+APPENDIX B: MONSTER LISTS
+MONSTERS BY ENVIRONMENT 
+DESERT MONSTERS
+The following tables organize monsters by environment 
+Monsters 
+Challenge Rating (XP)
+and challenge rating. These tables omit monsters that 
+Cat, commoner, hyena, jackal, 
+0 (10 XP) 
+don't customarily inhabit the environments included 
+scorpion, vulture 
+here, such as angels and demons. 
+Bandit, camel, flying snake, guard, 
+1/8 (25 XP)
+Monsters 
+Challenge Rating (XP) 
+Constrictor snake, giant lizard, giant 
+1/4 (50 XP)
+Commoner, owl 
+0 (10 XP) 
+poisonous snake, giant wolf spider,
+Bandit, blood hawk, kobold, tribal 
+1/8 (25 XP) 
+pseudodragon, winged kobold
+warrior 
+Dust mephit, gnoll, hobgoblin, 
+1/2 (100 XP)
+Giant owl , winged kobold 
+1/4 (50 XP) 
+jackalwere, scout, swarm of insects
+Ice mephit, ore, scout 
+1/2 (100 XP) 
+Death dog, giant hyena, giant spider, 
+1 (200 XP)
+Brown bear, half-ogre 
+1 (200 XP) 
+giant toad, giant vulture, half-ogre,
+Bandit captain, berserker, druid, 
+2 (450 XP) 
+lion, thri-kreen, yuan-ti pureblood
+griffon, ogre, ore Eye of Gruumsh, 
+Bandit captain, berserker, druid, 
+2 (450 XP)
+orog, polar bear, saber-toothed tiger 
+giant constrictor snake, gnoll pack
+Manticore, veteran, winter wolf, yeti 
+3 (700 XP) 
+lord, ogre
+Revenant, troll, werebear, you ng 
+5 (1,800 XP) 
+Giant scorpion, hobgoblin captain, 
+3 (700 XP)
+remorhaz 
+mummy, phase spider, wight, yuan-ti
+Mammoth, young white dragon 
+6 (2,300 XP) 
+malison
+Frost giant 
+8 (3,900 XP) 
+Couatl, gnoll fang ofYeenoghu, 
+4 (1,100XP)
+Abominable yeti 
+9 (5,000 XP) 
+lamia, weretiger
+Remorhaz, roc 
+11 (7,200 XP) 
+Air elemental, fire elemental, revenant 
+5 (1,800 XP)
+Adult white dragon 
+13 (10,000 XP) 
+Cyclops, medusa, young brass dragon 
+6 (2,300 XP)
+Ancient white dragon 
+20 (24,500 XP) 
+Yuan-ti abomination 
+7 (2,900 XP)
+COASTAL MONSTERS 
+Guardian naga 
+10 (5,900 XP)
+Monsters 
+Challenge Rating (XP) 
+Efreeti, gynosphinx, roc 
+11 (7,200 XP)
+Commoner, crab, eagle 
+0 (10 XP) 
+Adult brass dragon 
+13 (10,000 XP)
+Bandit, blood hawk, giant crab, 
+1/8 (25 XP) 
+Mummy lord, purple worm 
+15 (13,000 XP)
+guard, kobold, merfolk, poisonous 
+Adult blue dragon 
+16 (15,000 XP)
+snake, stirge, tribal warrior 
+Adult blue dracolich, androsphinx 
+17 (18,000 XP)
+Giant lizard, giant wolf spider, 
+1/4 (50 XP) 
+Ancient brass dragon 
+20 (24,500 XP)
+pseudodragon , pteranodon , winged 
+Ancient blue dragon 
+23 (32,500 XP)
+Sahuagin, scout 
+1/2 (100 XP) 
+FOREST MONSTERS
+Giant eagle, giant toad, harpy 
+1 (200 XP) 
+Monsters 
+Challenge Rating (XP)
+Bandit captain, berserker, druid, 
+2 (450 XP) 
+Awakened shrub, baboon, badger, 
+0 (10 XP)
+griffon, ogre, merrow, plesiosaurus, 
+cat, commoner, deer, hyena, owl
+sahuagin priestess, sea hag 
+Bandit, blood hawk, flying snake, 
+1/8 (25 XP)
+Manticore, veteran 
+3 (700 XP) 
+giant rat, giant weasel , guard,
+Banshee 
+4 (1,100 XP) 
+kobold, mastiff, poisonous snake,
+Sahuagin baron, water elemental 
+5 (1 ,800 ·XP) 
+stirge, tribal warrior, twig blight
+Cyclops 
+6 (2,300 XP) 
+Blink dog, boar, constrictor snake, 
+1/4 (50 XP)
+Young bronze dragon 
+8 (3,900 XP) 
+elk, giant badger, giant bat, giant
+Young blue dragon 
+9 (5 ,000 XP) 
+frog, giant lizard, giant owl, giant
+Djinni, marid, roc 
+11 (7,200 XP) 
+poisonous snake, giant wolf spider,
+Storm giant 
+13 (10,000 XP) 
+goblin, kenku, needle blight, panther,
+Adult bronze dragon 
+15 (13,000 XP) 
+pixie, pseudodragon , sprite, swarm
+Adult blue dragon 
+16 (15,000 XP) 
+of ravens, winged kobold, wolf
+Dragon turtle 
+17 (18,000 XP) 
+Ape, black bear, giant wasp, gnoll, 
+1/2 (100 XP)
+Ancient bronze dragon 
+22 (30,000 XP) 
+hobgoblin, lizardfolk, ore, satyr, scout,
+Ancient blue dragon 
+23 (32,500 XP) 
+swarm of insects, vine blight, worg
+ARCTIC MONSTERS
+kobold
+302 
+APPENDlX B I MONSTER LISTS
+kobold, mule, poisonous snake,
+stirge, tribal warrior
+Young blue dragon 
+9 (5,000 XP)

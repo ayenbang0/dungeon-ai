@@ -1,0 +1,2085 @@
+{
+ "unit": "rules-dmg-run",
+ "category": "rules",
+ "books": [
+  "dungeon-master-s-guide"
+ ],
+ "expected": [
+  "Ability Options",
+  "Adventuring Options",
+  "Appendix A: Random Dungeons",
+  "Appendix B: Monster Lists",
+  "Appendix C: Maps",
+  "Appendix D: Dungeon Master Inspiration",
+  "Chambers",
+  "Chases",
+  "Combat",
+  "Combat Options",
+  "Connecting Areas",
+  "Creating a Magic Item",
+  "Creating a Monster",
+  "Creating a Spell",
+  "Creating New Character Options",
+  "Diseases",
+  "Doors",
+  "Experience Points",
+  "Exploration",
+  "Madness",
+  "Objects",
+  "Poisons",
+  "Siege Equipment",
+  "Social Interaction",
+  "Stairs",
+  "Starting Area",
+  "Stocking a Dungeon",
+  "Table Rules",
+  "The Role of Dice",
+  "Using Ability Scores"
+ ],
+ "entries": [
+  {
+   "id": "ability-options",
+   "title": "Ability Options",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Optional rules for ability scores and checks. Proficiency dice, skill variants, honor and sanity scores and hero points change how characters are built and how they earn benefits. Consider only one or two at a time, and ask whether each improves the game and whether players will like it.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 263
+   },
+   "also": []
+  },
+  {
+   "id": "adjudicating-areas-of-effect",
+   "title": "Adjudicating Areas of Effect",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Without miniatures, guess who is in an area from the imagined grouping, adding or subtracting 1d3 for spacing. The Targets in Areas of Effect table gives the number of targets from the area's size.",
+   "tables": [
+    {
+     "name": "Targets in Areas of Effect",
+     "columns": [
+      "Area",
+      "Number of targets"
+     ],
+     "rows": [
+      [
+       "Cone",
+       "Size divided by 10, round up"
+      ],
+      [
+       "Cube or square",
+       "Size divided by 5, round up"
+      ],
+      [
+       "Cylinder",
+       "Radius divided by 5, round up"
+      ],
+      [
+       "Line",
+       "Length divided by 30, round up"
+      ],
+      [
+       "Sphere or circle",
+       "Radius divided by 5, round up"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 249
+   },
+   "also": []
+  },
+  {
+   "id": "adventuring-options",
+   "title": "Adventuring Options",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Optional rules for changing how rests work and for adding unusual elements such as modern weapons. Sections covered here: Fear and Horror, Alien Technology, Massive Damage, Plot Points, and Morale.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 266
+   },
+   "also": []
+  },
+  {
+   "id": "alien-technology",
+   "title": "Alien Technology",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Characters rarely understand alien technology. To work it out they make Intelligence checks: two successes for a simple item, four for a complex one. Failures and successes are tracked on the Figuring Out Alien Technology table. Someone who has used a similar item has advantage on these checks. Dynamite can be rigged with a fuse of 1 to 6 rounds; sticks can be bundled, adding 1d6 damage per extra stick (max 10d6) and 5 feet of burst radius (max 20 feet). A thrown grenade reaches 60 feet (120 with a launcher). A fragmentation grenade deals 5d6 piercing to creatures within 20 feet on a failed DC 15 Dexterity save, half on a success. A smoke grenade creates a 20-foot heavily obscured cloud one round after landing.",
+   "tables": [
+    {
+     "name": "Figuring Out Alien Technology",
+     "columns": [
+      "Int. Check Total",
+      "Result"
+     ],
+     "rows": [
+      [
+       "9 or lower",
+       "One failure; one charge or use is wasted, if applicable; character has disadvantage on next check"
+      ],
+      [
+       "10-14",
+       "One failure"
+      ],
+      [
+       "15-19",
+       "One success"
+      ],
+      [
+       "20 or higher",
+       "One success; character has advantage on next check"
+      ]
+     ]
+    },
+    {
+     "name": "Explosives",
+     "columns": [
+      "Renaissance Item",
+      "Cost",
+      "Weight"
+     ],
+     "rows": [
+      [
+       "Bomb",
+       "150 gp",
+       "1 lb."
+      ],
+      [
+       "Gunpowder, keg",
+       "250 gp",
+       "20 lb."
+      ],
+      [
+       "Gunpowder, powder horn",
+       "35 gp",
+       "2 lb."
+      ],
+      [
+       "Dynamite (stick)",
+       "-",
+       "1 lb."
+      ],
+      [
+       "Grenade, fragmentation",
+       "-",
+       "1 lb."
+      ],
+      [
+       "Grenade, smoke",
+       "-",
+       "2 lb."
+      ],
+      [
+       "Grenade launcher",
+       "-",
+       "7 lb."
+      ]
+     ]
+    },
+    {
+     "name": "Firearms (Renaissance)",
+     "columns": [
+      "Item",
+      "Cost",
+      "Damage",
+      "Weight",
+      "Properties"
+     ],
+     "rows": [
+      [
+       "Pistol",
+       "250 gp",
+       "1d10 piercing",
+       "3 lb.",
+       "Ammunition (range 30/90), loading"
+      ],
+      [
+       "Musket",
+       "500 gp",
+       "1d12 piercing",
+       "10 lb.",
+       "Ammunition (range 40/120), loading, two-handed"
+      ],
+      [
+       "Bullets (10)",
+       "3 gp",
+       "-",
+       "2 lb.",
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "Firearms (Modern)",
+     "columns": [
+      "Item",
+      "Cost",
+      "Damage",
+      "Weight",
+      "Properties"
+     ],
+     "rows": [
+      [
+       "Pistol, automatic",
+       "-",
+       "2d6 piercing",
+       "3 lb.",
+       "Ammunition (range 50/150), reload (15 shots)"
+      ],
+      [
+       "Revolver",
+       "-",
+       "2d8 piercing",
+       "3 lb.",
+       "Ammunition (range 40/120), reload (6 shots)"
+      ],
+      [
+       "Rifle, hunting",
+       "-",
+       "2d10 piercing",
+       "8 lb.",
+       "Ammunition (range 80/240), reload (5 shots), two-handed"
+      ],
+      [
+       "Rifle, automatic",
+       "-",
+       "2d8 piercing",
+       "8 lb.",
+       "Ammunition (range 80/240), burst fire, reload (30 shots), two-handed"
+      ],
+      [
+       "Shotgun",
+       "-",
+       "2d8 piercing",
+       "7 lb.",
+       "Ammunition (range 30/90), reload (2 shots), two-handed"
+      ],
+      [
+       "Bullets (10)",
+       "-",
+       "-",
+       "1 lb.",
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "Firearms (Futuristic)",
+     "columns": [
+      "Item",
+      "Damage",
+      "Weight",
+      "Properties"
+     ],
+     "rows": [
+      [
+       "Laser pistol",
+       "3d6 radiant",
+       "2 lb.",
+       "Ammunition (range 40/120), reload (50 shots)"
+      ],
+      [
+       "Laser rifle",
+       "3d8 radiant",
+       "7 lb.",
+       "Ammunition (range 100/300), reload (30 shots), two-handed"
+      ],
+      [
+       "Antimatter rifle",
+       "6d8 necrotic",
+       "10 lb.",
+       "Ammunition (range 120/360), reload (2 shots), two-handed"
+      ],
+      [
+       "Energy cell",
+       "-",
+       "5 oz.",
+       ""
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 268
+   },
+   "also": []
+  },
+  {
+   "id": "appendix-a-random-dungeons",
+   "title": "Appendix A: Random Dungeons",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Appendix A builds a random dungeon iteratively: roll a starting area, then roll passages and doors from it, extending each open passage until it reaches a door or chamber. Passage width is rolled on the Passage Width table (d12 for a branching passage, d20 for one leaving a chamber, at least 5 feet narrower than the chamber's longest side). Limit growth to the map size; features that run off the map can serve as extra entrances.",
+   "tables": [
+    {
+     "name": "Passage",
+     "columns": [
+      "d20",
+      "Detail"
+     ],
+     "rows": [
+      [
+       "1-2",
+       "Continue straight 30 ft., no doors or side passages"
+      ],
+      [
+       "3",
+       "Continue straight 20 ft., door to the right, then an additional 10 ft. ahead"
+      ],
+      [
+       "4",
+       "Continue straight 20 ft., door to the left, then an additional 10 ft. ahead"
+      ],
+      [
+       "5",
+       "Continue straight 20 ft.; passage ends in a door"
+      ],
+      [
+       "6-7",
+       "Continue straight 20 ft., side passage to the right, then an additional 10 ft. ahead"
+      ],
+      [
+       "8-9",
+       "Continue straight 20 ft., side passage to the left, then an additional 10 ft. ahead"
+      ],
+      [
+       "10",
+       "Continue straight 20 ft., comes to a dead end; 10 percent chance of a secret door"
+      ],
+      [
+       "11-12",
+       "Continue straight 20 ft., then the passage turns left and continues 10 ft."
+      ],
+      [
+       "13-14",
+       "Continue straight 20 ft., then the passage turns right and continues 10 ft."
+      ],
+      [
+       "15-19",
+       "Chamber (roll on the Chamber table)"
+      ],
+      [
+       "20",
+       "Stairs (roll on the Stairs table)"
+      ]
+     ]
+    },
+    {
+     "name": "Passage Width",
+     "columns": [
+      "d12",
+      "Width",
+      "d20",
+      "Width"
+     ],
+     "rows": [
+      [
+       "1-2",
+       "5 ft.",
+       "1-2",
+       "5 ft."
+      ],
+      [
+       "3-12",
+       "10 ft.",
+       "3-12",
+       "10 ft."
+      ],
+      [
+       "-",
+       "-",
+       "13-14",
+       "20 ft."
+      ],
+      [
+       "-",
+       "-",
+       "15-16",
+       "30 ft."
+      ],
+      [
+       "-",
+       "-",
+       "17",
+       "40 ft., with row of pillars down the middle"
+      ],
+      [
+       "-",
+       "-",
+       "18",
+       "40 ft., with double row of pillars"
+      ],
+      [
+       "-",
+       "-",
+       "19",
+       "40 ft. wide, 20 ft. high"
+      ],
+      [
+       "-",
+       "-",
+       "20",
+       "40 ft. wide, 20 ft. high, gallery 10 ft. above floor allows access to level above"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 290
+   },
+   "also": []
+  },
+  {
+   "id": "appendix-b-monster-lists",
+   "title": "Appendix B: Monster Lists",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Appendix B lists monsters by environment, with challenge ratings and XP values for quick encounter building. Heading-level entry only; the table bodies are not yet transcribed (see notes).",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 302
+   },
+   "also": []
+  },
+  {
+   "id": "appendix-c-maps",
+   "title": "Appendix C: Maps",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Appendix C provides mapping guidance for dungeons and wildernesses and Wilderness Survival notes. Heading-level entry only; the body text is not yet transcribed (see notes).",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 310
+   },
+   "also": []
+  },
+  {
+   "id": "appendix-d-dungeon-master-inspiration",
+   "title": "Appendix D: Dungeon Master Inspiration",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Appendix D gives inspiration for dungeon design, including dungeon-type prompts and other adventure ideas. Heading-level entry only; the body text is not yet transcribed (see notes).",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 316
+   },
+   "also": []
+  },
+  {
+   "id": "cackle-fever",
+   "title": "Cackle Fever",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Infects humanoids (gnomes are immune). Symptoms appear 1d4 hours after infection: fever, disorientation and one level of exhaustion that lasts until cured. Any event that greatly stresses the creature forces a DC 13 Constitution save, failing which it suffers mad laughter for 1d10 minutes (incapacitated, repeating the save each turn). Nearby humanoids must save DC 10 or be infected. Each long rest allows a DC 13 Con save to cure; a success reduces the DCs by 1d6. Failing three such saves gives indefinite madness.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "also": []
+  },
+  {
+   "id": "chambers",
+   "title": "Chambers",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Use the Chamber table for a room's dimensions, then the Chamber Exits table for the number of exits (Normal or Large column). For each exit, roll Exit Location and Exit Type. Use the Stocking a Dungeon tables for contents.",
+   "tables": [
+    {
+     "name": "Chamber",
+     "columns": [
+      "d20",
+      "Chamber"
+     ],
+     "rows": [
+      [
+       "1-2",
+       "Square, 20 x 20 ft."
+      ],
+      [
+       "3-4",
+       "Square, 30 x 30 ft."
+      ],
+      [
+       "5-6",
+       "Square, 40 x 40 ft."
+      ],
+      [
+       "7-9",
+       "Rectangle, 20 x 30 ft."
+      ],
+      [
+       "10-12",
+       "Rectangle, 30 x 40 ft."
+      ],
+      [
+       "13-14",
+       "Rectangle, 40 x 50 ft. (Large)"
+      ],
+      [
+       "15",
+       "Rectangle, 50 x 80 ft. (Large)"
+      ],
+      [
+       "16",
+       "Circle, 30 ft. diameter"
+      ],
+      [
+       "17",
+       "Circle, 50 ft. diameter"
+      ],
+      [
+       "18",
+       "Octagon, 40 x 40 ft."
+      ],
+      [
+       "19",
+       "Octagon, 60 x 60 ft."
+      ],
+      [
+       "20",
+       "Trapezoid, roughly 40 x 60 ft."
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "chases",
+   "title": "Chases",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Run a chase in rounds. Each round, pursuers and quarry make checks, and distance changes according to the result. Map the chase's route and place complications that demand checks or saves. Pursuers can become the quarry in a role reversal. Resolve splitting pursuits separately, one round at a time. When a quarry escapes, check the escape factors table.",
+   "tables": [
+    {
+     "name": "Escape Factors",
+     "columns": [
+      "Factor",
+      "Quarry's check"
+     ],
+     "rows": [
+      [
+       "Quarry has many things to hide behind",
+       "Advantage"
+      ],
+      [
+       "Quarry is in a very crowded or noisy area",
+       "Advantage"
+      ],
+      [
+       "Quarry has few things to hide behind",
+       "Disadvantage"
+      ],
+      [
+       "Quarry is in an uncrowded or quiet area",
+       "Disadvantage"
+      ],
+      [
+       "The lead pursuer is a ranger or has proficiency in Survival",
+       "Disadvantage"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 252
+   },
+   "also": []
+  },
+  {
+   "id": "combat",
+   "title": "Combat",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Combat guidance covers keeping initiative visible or hidden, tracking monster hit points, applying conditions and critical hits to monsters, improvising damage, area-of-effect targeting, mob attacks and miniatures. Each subsection below gives the mechanics.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 247
+   },
+   "also": []
+  },
+  {
+   "id": "combat-options",
+   "title": "Combat Options",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Alternative combat rules, with the main risk being slower play. Covers initiative variants: initiative score (passive Dexterity 10 + modifier instead of rolls), side initiative (each side rolls a d20 with no modifiers; sides act in any order, highest roll first), and the speed factor (each round every participant chooses an action before rolling initiative).",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 270
+   },
+   "also": []
+  },
+  {
+   "id": "connecting-areas",
+   "title": "Connecting Areas",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "After the map is drawn, add doors between adjacent chambers and passages that are not otherwise connected. In a multi-level dungeon, stairs, pits, and vertical passages must line up between levels. Random rolls can yield incongruous results; adjust them as you see fit.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 292
+   },
+   "also": []
+  },
+  {
+   "id": "creating-a-magic-item",
+   "title": "Creating a Magic Item",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Create new magic items by modifying an existing one: change its damage type, swap a capability for another, or fuse properties from two items (this usually raises rarity). Create from scratch so the item lets a character do something new or do something already possible better. Healing spells use the same Spell Damage table, but a cantrip shouldn't heal.",
+   "tables": [
+    {
+     "name": "Spell Damage",
+     "columns": [
+      "Spell Level",
+      "One Target",
+      "Multiple Targets"
+     ],
+     "rows": [
+      [
+       "Cantrip",
+       "1d10",
+       "1d6"
+      ],
+      [
+       "1st",
+       "2d10",
+       "2d6"
+      ],
+      [
+       "2nd",
+       "3d10",
+       "4d6"
+      ],
+      [
+       "3rd",
+       "5d10",
+       "6d6"
+      ],
+      [
+       "4th",
+       "6d10",
+       "7d6"
+      ],
+      [
+       "5th",
+       "8d10",
+       "8d6"
+      ],
+      [
+       "6th",
+       "10d10",
+       "11d6"
+      ],
+      [
+       "7th",
+       "11d10",
+       "12d6"
+      ],
+      [
+       "8th",
+       "12d10",
+       "13d6"
+      ],
+      [
+       "9th",
+       "15d10",
+       "14d6"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 284
+   },
+   "also": []
+  },
+  {
+   "id": "creating-a-monster",
+   "title": "Creating a Monster",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Create a monster by adapting an existing stat block or building one from scratch. Massive damage: a single hit of at least half the creature's hit point maximum forces a DC 15 Constitution save or a System Shock roll. Morale: a creature may flee when surprised, when first reduced to half its hit points or fewer, or when it cannot harm the enemy on its turn. A group may flee when its leader falls or it is halved with no losses for the opposition. Flight is resolved with a DC 10 Wisdom save (made at disadvantage if the opposition is overwhelming). Creating from scratch follows steps: expected CR, basic statistics by CR, adjustments for offensive and defensive strength, final CR.",
+   "tables": [
+    {
+     "name": "System Shock",
+     "columns": [
+      "d10",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "1",
+       "The creature drops to 0 hit points."
+      ],
+      [
+       "2-3",
+       "The creature drops to 0 hit points but is stable."
+      ],
+      [
+       "4-5",
+       "The creature is stunned until the end of its next turn."
+      ],
+      [
+       "6-7",
+       "The creature can't take reactions and has disadvantage on attack rolls and ability checks until the end of its next turn."
+      ],
+      [
+       "8-10",
+       "The creature can't take reactions until the end of its next turn."
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 273
+   },
+   "also": []
+  },
+  {
+   "id": "creating-a-spell",
+   "title": "Creating a Spell",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "A spell's damage should be checked against the Spell Damage table for its level. A spell so good that casters would use it at all times may be too powerful for its level; a long duration or large area can compensate for a lower level. Spells with classes follow the Monsters with Classes process.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 283
+   },
+   "also": []
+  },
+  {
+   "id": "creating-new-character-options",
+   "title": "Creating New Character Options",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "When the Player's Handbook options do not fit a campaign, add new races, subraces, backgrounds, and classes. Magic item power by rarity bounds the maximum spell level and static bonus an item should confer; an item that must be passed around a party may require attunement. Race creation starts from the most important trait choices, such as ability score increases and proficiencies, then fills in speed, size, and special traits.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 285
+   },
+   "also": []
+  },
+  {
+   "id": "damage-severity-and-level",
+   "title": "Damage Severity and Level",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Cross-reference character level with a damage amount to judge severity. Setback damage rarely kills a character of that level but can weaken one. Dangerous damage threatens a weaker character with death if many hit points are missing. Deadly damage drops a character of that level to 0 hit points, and can kill outright if already wounded.",
+   "tables": [
+    {
+     "name": "Damage Severity and Level",
+     "columns": [
+      "Character level",
+      "Setback",
+      "Dangerous",
+      "Deadly"
+     ],
+     "rows": [
+      [
+       "1st-4th",
+       "1d10",
+       "2d10",
+       "4d10"
+      ],
+      [
+       "5th-10th",
+       "2d10",
+       "4d10",
+       "10d10"
+      ],
+      [
+       "11th-16th",
+       "4d10",
+       "10d10",
+       "18d10"
+      ],
+      [
+       "17th-20th",
+       "10d10",
+       "18d10",
+       "24d10"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 249
+   },
+   "also": []
+  },
+  {
+   "id": "difficulty-class",
+   "title": "Difficulty Class",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Set a DC for an ability check or saving throw when the book does not. Most easy tasks are DC 10 or lower; DC 15 and 20 cover typical challenges. Keep to the category DCs and adjust with care, because a very hard DC is trivial for high-level characters.",
+   "tables": [
+    {
+     "name": "Typical DCs",
+     "columns": [
+      "Task",
+      "DC"
+     ],
+     "rows": [
+      [
+       "Very easy",
+       "5"
+      ],
+      [
+       "Easy",
+       "10"
+      ],
+      [
+       "Moderate",
+       "15"
+      ],
+      [
+       "Hard",
+       "20"
+      ],
+      [
+       "Very hard",
+       "25"
+      ],
+      [
+       "Nearly impossible",
+       "30"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 238
+   },
+   "also": []
+  },
+  {
+   "id": "diseases",
+   "title": "Diseases",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "A disease's effects, incubation and cure are set by the story; the rules only describe the basic framework. A simple outbreak is a small resource drain curable with lesser restoration; a complex one can drive adventures. Sample diseases below can be altered in save DC, incubation and symptoms.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 256
+   },
+   "also": []
+  },
+  {
+   "id": "doors",
+   "title": "Doors",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Whenever a roll indicates a door, roll on the Door Type table for its nature, then the Beyond a Door table for what lies on the far side. Roll the Exit Location table for where the door sits. Doors may be stuck at the GM's discretion.",
+   "tables": [
+    {
+     "name": "Door Type",
+     "columns": [
+      "d20",
+      "Door Type"
+     ],
+     "rows": [
+      [
+       "1-10",
+       "Wooden"
+      ],
+      [
+       "11-12",
+       "Wooden, barred or locked"
+      ],
+      [
+       "13",
+       "Stone"
+      ],
+      [
+       "14",
+       "Stone, barred or locked"
+      ],
+      [
+       "15",
+       "Iron"
+      ],
+      [
+       "16",
+       "Iron, barred or locked"
+      ],
+      [
+       "17",
+       "Portcullis"
+      ],
+      [
+       "18",
+       "Portcullis, locked in place"
+      ],
+      [
+       "19",
+       "Secret door"
+      ],
+      [
+       "20",
+       "Secret door, barred or locked"
+      ]
+     ]
+    },
+    {
+     "name": "Exit Location",
+     "columns": [
+      "d20",
+      "Location"
+     ],
+     "rows": [
+      [
+       "1-7",
+       "Wall opposite entrance"
+      ],
+      [
+       "8-12",
+       "Wall left of entrance"
+      ],
+      [
+       "13-17",
+       "Wall right of entrance"
+      ],
+      [
+       "18-20",
+       "Same wall as entrance"
+      ]
+     ]
+    },
+    {
+     "name": "Beyond a Door",
+     "columns": [
+      "d20",
+      "Feature"
+     ],
+     "rows": [
+      [
+       "1-10",
+       "Door (roll on the Door Type table)"
+      ],
+      [
+       "11-20",
+       "Corridor, 10 ft. long"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "experience-points",
+   "title": "Experience Points",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "XP fuels advancement and is usually awarded for combat. Monster XP is based on challenge rating and divided evenly among the party. Absent characters earn nothing for missed encounters unless you choose to award them the same XP as the group. Non-combat challenges can earn XP at your discretion. Level advancement may also happen without XP, on sessions played or story goals.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 260
+   },
+   "also": []
+  },
+  {
+   "id": "exploration",
+   "title": "Exploration",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Track travel pace and map scale. Travel pace from the Player's Handbook governs how far the party covers per hour and per day. Visibility outdoors depends on weather: rain can cut visibility to about 1 mile, while a clear day allows sight up to about 40 miles. Tracking uses Wisdom (Survival) checks against ground-based DCs.",
+   "tables": [
+    {
+     "name": "Map Scale",
+     "columns": [
+      "Scale",
+      "Equivalent"
+     ],
+     "rows": [
+      [
+       "Squares",
+       "1 square = 10 ft."
+      ],
+      [
+       "Squares (large)",
+       "1 square = 100 ft."
+      ],
+      [
+       "Hexes",
+       "1 hex = 6 mi."
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 242
+   },
+   "also": []
+  },
+  {
+   "id": "fear-and-horror",
+   "title": "Fear and Horror",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Fear: when characters face a threat they cannot overcome, call for a Wisdom saving throw; a failure makes the character frightened for 1 minute, and the character may repeat the save at the end of each turn. Horror: revulsion and anguish from something contrary to a world's understanding; the save and DC are set by the circumstances.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 266
+   },
+   "also": []
+  },
+  {
+   "id": "handling-mobs",
+   "title": "Handling Mobs",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "For large battles, skip individual attack rolls. Find the minimum d20 roll each attacker needs by subtracting its attack bonus from the target's AC. Look up that roll on the Mob Attacks table to see how many attackers must strike for one to hit. Attackers' combined damage uses the strongest hitting attack. Switch back to individual rolls when few combatants remain.",
+   "tables": [
+    {
+     "name": "Mob Attacks",
+     "columns": [
+      "d20 roll needed",
+      "Attackers needed for one to hit"
+     ],
+     "rows": [
+      [
+       "1-5",
+       "1"
+      ],
+      [
+       "6-12",
+       "2"
+      ],
+      [
+       "13-14",
+       "3"
+      ],
+      [
+       "15-16",
+       "4"
+      ],
+      [
+       "17-18",
+       "5"
+      ],
+      [
+       "19",
+       "10"
+      ],
+      [
+       "20",
+       "20"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 250
+   },
+   "also": []
+  },
+  {
+   "id": "hero-points",
+   "title": "Hero Points",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Suited to epic or mythic campaigns. A character starts at 1st level with 5 hero points; on each level gain, unspent points are lost and the new total is 5 + half the character's level. A hero point can be spent after any attack roll, ability check or saving throw is rolled, but before its results apply. A hero point can also turn one death saving throw failure into a success.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 264
+   },
+   "also": []
+  },
+  {
+   "id": "honor-and-sanity",
+   "title": "Honor and Sanity",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "For campaigns built on honor or insanity, add Honor and Sanity ability scores. Add 1 to the standard array or 3 points to point buy for each optional score. Monsters without these scores use Charisma for Honor and Wisdom for Sanity.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 264
+   },
+   "also": []
+  },
+  {
+   "id": "improvising-damage",
+   "title": "Improvising Damage",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "When no monster or effect gives damage, improvise from the dice pool that matches the danger. Compare the result to a character's level with the Damage Severity table.",
+   "tables": [
+    {
+     "name": "Improvising Damage",
+     "columns": [
+      "Dice",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "1d10",
+       "Burned by coals, hit by a falling bookcase, pricked by a poison needle"
+      ],
+      [
+       "2d10",
+       "Being struck by lightning, stumbling into a fire pit"
+      ],
+      [
+       "4d10",
+       "Hit by falling rubble in a collapsing tunnel, stumbling into a vat of acid"
+      ],
+      [
+       "10d10",
+       "Crushed by compacting walls, hit by whirling steel blades, wading through a lava stream"
+      ],
+      [
+       "24d10",
+       "Tumbling into a vortex of fire on the Elemental Plane of Fire, being crushed in the jaws of a godlike creature or a moon-sized monster"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 249
+   },
+   "also": []
+  },
+  {
+   "id": "madness",
+   "title": "Madness",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Madness is short-term (a few minutes), long-term (hours), or indefinite (until cured). Resisting a madness effect usually requires a Wisdom or Charisma save. Short-term madness applies one effect from the Short-Term Madness table for 1d10 minutes. Long-term applies one effect for 1d10 x 10 hours. Indefinite madness gives a lasting character flaw until cured.",
+   "tables": [
+    {
+     "name": "Short-Term Madness (1d100, lasts 1d10 minutes)",
+     "columns": [
+      "d100",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "01-20",
+       "Retreats into mind and becomes paralyzed; effect ends if character takes damage"
+      ],
+      [
+       "21-30",
+       "Incapacitated, spends the duration screaming, laughing, or weeping"
+      ],
+      [
+       "31-40",
+       "Frightened; must use action and movement each round to flee the source of fear"
+      ],
+      [
+       "41-50",
+       "Babbling, incapable of normal speech or spellcasting"
+      ],
+      [
+       "51-60",
+       "Must use action each round to attack the nearest creature"
+      ],
+      [
+       "61-70",
+       "Vivid hallucinations; disadvantage on ability checks"
+      ],
+      [
+       "71-75",
+       "Does whatever anyone tells him or her that isn't obviously self-destructive"
+      ],
+      [
+       "76-80",
+       "Overpowering urge to eat something strange such as dirt, slime, or offal"
+      ],
+      [
+       "81-90",
+       "Stunned"
+      ],
+      [
+       "91-100",
+       "Falls unconscious"
+      ]
+     ]
+    },
+    {
+     "name": "Long-Term Madness (1d100, lasts 1d10 x 10 hours) partial",
+     "columns": [
+      "d100",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "01-10",
+       "Compelled to repeat a specific activity over and over, such as washing hands or counting coins"
+      ],
+      [
+       "11-20",
+       "Vivid hallucinations; disadvantage on ability checks"
+      ],
+      [
+       "21-30",
+       "Extreme paranoia; disadvantage on Wisdom and Charisma checks"
+      ],
+      [
+       "86-90",
+       "Whenever damaged, must succeed on a DC 15 Wisdom save or be affected as though failing a saving throw against confusion"
+      ],
+      [
+       "91-95",
+       "Loses the ability to speak"
+      ],
+      [
+       "96-100",
+       "Falls unconscious; no jostling or damage wakes the character"
+      ]
+     ]
+    },
+    {
+     "name": "Indefinite Madness flaw (1d100, lasts until cured) partial",
+     "columns": [
+      "d100",
+      "Flaw"
+     ],
+     "rows": [
+      [
+       "01-15",
+       "\"Being drunk keeps me sane.\""
+      ],
+      [
+       "16-25",
+       "\"I keep whatever I find.\""
+      ],
+      [
+       "26-30",
+       "\"I try to become more like someone else I know.\""
+      ],
+      [
+       "71-80",
+       "\"I am convinced that powerful enemies are hunting me, and their agents are everywhere I go.\""
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 258
+   },
+   "also": []
+  },
+  {
+   "id": "monsters-and-critical-hits",
+   "title": "Monsters and Critical Hits",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "A monster scores a critical hit the same way a player character does. If you use average damage rather than rolling, roll the monster's damage dice for the critical hit's extra dice and add the average.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 248
+   },
+   "also": []
+  },
+  {
+   "id": "objects",
+   "title": "Objects",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Objects have armor class, hit points and sometimes a damage threshold, which forces a minimum damage in one hit before the object takes harm. Objects are immune to poison and psychic damage. Fragile and resilient objects differ in hit points by size.",
+   "tables": [
+    {
+     "name": "Object Hit Points",
+     "columns": [
+      "Size",
+      "Fragile",
+      "Resilient"
+     ],
+     "rows": [
+      [
+       "Tiny (bottle, lock)",
+       "2 (1d4)",
+       "5 (2d4)"
+      ],
+      [
+       "Small (chest, lute)",
+       "3 (1d6)",
+       "10 (3d6)"
+      ],
+      [
+       "Medium (barrel, chandelier)",
+       "4 (1d8)",
+       "18 (4d8)"
+      ],
+      [
+       "Large (cart, 10-ft.-by-10-ft. window)",
+       "5 (1d10)",
+       "27 (5d10)"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 246
+   },
+   "also": []
+  },
+  {
+   "id": "plot-points",
+   "title": "Plot Points",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Each player starts with 1 plot point and may spend at most 1 per session. Once every player has spent one, each gains 1. Option 1 (What a Twist!): the spender adds an element the table must accept after discussion. Option 2 (The Plot Thickens): the player to the spender's right adds a complication. Option 3 (The Gods Must Be Crazy): a spender takes over as DM and their character becomes an NPC.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 269
+   },
+   "also": []
+  },
+  {
+   "id": "poisons",
+   "title": "Poisons",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Poisons are illegal in most societies but favored by assassins. Four delivery types exist: contact (touch on bare skin), ingested (entire dose must be swallowed), inhaled (powders or gases filling a 5-foot cube per dose), and injury (slashing or piercing damage from a poisoned weapon). Dose prices vary by type and potency.",
+   "tables": [
+    {
+     "name": "Poison Prices per Dose",
+     "columns": [
+      "Poison",
+      "Type",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Assassin's blood",
+       "Ingested",
+       "150 gp"
+      ],
+      [
+       "Burnt othur fumes",
+       "Inhaled",
+       "500 gp"
+      ],
+      [
+       "Carrion crawler mucus",
+       "Contact",
+       "200 gp"
+      ],
+      [
+       "Draw poison",
+       "Injury",
+       "200 gp"
+      ],
+      [
+       "Essence of ether",
+       "Inhaled",
+       "300 gp"
+      ],
+      [
+       "Malice",
+       "Inhaled",
+       "250 gp"
+      ],
+      [
+       "Midnight tears",
+       "Ingested",
+       "1,500 gp"
+      ],
+      [
+       "Oil of taggit",
+       "Contact",
+       "400 gp"
+      ],
+      [
+       "Pale tincture",
+       "Ingested",
+       "250 gp"
+      ],
+      [
+       "Purple worm poison",
+       "Injury",
+       "2,000 gp"
+      ],
+      [
+       "Serpent venom",
+       "Injury",
+       "200 gp"
+      ],
+      [
+       "Torpor",
+       "Ingested",
+       "600 gp"
+      ],
+      [
+       "Truth serum",
+       "Ingested",
+       "150 gp"
+      ],
+      [
+       "Wyvern poison",
+       "Injury",
+       "1,200 gp"
+      ]
+     ]
+    },
+    {
+     "name": "Sample Poison Effects",
+     "columns": [
+      "Poison",
+      "Type",
+      "Save",
+      "Effect on failed save"
+     ],
+     "rows": [
+      [
+       "Assassin's blood",
+       "Ingested",
+       "DC 10 Con",
+       "6 (1d12) poison damage"
+      ],
+      [
+       "Burnt othur fumes",
+       "Inhaled",
+       "DC 13 Con",
+       "10 (3d6) poison damage, repeat saves"
+      ],
+      [
+       "Carrion crawler mucus",
+       "Contact",
+       "DC 13 Con",
+       "Poisoned for 1 minute"
+      ],
+      [
+       "Essence of ether",
+       "Inhaled",
+       "DC 15 Con",
+       "Poisoned 8 hours, unconscious"
+      ],
+      [
+       "Malice",
+       "Inhaled",
+       "DC 15 Con",
+       "Poisoned 1 hour, blinded"
+      ],
+      [
+       "Midnight tears",
+       "Ingested",
+       "DC 17 Con",
+       "31 (9d6) poison damage at midnight, or half on success"
+      ],
+      [
+       "Oil of taggit",
+       "Contact",
+       "DC 13 Con",
+       "Poisoned 24 hours, unconscious"
+      ],
+      [
+       "Pale tincture",
+       "Ingested",
+       "DC 16 Con",
+       "3 (1d6) poison damage each 24 hours, repeats"
+      ],
+      [
+       "Purple worm poison",
+       "Injury",
+       "DC 19 Con",
+       "42 (12d6) poison damage, or half on success"
+      ],
+      [
+       "Serpent venom",
+       "Injury",
+       "DC 11 Con",
+       "10 (3d6) poison damage, or half on success"
+      ],
+      [
+       "Torpor",
+       "Ingested",
+       "DC 15 Con",
+       "Poisoned 4d6 hours, incapacitated"
+      ],
+      [
+       "Truth serum",
+       "Ingested",
+       "DC 11 Con",
+       "Poisoned 1 hour, can't knowingly lie"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "also": []
+  },
+  {
+   "id": "proficiency-dice",
+   "title": "Proficiency Dice",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Replace the proficiency bonus with a proficiency die that grows with level. A feature that doubles proficiency rolls the die twice. Intended for characters with levels, not monsters.",
+   "tables": [
+    {
+     "name": "Proficiency Die",
+     "columns": [
+      "Level",
+      "Proficiency Bonus",
+      "Proficiency Die"
+     ],
+     "rows": [
+      [
+       "1st-4th",
+       "+2",
+       "1d4"
+      ],
+      [
+       "5th-8th",
+       "+3",
+       "1d6"
+      ],
+      [
+       "9th-12th",
+       "+4",
+       "1d8"
+      ],
+      [
+       "13th-16th",
+       "+5",
+       "1d10"
+      ],
+      [
+       "17th-20th",
+       "+6",
+       "1d12"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 263
+   },
+   "also": []
+  },
+  {
+   "id": "sewer-plague",
+   "title": "Sewer Plague",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "A category of illnesses incubating in sewers and stagnant swamps, transmitted by creatures or contaminated filth. Symptoms appear 1d4 days after infection and bring one level of exhaustion. At the end of each long rest, an infected creature makes a DC 11 Constitution save; failure adds one level of exhaustion.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "also": []
+  },
+  {
+   "id": "siege-equipment",
+   "title": "Siege Equipment",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Siege weapons are designed to assail castles and walled fortifications. Most need creatures to move or operate them. Each has an armor class, hit points and an attack. Loading and aiming take actions before firing.",
+   "tables": [
+    {
+     "name": "Siege Equipment Statistics",
+     "columns": [
+      "Object",
+      "Size",
+      "Armor Class",
+      "Hit Points",
+      "Attack"
+     ],
+     "rows": [
+      [
+       "Ballista",
+       "Large",
+       "15",
+       "50",
+       "Bolt: +6 to hit, range 120/480 ft., 16 (3d10) piercing"
+      ],
+      [
+       "Cannon",
+       "Large",
+       "19",
+       "75",
+       "Cannon Ball: +6 to hit, range 600/2,400 ft., 44 (8d10) bludgeoning"
+      ],
+      [
+       "Cauldron, suspended",
+       "Large",
+       "19",
+       "20",
+       "Boiling Oil: DC 15 Dex save, 10 (3d6) fire in a 10-ft. square"
+      ],
+      [
+       "Mangonel",
+       "Large",
+       "15",
+       "100",
+       "Stone: +5 to hit, range 200/800 ft. (not within 60 ft.), 27 (5d10) bludgeoning"
+      ],
+      [
+       "Ram",
+       "Large",
+       "15",
+       "100",
+       "Ram: +8 to hit, reach 5 ft., 16 (3d10) bludgeoning"
+      ],
+      [
+       "Siege tower",
+       "Gargantuan",
+       "15",
+       "200",
+       "None listed"
+      ],
+      [
+       "Trebuchet",
+       "Huge",
+       "15",
+       "150",
+       "Trebuchet Stone: +5 to hit, range 300/1,200 ft. (not within 60 ft.), 44 (8d10) bludgeoning"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 255
+   },
+   "also": []
+  },
+  {
+   "id": "sight-rot",
+   "title": "Sight Rot",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "A beast or humanoid drinking water tainted by sight rot must make a DC 15 Constitution save or become infected. One day later its vision starts to fail and eventually it is blinded. It is curable with a rare swamp flower, Eyebright, which a character with herbalism kit proficiency can prepare in an hour.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 257
+   },
+   "also": []
+  },
+  {
+   "id": "skill-variants",
+   "title": "Skill Variants",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Skills can be replaced by one of several variants: ability check proficiency (proficiency in one class-based and one background-based ability), background proficiency (add the bonus when the background applies), or personality trait proficiency (add the bonus when a positive trait applies, with disadvantage for a negative trait).",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 263
+   },
+   "also": []
+  },
+  {
+   "id": "social-interaction",
+   "title": "Social Interaction",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Choose a creature's starting attitude (hostile, indifferent or friendly) and let its reaction to the characters' conduct set its response. Use the conversation reaction guidance on PDF page 246 for how attitudes shift during a conversation. Ability checks such as Charisma (Persuasion) resolve persuasion attempts.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 244
+   },
+   "also": []
+  },
+  {
+   "id": "stairs",
+   "title": "Stairs",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Stairs can be ramps, chimneys, open shafts, elevators, or ladders. About 30 feet separates levels in most dungeons. Use the Stairs table to determine what they lead to.",
+   "tables": [
+    {
+     "name": "Stairs",
+     "columns": [
+      "d20",
+      "Stairs"
+     ],
+     "rows": [
+      [
+       "1-4",
+       "Down one level to a chamber"
+      ],
+      [
+       "5-8",
+       "Down one level to a passage 20 ft. long"
+      ],
+      [
+       "9",
+       "Down two levels to a chamber"
+      ],
+      [
+       "10",
+       "Down two levels to a passage 20 ft. long"
+      ],
+      [
+       "11",
+       "Down three levels to a chamber"
+      ],
+      [
+       "12",
+       "Down three levels to a passage 20 ft. long"
+      ],
+      [
+       "13",
+       "Up one level to a chamber"
+      ],
+      [
+       "14",
+       "Up one level to a passage 20 ft. long"
+      ],
+      [
+       "15",
+       "Up to a dead end"
+      ],
+      [
+       "16",
+       "Down to a dead end"
+      ],
+      [
+       "17",
+       "Chimney up one level to a passage 20 ft. long"
+      ],
+      [
+       "18",
+       "Chimney up two levels to a passage 20 ft. long"
+      ],
+      [
+       "19",
+       "Shaft (with or without elevator) down one level to a chamber"
+      ],
+      [
+       "20",
+       "Shaft (with or without elevator) up one level to a chamber and down one level to a chamber"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 291
+   },
+   "also": []
+  },
+  {
+   "id": "starting-area",
+   "title": "Starting Area",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "The Starting Area table produces a chamber or set of corridors at the dungeon's entrance. Pick one door or passage into the starting area as the dungeon's entrance, then roll for each other exit. Passages extend 10 feet past the starting area before the Passage table applies.",
+   "tables": [
+    {
+     "name": "Starting Area",
+     "columns": [
+      "d10",
+      "Configuration"
+     ],
+     "rows": [
+      [
+       "1",
+       "Square, 20 x 20 ft.; passage on each wall"
+      ],
+      [
+       "2",
+       "Square, 20 x 20 ft.; door on two walls, passage in third wall"
+      ],
+      [
+       "3",
+       "Square, 40 x 40 ft.; doors on three walls"
+      ],
+      [
+       "4",
+       "Rectangle, 80 x 20 ft., with row of pillars down the middle; two passages leading from each long wall, doors on each short wall"
+      ],
+      [
+       "5",
+       "Rectangle, 20 x 40 ft.; passage on each wall"
+      ],
+      [
+       "6",
+       "Circle, 40 ft. diameter; one passage at each cardinal direction"
+      ],
+      [
+       "7",
+       "Circle, 40 ft. diameter; one passage in each cardinal direction; well in middle of room (might lead down to lower level)"
+      ],
+      [
+       "8",
+       "Square, 20 x 20 ft.; door on two walls, passage on third wall, secret door on fourth wall"
+      ],
+      [
+       "9",
+       "Passage, 10 ft. wide; T intersection"
+      ],
+      [
+       "10",
+       "Passage, 10 ft. wide; four-way intersection"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 290
+   },
+   "also": []
+  },
+  {
+   "id": "stocking-a-dungeon",
+   "title": "Stocking a Dungeon",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Stock every reasonably large space with sights, sounds, objects, and creatures. You don't need every detail plotted: a list of monsters, treasures, and one or two key elements per area is enough. Each chamber's purpose guides its furnishings. Tables give purposes for each dungeon type; a Death Trap dungeon, for example, places a guardroom, a vault (75 percent chance trapped), and a trap designed to kill or capture on d20 rolls.",
+   "tables": [
+    {
+     "name": "Dungeon: Death Trap (Purpose)",
+     "columns": [
+      "d20",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "1",
+       "Antechamber or waiting room for spectators"
+      ],
+      [
+       "2-8",
+       "Guardroom fortified against intruders"
+      ],
+      [
+       "9-11",
+       "Vault for holding important treasures, accessible only by locked or secret door (75 percent chance of being trapped)"
+      ],
+      [
+       "12-14",
+       "Room containing a puzzle that must be solved to bypass a trap or monster"
+      ],
+      [
+       "15-19",
+       "Trap designed to kill or capture creatures"
+      ],
+      [
+       "20",
+       "Observation room, allowing guards or spectators to observe creatures moving through the dungeon"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 292
+   },
+   "also": []
+  },
+  {
+   "id": "table-rules",
+   "title": "Table Rules",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "The rules serve you, not the reverse. Agree at the start on table rules: how players talk and speak as their characters, how dice are rolled, food and drink, and how to handle personal conflicts or sensitive topics. Settle them before play so the game runs smoothly.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 235
+   },
+   "also": []
+  },
+  {
+   "id": "the-role-of-dice",
+   "title": "The Role of Dice",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "A die roll decides uncertain outcomes. Call for an ability check only when the outcome is in doubt and failure has consequences. Very easy or impossible tasks need no roll. Advantage and disadvantage modify the d20. Roll in full view of the group and keep to the table's dice policy.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 236
+   },
+   "also": []
+  },
+  {
+   "id": "tracking-initiative",
+   "title": "Tracking Initiative",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Track initiative on a hidden list, a visible whiteboard, index cards, or combat cards. A visible list lets players plan ahead. Identical monsters can share one initiative count or be given letters for separate tracking.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 247
+   },
+   "also": []
+  },
+  {
+   "id": "tracking-monster-hit-points",
+   "title": "Tracking Monster Hit Points",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Track each monster's damage, often in secret. Give identical monsters unique names or markers. A monster below half its maximum hit points can be described as visibly wounded without revealing exact numbers.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 247
+   },
+   "also": []
+  },
+  {
+   "id": "using-ability-scores",
+   "title": "Using Ability Scores",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Ability checks test a character's chance of success at a task, using one of the six scores plus proficiency when it applies. Contests pit two creatures against each other with matching or opposing abilities. Saving throws are instant responses to harmful effects. Pick the ability that fits the situation.",
+   "tables": [
+    {
+     "name": "Ability Used for Saving Throws",
+     "columns": [
+      "Ability",
+      "Used For"
+     ],
+     "rows": [
+      [
+       "Strength",
+       "Opposing a force that would physically move or bind you"
+      ],
+      [
+       "Dexterity",
+       "Dodging out of harm's way"
+      ],
+      [
+       "Constitution",
+       "Enduring a disease, poison, or other hazard that saps vitality"
+      ],
+      [
+       "Intelligence",
+       "Disbelieving an illusion; recalling lore"
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 237
+   },
+   "also": []
+  },
+  {
+   "id": "using-and-tracking-conditions",
+   "title": "Using and Tracking Conditions",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Apply conditions when they fit the fiction, even when no rule requires it. Track monster conditions on combat cards or initiative lists and track character conditions on index cards or the character sheet.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 248
+   },
+   "also": []
+  },
+  {
+   "id": "using-miniatures",
+   "title": "Using Miniatures",
+   "tags": [
+    "running-the-game"
+   ],
+   "text": "Miniatures and tactical maps help with complex battles. The most common unit is the 5-foot square. Track distance with a tape measure, string, or craft sticks if you use no grid. Cover is shown as half cover or three-quarters cover on squares.",
+   "tables": [],
+   "source": {
+    "book": "dungeon-master-s-guide",
+    "page": 250
+   },
+   "also": []
+  }
+ ]
+}

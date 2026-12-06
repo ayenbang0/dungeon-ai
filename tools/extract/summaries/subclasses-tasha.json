@@ -1,0 +1,329 @@
+{
+ "Alchemist": {
+  "features": {
+   "Alchemical Savant": "When you cast a spell using alchemist's supplies as its focus, add your Intelligence modifier to one roll that restores hit points or deals acid, fire, necrotic, or poison damage.",
+   "Alchemist Spells": "You always have your specialist spells prepared once you reach the listed artificer level. They count as artificer spells for you but don't count against the number you can prepare.",
+   "Chemical Mastery": "You gain resistance to acid and poison damage and immunity to the poisoned condition. Using your supplies as a focus, you can cast greater restoration and heal each without a slot, preparation, or material components, once per long rest per spell.",
+   "Experimental Elixir": "After a long rest you produce one random elixir in a touched flask: heal 2d4 plus Intelligence modifier, plus 10 feet speed for 1 hour, plus 1 AC for 10 minutes, add a d4 to attacks and saves for 1 minute, 10-foot flight for 10 minutes, or an alter self transformation for 10 minutes. You can brew extras by spending spell slots of 1st level or higher and choosing effects; you make two at 6th level and three at 15th. Elixirs last until drunk or your next long rest.",
+   "Restorative Reagents": "Drinkers of your elixirs gain 2d6 plus Intelligence modifier temporary hit points. You can cast lesser restoration without a slot or preparation using your supplies, a number of times equal to your Intelligence modifier per long rest.",
+   "Tool Proficiency": "You gain proficiency with alchemist's supplies. If you already have it, you gain proficiency with another type of artisan's tools of your choice instead."
+  },
+  "summary": "Alchemists mix reagents into elixirs that heal, hasten, protect, embolden, or transform drinkers. They empower healing and acid, fire, necrotic, or poison spells, share restorative reagents, and ultimately resist poisons while casting greater restoration and heal through their supplies."
+ },
+ "Armorer": {
+  "features": {
+   "Arcane Armor": "As an action with smith's tools in hand, you turn worn armor into Arcane Armor: it loses Strength requirements for you, serves as your spellcasting focus, can't be removed against your will, covers your whole body with a retractable helmet, replaces missing limbs, and is donned or doffed as an action until you wear other armor or die.",
+   "Armor Model": "When you finish a short or long rest with smith's tools, choose Guardian or Infiltrator. Your attacks with the model's weapon use Intelligence for attack and damage. Guardian gauntlets deal 1d8 thunder, impose disadvantage on targets attacking others, and grant temporary hit points equal to your level as a bonus action. Infiltrator gains a 90/300-foot lightning launcher dealing 1d6 lightning plus 1d6 once per turn, plus 5 feet speed, and advantage on Stealth.",
+   "Armor Modifications": "Your Arcane Armor counts as four separate items for infusions (chest, boots, helmet, weapon), each bearing one infusion, and you can infuse two additional items that must be part of the armor.",
+   "Armorer Spells": "You always have your specialist spells prepared once you reach the listed level. They count as artificer spells but don't count against your prepared number.",
+   "Extra Attack": "You can attack twice instead of once when you take the Attack action.",
+   "Perfected Armor": "Guardian: when a Huge or smaller creature ends its turn within 30 feet, use your reaction to pull it up to 30 feet toward you on a failed Strength save, and attack it in melee if it lands within 5 feet. Infiltrator: targets hit by your launcher glimmer until your next turn, shedding dim light, attacking you with disadvantage, and granting advantage to the next attack against them, which deals an extra 1d6 lightning. Each usable proficiency bonus times per long rest.",
+   "Tools of the Trade": "You gain proficiency with heavy armor and smith's tools, or another artisan's tools if you already have that proficiency."
+  },
+  "summary": "Armorers fuse magic into a suit of Arcane Armor that becomes a second skin, choosing a front-line Guardian model with thunder gauntlets or a stealthy Infiltrator model with a lightning launcher, striking twice and perfecting the armor's defenses."
+ },
+ "Artillerist": {
+  "features": {
+   "Arcane Firearm": "After a long rest you carve sigils into a wand, staff, or rod, making it your spellcasting focus. When you cast an artificer spell through it, roll a d8 and add the result to one damage roll.",
+   "Artillerist Spells": "You always have your specialist spells prepared once you reach the listed level. They count as artificer spells but don't count against your prepared number.",
+   "Eldritch Cannon": "Using woodcarver's or smith's tools, you create a Small or Tiny cannon with AC 18 and hit points equal to five times your level, immune to poison and psychic damage, lasting 1 hour. Choose Flamethrower (15-foot cone, 2d8 fire, Dexterity save), Force Ballista (120-foot ranged spell attack, 2d8 force plus 5-foot push), or Protector (1d8 plus Intelligence temporary hit points to itself and chosen creatures within 10 feet). As a bonus action within 60 feet you activate it and move it 15 feet if legged. One cannon at a time; recreating costs a long rest or a spell slot.",
+   "Explosive Cannon": "Your cannon's damage rolls gain 1d8. As an action within 60 feet, you can detonate it, destroying it and dealing 3d8 force damage (Dexterity save for half) to creatures within 20 feet.",
+   "Fortified Position": "You and allies within 10 feet of your cannon have half cover. You can maintain two cannons at once, creating and activating both with the same action and bonus action.",
+   "Tool Proficiency": "You gain proficiency with woodcarver's tools, or another artisan's tools if you already have it."
+  },
+  "summary": "Artillerists conjure magical cannons that breathe flame, hurl force, or shield allies, channel destructive spells through arcane firearms, and turn their emplacements into fortified, explosive bastions."
+ },
+ "Battle Smith": {
+  "features": {
+   "Arcane Jolt": "When you or your defender hits with a qualifying strike, add 2d6 force damage or heal a creature you see within 30 feet of the target for 2d6, a number of times equal to your Intelligence modifier per long rest, at most once per turn.",
+   "Battle Ready": "You gain proficiency with martial weapons. When you attack with a magic weapon, you can use Intelligence instead of Strength or Dexterity for attack and damage rolls.",
+   "Battle Smith Spells": "You always have your specialist spells prepared once you reach the listed level. They count as artificer spells but don't count against your prepared number.",
+   "Extra Attack": "You can attack twice instead of once when you take the Attack action.",
+   "Improved Defender": "Your Arcane Jolt improves to 4d6, your defender gains plus 2 Armor Class, and attackers triggering its Deflect Attack take 1d4 plus Intelligence modifier force damage.",
+   "Steel Defender": "You build a Medium construct companion with Armor Class 15, hit points equal to twice your Intelligence modifier plus five times your level, speed 40 feet, darkvision, and immunity to poison, charm, and exhaustion. It shares your initiative, Dodges unless you command it as a bonus action, strikes for 1d8 plus proficiency bonus force damage, repairs 2d8 plus bonus, and imposes disadvantage on attacks against others nearby. Mend it with mending, revive it within an hour using a spell slot, or rebuild it over a long rest.",
+   "Tool Proficiency": "You gain proficiency with smith's tools, or another artisan's tools if you already have it."
+  },
+  "summary": "Battle Smiths blend protection and repair, fighting with magically guided weapons beside a loyal steel defender, channeling arcane jolts that wound foes or heal allies."
+ },
+ "College of Creation": {
+  "features": {
+   "Animating Performance": "As an action, animate a Large or smaller nonmagical item within 30 feet into a Dancing Item (AC 16, hit points 10 plus five times your level, 30-foot fly, 1d10 plus proficiency force slam, aura altering speeds) that serves for 1 hour. Command it with your Bardic Inspiration bonus action. Usable once per long rest or with a 3rd-level slot.",
+   "Creative Crescendo": "Your Performance of Creation yields Charisma modifier items at once (only one at maximum size) with no gold limit.",
+   "Mote of Potential": "When you grant Bardic Inspiration, a mote orbits the creature until the die is spent. Spending it on an ability check lets the creature reroll the die; on an attack, the mote bursts for thunder damage equal to the roll (Constitution save) to the target and chosen nearby foes; on a save, the creature gains temporary hit points equal to the roll plus Charisma.",
+   "Performance of Creation": "As an action, create one nonmagical Medium or smaller item worth up to 20 times your bard level within 10 feet, lasting proficiency bonus hours. Usable once per long rest or by spending a 2nd-level slot; only one item at a time. Size grows to Large at 6th and Huge at 14th."
+  },
+  "summary": "Bards of Creation channel the Song of Creation, inspiring through motes of potential, conjuring items from music, animating dancing objects, and multiplying their crafted wonders."
+ },
+ "College of Eloquence": {
+  "features": {
+   "Infectious Inspiration": "When a creature within 60 feet succeeds using your Bardic Inspiration die, use your reaction to pass a fresh die to another hearing creature without spending a use, up to Charisma modifier times per long rest.",
+   "Silver Tongue": "Treat d20 rolls of 9 or lower as 10 on Charisma (Persuasion) and Charisma (Deception) checks.",
+   "Unfailing Inspiration": "Creatures that fail while using your Bardic Inspiration keep the die.",
+   "Universal Speech": "As an action, make your speech understood by up to Charisma modifier creatures within 60 feet for 1 hour. Usable once per long rest or with any spell slot.",
+   "Unsettling Words": "As a bonus action, spend Bardic Inspiration to roll the die; a creature within 60 feet subtracts the result from its next saving throw before your next turn."
+  },
+  "summary": "Eloquence bards are orators without peer, never stumbling over persuasion, rattling foes with unsettling words, preserving inspiration through failure, speaking to any creature, and spreading success to others."
+ },
+ "Path of Wild Magic": {
+  "features": {
+   "Bolstering Magic": "As an action, touch a creature to grant 10 minutes of adding a d3 to attacks and checks, or restore one expended spell slot of 3rd level or lower (once per creature until a long rest). Usable proficiency bonus times per long rest.",
+   "Controlled Surge": "When you roll on the Wild Magic table, roll twice and choose; if both dice match, choose any effect.",
+   "Magic Awareness": "As an action, learn the location and school of every spell and magic item within 60 feet not behind total cover until your next turn. Usable proficiency bonus times per long rest.",
+   "Unstable Backlash": "When you take damage or fail a save while raging, use your reaction to roll on the Wild Magic table and replace your current effect.",
+   "Wild Surge": "When you enter rage, roll a d8: necrotic tendrils with temporary hit points, teleport up to 30 feet, an exploding spirit dealing 1d6 force, a thrown returning force weapon, 1d6 force retribution, plus 1 AC for you and nearby allies, difficult terrain around you, or a blinding 1d6 radiant bolt. Save DC equals 8 plus Constitution plus proficiency; repeatable effects usable each turn as a bonus action while raging."
+  },
+  "summary": "These barbarians surrender to rampant magic, sensing nearby spells and items, erupting with random surges when they rage, bolstering allies with wild boons, lashing back when hurt, and finally choosing their surges."
+ },
+ "Path of the Beast": {
+  "features": {
+   "Bestial Soul": "Your natural weapons count as magical. After a short or long rest, choose a swimming speed with water breathing, a climbing speed including ceilings without checks, or extended jumps adding an Athletics check's total in feet once per turn, lasting until your next rest.",
+   "Call the Hunt": "When you rage, grant up to your Constitution modifier willing creatures within 30 feet a once-per-turn bonus d6 damage on a damaging hit until your rage ends, and gain 5 temporary hit points per accepting creature. Usable proficiency bonus times per long rest.",
+   "Form of the Beast": "When you rage, manifest one natural weapon: a 1d8 piercing bite that heals you for your proficiency bonus once per turn while below half hit points, twin 1d6 slashing claws granting one extra claw attack per Attack action, or a 1d8 piercing reach tail that can add a d8 to your AC against one attack as a reaction.",
+   "Infectious Fury": "When your natural weapons hit during rage, force a Wisdom save (DC 8 plus Constitution plus proficiency) or the target attacks a creature of your choice as a reaction or takes 2d12 psychic damage. Usable proficiency bonus times per long rest."
+  },
+  "summary": "Barbarians of the Beast unleash an inner monster while raging, growing fangs, claws, or a tail, adapting their body to land, water, or cliffs, cursing foes with rabid fury, and sharing the hunt's ferocity."
+ },
+ "Circle of Spores": {
+  "features": {
+   "Circle Spells": "You learn chill touch, and gain listed spells at 3rd, 5th, 7th, and 9th level, always prepared without counting against your daily number; they count as druid spells.",
+   "Fungal Body": "You can't be blinded, deafened, frightened, or poisoned, and critical hits against you become normal hits unless you're incapacitated.",
+   "Fungal Infestation": "As a reaction when a Small or Medium beast or humanoid dies within 10 feet, animate it as a zombie with 1 hit point for 1 hour under your mental command. Usable Wisdom modifier times per long rest.",
+   "Halo of Spores": "As a reaction when a creature you see enters or starts its turn within 10 feet, deal 1d4 necrotic damage (Constitution save negates), rising to 1d6 at 6th, 1d8 at 10th, and 1d10 at 14th.",
+   "Spreading Spores": "As a bonus action while Symbiotic Entity lasts, seed a 10-foot cube within 30 feet for 1 minute; creatures entering or starting turns there take your Halo damage (Constitution save), once per turn, while your reaction Halo is suppressed.",
+   "Symbiotic Entity": "As an action, spend Wild Shape to gain 4 temporary hit points per druid level for 10 minutes; your Halo damage rolls twice and your melee attacks deal an extra 1d6 necrotic damage while any remain."
+  },
+  "summary": "Spore druids find beauty in decay, withering foes with halos of necrotic spores, awakening symbiotic power, raising fallen bodies as zombies, seeding deadly spore clouds, and becoming immune to rot's ravages."
+ },
+ "Circle of Stars": {
+  "features": {
+   "Cosmic Omen": "After each long rest, roll a die: on even, use your reaction to add a d6 to an ally's attack, save, or check within 30 feet; on odd, subtract a d6 from a foe's. Usable proficiency bonus times per long rest.",
+   "Full of Stars": "While in Starry Form you resist bludgeoning, piercing, and slashing damage.",
+   "Star Map": "You craft a Tiny star-chart focus granting the guidance cantrip and prepared guiding bolt castable without a slot proficiency bonus times per long rest; replace a lost map with a 1-hour ceremony.",
+   "Starry Form": "As a bonus action, spend Wild Shape to shine for 10 minutes with bright light 10 feet and dim light 10 more. Choose Archer (bonus-action 1d8 plus Wisdom radiant bolt at 60 feet), Chalice (healing spells also restore 1d8 plus Wisdom to you or an ally within 30 feet), or Dragon (treat Intelligence, Wisdom, and concentration checks of 9 or lower as 10).",
+   "Twinkling Constellations": "Your Archer and Chalice dice become 2d8, Dragon grants 20-foot hovering flight, and you can switch constellations at the start of each turn in Starry Form."
+  },
+  "summary": "Star druids read the heavens through living star charts, donning archer, chalice, or dragon constellations, consulting omens each dawn, and growing ever more celestial."
+ },
+ "Circle of Wildfire": {
+  "features": {
+   "Blazing Revival": "If your spirit is within 120 feet when you drop to 0 hit points, it drops to 0 instead while you regain half your hit points and stand. Once per long rest.",
+   "Cauterizing Flames": "When a Small or larger creature dies within 30 feet of you or your spirit, its space sprouts a spectral flame for 1 minute; as a reaction when a creature you see enters it, heal or burn for 2d10 plus Wisdom modifier. Usable proficiency bonus times per long rest.",
+   "Circle Spells": "You always have your circle spells prepared once you reach the listed druid level, without counting against your daily number; they count as druid spells.",
+   "Enhanced Bond": "While your spirit is present, add a d8 to one fire-damage or healing roll of spells you cast, and your non-self spells can originate from the spirit.",
+   "Summon Wildfire Spirit": "As an action, spend Wild Shape to summon your spirit within 30 feet; creatures within 10 feet take 2d6 fire (Dexterity save). The spirit shares your initiative, Dodges unless commanded as a bonus action, and lasts 1 hour. It has AC 13, hit points equal to 5 plus five times your level, 30-foot flight, a 1d6 plus proficiency flame seed, and a teleport that carries allies and burns leavers."
+  },
+  "summary": "Wildfire druids bond with a primal spirit of destruction and renewal, summoning it from their own wild shape, empowering fire and healing through it, harvesting death for flames, and cheating death itself."
+ },
+ "Order Domain": {
+  "features": {
+   "Bonus Proficiencies": "You gain heavy armor proficiency and proficiency in Intimidation or Persuasion.",
+   "Channel Divinity: Order's Demand": "As an action, present your holy symbol; each chosen creature within 30 feet that sees or hears you must pass a Wisdom save or be charmed until the end of your next turn, dropping held items on a failed save, with the charm ending early if the creature takes damage.",
+   "Divine Strike": "Once per turn when you hit with a weapon attack, deal an extra 1d8 psychic damage, increasing to 2d8 at 14th level.",
+   "Domain Spells": "You always have your domain spells prepared at the listed cleric levels.",
+   "Embodiment of the Law": "When you cast an enchantment spell with a normal casting time of 1 action, you can cast it as a bonus action instead, up to Wisdom modifier times per long rest.",
+   "Order's Wrath": "When your Divine Strike damages a creature, curse it until your next turn; the next ally to hit it deals an extra 2d8 psychic damage. Once per turn.",
+   "Voice of Authority": "When you target an ally with a spell using a 1st-level or higher slot, that ally can use its reaction to make one weapon attack against a creature you choose."
+  },
+  "summary": "Clerics of Order uphold law and hierarchy, armoring heavily, voicing commands that let allies strike, charming crowds into obedience, quickening enchantments, and marking foes for allied wrath."
+ },
+ "Peace Domain": {
+  "features": {
+   "Domain Spells": "You always have your domain spells prepared at the listed cleric levels.",
+   "Emboldening Bond": "As an action, bond up to proficiency bonus willing creatures within 30 feet for 10 minutes; while within 30 feet of another bonded creature, each can add a d4 to one attack, check, or save per turn. Usable proficiency bonus times per long rest.",
+   "Expansive Bond": "Your bonds reach 60 feet, and creatures intercepting damage through Protective Bond gain resistance to it.",
+   "Implement of Peace": "You gain proficiency in Insight, Performance, or Persuasion.",
+   "Potent Spellcasting": "Add your Wisdom modifier to damage dealt by your cleric cantrips.",
+   "Protective Bond": "When a bonded creature takes damage, another bonded creature within 30 feet can use its reaction to teleport beside it and take the damage instead.",
+   "Channel Divinity: Balm of Peace": "As an action, move up to your speed without provoking opportunity attacks, restoring 2d6 plus Wisdom modifier hit points to each creature you move within 5 feet of, once per creature per use."
+  },
+  "summary": "Clerics of Peace bind communities together, forging empathic bonds that bolster rolls, racing across battlefields to heal, intercepting harm through teleportation, and widening their protective circle."
+ },
+ "Psi Warrior": {
+  "features": {
+   "Bulwark of Force": "As a bonus action, grant up to Intelligence modifier creatures within 30 feet half cover for 1 minute or until you're incapacitated; reusable with a die after the free use, once per long rest.",
+   "Guarded Mind": "You resist psychic damage and can spend a die to end charm and fright on yourself when you start your turn afflicted.",
+   "Psionic Power": "You hold Psionic Energy dice (d6, rising to d8 at 5th, d10 at 11th, d12 at 17th) equal to twice your proficiency bonus, regained on a long rest with one free recovery per short rest as a bonus action. Spend them to shield (Protective Field: reaction, reduce damage by die plus Intelligence within 30 feet), strike (Psionic Strike: once per turn add die plus Intelligence force damage within 30 feet), or move (Telekinetic Movement: action, shift a Large or smaller object or willing creature 30 feet).",
+   "Telekinetic Adept": "You gain Psi-Powered Leap (bonus action: fly at twice walking speed until end of turn) and Telekinetic Thrust (failed Strength save against your Psionic Strike knocks prone or moves 10 feet). Each reusable by spending a die after the free use.",
+   "Telekinetic Master": "You can cast telekinesis without components (Intelligence), attacking once with a weapon as a bonus action each turn you concentrate; reusable with a die after the free use, once per long rest."
+  },
+  "summary": "Psi Warriors wield telekinetic might: shielding allies, striking with psionic force, moving objects with thought, leaping on mind power, shrugging off mental assaults, and mastering telekinesis."
+ },
+ "Rune Knight": {
+  "features": {
+   "Bonus Proficiencies": "You gain proficiency with smith's tools and learn to speak, read, and write Giant.",
+   "Cloud Rune": "While bearing it, you have advantage on Dexterity (Sleight of Hand) and Charisma (Deception) checks. As a reaction when you or a creature within 30 feet is hit, transfer the attack to another creature within 30 feet.",
+   "Fire Rune": "While bearing it, double your proficiency bonus for tool checks. When you hit with a weapon attack, deal an extra 2d6 fire and force a Strength save or restrain for 1 minute with 2d6 fire at each of its turns, repeating the save each turn.",
+   "Frost Rune": "While bearing it, you have advantage on Wisdom (Animal Handling) and Charisma (Intimidation) checks. As a bonus action, gain plus 2 to Strength and Constitution ability checks and saves for 10 minutes.",
+   "Giant's Might": "As a bonus action, grow to Large for 1 minute with advantage on Strength checks and saves and an extra 1d6 damage once per turn. Usable proficiency bonus times per long rest.",
+   "Great Stature": "You permanently grow 3d4 inches taller, and your Giant's Might bonus damage becomes 1d8.",
+   "Hill Rune": "While bearing it, you have advantage against poison and resistance to poison damage. As a bonus action, gain resistance to bludgeoning, piercing, and slashing damage for 1 minute.",
+   "Master of Runes": "You can invoke each known rune twice, regaining uses on a short or long rest.",
+   "Rune Carver": "You learn two runes of your choice (three at 7th, four at 10th, five at 15th), swappable on level-up, and inscribe one per known rune onto worn or held gear each long rest. Each rune grants a passive benefit and an active invocation recharging on a short or long rest (save DC 8 plus proficiency plus Constitution).",
+   "Runic Juggernaut": "Your Giant's Might damage becomes 1d10, you can grow to Huge, and gain 5 feet of reach while Huge.",
+   "Runic Shield": "When an ally within 60 feet is hit, use your reaction to force a reroll. Usable proficiency bonus times per long rest.",
+   "Stone Rune": "While bearing it, you have advantage on Wisdom (Insight) checks and 120-foot darkvision. As a reaction when a creature within 30 feet ends its turn, force a Wisdom save or charm and incapacitate it for 1 minute in a stupor, repeating the save each turn.",
+   "Storm Rune": "While bearing it, you have advantage on Intelligence (Arcana) checks and can't be surprised while conscious. As a bonus action, enter a 1-minute prophetic state letting you grant advantage or disadvantage as a reaction to attacks, saves, or checks within 60 feet."
+  },
+  "summary": "Rune Knights carve giantish runes into their gear, swell with giants' might, turn blades aside with runic shields, grow ever taller, and invoke each rune twice over."
+ },
+ "Twilight Domain": {
+  "features": {
+   "Bonus Proficiencies": "You gain proficiency with martial weapons and heavy armor.",
+   "Channel Divinity: Twilight Sanctuary": "As an action, radiate a 30-foot sphere of dim light for 1 minute that moves with you. Each creature ending its turn inside gains 1d6 plus cleric level temporary hit points or ends one charm or fright on itself.",
+   "Divine Strike": "Once per turn when you hit with a weapon attack, deal an extra 1d8 radiant damage, increasing to 2d8 at 14th level.",
+   "Domain Spells": "You always have your domain spells prepared at the listed cleric levels.",
+   "Eyes of Night": "You gain 300-foot darkvision, seeing dim light as bright and darkness as dim. As an action, share it with up to Wisdom modifier willing creatures within 10 feet for 1 hour, once per long rest or with any spell slot.",
+   "Steps of Night": "As a bonus action in dim light or darkness, gain a flying speed equal to your walking speed for 1 minute, usable proficiency bonus times per long rest.",
+   "Twilight Shroud": "You and allies have half cover while inside your Twilight Sanctuary sphere.",
+   "Vigilant Blessing": "As an action, grant a touched creature advantage on its next initiative roll, ending if you use this feature again."
+  },
+  "summary": "Clerics of Twilight guard the night's rest, piercing darkness, gifting vigilance, sheltering allies in twilight sanctuaries, walking on night winds, and shrouding their wards in shadow."
+ },
+ "Fey Wanderer": {
+  "features": {
+   "Beguiling Twist": "You have advantage against charm and fright. When you or a creature you see within 120 feet succeeds against being charmed or frightened, force another creature within 120 feet to save or be charmed or frightened by you for 1 minute, repeating the save each turn.",
+   "Dreadful Strikes": "Your weapon hits deal an extra 1d4 psychic damage once per turn, rising to 1d6 at 11th level.",
+   "Fey Reinforcements": "You know summon fey without a material component and can cast it once per long rest without a slot; castings you start can drop concentration for a 1-minute duration.",
+   "Fey Wanderer Magic": "You learn listed spells at 3rd, 5th, 9th, 13th, and 17th level that count as ranger spells without counting against known spells, plus a fey blessing quirk.",
+   "Misty Wanderer": "Cast misty step without a slot Wisdom modifier times per long rest, bringing one willing creature within 5 feet along to beside your destination.",
+   "Otherworldly Glamour": "Add your Wisdom modifier (minimum 1) to Charisma checks, and gain proficiency in Deception, Performance, or Persuasion."
+  },
+  "summary": "Fey Wanderers blend mortal skill with fey mirth, scarring minds with dreadful strikes, charming with otherworldly grace, twisting fear back on its source, and vanishing through the mists."
+ },
+ "Oath of Glory": {
+  "features": {
+   "Aura of Alacrity": "Your walking speed rises by 10 feet; unincapacitated allies starting within 5 feet of you (10 feet at 18th level) gain 10 feet until end of turn.",
+   "Channel Divinity": "Peerless Athlete: as a bonus action, gain 10 minutes of advantage on Athletics and Acrobatics, doubled carrying capacity, and 10 extra feet of jumping. Inspiring Smite: after a Divine Smite, distribute 2d8 plus paladin level temporary hit points among creatures within 30 feet as a bonus action.",
+   "Glorious Defense": "When you or a creature you see within 10 feet is hit, add your Charisma modifier to its AC as a reaction, possibly turning the hit; if it misses, make a weapon attack against the attacker in range. Usable Charisma modifier times per long rest.",
+   "Living Legend": "As a bonus action, gain 1 minute of advantage on Charisma checks, turn one missed weapon attack per turn into a hit, and reroll one failed save as a reaction. Recharges on a long rest or with a 5th-level slot.",
+   "Oath Spells": "You always have your oath spells prepared at the listed paladin levels.",
+   "Tenets of Glory": "Strive to be known by deeds, not words; face hardships with courage and hearten allies; hone the body like raw stone; discipline the soul against failings that dim your glory."
+  },
+  "summary": "Paladins of Glory chase legend through heroic deeds, blessed with athletic prowess, inspiring smites, auras of speed, defenses turned to counterattacks, and living legend itself."
+ },
+ "Oath of the Watchers": {
+  "features": {
+   "Aura of the Sentinel": "You and chosen creatures within 10 feet (30 feet at 18th) add your proficiency bonus to initiative.",
+   "Channel Divinity": "Watcher's Will: as an action, grant yourself and up to Charisma modifier creatures within 30 feet advantage on Intelligence, Wisdom, and Charisma saves for 1 minute. Abjure the Extraplanar: as an action, force aberrations, celestials, elementals, fey, and fiends within 30 feet that hear you to save or be turned for 1 minute or until damaged.",
+   "Mortal Bulwark": "As a bonus action, gain 1 minute of 120-foot truesight, advantage against aberrations, celestials, elementals, fey, and fiends, and the power to banish hit extraplanar creatures to their home plane (Charisma save; immune 24 hours on success). Recharges on a long rest or with a 5th-level slot.",
+   "Oath Spells": "You always have your oath spells prepared at the listed paladin levels.",
+   "Tenets of the Watchers": "Stay ever alert to extraplanar corruption; accept no gifts from fiends or their agents; keep blade and mind sharp against the terrors beyond the stars.",
+   "Vigilant Rebuke": "When you or a creature you see within 30 feet succeeds on an Intelligence, Wisdom, or Charisma save, use your reaction to deal 2d8 plus Charisma force damage to the save's source."
+  },
+  "summary": "Watchers stand sentinel against extraplanar threats, warding minds, banishing outsiders, quickening allies' reflexes, rebuking enchanters, and bulwarking mortal realms with truesight."
+ },
+ "Phantom": {
+  "features": {
+   "Death's Friend": "Your Wails from the Grave strikes both the original and second target, and you gain a soul trinket after each long rest if you hold none.",
+   "Ghost Walk": "As a bonus action, become spectral for 10 minutes: 10-foot hovering flight, attackers have disadvantage, and you pass through creatures and objects (taking 1d10 force for ending inside one). Recharges on a long rest or by destroying a trinket.",
+   "Tokens of the Departed": "As a reaction when a creature you see dies within 30 feet, capture a soul trinket (maximum proficiency bonus). While carrying one, you have advantage on death and Constitution saves; you can destroy one to reuse Wails for free or to question the spirit it came from.",
+   "Wails from the Grave": "After dealing Sneak Attack damage, target a second creature within 30 feet of the first to take necrotic damage equal to half your Sneak Attack dice (rounded up). Usable proficiency bonus times per long rest.",
+   "Whispers of the Dead": "After a short or long rest, gain one skill or tool proficiency you lack from lingering spirits until you choose another."
+  },
+  "summary": "Phantoms traffic with the dead, borrowing skills from ghosts, echoing sneak attacks onto second victims, bottling soul trinkets, walking as ghosts, and befriending death itself."
+ },
+ "Soulknife": {
+  "features": {
+   "Psionic Power": "You hold Psionic Energy dice (d6, rising to d8 at 5th, d10 at 11th, d12 at 17th) equal to twice your proficiency bonus, regained on a long rest with one free recovery per rest as a bonus action. Spend them to salvage failed proficient checks (Psi-Bolstered Knack, die spent only on success) or to link telepathic speech for hours across a mile with up to proficiency bonus creatures (Psychic Whispers, first use per long rest free).",
+   "Psychic Blades": "When you attack, manifest a finesse thrown psychic blade (60-foot range) dealing 1d6 plus ability modifier psychic damage, vanishing after the strike; with a free hand, throw a second as a bonus action for 1d4.",
+   "Psychic Veil": "As an action, turn invisible with your gear for 1 hour until you dismiss it, deal damage, or force a save. Recharges on a long rest or with a die.",
+   "Rend Mind": "When your Psychic Blades deal Sneak Attack damage, force a Wisdom save (DC 8 plus proficiency plus Dexterity) or stun for 1 minute, repeating each turn. Recharges on a long rest or with three dice.",
+   "Soul Blades": "Homing Strikes lets you add a die to a missed Psychic Blade attack, hitting if the bonus connects. Psychic Teleportation lets you spend a die as a bonus action to hurl a blade up to 10 feet per number rolled and teleport to its space."
+  },
+  "summary": "Soulknives manifest psychic blades from pure thought, bolstering skills, whispering telepathically, homing their strikes, teleporting along thrown blades, veiling themselves, and rending minds."
+ },
+ "Swarmkeeper": {
+  "features": {
+   "Gathered Swarm": "A spirit swarm shares your space. Once per turn after you hit with an attack, deal 1d6 piercing, force a Strength save or move the target 15 feet horizontally, or move yourself 5 feet horizontally.",
+   "Mighty Swarm": "Your swarm damage rises to 1d8, failed-save targets can also be knocked prone, and self-moves grant half cover until your next turn.",
+   "Swarmkeeper Magic": "You learn mage hand (taking your swarm's form) plus listed spells at 3rd, 5th, 9th, 13th, and 17th level that count as ranger spells without counting against known spells.",
+   "Swarming Dispersal": "When you take damage, use your reaction to resist it and teleport up to 30 feet away into an unoccupied space you see. Usable proficiency bonus times per long rest.",
+   "Writhing Tide": "As a bonus action, gain 10-foot hovering flight for 1 minute or until incapacitated. Usable proficiency bonus times per long rest."
+  },
+  "summary": "Swarmkeepers bond with nature spirits that batter, drag, and shield them in battle, eventually lifting them skyward, striking harder, and scattering them from harm."
+ },
+ "Way of Mercy": {
+  "features": {
+   "Flurry of Healing and Harm": "When you use Flurry of Blows, replace each strike with Hand of Healing for free, or apply Hand of Harm without ki (still once per turn).",
+   "Hand of Harm": "When you hit with an unarmed strike, spend 1 ki to deal extra necrotic damage equal to a Martial Arts die plus Wisdom modifier, once per turn.",
+   "Hand of Healing": "As an action, spend 1 ki to heal a touched creature for a Martial Arts die plus Wisdom modifier; you can substitute one Flurry of Blows strike for this healing without spending ki.",
+   "Hand of Ultimate Mercy": "As an action, touch a corpse dead under 24 hours and spend 5 ki to restore it with 4d10 plus Wisdom hit points, cleansing blindness, deafness, paralysis, poison, and stun. Once per long rest.",
+   "Implements of Mercy": "You gain proficiency in Insight, Medicine, and herbalism kits, plus a distinctive mask.",
+   "Physician's Touch": "Your Hand of Healing also ends one disease, blindness, deafness, paralysis, poisoning, or stun; your Hand of Harm also poisons until the end of your next turn."
+  },
+  "summary": "Mercy monks wander as masked physicians, mending with a touch, striking with necrotic ki, curing ailments or poisoning foes, weaving healing into flurries, and finally raising the recent dead."
+ },
+ "Way of the Astral Self": {
+  "features": {
+   "Arms of the Astral Self": "As a bonus action, spend 1 ki to summon spectral arms for 10 minutes, dealing 2 Martial Arts dice force damage to chosen creatures within 10 feet (Dexterity save). While present, use Wisdom for Strength checks and saves, make unarmed strikes through the arms with 5 extra feet of reach dealing force damage using Wisdom.",
+   "Awakened Astral Self": "As a bonus action, spend 5 ki to summon arms, visage, and body awakened for 10 minutes: plus 2 Armor Class, and Extra Attack strikes three times with astral arms.",
+   "Body of the Astral Self": "With arms and visage present, gain a spectral body: use your reaction to reduce acid, cold, fire, force, lightning, or thunder damage by 1d10 plus Wisdom, and deal extra Martial Arts die damage once per turn with your astral arms.",
+   "Visage of the Astral Self": "As a bonus action (or with Arms), spend 1 ki to manifest a spectral mask for 10 minutes granting 120-foot darkvision through darkness, advantage on Insight and Intimidation, and private or far-reaching speech within 60 feet or 600 feet."
+  },
+  "summary": "These monks manifest their true selves as spectral arms, visage, and body, striking with Wisdom, speaking across distances, deflecting energy, and awakening full astral might."
+ },
+ "Aberrant Mind": {
+  "features": {
+   "Psionic Sorcery": "Cast your Psionic Spells with sorcery points equal to the spell's level instead of a slot, requiring no verbal, somatic, or unconsumed material components.",
+   "Psionic Spells": "You learn listed spells at 1st, 3rd, 5th, 7th, and 9th level that count as sorcerer spells without counting against known spells; on each sorcerer level, swap one for another divination or enchantment spell from the sorcerer, warlock, or wizard list.",
+   "Psychic Defenses": "You resist psychic damage and have advantage on saves against being charmed or frightened.",
+   "Revelation in Flesh": "As a bonus action, spend sorcery points to transform for 10 minutes, gaining per point: sight of invisible creatures within 60 feet, hovering flight at walking speed, doubled swim speed with water breathing, or oozing through 1-inch gaps and escaping grapples for 5 feet of movement.",
+   "Telepathic Speech": "As a bonus action, link minds with a creature you see within 30 feet to speak telepathically across miles equal to your Charisma modifier for sorcerer-level minutes, ending early on incapacitation, death, or a new link.",
+   "Warping Implosion": "As an action, teleport to an unoccupied space within 120 feet; creatures within 30 feet of your departure save on Strength or take 3d10 force damage (half on success) and are dragged adjacent. Once per long rest or for 5 sorcery points."
+  },
+  "summary": "Aberrant Minds channel alien psionic influence, speaking mind to mind, casting mind-magic on sorcery points without words or gestures, resisting psychic assaults, warping their flesh, and imploding space itself."
+ },
+ "Bladesinging": {
+  "features": {
+   "Bladesong": "As a bonus action (unarmored or in light armor, no shield, no two-handed attacks), begin a 1-minute Bladesong: add Intelligence to AC and Constitution saves to hold concentration, gain 10 feet of speed, and advantage on Acrobatics. Usable proficiency bonus times per long rest.",
+   "Extra Attack": "Attack twice with the Attack action, casting a cantrip in place of one attack.",
+   "Song of Defense": "While Bladesong lasts, use your reaction when damaged to spend a spell slot and reduce the damage by five times the slot's level.",
+   "Song of Victory": "While Bladesong lasts, add your Intelligence modifier to melee weapon damage.",
+   "Training in War and Song": "You gain proficiency with light armor, one one-handed melee weapon of your choice, and Performance if you lack it."
+  },
+  "summary": "Bladesingers dance an elven tradition of sword and spell, singing bladesongs that hasten and shield them, striking twice with cantrip-infused steel, turning magic into armor, and crowning strikes with intellect."
+ },
+ "Clockwork Soul": {
+  "features": {
+   "Bastion of Law": "As an action, spend 1 to 5 sorcery points to ward yourself or a creature within 30 feet until your next long rest; the ward holds that many d8s, rolled to reduce damage taken.",
+   "Clockwork Cavalcade": "As an action, fill a 30-foot cube with order spirits that restore up to 100 hit points among chosen creatures, repair damaged objects, and end chosen spells of 6th level or lower. Once per long rest or for 7 sorcery points.",
+   "Clockwork Magic": "You learn listed spells at 1st, 3rd, 5th, 7th, and 9th level that count as sorcerer spells without counting against known spells; on each sorcerer level, swap one for another abjuration or transmutation spell from the sorcerer, warlock, or wizard list. Your castings manifest clockwork signs.",
+   "Restore Balance": "When a creature you see within 60 feet would roll with advantage or disadvantage, use your reaction to cancel both. Usable proficiency bonus times per long rest.",
+   "Trance of Order": "As a bonus action, enter a 1-minute trance: attacks against you can't have advantage, and you treat your attack, check, and save rolls of 9 or lower as 10. Once per long rest or for 5 sorcery points."
+  },
+  "summary": "Clockwork Souls embody Mechanus's order, canceling advantage and disadvantage, shielding allies with bastions of law, entering trances of perfect equilibrium, and summoning cavalcades that heal, repair, and unmake magic."
+ },
+ "Order of Scribes": {
+  "features": {
+   "Awakened Spellbook": "Your spellbook awakens: use it as a focus; when casting with a slot, swap the damage type for one appearing in another spell of the same slot level in your book; cast one ritual at normal speed per long rest. Rehouse its mind into a new book over a short rest.",
+   "Manifest Mind": "As a bonus action, manifest the book's mind as a floating spectral tome within 60 feet (dim light 10 feet, 60-foot darkvision, telepathic senses) that you can cast through proficiency bonus times per day, moving it 30 feet as a bonus action. It vanishes beyond 300 feet, on dispel magic, or with the book's destruction, and returns after a long rest or with any spell slot.",
+   "Master Scrivener": "After each long rest, scribe one 1st- or 2nd-level 1-action spell from your book onto a scroll as one level higher, castable only by you before your next long rest. Scroll-crafting with your quill costs half the gold and time.",
+   "One with the Word": "While carrying your book, you have advantage on Arcana checks. When damaged while its mind manifests, dismiss it as a reaction to negate all damage, at the cost of losing spells totaling at least 3d6 levels (unavailable for 1d6 long rests; dropping to 0 if the book lacks enough). Once per long rest.",
+   "Wizardly Quill": "As a bonus action, conjure an inkless quill that writes in any color, copies spells into your book in 2 minutes per level, and erases its writing within 5 feet as a bonus action. Only one exists; it dies with you."
+  },
+  "summary": "Scribes awaken their spellbooks into sentient companions, writing with spectral quills, swapping damage types, hastening rituals, casting through manifested minds, scribing empowered scrolls, and cheating death with words."
+ },
+ "The Fathomless": {
+  "features": {
+   "Evard's Black Tentacles": "You learn Evard's black tentacles as a warlock spell without counting against known spells, castable once per long rest without a slot; casting it grants temporary hit points equal to your warlock level and unbreakable concentration from damage.",
+   "Expanded Spell List": "Your patron adds listed spells to the warlock spell list for you.",
+   "Fathomless Plunge": "As an action, teleport yourself and up to five willing creatures within 30 feet to a seen body of water up to 1 mile away, appearing within 30 feet of each other in or beside it. Once per short or long rest.",
+   "Gift of the Sea": "You gain a 40-foot swimming speed and can breathe underwater.",
+   "Grasping Tentacles": "You learn Evard's black tentacles as a warlock spell without counting against known spells, castable once per long rest without a slot; casting it grants temporary hit points equal to your warlock level and unbreakable concentration from damage.",
+   "Guardian Coil": "When you or a creature you see within 10 feet of your tentacle takes damage, use your reaction to reduce it by 1d8 (2d8 at 10th level).",
+   "Oceanic Soul": "You resist cold damage, and submerged creatures that are fully underwater can understand your speech and be understood.",
+   "Tentacle of the Deeps": "As a bonus action, summon a 10-foot spectral tentacle within 60 feet for 1 minute; on creation and as later bonus actions (moving it 30 feet), make a melee spell attack within 10 feet of it for 1d8 cold (2d8 at 10th) and reduce speed by 10 feet until your next turn. Usable proficiency bonus times per long rest."
+  },
+  "summary": "The Fathomless drags warlocks into lightless depths, lending spectral tentacles, watery breath, cold resilience, guarding coils, grasping darkness, and drowning teleportation."
+ },
+ "The Genie": {
+  "features": {
+   "Elemental Gift": "You resist your kind's damage type (bludgeoning, thunder, fire, or cold). As a bonus action, gain 30-foot hovering flight for 10 minutes, usable proficiency bonus times per long rest.",
+   "Expanded Spell List": "Your patron adds listed spells to the warlock spell list: common genie spells plus extra spells of your kind (dao, djinni, efreeti, or marid).",
+   "Genie's Vessel": "Your patron gifts a Tiny vessel (AC equal to your spell save DC, hit points equal to warlock level plus proficiency, immune to poison and psychic) serving as your focus. Touching it, you can vanish inside a comfortable extradimensional chamber for up to twice-proficiency hours (re-enter per long rest), and once per turn add proficiency bonus elemental damage (bludgeoning, thunder, fire, or cold by kind) to a hit. Destroyed or lost vessels return through a 1-hour ceremony.",
+   "Limited Wish": "As an action, ask your vessel for any 6th-level-or-lower spell with a 1-action casting time from any list, cast without requirements or costly components. Usable again after 1d4 long rests.",
+   "Sanctuary Vessel": "Up to five willing creatures within 30 feet can enter your vessel with you; eject any as a bonus action. Ten minutes inside grants a short rest, adding your proficiency bonus to Hit Dice healing."
+  },
+  "summary": "Genies bargain power through noble patrons of earth, air, fire, or water, housing warlocks in elemental vessels, wrathfully striking, gifting flight, sheltering allies, and granting limited wishes."
+ }
+}
