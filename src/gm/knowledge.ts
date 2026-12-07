@@ -88,6 +88,9 @@ function gmSecrets(g: GameState): string[] {
     const people = npcsOf(f);
     if (people.length > 0) out.push(`People on ${label} (secrets):`, ...people.map((n) => `- ${npcPublic(n)}; talent ${n.talent}; interaction ${n.interaction}; ideal ${n.ideal}; bond ${n.bond}; flaw/secret ${n.flaw}${n.hook ? `; hook ${n.hook}` : ""}${n.met ? "; met" : "; not yet met"}; at (${n.pos.x},${n.pos.y})${f === g.floor && from ? `, ${placeFrom(from, n.pos)}` : ""}`));
   }
+  for (const [label, fl] of floors) {
+    if (fl.fallen && fl.fallen.length > 0) out.push(`People who are gone from ${label}:`, ...fl.fallen.map((n) => `- ${n.name}, ${n.title}: ${n.fate} (${n.reason})`));
+  }
   const f = g.floor;
   const unseen = f.encounters.filter((e) => !e.spotted && !e.cleared);
   const roomOf = (id: number): string => { const r = f.layout.rooms.find((x) => x.id === id); if (!r) return `room ${id}`; const c = roomCenter(r); return `${r.role} room ${id} near (${c.x},${c.y})`; };

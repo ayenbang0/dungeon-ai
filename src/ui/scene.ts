@@ -20,17 +20,28 @@ import {
 
 export type { Segment };
 
-/** Normal = 8x8 px per cell (8 columns x 4 rows); compact = 4x4 px per cell (4 columns x 2 rows). */
-export type Zoom = "normal" | "compact";
+/**
+ * Pixels per map cell, side by side and stacked: normal 8x8 (8 terminal columns x 4 rows), compact 4x4, far 2x2 (2 columns x 1 row,
+ * a wide landscape), wide 1x1 (1 column x half a row; every cell is one dot, actors a bright one).
+ */
+export type Zoom = "normal" | "compact" | "far" | "wide";
 
-/** Picks the zoom for `cols` x `rows` of terminal space: normal when at least 9x7 cells fit, compact otherwise. */
-export function zoomFor(cols: number, rows: number): Zoom {
-  return Math.floor(cols / 8) >= 9 && Math.floor(rows / 4) >= 7 ? "normal" : "compact";
-}
+/** Zoom levels from the closest to the widest. */
+export const ZOOMS: readonly Zoom[] = ["normal", "compact", "far", "wide"];
+/** What the map shows unless the player zooms: the whole neighbourhood, as far as the eye reaches. */
+export const DEFAULT_ZOOM: Zoom = "wide";
+
+/** Pixels (hence terminal columns) one cell occupies per side. */
+export const zoomPx = (z: Zoom): number => (z === "normal" ? 8 : z === "compact" ? 4 : z === "far" ? 2 : 1);
 /** Terminal columns one cell occupies. */
-export const zoomCols = (z: Zoom): number => (z === "normal" ? 8 : 4);
-/** Terminal rows one cell occupies. */
-export const zoomRows = (z: Zoom): number => (z === "normal" ? 4 : 2);
+export const zoomCols = zoomPx;
+/** Terminal rows one cell occupies (half a row for "wide": two cell rows share a terminal row, so the view height must be even). */
+export const zoomRows = (z: Zoom): number => zoomPx(z) / 2;
+
+/** One step closer (dir -1) or wider (dir +1) than `z`, stopping at the ends. */
+export function stepZoom(z: Zoom, dir: -1 | 1): Zoom {
+  return ZOOMS[Math.max(0, Math.min(ZOOMS.length - 1, ZOOMS.indexOf(z) + dir))] as Zoom;
+}
 
 /** Something drawn over terrain: a sprite, dimmed when the party barely perceives it. */
 export interface ActorMark { sprite: PixelBuf; dim?: boolean }
@@ -71,7 +82,7 @@ function parseHex(h: string): number {
 }
 
 /** The 8x8 picture of one cell: terrain shaded by light and memory, then remembered and live marks, highlight, reticle, cursor. */
-export function composeCell(s: SceneInput, x: number, y: number): PixelBuf {
+export function composeCell(s: SceneInput, x: number, y: number, withMarks = true): PixelBuf {
   const b = newBuf(8, 8, TRANSPARENT);
   const p = { x, y };
   const k = posKey(p);
@@ -93,38 +104,77 @@ export function composeCell(s: SceneInput, x: number, y: number): PixelBuf {
         blit(b, grey, 0, 0);
       }
     }
-    const rem = s.remembered.get(k);
-    // A remembered mark out of sight is memory too: grey it before drawing.
-    if (rem) blit(b, seen ? dimmed(rem) : desaturateBuf(darkenBuf(dimmed(rem), 0.5), 0.6), 0, 0);
-    if (seen) {
-      const live = s.live.get(k);
-      if (live) blit(b, dimmed(live), 0, 0);
-    }
     const hl = s.highlight?.get(k);
     if (hl !== undefined) {
       const tint = mapBuf(b, (c) => mix(c, parseHex(hl), 0.35));
       blit(b, tint, 0, 0);
     }
+    const rem = withMarks ? s.remembered.get(k) : undefined;
+    // A remembered mark out of sight is memory too: grey it before drawing.
+    if (rem) blit(b, seen ? dimmed(rem) : desaturateBuf(darkenBuf(dimmed(rem), 0.5), 0.6), 0, 0);
+    if (seen && withMarks) {
+      const live = s.live.get(k);
+      if (live) blit(b, dimmed(live), 0, 0);
+    }
   }
-  if (s.mark && s.mark.x === x && s.mark.y === y) blit(b, reticleSprite(1, 0xffe080), 0, 0);
-  if (s.cursor && s.cursor.x === x && s.cursor.y === y) blit(b, cursorSprite(), 0, 0);
+  if (withMarks && s.mark && s.mark.x === x && s.mark.y === y) blit(b, reticleSprite(1, 0xffe080), 0, 0);
+  if (withMarks && s.cursor && s.cursor.x === x && s.cursor.y === y) blit(b, cursorSprite(), 0, 0);
   // Unknown cells stay transparent here; the renderer paints them black.
   return b;
 }
 
 const BLACK = 0x000000;
 
-/** The whole viewport as pixels: each cell 8x8 (normal) or majority-downsampled to 4x4 (compact). */
+const luma = (c: number): number => 0.299 * ((c >> 16) & 255) + 0.587 * ((c >> 8) & 255) + 0.114 * (c & 255);
+
+/** Mean colour of the `pick`ed pixels of an 8x8 cell block (x0..x0+n, y0..y0+n); black when none. */
+function meanBlock(b: PixelBuf, x0: number, y0: number, n: number, pick: (i: number) => boolean): number {
+  let r = 0, g = 0, bl = 0, count = 0;
+  for (let y = y0; y < y0 + n; y++) for (let x = x0; x < x0 + n; x++) {
+    const i = y * b.w + x;
+    const c = b.px[i] as number;
+    if (c === TRANSPARENT || !pick(i)) continue;
+    r += (c >> 16) & 255; g += (c >> 8) & 255; bl += c & 255; count++;
+  }
+  return count === 0 ? BLACK : (Math.round(r / count) << 16) | (Math.round(g / count) << 8) | Math.round(bl / count);
+}
+
+/**
+ * A cell shrunk to `px` x `px` (px 2 or 1) by averaging. What stands on the terrain (creatures, loot, stairs...) is averaged on its
+ * own, without its dark outline, so a hero stays a bright dot instead of dissolving into the grass. Unknown cells are black.
+ */
+function shrinkCell(s: SceneInput, x: number, y: number, px: 1 | 2): PixelBuf {
+  const cell = composeCell(s, x, y);
+  const base = composeCell(s, x, y, false);
+  const out = newBuf(px, px, BLACK);
+  const n = 8 / px;
+  // Marks are the pixels that differ from the bare terrain; the brightest ones are the sprite's body, not its outline.
+  let top = 0;
+  for (let i = 0; i < 64; i++) if (cell.px[i] !== base.px[i] && cell.px[i] !== TRANSPARENT) top = Math.max(top, luma(cell.px[i] as number));
+  const isMark = (i: number): boolean => cell.px[i] !== base.px[i] && luma(cell.px[i] as number) >= top * 0.45;
+  for (let by = 0; by < px; by++) for (let bx = 0; bx < px; bx++) {
+    let marks = 0;
+    for (let y = by * n; y < (by + 1) * n; y++) for (let x = bx * n; x < (bx + 1) * n; x++) if (isMark(y * 8 + x) && cell.px[y * 8 + x] !== TRANSPARENT) marks++;
+    // A sprite counts for a block once it covers a few pixels of it (one for 1x1 would let outlines win).
+    const needed = px === 1 ? 4 : 2;
+    out.px[by * px + bx] = marks >= needed ? meanBlock(cell, bx * n, by * n, n, isMark) : meanBlock(cell, bx * n, by * n, n, () => true);
+  }
+  return out;
+}
+
+/** The whole viewport as pixels, each cell `zoomPx` pixels square. Pre: for "wide", `v.h` is even (half-block rows). */
 export function renderScene(s: SceneInput, v: Viewport): PixelBuf {
-  const cw = s.zoom === "normal" ? 8 : 4;
-  const ch = s.zoom === "normal" ? 8 : 4;
-  const out = newBuf(Math.max(1, v.w) * cw, Math.max(1, v.h) * ch, BLACK);
+  const cs = zoomPx(s.zoom);
+  const out = newBuf(Math.max(1, v.w) * cs, Math.max(1, v.h) * cs, BLACK);
   for (let vy = 0; vy < v.h; vy++) {
     for (let vx = 0; vx < v.w; vx++) {
       const x = v.x0 + vx, y = v.y0 + vy;
-      let cell = x < s.env.width && y < s.env.height ? composeCell(s, x, y) : newBuf(8, 8, BLACK);
-      if (s.zoom === "compact") cell = downsample2x(cell);
-      blit(out, cell, vx * cw, vy * ch);
+      let cell: PixelBuf;
+      if (x >= s.env.width || y >= s.env.height) cell = newBuf(cs, cs, BLACK);
+      else if (cs === 8) cell = composeCell(s, x, y);
+      else if (cs === 4) cell = downsample2x(composeCell(s, x, y));
+      else cell = shrinkCell(s, x, y, cs as 1 | 2);
+      blit(out, cell, vx * cs, vy * cs);
     }
   }
   return out;

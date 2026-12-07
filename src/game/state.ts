@@ -174,6 +174,17 @@ export interface FloorState {
   landmarks?: Landmark[];
   /** People on this floor (absent in saves from before NPCs). */
   npcs?: Npc[];
+  /** People who left the map (killed or fled) and what became of them; the GM remembers them, the map does not draw them. */
+  fallen?: FallenNpc[];
+}
+
+/** A person removed from the map by the story: dead or gone from this floor. */
+export interface FallenNpc {
+  name: string;
+  title: string;
+  fate: "dead" | "fled";
+  /** What happened, in the GM's words. */
+  reason: string;
 }
 
 export interface LightState {

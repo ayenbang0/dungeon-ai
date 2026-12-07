@@ -316,15 +316,19 @@ export function coverBetween(env: Environment, from: Pos, to: Pos, creatures: re
   return COVER_RANK[a] <= COVER_RANK[b] ? a : b;
 }
 
-/** Farthest a fog-of-war scan looks (cells); keeps big open maps affordable. 24 cells = 120 ft. */
-export const MAX_SCAN_CELLS = 24;
+/**
+ * Farthest a fog-of-war scan looks (cells): underground and in the dark 24 (120 ft, a torch never reaches that far anyway), at dusk
+ * 40 and in open daylight 64 (320 ft: the horizon of a 128-cell map). Keeps big open maps affordable.
+ */
+export const scanCells = (env: Environment): number => (env.ambient === "bright" ? 64 : env.ambient === "dim" ? 40 : 24);
 
-/** Cells in `observers`' sight (clear or lightly obscured) within MAX_SCAN_CELLS; used for fog of war. */
+/** Cells in `observers`' sight (clear or lightly obscured) within `scanCells`; used for fog of war. */
 export function visibleCells(env: Environment, field: LightField, observers: readonly Viewer[]): Set<string> {
   const seen = new Set<string>();
+  const reach = scanCells(env);
   for (const v of observers) {
-    const y0 = Math.max(0, v.pos.y - MAX_SCAN_CELLS), y1 = Math.min(env.height - 1, v.pos.y + MAX_SCAN_CELLS);
-    const x0 = Math.max(0, v.pos.x - MAX_SCAN_CELLS), x1 = Math.min(env.width - 1, v.pos.x + MAX_SCAN_CELLS);
+    const y0 = Math.max(0, v.pos.y - reach), y1 = Math.min(env.height - 1, v.pos.y + reach);
+    const x0 = Math.max(0, v.pos.x - reach), x1 = Math.min(env.width - 1, v.pos.x + reach);
     for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
       const p = { x, y };
       if (seen.has(posKey(p))) continue;

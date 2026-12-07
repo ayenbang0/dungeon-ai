@@ -23,7 +23,7 @@ import { DiceTray, animatesWhenFast } from "../DiceTray.js";
 import { direction } from "../keys.js";
 import { MapView } from "../MapView.js";
 import { CombatSide, ExploreSide, GmPane, LogPane, TurnLine } from "../panels.js";
-import { combatScene, exploreScene, partySees, sceneRows, viewportAround, zoomCols, zoomFor, zoomRows } from "../scene.js";
+import { DEFAULT_ZOOM, type Zoom, combatScene, exploreScene, partySees, sceneRows, stepZoom, viewportAround, zoomCols, zoomRows } from "../scene.js";
 import { useSvc } from "../services.js";
 import { type Color, clip } from "../theme.js";
 import { CommandBar } from "./CommandBar.js";
@@ -52,7 +52,7 @@ export interface GameApi {
 const AUTOSAVE_STEPS = 10;
 
 /** The one-line key hint shown under the map. */
-const KEY_HINT = "WASD move  Enter/Z talk to the GM (attack, cast, rest, travel...)  / command  X back";
+const KEY_HINT = "WASD move  Enter/Z talk to the GM (attack, cast, rest, travel...)  / command  +/- zoom  X back";
 
 export function Game(props: { initial: GameState; fresh: boolean; onExit: () => void }): ReactNode {
   const svc = useSvc();
@@ -63,6 +63,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const [ver, setVer] = useState(0);
   const bump = useCallback(() => setVer((v) => v + 1), []);
   const [view, setView] = useState<View>("main");
+  const [zoom, setZoom] = useState<Zoom>(DEFAULT_ZOOM);
   const [dice, setDice] = useState<{ queue: RollEvent[]; serial: number }>({ queue: [], serial: 0 });
   const [gmPending, setGmPending] = useState(0);
   const [gmError, setGmError] = useState<string | null>(null);
@@ -242,6 +243,12 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
       if (p.asi || p.subclass || p.fightingStyle || p.option) setView("levelup"); else say2("No level-up choices waiting.");
       return true;
     }
+    if (input === "+" || input === "=" || input === "-" || input === "_") {
+      const next = stepZoom(zoom, input === "+" || input === "=" ? -1 : 1);
+      setZoom(next);
+      say2(`Map zoom: ${next}${next === zoom ? " (limit)" : ""}. + closer, - wider.`);
+      return true;
+    }
     if (input === "q") { quit(); return true; }
     return false;
   };
@@ -302,10 +309,10 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const bottomH = H >= 40 ? 13 : H >= 30 ? 11 : 9;
   const mapW = W - sideW;
   const mapH = H - bottomH;
-  // The map area counts cells, not columns: each cell is 8x4 (normal) or 4x2 (compact) terminal cells.
-  const zoom = zoomFor(Math.max(9, mapW - 2), Math.max(7, mapH - 3));
+  // The map area counts cells, not columns: a cell is 8x4 (normal), 4x2 (compact), 2x1 (far) or 1x0.5 (wide) terminal cells.
   const viewW = Math.max(9, Math.floor((mapW - 2) / zoomCols(zoom)));
-  const viewH = Math.max(7, Math.floor((mapH - 3) / zoomRows(zoom)));
+  const rawViewH = Math.max(7, Math.floor((mapH - 3) / zoomRows(zoom)));
+  const viewH = zoom === "wide" ? rawViewH - (rawViewH % 2) : rawViewH; // two map rows share one terminal row
 
   const inCombat = gs.phase === "combat" && gs.combat !== null;
   const s = gs.combat;
@@ -324,7 +331,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
     const vp = viewportAround(gs.floor.layout.env, gs.floor.positions[0] as Pos, viewW, viewH);
     return { mapRows: sceneRows(base, vp) };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [ver, viewW, viewH, inCombat, myTurn, gs.depth]);
+  }, [ver, viewW, viewH, zoom, inCombat, myTurn, gs.depth]);
 
   // ---------------------------------------------------------------- sub-screens
 

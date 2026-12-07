@@ -24,7 +24,7 @@ import {
 import { npcCells } from "./cells.js";
 import { npcGmNotes, npcSpeech, resolveNpc } from "./npcs.js";
 import { describeScene, directionVector, insightCheck, landmarksOf, partySight, perceptionCheck, sceneSummary } from "./scene.js";
-import { type GameState, type Landmark, type Msg } from "./state.js";
+import { type GameState, type Landmark, type Msg, type Npc } from "./state.js";
 
 /** The outcome of one player action: `text` holds facts for the GM (or the player), `ok` false means nothing (more) happened. */
 export interface ActionResult { ok: boolean; text: string }
@@ -618,6 +618,36 @@ export function actInsight(data: GameData, g: GameState, args: ActionArgs): Acti
   return done(insightCheck(g, person).text);
 }
 
+/** The attitudes a person can hold; a betrayal or a bribe moves a person between them. */
+const ATTITUDES = ["friendly", "indifferent", "hostile"] as const;
+
+/**
+ * Records what the story did to a person: a changed attitude (betrayal, bribe, fear, gratitude), and/or their death or flight
+ * (they leave the map and are remembered as fallen). Pre: exploring or fighting, the person is in sight or met. Post: the person's
+ * `attitude` is updated, or they are removed from the floor into `floor.fallen`; a deed is logged. Never invents outcomes: it only
+ * records what the narration already established. ok false with the reason when no such person or nothing to change.
+ */
+export function actNpcChange(data: GameData, g: GameState, args: ActionArgs): ActionResult {
+  const person = resolveNpc(data, g, args["npc"]);
+  if (typeof person === "string") return fail(person);
+  const reason = str(args, "reason") ?? "no reason given";
+  const fate = str(args, "fate");
+  const attitude = str(args, "attitude");
+  if (fate !== undefined && fate !== "dead" && fate !== "fled") return fail(`fate must be "dead" or "fled", got "${fate}"`);
+  if (attitude !== undefined && !(ATTITUDES as readonly string[]).includes(attitude)) return fail(`attitude must be one of ${ATTITUDES.join(", ")}`);
+  if (fate === undefined && attitude === undefined) return fail("give an attitude and/or a fate");
+  if (attitude !== undefined) person.attitude = attitude as Npc["attitude"];
+  if (fate === "dead" || fate === "fled") {
+    const f = g.floor;
+    f.npcs = (f.npcs ?? []).filter((n) => n !== person);
+    (f.fallen ??= []).push({ name: person.name, title: person.title, fate, reason });
+    g.deeds.push(fate === "dead" ? `${person.name}, ${person.title}, died: ${reason}.` : `${person.name}, ${person.title}, fled: ${reason}.`);
+    return done(`${person.name} ${fate === "dead" ? "is dead" : "has fled the area"}.`);
+  }
+  g.deeds.push(`${person.name}, ${person.title}, turned ${person.attitude}: ${reason}.`);
+  return done(`${person.name} is now ${person.attitude}.`);
+}
+
 /** Runs a named action with arguments; null when the name is no action. Throws: never. */
 export function runAction(data: GameData, g: GameState, name: string, args: ActionArgs): ActionResult | null {
   try {
@@ -626,6 +656,7 @@ export function runAction(data: GameData, g: GameState, name: string, args: Acti
       case "perception_check": return actPerception(data, g);
       case "talk_to_npc": return actTalk(data, g, args);
       case "insight_check": return actInsight(data, g, args);
+      case "npc_change": return actNpcChange(data, g, args);
       case "move": return actMove(data, g, args);
       case "attack": return actAttack(data, g, args);
       case "dodge": return actSimple(data, g, "dodge");
@@ -659,6 +690,7 @@ export const ACTION_TOOLS: readonly ToolSpec[] = [
   { name: "perception_check", description: "Roll the hero's Perception (use when the player looks around, searches or listens). Reveals only what the roll finds: hidden traps, lurking enemies, glints of treasure, stairs, landmarks, room details; describe exactly that.", parameters: obj({}) },
   { name: "talk_to_npc", description: "Exploration only: speak with a person in sight (name, id or role like 'innkeeper'); the hero walks up to them when they are within 30 ft. Marks them met and returns their profile (looks, talent, mannerism, manner, attitude, ideal, bond, flaw) and what they offer. Roleplay them from it; the ideal, bond and flaw are secret until the hero reads them. Use say for what the hero says.", parameters: obj({ npc: { type: "string" }, say: { type: "string" } }, ["npc"]) },
   { name: "insight_check", description: "Roll the hero's Wisdom (Insight) to read a person in sight (within 30 ft): reveals their ideal (total 10+), bond (14+) and flaw or secret (18+). Use when the player studies someone or doubts their honesty.", parameters: obj({ npc: { type: "string" } }, ["npc"]) },
+  { name: "npc_change", description: "Record what the story did to a person: a new attitude (friendly, indifferent, hostile) after a betrayal, bribe, threat or kindness, and/or their fate: 'dead' when the hero (or anyone) kills them, 'fled' when they run off. Dead and fled people leave the map and are remembered. Use it AFTER you have narrated it, so the world stays consistent; people can lie, steal, ambush and turn on the hero, and the hero can murder, torture or rob them. Needs a reason.", parameters: obj({ npc: { type: "string" }, attitude: { type: "string", enum: [...ATTITUDES] }, fate: { type: "string", enum: ["dead", "fled"] }, reason: { type: "string" } }, ["npc", "reason"]) },
   {
     name: "move",
     description: "Move the hero (and the party follows). Use for ANY described movement, short or long: direction+feet ('20 feet right'), or toward a place/creature ('stairs', 'tavern', 'market', 'temple', 'ruin', a room id, a companion, a spotted foe, a landmark name, 'x,y'). Exploration stops early at walls, hazards (repeat with confirm=true after asking the player), new rooms, treasure, spotted enemies and combat. In combat on the hero's turn it spends movement (opportunity attacks apply).",
