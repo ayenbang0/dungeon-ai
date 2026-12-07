@@ -183,9 +183,53 @@ export function lineBetween(a: Pos, b: Pos): Pos[] {
 
 const clearOfOpaque = (env: Environment, line: readonly Pos[]): boolean => line.every((p) => inBounds(env, p) && !propsAt(env, p).opaque);
 
+/** Per-grid opaque / heavy-obscurement flags, rebuilt when the environment mutates (so line walks need no allocation or props lookup). */
+interface CellFlags { revision: number; cells: readonly TerrainKind[]; opaque: Uint8Array; heavy: Uint8Array; anyHeavy: boolean }
+const FLAGS = new WeakMap<Environment, CellFlags>();
+
+function flagsOf(env: Environment): CellFlags {
+  const hit = FLAGS.get(env);
+  if (hit && hit.revision === env.revision && hit.cells === env.cells) return hit;
+  const opaque = new Uint8Array(env.cells.length);
+  const heavy = new Uint8Array(env.cells.length);
+  let anyHeavy = false;
+  for (let i = 0; i < env.cells.length; i++) {
+    const t = TERRAIN[env.cells[i] as TerrainKind];
+    if (t.opaque) opaque[i] = 1;
+    if (t.obscurement === "heavy") { heavy[i] = 1; anyHeavy = true; }
+  }
+  const f = { revision: env.revision, cells: env.cells, opaque, heavy, anyHeavy };
+  FLAGS.set(env, f);
+  return f;
+}
+
+const LINE_BLOCKED = 1;
+const LINE_HEAVY = 2;
+
+/** Walks the cells strictly between (ax,ay) and (bx,by) (same Bresenham as `lineBetween`) and reports LINE_BLOCKED / LINE_HEAVY flags. Pre: endpoints in bounds. */
+function walkLine(f: CellFlags, w: number, ax: number, ay: number, bx: number, by: number, wantHeavy: boolean): number {
+  let x = ax, y = ay, out = 0;
+  const dx = Math.abs(bx - ax), dy = Math.abs(by - ay);
+  const sx = ax < bx ? 1 : -1, sy = ay < by ? 1 : -1;
+  let err = dx - dy;
+  for (;;) {
+    if (x === bx && y === by) break;
+    const e2 = 2 * err;
+    if (e2 > -dy) { err -= dy; x += sx; }
+    if (e2 < dx) { err += dx; y += sy; }
+    if (x === bx && y === by) break;
+    const i = y * w + x;
+    if (f.opaque[i]) { out |= LINE_BLOCKED; if (!wantHeavy) return out; }
+    if (wantHeavy && f.heavy[i]) out |= LINE_HEAVY;
+  }
+  return out;
+}
+
 /** Permissive line of sight: clear if either direction's line passes no opaque cell. Adjacent and identical cells are always clear. */
 export function hasLineOfSight(env: Environment, a: Pos, b: Pos): boolean {
-  return clearOfOpaque(env, lineBetween(a, b)) || clearOfOpaque(env, lineBetween(b, a));
+  if (!inBounds(env, a) || !inBounds(env, b)) return clearOfOpaque(env, lineBetween(a, b)) || clearOfOpaque(env, lineBetween(b, a));
+  const f = flagsOf(env);
+  return !(walkLine(f, env.width, a.x, a.y, b.x, b.y, false) & LINE_BLOCKED) || !(walkLine(f, env.width, b.x, b.y, a.x, a.y, false) & LINE_BLOCKED);
 }
 
 // ---------------------------------------------------------------- light field
@@ -322,20 +366,76 @@ export function coverBetween(env: Environment, from: Pos, to: Pos, creatures: re
  */
 export const scanCells = (env: Environment): number => (env.ambient === "bright" ? 64 : env.ambient === "dim" ? 40 : 24);
 
-/** Cells in `observers`' sight (clear or lightly obscured) within `scanCells`; used for fog of war. */
-export function visibleCells(env: Environment, field: LightField, observers: readonly Viewer[]): Set<string> {
-  const seen = new Set<string>();
+/**
+ * Fog-of-war scan as a row-major mask (1 = in sight) of the whole grid; the same rules as `perceives(...).sight !== "unseen"` for a
+ * visible, non-flying target, evaluated without allocating. Pre: viewers inside the grid. Post: length width*height.
+ */
+export function visibleMask(env: Environment, field: LightField, observers: readonly Viewer[]): Uint8Array {
+  const w = env.width;
+  const mask = new Uint8Array(w * env.height);
   const reach = scanCells(env);
+  const f = flagsOf(env);
+  const limitFeet = weatherSightLimit(env.weather);
   for (const v of observers) {
+    const { tremorsense, blindsight, truesight, darkvision } = v.senses;
+    const devils = v.senses.devilsSight ?? 0;
     const y0 = Math.max(0, v.pos.y - reach), y1 = Math.min(env.height - 1, v.pos.y + reach);
-    const x0 = Math.max(0, v.pos.x - reach), x1 = Math.min(env.width - 1, v.pos.x + reach);
+    const x0 = Math.max(0, v.pos.x - reach), x1 = Math.min(w - 1, v.pos.x + reach);
     for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
-      const p = { x, y };
-      if (seen.has(posKey(p))) continue;
-      if (perceives(env, field, v, { pos: p, invisible: false, flying: false }).sight !== "unseen") seen.add(posKey(p));
+      const i = y * w + x;
+      if (mask[i]) continue;
+      const dist = Math.max(Math.abs(x - v.pos.x), Math.abs(y - v.pos.y)) * FEET_PER_CELL;
+      if (dist === 0 || tremorsense >= dist) { mask[i] = 1; continue; }
+      const level = field.level[i];
+      const darkBlock = level === "dark" && !(devils >= dist) && !(darkvision >= dist && !field.magicalDark[i]);
+      const byLight = !v.blinded && dist <= limitFeet && !darkBlock;
+      const byBlind = blindsight >= dist;
+      if (!byBlind && truesight < dist && !byLight) continue;
+      const fwd = walkLine(f, w, v.pos.x, v.pos.y, x, y, f.anyHeavy);
+      if ((fwd & LINE_BLOCKED) && (walkLine(f, w, x, y, v.pos.x, v.pos.y, false) & LINE_BLOCKED)) continue;
+      if (byBlind) { mask[i] = 1; continue; }
+      if (f.anyHeavy && ((fwd & LINE_HEAVY) || f.heavy[i])) continue;
+      mask[i] = 1;
     }
   }
-  return seen;
+  return mask;
+}
+
+/** The "x,y" keys of a `visibleMask` as a read-only set that parses keys on demand instead of allocating one string per cell. */
+export class MaskedCells implements ReadonlySet<string> {
+  private count = -1;
+  constructor(private readonly width: number, private readonly mask: Uint8Array) {}
+
+  private index(key: string): number {
+    const c = key.indexOf(",");
+    if (c < 0) return -1;
+    const x = Number(key.slice(0, c)), y = Number(key.slice(c + 1));
+    if (!Number.isInteger(x) || !Number.isInteger(y) || x < 0 || y < 0 || x >= this.width) return -1;
+    return y * this.width + x;
+  }
+
+  /** Number of cells in sight. */
+  get size(): number {
+    if (this.count < 0) { let n = 0; for (let i = 0; i < this.mask.length; i++) n += this.mask[i] as number; this.count = n; }
+    return this.count;
+  }
+  has(key: string): boolean { return this.mask[this.index(key)] === 1; }
+  /** Every key as a plain Set (allocates one string per cell: only for callers that must iterate). */
+  toSet(): Set<string> {
+    const out = new Set<string>();
+    for (let i = 0; i < this.mask.length; i++) if (this.mask[i]) out.add(`${i % this.width},${Math.floor(i / this.width)}`);
+    return out;
+  }
+  keys(): SetIterator<string> { return this.toSet().keys(); }
+  values(): SetIterator<string> { return this.toSet().values(); }
+  entries(): SetIterator<[string, string]> { return this.toSet().entries(); }
+  [Symbol.iterator](): SetIterator<string> { return this.toSet().values(); }
+  forEach(cb: (value: string, key: string, set: ReadonlySet<string>) => void, thisArg?: unknown): void { for (const k of this.toSet()) cb.call(thisArg, k, k, this); }
+}
+
+/** Cells in `observers`' sight (clear or lightly obscured) within `scanCells`; used for fog of war. */
+export function visibleCells(env: Environment, field: LightField, observers: readonly Viewer[]): Set<string> {
+  return new MaskedCells(env.width, visibleMask(env, field, observers)).toSet();
 }
 
 // ---------------------------------------------------------------- pathing

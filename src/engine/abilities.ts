@@ -9,6 +9,8 @@ import {
 } from "./combat.js";
 import { parseDice, roll } from "./dice.js";
 import { type Pos, areaCells, distanceFeet, hasLineOfSight, inBounds, posKey, samePos } from "./environment.js";
+import { emitFx } from "./fx.js";
+import { hashSeed } from "./rng.js";
 
 const need = (cond: boolean, msg: string): void => { if (!cond) throw new Error(msg); };
 
@@ -70,7 +72,7 @@ export function useSaveAbility(ctx: Ctx, s: CombatState, c: Combatant, optionNam
   const o = opt as AttackOption;
   const block = limitedUseBlock(c, o);
   need(block === null, block ?? "");
-  const { targets, origin } = saveAbilityTargets(s, c, o, aim);
+  const { targets, origin, cells } = saveAbilityTargets(s, c, o, aim);
   const sv = o.save as NonNullable<AttackOption["save"]>;
   c.turn.action = false;
   delete c.hiddenStealth;
@@ -79,8 +81,10 @@ export function useSaveAbility(ctx: Ctx, s: CombatState, c: Combatant, optionNam
   const rolled = o.damage.map((d) => ({ type: d.type, dice: d.dice, result: roll(d.dice, ctx.rng) }));
   const conds = conditionsInText(o.extra ?? "");
   const repeats = /repeat/i.test(o.extra ?? "");
+  const saved = new Map<string, boolean>();
   for (const t of targets) {
     const r = rollSave(ctx, s, t, sv.ability as Ability, sv.dc, { magic: o.magical, coverFrom: origin, label: `${t.name} ${sv.ability.toUpperCase()} save vs ${o.name}`, against: [...conds, ...rolled.map((d) => d.type)] });
+    saved.set(t.id, r.success);
     for (const d of rolled) {
       const amount = saveDamage(t, sv.ability as Ability, r.success, d.result.total, sv.halfOnSave);
       if (amount <= 0) continue;
@@ -92,6 +96,12 @@ export function useSaveAbility(ctx: Ctx, s: CombatState, c: Combatant, optionNam
       if (addCondition(t, { name, sourceId: c.id, ...(repeats ? { saveEnd: { ability: sv.ability as Ability, dc: sv.dc } } : {}) })) log(s, `${t.name} is ${name}.`, "condition");
     }
   }
+  const dmgType = (o.damage[0]?.type ?? "").toLowerCase();
+  emitFx({
+    kind: "ability", name: o.name, source: c.kind === "monster" ? "monster" : "racial", category: /breath|cone|line|spew|spit|blast/i.test(o.name) || cells.length > 1 ? "breath" : "other",
+    from: { ...c.pos }, to: { ...aim }, cells: cells.map((p) => ({ ...p })), damageType: dmgType, seed: hashSeed(`${o.name}|${s.round}|${c.id}`),
+    impacts: targets.map((t) => ({ pos: { ...t.pos }, outcome: !alive(t) ? "killed" : saved.get(t.id) ? "saved" : "failed-save" })),
+  });
   return targets.map((t) => t.id);
 }
 

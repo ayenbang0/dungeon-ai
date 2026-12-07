@@ -15,6 +15,16 @@ import { parseDice, roll } from "./dice.js";
 import { propsAt, samePos } from "./environment.js";
 import { abilityMod } from "./tables.js";
 import type { FeatureRow } from "./features.js";
+import { type AbilityFxCategory, type FxImpact, emitFx } from "./fx.js";
+import { hashSeed } from "./rng.js";
+
+/** Queues a class-source AbilityFxEvent from `c` onto `t`. Pre: the option has resolved. Post: one event; no randomness consumed. */
+function classFx(s: CombatState, c: Combatant, name: string, category: AbilityFxCategory, t: Combatant, outcome: FxImpact["outcome"], damageType: string): void {
+  emitFx({
+    kind: "ability", name, source: "class", category, from: { ...c.pos }, to: { ...t.pos }, cells: [], impacts: [{ pos: { ...t.pos }, outcome }],
+    damageType, seed: hashSeed(`${name}|${s.round}|${c.id}|${t.id}`),
+  });
+}
 
 const tag = (c: Combatant, prefix: string): string | undefined => c.effects.find((e) => e.startsWith(prefix))?.slice(prefix.length);
 const hasInv = (c: Combatant, slug: string): boolean => c.effects.includes(`inv:${slug}`);
@@ -68,10 +78,12 @@ function onHitManeuver(ctx: Ctx, s: CombatState, a: Combatant, t: Combatant, opt
     if (!other) return 0;
     const v = spendDie(ctx, s, a, "Sweeping Attack");
     applyDamage(ctx, s, other, v, dmgType, { magical: opt.magical, source: "Sweeping Attack" });
+    classFx(s, a, "Sweeping Attack", "strike", other, !alive(other) || other.hp <= 0 ? "killed" : "hit", dmgType.toLowerCase());
     return 0;
   }
   const v = spendDie(ctx, s, a, name);
   const dealt = applyDamage(ctx, s, t, v, dmgType, { crit: false, magical: opt.magical, source: name });
+  classFx(s, a, name, "strike", t, !alive(t) || t.hp <= 0 ? "killed" : "hit", dmgType.toLowerCase());
   if (!alive(t) || t.hp <= 0) return dealt;
   switch (name) {
     case "Trip Attack":
@@ -184,6 +196,7 @@ function eldritchSmite(ctx: Ctx, s: CombatState, a: Combatant, t: Combatant, cri
   log(s, `${a.name}'s pact weapon erupts with eldritch force (Eldritch Smite, level ${level} slot)!`, "hit", [{ kind: "damage", label: "Eldritch Smite", sides: 8, dice: [...r.rolls], kept: [...r.rolls], modifier: 0, total: r.total, outcome: crit ? "crit" : "info" }]);
   const dealt = applyDamage(ctx, s, t, r.total, "force", { crit, magical: true, source: "Eldritch Smite" });
   if (alive(t) && t.hp > 0 && t.size !== "gargantuan" && addCondition(t, { name: "prone" })) log(s, `${t.name} is knocked prone.`, "condition");
+  classFx(s, a, "Eldritch Smite", "smite", t, !alive(t) || t.hp <= 0 ? "killed" : "hit", "force");
   return dealt;
 }
 
@@ -351,6 +364,7 @@ export function useOptionFeature(ctx: Ctx, s: CombatState, c: Combatant, id: str
     const v = spendDie(ctx, s, c, "Feinting Attack");
     c.effects.push(`feint@${t.id}`, `feint-die@${t.id}:${v}`);
     log(s, `${c.name} feints at ${t.name}.`, "info");
+    classFx(s, c, "Feinting Attack", "buff", t, "buffed", "");
     return;
   }
   if (id === "opt-rally") {
@@ -358,6 +372,7 @@ export function useOptionFeature(ctx: Ctx, s: CombatState, c: Combatant, id: str
     const v = spendDie(ctx, s, c, "Rally") + abilityMod(c.abilities.cha);
     if (v > t.temp) t.temp = Math.max(0, v);
     log(s, `${c.name} rallies ${t.name} (${Math.max(0, v)} temporary HP).`, "heal");
+    classFx(s, c, "Rally", "buff", t, "buffed", "");
     return;
   }
   if (id === "opt-quick-toss") {

@@ -38,6 +38,10 @@ export interface AmbientInput {
   weather: "clear" | "rain" | "fog" | "snow" | "wind" | "storm";
   ambient: Brightness;
   theme: string;
+  /** Terrain kind of a cell ("floor", "water", "lava"...: a `TerrainKind`), so water can shimmer and lava can glow. */
+  terrainAt(p: Pos): string;
+  /** True when the cell is open to the sky (rain and snow fall there; underground they do not). */
+  outdoors: boolean;
   /** Lights currently burning, so flames can flicker. */
   lights: readonly { pos: Pos; kind: string }[];
   /** Map cells to draw (the viewport): the layer must only build overlays inside it. */

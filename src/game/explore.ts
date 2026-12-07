@@ -8,12 +8,14 @@ import type { Monster } from "../data/schema.js";
 import { type Character, addItem, armorClass, longRest as restLong, removeItem, saveBonus, shortRestHeal, skillBonus } from "../engine/character.js";
 import { type RollEvent, carriedLightKind, characterSenses, monsterCombatant, passivePerception } from "../engine/combat.js";
 import { type GameData, campaignById } from "../engine/data.js";
+import { emitFx } from "../engine/fx.js";
+import { hashSeed } from "../engine/rng.js";
 import { parseDice, roll, rollD20 } from "../engine/dice.js";
 import { buildEncounter } from "../engine/encounters.js";
 import { arcaneRecovery, refreshFeatures, songOfRestDie } from "../engine/featureRules.js";
 import {
-  type LightField, type LightKind, type LightSource, type Pos, type Viewer, LIGHT_RADII, TERRAIN, type TerrainKind, computeLightField,
-  distanceFeet, hasLineOfSight, parseSenses, perceives, posKey, setTerrain, terrainAt, visibleCells,
+  type LightField, type LightKind, type LightSource, type Pos, type Viewer, LIGHT_RADII, MaskedCells, TERRAIN, type TerrainKind, computeLightField,
+  distanceFeet, hasLineOfSight, parseSenses, perceives, posKey, setTerrain, terrainAt, visibleMask,
 } from "../engine/environment.js";
 import { type Rng, createRng } from "../engine/rng.js";
 import { formatCopper } from "../engine/tables.js";
@@ -69,7 +71,7 @@ export function partyLights(g: GameState): LightSource[] {
   return [{ id: "party-light", pos: p, ...LIGHT_RADII[g.light.kind] }];
 }
 
-interface SightCache { sig: string; field: LightField; visible: Set<string> }
+interface SightCache { sig: string; field: LightField; mask: Uint8Array; visible: MaskedCells }
 const SIGHT = new WeakMap<GameState, SightCache>();
 
 function sightSig(g: GameState): string {
@@ -86,8 +88,8 @@ function sight(data: GameData, g: GameState): SightCache {
   const hit = SIGHT.get(g);
   if (hit && hit.sig === sig) return hit;
   const field = computeLightField(g.floor.layout.env, partyLights(g));
-  const visible = visibleCells(g.floor.layout.env, field, partyViewers(data, g));
-  const c = { sig, field, visible };
+  const mask = visibleMask(g.floor.layout.env, field, partyViewers(data, g));
+  const c = { sig, field, mask, visible: new MaskedCells(g.floor.layout.env.width, mask) };
   SIGHT.set(g, c);
   return c;
 }
@@ -95,28 +97,29 @@ function sight(data: GameData, g: GameState): SightCache {
 /** Light level of every cell on the floor right now. */
 export const floorField = (data: GameData, g: GameState): LightField => sight(data, g).field;
 /** Cells the party can see right now ("x,y" keys). */
-export const visibleNow = (data: GameData, g: GameState): Set<string> => sight(data, g).visible;
+export const visibleNow = (data: GameData, g: GameState): ReadonlySet<string> => sight(data, g).visible;
 
-/** Records the cells in view as explored. */
+/** Records the cells in view as explored. Post: every cell of `visibleNow` is "1" in `g.floor.explored`. */
 export function markExplored(data: GameData, g: GameState): void {
-  const env = g.floor.layout.env;
-  const chars = g.floor.explored.split("");
-  let changed = false;
-  for (const k of visibleNow(data, g)) {
-    const [x, y] = k.split(",").map(Number) as [number, number];
-    const i = y * env.width + x;
-    if (chars[i] !== "1") { chars[i] = "1"; changed = true; }
+  const mask = sight(data, g).mask;
+  const explored = g.floor.explored;
+  let out: string[] | undefined;
+  for (let i = 0; i < mask.length; i++) {
+    if (mask[i] && explored.charCodeAt(i) !== 49) { out ??= explored.split(""); out[i] = "1"; }
   }
-  if (changed) g.floor.explored = chars.join("");
+  if (out) g.floor.explored = out.join("");
 }
 
 export const isExplored = (g: GameState, p: Pos): boolean => g.floor.explored[p.y * g.floor.layout.env.width + p.x] === "1";
 
 /** Lights the party's light (a fresh torch or flask if the last burned out) or puts it out. Returns what happened. */
 export function toggleLight(data: GameData, g: GameState): string {
-  if (g.light.lit) { g.light.lit = false; say(g, `You shield the ${g.light.kind}; darkness closes in.`, "info"); return "snuffed"; }
-  if (g.light.secondsLeft > 0 && g.light.kind) { g.light.lit = true; say(g, `You relight the ${g.light.kind}.`, "info"); return "lit"; }
-  return lightFresh(data, g) ? "lit" : "none";
+  const at = (on: boolean): void => { if (g.light.kind) emitFx({ kind: "light", pos: { ...(g.floor.positions[0] as Pos) }, lightKind: g.light.kind, on }); };
+  if (g.light.lit) { g.light.lit = false; say(g, `You shield the ${g.light.kind}; darkness closes in.`, "info"); at(false); return "snuffed"; }
+  if (g.light.secondsLeft > 0 && g.light.kind) { g.light.lit = true; say(g, `You relight the ${g.light.kind}.`, "info"); at(true); return "lit"; }
+  const lit = lightFresh(data, g);
+  if (lit) at(true);
+  return lit ? "lit" : "none";
 }
 
 function lightFresh(data: GameData, g: GameState): boolean {
@@ -243,6 +246,7 @@ function springTrap(data: GameData, g: GameState, rng: Rng, idx: number, ti: num
   if (trap.kind === "pit") {
     say(g, `A hidden pit opens under ${ch.name}!`, "bad");
     setTerrain(g.floor.layout.env, trap.pos, "pit");
+    emitFx({ kind: "terrain", cells: [{ ...trap.pos }], from: "mixed", to: "pit", cause: "trap springs", seed: hashSeed(`pit|${trap.pos.x},${trap.pos.y}`) });
     const b = saveBonus(ch, "dex");
     const r = rollD20(rng);
     g.rollQueue.push(d20Roll("save", `${ch.name} DEX save vs pit trap`, r, b, trap.saveDc));

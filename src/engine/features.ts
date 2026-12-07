@@ -17,6 +17,9 @@ import {
 import { crValue } from "./tables.js";
 import { roll } from "./dice.js";
 import type { Pos } from "./environment.js";
+import { areaCells } from "./environment.js";
+import { type AbilityFxCategory, type FxImpact, emitFx } from "./fx.js";
+import { hashSeed } from "./rng.js";
 import { aiWildShapeAfter, aiWildShapeBefore, featureTargetsArrow, useWildShapeFeature, wildShapeRows } from "./wildshape.js";
 import { aiOptionBonus, aiOptionFeint, optionFeatureRows, optionFeatureTargets, useOptionFeature } from "./classCombat.js";
 
@@ -149,11 +152,13 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
       const h = roll("1d10", ctx.rng);
       log(s, `${c.name} catches a Second Wind.`, "heal", [{ kind: "damage", label: "Second Wind", sides: 10, dice: [...h.rolls], kept: [...h.rolls], modifier: c.level, total: h.total + c.level, outcome: "info" }]);
       healCombatant(s, c, h.total + c.level);
+      emitClassFx(s, c, "Second Wind", "heal", { target: c, outcome: "healed" });
       return;
     }
     case "action-surge":
       spend(c, "Action Surge"); c.turn.action = true; addFlag(c, "turn:surged");
       log(s, `${c.name} surges into action (Action Surge).`, "info");
+      emitClassFx(s, c, "Action Surge", "buff");
       return;
     case "rage": {
       spend(c, "Rage"); pay();
@@ -161,6 +166,7 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
       c.effects.push(`rage:${bonus}`, `rage-until:${s.round + 9}`);
       if (c.concentration) endConcentration(s, c);
       log(s, `${c.name} flies into a rage!`, "condition");
+      emitClassFx(s, c, "Rage", "rage");
       return;
     }
     case "end-rage":
@@ -168,15 +174,15 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
       c.effects = c.effects.filter((e) => !(e === "rage" || e.startsWith("rage:") || e.startsWith("rage-until:")));
       log(s, `${c.name} calms down.`, "condition");
       return;
-    case "reckless": c.effects.push("reckless"); log(s, `${c.name} attacks recklessly.`, "info"); return;
+    case "reckless": c.effects.push("reckless"); log(s, `${c.name} attacks recklessly.`, "info"); emitClassFx(s, c, "Reckless Attack", "buff"); return;
     case "off-hand": { pay(); resolveAttack(ctx, s, c, target as Combatant, offHand(c) as NonNullable<ReturnType<typeof offHand>>); return; }
     case "cunning-dash": case "step-dash": {
       if (id === "step-dash") spend(c, "Ki");
-      pay(); c.turn.movement += effectiveSpeed(c); log(s, `${c.name} dashes (${r.name}).`, "move"); return;
+      pay(); c.turn.movement += effectiveSpeed(c); log(s, `${c.name} dashes (${r.name}).`, "move"); emitClassFx(s, c, r.name, "move"); return;
     }
     case "cunning-disengage": case "step-disengage": {
       if (id === "step-disengage") spend(c, "Ki");
-      pay(); c.turn.disengaged = true; log(s, `${c.name} disengages (${r.name}).`, "move"); return;
+      pay(); c.turn.disengaged = true; log(s, `${c.name} disengages (${r.name}).`, "move"); emitClassFx(s, c, r.name, "move"); return;
     }
     case "cunning-hide": hide(ctx, s, c, { bonusAction: true }); return;
     case "martial-arts": pay(); resolveAttack(ctx, s, c, target as Combatant, unarmed(c) as NonNullable<ReturnType<typeof unarmed>>); return;
@@ -191,7 +197,7 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
       }
       return;
     }
-    case "patient-defense": spend(c, "Ki"); pay(); c.turn.dodging = true; log(s, `${c.name} takes a defensive stance (Patient Defense).`, "info"); return;
+    case "patient-defense": spend(c, "Ki"); pay(); c.turn.dodging = true; log(s, `${c.name} takes a defensive stance (Patient Defense).`, "info"); emitClassFx(s, c, "Patient Defense", "defend"); return;
     case "stunning-strike": toggleFlag(c, "stun-on"); log(s, `Stunning Strike ${c.flags.includes("stun-on") ? "on" : "off"}.`, "system"); return;
     case "divine-smite": toggleFlag(c, "smite-on"); log(s, `Divine Smite ${c.flags.includes("smite-on") ? "on" : "off"}.`, "system"); return;
     case "lay-on-hands": {
@@ -200,12 +206,14 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
       if (t.hp >= t.maxHp && hasCondition(t, "poisoned") && left(c, "Lay on Hands") >= 5) {
         spend(c, "Lay on Hands", 5); removeCondition(t, "poisoned");
         log(s, `${c.name} lays hands on ${t.name} and purges the poison.`, "heal");
+        emitClassFx(s, c, "Lay on Hands", "heal", { target: t, outcome: "healed", damageType: "radiant" });
         return;
       }
       const amount = Math.min(left(c, "Lay on Hands"), t.maxHp - Math.max(0, t.hp));
       spend(c, "Lay on Hands", amount);
       log(s, `${c.name} lays hands on ${t.name}.`, "heal");
       healCombatant(s, t, amount);
+      emitClassFx(s, c, "Lay on Hands", "heal", { target: t, outcome: "healed", damageType: "radiant" });
       return;
     }
     case "turn-undead": {
@@ -215,14 +223,17 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
       const undead = enemiesOf(s, c).filter((e) => alive(e) && e.hp > 0 && /undead/.test((ctx.data.monsters.find(e.ref)?.type ?? "").toLowerCase())
         && Math.max(Math.abs(e.pos.x - c.pos.x), Math.abs(e.pos.y - c.pos.y)) * 5 <= 30 && canSee(s, e, c));
       log(s, `${c.name} presents a holy symbol: Turn Undead${undead.length === 0 ? ", but no undead are near" : ""}.`, "spell");
+      const impacts: FxImpact[] = [];
       for (const u of undead) {
         const turnResist = ctx.data.monsters.find(u.ref)?.traits.some((x) => /turn (resistance|defiance)/i.test(x.name)) ?? false;
-        if (rollSave(ctx, s, u, "wis", dc, { advantage: turnResist, label: `${u.name} WIS save vs Turn Undead` }).success) continue;
-        if (destroy > 0 && crValue(ctx.data.monsters.find(u.ref)?.cr ?? "30") <= destroy) { u.dead = true; u.hp = 0; log(s, `${u.name} crumbles to dust (Destroy Undead)!`, "death"); continue; }
+        if (rollSave(ctx, s, u, "wis", dc, { advantage: turnResist, label: `${u.name} WIS save vs Turn Undead` }).success) { impacts.push({ pos: { ...u.pos }, outcome: "saved" }); continue; }
+        if (destroy > 0 && crValue(ctx.data.monsters.find(u.ref)?.cr ?? "30") <= destroy) { u.dead = true; u.hp = 0; log(s, `${u.name} crumbles to dust (Destroy Undead)!`, "death"); impacts.push({ pos: { ...u.pos }, outcome: "killed" }); continue; }
         addCondition(u, { name: "frightened", sourceId: c.id, expiresRound: s.round + 10 });
         u.effects.push(`turned@${c.id}`);
         log(s, `${u.name} is turned and flees!`, "condition");
+        impacts.push({ pos: { ...u.pos }, outcome: "failed-save" });
       }
+      emitClassFx(s, c, "Turn Undead", "aura", { cells: areaCells(s.env, "sphere", c.pos, c.pos, 30), impacts, damageType: "radiant" });
       return;
     }
     case "bardic-inspiration": {
@@ -230,6 +241,7 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
       const t = target as Combatant;
       t.effects.push(`inspired:${tagValue(c, "inspire:") ?? "d6"}@${c.id}`);
       log(s, `${c.name} inspires ${t.name} (${tagValue(c, "inspire:")}).`, "info");
+      emitClassFx(s, c, "Bardic Inspiration", "buff", { target: t, outcome: "buffed" });
       return;
     }
     case "breath-weapon": {
@@ -245,7 +257,7 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
     useSaveAbility(ctx, s, c, id.slice("form-ability:".length), aim.point as Pos);
     return;
   }
-  if (useWildShapeFeature(ctx, s, c, id, r, aim)) return;
+  if (useWildShapeFeature(ctx, s, c, id, r, aim)) { emitClassFx(s, c, r.name, "shape"); return; }
   if (id.startsWith("opt-")) { useOptionFeature(ctx, s, c, id, aim.targetId); return; }
   const font = /^font-(slot|points)-(\d)$/.exec(id);
   if (font) {
@@ -260,9 +272,19 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
       c.uses["feat:Sorcery Points"] = left(c, "Sorcery Points") + lvl;
       log(s, `${c.name} melts a level ${lvl} slot into ${lvl} sorcery points.`, "spell");
     }
+    emitClassFx(s, c, "Font of Magic", "buff");
     return;
   }
   throw new Error(`unknown feature ${id}`);
+}
+
+/** Queues the AbilityFxEvent for a class feature: `from` the user, `to` the target (or the user). Pre: the feature has resolved. Post: one event; no randomness consumed. */
+function emitClassFx(s: CombatState, c: Combatant, name: string, category: AbilityFxCategory, o: { target?: Combatant; outcome?: FxImpact["outcome"]; cells?: Pos[]; impacts?: FxImpact[]; damageType?: string } = {}): void {
+  const to = o.target?.pos ?? c.pos;
+  emitFx({
+    kind: "ability", name, source: "class", category, from: { ...c.pos }, to: { ...to }, cells: (o.cells ?? []).map((p) => ({ ...p })),
+    impacts: o.impacts ?? (o.target && o.outcome ? [{ pos: { ...o.target.pos }, outcome: o.outcome }] : []), damageType: o.damageType ?? "", seed: hashSeed(`${name}|${s.round}|${c.id}`),
+  });
 }
 
 function toggleFlag(c: Combatant, f: string): void {

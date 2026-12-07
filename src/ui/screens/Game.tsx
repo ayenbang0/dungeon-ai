@@ -23,7 +23,12 @@ import { DiceTray, animatesWhenFast } from "../DiceTray.js";
 import { direction } from "../keys.js";
 import { MapView } from "../MapView.js";
 import { CombatSide, ExploreSide, GmPane, LogPane, TurnLine } from "../panels.js";
-import { DEFAULT_ZOOM, type Zoom, combatScene, exploreScene, partySees, sceneRows, stepZoom, viewportAround, zoomCols, zoomRows } from "../scene.js";
+import { DEFAULT_ZOOM, type Zoom, combatScene, exploreScene, partySees, renderScene, stepZoom, viewportAround, zoomCols, zoomPx, zoomRows } from "../scene.js";
+import { drainFx, clearFx } from "../../engine/fx.js";
+import { FxPlayer, ambientInputFor, paintFx } from "../fx/compose.js";
+import { ambientFrame } from "../fx/ambientFx.js";
+import { FX_TICK_MS } from "../fx/types.js";
+import { cloneBuf, toSegments } from "../pixel.js";
 import { useSvc } from "../services.js";
 import { type Color, clip } from "../theme.js";
 import { CommandBar } from "./CommandBar.js";
@@ -78,6 +83,9 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const flushRef = useRef<() => void>(() => undefined);
   const ended = useRef(false);
   const steps = useRef(0);
+  const fxRef = useRef(new FxPlayer());
+  /** Effect clock: bumps redraw only the overlay. */
+  const [fxTick, setFxTick] = useState(0);
   const diceIdle = dice.queue.length === 0;
 
   // ---------------------------------------------------------------- plumbing
@@ -134,6 +142,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
     const speed = svc.ui.dice;
     const shown = speed === "off" || viewRef.current === "gm" ? [] : speed === "fast" ? rolls.filter(animatesWhenFast) : rolls;
     if (shown.length > 0) setDice((d) => ({ queue: [...d.queue, ...shown], serial: d.serial }));
+    for (const e of drainFx()) fxRef.current.push(e);
     checkDeath();
     bump();
   }, [svc.ui.dice, checkDeath, bump]);
@@ -144,6 +153,18 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   }, []);
 
   const say2 = (text: string, color: Color = "gray"): void => setPrompt({ text, color });
+
+  // Effect clock: effects advance every FX_TICK_MS; the weather and light atmosphere redraws about 4 times a second.
+  useEffect(() => {
+    clearFx();
+    let n = 0;
+    const timer = setInterval(() => {
+      n++;
+      if (viewRef.current === "gm") { fxRef.current.clear(); return; }
+      if (fxRef.current.busy) { fxRef.current.advance(); setFxTick((t) => t + 1); } else if (n % 3 === 0) setFxTick((t) => t + 1);
+    }, FX_TICK_MS);
+    return () => clearInterval(timer);
+  }, []);
 
   // First frame of a new run: the GM opens the tale.
   useEffect(() => {
@@ -319,19 +340,32 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const me = s ? pcCombatant(s) : null;
   const myTurn = inCombat && awaitingPlayer(gs);
 
-  const { mapRows } = useMemo(() => {
+  const scene = useMemo(() => {
     if (inCombat && s) {
       const cur = currentActor(s);
       const base = combatScene(data, gs, cur.id, zoom);
       const focus = partySees(s, cur) ? cur.pos : (me ?? cur).pos;
       const vp = viewportAround(s.env, focus, viewW, viewH);
-      return { mapRows: sceneRows(base, vp) };
+      return { px: renderScene(base, vp), vp, env: s.env, visible: base.visible };
     }
     const base = exploreScene(data, gs, zoom);
-    const vp = viewportAround(gs.floor.layout.env, gs.floor.positions[0] as Pos, viewW, viewH);
-    return { mapRows: sceneRows(base, vp) };
+    const env = gs.floor.layout.env;
+    const vp = viewportAround(env, gs.floor.positions[0] as Pos, viewW, viewH);
+    return { px: renderScene(base, vp), vp, env, visible: base.visible };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ver, viewW, viewH, zoom, inCombat, myTurn, gs.depth]);
+
+  // Spell, ability and terrain animations plus the continuous atmosphere are painted over the memoized pixels, so only
+  // the cheap overlay is redone on each effect tick (never the scene composition).
+  const mapRows = useMemo(() => {
+    const ambient = ambientFrame(ambientInputFor(scene.env, scene.vp), fxTick);
+    const frames = [...fxRef.current.frames(), ambient];
+    if (frames.every((f) => f.cells.size === 0 && !f.wash)) return toSegments(scene.px);
+    const out = cloneBuf(scene.px);
+    paintFx(out, scene.vp, zoomPx(zoom), scene.visible, frames);
+    return toSegments(out);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [scene, fxTick]);
 
   // ---------------------------------------------------------------- sub-screens
 

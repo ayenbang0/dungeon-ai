@@ -18,9 +18,15 @@ import {
   type SightResult, type TerrainKind, computeLightField, coverBetween, distanceFeet, enterFeet, findPath, generateArena, parseSenses, perceives, posKey,
   propsAt, reachableCells, removeLight, samePos, setTerrain, spawnCells, terrainAt, weatherHindersRanged,
 } from "./environment.js";
-import type { Rng } from "./rng.js";
+import { emitFx } from "./fx.js";
+import { hashSeed, type Rng } from "./rng.js";
 import { SKILLS, XP_BY_CR, abilityMod, crValue } from "./tables.js";
 import { endStarryForm, endSymbiotic, formsOnCondition, formsTurnStart, revertWildShape, symbioticType } from "./wildshape.js";
+
+/** Catalogue kind whose bright and dim radii match `l` (falls back to a light spell). Pure. */
+export function lightKindOf(l: LightSource): LightKind {
+  return (Object.keys(LIGHT_RADII) as LightKind[]).find((k) => LIGHT_RADII[k].brightFeet === l.brightFeet && LIGHT_RADII[k].dimFeet === l.dimFeet) ?? "light-spell";
+}
 
 export type { Pos } from "./environment.js";
 export const distance = distanceFeet;
@@ -692,7 +698,11 @@ export function endConcentration(s: CombatState, c: Combatant, ended?: string): 
   if (!c.concentration) return;
   log(s, ended ?? `${c.name} loses concentration on ${c.concentration.spell}.`, "spell");
   c.effects = c.effects.filter((e) => !e.startsWith("rider:"));
-  for (const id of c.concentration.lights ?? []) removeLight(s.env, id);
+  for (const id of c.concentration.lights ?? []) {
+    const gone = s.env.lights.find((l) => l.id === id);
+    if (gone && !gone.magicalDarkness) emitFx({ kind: "light", pos: { ...gone.pos }, lightKind: lightKindOf(gone), on: false });
+    removeLight(s.env, id);
+  }
   for (const id of c.concentration.targets) {
     const t = s.combatants.find((x) => x.id === id);
     if (t) {
@@ -951,6 +961,17 @@ export function rollAndApplyDamage(ctx: Ctx, s: CombatState, attacker: Combatant
  * Nat 1 always misses; nat 20 always hits and crits. Cover raises AC; attacking from hiding grants advantage and reveals the attacker.
  */
 export function resolveAttack(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption): AttackResult {
+  const result = resolveAttackRoll(ctx, s, attacker, target, opt);
+  const down = target.dead || (target.kind === "monster" && target.hp <= 0);
+  emitFx({
+    kind: "ability", name: opt.name, source: "weapon", category: "strike", from: { ...attacker.pos }, to: { ...target.pos }, cells: [],
+    impacts: [{ pos: { ...target.pos }, outcome: !result.hit ? "miss" : down ? "killed" : "hit" }],
+    damageType: (opt.damage[0]?.type ?? "").toLowerCase(), seed: hashSeed(`${opt.name}|${s.round}|${attacker.id}|${target.id}`),
+  });
+  return result;
+}
+
+function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption): AttackResult {
   if (opt.kind !== "attack") throw new Error(`${opt.name} is not a single attack`);
   const blocked = attackBlockedReason(s, attacker, target, opt);
   if (blocked) throw new Error(blocked);
@@ -1233,7 +1254,18 @@ function smite(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant,
   const r = roll(expr, ctx.rng);
   const amount = halve ? Math.floor(r.total / 2) : r.total;
   log(s, `${attacker.name}'s blade blazes with radiance for ${amount}${note}!`, "hit", [{ kind: "damage", label: note ? "Divine Smite" : "Improved Divine Smite", sides: 8, dice: [...r.rolls], kept: [...r.rolls], modifier: 0, total: r.total, outcome: crit ? "crit" : "info" }]);
-  return applyDamage(ctx, s, target, amount, "radiant", { crit, magical: true, source: "Divine Smite" });
+  const dealt = applyDamage(ctx, s, target, amount, "radiant", { crit, magical: true, source: "Divine Smite" });
+  emitClassHit(s, attacker, target, "Divine Smite", "smite", "radiant");
+  return dealt;
+}
+
+/** Queues a class-source AbilityFxEvent for a damaging feature that just landed on `target`. Post: one event; no randomness consumed. */
+function emitClassHit(s: CombatState, attacker: Combatant, target: Combatant, name: string, category: "strike" | "smite", damageType: string): void {
+  emitFx({
+    kind: "ability", name, source: "class", category, from: { ...attacker.pos }, to: { ...target.pos }, cells: [],
+    impacts: [{ pos: { ...target.pos }, outcome: target.dead || (target.kind === "monster" && target.hp <= 0) ? "killed" : "hit" }],
+    damageType: damageType.toLowerCase(), seed: hashSeed(`${name}|${s.round}|${attacker.id}|${target.id}`),
+  });
 }
 
 /**
@@ -1247,8 +1279,9 @@ function stunningStrike(ctx: Ctx, s: CombatState, attacker: Combatant, target: C
   attacker.uses["feat:Ki"] = (attacker.uses["feat:Ki"] as number) - 1;
   const dc = Number(/^ki-dc:(\d+)/.exec(attacker.effects.find((e) => e.startsWith("ki-dc:")) ?? "")?.[1] ?? 10);
   log(s, `${attacker.name} attempts a Stunning Strike (1 ki).`, "info");
-  if (rollSave(ctx, s, target, "con", dc, { label: `${target.name} CON save vs Stunning Strike` }).success) return;
-  if (addCondition(target, { name: "stunned", sourceId: attacker.id, expiresRound: s.round + 1 })) log(s, `${target.name} is stunned!`, "condition");
+  const saved = rollSave(ctx, s, target, "con", dc, { label: `${target.name} CON save vs Stunning Strike` }).success;
+  if (!saved && addCondition(target, { name: "stunned", sourceId: attacker.id, expiresRound: s.round + 1 })) log(s, `${target.name} is stunned!`, "condition");
+  emitFx({ kind: "ability", name: "Stunning Strike", source: "class", category: "other", from: { ...attacker.pos }, to: { ...target.pos }, cells: [], impacts: [{ pos: { ...target.pos }, outcome: saved ? "saved" : "failed-save" }], damageType: "", seed: hashSeed(`Stunning Strike|${s.round}|${attacker.id}|${target.id}`) });
 }
 
 /** Rogue Sneak Attack: once per turn on a finesse/ranged hit with advantage, or with an able enemy of the target adjacent to it. */
@@ -1264,7 +1297,9 @@ function sneakAttack(ctx: Ctx, s: CombatState, attacker: Combatant, target: Comb
   const r = roll(expr, ctx.rng);
   const amount = halve ? Math.floor(r.total / 2) : r.total;
   log(s, `${attacker.name} lands a Sneak Attack for ${amount}!`, "hit", [{ kind: "damage", label: "Sneak Attack", sides: parseDice(expr).sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier, total: r.total, outcome: "crit" }]);
-  return applyDamage(ctx, s, target, amount, opt.damage[0]?.type ?? "piercing", { crit, magical: opt.magical, source: "Sneak Attack" });
+  const dealt = applyDamage(ctx, s, target, amount, opt.damage[0]?.type ?? "piercing", { crit, magical: opt.magical, source: "Sneak Attack" });
+  emitClassHit(s, attacker, target, "Sneak Attack", "strike", opt.damage[0]?.type ?? "piercing");
+  return dealt;
 }
 
 /** Applies rider effects parsed from `extra` text: "DC 13 CON saving throw or poisoned", "grappled (escape DC 12)", etc. */
@@ -1472,7 +1507,7 @@ export function moveTo(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, opts: 
       }
       if (stopped) break;
     }
-    if (terrainAt(s.env, cell) === "door-closed") { setTerrain(s.env, cell, "door-open"); log(s, `${c.name} opens a door.`, "move"); }
+    if (terrainAt(s.env, cell) === "door-closed") { setTerrain(s.env, cell, "door-open"); log(s, `${c.name} opens a door.`, "move"); emitFx({ kind: "terrain", cells: [{ ...cell }], from: "door-closed", to: "door-open", cause: "door opens", seed: hashSeed(`door|${posKey(cell)}`) }); }
     const feet = enterFeet(s.env, cell, { flying: c.flying, swims: c.swimSpeed > 0 || c.flying }) * mult;
     spent += feet;
     steps += 1;
@@ -1503,7 +1538,7 @@ export function relocate(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, opts
   let steps = 0;
   let stopped: string | undefined;
   for (const cell of (path as { cells: Pos[] }).cells) {
-    if (terrainAt(s.env, cell) === "door-closed") { setTerrain(s.env, cell, "door-open"); log(s, `${c.name} opens a door.`, "move"); }
+    if (terrainAt(s.env, cell) === "door-closed") { setTerrain(s.env, cell, "door-open"); log(s, `${c.name} opens a door.`, "move"); emitFx({ kind: "terrain", cells: [{ ...cell }], from: "door-closed", to: "door-open", cause: "door opens", seed: hashSeed(`door|${posKey(cell)}`) }); }
     spent += enterFeet(s.env, cell, { flying: c.flying, swims: c.swimSpeed > 0 || c.flying }) * mult;
     steps += 1;
     c.pos = { ...cell };
@@ -1544,9 +1579,23 @@ export function attackAction(ctx: Ctx, s: CombatState, c: Combatant, targetId: s
   return results;
 }
 
-export function dodge(s: CombatState, c: Combatant): void { assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; c.turn.dodging = true; log(s, `${c.name} takes the Dodge action.`, "info"); }
-export function dash(s: CombatState, c: Combatant): void { assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; c.turn.movement += effectiveSpeed(c); log(s, `${c.name} dashes.`, "move"); }
-export function disengage(s: CombatState, c: Combatant): void { assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; c.turn.disengaged = true; log(s, `${c.name} disengages.`, "move"); }
+export function dodge(s: CombatState, c: Combatant): void {
+  assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; c.turn.dodging = true; log(s, `${c.name} takes the Dodge action.`, "info");
+  emitMoveFx(s, c, "Dodge", "defend");
+}
+export function dash(s: CombatState, c: Combatant): void {
+  assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; c.turn.movement += effectiveSpeed(c); log(s, `${c.name} dashes.`, "move");
+  emitMoveFx(s, c, "Dash", "move");
+}
+export function disengage(s: CombatState, c: Combatant): void {
+  assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; c.turn.disengaged = true; log(s, `${c.name} disengages.`, "move");
+  emitMoveFx(s, c, "Disengage", "move");
+}
+
+/** Emits the self-targeted ability event for dodge/dash/disengage. Pre: `c` just took the action. Post: one AbilityFxEvent queued. */
+function emitMoveFx(s: CombatState, c: Combatant, name: string, category: "move" | "defend"): void {
+  emitFx({ kind: "ability", name, source: c.kind === "monster" ? "monster" : "class", category, from: { ...c.pos }, to: { ...c.pos }, cells: [], impacts: [], damageType: "", seed: hashSeed(`${name}|${s.round}|${c.id}`) });
+}
 export function help(s: CombatState, c: Combatant, allyId: string): void { assertTurn(s, c); need(c.turn.action, "no action left"); const a = byId(s, allyId); c.turn.action = false; a.turn.helpedBy = c.id; log(s, `${c.name} helps ${a.name}.`, "info"); }
 export function standUp(s: CombatState, c: Combatant): void { assertTurn(s, c); need(hasCondition(c, "prone"), "not prone"); const cost = Math.floor(c.speed / 2); need(c.turn.movement >= cost, "not enough movement"); c.turn.movement -= cost; removeCondition(c, "prone"); log(s, `${c.name} stands up.`, "move"); }
 
@@ -1557,6 +1606,7 @@ export function toggleLight(s: CombatState, c: Combatant): void {
   const l = c.light as { kind: LightKind; lit: boolean };
   l.lit = !l.lit;
   log(s, `${c.name} ${l.lit ? "lights" : "snuffs"} a ${l.kind}.`, "info");
+  emitFx({ kind: "light", pos: { ...c.pos }, lightKind: l.kind, on: l.lit });
 }
 
 /**

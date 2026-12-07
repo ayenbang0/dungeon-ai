@@ -14,6 +14,8 @@ import {
   log, parseRangeFeet, rollAndApplyDamage, rollSave, saveDamage, assertTurn, isRaging, type RollEvent, creatureType,
 } from "./combat.js";
 import { type AreaShape, FEET_PER_CELL, type Pos, addLight, areaCells, hasLineOfSight, lightOf, paintArea, posKey, samePos, type TerrainKind, inBounds, setTerrain, terrainAt, COVER_AC } from "./environment.js";
+import { type FxImpact, type SpellFxEvent, emitFx } from "./fx.js";
+import { hashSeed } from "./rng.js";
 import { parseDice, roll, rollD20 } from "./dice.js";
 import { riderSpec, riderTag } from "./riders.js";
 import { abilityMod } from "./tables.js";
@@ -235,13 +237,16 @@ function castLightSpell(ctx: Ctx, s: CombatState, caster: Combatant, spell: Spel
       if (r.success) return true;
     }
     target.light = { kind: "light-spell", lit: true };
+    emitFx({ kind: "light", pos: { ...target.pos }, lightKind: "light-spell", on: true });
     log(s, `${target.name} glows with bright light.`, "spell");
     return true;
   }
   const point = req.point ?? t.targets[0]?.pos ?? caster.pos;
-  if (name === "daylight") { addLight(s.env, lightOf("daylight", id, point)); log(s, `A sphere of daylight blazes at ${posKey(point)}.`, "spell"); return true; }
+  if (name === "daylight") { addLight(s.env, lightOf("daylight", id, point)); emitFx({ kind: "light", pos: { ...point }, lightKind: "daylight", on: true }); log(s, `A sphere of daylight blazes at ${posKey(point)}.`, "spell"); return true; }
   if (name === "dancing lights" || name === "continual flame") {
-    addLight(s.env, lightOf(name === "continual flame" ? "torch" : "light-spell", id, point));
+    const kind = name === "continual flame" ? "torch" : "light-spell";
+    addLight(s.env, lightOf(kind, id, point));
+    emitFx({ kind: "light", pos: { ...point }, lightKind: kind, on: true });
     if (spell.concentration) caster.concentration = { spell: spell.name, targets: [], lights: [id] };
     log(s, `${spell.name}: light kindles at ${posKey(point)}.`, "spell");
     return true;
@@ -399,6 +404,31 @@ function buffEffect(caster: Combatant, target: Combatant, spell: Spell): boolean
 }
 
 /**
+ * Queues the SpellFxEvent for a resolved cast. Pre: the cast has fully resolved. Post: one event; consumes no randomness.
+ * Outcome per creature: the recorded one, else inferred from hit points (dead => killed, lost hp => hit, otherwise miss when it had a damage type, buffed when not).
+ */
+function emitSpellFx(
+  s: CombatState, caster: Combatant, spell: Spell, t: Targeting, req: CastRequest,
+  r: { slotLevel: number; damageType: string; heals: boolean; hpBefore: ReadonlyMap<string, number>; outcomes: ReadonlyMap<string, FxImpact["outcome"]> },
+): void {
+  const range = spell.range.toLowerCase();
+  const shape: SpellFxEvent["shape"] = t.area ? t.area.shape : range.startsWith("touch") ? "touch" : t.targets.length === 0 || t.targets.every((x) => x.id === caster.id) ? "self" : "ray";
+  const to = shape === "self" ? caster.pos : req.point ?? t.targets[0]?.pos ?? caster.pos;
+  const impacts: FxImpact[] = t.targets.map((x) => {
+    const recorded = r.outcomes.get(x.id);
+    const down = x.dead || x.hp <= 0;
+    const outcome: FxImpact["outcome"] = down && !r.heals ? "killed"
+      : recorded ?? (r.damageType === "" ? "buffed" : x.hp < (r.hpBefore.get(x.id) ?? x.hp) ? "hit" : "miss");
+    return { pos: { ...x.pos }, outcome };
+  });
+  emitFx({
+    kind: "spell", spell: spell.name, school: spell.school.toLowerCase(), level: r.slotLevel, from: { ...caster.pos }, to: { ...to }, shape,
+    cells: t.area ? t.cells.map((c) => ({ ...c })) : [], impacts, damageType: r.damageType.toLowerCase(), heals: r.heals,
+    seed: hashSeed(`${spell.name}|${s.round}|${caster.id}|${t.targets.length}`),
+  });
+}
+
+/**
  * Casts a spell in combat. Pre: it is the caster's turn (or the spell is a reaction), the spell is on the caster's spell list,
  * resources are available, and targets are legal; otherwise throws an Error describing why, spending nothing.
  * Post: action/bonus/reaction and slot (or per-day use) spent; effects applied; concentration tracked (a new concentration spell ends the old).
@@ -460,6 +490,7 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
     caster.effects.push(riderTag(spell.name, slotLevel, dc));
     if (spell.name.toLowerCase() === "zephyr strike") caster.turn.disengaged = true;
     log(s, `${caster.name}'s next ${riderSpec(spell.name)?.weapon === "ranged" ? "ranged " : riderSpec(spell.name)?.weapon === "melee" ? "melee " : ""}weapon hit will carry ${spell.name}.`, "spell");
+    emitSpellFx(s, caster, spell, targeting, req, { slotLevel, damageType: "", heals: false, hpBefore: new Map(), outcomes: new Map() });
     return { spell: spell.name, slotUsed, affected: [], narrativeOnly: false };
   }
   const hostileTargets = targeting.targets;
@@ -468,6 +499,9 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
   const parts = scaledDamage(spell, slotLevel, caster.level).map((p) => (mc.transmute && TRANSMUTABLE.has(p.type) ? { ...p, type: mc.transmute } : p));
   const rounds = extendedRounds(durationRounds(spell.duration), chosen);
   let narrativeOnly = false;
+  let heals = false;
+  const outcomes = new Map<string, FxImpact["outcome"]>();
+  const hpBefore = new Map(hostileTargets.map((t) => [t.id, t.hp] as const));
 
   const handledLight = castLightSpell(ctx, s, caster, spell, targeting, req);
   const terrain = SPELL_TERRAIN[spell.name.toLowerCase()];
@@ -483,10 +517,16 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
     affected.push(t.id);
   }
   else if (terrain && targeting.area) {
-    for (const c of targeting.cells) if (terrain !== "wall" || !s.combatants.some((x) => alive(x) && samePos(x.pos, c))) { if (terrainAt(s.env, c) !== "wall") setTerrain(s.env, c, terrain); }
+    const changed: Pos[] = [];
+    const priors = new Set<TerrainKind>();
+    for (const c of targeting.cells) if (terrain !== "wall" || !s.combatants.some((x) => alive(x) && samePos(x.pos, c))) {
+      const prior = terrainAt(s.env, c);
+      if (prior !== "wall") { setTerrain(s.env, c, terrain); changed.push({ ...c }); priors.add(prior); }
+    }
     log(s, `The ground changes: ${spell.name} covers ${targeting.cells.length} cells.`, "spell");
+    if (changed.length > 0) emitFx({ kind: "terrain", cells: changed, from: priors.size === 1 ? ([...priors][0] as TerrainKind) : "mixed", to: terrain, cause: `spell:${spell.name}`, seed: hashSeed(`${spell.name}|${s.round}|${caster.id}|terrain`) });
   } else if (m.attack) {
-    for (const t of hostileTargets) { castAttackRoll(ctx, s, caster, t, spell, parts, mc); affected.push(t.id); }
+    for (const t of hostileTargets) { outcomes.set(t.id, castAttackRoll(ctx, s, caster, t, spell, parts, mc) ? "hit" : "miss"); affected.push(t.id); }
     if (parts.length === 0) narrativeOnly = true;
   } else if (m.save) {
     const dc = caster.spellDc ?? 8 + caster.proficiency + abilityMod(caster.abilities[caster.spellAbility ?? "int"]);
@@ -503,6 +543,7 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
         r = { success: true };
       } else r = rollSave(ctx, s, t, m.save as Ability, dc, { magic: true, coverFrom: targeting.area ? targeting.origin : undefined, label: `${t.name} ${(m.save as string).toUpperCase()} save vs ${spell.name}`, against: [...(cond ? [cond] : []), ...rolled.map((d) => d.type)], ...(mc.heightened === t.id ? { disadvantage: true } : {}) });
       affected.push(t.id);
+      outcomes.set(t.id, r.success ? "saved" : "failed-save");
       for (const d of rolled) {
         const amount = saveDamage(t, m.save as Ability, r.success, d.total.total, half);
         if (amount > 0) {
@@ -521,25 +562,29 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
   } else if (m.healing) {
     const healDice = scaleHealing(spell, slotLevel, m.healing);
     const mod = spell.level > 0 && parseDice(healDice).sides > 0 ? abilityMod(caster.abilities[caster.spellAbility ?? "wis"]) : 0;
+    heals = true;
     for (const t of hostileTargets) {
       const r = roll(healDice, ctx.rng);
       const amount = r.total + mod;
       const sides = parseDice(healDice).sides;
       log(s, `${spell.name} restores ${amount} HP to ${t.name}.`, "heal", sides > 0 ? [{ kind: "damage", label: `${spell.name} healing`, sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier + mod, total: amount, outcome: "info" }] : undefined);
       healCombatant(s, t, amount);
+      outcomes.set(t.id, "healed");
       affected.push(t.id);
     }
     if (slotUsed !== null && hostileTargets.length > 0) chaliceHeal(ctx, s, caster);
   } else {
     const buffed = hostileTargets.filter((t) => buffEffect(caster, t, spell));
     if (buffed.length > 0) {
-      for (const t of buffed) { affected.push(t.id); caster.concentration?.targets.push(t.id); }
+      for (const t of buffed) { affected.push(t.id); outcomes.set(t.id, "buffed"); caster.concentration?.targets.push(t.id); }
       log(s, `${spell.name} takes hold on ${buffed.map((t) => t.name).join(", ")}.`, "spell");
     } else if (/invisib/i.test(spell.name)) {
       for (const t of hostileTargets) { addCondition(t, { name: "invisible", sourceId: caster.id, ...(rounds !== undefined ? { expiresRound: s.round + rounds } : {}) }); affected.push(t.id); caster.concentration?.targets.push(t.id); }
     } else narrativeOnly = true;
   }
   for (const id of affected) if (spell.concentration && caster.concentration && !caster.concentration.targets.includes(id) && id !== caster.id) caster.concentration.targets.push(id);
+  const fxDamage = parts[0]?.type ?? MULTI_PROJECTILE[spell.name.toLowerCase()]?.type ?? (spell.name.toLowerCase() === "eldritch blast" ? "force" : "");
+  emitSpellFx(s, caster, spell, targeting, req, { slotLevel: slotUsed ?? spell.level, damageType: fxDamage, heals, hpBefore, outcomes });
   return { spell: spell.name, slotUsed, affected: [...new Set(affected)], narrativeOnly, ...(narrativeOnly ? { note: spell.summary } : {}) };
 }
 

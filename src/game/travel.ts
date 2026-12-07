@@ -5,13 +5,20 @@
  */
 import { characterSenses } from "../engine/combat.js";
 import type { GameData } from "../engine/data.js";
-import type { Pos } from "../engine/environment.js";
+import type { Environment, Pos } from "../engine/environment.js";
+import { emitFx } from "../engine/fx.js";
 import { cellsAround, npcCells } from "./cells.js";
 import { makeFloor } from "./floor.js";
 import { chapterFor, discoverLandmarks, markExplored, passTime, toggleLight, withRng } from "./explore.js";
 import { type GameState, type Landmark, pc, say, siteLandmark } from "./state.js";
 import { dungeonAt, portalPartner } from "./world.js";
 
+
+/** Emits weather/ambient FxEvents for what differs between two floors' environments. Post: 0-2 events. */
+function emitEnvChange(from: Environment, to: Environment): void {
+  if (from.weather !== to.weather) emitFx({ kind: "weather", from: from.weather, to: to.weather });
+  if (from.ambient !== to.ambient) emitFx({ kind: "ambient", from: from.ambient, to: to.ambient });
+}
 const sameCell = (a: Pos, b: Pos): boolean => a.x === b.x && a.y === b.y;
 
 /** Distinct free cells for the whole party around `center` on the current floor. */
@@ -46,6 +53,7 @@ export function descend(data: GameData, g: GameState): string | null {
     g.finalDepth = info.floors;
     g.bossName = info.bossName;
   }
+  const prevEnv = g.floor.layout.env;
   g.depth += 1;
   const lair = g.depth === g.finalDepth && !(info?.cleared ?? false);
   const main = info?.main ?? true;
@@ -56,6 +64,7 @@ export function descend(data: GameData, g: GameState): string | null {
     ...(theme ? { theme } : {}),
     ...(main && g.campaign ? { campaignId: g.campaign.id, finalDepth: g.finalDepth } : {}),
   }));
+  emitEnvChange(prevEnv, g.floor.layout.env);
   passTime(data, g, 60);
   g.turn += 1;
   const where = site?.name ?? g.site ?? "the dungeon";
@@ -80,6 +89,7 @@ export function ascend(data: GameData, g: GameState): string | null {
   if (!site || !surface) return "There is no way up from here.";
   if (!sameCell(g.floor.positions[0] as Pos, g.floor.layout.start)) return "You need to stand on the arrival stairs (<).";
   const climbed = g.depth;
+  const prevEnv = g.floor.layout.env;
   g.floor = surface;
   delete g.surface;
   delete g.site;
@@ -87,6 +97,7 @@ export function ascend(data: GameData, g: GameState): string | null {
   const main = mainDungeon(surface)?.dungeon;
   if (main) { g.finalDepth = main.floors; g.bossName = main.bossName; }
   g.floor.positions = partyCellsAround(g, site.pos);
+  emitEnvChange(prevEnv, g.floor.layout.env);
   passTime(data, g, climbed * 600);
   g.turn += 1;
   say(g, `You climb out of ${site.name} into the open air.`, "info");

@@ -127,6 +127,8 @@ const BLACK = 0x000000;
 
 const luma = (c: number): number => 0.299 * ((c >> 16) & 255) + 0.587 * ((c >> 8) & 255) + 0.114 * (c & 255);
 
+const ALWAYS = (): boolean => true;
+
 /** Mean colour of the `pick`ed pixels of an 8x8 cell block (x0..x0+n, y0..y0+n); black when none. */
 function meanBlock(b: PixelBuf, x0: number, y0: number, n: number, pick: (i: number) => boolean): number {
   let r = 0, g = 0, bl = 0, count = 0;
@@ -139,12 +141,41 @@ function meanBlock(b: PixelBuf, x0: number, y0: number, n: number, pick: (i: num
   return count === 0 ? BLACK : (Math.round(r / count) << 16) | (Math.round(g / count) << 8) | Math.round(bl / count);
 }
 
+/** Shrunk bare-terrain cells by terrain sprite, indexed by light state and size. */
+const PLAIN_SHRUNK = new WeakMap<PixelBuf, (PixelBuf | undefined)[]>();
+
 /**
  * A cell shrunk to `px` x `px` (px 2 or 1) by averaging. What stands on the terrain (creatures, loot, stairs...) is averaged on its
  * own, without its dark outline, so a hero stays a bright dot instead of dissolving into the grass. Unknown cells are black.
  */
+/* shrinkCell: see above. */
 function shrinkCell(s: SceneInput, x: number, y: number, px: 1 | 2): PixelBuf {
+  const k = posKey({ x, y });
+  const marked = s.remembered.has(k) || s.live.has(k) || (s.mark?.x === x && s.mark.y === y) || (s.cursor?.x === x && s.cursor.y === y);
+  if (marked || s.highlight?.get(k) !== undefined) return shrinkCellUncached(s, x, y, px);
+  // Bare terrain: the result depends only on the terrain sprite and how it is lit, so it is computed once per (sprite, light state, size).
+  const seen = s.visible.has(k);
+  if (!seen && !s.explored({ x, y })) return newBuf(px, px, BLACK);
+  const light = seen ? lightAt(s.field, { x, y }) : "memory";
+  const state = light === "memory" ? 1 : light === "dim" ? 2 : light === "dark" ? 3 : 0;
+  const sprite = terrainBuf(terrainAt(s.env, { x, y }), s.env.theme, x, y);
+  let slots = PLAIN_SHRUNK.get(sprite);
+  if (!slots) { slots = []; PLAIN_SHRUNK.set(sprite, slots); }
+  const slot = state * 2 + (px - 1);
+  return (slots[slot] ??= shrinkCellUncached(s, x, y, px));
+}
+
+function shrinkCellUncached(s: SceneInput, x: number, y: number, px: 1 | 2): PixelBuf {
+  const k = posKey({ x, y });
+  const marked = s.remembered.has(k) || s.live.has(k) || (s.mark?.x === x && s.mark.y === y) || (s.cursor?.x === x && s.cursor.y === y);
   const cell = composeCell(s, x, y);
+  if (!marked) {
+    // Nothing stands here, so the cell equals the bare terrain: plain block means (unknown cells are transparent, hence black).
+    const plain = newBuf(px, px, BLACK);
+    const m = 8 / px;
+    for (let by = 0; by < px; by++) for (let bx = 0; bx < px; bx++) plain.px[by * px + bx] = meanBlock(cell, bx * m, by * m, m, ALWAYS);
+    return plain;
+  }
   const base = composeCell(s, x, y, false);
   const out = newBuf(px, px, BLACK);
   const n = 8 / px;
