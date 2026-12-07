@@ -18,7 +18,7 @@ const COMBAT: [string, string][] = [
 ];
 const GM: [string, string][] = [
   ["Act (default)", "\"I search the room\", \"walk to the tavern\", \"go to the stairs\", \"I rest for the night\", \"I light a torch\""],
-  ["Tab", "switch between acting and asking the GM a question"], ["/help", "instant book lookups (/spell, /monster...) with no AI"],
+  ["Tab", "switch between acting and asking the GM a question"], ["/command", "instant book lookups (/spell, /monster, /me...) with no AI; press / on any screen to open the command line"], ["/help", "lists every command (only works in the GM chat)"],
   ["Esc", "leave the chat (z and x type letters in the text field)"],
 ];
 const DICE: [string, string][] = [["space", "skip the current roll"], ["Esc / Enter", "skip all queued rolls"]];

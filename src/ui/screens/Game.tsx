@@ -6,7 +6,7 @@
  * dice tray is idle (also while the chat is open), so every roll is seen before the next one happens.
  */
 import { Box, Text, useWindowSize, type Key } from "ink";
-import { type ReactNode, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { type ReactNode, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { type CombatState, alive, currentActor, moveTo } from "../../engine/combat.js";
 import type { RollEvent } from "../../engine/combat.js";
 import type { Pos } from "../../engine/environment.js";
@@ -15,9 +15,10 @@ import {
 } from "../../game/battle.js";
 import { partyInDarkness, passTime, step } from "../../game/explore.js";
 import { type GameState, deleteSave, pc, saveGame, say } from "../../game/state.js";
+import { runDmCommand } from "../../gm/dmCommands.js";
 import type { NarrationEvent } from "../../gm/narrator.js";
 import { newMemoryId, recordDeath } from "../../memory/index.js";
-import { useKeys, Keys, Panel } from "../components.js";
+import { SuspendContext, useKeys, Keys, Panel } from "../components.js";
 import { DiceTray, animatesWhenFast } from "../DiceTray.js";
 import { direction } from "../keys.js";
 import { MapView } from "../MapView.js";
@@ -25,6 +26,7 @@ import { CombatSide, ExploreSide, GmPane, LogPane, TurnLine } from "../panels.js
 import { combatScene, exploreScene, partySees, sceneRows, viewportAround, zoomCols, zoomFor, zoomRows } from "../scene.js";
 import { useSvc } from "../services.js";
 import { type Color, clip } from "../theme.js";
+import { CommandBar } from "./CommandBar.js";
 import { EndScreen, ReportScreen } from "./End.js";
 import { GmChat } from "./GmChat.js";
 import { HelpScreen } from "./Help.js";
@@ -50,7 +52,7 @@ export interface GameApi {
 const AUTOSAVE_STEPS = 10;
 
 /** The one-line key hint shown under the map. */
-const KEY_HINT = "WASD move  Enter/Z talk to the GM (attack, cast, rest, travel...)  X back";
+const KEY_HINT = "WASD move  Enter/Z talk to the GM (attack, cast, rest, travel...)  / command  X back";
 
 export function Game(props: { initial: GameState; fresh: boolean; onExit: () => void }): ReactNode {
   const svc = useSvc();
@@ -67,6 +69,9 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const [prompt, setPrompt] = useState<{ text: string; color: Color } | null>(null);
   const [confirm, setConfirm] = useState<{ dx: number; dy: number; label: string } | null>(null);
   const [report, setReport] = useState<CombatReport | null>(null);
+  /** The anywhere `/command` line is open (it covers whatever screen is showing). */
+  const [cmdOpen, setCmdOpen] = useState(false);
+  const outerSuspended = useContext(SuspendContext);
   const viewRef = useRef<View>("main");
   viewRef.current = view;
   const flushRef = useRef<() => void>(() => undefined);
@@ -226,7 +231,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
    * that open the GM chat (Enter/Z, g, /, t). Pre: not in a text field. Post: true when the key was consumed. Throws: never.
    */
   const commonKey = (input: string, key: Key): boolean => {
-    if (key.return || input === "g" || input === "/" || input === "t") { setView("gm"); return true; }
+    if (key.return || input === "g" || input === "t") { setView("gm"); return true; }
     if (input === "i") { setView("inventory"); return true; }
     if (input === "b") { setView("spells"); return true; }
     if (input === "C") { setView("sheet"); return true; }
@@ -280,7 +285,10 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   };
 
 
-  const inputActive = view === "main" && (diceIdle || svc.ui.dice === "off") && !ended.current;
+  // "/" opens the command line on every screen except the GM chat (it has its own) and the run-ending ones.
+  useKeys((input) => { if (input === "/") setCmdOpen(true); }, { isActive: !cmdOpen && view !== "gm" && view !== "end" && view !== "report" && !ended.current, raw: true });
+
+  const inputActive = view === "main" && !cmdOpen && (diceIdle || svc.ui.dice === "off") && !ended.current;
   useKeys((input, key) => {
     if (gs.phase === "explore") exploreKey(input, key);
     else if (gs.phase === "combat" && gs.combat) combatKey(input, key);
@@ -323,12 +331,24 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const api: GameApi = {
     gs, flush, close: () => { setView("main"); flush(); }, narrate, gmPending: gmPending > 0, gmError, exit: () => { save(); props.onExit(); },
   };
-  if (view === "inventory") return <Inventory api={api} />;
-  if (view === "spells") return <Spellbook api={api} />;
-  if (view === "sheet") return <Sheet api={api} />;
+  /** Keeps `screen` mounted (state intact) but hidden and key-silent while the command line is open over it. */
+  const withCommandBar = (screen: ReactNode): ReactNode => (
+    <>
+      <SuspendContext.Provider value={outerSuspended || cmdOpen}>
+        <Box flexDirection="column" display={cmdOpen ? "none" : "flex"}>{screen}</Box>
+      </SuspendContext.Provider>
+      {cmdOpen ? (
+        <CommandBar data={data} gs={gs} g={g} flush={flush} onClose={() => { setCmdOpen(false); flush(); }}
+          onHelp={() => { setCmdOpen(false); say(gs, "> /help", "gm"); for (const l of runDmCommand(data, gs, "/help")?.lines ?? []) say(gs, l, "gm"); setView("gm"); flush(); }} />
+      ) : null}
+    </>
+  );
+  if (view === "inventory") return withCommandBar(<Inventory api={api} />);
+  if (view === "spells") return withCommandBar(<Spellbook api={api} />);
+  if (view === "sheet") return withCommandBar(<Sheet api={api} />);
   if (view === "gm") return <GmChat api={api} />;
-  if (view === "help") return <HelpScreen onClose={() => setView("main")} />;
-  if (view === "levelup") return <LevelUp api={api} />;
+  if (view === "help") return withCommandBar(<HelpScreen onClose={() => setView("main")} />);
+  if (view === "levelup") return withCommandBar(<LevelUp api={api} />);
   if (view === "report" && report) return <ReportScreen report={report} onClose={closeReport} gs={gs} />;
   if (view === "end") return <EndScreen api={api} onExit={props.onExit} />;
 
@@ -359,7 +379,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const place = gs.depth === 0 ? "Surface" : `${gs.site ?? "Floor"} ${gs.depth}`;
   const title = inCombat ? `Battle - ${place.toLowerCase()}` : `${place}${gs.depth > 0 && gs.depth === gs.finalDepth ? " (lair)" : ""}`;
 
-  return (
+  return withCommandBar(
     <Box flexDirection="column" width={W} height={H}>
       <Box flexDirection="row" height={mapH}>
         <Panel title={title} g={g} width={mapW} height={mapH} color={inCombat ? "red" : "gray"}>
@@ -386,7 +406,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
           </>
         )}
       </Box>
-    </Box>
+    </Box>,
   );
 }
 

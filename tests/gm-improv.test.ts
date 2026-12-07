@@ -6,6 +6,7 @@ import type { CompletionResult, GmProvider } from "../src/ai/index.js";
 import { loadGameData } from "../src/engine/data.js";
 import { slotsRemaining } from "../src/engine/character.js";
 import { alive } from "../src/engine/combat.js";
+import { distanceFeet } from "../src/engine/environment.js";
 import { awaitingPlayer, runOtherTurn, startFloorCombat } from "../src/game/battle.js";
 import { IMPROV_TOOLS, runImprovTool } from "../src/game/improv.js";
 import { newGame } from "../src/game/newgame.js";
@@ -74,8 +75,8 @@ function needFight(): GameState {
 
 describe("improv tools", () => {
   // If this fails: the GM's tool surface drifted from the contract (names or count changed).
-  it("exposes the five adjudication tools", () => {
-    expect(IMPROV_TOOLS.map((t) => t.name)).toEqual(["roll_check", "cast_spell", "foe_save", "deal_damage", "apply_condition"]);
+  it("exposes the six adjudication tools", () => {
+    expect(IMPROV_TOOLS.map((t) => t.name)).toEqual(["roll_check", "cast_spell", "foe_save", "deal_damage", "apply_condition", "move_foe"]);
   });
 
   // If this fails: cantrips wrongly consume spell slots.
@@ -157,6 +158,53 @@ describe("improv tools", () => {
     expect(res.error).toBeUndefined();
     const afflicted = g.combat?.combatants.find((c) => c.id === foe.id);
     expect(afflicted?.conditions.some((x) => x.name === "prone")).toBe(true);
+  });
+
+  // If this fails: the GM cannot reposition an enemy, or a GM move exceeds the creature's speed.
+  it("move_foe in a fight moves the foe toward the hero, never past its speed, without using its turn", () => {
+    const g = needFight();
+    const foe = livingFoe(g);
+    const hero = g.combat?.combatants.find((c) => c.side === "party" && alive(c));
+    if (!hero) throw new Error("no hero (test setup)");
+    const before = { ...foe.pos };
+    const movementBefore = foe.turn.movement;
+    const res = JSON.parse(runImprovTool(data, g, { id: "m1", name: "move_foe", arguments: { target: targetFor(g, foe.name, foe.id), toward: "hero", reason: "charges" } }));
+    expect(res.error).toBeUndefined();
+    expect(distanceFeet(before, foe.pos)).toBeLessThanOrEqual(res.feet);
+    expect(res.feet).toBeLessThanOrEqual(foe.speed);
+    expect(distanceFeet(foe.pos, hero.pos)).toBeLessThan(distanceFeet(before, hero.pos));
+    expect(foe.turn.movement).toBe(movementBefore);
+  });
+
+  // If this fails: the GM can drag an enemy through a wall or onto an occupied cell.
+  it("move_foe never lands on an occupied cell", () => {
+    const g = needFight();
+    const foe = livingFoe(g);
+    const target = targetFor(g, foe.name, foe.id);
+    for (const dir of ["left", "right", "up", "down"]) runImprovTool(data, g, { id: "m2", name: "move_foe", arguments: { target, direction: dir, feet: 60 } });
+    const here = (g.combat?.combatants ?? []).filter((c) => alive(c) && c.pos.x === foe.pos.x && c.pos.y === foe.pos.y);
+    expect(here.map((c) => c.id)).toEqual([foe.id]);
+  });
+
+  // If this fails: bad model input crashes the tool loop instead of returning an error.
+  it("move_foe rejects a missing destination and an unknown target", () => {
+    const g = needFight();
+    const foe = livingFoe(g);
+    expect(JSON.parse(runImprovTool(data, g, { id: "m3", name: "move_foe", arguments: { target: foe.id } })).error).toMatch(/direction/);
+    expect(JSON.parse(runImprovTool(data, g, { id: "m4", name: "move_foe", arguments: { target: "zzzz", direction: "left", feet: 10 } })).error).toBeDefined();
+  });
+
+  // If this fails: unfought monsters on the open floor cannot be repositioned by the GM.
+  it("move_foe repositions an unfought encounter monster on the floor within 30 ft", () => {
+    const g = wizard("improv-explore");
+    const enc = g.floor.encounters.find((e) => !e.cleared && e.foes.length > 0);
+    if (!enc) throw new Error("no encounter (test setup)");
+    const foe = enc.foes[0] as { name: string; pos: { x: number; y: number } };
+    const before = { ...foe.pos };
+    const res = JSON.parse(runImprovTool(data, g, { id: "m5", name: "move_foe", arguments: { target: foe.name, toward: `${g.floor.positions[0]?.x},${g.floor.positions[0]?.y}`, feet: 60 } }));
+    expect(res.error).toBeUndefined();
+    expect(distanceFeet(before, foe.pos)).toBeLessThanOrEqual(30);
+    expect(`${foe.pos.x},${foe.pos.y}`).toBe(res.to);
   });
 });
 

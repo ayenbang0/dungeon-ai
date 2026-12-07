@@ -1486,6 +1486,35 @@ export function moveTo(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, opts: 
   return { feet: spent, steps, stoppedBecause: stopped };
 }
 
+/**
+ * Game-master relocation: walks `c` along the cheapest path toward `dest` within its full speed, ignoring turn order and its
+ * movement budget and provoking no opportunity attacks (the GM orders a retreat, a charge or a creature stepping aside).
+ * Terrain costs, walls, creatures, doors and entry effects still apply; hazards are avoided unless `allowHazards`.
+ * Pre: `c` is alive and not incapacitated; `dest` is on the battlefield and free. Post: `c.pos` updated, the move logged.
+ * Throws: Error when the creature cannot move or `dest` is unreachable within its speed.
+ */
+export function relocate(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, opts: { allowHazards?: boolean } = {}): MoveResult {
+  need(alive(c) && !isIncapacitated(c), `${c.name} cannot move`);
+  need(dest.x >= 0 && dest.y >= 0 && dest.x < s.env.width && dest.y < s.env.height, "destination outside the battlefield");
+  const mult = hasCondition(c, "prone") ? 2 : 1;
+  const path = findPath(s.env, c.pos, dest, pathOptions(s, c, Math.floor(effectiveSpeed(c) / mult), !opts.allowHazards));
+  need(path !== null, `${c.name} cannot reach ${posKey(dest)} within ${effectiveSpeed(c)} ft`);
+  let spent = 0;
+  let steps = 0;
+  let stopped: string | undefined;
+  for (const cell of (path as { cells: Pos[] }).cells) {
+    if (terrainAt(s.env, cell) === "door-closed") { setTerrain(s.env, cell, "door-open"); log(s, `${c.name} opens a door.`, "move"); }
+    spent += enterFeet(s.env, cell, { flying: c.flying, swims: c.swimSpeed > 0 || c.flying }) * mult;
+    steps += 1;
+    c.pos = { ...cell };
+    applyEnterEffects(ctx, s, c);
+    if (c.dead || c.hp <= 0) { stopped = "downed by terrain"; break; }
+    if (hasCondition(c, "restrained")) { stopped = "restrained"; break; }
+  }
+  if (spent > 0) { delete c.hiddenStealth; log(s, `${c.name} moves ${spent} ft${stopped ? ` and stops (${stopped})` : ""}.`, "move"); }
+  return { feet: spent, steps, stoppedBecause: stopped };
+}
+
 /** Attack action: resolves `optionName` (or its multiattack plan) against the target; spends the action. Throws if out of range or blocked. */
 export function attackAction(ctx: Ctx, s: CombatState, c: Combatant, targetId: string, optionName: string): AttackResult[] {
   assertTurn(s, c);

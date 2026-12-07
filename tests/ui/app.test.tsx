@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { render } from "ink-testing-library";
 import { afterEach, beforeAll, describe, expect, it } from "vitest";
 import { type GameData, loadGameData } from "../../src/engine/data.js";
+import { DM_COMMANDS } from "../../src/gm/dmCommands.js";
 import { gameDataDir } from "../../src/paths.js";
 import { App } from "../../src/ui/App.js";
 
@@ -39,6 +40,29 @@ async function until(get: () => string | undefined, needle: string, ms = 3000): 
   throw new Error(`"${needle}" never appeared. Last frame:\n${get() ?? ""}`);
 }
 
+/** Builds a default hero through the wizard and returns the running app on its first game frame. */
+async function startGame() {
+  const app = mount({ newGame: true });
+  await until(app.lastFrame, "What is your hero called");
+  for (const ch of "Ash") { app.stdin.write(ch); await tick(20); }
+  app.stdin.write(ENTER);
+  await until(app.lastFrame, "New hero (2/");
+  // Every step takes its default: Enter confirms a list, multi-pick steps ("(0/N)") toggle N rows first, the Details form is left on "Continue".
+  for (let step = 0; step < 30; step++) {
+    await tick(100);
+    const f = app.lastFrame() ?? "";
+    if (f.includes("Press Enter to begin")) break;
+    if (f.includes("Who is your hero")) { app.stdin.write(UP); await tick(); app.stdin.write(ENTER); continue; }
+    const m = /\(0\/(\d+)\)/.exec(f);
+    if (m) for (let i = 0; i < Number(m[1]); i++) { app.stdin.write(" "); await tick(); app.stdin.write(DOWN); await tick(); }
+    app.stdin.write(ENTER);
+  }
+  await until(app.lastFrame, "Press Enter to begin");
+  app.stdin.write(ENTER);
+  const game = await until(app.lastFrame, "Party", 5000);
+  return { app, game };
+}
+
 describe("Ink app", () => {
   it("shows the title menu with the offline game master", async () => {
     const app = mount();
@@ -56,26 +80,41 @@ describe("Ink app", () => {
   });
 
   it("creates a hero with defaults and reaches floor 1", async () => {
-    const app = mount({ newGame: true });
-    await until(app.lastFrame, "What is your hero called");
-    for (const ch of "Ash") { app.stdin.write(ch); await tick(20); }
-    app.stdin.write(ENTER);
-    await until(app.lastFrame, "New hero (2/");
-    // Every step takes its default: Enter confirms a list, multi-pick steps ("(0/N)") toggle N rows first, the Details form is left on "Continue".
-    for (let step = 0; step < 30; step++) {
-      await tick(100);
-      const f = app.lastFrame() ?? "";
-      if (f.includes("Press Enter to begin")) break;
-      if (f.includes("Who is your hero")) { app.stdin.write(UP); await tick(); app.stdin.write(ENTER); continue; }
-      const m = /\(0\/(\d+)\)/.exec(f);
-      if (m) for (let i = 0; i < Number(m[1]); i++) { app.stdin.write(" "); await tick(); app.stdin.write(DOWN); await tick(); }
-      app.stdin.write(ENTER);
-    }
-    await until(app.lastFrame, "Press Enter to begin");
-    app.stdin.write(ENTER);
-    const game = await until(app.lastFrame, "Party", 5000);
+    const { game } = await startGame();
     expect(game).toMatch(/Surface|Floor 1/);
     expect(game).toContain("Log");
+  });
+
+  // Bug caught: slash commands only worked inside the GM chat; they must run from the map and from other screens, with the screen below kept.
+  it("opens the command line with / on the map and on the item screen, and keeps the screen underneath", async () => {
+    const { app } = await startGame();
+    app.stdin.write("/");
+    await until(app.lastFrame, "Cmd: ");
+    for (const ch of "me") { app.stdin.write(ch); await tick(20); }
+    app.stdin.write(ENTER);
+    const out = await until(app.lastFrame, "> /me");
+    expect(out).toContain("Ash");
+    app.stdin.write("\u001B");
+    await until(app.lastFrame, "Party");
+    app.stdin.write("i");
+    await until(app.lastFrame, "Inventory");
+    app.stdin.write("/");
+    await until(app.lastFrame, "Cmd: ");
+    app.stdin.write("\u001B");
+    await until(app.lastFrame, "Inventory");
+  });
+
+  // Bug caught: /help typed outside the GM chat printed nowhere; it must open the chat and answer there.
+  it("/help from the map opens the GM chat", async () => {
+    const { app } = await startGame();
+    app.stdin.write("/");
+    await until(app.lastFrame, "Cmd: ");
+    for (const ch of "help") { app.stdin.write(ch); await tick(20); }
+    app.stdin.write(ENTER);
+    const f = await until(app.lastFrame, "Game master");
+    const last = DM_COMMANDS[DM_COMMANDS.length - 1];
+    expect(f).toContain(`${last?.usage} - `);
+    expect(f).not.toContain("Cmd: ");
   });
 
   // Bug caught: Z not acting as Enter on list screens.

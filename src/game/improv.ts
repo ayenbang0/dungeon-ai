@@ -11,8 +11,10 @@ import type { GameData } from "../engine/data.js";
 import type { ToolCall, ToolSpec } from "../ai/types.js";
 import {
   type Combatant, type CombatState, type RollEvent,
-  CONDITIONS, type ConditionName, addCondition, alive, applyDamage, evaluateOutcome, log, rollSave,
+  CONDITIONS, type ConditionName, addCondition, alive, applyDamage, effectiveSpeed, evaluateOutcome, log, pathOptions, relocate, rollSave,
 } from "../engine/combat.js";
+import { type Pos, distanceFeet, inBounds, posKey, reachableCells } from "../engine/environment.js";
+import { directionVector } from "./scene.js";
 import { type Character, skillBonus, slotsRemaining } from "../engine/character.js";
 import { averageDice, parseDice, roll, rollD20 } from "../engine/dice.js";
 import { type CastRequest, type CastResult, castKind, castSpell as engineCast, scaledDamage } from "../engine/spellcast.js";
@@ -49,6 +51,11 @@ export const IMPROV_TOOLS: readonly ToolSpec[] = [
     description: "Combat only, hero's turn only: impose a condition on a living foe by name (case-insensitive unique prefix) or on the hero with target 'self', for 1-10 rounds.",
     parameters: { type: "object", properties: { target: { type: "string" }, condition: { type: "string" }, rounds: { type: "number" }, reason: { type: "string" } }, required: ["target", "condition", "rounds", "reason"] },
   },
+  {
+    name: "move_foe",
+    description: "Move an enemy yourself: a retreat, a charge, circling, stepping aside, fleeing, closing on a target. Works in a fight (any time on the hero's turn; target = a living foe, unique name prefix) and while exploring (target = a monster of an unfought encounter on this floor, up to 30 ft). Give direction+feet ('west', 20) or toward ('x,y', 'hero', a creature name). The enemy goes as far as it can up to its speed along real terrain (walls, creatures, doors and costly ground respected, no opportunity attacks, hazards avoided unless allow_hazards). It never spends the enemy's own turn.",
+    parameters: { type: "object", properties: { target: { type: "string" }, direction: { type: "string" }, feet: { type: "number" }, toward: { type: "string" }, allow_hazards: { type: "boolean" }, reason: { type: "string" } }, required: ["target"] },
+  },
 ];
 
 /** Names of the state-changing tools (improv plus the player-action tools of actions.ts), for routing model tool calls to runImprovTool. */
@@ -73,6 +80,7 @@ export function runImprovTool(data: GameData, g: GameState, call: ToolCall): str
       case "foe_save": return foeSave(data, g, args);
       case "deal_damage": return dealDamage(data, g, args);
       case "apply_condition": return applyCondition(g, args);
+      case "move_foe": return moveFoe(data, g, args);
       default: return err(`unknown tool ${call.name}`);
     }
   } catch (e) {
@@ -369,4 +377,118 @@ function castAimed(data: GameData, g: GameState, spellName: string, args: Record
     name: done.spell, ok: true, log: s.log.slice(mark).map((e) => e.text), slotUsed: done.slotUsed, affected: done.affected,
     narrativeOnly: done.narrativeOnly, note: done.note ?? null, slotsLeft: [...me.slots],
   });
+}
+
+/** Longest enemy move the GM can order while no fight is running (feet). */
+const EXPLORE_FOE_FEET = 30;
+
+/**
+ * Picks the cell to move to among `reach` (cell key -> cost): the farthest free cell along `vec` (up to `cells`), or the cell
+ * nearest `toward`. Pre: `reach` excludes cells the mover cannot stop on. Post: a cell strictly different from `from`, or null.
+ */
+function pickDestination(reach: ReadonlyMap<string, number>, from: Pos, vec: [number, number] | null, cells: number, toward: Pos | null): Pos | null {
+  if (vec) {
+    for (let k = cells; k >= 1; k--) {
+      const p = { x: from.x + vec[0] * k, y: from.y + vec[1] * k };
+      if (reach.has(posKey(p))) return p;
+    }
+    return null;
+  }
+  if (!toward) return null;
+  let best: Pos | null = null;
+  let bestDist = distanceFeet(from, toward);
+  let bestCost = Infinity;
+  for (const [k, cost] of reach) {
+    const [x, y] = k.split(",").map(Number) as [number, number];
+    const p = { x, y };
+    if (p.x === from.x && p.y === from.y) continue;
+    const d = distanceFeet(p, toward);
+    if (d < bestDist || (d === bestDist && best && cost < bestCost)) { best = p; bestDist = d; bestCost = cost; }
+  }
+  return best;
+}
+
+/** Parses "x,y" into a cell. */
+const parseXy = (raw: string): Pos | null => {
+  const m = /^\(?\s*(\d+)\s*,\s*(\d+)\s*\)?$/.exec(raw.trim());
+  return m ? { x: Number(m[1]), y: Number(m[2]) } : null;
+};
+
+/**
+ * Moves an enemy on the GM's order, in a fight (engine `relocate`) or on the open floor (a sleeping/wandering encounter).
+ * Pre: `target` names a living foe (fight) or an unfought encounter monster (exploration); `direction`+`feet` or `toward` is given.
+ * Post: the enemy stands on the chosen cell (as far as it can reach), logged; nothing else changes. Throws: never (errors return `{"error"}`).
+ */
+function moveFoe(data: GameData, g: GameState, args: Record<string, unknown>): string {
+  const word = typeof args["direction"] === "string" ? args["direction"].trim() : "";
+  const toward = typeof args["toward"] === "string" ? args["toward"].trim() : "";
+  if (!word && !toward) return err("give direction (with feet) or toward");
+  const vec = word ? directionVector(word) : null;
+  if (word && !vec) return err(`"${word.slice(0, 40)}" is not a direction (try right, left, up, down, north-east...)`);
+  const feet = typeof args["feet"] === "number" && Number.isFinite(args["feet"]) ? Math.max(5, Math.floor(args["feet"])) : 30;
+  const cells = Math.floor(feet / 5);
+  const hazards = args["allow_hazards"] === true;
+  const s = g.combat;
+  if (s && !s.over) {
+    if (!awaitingPlayer(g)) return err("it is not the hero's turn");
+    const foe = resolveFoe(s, args["target"]);
+    if (typeof foe === "string") return err(foe);
+    let goal: Pos | null = null;
+    if (toward) {
+      goal = parseXy(toward);
+      if (!goal) {
+        const q = toward.toLowerCase();
+        const other = q === "hero" || q === "me" || q === "player" ? pcCombatant(s) : s.combatants.find((c) => c.id !== foe.id && alive(c) && (c.name.toLowerCase() === q || c.id === toward));
+        const found = other ?? s.combatants.find((c) => c.id !== foe.id && alive(c) && c.name.toLowerCase().startsWith(q));
+        if (!found) return err(`nothing in the fight is called "${toward.slice(0, 40)}"; use x,y, hero or a creature name`);
+        goal = found.pos;
+      }
+      if (!inBounds(s.env, goal)) return err("destination outside the battlefield");
+    }
+    const mult = foe.conditions.some((c) => c.name === "prone") ? 2 : 1;
+    const reach = new Map<string, number>();
+    for (const [k, v] of reachableCells(s.env, foe.pos, pathOptions(s, foe, Math.floor(effectiveSpeed(foe) / mult), !hazards))) {
+      if (k !== posKey(foe.pos) && !s.combatants.some((c) => alive(c) && posKey(c.pos) === k)) reach.set(k, v * mult);
+    }
+    const dest = pickDestination(reach, foe.pos, vec, cells, goal);
+    if (!dest) return err(`${foe.name} cannot move that way (blocked, or already as close as it can get)`);
+    const from = foe.pos;
+    const r = withRng(g, (rng) => relocate({ data, rng }, s, foe, dest, { allowHazards: hazards }));
+    evaluateOutcome(s);
+    drainLog(g);
+    return JSON.stringify({ target: foe.name, from: `${from.x},${from.y}`, to: `${foe.pos.x},${foe.pos.y}`, feet: r.feet, stopped: r.stoppedBecause ?? null, alive: alive(foe), outcome: s.over ?? "ongoing" });
+  }
+  // Exploration: relocate a monster of an unfought encounter on the open floor.
+  const name = typeof args["target"] === "string" ? args["target"].trim().toLowerCase() : "";
+  if (!name) return err("target is required");
+  const foes = g.floor.encounters.filter((e) => !e.cleared).flatMap((e) => e.foes);
+  const exact = foes.filter((f) => f.name.toLowerCase() === name);
+  const matches = exact.length > 0 ? exact : foes.filter((f) => f.name.toLowerCase().startsWith(name));
+  if (matches.length === 0) return err(`no unfought monster named "${name.slice(0, 40)}" on this floor`);
+  const foe = matches[0] as (typeof foes)[number];
+  const env = g.floor.layout.env;
+  const hero = g.floor.positions[0] as Pos;
+  let goal: Pos | null = null;
+  if (toward) {
+    goal = parseXy(toward);
+    if (!goal) {
+      const q = toward.toLowerCase();
+      if (q === "hero" || q === "me" || q === "player") goal = hero;
+      else {
+        const other = foes.find((f) => f !== foe && f.name.toLowerCase().startsWith(q));
+        if (!other) return err(`use x,y, hero or a monster name for toward ("${toward.slice(0, 40)}")`);
+        goal = other.pos;
+      }
+    }
+    if (!inBounds(env, goal)) return err("destination outside the map");
+  }
+  const occupied = [...foes.filter((f) => f !== foe).map((f) => f.pos), ...g.floor.positions, ...(g.floor.npcs ?? []).map((n) => n.pos)];
+  const po = { flying: false, swims: false, blocked: occupied, allies: [], avoidHazards: !hazards, maxFeet: Math.min(feet, EXPLORE_FOE_FEET) };
+  const reach = new Map<string, number>();
+  for (const [k, v] of reachableCells(env, foe.pos, po)) if (k !== posKey(foe.pos)) reach.set(k, v);
+  const dest = pickDestination(reach, foe.pos, vec, Math.min(cells, EXPLORE_FOE_FEET / 5), goal);
+  if (!dest) return err(`${foe.name} cannot move that way`);
+  const from = foe.pos;
+  foe.pos = dest;
+  return JSON.stringify({ target: foe.name, from: `${from.x},${from.y}`, to: `${dest.x},${dest.y}`, feet: distanceFeet(from, dest) });
 }
