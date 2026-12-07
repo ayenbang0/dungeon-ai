@@ -13,6 +13,7 @@ import {
 } from "../engine/combat.js";
 import { type GameData, campaignById } from "../engine/data.js";
 import { roomCenter } from "../engine/dungeon.js";
+import { placeFrom } from "../engine/compass.js";
 import { type Pos, distanceFeet, inBounds, posKey, terrainAt, TERRAIN, findPath } from "../engine/environment.js";
 import { ascend, descend, usePortal } from "./travel.js";
 import { awaitingPlayer, combatPotion, drainLog, endPlayerTurn, pcCombatant, playerAct, startFloorCombat, startWanderingCombat } from "./battle.js";
@@ -20,7 +21,9 @@ import {
   ambushRoll, describeFoes, drinkPotion, isExplored, longRest, passTime, runOver, shortRest, step, toggleLight, unawareSpotted,
   visibleNow,
 } from "./explore.js";
-import { describeScene, directionVector, landmarksOf, partySight, perceptionCheck, sceneSummary } from "./scene.js";
+import { npcCells } from "./cells.js";
+import { npcGmNotes, npcSpeech, resolveNpc } from "./npcs.js";
+import { describeScene, directionVector, insightCheck, landmarksOf, partySight, perceptionCheck, sceneSummary } from "./scene.js";
 import { type GameState, type Landmark, type Msg } from "./state.js";
 
 /** The outcome of one player action: `text` holds facts for the GM (or the player), `ok` false means nothing (more) happened. */
@@ -177,6 +180,9 @@ function resolveExploreDestination(data: GameData, g: GameState, raw: string): D
     const note = lm.distant ? `${lm.name} lies far off ${lm.domain === "sky" ? "in the sky" : lm.domain === "sea" ? "across the water" : "on the horizon"}; you head for the nearest shore or viewpoint.` : lm.discovered ? undefined : `${lm.name} is known only from rumour; you set out for it.`;
     return { pos: lm.pos, label: lm.name, within: 0, ...(note ? { note } : {}) };
   }
+  const person = resolveNpc(data, g, q);
+  if (typeof person !== "string") return { pos: person.pos, label: person.name, within: 5 };
+  if (person.startsWith("ambiguous")) return person;
   const roomNum = /^room\s*#?(\d+)$/.exec(q);
   const rooms = g.floor.layout.rooms;
   if (roomNum) {
@@ -281,7 +287,8 @@ const clampFeet = (raw: unknown): number => {
 function pathTo(g: GameState, from: Pos, d: Destination): Pos[] | null {
   const env = g.floor.layout.env;
   const known = g.floor.encounters.filter((e) => !e.cleared && e.spotted).flatMap((e) => e.foes.map((f) => f.pos));
-  const base = { flying: false, swims: false, blocked: known.filter((p) => !(p.x === d.pos.x && p.y === d.pos.y)), allies: [] as Pos[], maxFeet: 2000 };
+  const people = [...npcCells(g.floor)].map((k) => { const [x, y] = k.split(",").map(Number) as [number, number]; return { x, y }; });
+  const base = { flying: false, swims: false, blocked: [...people, ...known].filter((p) => !(p.x === d.pos.x && p.y === d.pos.y)), allies: [] as Pos[], maxFeet: 2000 };
   const target = (d.within > 0 ? [...adjacentTo(d.pos)].filter((p) => inBounds(env, p) && TERRAIN[terrainAt(env, p)].passable) : [d.pos]);
   let best: Pos[] | null = null;
   for (const t of target.sort((a, b) => distanceFeet(from, a) - distanceFeet(from, b))) {
@@ -572,12 +579,53 @@ export function actPerception(data: GameData, g: GameState): ActionResult {
   return done(r.text);
 }
 
+/** Cells of walking range (6 = 30 ft) within which the hero will walk up to someone to speak. */
+const TALK_RANGE_FEET = 30;
+
+/**
+ * Talks to a person in sight (or met on this floor): walks up to them when within 30 ft, marks them met and reports their profile
+ * and what they offer so the game master can roleplay them (the profile's secret parts are for the GM, not to be quoted). With
+ * `forPlayer: true` (the /talk command) the GM notes are left out.
+ * Pre: exploring. Post: `met` is true on success; ok false with the reason when no such person, out of reach, or in a fight.
+ */
+export function actTalk(data: GameData, g: GameState, args: ActionArgs): ActionResult {
+  if (g.phase === "dead") return fail("The hero is dead.");
+  if (g.combat && !g.combat.over) return fail("You cannot hold a conversation during a fight.");
+  const person = resolveNpc(data, g, args["npc"]);
+  if (typeof person === "string") return fail(person);
+  const from = g.floor.positions[0] as Pos;
+  const parts: string[] = [];
+  if (distanceFeet(from, person.pos) > 5) {
+    if (distanceFeet(from, person.pos) > TALK_RANGE_FEET) return fail(`${person.name} is ${placeFrom(from, person.pos)}: too far to talk; move closer first.`);
+    const walked = exploreMove(data, g, { toward: person.name });
+    parts.push(walked.text);
+    if (distanceFeet(g.floor.positions[0] as Pos, person.pos) > 5) return fail(walked.text);
+  }
+  const said = str(args, "say");
+  person.met = true;
+  parts.push(`You speak with ${person.name}, ${person.raceName} ${person.title}.${said ? ` The hero says: "${said}".` : ""}`);
+  parts.push(npcSpeech(person));
+  if (args["forPlayer"] !== true) parts.push(npcGmNotes(person));
+  return done(parts.join("\n"));
+}
+
+/** Insight check on a person the hero stands next to (or within 30 ft in sight): reveals ideal, bond, flaw or secret by the roll. */
+export function actInsight(data: GameData, g: GameState, args: ActionArgs): ActionResult {
+  if (g.phase === "dead") return fail("The hero is dead.");
+  const person = resolveNpc(data, g, args["npc"]);
+  if (typeof person === "string") return fail(person);
+  if (distanceFeet(g.floor.positions[0] as Pos, person.pos) > TALK_RANGE_FEET) return fail(`${person.name} is too far away to read; get closer.`);
+  return done(insightCheck(g, person).text);
+}
+
 /** Runs a named action with arguments; null when the name is no action. Throws: never. */
 export function runAction(data: GameData, g: GameState, name: string, args: ActionArgs): ActionResult | null {
   try {
     switch (name) {
       case "scene": return actScene(data, g);
       case "perception_check": return actPerception(data, g);
+      case "talk_to_npc": return actTalk(data, g, args);
+      case "insight_check": return actInsight(data, g, args);
       case "move": return actMove(data, g, args);
       case "attack": return actAttack(data, g, args);
       case "dodge": return actSimple(data, g, "dodge");
@@ -609,6 +657,8 @@ const obj = (properties: Record<string, unknown>, required: string[] = []): Reco
 export const ACTION_TOOLS: readonly ToolSpec[] = [
   { name: "scene", description: "Free. The current scene as the engine knows it: hero position, terrain, light, companions, spotted enemies, and in combat the round, turn, initiative, foes with distance and bearing. Call it whenever you need facts before narrating.", parameters: obj({}) },
   { name: "perception_check", description: "Roll the hero's Perception (use when the player looks around, searches or listens). Reveals only what the roll finds: hidden traps, lurking enemies, glints of treasure, stairs, landmarks, room details; describe exactly that.", parameters: obj({}) },
+  { name: "talk_to_npc", description: "Exploration only: speak with a person in sight (name, id or role like 'innkeeper'); the hero walks up to them when they are within 30 ft. Marks them met and returns their profile (looks, talent, mannerism, manner, attitude, ideal, bond, flaw) and what they offer. Roleplay them from it; the ideal, bond and flaw are secret until the hero reads them. Use say for what the hero says.", parameters: obj({ npc: { type: "string" }, say: { type: "string" } }, ["npc"]) },
+  { name: "insight_check", description: "Roll the hero's Wisdom (Insight) to read a person in sight (within 30 ft): reveals their ideal (total 10+), bond (14+) and flaw or secret (18+). Use when the player studies someone or doubts their honesty.", parameters: obj({ npc: { type: "string" } }, ["npc"]) },
   {
     name: "move",
     description: "Move the hero (and the party follows). Use for ANY described movement, short or long: direction+feet ('20 feet right'), or toward a place/creature ('stairs', 'tavern', 'market', 'temple', 'ruin', a room id, a companion, a spotted foe, a landmark name, 'x,y'). Exploration stops early at walls, hazards (repeat with confirm=true after asking the player), new rooms, treasure, spotted enemies and combat. In combat on the hero's turn it spends movement (opportunity attacks apply).",

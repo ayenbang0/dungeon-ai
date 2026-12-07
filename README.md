@@ -21,15 +21,14 @@ To install from a package file instead, run `npm pack`, then `npm install -g ./d
 ## Run
 
 ```sh
-dungeon                 # play
-dungeon --ascii         # plain ASCII glyphs, for fonts or consoles without box drawing
+dungeon                 # play (16-bit pixel art; needs a truecolor terminal)
 dungeon --new           # go straight to making a new hero
 dungeon --seed moon     # same seed, same dungeon
 dungeon --provider claude_code   # pick the game master for this session
 dungeon --help
 ```
 
-From a checkout without installing, run `npm start` (add flags after `--`, for example `npm start -- --ascii`). The game needs an interactive terminal of at least 80x24.
+From a checkout without installing, run `npm start` (add flags after `--`). The game needs an interactive terminal of at least 80x24 with truecolor support.
 
 With no settings at all, the game uses the offline narrator, which needs no API key and no network.
 
@@ -99,5 +98,5 @@ All game content (monsters, spells, items, classes, rules and campaign material)
 ```sh
 npm test                 # vitest
 npm run typecheck
-npm start -- --ascii
+npx tsx tools/pixel-contactsheet.ts   # render every sprite family to one PNG for visual review
 ```

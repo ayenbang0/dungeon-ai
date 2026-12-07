@@ -35,8 +35,6 @@ export interface EnterEffect {
 
 export interface TerrainProps {
   label: string;
-  unicode: string;
-  ascii: string;
   /** Creatures can stand here. */
   passable: boolean;
   /** Movement cost multiplier for walkers. */
@@ -54,27 +52,27 @@ export interface TerrainProps {
 }
 
 export const TERRAIN: Record<TerrainKind, TerrainProps> = {
-  floor: { label: "floor", unicode: "·", ascii: ".", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "none" },
-  wall: { label: "wall", unicode: "█", ascii: "#", passable: false, moveCost: 1, opaque: true, cover: "total", obscurement: "none" },
-  pillar: { label: "pillar", unicode: "▉", ascii: "O", passable: false, moveCost: 1, opaque: true, cover: "total", obscurement: "none" },
-  boulder: { label: "boulder", unicode: "●", ascii: "0", passable: false, moveCost: 1, opaque: true, cover: "three-quarters", obscurement: "none" },
-  tree: { label: "tree", unicode: "♠", ascii: "T", passable: false, moveCost: 1, opaque: false, cover: "three-quarters", obscurement: "none" },
-  statue: { label: "statue", unicode: "♜", ascii: "&", passable: false, moveCost: 1, opaque: false, cover: "three-quarters", obscurement: "none" },
-  "door-closed": { label: "closed door", unicode: "╫", ascii: "+", passable: true, moveCost: 2, opaque: true, cover: "total", obscurement: "none" },
-  "door-open": { label: "open door", unicode: "╌", ascii: "'", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "none" },
-  rubble: { label: "rubble (difficult)", unicode: "▒", ascii: ":", passable: true, moveCost: 2, opaque: false, cover: "none", obscurement: "none" },
-  mud: { label: "mud (difficult)", unicode: "░", ascii: ",", passable: true, moveCost: 2, opaque: false, cover: "none", obscurement: "none" },
-  "shallow-water": { label: "shallow water (difficult)", unicode: "~", ascii: "~", passable: true, moveCost: 2, opaque: false, cover: "none", obscurement: "none" },
-  "deep-water": { label: "deep water (swim)", unicode: "≈", ascii: "=", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "none", swim: true },
-  pit: { label: "pit", unicode: "▽", ascii: "v", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "none", onEnter: { fallFeet: 20 } },
-  lava: { label: "lava", unicode: "▓", ascii: "^", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "light", onEnter: { damage: { dice: "10d10", type: "fire" } }, emits: "lava-glow" },
-  fire: { label: "flames", unicode: "▲", ascii: "*", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "light", onEnter: { damage: { dice: "1d10", type: "fire" } }, emits: "campfire" },
-  fog: { label: "fog (heavily obscured)", unicode: "≋", ascii: "%", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "heavy" },
-  foliage: { label: "thick foliage (difficult)", unicode: "♣", ascii: '"', passable: true, moveCost: 2, opaque: false, cover: "half", obscurement: "light" },
-  ice: { label: "ice (slippery)", unicode: "▫", ascii: "_", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "none", onEnter: { condition: { name: "prone", save: { ability: "dex", dc: 10 } } } },
-  furniture: { label: "furniture (difficult)", unicode: "╤", ascii: "H", passable: true, moveCost: 2, opaque: false, cover: "half", obscurement: "none" },
-  brazier: { label: "brazier", unicode: "♨", ascii: "&", passable: false, moveCost: 1, opaque: false, cover: "half", obscurement: "none", emits: "brazier" },
-  web: { label: "webbing (difficult)", unicode: "╳", ascii: "x", passable: true, moveCost: 2, opaque: false, cover: "none", obscurement: "light", onEnter: { condition: { name: "restrained", save: { ability: "dex", dc: 12 } } } },
+  floor: { label: "floor", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "none" },
+  wall: { label: "wall", passable: false, moveCost: 1, opaque: true, cover: "total", obscurement: "none" },
+  pillar: { label: "pillar", passable: false, moveCost: 1, opaque: true, cover: "total", obscurement: "none" },
+  boulder: { label: "boulder", passable: false, moveCost: 1, opaque: true, cover: "three-quarters", obscurement: "none" },
+  tree: { label: "tree", passable: false, moveCost: 1, opaque: false, cover: "three-quarters", obscurement: "none" },
+  statue: { label: "statue", passable: false, moveCost: 1, opaque: false, cover: "three-quarters", obscurement: "none" },
+  "door-closed": { label: "closed door", passable: true, moveCost: 2, opaque: true, cover: "total", obscurement: "none" },
+  "door-open": { label: "open door", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "none" },
+  rubble: { label: "rubble (difficult)", passable: true, moveCost: 2, opaque: false, cover: "none", obscurement: "none" },
+  mud: { label: "mud (difficult)", passable: true, moveCost: 2, opaque: false, cover: "none", obscurement: "none" },
+  "shallow-water": { label: "shallow water (difficult)", passable: true, moveCost: 2, opaque: false, cover: "none", obscurement: "none" },
+  "deep-water": { label: "deep water (swim)", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "none", swim: true },
+  pit: { label: "pit", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "none", onEnter: { fallFeet: 20 } },
+  lava: { label: "lava", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "light", onEnter: { damage: { dice: "10d10", type: "fire" } }, emits: "lava-glow" },
+  fire: { label: "flames", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "light", onEnter: { damage: { dice: "1d10", type: "fire" } }, emits: "campfire" },
+  fog: { label: "fog (heavily obscured)", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "heavy" },
+  foliage: { label: "thick foliage (difficult)", passable: true, moveCost: 2, opaque: false, cover: "half", obscurement: "light" },
+  ice: { label: "ice (slippery)", passable: true, moveCost: 1, opaque: false, cover: "none", obscurement: "none", onEnter: { condition: { name: "prone", save: { ability: "dex", dc: 10 } } } },
+  furniture: { label: "furniture (difficult)", passable: true, moveCost: 2, opaque: false, cover: "half", obscurement: "none" },
+  brazier: { label: "brazier", passable: false, moveCost: 1, opaque: false, cover: "half", obscurement: "none", emits: "brazier" },
+  web: { label: "webbing (difficult)", passable: true, moveCost: 2, opaque: false, cover: "none", obscurement: "light", onEnter: { condition: { name: "restrained", save: { ability: "dex", dc: 12 } } } },
 };
 
 // ---------------------------------------------------------------- light

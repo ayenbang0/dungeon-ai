@@ -55,7 +55,7 @@ function verdictColor(ev: RollEvent): "green" | "red" | "yellow" {
 /** One frame of a roll: label, reels side by side, modifier, running total, target number and verdict. */
 export function RollView(props: { ev: RollEvent; frame: Frame; g: Glyphs; width: number; remaining: number }): ReactNode {
   const { ev, frame: f, g, width, remaining } = props;
-  const reels = f.reels.map((r) => ({ lines: dieLines(r.face, { ascii: g.ascii, dropped: r.dropped }), r }));
+  const reels = f.reels.map((r) => ({ lines: dieLines(r.face, { dropped: r.dropped }), r }));
   const reelColor = (i: number): "white" | "gray" | "yellowBright" | "greenBright" | "redBright" => {
     const r = reels[i]?.r;
     if (!r) return "white";

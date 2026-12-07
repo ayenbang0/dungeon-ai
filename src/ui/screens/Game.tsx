@@ -22,7 +22,7 @@ import { DiceTray, animatesWhenFast } from "../DiceTray.js";
 import { direction } from "../keys.js";
 import { MapView } from "../MapView.js";
 import { CombatSide, ExploreSide, GmPane, LogPane, TurnLine } from "../panels.js";
-import { combatScene, exploreScene, partySees, sceneRows, viewportAround } from "../scene.js";
+import { combatScene, exploreScene, partySees, sceneRows, viewportAround, zoomCols, zoomFor, zoomRows } from "../scene.js";
 import { useSvc } from "../services.js";
 import { type Color, clip } from "../theme.js";
 import { EndScreen, ReportScreen } from "./End.js";
@@ -294,8 +294,10 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const bottomH = H >= 40 ? 13 : H >= 30 ? 11 : 9;
   const mapW = W - sideW;
   const mapH = H - bottomH;
-  const viewW = Math.max(10, mapW - 2);
-  const viewH = Math.max(3, mapH - 3);
+  // The map area counts cells, not columns: each cell is 8x4 (normal) or 4x2 (compact) terminal cells.
+  const zoom = zoomFor(Math.max(9, mapW - 2), Math.max(7, mapH - 3));
+  const viewW = Math.max(9, Math.floor((mapW - 2) / zoomCols(zoom)));
+  const viewH = Math.max(7, Math.floor((mapH - 3) / zoomRows(zoom)));
 
   const inCombat = gs.phase === "combat" && gs.combat !== null;
   const s = gs.combat;
@@ -305,12 +307,12 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const { mapRows } = useMemo(() => {
     if (inCombat && s) {
       const cur = currentActor(s);
-      const base = combatScene(data, gs, g, cur.id, gs.bossName);
+      const base = combatScene(data, gs, cur.id, zoom);
       const focus = partySees(s, cur) ? cur.pos : (me ?? cur).pos;
       const vp = viewportAround(s.env, focus, viewW, viewH);
-      return { mapRows: sceneRows({ ...base, highlight: new Map<string, Color>() }, vp) };
+      return { mapRows: sceneRows(base, vp) };
     }
-    const base = exploreScene(data, gs, g);
+    const base = exploreScene(data, gs, zoom);
     const vp = viewportAround(gs.floor.layout.env, gs.floor.positions[0] as Pos, viewW, viewH);
     return { mapRows: sceneRows(base, vp) };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -362,7 +364,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
       <Box flexDirection="row" height={mapH}>
         <Panel title={title} g={g} width={mapW} height={mapH} color={inCombat ? "red" : "gray"}>
           <MapView rows={mapRows} />
-          <Text color={promptLine.color} wrap="truncate">{clip(promptLine.text, viewW, g)}</Text>
+          <Text color={promptLine.color} wrap="truncate">{clip(promptLine.text, mapW - 2)}</Text>
         </Panel>
         <Panel title={inCombat ? "Initiative" : "Party"} g={g} width={sideW} height={mapH} color={inCombat ? "red" : "gray"}>
           {side}

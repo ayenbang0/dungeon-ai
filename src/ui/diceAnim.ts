@@ -144,9 +144,8 @@ export function frameAt(plan: RollPlan, tick: number, seed = 0): Frame {
   };
 }
 
-/** Three-line die drawing for one reel; `ascii` uses + - | only. The width is fixed so reels never jitter while digits change. */
-export function dieLines(face: number, opts: { ascii: boolean; dropped?: boolean }): [string, string, string] {
+/** Three-line die drawing for one reel. The width is fixed so reels never jitter while digits change. */
+export function dieLines(face: number, opts: { dropped?: boolean } = {}): [string, string, string] {
   const label = String(face).padStart(3, " ").slice(-3);
-  if (opts.ascii) return opts.dropped ? ["+ - +", `:${label}:`, "+ - +"] : ["+---+", `|${label}|`, "+---+"];
   return opts.dropped ? ["┌╌╌╌┐", `┆${label}┆`, "└╌╌╌┘"] : ["╭───╮", `│${label}│`, "╰───╯"];
 }

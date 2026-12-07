@@ -86,24 +86,18 @@ describe("sigil", () => {
     const ids = new Set(["Flame Tongue", "Frost Brand", "Sun Blade", "Vorpal Sword", "Dwarven Thrower", "Defender"].map((name) => generateSigil({ ...sword, name }).id));
     expect(ids.size).toBe(6);
   });
-  // If this fails: panels misalign because lines have unequal widths
-  it("is rectangular in both modes", () => {
-    for (const mode of ["unicode", "ascii"] as const) {
-      const s = generateSigil(sword, mode);
-      expect(s.lines).toHaveLength(s.height);
-      for (const l of s.lines) expect([...l]).toHaveLength(s.width);
-    }
+  // If this fails: the inventory icon is not a well-formed 8x8 picture
+  it("is a square 8x8 icon", () => {
+    const s = generateSigil(sword);
+    expect(s.icon.w).toBe(8);
+    expect(s.icon.h).toBe(8);
+    expect(s.icon.px).toHaveLength(64);
   });
-  // If this fails: --ascii output contains non-ASCII
-  it("ascii mode is pure ASCII", () => {
-    const s = generateSigil({ name: "Ring of Mind Shielding", kind: "ring", rarity: "uncommon" }, "ascii");
-    for (const l of s.lines) expect(/^[\x20-\x7e]*$/.test(l)).toBe(true);
-  });
-  // If this fails: rarity does not scale sigil size
-  it("rarer items are bigger", () => {
+  // If this fails: rarity does not change the icon
+  it("rarer items get a different icon", () => {
     const small = generateSigil({ ...sword, rarity: "common" });
     const big = generateSigil({ ...sword, rarity: "artifact" });
-    expect(big.width).toBeGreaterThan(small.width);
+    expect(big.id).not.toBe(small.id);
   });
   // If this fails: empty names accepted
   it("rejects empty name", () => expect(() => generateSigil({ ...sword, name: " " })).toThrow());

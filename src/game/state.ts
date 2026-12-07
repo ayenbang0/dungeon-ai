@@ -123,6 +123,41 @@ export interface Story {
   source: "gm" | "tables";
 }
 
+/** What an NPC does for a living; also picks the NPC's pixel sprite. */
+export const NPC_ROLES = [
+  "innkeeper", "smith", "merchant", "guard", "priest", "farmer", "noble", "scholar",
+  "hunter", "child", "hermit", "bard", "thief", "captive", "traveler", "elder",
+] as const;
+export type NpcRole = (typeof NPC_ROLES)[number];
+
+/**
+ * A non-player person on a floor (DMG "Designing NPCs": appearance, talent, mannerism, interaction trait, ideal, bond, flaw or
+ * secret). Plain JSON so it saves with the floor. `pos` is a cell of that floor.
+ */
+export interface Npc {
+  id: string;
+  name: string;
+  raceName: string;
+  role: NpcRole;
+  /** Short label shown to the player, e.g. "innkeeper of the Gilded Stag". */
+  title: string;
+  pos: Pos;
+  appearance: string;
+  talent: string;
+  mannerism: string;
+  interaction: string;
+  ideal: string;
+  bond: string;
+  flaw: string;
+  attitude: "friendly" | "indifferent" | "hostile";
+  /** Rumour or request this NPC can offer; hidden until talked to. */
+  hook?: string;
+  /** From the campaign book (a named NPC), not generated. */
+  campaign?: boolean;
+  /** The party has spoken with this NPC. */
+  met: boolean;
+}
+
 export interface FloorState {
   depth: number;
   layout: Layout;
@@ -137,6 +172,8 @@ export interface FloorState {
   traps: Trap[];
   /** Named places from the campaign book that exist on this floor (absent in saves from before landmarks and in free dungeons). */
   landmarks?: Landmark[];
+  /** People on this floor (absent in saves from before NPCs). */
+  npcs?: Npc[];
 }
 
 export interface LightState {

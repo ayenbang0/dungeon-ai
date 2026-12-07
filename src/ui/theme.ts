@@ -1,22 +1,15 @@
 /**
- * Look and feel shared by every screen: glyph sets for --ascii and Unicode terminals, named colours only (Windows cmd and
- * PowerShell render the 16 ANSI names reliably), HP bars, and small text helpers. No escape codes are written here; Ink does that.
+ * Look and feel shared by every screen: Ink chrome (borders, bars, bullets), small text helpers, and named colours plus
+ * truecolor hex strings ("#rrggbb") produced by the pixel pipeline. No escape codes are written here; Ink does that.
  */
-import type { TerrainKind } from "../engine/environment.js";
 import type { Msg } from "../game/state.js";
 
 export type BorderName = "round" | "single" | "classic" | "double" | "bold";
 
+/** Chrome glyphs for panels and lists. The map itself is pixel art now (see ui/pixel.ts); nothing here draws terrain or tokens. */
 export interface Glyphs {
-  ascii: boolean;
   border: BorderName;
   heavyBorder: BorderName;
-  pc: string;
-  stairs: string;
-  treasure: string;
-  trap: string;
-  corpse: string;
-  cursor: string;
   barFull: string;
   barEmpty: string;
   bullet: string;
@@ -27,30 +20,15 @@ export interface Glyphs {
   spinner: readonly string[];
 }
 
-export const UNICODE_GLYPHS: Glyphs = {
-  ascii: false, border: "round", heavyBorder: "double", pc: "@", stairs: ">", treasure: "$", trap: "^", corpse: "%", cursor: "X",
+export const GLYPHS: Glyphs = {
+  border: "round", heavyBorder: "double",
   barFull: "█", barEmpty: "░", bullet: "•", pointer: "›", light: "☼", dark: "☾", ellipsis: "…",
   spinner: ["⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏"],
 };
 
-export const ASCII_GLYPHS: Glyphs = {
-  ascii: true, border: "classic", heavyBorder: "classic", pc: "@", stairs: ">", treasure: "$", trap: "^", corpse: "%", cursor: "X",
-  barFull: "#", barEmpty: "-", bullet: "*", pointer: ">", light: "*", dark: "o", ellipsis: "...",
-  spinner: ["|", "/", "-", "\\"],
-};
-
-export const glyphsFor = (ascii: boolean): Glyphs => (ascii ? ASCII_GLYPHS : UNICODE_GLYPHS);
-
-/** Ink colour names (the ANSI 16), safe on every Windows console. */
+/** Ink colour names (the ANSI 16, safe on every Windows console) plus truecolor hex strings from the pixel pipeline. */
 export type Color = "black" | "red" | "green" | "yellow" | "blue" | "magenta" | "cyan" | "white" | "gray"
-  | "redBright" | "greenBright" | "yellowBright" | "blueBright" | "magentaBright" | "cyanBright" | "whiteBright";
-
-export const TERRAIN_COLOR: Record<TerrainKind, Color> = {
-  floor: "white", wall: "white", pillar: "white", boulder: "yellow", tree: "green", statue: "whiteBright",
-  "door-closed": "yellow", "door-open": "yellow", rubble: "yellow", mud: "yellow", "shallow-water": "cyan", "deep-water": "blue",
-  pit: "magenta", lava: "redBright", fire: "yellowBright", fog: "white", foliage: "green", ice: "cyanBright", furniture: "yellow",
-  brazier: "redBright", web: "whiteBright",
-};
+  | "redBright" | "greenBright" | "yellowBright" | "blueBright" | "magentaBright" | "cyanBright" | "whiteBright" | `#${string}`;
 
 export const MSG_COLOR: Record<Msg["kind"], Color> = {
   info: "white", good: "green", bad: "red", gm: "magentaBright", loot: "yellow", combat: "cyan", warn: "yellowBright",

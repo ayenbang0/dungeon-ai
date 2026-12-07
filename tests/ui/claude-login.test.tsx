@@ -60,7 +60,7 @@ interface TestApp {
 }
 
 function mount(dir: string): TestApp {
-  const app = render(<App data={data} ascii={false} seed="ui-claude" saveDir={dir} configDir={dir} />);
+  const app = render(<App data={data} seed="ui-claude" saveDir={dir} configDir={dir} />);
   Object.defineProperty(app.stdout, "rows", { value: 40, configurable: true });
   Object.defineProperty(app.stdout, "columns", { value: 120, configurable: true });
   app.stdout.emit("resize");

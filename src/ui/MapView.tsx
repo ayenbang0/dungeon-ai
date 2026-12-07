@@ -1,7 +1,7 @@
-/** Draws precomputed scene rows (see scene.ts). Memoized: it only re-renders when the rows object changes. */
+/** Draws precomputed pixel rows (see scene.ts). Memoized: it only re-renders when the rows object changes. */
 import { Box, Text } from "ink";
 import { memo, type ReactNode } from "react";
-import type { Segment } from "./scene.js";
+import type { Segment } from "./pixel.js";
 
 export const MapView = memo(function MapView(props: { rows: readonly (readonly Segment[])[] }): ReactNode {
   return (

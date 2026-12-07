@@ -70,6 +70,7 @@ const ACTION_RULES = [
   "In combat on the hero's turn use attack, cast_spell (with targets / point), dodge, dash, disengage, hide, help, use_potion and move; the engine enforces action economy and range, so relay refusals plainly. When the player is done, call end_turn: the engine then plays the enemies' and allies' turns, so say the enemies respond and the player can read the result next message.",
   "Use perception_check whenever the player looks around, searches, listens or studies the area, then describe vividly but ONLY what it found. Call scene to refresh the facts (positions, enemies, battlefield) whenever unsure.",
   "Never invent HP, distances, positions, enemies or items: use the current scene and tool results. You may call several tools in one reply (e.g. move then attack). When a tool returns an error, tell the player what stopped them and offer alternatives.",
+  "When the player speaks to, greets, questions or haggles with a person (an NPC), call talk_to_npc first; when they study someone or doubt their honesty, call insight_check.",
   "The scene block lists only enemies the party can see; never mention anything else. If combat is not running and the player attacks, use ambush (spotted unaware enemies) or move toward them.",
 ].join(" ");
 
@@ -83,6 +84,9 @@ export const STORY_TOOLS: readonly ToolSpec[] = [
 
 /** Landmarks from the campaign book. */
 const LANDMARK_RULES = "Named landmarks come from the campaign book: describe them using the summaries in the scene facts, never name one the scene has not revealed. The surface holds overland, sea and sky places; distant ones can only be sighted or approached from the nearest shore or viewpoint.";
+
+/** People of the world: how the GM plays them. */
+const NPC_RULES = "People stand on the map and appear as Person lines in the scene facts (name, role, attitude, looks, place); only mention people the scene lists. To speak with one, call talk_to_npc (it walks the hero up and returns the person's profile: looks, talent, mannerism, manner, attitude, ideal, bond, flaw, and what they offer). Roleplay the person from that profile in their own voice, matching their manner, mannerism and attitude; the hook is the rumour or request they may share, the ideal, bond and flaw are secret until the hero reads them (insight_check reveals ideal at 10+, bond at 14+, flaw or secret at 18+; perception_check can hint at manner). People are never combatants or shops by themselves: do not invent stat blocks, prices, items, spells or dice for them, and never let them change the engine state. Use note_memory for promises, names and information learned from a person so you stay consistent later. People block the way like creatures: to reach one, move toward them or talk_to_npc.";
 
 /** Read-only catalog and memory tools offered to the GM. */
 export const GM_TOOLS: readonly ToolSpec[] = [
@@ -211,6 +215,7 @@ export class Narrator {
       ...(e.kind === "act" ? [ACTION_RULES] : []),
       OPEN_WORLD_RULES,
       LANDMARK_RULES,
+      NPC_RULES,
       memories ? `What you remember:\n${memories}` : "",
     ].filter(Boolean).join("\n");
   }

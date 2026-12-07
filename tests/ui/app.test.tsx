@@ -20,7 +20,7 @@ afterEach(() => { while (cleanups.length) cleanups.pop()?.(); });
 
 function mount(extra: { newGame?: boolean } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "dungeon-ui-"));
-  const app = render(<App data={data} ascii={false} seed="ui-smoke" saveDir={dir} configDir={dir} providerOverride={null} {...extra} />);
+  const app = render(<App data={data} seed="ui-smoke" saveDir={dir} configDir={dir} providerOverride={null} {...extra} />);
   // ink-testing-library's fake stdout has no rows; give it a real terminal size so layout and the resize guard behave.
   Object.defineProperty(app.stdout, "rows", { value: 40, configurable: true });
   Object.defineProperty(app.stdout, "columns", { value: 120, configurable: true });

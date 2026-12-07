@@ -106,7 +106,7 @@ export function Spellbook(props: { api: GameApi }): ReactNode {
   return (
     <Frame title={`Spellbook: ${ch.name} the ${ch.className}`} g={g} width={width} height={height}
       footer={[["up/down", "pick"], ["Tab", "next caster"], ...(limit !== null ? [["p", "prepare"] as const] : []), ["Esc", "back"]]}>
-      <Text wrap="truncate"><Text color="magenta">{`Slots ${slots || "none"}`}</Text><Text color="gray">{`  ${dc}${limit !== null ? `  Prepared ${ch.preparedSpells.length}/${limit}` : ""}  (${g.ascii ? "*" : "●"} = ready)`}</Text></Text>
+      <Text wrap="truncate"><Text color="magenta">{`Slots ${slots || "none"}`}</Text><Text color="gray">{`  ${dc}${limit !== null ? `  Prepared ${ch.preparedSpells.length}/${limit}` : ""}  (* = ready)`}</Text></Text>
       <Box flexDirection="row" marginTop={1} flexGrow={1}>
         <Box width={listW} flexDirection="column"><SelectList items={items} index={i} height={Math.max(3, height - 8)} width={listW} g={g} /></Box>
         <Box width={detW} marginLeft={2} flexDirection="column">

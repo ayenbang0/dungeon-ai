@@ -18,14 +18,13 @@ import { Legacy } from "./screens/Legacy.js";
 import { Settings } from "./screens/Settings.js";
 import { Title, type TitleChoice } from "./screens/Title.js";
 import { type Services, SvcContext } from "./services.js";
-import { glyphsFor, MIN_COLUMNS, MIN_ROWS } from "./theme.js";
+import { GLYPHS, MIN_COLUMNS, MIN_ROWS } from "./theme.js";
 import { loadUiSettings, type UiSettings } from "./uiSettings.js";
 
 export interface AppProps {
   data: GameData;
   /** Data files or entries skipped at load (shown as one line on the title screen). */
   dataWarnings?: readonly string[];
-  ascii: boolean;
   seed?: string;
   provider?: ProviderId;
   /** Start the creation wizard straight away (the saved run, if any, is replaced once a new hero is made). */
@@ -59,7 +58,7 @@ export function App(props: AppProps): ReactNode {
   const { width, height } = useScreenSize();
   const saveDir = props.saveDir;
   const dir = saveDir ?? resolveDataDir();
-  const glyphs = useMemo(() => glyphsFor(props.ascii), [props.ascii]);
+  const glyphs = GLYPHS;
   const [ui, setUi] = useState<UiSettings>(() => loadUiSettings(dir));
   const [store] = useState<{ store: MemoryStore | null; warning?: string }>(() => {
     try { return { store: MemoryStore.open(dir) }; } catch (e) { return { store: null, warning: `Memory unavailable (${(e as Error).message}); legacies will not be kept this session.` }; }
@@ -76,7 +75,7 @@ export function App(props: AppProps): ReactNode {
   const svc: Services = useMemo(() => ({
     data, glyphs, saveDir, configDir: props.configDir, store: store.store, narrator, ui,
     setUi, reloadProvider, warnings: [props.dataWarnings?.length ? `Some book data could not be read and was skipped (${props.dataWarnings.length} problem${props.dataWarnings.length === 1 ? "" : "s"}): ${props.dataWarnings[0]}` : undefined, store.warning, provider?.warning].filter((w): w is string => Boolean(w)), seed: props.seed,
-  }), [data, glyphs, saveDir, props.configDir, store, narrator, ui, reloadProvider, provider, props.seed, props.dataWarnings]);
+  }), [data, saveDir, props.configDir, store, narrator, ui, reloadProvider, provider, props.seed, props.dataWarnings]);
 
   const [screen, setScreen] = useState<Screen>(props.newGame ? "create" : "title");
   const [gs, setGs] = useState<GameState | null>(null);

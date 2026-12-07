@@ -10,7 +10,7 @@ import { formatCopper } from "../../engine/tables.js";
 import { drinkPotion, healingDice } from "../../game/explore.js";
 import { autoEquip } from "../../engine/loadout.js";
 import { generateSigil } from "../../sigil/sigil.js";
-import { useKeys, Frame, SelectList, listKey, useScreenSize } from "../components.js";
+import { PixelIcon, useKeys, Frame, SelectList, listKey, useScreenSize } from "../components.js";
 import { useSvc } from "../services.js";
 import { bookShort, type Color, clip, wrap } from "../theme.js";
 import type { GameApi } from "./Game.js";
@@ -119,7 +119,7 @@ export function Inventory(props: { api: GameApi }): ReactNode {
     const slot = slotOf(member, e.name);
     return { label: `${e.name}${e.qty > 1 ? ` x${e.qty}` : ""}`, hint: slot ? (slot === "mainHand" ? "[main]" : slot === "offHand" ? "[off]" : "[worn]") : "", color: it?.rarity ? RARITY_COLOR[it.rarity] : (it ? "white" : "gray") as Color };
   });
-  const sigil = cur ? generateSigil({ name: cur.name, kind: item?.kind ?? "other", rarity: item?.rarity ?? "common" }, g.ascii ? "ascii" : "unicode") : null;
+  const sigil = cur ? generateSigil({ name: cur.name, kind: item?.kind ?? "other", rarity: item?.rarity ?? "common" }) : null;
   const sigColor: Color = item?.rarity ? RARITY_COLOR[item.rarity] : "white";
   const w = carriedWeight(data, member);
   const cap = carryCapacity(member);
@@ -135,9 +135,9 @@ export function Inventory(props: { api: GameApi }): ReactNode {
           {cur ? (
             <>
               <Text bold color={sigColor} wrap="truncate">{cur.name}</Text>
-              {sigil ? sigil.lines.map((l, n) => <Text key={`${n}`} color={sigColor}>{l}</Text>) : null}
+              {sigil ? <PixelIcon buf={sigil.icon} /> : null}
               {item ? itemFacts(item).map((f, n) => <Text key={`f${n}`} color="cyan" wrap="truncate">{clip(f, detW, g)}</Text>) : <Text color="gray">Not in the item catalog.</Text>}
-              {item ? wrap(item.summary, detW).slice(0, Math.max(2, height - 10 - (sigil?.height ?? 0) - 4)).map((l, n) => <Text key={`s${n}`}>{l}</Text>) : null}
+              {item ? wrap(item.summary, detW).slice(0, Math.max(2, height - 14)).map((l, n) => <Text key={`s${n}`}>{l}</Text>) : null}
               {item?.magic?.properties.slice(0, 2).map((p, n) => <Text key={`p${n}`} color="magenta" wrap="truncate">{clip(`${p.name}: ${p.text}`, detW, g)}</Text>)}
               {item ? <Text color="gray">{`${bookShort(item.source.book)} p.${item.source.page}`}</Text> : null}
             </>

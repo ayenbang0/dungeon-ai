@@ -83,12 +83,9 @@ describe("diceAnim", () => {
   });
 
   // If this fails: dice change width as digits change, making the layout jitter.
-  it("draws fixed-width dice in unicode and ascii", () => {
-    for (const ascii of [true, false]) {
-      const widths = new Set<number>();
-      for (const face of [1, 9, 10, 20]) for (const l of dieLines(face, { ascii })) widths.add(l.length);
-      expect(widths.size).toBe(1);
-    }
-    expect(dieLines(7, { ascii: true }).join("")).toMatch(/^[\x20-\x7e]+$/);
+  it("draws fixed-width dice", () => {
+    const widths = new Set<number>();
+    for (const face of [1, 10, 20]) for (const l of dieLines(face)) widths.add(l.length);
+    expect(widths.size).toBe(1);
   });
 });

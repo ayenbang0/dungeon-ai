@@ -5,6 +5,7 @@
 import { Box, Text, useAnimation, useInput, useWindowSize, type Key } from "ink";
 import { createContext, type ReactNode, useContext, useState } from "react";
 import { normalizeKey } from "./keys.js";
+import { iconSegments, type PixelBuf } from "./pixel.js";
 import { type BorderName, type Color, type Glyphs, clip } from "./theme.js";
 
 /** True while the terminal is too small to draw: screens stay mounted (keeping their state) but ignore keys. */
@@ -73,7 +74,7 @@ export function SelectList(props: { items: readonly ListItem[]; index: number; h
       {items.length === 0 ? <Text color="gray">(nothing here)</Text> : null}
       {rows.map((it, i) => {
         const sel = start + i === index;
-        const mark = it.marked ? (g.ascii ? "*" : "●") : " ";
+        const mark = it.marked ? "●" : " ";
         const pre = `${sel ? g.pointer : " "}${mark}`;
         const hint = it.hint ? ` ${it.hint}` : "";
         const labelW = Math.max(1, width - pre.length - hint.length);
@@ -160,4 +161,20 @@ export function Frame(props: { title: string; g: Glyphs; footer?: readonly (read
 export function useScreenSize(): { width: number; height: number } {
   const { columns, rows } = useWindowSize();
   return { width: Math.max(20, columns), height: Math.max(8, rows - 1) };
+}
+
+/** A small pixel picture (item icon, logo) drawn through the half-block pipeline. */
+export function PixelIcon(props: { buf: PixelBuf; width?: number }): ReactNode {
+  const rows = iconSegments(props.buf);
+  return (
+    <Box flexDirection="column" {...(props.width !== undefined ? { width: props.width } : {})}>
+      {rows.map((row, y) => (
+        <Text key={`${y}`} wrap="truncate">
+          {row.map((s, i) => (
+            <Text key={`${i}`} color={s.color} {...(s.bg ? { backgroundColor: s.bg } : {})}>{s.text}</Text>
+          ))}
+        </Text>
+      ))}
+    </Box>
+  );
 }

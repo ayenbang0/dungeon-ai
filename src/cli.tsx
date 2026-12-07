@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 /**
  * The `dungeon` command. Parses flags, loads the book data bundled with the package, and starts the Ink app on the
- * terminal's alternate screen. Works in Windows cmd and PowerShell (only standard colours and cursor moves are used;
- * --ascii swaps box-drawing and block glyphs for plain ASCII where the font lacks them).
+ * terminal's alternate screen. Map and tokens are truecolor pixel art drawn with half-block cells.
  */
 import { render } from "ink";
 import { normalizeProviderId, PROVIDER_IDS, type ProviderId } from "./ai/index.js";
@@ -15,7 +14,6 @@ const HELP = `dungeon: a fifth-edition dungeon crawl with an AI game master
 Usage: dungeon [options]
 
 Options:
-  --ascii            plain ASCII glyphs (for terminals or fonts without box drawing)
   --seed <text>      seed for the next new game (same seed, same dungeon)
   --provider <id>    game master for this session: ${PROVIDER_IDS.join(", ")}
                      (underscores also work, e.g. anthropic_key)
@@ -26,10 +24,10 @@ Options:
 Settings (game master, API keys, dice speed) are changed in the game under Settings.
 The default game master is offline and needs no network.`;
 
-interface Flags { ascii: boolean; seed?: string; provider?: ProviderId; newGame: boolean; help: boolean; version: boolean }
+interface Flags { seed?: string; provider?: ProviderId; newGame: boolean; help: boolean; version: boolean }
 
 export function parseFlags(argv: readonly string[]): Flags {
-  const f: Flags = { ascii: false, newGame: false, help: false, version: false };
+  const f: Flags = { newGame: false, help: false, version: false };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i] as string;
     const [name, inline] = a.startsWith("--") && a.includes("=") ? [a.slice(0, a.indexOf("=")), a.slice(a.indexOf("=") + 1)] : [a, undefined];
@@ -39,7 +37,6 @@ export function parseFlags(argv: readonly string[]): Flags {
       return v;
     };
     switch (name) {
-      case "--ascii": f.ascii = true; break;
       case "--seed": f.seed = value(); break;
       case "--provider": {
         const v = value();
@@ -79,7 +76,7 @@ async function main(): Promise<void> {
     return;
   }
   const app = render(
-    <App data={data} dataWarnings={dataWarnings} ascii={flags.ascii} newGame={flags.newGame} {...(flags.seed ? { seed: flags.seed } : {})} {...(flags.provider ? { provider: flags.provider } : {})} />,
+    <App data={data} dataWarnings={dataWarnings} newGame={flags.newGame} {...(flags.seed ? { seed: flags.seed } : {})} {...(flags.provider ? { provider: flags.provider } : {})} />,
     { alternateScreen: true, exitOnCtrlC: true },
   );
   await app.waitUntilExit();

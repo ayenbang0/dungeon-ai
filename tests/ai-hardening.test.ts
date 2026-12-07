@@ -125,7 +125,7 @@ describe("provider ids", () => {
     expect(AiConfigSchema.parse({ provider: "opencode_go" }).provider).toBe("opencode-go");
     expect(() => AiConfigSchema.parse({ provider: "nope" })).toThrow();
     expect(parseFlags(["--provider", "claude_code"]).provider).toBe("claude-code");
-    expect(parseFlags(["--provider=openai_key", "--ascii"])).toMatchObject({ provider: "openai-key", ascii: true });
+    expect(parseFlags(["--provider=openai_key"])).toMatchObject({ provider: "openai-key" });
   });
 });
 

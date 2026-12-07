@@ -5,6 +5,7 @@
  * tools share. `describeScene` is pure; `perceptionCheck` only queues its roll and sets found/spotted/discovered flags.
  */
 import { skillBonus } from "../engine/character.js";
+import { placeFrom } from "../engine/compass.js";
 import {
   type Combatant, type CombatState, type RollEvent, alive, conscious, coverFor, lightField, monsterCombatant, sightOf,
 } from "../engine/combat.js";
@@ -16,23 +17,10 @@ import {
 import { pcCombatant } from "./battle.js";
 import { describeFoes, floorField, isExplored, noticeBetween, withRng } from "./explore.js";
 import { roomAt } from "./floor.js";
-import { type FloorEncounter, type GameState, type Landmark, pc } from "./state.js";
+import { npcLabel, npcsInSight, sceneNpcLines } from "./npcs.js";
+import { type FloorEncounter, type GameState, type Landmark, type Npc, pc } from "./state.js";
 
 // ------------------------------------------------------------------ compass
-
-const COMPASS_8 = ["east", "south-east", "south", "south-west", "west", "north-west", "north", "north-east"] as const;
-
-/**
- * Eight-way compass word from `from` to `to` (screen convention: north is up, -y; east is right, +x).
- * Pre: none. Post: "here" for the same cell, else one of the eight compass words. Throws: never.
- */
-export function bearing(from: Pos, to: Pos): string {
-  const dx = to.x - from.x;
-  const dy = to.y - from.y;
-  if (dx === 0 && dy === 0) return "here";
-  const i = ((Math.round(Math.atan2(dy, dx) / (Math.PI / 4)) % 8) + 8) % 8;
-  return COMPASS_8[i] as string;
-}
 
 const VECTORS: Record<string, readonly [number, number]> = {
   right: [1, 0], east: [1, 0], e: [1, 0],
@@ -56,8 +44,6 @@ export function directionVector(word: string): [number, number] | null {
   return v ? [v[0], v[1]] : null;
 }
 
-/** "35 ft north-east" (Chebyshev feet, compass word). */
-export const placeFrom = (from: Pos, to: Pos): string => (from.x === to.x && from.y === to.y ? "right here" : `${distanceFeet(from, to)} ft ${bearing(from, to)}`);
 
 /** Rough health word for a foe: healthy, bloodied or near death (exact numbers stay hidden). */
 export function healthWord(hp: number, maxHp: number): string {
@@ -146,7 +132,7 @@ const conditionWords = (c: Combatant): string => (c.conditions.length === 0 ? "n
 // ------------------------------------------------------------------ the scene
 
 /** Line labels `sceneSummary` keeps (the rest is detail for a full `scene` call). */
-const SUMMARY_LABELS = ["Location", "Hero", "Spotted", "Combat", "Foe", "Your turn"] as const;
+const SUMMARY_LABELS = ["Location", "Hero", "Spotted", "Person", "Combat", "Foe", "Your turn"] as const;
 
 /**
  * Everything the game master knows right now as plain-text lines: where the hero is, terrain and light, companions, exits,
@@ -194,6 +180,7 @@ export function describeScene(data: GameData, g: GameState): string {
       const f = enc.foes.find((x) => distanceFeet(pos, x.pos) === near) as { pos: Pos };
       lines.push(`Spotted: ${describeFoes(enc)}, ${placeFrom(pos, f.pos)}; ${noticeBetween(data, g, i).foesSee ? "they are aware of the party" : "they have not noticed the party"}.`);
     });
+    lines.push(...sceneNpcLines(data, g, pos));
     return lines.join("\n");
   }
 
@@ -313,6 +300,12 @@ export function perceptionCheck(data: GameData, g: GameState): PerceptionResult 
     l.discovered = true;
     add(`landmark ${l.name}`, `${l.name} (${landmarkWhere(l)}${landmarkKind(l)}) comes into view ${placeFrom(pos, l.pos)}: ${trim(l.summary, 240)}`);
   }
+  if (total >= 12) {
+    const people = npcsInSight(data, g, pos).filter((n) => distanceFeet(pos, n.pos) <= 30);
+    for (const n of people) add(`${n.name}'s manner`, `You notice ${n.name} (${n.title}) ${placeFrom(pos, n.pos)}: ${n.mannerism.toLowerCase()}.`);
+    const wary = people.find((n) => total >= 20 && n.attitude !== "friendly");
+    if (wary) add(`${wary.name} hides something`, `Something about ${wary.name} rings false; there is a flaw or a secret behind the ${wary.mannerism.toLowerCase()} (not yet clear; an Insight check would tell more).`);
+  }
   if (total >= 8) {
     const feats = nearbyFeatures(g, pos, 6).filter((f) => f.kind !== "door-open");
     const role = roomAt(g.floor.layout, pos)?.role;
@@ -339,3 +332,30 @@ export function perceptionCheck(data: GameData, g: GameState): PerceptionResult 
 
 /** Keys of the cells a landmark list covers (for callers that need membership tests). */
 export const landmarkKeys = (g: GameState): Set<string> => new Set(landmarksOf(g).map((l) => posKey(l.pos)));
+
+// ------------------------------------------------------------------ insight
+
+export interface InsightResult { natural: number; total: number; person: Npc; text: string }
+
+/** Insight totals that reveal an NPC's ideal, bond and flaw or secret (DC 10, 14, 18). */
+export const INSIGHT_DCS = { ideal: 10, bond: 14, flaw: 18 } as const;
+
+/**
+ * Rolls the hero's Wisdom (Insight) against `person`: total >= 10 reveals the person's ideal, >= 14 the bond, >= 18 the flaw or
+ * secret; below 10 the hero cannot read them. A hostile person is harder to read (-2 to the total).
+ * Pre: party[0] is the hero. Post: the roll is queued; nothing else changes. Throws: never for a consistent GameState.
+ */
+export function insightCheck(g: GameState, person: Npc): InsightResult {
+  const hero = pc(g);
+  const bonus = skillBonus(hero, "insight") - (person.attitude === "hostile" ? 2 : 0);
+  const r = withRng(g, (rng) => rollD20(rng));
+  const total = r.kept + bonus;
+  g.rollQueue.push(d20Event(`${hero.name} Insight`, r.kept, r.dice, bonus));
+  const reads: string[] = [];
+  if (total >= INSIGHT_DCS.ideal) reads.push(`ideal: ${person.ideal}`);
+  if (total >= INSIGHT_DCS.bond) reads.push(`bond: ${person.bond}`);
+  if (total >= INSIGHT_DCS.flaw) reads.push(`flaw or secret: ${person.flaw}`);
+  const head = `Insight ${total} (d20 ${r.kept} ${bonus >= 0 ? "+" : "-"} ${Math.abs(bonus)}) on ${npcLabel(person)}.`;
+  const body = reads.length > 0 ? `The hero reads them: ${reads.join("; ")}.` : "The hero cannot make them out.";
+  return { natural: r.kept, total, person, text: `${head} ${body}` };
+}

@@ -52,6 +52,7 @@ export function ExploreSide(props: { data: GameData; gs: GameState; g: Glyphs; w
   const hero = pc(gs);
   const light = lightLine(data, gs, g);
   const vis = visibleNow(data, gs);
+  const nearby = (gs.floor.npcs ?? []).filter((n) => vis.has(posKey(n.pos))).slice(0, 3);
   const inSight = gs.floor.encounters.map((e, i) => ({ e, i })).filter(({ e }) => !e.cleared && e.foes.some((f) => vis.has(posKey(f.pos))));
   const next = XP_FOR_LEVEL[hero.level] ?? null;
   const landmarks = discoveredLandmarkNames(gs.floor);
@@ -68,6 +69,8 @@ export function ExploreSide(props: { data: GameData; gs: GameState; g: Glyphs; w
           <Text wrap="truncate"><Text color="gray">{`AC ${String(armorClass(data, ch)).padStart(2)} `}</Text><HpLine cur={ch.hp.current} max={ch.hp.max} width={inner - 6} g={g} numbers /></Text>
         </Box>
       ))}
+      {nearby.length > 0 ? <Text color="cyanBright" bold>Nearby:</Text> : null}
+      {nearby.map((n) => <Text key={n.id} color="cyan" wrap="truncate">{clip(`Nearby: ${n.name} (${n.role})`, inner, g)}</Text>)}
       {inSight.length > 0 ? <Text color="redBright" bold>In sight:</Text> : null}
       {inSight.slice(0, 3).map(({ e, i }) => {
         const aware = noticeBetween(data, gs, i).foesSee;

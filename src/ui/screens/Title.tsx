@@ -1,19 +1,13 @@
-/** Title screen: new game, continue, legacy hall, settings, help, quit. A small sigil-like banner, sized to the terminal. */
+/** Title screen: new game, continue, legacy hall, settings, help, quit. A pixel-art banner, sized to the terminal. */
 import { Box, Text } from "ink";
 import { type ReactNode, useState } from "react";
-import { useKeys, Frame, type ListItem, SelectList, listKey, useScreenSize } from "../components.js";
+import { PixelIcon, useKeys, Frame, type ListItem, SelectList, listKey, useScreenSize } from "../components.js";
+import { titleLogo } from "../sprites.js";
 import { useSvc } from "../services.js";
 
 export type TitleChoice = "new" | "continue" | "legacy" | "settings" | "help" | "quit";
 
-const BANNER = [
-  "  ____                                      ",
-  " |  _ \\ _   _ _ __   __ _  ___  ___  _ __  ",
-  " | | | | | | | '_ \\ / _` |/ _ \\/ _ \\| '_ \\ ",
-  " | |_| | |_| | | | | (_| |  __/ (_) | | | |",
-  " |____/ \\__,_|_| |_|\\__, |\\___|\\___/|_| |_|",
-  "                    |___/                  ",
-];
+const LOGO = titleLogo();
 
 export function Title(props: { hasSave: boolean; saveLabel?: string; notice?: string; onChoose: (c: TitleChoice) => void }): ReactNode {
   const { glyphs: g, narrator, warnings, data } = useSvc();
@@ -33,12 +27,12 @@ export function Title(props: { hasSave: boolean; saveLabel?: string; notice?: st
     if (key.return) { const c = items[idx]; if (c) props.onChoose(c.id); return; }
     if (input === "q" || key.escape) props.onChoose("quit");
   });
-  const showBanner = width >= 50 && height >= 22;
+  const showBanner = width >= 56 && height >= 26;
   const counts = `${data.monsters.list().length} monsters, ${data.spells.list().length} spells, ${data.items.list().length} items from the books`;
   return (
     <Frame title="Dungeon" g={g} width={width} height={height} color="yellow" footer={[["up/down", "choose"], ["Enter", "select"], ["q", "quit"]]}>
       <Box flexDirection="column" alignItems="center" flexGrow={1}>
-        {showBanner ? BANNER.map((l, i) => <Text key={`${i}`} color="redBright" bold>{l}</Text>) : <Text color="redBright" bold>DUNGEON</Text>}
+        {showBanner ? <PixelIcon buf={LOGO} /> : <Text color="redBright" bold>DUNGEON</Text>}
         <Text color="gray">A fifth-edition open world. Death is permanent.</Text>
         <Box marginTop={1} width={Math.min(60, width - 6)}>
           <SelectList items={items.map((x) => x.item)} index={idx} height={items.length} width={Math.min(60, width - 6)} g={g} />

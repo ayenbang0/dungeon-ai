@@ -7,46 +7,18 @@ import type { Character } from "../engine/character.js";
 import type { GameData } from "../engine/data.js";
 import { type Layout, type Room, generateLayout, generateWorld, roomCenter } from "../engine/dungeon.js";
 import { adjustedXp, monsterXp } from "../engine/encounters.js";
-import { type Environment, type Pos, TERRAIN, type TerrainKind, posKey } from "../engine/environment.js";
+import { type Pos, posKey } from "../engine/environment.js";
 import { populate } from "../engine/populate.js";
 import type { Rng } from "../engine/rng.js";
 import { classifyEncounter, crValue, partyThreshold } from "../engine/tables.js";
+import { cellsAround, standable } from "./cells.js";
 import type { FloorEncounter, FloorState, Trap } from "./state.js";
 import { landmarksFor } from "./landmarks.js";
+import { populateDungeon, populateSurface } from "./npcs.js";
 import { planSurface } from "./world.js";
 
 export const FLOOR_WIDTH = 64;
 export const FLOOR_HEIGHT = 32;
-
-const standable = (env: Environment, p: Pos): boolean => {
-  if (p.x < 0 || p.y < 0 || p.x >= env.width || p.y >= env.height) return false;
-  const t = TERRAIN[env.cells[p.y * env.width + p.x] as TerrainKind];
-  return t.passable && !t.onEnter && !t.swim && t.moveCost === 1 && !t.opaque;
-};
-
-/**
- * Up to `n` free standable cells closest to `center` (breadth-first over passable cells), skipping `taken`. May return fewer
- * when the area is cramped.
- */
-export function cellsAround(env: Environment, center: Pos, n: number, taken: ReadonlySet<string>, within?: Room): Pos[] {
-  const out: Pos[] = [];
-  const seen = new Set<string>([posKey(center)]);
-  const queue: Pos[] = [center];
-  const inRoom = (p: Pos): boolean => !within || (p.x >= within.x && p.x < within.x + within.w && p.y >= within.y && p.y < within.y + within.h);
-  while (queue.length > 0 && out.length < n) {
-    const p = queue.shift() as Pos;
-    if (standable(env, p) && !taken.has(posKey(p)) && inRoom(p)) out.push(p);
-    for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1]] as const) {
-      const q = { x: p.x + dx, y: p.y + dy };
-      const k = posKey(q);
-      if (seen.has(k) || q.x < 0 || q.y < 0 || q.x >= env.width || q.y >= env.height) continue;
-      if (!TERRAIN[env.cells[q.y * env.width + q.x] as TerrainKind].passable) continue;
-      seen.add(k);
-      queue.push(q);
-    }
-  }
-  return out;
-}
 
 /** Dice for a trap at `danger` for a party of `level`, read from the DMG "Damage Severity by Level" table in the rules data. */
 export function trapDamage(data: GameData, danger: "Setback" | "Dangerous" | "Deadly", level: number): string | null {
@@ -194,9 +166,10 @@ export function makeFloor(data: GameData, rng: Rng, party: readonly Character[],
   }
   const traps = placeTraps(data, rng, layout, Math.max(...levels), depth, taken);
   const landmarks = opts.campaignId ? landmarksFor(data, { campaignId: opts.campaignId, finalDepth: opts.finalDepth ?? depth }, depth, layout) : [];
+  const npcs = populateDungeon(data, rng, layout, { depth, taken, bossName: opts.bossName ?? "its master", final: opts.final });
   return {
     depth, layout, encounters, treasures: pop.treasures, explored: "0".repeat(layout.env.width * layout.env.height),
-    positions, visitedRooms: [], traps, ...(landmarks.length > 0 ? { landmarks } : {}),
+    positions, visitedRooms: [], traps, ...(landmarks.length > 0 ? { landmarks } : {}), ...(npcs.length > 0 ? { npcs } : {}),
   };
 }
 
@@ -212,9 +185,11 @@ export function makeSurface(data: GameData, rng: Rng, party: readonly Character[
   const layout = generateWorld(rng, { sites: plan.wishes });
   const positions = cellsAround(layout.env, layout.start, party.length, new Set());
   if (positions.length < party.length) throw new Error("the town plaza has no room for the party");
+  const landmarks = plan.landmarks(layout);
+  const npcs = populateSurface(data, rng, layout, { party: positions, landmarks, ...(o.campaignId ? { campaignId: o.campaignId } : {}), mainBoss: o.mainBoss });
   return {
     depth: 0, layout, encounters: [], treasures: [], explored: "0".repeat(layout.env.width * layout.env.height),
-    positions, visitedRooms: [], traps: [], landmarks: plan.landmarks(layout),
+    positions, visitedRooms: [], traps: [], landmarks, npcs,
   };
 }
 

@@ -6,7 +6,8 @@
 import { characterSenses } from "../engine/combat.js";
 import type { GameData } from "../engine/data.js";
 import type { Pos } from "../engine/environment.js";
-import { cellsAround, makeFloor } from "./floor.js";
+import { cellsAround, npcCells } from "./cells.js";
+import { makeFloor } from "./floor.js";
 import { chapterFor, discoverLandmarks, markExplored, passTime, toggleLight, withRng } from "./explore.js";
 import { type GameState, type Landmark, pc, say, siteLandmark } from "./state.js";
 import { dungeonAt, portalPartner } from "./world.js";
@@ -15,7 +16,7 @@ const sameCell = (a: Pos, b: Pos): boolean => a.x === b.x && a.y === b.y;
 
 /** Distinct free cells for the whole party around `center` on the current floor. */
 function partyCellsAround(g: GameState, center: Pos): Pos[] {
-  const cells = cellsAround(g.floor.layout.env, center, g.party.length, new Set());
+  const cells = cellsAround(g.floor.layout.env, center, g.party.length, npcCells(g.floor));
   while (cells.length < g.party.length) cells.push({ ...center });
   return cells;
 }

@@ -17,7 +17,9 @@ import {
 } from "../engine/environment.js";
 import { type Rng, createRng } from "../engine/rng.js";
 import { formatCopper } from "../engine/tables.js";
-import { cellsAround, roomAt } from "./floor.js";
+import { cellsAround, npcAt, npcCells } from "./cells.js";
+import { wanderNpcs } from "./npcs.js";
+import { roomAt } from "./floor.js";
 import { type SurfaceEvent, rollSurfaceEvent, surfaceEncounter, travelCheck } from "./events.js";
 import { chapterIndex } from "./landmarks.js";
 import { type FloorEncounter, type GameState, pc, say } from "./state.js";
@@ -358,6 +360,8 @@ export function step(data: GameData, g: GameState, dx: number, dy: number, opts:
   const kind = terrainAt(env, to);
   const t = TERRAIN[kind];
   if (!t.passable) return { ...res, blocked: t.label };
+  const person = npcAt(g.floor, to);
+  if (person) return { ...res, blocked: `${person.name} (${person.title}) is in the way; talk to them instead` };
   const foe = foeAt(g, to);
   if (foe) {
     const n = noticeBetween(data, g, foe.index);
@@ -395,6 +399,7 @@ export function step(data: GameData, g: GameState, dx: number, dy: number, opts:
   }
   res.moved = true;
   g.turn += 1;
+  wanderNpcs(g);
   passTime(data, g, t.moveCost);
   withRng(g, (rng) => {
     // Terrain and traps for everyone who changed cell (back to front so a death does not shift indexes still to visit).
@@ -476,7 +481,7 @@ function surfaceTerrain(g: GameState): TerrainKind {
 function placeGroup(g: GameState, rng: Rng, count: number, minFt: number, maxFt: number): Pos[] {
   const env = g.floor.layout.env;
   const leader = g.floor.positions[0] as Pos;
-  const taken = new Set<string>([...g.floor.positions.map(posKey), ...g.floor.encounters.flatMap((e) => (e.cleared ? [] : e.foes.map((f) => posKey(f.pos))))]);
+  const taken = new Set<string>([...npcCells(g.floor), ...g.floor.positions.map(posKey), ...g.floor.encounters.flatMap((e) => (e.cleared ? [] : e.foes.map((f) => posKey(f.pos))))]);
   const all = cellsAround(env, leader, 500, taken);
   const ring = all.filter((p) => distanceFeet(p, leader) >= minFt && distanceFeet(p, leader) <= maxFt);
   const anchor = ring.length > 0 ? rng.pick(ring) : (all[all.length - 1] ?? leader);
@@ -635,7 +640,7 @@ function wanderers(data: GameData, g: GameState, rng: Rng): { foes: string[]; po
   const env = g.floor.layout.env;
   const visible = visibleNow(data, g);
   const leader = g.floor.positions[0] as Pos;
-  const taken = new Set<string>([...g.floor.positions.map(posKey), ...g.floor.encounters.flatMap((e) => (e.cleared ? [] : e.foes.map((f) => posKey(f.pos))))]);
+  const taken = new Set<string>([...npcCells(g.floor), ...g.floor.positions.map(posKey), ...g.floor.encounters.flatMap((e) => (e.cleared ? [] : e.foes.map((f) => posKey(f.pos))))]);
   const all = cellsAround(env, leader, 400, taken);
   const far = all.filter((p) => !visible.has(posKey(p)) && distanceFeet(p, leader) >= 30 && distanceFeet(p, leader) <= 80);
   const anchor = far.length > 0 ? rng.pick(far) : (all.filter((p) => !visible.has(posKey(p)))[0] ?? all[all.length - 1] ?? leader);

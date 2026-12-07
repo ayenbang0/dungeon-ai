@@ -26,6 +26,7 @@ import { ABILITY_ORDER, SKILLS, XP_FOR_LEVEL, abilityMod, formatCopper } from ".
 import { type ActionResult, runAction } from "../game/actions.js";
 import { withRng } from "../game/explore.js";
 import { runImprovTool } from "../game/improv.js";
+import { npcListLines } from "../game/npcs.js";
 import { directionVector } from "../game/scene.js";
 import { storyForPlayer } from "./story.js";
 import type { GameState } from "../game/state.js";
@@ -64,6 +65,9 @@ export const DM_COMMANDS: readonly DmCommand[] = [
   { name: "where", usage: "/where", summary: "Floor depth, light status and hero position." },
   { name: "move", usage: "/move <direction> [feet]", summary: "Move, e.g. /move right 20 (up/down/left/right, north-east...)." },
   { name: "go", usage: "/go <target>", summary: "Travel toward stairs, tavern, market, temple, ruin, a name or x,y." },
+  { name: "npcs", usage: "/npcs", summary: "People in sight and people you have met on this floor." },
+  { name: "talk", usage: "/talk <name>", summary: "Walk up to a person in sight (within 30 ft) and speak with them." },
+  { name: "insight", usage: "/insight <name>", summary: "Read a person in sight (Wisdom/Insight): ideal, bond, flaw or secret by the roll." },
   { name: "attack", usage: "/attack <foe> [with <weapon>]", summary: "Attack a visible foe on your turn." },
   { name: "cast", usage: "/cast <spell> [at <target>[, <target>]]", summary: "Cast a spell, optionally aimed (foe, ally, self or x,y)." },
   { name: "dodge", usage: "/dodge", summary: "Take the Dodge action." },
@@ -618,6 +622,8 @@ function runActionCommand(data: GameData, g: GameState, cmd: string, arg: string
       if (!directionVector(dir)) return usage("/move <direction> [feet]  (direction: up, down, left, right, north-east...)");
       return go("move", { direction: dir, ...(feet === undefined ? {} : { feet }) });
     }
+    case "talk": return arg ? go("talk_to_npc", { npc: arg, forPlayer: true }) : usage("/talk <name>");
+    case "insight": return arg ? go("insight_check", { npc: arg }) : usage("/insight <name>");
     case "go": return arg ? go("move", { toward: arg.replace(/^to\s+/i, "") }) : usage("/go <target>");
     case "attack": {
       if (!arg) return usage("/attack <foe> [with <weapon>]");
@@ -693,6 +699,7 @@ export function runDmCommand(data: GameData, g: GameState, input: string): DmRep
     lore: (a) => loreLines(data, g, a),
     roll: (a) => rollLines(g, a),
     where: () => whereLines(data, g),
+    npcs: () => npcListLines(data, g),
     story: () => (g.story ? storyForPlayer(g.story).split("\n") : ["No story has been planned for this run."]),
   };
   const handler = handlers[cmd];

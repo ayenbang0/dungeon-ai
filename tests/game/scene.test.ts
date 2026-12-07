@@ -5,7 +5,8 @@ import { startFloorCombat } from "../../src/game/battle.js";
 import { descend } from "../../src/game/travel.js";
 import { newGame } from "../../src/game/newgame.js";
 import { standardArrayFor } from "../../src/game/party.js";
-import { bearing, describeScene, directionVector, perceptionCheck } from "../../src/game/scene.js";
+import { bearing } from "../../src/engine/compass.js";
+import { describeScene, directionVector, perceptionCheck } from "../../src/game/scene.js";
 import type { GameState } from "../../src/game/state.js";
 
 const data = loadGameData("data");
