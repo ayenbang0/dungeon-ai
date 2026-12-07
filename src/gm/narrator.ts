@@ -12,8 +12,9 @@ import { IMPROV_TOOL_NAMES, IMPROV_TOOLS, runImprovTool } from "../game/improv.j
 import { type GameData, campaignById } from "../engine/data.js";
 import { type MemoryRecord, type MemoryStore, newMemoryId, parseMemoryDirectives, renderForPrompt, retrieve } from "../memory/index.js";
 import { describeScene } from "../game/scene.js";
+import { gmKnowledge } from "./knowledge.js";
 import type { GameState } from "../game/state.js";
-import { advanceStory, currentAct, planStoryWithGm, storyForPrompt } from "./story.js";
+import { advanceStory, currentAct, planStoryWithGm } from "./story.js";
 
 export type NarrationEvent =
   | { kind: "intro" }
@@ -211,7 +212,8 @@ export class Narrator {
       ...(e.kind === "act" ? ["You are adjudicating a free-form player action under fifth-edition rules. Every mechanical consequence must go through your tools: roll_check for improvised ability checks, cast_spell before narrating any spell, foe_save for enemy saves, deal_damage for improvised damage, apply_condition for imposed conditions. Never invent rolls, DCs, damage totals or outcomes; narrate only what the tools resolve. Be generous but fair: improvised actions are ability checks against DC 5 (very easy), 10 (easy), 15 (medium), 20 (hard), 25 (very hard) or 30 (nearly impossible). When the hero attempts something they cannot do — a spell they do not know or have not prepared, no spell slot left, a reaction spell, or acting outside their turn in combat — refuse it in the fiction without calling tools (the attempt fizzles, the moment passes)."] : []),
       g.campaign ? `Campaign backdrop: ${g.campaign.title}. ${g.campaign.premise}` : "",
       `The final enemy is ${g.campaign?.villain ?? g.bossName} (${g.bossName}), in the main dungeon of this land. ${g.depth === 0 ? "The party is on the open surface." : `The party is in ${g.site ?? "a dungeon"}, on floor ${g.depth} of ${g.finalDepth}.`}`,
-      g.story ? storyForPrompt(g.story, g) : "",
+      "You are told everything: the PLAYER KNOWLEDGE block is what the player's hero already knows (their sheet, pack, spells, the places and people met, the log), so never contradict it or ask the player for it. The GM-ONLY block is your private knowledge: use it to steer the story, place foreshadowing, voice people and adjudicate; reveal it only through what the hero perceives, learns or is told in play.",
+      gmKnowledge(this.data, g),
       ...(e.kind === "act" ? [ACTION_RULES] : []),
       OPEN_WORLD_RULES,
       LANDMARK_RULES,

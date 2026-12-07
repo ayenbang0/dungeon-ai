@@ -204,8 +204,8 @@ function heroSpeed(data: GameData, ch: Character): number {
 
 // ---------------------------------------------------------------- hero pages
 
-function meLines(data: GameData, g: GameState): string[] {
-  const ch = heroOf(g);
+export function meLines(data: GameData, g: GameState, who?: Character): string[] {
+  const ch = who ?? heroOf(g);
   if (!ch) return ["You have no hero to describe."];
   const sub = ch.subclassName ? ` (${ch.subclassName})` : "";
   const next = ch.level < 20 ? XP_FOR_LEVEL[ch.level] : undefined;
@@ -242,8 +242,8 @@ function meLines(data: GameData, g: GameState): string[] {
   return lines;
 }
 
-function inventoryLines(data: GameData, g: GameState): string[] {
-  const ch = heroOf(g);
+export function inventoryLines(data: GameData, g: GameState, who?: Character): string[] {
+  const ch = who ?? heroOf(g);
   if (!ch) return ["You have no hero to describe."];
   const eq = ch.equipment;
   const lines = [
@@ -262,8 +262,8 @@ function inventoryLines(data: GameData, g: GameState): string[] {
   return lines;
 }
 
-function spellsLines(data: GameData, g: GameState): string[] {
-  const ch = heroOf(g);
+export function spellsLines(data: GameData, g: GameState, who?: Character): string[] {
+  const ch = who ?? heroOf(g);
   if (!ch) return ["You have no hero to describe."];
   const levelOf = (name: string): number | undefined => data.spells.find(name)?.level;
   const lines = [`${ch.name} spells (* prepared):`];
@@ -284,8 +284,8 @@ function spellsLines(data: GameData, g: GameState): string[] {
   return lines;
 }
 
-function skillsLines(_data: GameData, g: GameState): string[] {
-  const ch = heroOf(g);
+export function skillsLines(_data: GameData, g: GameState, who?: Character): string[] {
+  const ch = who ?? heroOf(g);
   if (!ch) return ["You have no hero to describe."];
   const lines = [`${ch.name} skills (* proficient, ** expert):`];
   for (const skill of Object.keys(SKILLS)) {
@@ -330,8 +330,8 @@ const shorten = (text: string, limit = 400): string => {
   return `${text.slice(0, cut > 0 ? cut : limit)}...`;
 };
 
-function featuresLines(data: GameData, g: GameState): string[] {
-  const ch = heroOf(g);
+export function featuresLines(data: GameData, g: GameState, who?: Character): string[] {
+  const ch = who ?? heroOf(g);
   if (!ch) return ["You have no hero to describe."];
   const lines = [`${ch.name} features:`];
   if (ch.features.length === 0 && ch.feats.length === 0) lines.push("No features yet.");
