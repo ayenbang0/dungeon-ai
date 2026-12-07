@@ -73,8 +73,28 @@ describe("Ink app", () => {
     }
     await until(app.lastFrame, "Press Enter to begin");
     app.stdin.write(ENTER);
-    const game = await until(app.lastFrame, "Floor 1", 5000);
-    expect(game).toContain("Party");
+    const game = await until(app.lastFrame, "Party", 5000);
+    expect(game).toMatch(/Floor 1|Town/);
     expect(game).toContain("Log");
+  });
+
+  // Bug caught: Z not acting as Enter on list screens.
+  it("Z selects a menu entry like Enter", async () => {
+    const app = mount();
+    await until(app.lastFrame, "New game");
+    for (let i = 0; i < 3; i++) { app.stdin.write(DOWN); await tick(); }
+    app.stdin.write("z");
+    await until(app.lastFrame, "How to play");
+    // Bug caught: X not acting as Esc/back.
+    app.stdin.write("x");
+    await until(app.lastFrame, "New game");
+  });
+
+  // Bug caught: the Z/X key mapping swallowing the letters in free-text fields (a hero named "Zax" could not be typed).
+  it("types z and x in the name field", async () => {
+    const app = mount({ newGame: true });
+    await until(app.lastFrame, "What is your hero called");
+    for (const ch of "Zax") { app.stdin.write(ch); await tick(20); }
+    await until(app.lastFrame, "Zax");
   });
 });

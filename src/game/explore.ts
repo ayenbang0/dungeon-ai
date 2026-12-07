@@ -13,11 +13,12 @@ import { buildEncounter } from "../engine/encounters.js";
 import { arcaneRecovery, refreshFeatures, songOfRestDie } from "../engine/featureRules.js";
 import {
   type LightField, type LightKind, type LightSource, type Pos, type Viewer, LIGHT_RADII, TERRAIN, type TerrainKind, computeLightField,
-  distanceFeet, parseSenses, perceives, posKey, setTerrain, terrainAt, visibleCells,
+  distanceFeet, hasLineOfSight, parseSenses, perceives, posKey, setTerrain, terrainAt, visibleCells,
 } from "../engine/environment.js";
 import { type Rng, createRng } from "../engine/rng.js";
 import { formatCopper } from "../engine/tables.js";
 import { cellsAround, makeFloor, roomAt } from "./floor.js";
+import { chapterIndex } from "./landmarks.js";
 import { type FloorEncounter, type GameState, pc, say } from "./state.js";
 
 // ------------------------------------------------------------------ rng
@@ -314,6 +315,7 @@ export type StepEvent =
   | { kind: "spotted"; index: number }
   | { kind: "treasure"; items: string[]; cp: number }
   | { kind: "stairs" }
+  | { kind: "landmark"; name: string }
   | { kind: "combat"; index: number; surprised?: "party" | "foes" };
 
 export interface StepResult {
@@ -420,9 +422,10 @@ export function step(data: GameData, g: GameState, dx: number, dy: number, opts:
     res.events.push({ kind: "room", roomId: room.id, role: room.role });
   }
   if (to.x === g.floor.layout.exit.x && to.y === g.floor.layout.exit.y && g.depth < g.finalDepth) {
-    say(g, "Stairs lead down into the dark. Press > to descend.", "info");
+    say(g, "Stairs lead down into the dark. Tell the GM you want to descend.", "info");
     res.events.push({ kind: "stairs" });
   }
+  for (const name of discoverLandmarks(g)) res.events.push({ kind: "landmark", name });
   checkNotice(data, g, res);
   return res;
 }
@@ -437,7 +440,7 @@ function checkNotice(data: GameData, g: GameState, res: StepResult): void {
     }
     if (n.partySees && !enc.spotted) {
       enc.spotted = true;
-      say(g, `You spot ${describeFoes(enc)} ahead; they have not noticed you. Press F to ambush or sneak around.`, "warn");
+      say(g, `You spot ${describeFoes(enc)} ahead; they have not noticed you. Tell the GM if you want to ambush them or sneak around.`, "warn");
       res.events.push({ kind: "spotted", index: i });
     }
   });
@@ -510,7 +513,7 @@ function wanderCheck(g: GameState, rng: Rng, label: string): boolean {
 export function shortRest(data: GameData, g: GameState): RestResult {
   if (g.phase !== "explore") return { ok: false, reason: "not now" };
   return withRng(g, (rng) => {
-    if (wanderCheck(g, rng, "Wandering monster check (1 on d6)")) {
+    if (g.depth > 0 && wanderCheck(g, rng, "Wandering monster check (1 on d6)")) {
       passTime(data, g, rng.int(5, 50) * 60, { lightBurns: false });
       const w = wanderers(data, g, rng);
       if (w.foes.length > 0) { say(g, "Footsteps! Something finds you before the rest is done.", "bad"); return { ok: false, interrupted: w }; }
@@ -553,7 +556,7 @@ export function longRest(data: GameData, g: GameState): RestResult {
   if (g.lastLongRest >= 0 && wait > 0) return { ok: false, reason: `Only one long rest per 24 hours (${Math.ceil(wait / 3600)} h to go).` };
   return withRng(g, (rng) => {
     for (const half of [1, 2]) {
-      if (wanderCheck(g, rng, `Wandering monster check ${half}/2 (1 on d6)`)) {
+      if (g.depth > 0 && wanderCheck(g, rng, `Wandering monster check ${half}/2 (1 on d6)`)) {
         passTime(data, g, rng.int(1, 4) * 3600, { lightBurns: false });
         const w = wanderers(data, g, rng);
         if (w.foes.length > 0) { say(g, "Your watch shouts a warning: something approaches the camp!", "bad"); return { ok: false, interrupted: w }; }
@@ -602,30 +605,56 @@ export function drinkPotion(data: GameData, g: GameState, itemName: string, idx:
 
 export interface ChapterRef { title: string; encounters: { title: string; monsters: { name: string; count: number }[] }[] }
 
-/** The campaign chapter floor `depth` stands for (chapters spread evenly over the floors). */
+/** The campaign chapter floor `depth` stands for (chapters spread evenly over the floors); none for the surface town (depth 0). */
 export function chapterFor(data: GameData, g: GameState, depth: number): ChapterRef | undefined {
+  if (depth < 1) return undefined;
   const c = g.campaign ? campaignById(data, g.campaign.id) : undefined;
   if (!c || c.chapters.length === 0) return undefined;
-  const i = Math.min(c.chapters.length - 1, Math.floor(((depth - 1) * c.chapters.length) / g.finalDepth));
-  const ch = c.chapters[i];
+  const ch = c.chapters[chapterIndex(c.chapters.length, depth, g.finalDepth)];
   return ch ? { title: ch.title, encounters: ch.encounters } : undefined;
 }
 
-/** Takes the stairs down. Pre: leader on the stairs and not on the final floor. */
+/**
+ * Takes the stairs down: from the town's ruin to floor 1, or from a dungeon floor to the next. Pre: leader on the stairs
+ * (`layout.exit`) and not on the final floor. Post: returns null and the party stands on the new floor; otherwise the reason it failed.
+ */
 export function descend(data: GameData, g: GameState): string | null {
   const leader = g.floor.positions[0] as Pos;
   if (g.phase !== "explore") return "Not now.";
   if (leader.x !== g.floor.layout.exit.x || leader.y !== g.floor.layout.exit.y) return "You need to stand on the stairs (>).";
   if (g.depth >= g.finalDepth) return "There is no way further down.";
+  const fromTown = g.depth === 0;
   g.depth += 1;
   const chapter = chapterFor(data, g, g.depth);
-  g.floor = withRng(g, (rng) => makeFloor(data, rng, g.party, g.depth, { final: g.depth === g.finalDepth, bossName: g.bossName, campaignEncounters: chapter?.encounters }));
+  g.floor = withRng(g, (rng) => makeFloor(data, rng, g.party, g.depth, {
+    final: g.depth === g.finalDepth, bossName: g.bossName, campaignEncounters: chapter?.encounters,
+    ...(g.campaign ? { campaignId: g.campaign.id, finalDepth: g.finalDepth } : {}),
+  }));
   passTime(data, g, 60);
   g.turn += 1;
-  say(g, `You descend to floor ${g.depth} of ${g.finalDepth}${chapter ? `: ${chapter.title}` : ""}.`, "info");
+  say(g, `${fromTown ? "You leave the sunlit town and descend into the dark: floor" : "You descend to floor"} ${g.depth} of ${g.finalDepth}${chapter ? `: ${chapter.title}` : ""}.`, "info");
   if (g.depth === g.finalDepth) say(g, `The air is heavy here. ${g.bossName} waits somewhere on this floor.`, "warn");
   markExplored(data, g);
+  discoverLandmarks(g);
   return null;
+}
+
+/**
+ * Marks the landmarks the party has now reached (a non-distant one within 15 ft) or sighted (a distant one within 150 ft), each with
+ * line of sight to its cell, says so, and returns the newly discovered names. Post: those landmarks are `discovered`.
+ */
+export function discoverLandmarks(g: GameState): string[] {
+  const env = g.floor.layout.env;
+  const found: string[] = [];
+  for (const lm of g.floor.landmarks ?? []) {
+    if (lm.discovered) continue;
+    const seen = g.floor.positions.some((p) => (lm.distant ? distanceFeet(p, lm.pos) <= 150 : distanceFeet(p, lm.pos) <= 15) && hasLineOfSight(env, p, lm.pos));
+    if (!seen) continue;
+    lm.discovered = true;
+    found.push(lm.name);
+    say(g, lm.distant ? `You sight ${lm.name} in the distance.` : `You reach ${lm.name}.`, "info");
+  }
+  return found;
 }
 
 /** Can the leader see anything without light? (for a warning line). */

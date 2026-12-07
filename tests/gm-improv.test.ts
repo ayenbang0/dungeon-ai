@@ -163,7 +163,7 @@ describe("narrator act", () => {
     const n = new Narrator({ data, provider: null });
     const res = await n.narrate({ kind: "act", text: "I juggle torches" }, g);
     expect(res.source).toBe("offline");
-    expect(res.text).toBe("No game master is connected to adjudicate that. Choose Claude Code or another provider in Settings, or use the menu to cast and attack.");
+    expect(res.text).toBe("The GM is offline: use commands, e.g. /move right 20, /attack <foe>, /end, /rest, /look. Type /help.");
   });
 
   // If this fails: concurrent free-form actions pile up provider requests instead of refusing at once.

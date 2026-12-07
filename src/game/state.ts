@@ -8,7 +8,7 @@ import type { Character } from "../engine/character.js";
 import { autoPickClassOptions, normalizeClassOptions } from "../engine/classOptions.js";
 import type { GameData } from "../engine/data.js";
 import type { CombatState, RollEvent } from "../engine/combat.js";
-import type { Layout } from "../engine/dungeon.js";
+import type { LandmarkDomain, Layout } from "../engine/dungeon.js";
 import type { LightKind, Pos } from "../engine/environment.js";
 import type { PlacedTreasure } from "../engine/populate.js";
 import { resolveDataDir } from "../memory/store.js";
@@ -42,6 +42,26 @@ export interface FloorEncounter {
  */
 export interface Trap { pos: Pos; kind: "pit" | "darts"; dc: number; saveDc: number; attackBonus: number; damage: string; fallFeet: number; found: boolean; sprung: boolean }
 
+export type { LandmarkDomain };
+
+/** A named place from the campaign book that exists on the map. */
+export interface Landmark {
+  /** Verbatim book name, e.g. "Cragmaw Hideout". */
+  name: string;
+  /** Condensed book text of the location. */
+  summary: string;
+  domain: LandmarkDomain;
+  /** Cell on the current floor (sky/sea: the cell it is viewed from, its shore or dock). */
+  pos: Pos;
+  /** Underground landmarks: the room that is this place. */
+  roomId?: number;
+  page?: number;
+  /** Not walkable: sighted far off in the sky or across the water. */
+  distant: boolean;
+  /** The party has seen or reached it (the GM may name it; unknown ones are only hinted). */
+  discovered: boolean;
+}
+
 export interface FloorState {
   depth: number;
   layout: Layout;
@@ -54,6 +74,8 @@ export interface FloorState {
   /** Rooms whose arrival has been narrated. */
   visitedRooms: number[];
   traps: Trap[];
+  /** Named places from the campaign book that exist on this floor (absent in saves from before landmarks and in free dungeons). */
+  landmarks?: Landmark[];
 }
 
 export interface LightState {

@@ -23,11 +23,16 @@ import {
 } from "../engine/character.js";
 import { parseDice, roll } from "../engine/dice.js";
 import { ABILITY_ORDER, SKILLS, XP_FOR_LEVEL, abilityMod, formatCopper } from "../engine/tables.js";
+import { type ActionResult, runAction } from "../game/actions.js";
 import { withRng } from "../game/explore.js";
+import { runImprovTool } from "../game/improv.js";
+import { directionVector } from "../game/scene.js";
 import type { GameState } from "../game/state.js";
 
 export interface DmReply {
   lines: string[];
+  /** True when the command changed the run (a move, attack, rest...): the caller must flush dice, death and combat state. */
+  mutated: boolean;
 }
 
 export interface DmCommand {
@@ -56,6 +61,24 @@ export const DM_COMMANDS: readonly DmCommand[] = [
   { name: "lore", usage: "/lore <topic>", summary: "Look up a lore entry." },
   { name: "roll", usage: "/roll <dice>", summary: "Roll dice, e.g. /roll 2d6+3 (max 20 dice, 1000 sides)." },
   { name: "where", usage: "/where", summary: "Floor depth, light status and hero position." },
+  { name: "move", usage: "/move <direction> [feet]", summary: "Move, e.g. /move right 20 (up/down/left/right, north-east...)." },
+  { name: "go", usage: "/go <target>", summary: "Travel toward stairs, tavern, market, temple, ruin, a name or x,y." },
+  { name: "attack", usage: "/attack <foe> [with <weapon>]", summary: "Attack a visible foe on your turn." },
+  { name: "cast", usage: "/cast <spell> [at <target>[, <target>]]", summary: "Cast a spell, optionally aimed (foe, ally, self or x,y)." },
+  { name: "dodge", usage: "/dodge", summary: "Take the Dodge action." },
+  { name: "dash", usage: "/dash", summary: "Take the Dash action." },
+  { name: "disengage", usage: "/disengage", summary: "Take the Disengage action." },
+  { name: "hide", usage: "/hide", summary: "Take the Hide action." },
+  { name: "assist", usage: "/assist <ally>", summary: "Take the Help action for an ally." },
+  { name: "end", usage: "/end", summary: "End your turn (the enemies then act).", aliases: ["endturn"] },
+  { name: "potion", usage: "/potion <item> [on <ally>]", summary: "Drink or give a healing potion." },
+  { name: "rest", usage: "/rest short|long", summary: "Rest for an hour or eight (not in a fight)." },
+  { name: "light", usage: "/light [on|off]", summary: "Light or snuff your light." },
+  { name: "descend", usage: "/descend", summary: "Take the stairs down (stand on them first)." },
+  { name: "ambush", usage: "/ambush [target]", summary: "Sneak attack a spotted, unaware group." },
+  { name: "look", usage: "/look", summary: "Perception check: look around and search.", aliases: ["search"] },
+  { name: "scene", usage: "/scene", summary: "What the GM sees: location, enemies, battlefield." },
+  { name: "wait", usage: "/wait [seconds]", summary: "Let time pass (default 6 s)." },
 ];
 
 /** Profile is added to Character by another change; read it structurally so this file compiles either way. */
@@ -567,6 +590,66 @@ function whereLines(_data: GameData, g: GameState): string[] {
 
 // ---------------------------------------------------------------- entry point
 
+/** Splits "a, b and c" style target lists. Pre: none. Post: trimmed non-empty names. */
+const splitTargets = (s: string): string[] => s.split(/\s*(?:,|\band\b)\s*/i).map((t) => t.trim()).filter(Boolean);
+
+/**
+ * Maps an action slash-command to an engine action (null when `cmd` is no action command).
+ * Pre: `cmd` lowercase, `arg` trimmed. Post: the action result with `mutated` true. Throws: never.
+ */
+function runActionCommand(data: GameData, g: GameState, cmd: string, arg: string): { lines: string[]; mutated: boolean } | null {
+  const usage = (u: string): { lines: string[]; mutated: boolean } => ({ lines: [`Usage: ${u}`], mutated: false });
+  const go = (name: string, args: Record<string, unknown>): { lines: string[]; mutated: boolean } => {
+    const r: ActionResult | null = runAction(data, g, name, args);
+    if (!r) return usage("/help");
+    return { lines: r.text.split("\n"), mutated: true };
+  };
+  switch (cmd) {
+    case "move": {
+      const parts = arg.split(/\s+/).filter(Boolean);
+      if (parts.length === 0) return usage("/move <direction> [feet]");
+      const last = parts[parts.length - 1] ?? "";
+      const feet = /^\d+$/.test(last) ? Number(last) : undefined;
+      const dir = (feet === undefined ? parts : parts.slice(0, -1)).join(" ");
+      if (!directionVector(dir)) return usage("/move <direction> [feet]  (direction: up, down, left, right, north-east...)");
+      return go("move", { direction: dir, ...(feet === undefined ? {} : { feet }) });
+    }
+    case "go": return arg ? go("move", { toward: arg.replace(/^to\s+/i, "") }) : usage("/go <target>");
+    case "attack": {
+      if (!arg) return usage("/attack <foe> [with <weapon>]");
+      const [foe = "", weapon] = arg.split(/\s+(?:with|using)\s+/i);
+      return go("attack", { target: foe.trim(), ...(weapon ? { weapon: weapon.trim() } : {}) });
+    }
+    case "dodge": case "dash": case "disengage": case "hide": return go(cmd, {});
+    case "assist": return arg ? go("help", { ally: arg }) : usage("/assist <ally>");
+    case "end": case "endturn": return go("end_turn", {});
+    case "potion": {
+      if (!arg) return usage("/potion <item> [on <ally>]");
+      const [item = "", target] = arg.split(/\s+(?:on|to)\s+/i);
+      return go("use_potion", { item: item.trim(), ...(target ? { target: target.trim() } : {}) });
+    }
+    case "rest": return arg === "short" || arg === "long" ? go("rest", { kind: arg }) : usage("/rest short|long");
+    case "light": return go("light", arg === "on" ? { on: true } : arg === "off" ? { on: false } : {});
+    case "descend": return go("descend", {});
+    case "ambush": return go("ambush", arg ? { target: arg } : {});
+    case "look": case "search": return go("perception_check", {});
+    case "scene": return go("scene", {});
+    case "wait": return go("wait", /^\d+$/.test(arg) ? { seconds: Number(arg) } : {});
+    case "cast": {
+      if (!arg) return usage("/cast <spell> [at <target>[, <target>]]");
+      const [spell = "", at] = arg.split(/\s+at\s+/i);
+      const targets = at ? splitTargets(at) : [];
+      const point = targets.length === 1 && /^\d+\s*,\s*\d+$/.test(targets[0] ?? "") ? (targets[0] ?? "") : undefined;
+      const call = { id: "cmd", name: "cast_spell", arguments: { spell: spell.trim(), ...(targets.length > 0 && !point ? { targets } : {}), ...(point ? { point } : {}) } };
+      const res = JSON.parse(runImprovTool(data, g, call)) as { error?: string; name?: string; log?: string[]; slotUsed?: number | null };
+      if (res.error) return { lines: [res.error], mutated: false };
+      const used = res.slotUsed === null || res.slotUsed === undefined ? "" : ` (level ${res.slotUsed} slot)`;
+      return { lines: [`You cast ${res.name ?? spell}${used}.`, ...(res.log ?? [])], mutated: true };
+    }
+    default: return null;
+  }
+}
+
 /**
  * Runs one slash-command against the books and the run state.
  * Pre: input is trimmed. Returns null when input is not a command (the caller
@@ -577,9 +660,12 @@ export function runDmCommand(data: GameData, g: GameState, input: string): DmRep
   if (!input.startsWith("/")) return null;
   const body = input.slice(1).trim();
   const m = /^(\S+)(?:\s+(.*))?$/.exec(body);
-  if (!m) return { lines: fit(helpLines()) };
+  if (!m) return { lines: fit(helpLines()), mutated: false };
   const cmd = (m[1] ?? "").toLowerCase();
   const arg = (m[2] ?? "").trim();
+
+  const acted = runActionCommand(data, g, cmd, arg);
+  if (acted) return { lines: fit(acted.lines), mutated: acted.mutated };
 
   const handlers: Record<string, (a: string) => string[]> = {
     help: () => helpLines(),
@@ -603,12 +689,12 @@ export function runDmCommand(data: GameData, g: GameState, input: string): DmRep
     where: () => whereLines(data, g),
   };
   const handler = handlers[cmd];
-  if (!handler) return { lines: fit([`Unknown command "/${cmd}". Try one of these:`, ...helpLines()]) };
+  if (!handler) return { lines: fit([`Unknown command "/${cmd}". Try one of these:`, ...helpLines()]), mutated: false };
   let lines: string[];
   try {
     lines = handler(arg);
   } catch {
     lines = ["The DM drops the book on that one. Try rewording your question."];
   }
-  return { lines: fit(lines) };
+  return { lines: fit(lines), mutated: false };
 }

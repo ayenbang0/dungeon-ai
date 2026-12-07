@@ -5,13 +5,14 @@
 import type { Monster } from "../data/schema.js";
 import type { Character } from "../engine/character.js";
 import type { GameData } from "../engine/data.js";
-import { type Layout, type Room, generateLayout, roomCenter } from "../engine/dungeon.js";
+import { type Layout, type Room, generateLayout, generateTown, roomCenter } from "../engine/dungeon.js";
 import { adjustedXp, monsterXp } from "../engine/encounters.js";
 import { type Environment, type Pos, TERRAIN, type TerrainKind, posKey } from "../engine/environment.js";
 import { populate } from "../engine/populate.js";
 import type { Rng } from "../engine/rng.js";
 import { classifyEncounter, crValue, partyThreshold } from "../engine/tables.js";
 import type { FloorEncounter, FloorState, Trap } from "./state.js";
+import { landmarksFor, surfaceLocations } from "./landmarks.js";
 
 export const FLOOR_WIDTH = 64;
 export const FLOOR_HEIGHT = 32;
@@ -129,6 +130,10 @@ export interface FloorOptions {
   bossName?: string;
   /** Encounters from the campaign chapter this floor stands for; used in place of random groups when they fit the party's XP budget. */
   campaignEncounters?: readonly CampaignEncounterRef[];
+  /** The campaign whose underground book locations become landmarks of this floor (none for a free dungeon). */
+  campaignId?: string;
+  /** The run's last floor, used to pick the campaign chapter for this floor. */
+  finalDepth?: number;
 }
 
 /**
@@ -185,9 +190,27 @@ export function makeFloor(data: GameData, rng: Rng, party: readonly Character[],
     addEncounter(exitRoom, names, "deadly", true);
   }
   const traps = placeTraps(data, rng, layout, Math.max(...levels), depth, taken);
+  const landmarks = opts.campaignId ? landmarksFor(data, { campaignId: opts.campaignId, finalDepth: opts.finalDepth ?? depth }, depth, layout) : [];
   return {
     depth, layout, encounters, treasures: pop.treasures, explored: "0".repeat(layout.env.width * layout.env.height),
-    positions, visitedRooms: [], traps,
+    positions, visitedRooms: [], traps, ...(landmarks.length > 0 ? { landmarks } : {}),
+  };
+}
+
+/**
+ * Builds the surface town (depth 0) for `party`: an open, bright overland map with a plaza, buildings, wilderness and the campaign's
+ * non-underground book landmarks, with no monsters, treasure or traps. Post: the party stands on distinct free plaza cells around
+ * `layout.start`; `layout.exit` is the ruin whose stairs lead down to floor 1; `landmarks` holds the town and every surface location.
+ * Throws RangeError when the map cannot fit the landmarks (see `generateTown`).
+ */
+export function makeTown(data: GameData, rng: Rng, party: readonly Character[], campaignId?: string): FloorState {
+  const wishes = surfaceLocations(data, campaignId).map((l) => ({ name: l.name, domain: l.domain }));
+  const layout = generateTown(rng, { landmarks: wishes });
+  const positions = cellsAround(layout.env, layout.start, party.length, new Set());
+  if (positions.length < party.length) throw new Error("the town plaza has no room for the party");
+  return {
+    depth: 0, layout, encounters: [], treasures: [], explored: "0".repeat(layout.env.width * layout.env.height),
+    positions, visitedRooms: [], traps: [], landmarks: landmarksFor(data, { ...(campaignId ? { campaignId } : {}), finalDepth: 1 }, 0, layout),
   };
 }
 

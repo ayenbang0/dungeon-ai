@@ -4,15 +4,25 @@
  */
 import { Box, Text, useAnimation, useInput, useWindowSize, type Key } from "ink";
 import { createContext, type ReactNode, useContext, useState } from "react";
+import { normalizeKey } from "./keys.js";
 import { type BorderName, type Color, type Glyphs, clip } from "./theme.js";
 
 /** True while the terminal is too small to draw: screens stay mounted (keeping their state) but ignore keys. */
 export const SuspendContext = createContext(false);
 
-/** useInput that also goes quiet while the app is suspended. Every screen reads keys through this. */
-export function useKeys(handler: (input: string, key: Key) => void, opts: { isActive?: boolean } = {}): void {
+/**
+ * useInput that also goes quiet while the app is suspended. Every screen reads keys through this.
+ * Z arrives as Enter and X as Escape (see normalizeKey) unless `raw` is set; free-text fields MUST pass `raw: true` so z and x type.
+ * Pre: called from a component. Post: `handler` gets the normalized key while active and not suspended. Throws: never.
+ */
+export function useKeys(handler: (input: string, key: Key) => void, opts: { isActive?: boolean; raw?: boolean } = {}): void {
   const suspended = useContext(SuspendContext);
-  useInput(handler, { isActive: (opts.isActive ?? true) && !suspended });
+  const raw = opts.raw ?? false;
+  useInput((input, key) => {
+    if (raw) { handler(input, key); return; }
+    const n = normalizeKey(input, key);
+    handler(n.input, n.key);
+  }, { isActive: (opts.isActive ?? true) && !suspended });
 }
 
 const TOPS: Record<BorderName, { l: string; h: string; r: string }> = {
@@ -100,7 +110,7 @@ export function TextInput(props: { value: string; onChange: (v: string) => void;
     if (key.ctrl || key.meta || key.tab || key.upArrow || key.downArrow || key.leftArrow || key.rightArrow) return;
     const clean = input.replace(/[\u0000-\u001f\u007f]/g, "");
     if (clean) onChange((value + clean).slice(0, maxLength));
-  }, { isActive: active });
+  }, { isActive: active, raw: true });
   const shown = mask ? "*".repeat(value.length) : value;
   const visible = shown.length > width - 1 ? shown.slice(shown.length - width + 1) : shown;
   return (

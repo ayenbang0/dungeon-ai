@@ -5,17 +5,21 @@ import { useKeys, Frame, useScreenSize } from "../components.js";
 import { useSvc } from "../services.js";
 
 const EXPLORE: [string, string][] = [
-  ["arrows, 1-9", "move (numpad compass; Home/PgUp/End/PgDn are diagonals); walk into a monster to fight"],
-  [">", "take the stairs down"], ["f", "ambush monsters that have not noticed you (group Stealth)"], ["l", "light or put out a torch/lantern"],
-  [". or 5", "wait 6 seconds"], ["r / R", "short rest (1 hour) / long rest (8 hours, once a day); wandering monsters may interrupt"],
-  ["i", "inventory and equipment (item sigils)"], ["b", "spellbook"], ["c or C", "character sheet"], ["g", "talk to the game master: ask, /commands (try /help), Tab to act"], ["L", "level-up choices (subclass, ability scores) when waiting"],
-  ["S", "save"], ["q or Esc", "save and return to the title"],
+  ["WASD, arrows", "step one square (also 1-9 numpad compass; Home/PgUp/End/PgDn are diagonals); only very local movement is on keys"],
+  ["Enter / Z", "open the GM chat: attacks, spells, resting, searching, travel, everything else is said to the GM"],
+  ["g, / or t", "also open the GM chat"], ["X / Esc", "go back (from the map: save and return to the title)"],
+  ["i", "inventory and equipment (item sigils)"], ["b", "spellbook"], ["C", "character sheet"], ["L", "level-up choices (subclass, ability scores) when waiting"],
+  ["S", "save"], ["q", "save and return to the title"], ["?", "this help"],
 ];
 const COMBAT: [string, string][] = [
-  ["arrows, 1-9", "step one square, or attack the monster there"], ["a", "Attack (pick weapon, then target with up/down or Tab)"],
-  ["c", "Cast a spell (targets, or aim an area with the cursor; [ ] picks the slot level)"], ["m", "Move with a cursor over the reachable squares"],
-  ["d / D / x", "Dodge / Dash / Disengage"], ["f", "class features: Rage, Second Wind, Action Surge, Ki, Smite, Lay on Hands, Breath Weapon..."], ["h", "Help an adjacent ally"], ["H", "Hide"], ["p", "drink or give a healing potion"],
-  ["s", "stand up from prone"], ["l", "light or snuff your light"], ["e", "end your turn"],
+  ["WASD, arrows", "step one square on your turn (walking into a monster does not attack)"],
+  ["Enter / Z", "talk to the GM; the fight runs on while you type"],
+  ["Say", "\"I attack the goblin with my sword\", \"I cast Magic Missile at the goblin\", \"I move 20 feet right\", \"I dodge\", \"end my turn\""],
+];
+const GM: [string, string][] = [
+  ["Act (default)", "\"I search the room\", \"walk to the tavern\", \"go to the stairs\", \"I rest for the night\", \"I light a torch\""],
+  ["Tab", "switch between acting and asking the GM a question"], ["/help", "instant book lookups (/spell, /monster...) with no AI"],
+  ["Esc", "leave the chat (z and x type letters in the text field)"],
 ];
 const DICE: [string, string][] = [["space", "skip the current roll"], ["Esc / Enter", "skip all queued rolls"]];
 
@@ -33,6 +37,7 @@ export function HelpScreen(props: { onClose: () => void }): ReactNode {
     <Frame title="Help" g={g} width={width} height={height} footer={[["Esc", "back"]]}>
       {block("Exploring", EXPLORE)}
       {block("Combat (on your turn)", COMBAT)}
+      {height > 30 ? block("Talking to the GM", GM) : null}
       {height > 34 ? block("Dice", DICE) : null}
       <Text color="gray" wrap="wrap">Light matters: without a light or darkvision you see almost nothing, and monsters in darkness are hard to hit. Doors block sight. Difficult terrain costs double movement. Permadeath: when your hero dies the save is deleted.</Text>
     </Frame>

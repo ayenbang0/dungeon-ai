@@ -10,7 +10,7 @@ import { createRng } from "../engine/rng.js";
 import type { CharacterProfile } from "../engine/character.js";
 import type { SpellPicks } from "../engine/loadout.js";
 import { chapterFor, markExplored, toggleLight } from "./explore.js";
-import { chooseBoss, makeFloor } from "./floor.js";
+import { chooseBoss, makeFloor, makeTown } from "./floor.js";
 import { buildCompanion, buildHero, complementaryClasses } from "./party.js";
 import { type GameState, SAVE_VERSION, say } from "./state.js";
 
@@ -67,14 +67,24 @@ export function newGame(data: GameData, o: NewGameOptions): GameState {
     floor: undefined as unknown as GameState["floor"], light: { lit: false, secondsLeft: 0 }, combat: null, combatEncounter: null,
     messages: [], rollQueue: [], combatLogSeen: 0, deeds: [], kills: 0, phase: "explore",
   };
-  const chapter = chapterFor(data, g, 1);
-  g.floor = makeFloor(data, rng, party, 1, { final: finalDepth === 1, bossName: g.bossName, campaignEncounters: chapter?.encounters });
-  g.rngState = rng.state;
-  if (campaign) say(g, `${campaign.title}. ${campaign.premise}`, "gm");
-  say(g, `${boss.villain ? `${boss.villain} (${boss.monster.name})` : `A ${boss.monster.name}`} lairs on floor ${FINAL_DEPTH}. Reach it and end this.`, "warn");
-  say(g, `You are ${hero.name}, ${hero.raceName} ${hero.className}.${party.length > 1 ? ` With you: ${party.slice(1).map((c) => `${c.name} the ${c.raceName} ${c.className}`).join(", ")}.` : " You go alone."}`, "info");
-  say(g, `Floor 1${chapter ? `: ${chapter.title}` : ""}.`, "info");
-  if (characterSenses(data, hero).darkvision === 0) toggleLight(data, g);
+  if (campaign) {
+    // A campaign begins in the sunlit surface town; the dungeon entrance is a ruin at its edge.
+    g.depth = 0;
+    g.floor = makeTown(data, rng, party, campaign.id);
+    g.rngState = rng.state;
+    say(g, `${campaign.title}. ${campaign.premise}`, "gm");
+    say(g, `${boss.villain ? `${boss.villain} (${boss.monster.name})` : `A ${boss.monster.name}`} lairs on floor ${FINAL_DEPTH}. Reach it and end this.`, "warn");
+    say(g, `You are ${hero.name}, ${hero.raceName} ${hero.className}.${party.length > 1 ? ` With you: ${party.slice(1).map((c) => `${c.name} the ${c.raceName} ${c.className}`).join(", ")}.` : " You go alone."}`, "info");
+    say(g, "You arrive in a surface town under open sky. The dungeon entrance is a stone ruin at the edge of town; talk to the GM to explore, trade or set out.", "info");
+  } else {
+    const chapter = chapterFor(data, g, 1);
+    g.floor = makeFloor(data, rng, party, 1, { final: finalDepth === 1, bossName: g.bossName, campaignEncounters: chapter?.encounters });
+    g.rngState = rng.state;
+    say(g, `${boss.villain ? `${boss.villain} (${boss.monster.name})` : `A ${boss.monster.name}`} lairs on floor ${FINAL_DEPTH}. Reach it and end this.`, "warn");
+    say(g, `You are ${hero.name}, ${hero.raceName} ${hero.className}.${party.length > 1 ? ` With you: ${party.slice(1).map((c) => `${c.name} the ${c.raceName} ${c.className}`).join(", ")}.` : " You go alone."}`, "info");
+    say(g, `Floor 1${chapter ? `: ${chapter.title}` : ""}.`, "info");
+    if (characterSenses(data, hero).darkvision === 0) toggleLight(data, g);
+  }
   markExplored(data, g);
   return g;
 }

@@ -29,7 +29,21 @@ export function lightLine(data: GameData, gs: GameState, g: Glyphs): { text: str
     return { text: `${g.light} ${gs.light.kind} lit (${min >= 60 ? `${Math.floor(min / 60)}h ${min % 60}m` : `${min}m`} left)`, color: "yellow" };
   }
   const dv = characterSenses(data, pc(gs)).darkvision;
-  return dv > 0 ? { text: `${g.dark} no light (darkvision ${dv} ft)`, color: "gray" } : { text: `${g.dark} darkness! press l for light`, color: "red" };
+  return dv > 0 ? { text: `${g.dark} no light (darkvision ${dv} ft)`, color: "gray" } : { text: `${g.dark} darkness! ask the GM to light a torch`, color: "red" };
+}
+
+/**
+ * Names of up to four discovered landmarks on a floor. Pre: any floor object. Post: [] when the floor has no `landmarks` list;
+ * entries that are not `{ name: string, discovered: true }` are skipped. Throws: never.
+ */
+function discoveredLandmarkNames(floor: object): string[] {
+  if (!("landmarks" in floor) || !Array.isArray(floor.landmarks)) return [];
+  const names: string[] = [];
+  for (const l of floor.landmarks as unknown[]) {
+    if (names.length >= 4) break;
+    if (typeof l === "object" && l !== null && "name" in l && "discovered" in l && l.discovered === true && typeof l.name === "string") names.push(l.name);
+  }
+  return names;
 }
 
 export function ExploreSide(props: { data: GameData; gs: GameState; g: Glyphs; width: number }): ReactNode {
@@ -40,9 +54,11 @@ export function ExploreSide(props: { data: GameData; gs: GameState; g: Glyphs; w
   const vis = visibleNow(data, gs);
   const inSight = gs.floor.encounters.map((e, i) => ({ e, i })).filter(({ e }) => !e.cleared && e.foes.some((f) => vis.has(posKey(f.pos))));
   const next = XP_FOR_LEVEL[hero.level] ?? null;
+  const landmarks = discoveredLandmarkNames(gs.floor);
   return (
     <Box flexDirection="column" width={inner}>
-      <Text wrap="truncate"><Text bold color="whiteBright">{`Floor ${gs.depth}/${gs.finalDepth}`}</Text><Text color="gray">{`  ${clock(gs.seconds)}`}</Text></Text>
+      <Text wrap="truncate"><Text bold color="whiteBright">{gs.depth === 0 ? "Town" : `Floor ${gs.depth}/${gs.finalDepth}`}</Text><Text color="gray">{`  ${clock(gs.seconds)}`}</Text></Text>
+      {landmarks.length > 0 ? <Text color="cyan" wrap="truncate">{clip(`Landmarks: ${landmarks.join(", ")}`, inner, g)}</Text> : null}
       {gs.campaign ? <Text color="magenta" wrap="truncate">{clip(gs.campaign.title, inner, g)}</Text> : null}
       <Text color={light.color} wrap="truncate">{light.text}</Text>
       <Text color="gray" wrap="truncate">{`${formatCopper(hero.cp) || "0 cp"}  XP ${hero.xp}${next ? `/${next}` : ""}`}</Text>

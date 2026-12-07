@@ -15,9 +15,10 @@ import {
 } from "../engine/combat.js";
 import { type Character, skillBonus, slotsRemaining } from "../engine/character.js";
 import { averageDice, parseDice, roll, rollD20 } from "../engine/dice.js";
-import { castKind, scaledDamage } from "../engine/spellcast.js";
+import { type CastRequest, type CastResult, castKind, castSpell as engineCast, scaledDamage } from "../engine/spellcast.js";
 import { abilityMod } from "../engine/tables.js";
-import { awaitingPlayer, drainLog, pcCombatant } from "./battle.js";
+import { ACTION_TOOL_NAMES, resolveFoe, runActionTool } from "./actions.js";
+import { awaitingPlayer, drainLog, pcCombatant, playerAct } from "./battle.js";
 import { withRng } from "./explore.js";
 import { type GameState, pc } from "./state.js";
 
@@ -30,8 +31,8 @@ export const IMPROV_TOOLS: readonly ToolSpec[] = [
   },
   {
     name: "cast_spell",
-    description: "Cast a spell the hero knows through the engine: spends the hero's lowest sufficient spell slot (cantrips are free) and, in combat on the hero's turn, the matching action. Call this BEFORE narrating any spell; when it errors, the hero cannot cast it — narrate the failure instead.",
-    parameters: { type: "object", properties: { spell: { type: "string" }, slot_level: { type: "number" } }, required: ["spell"] },
+    description: "Cast a spell the hero knows through the engine: spends the hero's lowest sufficient spell slot (cantrips are free) and, in combat on the hero's turn, the matching action. In combat pass targets (foe/ally names or self) and, for area spells, point (x,y or a creature name) to resolve the spell with the real spell engine (attack rolls, saves, damage). Call this BEFORE narrating any spell; when it errors, the hero cannot cast it — narrate the failure instead.",
+    parameters: { type: "object", properties: { spell: { type: "string" }, slot_level: { type: "number" }, targets: { type: "array", items: { type: "string" }, description: "Foe or ally names, or self" }, point: { type: "string", description: "x,y or a creature name: origin or aim of an area spell" } }, required: ["spell"] },
   },
   {
     name: "foe_save",
@@ -50,20 +51,22 @@ export const IMPROV_TOOLS: readonly ToolSpec[] = [
   },
 ];
 
-/** Names of the state-changing tools, for routing model tool calls to runImprovTool. */
-export const IMPROV_TOOL_NAMES: ReadonlySet<string> = new Set(IMPROV_TOOLS.map((t) => t.name));
+/** Names of the state-changing tools (improv plus the player-action tools of actions.ts), for routing model tool calls to runImprovTool. */
+export const IMPROV_TOOL_NAMES: ReadonlySet<string> = new Set([...IMPROV_TOOLS.map((t) => t.name), ...ACTION_TOOL_NAMES]);
 
 /** An error result for bad model input (never throws). */
 const err = (message: string): string => JSON.stringify({ error: message });
 
 /**
- * Runs one improv tool call against the game state.
+ * Runs one improv or player-action tool call against the game state.
  * Pre: `call.arguments` is a JSON object of the tool's parameters. Post: a short JSON string result;
  * game state mutated only through validated engine mechanics. Throws: never (bad input returns `{"error"}`).
  */
 export function runImprovTool(data: GameData, g: GameState, call: ToolCall): string {
   try {
     const args = (call.arguments ?? {}) as Record<string, unknown>;
+    const action = runActionTool(data, g, call);
+    if (action !== null) return action;
     switch (call.name) {
       case "roll_check": return rollCheck(g, args);
       case "cast_spell": return castSpell(data, g, args);
@@ -75,24 +78,6 @@ export function runImprovTool(data: GameData, g: GameState, call: ToolCall): str
   } catch (e) {
     return err((e as Error).message);
   }
-}
-
-/**
- * Finds a living foe by name (case-insensitive unique prefix; an exact combatant id also matches).
- * Pre: none. Post: the combatant, or an error message when none/ambiguous match. Throws: never.
- */
-function resolveFoe(s: CombatState, raw: unknown): Combatant | string {
-  if (typeof raw !== "string" || !raw.trim()) return "target is required";
-  const q = raw.trim().toLowerCase();
-  const foes = s.combatants.filter((c) => c.side === "foes" && alive(c));
-  const byId = foes.find((c) => c.id.toLowerCase() === q);
-  if (byId) return byId;
-  const exact = foes.filter((c) => c.name.toLowerCase() === q);
-  if (exact.length === 1) return exact[0] as Combatant;
-  const found = exact.length > 1 ? exact : foes.filter((c) => c.name.toLowerCase().startsWith(q));
-  if (found.length === 0) return `no living foe matches "${raw.trim()}"`;
-  if (found.length === 1) return found[0] as Combatant;
-  return `ambiguous target "${raw.trim()}": ${found.map((c) => `${c.name} (${c.id})`).join(", ")}`;
 }
 
 /**
@@ -167,6 +152,8 @@ function castSpell(data: GameData, g: GameState, args: Record<string, unknown>):
   if (typeof rawName !== "string" || !rawName.trim()) return err("spell is required");
   const spell = data.spells.find(rawName.trim()) ?? data.spells.search(rawName.trim(), 1)[0];
   if (!spell) return err(`unknown spell "${rawName.trim().slice(0, 60)}"`);
+  const aimed = Array.isArray(args["targets"]) && args["targets"].length > 0 || typeof args["point"] === "string";
+  if (aimed && g.combat !== null && g.combat.over === null) return castAimed(data, g, spell.name, args);
   const hero: Character = pc(g);
   const key = spell.name.toLowerCase();
   const known = new Set(hero.knownSpells.map((n) => data.spells.find(n)?.name.toLowerCase() ?? n.toLowerCase()));
@@ -325,4 +312,61 @@ function applyCondition(g: GameState, args: Record<string, unknown>): string {
   if (applied) log(s, `${t.name} is ${cname} (${reason}).`, "condition");
   drainLog(g);
   return JSON.stringify({ target: t.name, condition: cname, rounds, applied });
+}
+
+/**
+ * Resolves an aimed spell through the real spell engine (attack rolls, saving throws, damage, conditions, area shapes).
+ * Pre: combat running; `targets` names foes/allies/"self", `point` is "x,y" or a creature name. Post: on success the engine spent
+ * the slot and action, logged the effects (dice queued via drainLog) and the JSON result holds {name, ok, log, slotUsed, affected,
+ * narrativeOnly, note}; on refusal nothing changes and `{"error"}` returns. Throws: never.
+ */
+function castAimed(data: GameData, g: GameState, spellName: string, args: Record<string, unknown>): string {
+  const turned = heroTurn(g);
+  if (typeof turned === "string") return err(turned);
+  const s = turned;
+  const me = pcCombatant(s);
+  const pick = (raw: string): Combatant | string => {
+    const q = raw.trim().toLowerCase();
+    if (q === "self" || q === "me") return me;
+    const foe = resolveFoe(s, raw);
+    if (typeof foe !== "string") return foe;
+    const mates = s.combatants.filter((c) => c.side === "party" && alive(c) && (c.id.toLowerCase() === q || c.name.toLowerCase().startsWith(q)));
+    if (mates.length === 1) return mates[0] as Combatant;
+    return foe;
+  };
+  const targetIds: string[] = [];
+  const rawTargets = Array.isArray(args["targets"]) ? (args["targets"] as unknown[]) : [];
+  for (const t of rawTargets) {
+    if (typeof t !== "string") return err("targets must be names");
+    const c = pick(t);
+    if (typeof c === "string") return err(c);
+    targetIds.push(c.id);
+  }
+  let point: { x: number; y: number } | undefined;
+  const rawPoint = args["point"];
+  if (typeof rawPoint === "string" && rawPoint.trim()) {
+    const m = /^\(?\s*(\d+)\s*,\s*(\d+)\s*\)?$/.exec(rawPoint.trim());
+    if (m) point = { x: Number(m[1]), y: Number(m[2]) };
+    else {
+      const c = pick(rawPoint);
+      if (typeof c === "string") return err(c);
+      point = { ...c.pos };
+    }
+  }
+  const slot = args["slot_level"];
+  const req: CastRequest = {
+    spell: spellName,
+    ...(typeof slot === "number" && Number.isInteger(slot) ? { slotLevel: slot } : {}),
+    ...(targetIds.length > 0 ? { targetIds } : {}),
+    ...(point ? { point } : {}),
+  };
+  const mark = s.log.length;
+  const out: { result?: CastResult } = {};
+  const refusal = playerAct(data, g, (ctx, st, caster) => { out.result = engineCast(ctx, st, caster, req); });
+  if (refusal || !out.result) return err(refusal ?? "the spell was not cast");
+  const done = out.result;
+  return JSON.stringify({
+    name: done.spell, ok: true, log: s.log.slice(mark).map((e) => e.text), slotUsed: done.slotUsed, affected: done.affected,
+    narrativeOnly: done.narrativeOnly, note: done.note ?? null, slotsLeft: [...me.slots],
+  });
 }

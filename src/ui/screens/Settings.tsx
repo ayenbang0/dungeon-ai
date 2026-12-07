@@ -152,8 +152,8 @@ export function Settings(props: { onClose: () => void }): ReactNode {
       setDirty(true);
       return;
     }
-    if (row === "account" && input === "x" && usesClaudeLogin) { void signOut(); return; }
-    if (row.startsWith("key-") && (input === "x" || key.delete || key.backspace)) {
+    if (row === "account" && input === "d" && usesClaudeLogin) { void signOut(); return; }
+    if (row.startsWith("key-") && (input === "d" || key.delete || key.backspace)) {
       const k = row.slice(4) as KeyName;
       update((c) => ({ ...c, apiKeys: { ...c.apiKeys, [k]: undefined } }));
       return;
@@ -183,10 +183,10 @@ export function Settings(props: { onClose: () => void }): ReactNode {
   const items: ListItem[] = cfg ? [
     { label: `Game master   ${info?.label ?? cfg.provider}`, hint: "left/right" },
     { label: `Model         ${info?.model ? cfg.models[info.model] : "(none)"}`, disabled: !info?.model, hint: info?.model ? "Enter to edit" : "" },
-    { label: `Claude login  ${usesClaudeLogin ? accountText(account) : "(only for the Claude Code CLI game master)"}`, disabled: !usesClaudeLogin, hint: usesClaudeLogin ? "Enter sign in, x sign out" : "" },
-    { label: `Anthropic key ${keyState("anthropic")}`, hint: "Enter set, x clear", ...(info?.key === "anthropic" ? { color: "cyanBright" as Color } : {}) },
-    { label: `OpenAI key    ${keyState("openai")}`, hint: "Enter set, x clear", ...(info?.key === "openai" ? { color: "cyanBright" as Color } : {}) },
-    { label: `OpenCode key  ${keyState("opencode")}`, hint: "Enter set, x clear", ...(info?.key === "opencode" ? { color: "cyanBright" as Color } : {}) },
+    { label: `Claude login  ${usesClaudeLogin ? accountText(account) : "(only for the Claude Code CLI game master)"}`, disabled: !usesClaudeLogin, hint: usesClaudeLogin ? "Enter sign in, d sign out" : "" },
+    { label: `Anthropic key ${keyState("anthropic")}`, hint: "Enter set, d clear", ...(info?.key === "anthropic" ? { color: "cyanBright" as Color } : {}) },
+    { label: `OpenAI key    ${keyState("openai")}`, hint: "Enter set, d clear", ...(info?.key === "openai" ? { color: "cyanBright" as Color } : {}) },
+    { label: `OpenCode key  ${keyState("opencode")}`, hint: "Enter set, d clear", ...(info?.key === "opencode" ? { color: "cyanBright" as Color } : {}) },
     { label: `Dice          ${DICE_LABEL[dice]}`, hint: "left/right" },
     { label: dirty ? "Save changes" : "Save", color: dirty ? "greenBright" : "gray" },
   ] : [];

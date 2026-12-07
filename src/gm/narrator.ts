@@ -7,10 +7,11 @@
 import { type ChatMessage, type GmProvider, type ToolCall, type ToolSpec, runToolLoop } from "../ai/index.js";
 import { ABILITY_ORDER, abilityMod } from "../engine/tables.js";
 import { type Character, armorClass, slotsRemaining } from "../engine/character.js";
-import { alive, distance } from "../engine/combat.js";
+import { ACTION_TOOLS } from "../game/actions.js";
 import { IMPROV_TOOL_NAMES, IMPROV_TOOLS, runImprovTool } from "../game/improv.js";
 import { type GameData, campaignById } from "../engine/data.js";
 import { type MemoryRecord, type MemoryStore, newMemoryId, parseMemoryDirectives, renderForPrompt, retrieve } from "../memory/index.js";
+import { describeScene } from "../game/scene.js";
 import type { GameState } from "../game/state.js";
 
 export type NarrationEvent =
@@ -51,7 +52,28 @@ const ROOM_MOOD: Record<string, readonly string[]> = {
   flooded: ["Black water laps at the stones and hides the floor.", "The air is wet and the floor is gone under water."],
   trapped: ["The flagstones here are suspiciously clean.", "Tiny holes pock the walls at knee height."],
   empty: ["Dust and silence.", "Rubble from an old collapse half blocks the way."],
+  tavern: ["Warm lamplight, spilled ale and the low murmur of regulars.", "A fire crackles in the hearth; a barkeep polishes a mug and watches the door."],
+  market: ["Stalls crowd the lane, hawkers shout prices and the air smells of bread and leather.", "Canvas awnings snap in the wind over crates of wares."],
+  temple: ["Candle smoke curls under a vaulted roof; a quiet hush lies over the pews.", "A priest murmurs over an altar rimmed with offerings."],
+  house: ["Smoke rises from a chimney; shutters and a worn door speak of ordinary lives.", "A well-kept cottage, its garden bordered with herbs."],
+  ruin: ["Broken arches and moss-slick stairs descend into the dark: the way into the dungeon.", "Toppled stone and a black stairwell breathe cold air up into the daylight."],
 };
+
+/** Rules for adjudicating player actions: everything the player does in chat is resolved by tools. */
+const ACTION_RULES = [
+  "The player expresses ALL of their actions in chat; there are no menus. You MUST resolve every action with your tools and narrate only their results.",
+  "Movement of any size, including short moves described in words or feet ('I step to the door', 'move 20 feet right', 'walk to the tavern', 'go to the stairs'), MUST use the move tool (direction + feet, or toward a place, creature or landmark). Report the distance it actually moved and why it stopped.",
+  "In combat on the hero's turn use attack, cast_spell (with targets / point), dodge, dash, disengage, hide, help, use_potion and move; the engine enforces action economy and range, so relay refusals plainly. When the player is done, call end_turn: the engine then plays the enemies' and allies' turns, so say the enemies respond and the player can read the result next message.",
+  "Use perception_check whenever the player looks around, searches, listens or studies the area, then describe vividly but ONLY what it found. Call scene to refresh the facts (positions, enemies, battlefield) whenever unsure.",
+  "Never invent HP, distances, positions, enemies or items: use the current scene and tool results. You may call several tools in one reply (e.g. move then attack). When a tool returns an error, tell the player what stopped them and offer alternatives.",
+  "The scene block lists only enemies the party can see; never mention anything else. If combat is not running and the player attacks, use ambush (spotted unaware enemies) or move toward them.",
+].join(" ");
+
+/** The surface town: NPCs, shops and the way into the dungeon. */
+const TOWN_RULES = "The party starts in an open-world town on the surface, not in a fight. Voice the townsfolk and shopkeepers, describe the tavern, market, temple, houses and the ruin that holds the stairs down to the dungeon, and offer the dungeon entrance without forcing a fight or the descent.";
+
+/** Landmarks from the campaign book. */
+const LANDMARK_RULES = "Named landmarks come from the campaign book: describe them using the summaries in the scene facts, never name one the scene has not revealed. The surface holds overland, sea and sky places; distant ones can only be sighted or approached from the nearest shore or viewpoint.";
 
 /** Read-only catalog and memory tools offered to the GM. */
 export const GM_TOOLS: readonly ToolSpec[] = [
@@ -110,7 +132,7 @@ export class Narrator {
     if (!provider) return { text: this.offline({ kind: "act", text }, g), source: "offline" };
     this.actInFlight = true;
     try {
-      return await this.runOnline(provider, g, { kind: "act", text }, [...GM_TOOLS, ...IMPROV_TOOLS], 8, 700, (call) =>
+      return await this.runOnline(provider, g, { kind: "act", text }, [...GM_TOOLS, ...IMPROV_TOOLS, ...ACTION_TOOLS], 10, 700, (call) =>
         IMPROV_TOOL_NAMES.has(call.name) ? Promise.resolve(runImprovTool(this.data, g, call)) : this.tool(call, g));
     } finally {
       this.actInFlight = false;
@@ -145,24 +167,27 @@ export class Narrator {
   }
 
   private system(g: GameState, e: NarrationEvent): string {
-    const memories = this.store ? renderForPrompt(retrieve(this.store, this.prompt(e, g), { limit: 8, runId: g.runId, currentTurn: g.turn }), 1500) : "";
+    const memories = this.store ? renderForPrompt(retrieve(this.store, this.prompt(e, g, false), { limit: 8, runId: g.runId, currentTurn: g.turn }), 1500) : "";
     return [
       "You are the game master narrating a fifth-edition dungeon crawl in a terminal.",
       "You only narrate. The game engine has already resolved every roll, hit, save, damage total and rule; never invent or change numbers, outcomes, monsters, items or spells.",
       "Use the lookup tools to ground descriptions in the books. Write 2-4 vivid sentences in second person, present tense, no lists, no markdown.",
       ...(e.kind === "act" ? ["You are adjudicating a free-form player action under fifth-edition rules. Every mechanical consequence must go through your tools: roll_check for improvised ability checks, cast_spell before narrating any spell, foe_save for enemy saves, deal_damage for improvised damage, apply_condition for imposed conditions. Never invent rolls, DCs, damage totals or outcomes; narrate only what the tools resolve. Be generous but fair: improvised actions are ability checks against DC 5 (very easy), 10 (easy), 15 (medium), 20 (hard), 25 (very hard) or 30 (nearly impossible). When the hero attempts something they cannot do — a spell they do not know or have not prepared, no spell slot left, a reaction spell, or acting outside their turn in combat — refuse it in the fiction without calling tools (the attempt fizzles, the moment passes)."] : []),
       g.campaign ? `Campaign backdrop: ${g.campaign.title}. ${g.campaign.premise}` : "",
-      `The final enemy is ${g.bossName} on floor ${g.finalDepth}. The party is on floor ${g.depth}.`,
+      `The final enemy is ${g.bossName} on floor ${g.finalDepth}. ${g.depth === 0 ? "The party is on the surface, in and around the town (no dungeon floor yet)." : `The party is on floor ${g.depth}.`}`,
+      ...(e.kind === "act" ? [ACTION_RULES] : []),
+      ...(g.depth === 0 ? [TOWN_RULES] : []),
+      LANDMARK_RULES,
       memories ? `What you remember:\n${memories}` : "",
     ].filter(Boolean).join("\n");
   }
 
-  private prompt(e: NarrationEvent, g: GameState): string {
+  private prompt(e: NarrationEvent, g: GameState, withScene = true): string {
     const party = g.party.map((c) => `${c.name} (${c.raceName} ${c.className} ${c.level}, ${c.hp.current}/${c.hp.max} HP)`).join("; ");
     const recent = g.messages.slice(-6).map((m) => m.text).join(" | ");
     const what = ((): string => {
       switch (e.kind) {
-        case "intro": return "Open the adventure as the party starts its descent.";
+        case "intro": return g.depth === 0 ? "Open the adventure in the surface town: the party stands in the open, no fight, free to explore, shop, talk to townsfolk, or go to the ruin that holds the stairs down." : "Open the adventure as the party starts its descent.";
         case "room": return `The party enters a ${e.role} room on floor ${g.depth}.`;
         case "combat-start": return `A fight begins against ${e.foes.join(", ")}${e.surprised ? ` (${e.surprised === "party" ? "the party is surprised" : "the enemies are surprised"})` : ""}${e.title ? `; this is the book encounter "${e.title}"` : ""}.`;
         case "victory": return `The party won against ${e.foes.join(", ")}${e.loot.length ? ` and found ${e.loot.join(", ")}` : ""}.`;
@@ -172,10 +197,10 @@ export class Narrator {
         case "death": return `${e.name} has died: ${e.cause}. Write a short eulogy.`;
         case "won": return `The party has slain ${g.bossName} and conquered the dungeon. Close the tale.`;
         case "ask": return `The player asks you: ${e.question}`;
-        case "act": return `The player attempts a free-form action: ${e.text}. Adjudicate it with the tools, then narrate the outcome.\n${this.heroSheet(g)}\n${this.actScene(g)}`;
+        case "act": return `The player attempts a free-form action: ${e.text}. Adjudicate it with the tools, then narrate the outcome.\n${this.heroSheet(g)}`;
       }
     })();
-    return `${what}\nParty: ${party}\nRecent events: ${recent}`;
+    return `${what}\nParty: ${party}\nRecent events: ${recent}${withScene ? `\nCurrent scene (engine facts):\n${describeScene(this.data, g)}` : ""}`;
   }
 
   /**
@@ -202,34 +227,6 @@ export class Narrator {
     const equipped = new Set(Object.values(h.equipment ?? {}).filter(Boolean));
     const inv = h.inventory.map((e) => `${e.name}${equipped.has(e.name) ? " (equipped)" : ""}${e.qty > 1 ? ` x${e.qty}` : ""}`).join(", ") || "empty hands";
     return `Hero ${h.name} (${h.raceName} ${h.className} ${h.level}; HP ${h.hp.current}/${h.hp.max}${ac}; ${mods}). Cantrips: ${cantrips.join(", ") || "none"}. Spells: ${leveled.join(", ") || "none"}. Slots left: ${slots}. Carries: ${inv}.${this.profileLine(h)}`;
-  }
-
-  /**
-   * The adjudication scene: living foes with rough health and distance in combat, else the current room role.
-   * Pre: none. Post: one line. Throws: never (missing positions stay vague).
-   */
-  private actScene(g: GameState): string {
-    const s = g.combat;
-    if (s && !s.over) {
-      const me = s.combatants.find((c) => c.kind === "pc");
-      const foes = s.combatants.filter((c) => c.side === "foes" && alive(c));
-      if (foes.length === 0) return "In combat, but no foe stands.";
-      const health = (c: { hp: number; maxHp: number }): string => { const p = c.hp / Math.max(1, c.maxHp); return p >= 0.5 ? "healthy" : p >= 0.25 ? "bloodied" : "near death"; };
-      const parts = foes.map((c) => {
-        let where = "";
-        try { if (me) where = `, ${distance(me.pos, c.pos)} ft away`; } catch { /* positions stay vague */ }
-        return `${c.name} (${c.id}; ${health(c)}${where})`;
-      });
-      return `In combat (round ${s.round}). Living foes: ${parts.join("; ")}.`;
-    }
-    const role = (() => {
-      try {
-        const p = g.floor.positions[0];
-        if (!p) return undefined;
-        return g.floor.layout.rooms.find((r) => p.x >= r.x && p.x < r.x + r.w && p.y >= r.y && p.y < r.y + r.h)?.role;
-      } catch { return undefined; }
-    })();
-    return role ? `Out of combat, in a ${role} room on floor ${g.depth}.` : `Out of combat on floor ${g.depth}.`;
   }
 
   private remember(g: GameState, subject: string, text: string, importance: number): void {
@@ -278,6 +275,7 @@ export class Narrator {
     const camp = g.campaign ? campaignById(d, g.campaign.id) : undefined;
     switch (e.kind) {
       case "intro":
+        if (g.depth === 0) return g.campaign ? `${firstSentence(g.campaign.premise)} You stand in a quiet town on the surface; the way down lies in the ruin at its edge.` : "You stand in a quiet town on the surface; the way down lies in the ruin at its edge.";
         return g.campaign ? `${firstSentence(g.campaign.premise)} The trail leads underground, and somewhere below waits ${g.campaign.villain ?? `a ${g.bossName}`}.` : `You descend into the dark. Somewhere below waits a ${g.bossName}.`;
       case "room": {
         const mood = pickBy(ROOM_MOOD[e.role] ?? ROOM_MOOD["empty"] ?? [], e.roomId + g.depth) ?? "";
@@ -314,7 +312,7 @@ export class Narrator {
       case "ask":
         return this.answer(e.question, g);
       case "act":
-        return "No game master is connected to adjudicate that. Choose Claude Code or another provider in Settings, or use the menu to cast and attack.";
+        return "The GM is offline: use commands, e.g. /move right 20, /attack <foe>, /end, /rest, /look. Type /help.";
     }
   }
 
