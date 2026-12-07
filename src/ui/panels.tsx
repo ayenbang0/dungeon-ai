@@ -57,7 +57,7 @@ export function ExploreSide(props: { data: GameData; gs: GameState; g: Glyphs; w
   const landmarks = discoveredLandmarkNames(gs.floor);
   return (
     <Box flexDirection="column" width={inner}>
-      <Text wrap="truncate"><Text bold color="whiteBright">{gs.depth === 0 ? "Town" : `Floor ${gs.depth}/${gs.finalDepth}`}</Text><Text color="gray">{`  ${clock(gs.seconds)}`}</Text></Text>
+      <Text wrap="truncate"><Text bold color="whiteBright">{gs.depth === 0 ? "Surface" : `${gs.site ?? "Dungeon"} ${gs.depth}/${gs.finalDepth}`}</Text><Text color="gray">{`  ${clock(gs.seconds)}`}</Text></Text>
       {landmarks.length > 0 ? <Text color="cyan" wrap="truncate">{clip(`Landmarks: ${landmarks.join(", ")}`, inner, g)}</Text> : null}
       {gs.campaign ? <Text color="magenta" wrap="truncate">{clip(gs.campaign.title, inner, g)}</Text> : null}
       <Text color={light.color} wrap="truncate">{light.text}</Text>

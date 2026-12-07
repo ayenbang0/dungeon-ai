@@ -1,6 +1,6 @@
 /**
  * Named places from the campaign books made real on the map. One job: classify a book location by where it lies (overland,
- * underground, sky, sea) and turn a campaign chapter's locations into `Landmark`s for the surface town or a dungeon floor.
+ * underground, sky, sea) and turn a campaign chapter's underground locations into `Landmark`s of a dungeon floor.
  * Pure and deterministic: no randomness, same inputs give the same landmarks.
  */
 import { type GameData, campaignById } from "../engine/data.js";
@@ -96,26 +96,47 @@ function standInRoom(layout: Layout, roomId: number): Pos {
 }
 
 /**
- * The landmarks of a floor. Depth 0 (the surface): the town itself (already discovered) plus every `surfaceLocations` entry at its
- * site in `layout.sites` (sea and sky ones are distant). Depth >= 1: the chapter's underground locations, each in its own room,
- * skipping the entrance room and the last (exit/boss) room; locations beyond the available rooms are left out.
- * Throws when a surface location has no site (the layout was not generated from these locations).
+ * The decor shape (see `SITE_SHAPE_NAMES` in the generator) for a book location on the surface, from its name and summary:
+ * towers and keeps, shrines and temples, camps, farms, graveyards, groves and wrecks; anything else is a ruin.
+ */
+export function shapeFor(name: string, summary: string): string {
+  const t = `${name} ${firstSentence(summary)}`;
+  if (/\b(towers?|keeps?|castles?|citadel|fort|fortress|watch)\b/i.test(t)) return "tower";
+  if (/\b(shrine|temple|chapel|abbey|altar|monastery)\b/i.test(t)) return "shrine";
+  if (/\b(camps?|hideout|encampment|bivouac)\b/i.test(t)) return "camp";
+  if (/\b(farms?|farmstead|mill|manor|inn|village)\b/i.test(t)) return "farm";
+  if (/\b(graveyard|cemetery|burial|boneyard)\b/i.test(t)) return "graveyard";
+  if (/\b(groves?|woods?|forest|glade|orchard)\b/i.test(t)) return "grove";
+  if (/\b(wreck|shipwreck|caravan|wagons?)\b/i.test(t)) return "wreck";
+  if (/\b(stones?|menhir|henge|circle)\b/i.test(t)) return "stones";
+  return "ruin";
+}
+
+/**
+ * The campaign's main dungeon place: its last underground book location (searching chapters from the last), or undefined without a
+ * campaign or when it has no underground location.
+ */
+export function mainDungeonLocation(data: GameData, campaignId: string | undefined): LocationRef | undefined {
+  const campaign = campaignId ? campaignById(data, campaignId) : undefined;
+  for (const chapter of [...(campaign?.chapters ?? [])].reverse()) {
+    for (const loc of [...chapter.locations].reverse()) {
+      if (classifyDomain(loc.name, loc.summary) === "underground") return { name: loc.name, summary: condense(loc.summary), page: loc.page, domain: "underground" };
+    }
+  }
+  return undefined;
+}
+
+/**
+ * The landmarks of a dungeon floor (depth >= 1): the chapter's underground book locations, each in its own room, skipping the
+ * entrance room and the last (exit/boss) room; locations beyond the available rooms are left out. The surface's landmarks come from
+ * `planSurface` (world.ts). Throws RangeError for depth 0.
  */
 export function landmarksFor(data: GameData, ctx: { campaignId?: string; finalDepth: number }, depth: number, layout: Layout): Landmark[] {
-  if (depth === 0) {
-    const locs = surfaceLocations(data, ctx.campaignId);
-    const out: Landmark[] = [{ name: "The town", summary: "A surface town with a tavern, a market, a temple and houses. A stone ruin at its edge holds the stairs down into the dungeon.", domain: "overland", pos: layout.start, distant: false, discovered: true }];
-    for (const loc of locs) {
-      const site = (layout.sites ?? []).find((s) => s.name === loc.name);
-      if (!site) throw new Error(`surface layout has no site for landmark ${loc.name}`);
-      out.push({ name: loc.name, summary: loc.summary, domain: loc.domain, pos: site.pos, ...(site.roomId !== undefined ? { roomId: site.roomId } : {}), page: loc.page, distant: loc.domain !== "overland", discovered: false });
-    }
-    return out;
-  }
+  if (depth < 1) throw new RangeError("surface landmarks come from planSurface, not landmarksFor");
   const locs = undergroundLocations(data, ctx.campaignId, depth, ctx.finalDepth);
   const candidates = layout.rooms.filter((r) => r.id !== 0 && r.id !== layout.rooms.length - 1);
   return locs.slice(0, candidates.length).map((loc, i) => {
     const room = candidates[i] as (typeof candidates)[number];
-    return { name: loc.name, summary: loc.summary, domain: "underground", pos: standInRoom(layout, room.id), roomId: room.id, page: loc.page, distant: false, discovered: false };
+    return { name: loc.name, summary: loc.summary, domain: "underground", kind: "site", pos: standInRoom(layout, room.id), roomId: room.id, page: loc.page, distant: false, discovered: false };
   });
 }

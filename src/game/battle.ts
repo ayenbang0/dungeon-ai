@@ -21,7 +21,7 @@ import { crValue, formatCopper } from "../engine/tables.js";
 import { healingDice, killMember, markExplored, withRng } from "./explore.js";
 import { autoAdvance, subclassFeaturesAt } from "./party.js";
 import { type OptionKind, availableOptions, pendingOptions } from "../engine/classOptions.js";
-import { type FloorEncounter, type GameState, type Msg, pc, say } from "./state.js";
+import { type FloorEncounter, type GameState, type Msg, pc, say, siteLandmark } from "./state.js";
 
 const TAG_KIND: Record<LogEntry["tag"], Msg["kind"]> = {
   info: "combat", hit: "combat", miss: "combat", damage: "bad", heal: "good", death: "bad", spell: "combat", move: "info", condition: "warn", system: "info",
@@ -206,17 +206,21 @@ export function finishCombat(data: GameData, g: GameState): CombatReport {
   const enc = g.combatEncounter !== null && g.combatEncounter >= 0 ? g.floor.encounters[g.combatEncounter] : undefined;
   if (enc) enc.cleared = true;
   const toughest = [...foes].sort((a, b) => crValue(data.monsters.find(b.ref)?.cr ?? "0") - crValue(data.monsters.find(a.ref)?.cr ?? "0"))[0];
+  const site = siteLandmark(g);
+  const mainBoss = enc?.boss === true && (site?.dungeon?.main ?? g.depth >= g.finalDepth);
   if (enc?.boss) {
     report.bossSlain = true;
-    g.bossDefeated = true;
-    g.deeds.push(`Slew ${g.bossName} on floor ${g.depth}.`);
-  } else if (toughest) g.deeds.push(`Defeated ${report.foes.join(", ")} on floor ${g.depth}${enc?.title ? ` (${enc.title})` : ""}.`);
+    if (site?.dungeon) site.dungeon.cleared = true;
+    if (mainBoss) g.bossDefeated = true;
+    g.deeds.push(`Slew ${g.bossName} on floor ${g.depth}${site && !mainBoss ? ` of ${site.name}` : ""}.`);
+  } else if (toughest) g.deeds.push(`Defeated ${report.foes.join(", ")} ${g.depth === 0 ? "on the surface" : `on floor ${g.depth}`}${enc?.title ? ` (${enc.title})` : ""}.`);
   say(g, `Victory! ${report.xpEach} XP each.${report.lootCp || report.lootItems.length ? ` Loot: ${[report.lootCp ? formatCopper(report.lootCp) : "", ...report.lootItems].filter(Boolean).join(", ")}.` : ""}`, "good");
   for (const l of report.levels) say(g, `${l.name} reaches level ${l.level} (+${l.hp} HP)${l.features.length ? `: ${l.features.join(", ")}` : ""}.`, "good");
+  if (enc?.boss && !mainBoss) say(g, `${site?.name ?? "The lair"} is cleared: its master is dead. The way back up is the arrival stairs.`, "good");
   g.combat = null;
   g.combatEncounter = null;
-  g.phase = g.bossDefeated && g.depth >= g.finalDepth ? "won" : "explore";
-  if (g.phase === "won") g.deeds.push(`Conquered all ${g.finalDepth} floors.`);
+  g.phase = g.bossDefeated && mainBoss ? "won" : "explore";
+  if (g.phase === "won") g.deeds.push(`Conquered ${site?.name ?? `all ${g.finalDepth} floors`}.`);
   markExplored(data, g);
   return report;
 }

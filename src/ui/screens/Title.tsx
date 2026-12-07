@@ -39,7 +39,7 @@ export function Title(props: { hasSave: boolean; saveLabel?: string; notice?: st
     <Frame title="Dungeon" g={g} width={width} height={height} color="yellow" footer={[["up/down", "choose"], ["Enter", "select"], ["q", "quit"]]}>
       <Box flexDirection="column" alignItems="center" flexGrow={1}>
         {showBanner ? BANNER.map((l, i) => <Text key={`${i}`} color="redBright" bold>{l}</Text>) : <Text color="redBright" bold>DUNGEON</Text>}
-        <Text color="gray">A fifth-edition descent. Death is permanent.</Text>
+        <Text color="gray">A fifth-edition open world. Death is permanent.</Text>
         <Box marginTop={1} width={Math.min(60, width - 6)}>
           <SelectList items={items.map((x) => x.item)} index={idx} height={items.length} width={Math.min(60, width - 6)} g={g} />
         </Box>

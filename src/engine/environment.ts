@@ -318,11 +318,16 @@ export function coverBetween(env: Environment, from: Pos, to: Pos, creatures: re
   return COVER_RANK[a] <= COVER_RANK[b] ? a : b;
 }
 
-/** Cells in `observers`' sight (clear or lightly obscured); used for fog of war. */
+/** Farthest a fog-of-war scan looks (cells); keeps big open maps affordable. 24 cells = 120 ft. */
+export const MAX_SCAN_CELLS = 24;
+
+/** Cells in `observers`' sight (clear or lightly obscured) within MAX_SCAN_CELLS; used for fog of war. */
 export function visibleCells(env: Environment, field: LightField, observers: readonly Viewer[]): Set<string> {
   const seen = new Set<string>();
   for (const v of observers) {
-    for (let y = 0; y < env.height; y++) for (let x = 0; x < env.width; x++) {
+    const y0 = Math.max(0, v.pos.y - MAX_SCAN_CELLS), y1 = Math.min(env.height - 1, v.pos.y + MAX_SCAN_CELLS);
+    const x0 = Math.max(0, v.pos.x - MAX_SCAN_CELLS), x1 = Math.min(env.width - 1, v.pos.x + MAX_SCAN_CELLS);
+    for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
       const p = { x, y };
       if (seen.has(posKey(p))) continue;
       if (perceives(env, field, v, { pos: p, invisible: false, flying: false }).sight !== "unseen") seen.add(posKey(p));

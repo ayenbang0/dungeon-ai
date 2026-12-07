@@ -8,7 +8,8 @@ import { posKey, terrainAt, type Pos } from "../../src/engine/environment.js";
 import { createRng } from "../../src/engine/rng.js";
 import { attackAction, moveTo } from "../../src/engine/combat.js";
 import { awaitingPlayer, endPlayerTurn, finishCombat, pcCombatant, playerAct, runOtherTurn, startFloorCombat } from "../../src/game/battle.js";
-import { descend, isExplored, longRest, partyLights, shortRest, step, toggleLight, visibleNow } from "../../src/game/explore.js";
+import { descend } from "../../src/game/travel.js";
+import { isExplored, longRest, partyLights, shortRest, step, toggleLight, visibleNow } from "../../src/game/explore.js";
 import { cellsAround, chooseBoss, makeFloor, trapDamage, trapNumbers } from "../../src/game/floor.js";
 import { FINAL_DEPTH, newGame } from "../../src/game/newgame.js";
 import { buildCompanion, complementaryClasses, pointBuySpent, standardArrayFor } from "../../src/game/party.js";
@@ -23,12 +24,21 @@ const dirs: string[] = [];
 const tmp = (): string => { const d = mkdtempSync(join(tmpdir(), "dungeon-game-")); dirs.push(d); return d; };
 afterAll(() => { for (const d of dirs) rmSync(d, { recursive: true, force: true }); });
 
-function hero(seed = "t1", className = "Fighter", raceName = "Human"): GameState {
+/** A fresh free run on the surface (depth 0). */
+function surfaceStart(seed = "t1", className = "Fighter", raceName = "Human"): GameState {
   const cls = data.classes.require(className);
   return newGame(data, {
     seed, name: "Tess", raceName, className, backgroundName: "Soldier", abilities: standardArrayFor(cls),
     classSkills: cls.skillChoices.from.slice(0, cls.skillChoices.count), racialChoices: [], companions: 2,
   });
+}
+
+/** A fresh free run standing on floor 1 of the main dungeon. */
+function hero(seed = "t1", className = "Fighter", raceName = "Human"): GameState {
+  const g = surfaceStart(seed, className, raceName);
+  g.floor.positions[0] = { ...g.floor.layout.exit };
+  expect(descend(data, g)).toBeNull();
+  return g;
 }
 
 /** Walks the leader toward `goal` along a path that avoids hazards; stops when combat starts or it arrives. */
@@ -250,12 +260,12 @@ describe("a full fight on the floor", () => {
 
 describe("stairs", () => {
   // If this fails: going down no longer builds a deeper floor, or the final floor is missing its boss lair.
-  it("descends to a deeper floor and puts the boss on the last one", () => {
-    const g = hero("stairs");
-    expect(descend(data, g)).toMatch(/stairs/);
+  it("descends from the entrance to floor 1 and puts the boss on the last floor", () => {
+    const g = surfaceStart("stairs");
+    expect(descend(data, g)).toMatch(/entrance/);
     g.floor.positions[0] = { ...g.floor.layout.exit };
     expect(descend(data, g)).toBeNull();
-    expect(g.depth).toBe(2);
+    expect(g.depth).toBe(1);
     const last = makeFloor(data, createRng(9), g.party, FINAL_DEPTH, { final: true, bossName: g.bossName });
     expect(last.encounters.some((e) => e.boss && e.foes.some((f) => f.name === g.bossName))).toBe(true);
     for (const e of last.encounters) for (const f of e.foes) expect(terrainAt(last.layout.env, f.pos)).not.toBe("wall");

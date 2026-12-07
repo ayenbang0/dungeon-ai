@@ -74,7 +74,7 @@ describe("Ink app", () => {
     await until(app.lastFrame, "Press Enter to begin");
     app.stdin.write(ENTER);
     const game = await until(app.lastFrame, "Party", 5000);
-    expect(game).toMatch(/Floor 1|Town/);
+    expect(game).toMatch(/Surface|Floor 1/);
     expect(game).toContain("Log");
   });
 

@@ -5,12 +5,12 @@
  */
 import type { Ability } from "../data/schema.js";
 import { type GameData, campaignById } from "../engine/data.js";
-import { characterSenses } from "../engine/combat.js";
 import { createRng } from "../engine/rng.js";
 import type { CharacterProfile } from "../engine/character.js";
 import type { SpellPicks } from "../engine/loadout.js";
-import { chapterFor, markExplored, toggleLight } from "./explore.js";
-import { chooseBoss, makeFloor, makeTown } from "./floor.js";
+import { offlineStory } from "../gm/story.js";
+import { markExplored } from "./explore.js";
+import { chooseBoss, makeSurface } from "./floor.js";
 import { buildCompanion, buildHero, complementaryClasses } from "./party.js";
 import { type GameState, SAVE_VERSION, say } from "./state.js";
 
@@ -31,7 +31,7 @@ export interface NewGameOptions {
   fightingStyle?: string;
   /** Draconic ancestry for a dragonborn (random when omitted). */
   ancestry?: string;
-  /** Campaign id from data/campaigns, or "random". Omitted = a free dungeon with no campaign, and the hero starts alone. */
+  /** Campaign id from data/campaigns, or "random". Omitted = a free open-world run with no campaign, and the hero starts alone. */
   campaignId?: string;
   /** Companions that join the hero; defaults to 2 in a campaign and 0 otherwise. */
   companions?: number;
@@ -67,24 +67,21 @@ export function newGame(data: GameData, o: NewGameOptions): GameState {
     floor: undefined as unknown as GameState["floor"], light: { lit: false, secondsLeft: 0 }, combat: null, combatEncounter: null,
     messages: [], rollQueue: [], combatLogSeen: 0, deeds: [], kills: 0, phase: "explore",
   };
-  if (campaign) {
-    // A campaign begins in the sunlit surface town; the dungeon entrance is a ruin at its edge.
-    g.depth = 0;
-    g.floor = makeTown(data, rng, party, campaign.id);
-    g.rngState = rng.state;
-    say(g, `${campaign.title}. ${campaign.premise}`, "gm");
-    say(g, `${boss.villain ? `${boss.villain} (${boss.monster.name})` : `A ${boss.monster.name}`} lairs on floor ${FINAL_DEPTH}. Reach it and end this.`, "warn");
-    say(g, `You are ${hero.name}, ${hero.raceName} ${hero.className}.${party.length > 1 ? ` With you: ${party.slice(1).map((c) => `${c.name} the ${c.raceName} ${c.className}`).join(", ")}.` : " You go alone."}`, "info");
-    say(g, "You arrive in a surface town under open sky. The dungeon entrance is a stone ruin at the edge of town; talk to the GM to explore, trade or set out.", "info");
-  } else {
-    const chapter = chapterFor(data, g, 1);
-    g.floor = makeFloor(data, rng, party, 1, { final: finalDepth === 1, bossName: g.bossName, campaignEncounters: chapter?.encounters });
-    g.rngState = rng.state;
-    say(g, `${boss.villain ? `${boss.villain} (${boss.monster.name})` : `A ${boss.monster.name}`} lairs on floor ${FINAL_DEPTH}. Reach it and end this.`, "warn");
-    say(g, `You are ${hero.name}, ${hero.raceName} ${hero.className}.${party.length > 1 ? ` With you: ${party.slice(1).map((c) => `${c.name} the ${c.raceName} ${c.className}`).join(", ")}.` : " You go alone."}`, "info");
-    say(g, `Floor 1${chapter ? `: ${chapter.title}` : ""}.`, "info");
-    if (characterSenses(data, hero).darkvision === 0) toggleLight(data, g);
-  }
+  // Every run begins on the open surface; the main dungeon is one landmark among many (the campaign's book places are added).
+  g.depth = 0;
+  g.floor = makeSurface(data, rng, party, { ...(campaign ? { campaignId: campaign.id } : {}), mainBoss: boss.monster.name });
+  const main = g.floor.landmarks?.find((l) => l.dungeon?.main);
+  if (main?.dungeon) g.finalDepth = main.dungeon.floors;
+  g.story = offlineStory(data, rng, {
+    hero, ...(campaign ? { campaign: g.campaign as NonNullable<GameState["campaign"]> } : {}), villain: boss.villain ?? boss.monster.name,
+    mainDungeon: main?.name ?? "the dungeon", landmarks: g.floor.landmarks ?? [],
+  });
+  g.rngState = rng.state;
+  if (campaign) say(g, `${campaign.title}. ${campaign.premise}`, "gm");
+  say(g, g.story.premise, "gm");
+  say(g, `${boss.villain ? `${boss.villain} (${boss.monster.name})` : `A ${boss.monster.name}`} lairs in ${main?.name ?? "the main dungeon"}, ${g.finalDepth} floors down. Reach it and end this.`, "warn");
+  say(g, `You are ${hero.name}, ${hero.raceName} ${hero.className}.${party.length > 1 ? ` With you: ${party.slice(1).map((c) => `${c.name} the ${c.raceName} ${c.className}`).join(", ")}.` : " You go alone."}`, "info");
+  say(g, "You stand on an open surface under the sky. Dungeons, ruins and strange places lie scattered across the land; talk to the GM to explore, trade or set out.", "info");
   markExplored(data, g);
   return g;
 }

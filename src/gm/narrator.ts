@@ -13,6 +13,7 @@ import { type GameData, campaignById } from "../engine/data.js";
 import { type MemoryRecord, type MemoryStore, newMemoryId, parseMemoryDirectives, renderForPrompt, retrieve } from "../memory/index.js";
 import { describeScene } from "../game/scene.js";
 import type { GameState } from "../game/state.js";
+import { advanceStory, currentAct, planStoryWithGm, storyForPrompt } from "./story.js";
 
 export type NarrationEvent =
   | { kind: "intro" }
@@ -23,6 +24,9 @@ export type NarrationEvent =
   | { kind: "level"; name: string; level: number; features: string[] }
   | { kind: "treasure"; items: string[] }
   | { kind: "descend"; depth: number }
+  | { kind: "ascend" }
+  | { kind: "portal"; name: string }
+  | { kind: "event"; title: string; text: string }
   | { kind: "death"; name: string; cause: string }
   | { kind: "won" }
   | { kind: "ask"; question: string };
@@ -69,8 +73,13 @@ const ACTION_RULES = [
   "The scene block lists only enemies the party can see; never mention anything else. If combat is not running and the player attacks, use ambush (spotted unaware enemies) or move toward them.",
 ].join(" ");
 
-/** The surface town: NPCs, shops and the way into the dungeon. */
-const TOWN_RULES = "The party starts in an open-world town on the surface, not in a fight. Voice the townsfolk and shopkeepers, describe the tavern, market, temple, houses and the ruin that holds the stairs down to the dungeon, and offer the dungeon entrance without forcing a fight or the descent.";
+/** The open surface: towns, wilds, dungeon entrances, portals and the events of the road. */
+const OPEN_WORLD_RULES = "The party moves across an open world under the sky, not in a fight. Voice townsfolk and shopkeepers in towns, describe wilderness, ruins and landmarks from the scene facts, and offer dungeon entrances without forcing a fight or a descent. Several dungeons lie scattered across the land: only the one named in the story holds the final enemy; the others are side dungeons whose bosses can be slain for loot and glory. Random events and wandering encounters happen on the road: relay exactly what the engine reports. Teleportation circles move the party with use_portal when it stands on one; planar gates and dungeon entrances are entered with descend; ascend climbs out of a dungeon from its arrival stairs.";
+
+/** Story tool: marks a story act as done when the party has achieved its goal. */
+export const STORY_TOOLS: readonly ToolSpec[] = [
+  { name: "advance_story", description: "Mark a story act as achieved (act = its 1-based number in the story plan) when the party has clearly done what that act asked. Never skip ahead of what happened.", parameters: { type: "object", properties: { act: { type: "number" } }, required: ["act"] } },
+];
 
 /** Landmarks from the campaign book. */
 const LANDMARK_RULES = "Named landmarks come from the campaign book: describe them using the summaries in the scene facts, never name one the scene has not revealed. The surface holds overland, sea and sky places; distant ones can only be sighted or approached from the nearest shore or viewpoint.";
@@ -108,6 +117,7 @@ export class Narrator {
 
   /** Narrates an event. Never rejects: provider errors and timeouts fall back to offline narration (with `error` set). */
   async narrate(e: NarrationEvent, g: GameState): Promise<Narration> {
+    if (e.kind === "intro") await this.planStory(g);
     if (e.kind === "act") return this.narrateAct(e.text, g);
     if (!this.provider) return { text: this.offline(e, g), source: "offline" };
     // Rapid events (several rooms in a row) must not pile up requests or CLI processes.
@@ -122,6 +132,28 @@ export class Narrator {
   }
 
   /**
+   * At the start of a run with a real provider the GM re-plans the story once (premise, villain, acts, ending) over the offline plan.
+   * Post: `g.story.source` is "gm" when the provider answered; unchanged otherwise. Throws: never (planStoryWithGm falls back).
+   */
+  private async planStory(g: GameState): Promise<void> {
+    const provider = this.provider;
+    if (!provider || !g.story || g.story.source === "gm") return;
+    const hero = g.party[0] as Character;
+    const surface = g.depth === 0 ? g.floor : (g.surface ?? g.floor);
+    const main = surface.landmarks?.find((l) => l.dungeon?.main);
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), this.timeoutMs);
+    try {
+      g.story = await planStoryWithGm(provider, {
+        hero, ...(g.campaign ? { campaign: g.campaign } : {}), villain: g.campaign?.villain ?? g.bossName,
+        mainDungeon: main?.name ?? "the dungeon", landmarks: surface.landmarks ?? [],
+      }, g.story, { signal: ctl.signal, timeoutMs: this.timeoutMs });
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  /**
    * Adjudicates then narrates a free-form player action. Free-form acts run strictly one at a time
    * (independent of maxInFlight); a second act while one is in flight is refused at once.
    * Pre: none. Post: the adjudicated narration, or an offline notice. Throws: never.
@@ -132,7 +164,7 @@ export class Narrator {
     if (!provider) return { text: this.offline({ kind: "act", text }, g), source: "offline" };
     this.actInFlight = true;
     try {
-      return await this.runOnline(provider, g, { kind: "act", text }, [...GM_TOOLS, ...IMPROV_TOOLS, ...ACTION_TOOLS], 10, 700, (call) =>
+      return await this.runOnline(provider, g, { kind: "act", text }, [...GM_TOOLS, ...STORY_TOOLS, ...IMPROV_TOOLS, ...ACTION_TOOLS], 10, 700, (call) =>
         IMPROV_TOOL_NAMES.has(call.name) ? Promise.resolve(runImprovTool(this.data, g, call)) : this.tool(call, g));
     } finally {
       this.actInFlight = false;
@@ -174,9 +206,10 @@ export class Narrator {
       "Use the lookup tools to ground descriptions in the books. Write 2-4 vivid sentences in second person, present tense, no lists, no markdown.",
       ...(e.kind === "act" ? ["You are adjudicating a free-form player action under fifth-edition rules. Every mechanical consequence must go through your tools: roll_check for improvised ability checks, cast_spell before narrating any spell, foe_save for enemy saves, deal_damage for improvised damage, apply_condition for imposed conditions. Never invent rolls, DCs, damage totals or outcomes; narrate only what the tools resolve. Be generous but fair: improvised actions are ability checks against DC 5 (very easy), 10 (easy), 15 (medium), 20 (hard), 25 (very hard) or 30 (nearly impossible). When the hero attempts something they cannot do — a spell they do not know or have not prepared, no spell slot left, a reaction spell, or acting outside their turn in combat — refuse it in the fiction without calling tools (the attempt fizzles, the moment passes)."] : []),
       g.campaign ? `Campaign backdrop: ${g.campaign.title}. ${g.campaign.premise}` : "",
-      `The final enemy is ${g.bossName} on floor ${g.finalDepth}. ${g.depth === 0 ? "The party is on the surface, in and around the town (no dungeon floor yet)." : `The party is on floor ${g.depth}.`}`,
+      `The final enemy is ${g.campaign?.villain ?? g.bossName} (${g.bossName}), in the main dungeon of this land. ${g.depth === 0 ? "The party is on the open surface." : `The party is in ${g.site ?? "a dungeon"}, on floor ${g.depth} of ${g.finalDepth}.`}`,
+      g.story ? storyForPrompt(g.story, g) : "",
       ...(e.kind === "act" ? [ACTION_RULES] : []),
-      ...(g.depth === 0 ? [TOWN_RULES] : []),
+      OPEN_WORLD_RULES,
       LANDMARK_RULES,
       memories ? `What you remember:\n${memories}` : "",
     ].filter(Boolean).join("\n");
@@ -187,15 +220,18 @@ export class Narrator {
     const recent = g.messages.slice(-6).map((m) => m.text).join(" | ");
     const what = ((): string => {
       switch (e.kind) {
-        case "intro": return g.depth === 0 ? "Open the adventure in the surface town: the party stands in the open, no fight, free to explore, shop, talk to townsfolk, or go to the ruin that holds the stairs down." : "Open the adventure as the party starts its descent.";
+        case "intro": return g.depth === 0 ? "Open the adventure on the surface: set the premise of the story plan in a few sentences, say where the party stands, no fight, free to explore, talk, trade, follow rumours or enter a dungeon." : "Open the adventure as the party starts its descent.";
         case "room": return `The party enters a ${e.role} room on floor ${g.depth}.`;
         case "combat-start": return `A fight begins against ${e.foes.join(", ")}${e.surprised ? ` (${e.surprised === "party" ? "the party is surprised" : "the enemies are surprised"})` : ""}${e.title ? `; this is the book encounter "${e.title}"` : ""}.`;
         case "victory": return `The party won against ${e.foes.join(", ")}${e.loot.length ? ` and found ${e.loot.join(", ")}` : ""}.`;
         case "level": return `${e.name} reached level ${e.level}${e.features.length ? ` gaining ${e.features.join(", ")}` : ""}.`;
         case "treasure": return `The party found treasure: ${e.items.join(", ") || "coins"}.`;
-        case "descend": return `The party descends to floor ${e.depth}.`;
+        case "descend": return `The party descends to floor ${e.depth}${g.site ? ` of ${g.site}` : ""}.`;
+        case "ascend": return "The party climbs out of the dungeon into the open air.";
+        case "portal": return `The party steps through a teleportation circle and arrives at ${e.name}.`;
+        case "event": return `On the road: ${e.title}. ${e.text}`;
         case "death": return `${e.name} has died: ${e.cause}. Write a short eulogy.`;
-        case "won": return `The party has slain ${g.bossName} and conquered the dungeon. Close the tale.`;
+        case "won": return `The party has slain ${g.bossName} and ended the story. Close the tale in line with the plan's ending.`;
         case "ask": return `The player asks you: ${e.question}`;
         case "act": return `The player attempts a free-form action: ${e.text}. Adjudicate it with the tools, then narrate the outcome.\n${this.heroSheet(g)}`;
       }
@@ -259,6 +295,13 @@ export class Narrator {
         }
         case "recall_memory":
           return this.store ? renderForPrompt(retrieve(this.store, arg("query"), { limit: 6, runId: g.runId, currentTurn: g.turn }), 1200) || "nothing remembered" : "no memory";
+        case "advance_story": {
+          const n = Math.round(Number(call.arguments["act"]));
+          if (!g.story || !Number.isFinite(n) || n < 1 || n > g.story.acts.length) return "no such act";
+          advanceStory(g.story, n - 1);
+          const next = currentAct(g.story);
+          return next ? `act ${n} done; now: ${next.name}` : "all acts done";
+        }
         case "note_memory":
           this.remember(g, arg("subject"), String(call.arguments["text"] ?? "").slice(0, 400), 3);
           return "noted";
@@ -275,7 +318,7 @@ export class Narrator {
     const camp = g.campaign ? campaignById(d, g.campaign.id) : undefined;
     switch (e.kind) {
       case "intro":
-        if (g.depth === 0) return g.campaign ? `${firstSentence(g.campaign.premise)} You stand in a quiet town on the surface; the way down lies in the ruin at its edge.` : "You stand in a quiet town on the surface; the way down lies in the ruin at its edge.";
+        if (g.depth === 0) return `${g.story?.premise ?? (g.campaign ? firstSentence(g.campaign.premise) : "A land of old ruins and hidden dungeons lies before you.")} You stand under open sky; the road is yours.`;
         return g.campaign ? `${firstSentence(g.campaign.premise)} The trail leads underground, and somewhere below waits ${g.campaign.villain ?? `a ${g.bossName}`}.` : `You descend into the dark. Somewhere below waits a ${g.bossName}.`;
       case "room": {
         const mood = pickBy(ROOM_MOOD[e.role] ?? ROOM_MOOD["empty"] ?? [], e.roomId + g.depth) ?? "";
@@ -305,10 +348,16 @@ export class Narrator {
       }
       case "descend":
         return e.depth === g.finalDepth ? `The stair ends. The air is thick with the presence of ${g.campaign?.villain ?? `the ${g.bossName}`}.` : "The stair winds down. The dark here is older.";
+      case "ascend":
+        return "Daylight stings your eyes as you climb out of the dark.";
+      case "portal":
+        return `The circle flares; the world folds, and you step out at ${e.name}.`;
+      case "event":
+        return `${e.title}: ${e.text}`;
       case "death":
         return `${e.name} is gone: ${e.cause}. Their name joins the Legacy Hall.`;
       case "won":
-        return `${g.campaign?.villain ?? `The ${g.bossName}`} is dead. ${camp?.endings[0] ? firstSentence(camp.endings[0]) : "The dungeon falls silent."}`;
+        return `${g.campaign?.villain ?? `The ${g.bossName}`} is dead. ${camp?.endings[0] ? firstSentence(camp.endings[0]) : g.story?.ending ?? "The dungeon falls silent."}`;
       case "ask":
         return this.answer(e.question, g);
       case "act":

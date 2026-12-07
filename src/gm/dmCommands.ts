@@ -27,6 +27,7 @@ import { type ActionResult, runAction } from "../game/actions.js";
 import { withRng } from "../game/explore.js";
 import { runImprovTool } from "../game/improv.js";
 import { directionVector } from "../game/scene.js";
+import { storyForPlayer } from "./story.js";
 import type { GameState } from "../game/state.js";
 
 export interface DmReply {
@@ -74,10 +75,13 @@ export const DM_COMMANDS: readonly DmCommand[] = [
   { name: "potion", usage: "/potion <item> [on <ally>]", summary: "Drink or give a healing potion." },
   { name: "rest", usage: "/rest short|long", summary: "Rest for an hour or eight (not in a fight)." },
   { name: "light", usage: "/light [on|off]", summary: "Light or snuff your light." },
-  { name: "descend", usage: "/descend", summary: "Take the stairs down (stand on them first)." },
+  { name: "descend", usage: "/descend", summary: "Go down: from a dungeon entrance or gate on the surface, or the stairs down inside a dungeon (stand on it first)." },
+  { name: "ascend", usage: "/ascend", summary: "Climb from the arrival stairs of a dungeon floor back to the surface." },
+  { name: "portal", usage: "/portal", summary: "Step through the teleportation circle you stand on.", aliases: ["teleport"] },
   { name: "ambush", usage: "/ambush [target]", summary: "Sneak attack a spotted, unaware group." },
   { name: "look", usage: "/look", summary: "Perception check: look around and search.", aliases: ["search"] },
   { name: "scene", usage: "/scene", summary: "What the GM sees: location, enemies, battlefield." },
+  { name: "story", usage: "/story", summary: "The tale so far: premise and the acts done or current (no spoilers)." },
   { name: "wait", usage: "/wait [seconds]", summary: "Let time pass (default 6 s)." },
 ];
 
@@ -631,6 +635,8 @@ function runActionCommand(data: GameData, g: GameState, cmd: string, arg: string
     case "rest": return arg === "short" || arg === "long" ? go("rest", { kind: arg }) : usage("/rest short|long");
     case "light": return go("light", arg === "on" ? { on: true } : arg === "off" ? { on: false } : {});
     case "descend": return go("descend", {});
+    case "ascend": return go("ascend", {});
+    case "portal": case "teleport": return go("use_portal", {});
     case "ambush": return go("ambush", arg ? { target: arg } : {});
     case "look": case "search": return go("perception_check", {});
     case "scene": return go("scene", {});
@@ -687,6 +693,7 @@ export function runDmCommand(data: GameData, g: GameState, input: string): DmRep
     lore: (a) => loreLines(data, g, a),
     roll: (a) => rollLines(g, a),
     where: () => whereLines(data, g),
+    story: () => (g.story ? storyForPlayer(g.story).split("\n") : ["No story has been planned for this run."]),
   };
   const handler = handlers[cmd];
   if (!handler) return { lines: fit([`Unknown command "/${cmd}". Try one of these:`, ...helpLines()]), mutated: false };

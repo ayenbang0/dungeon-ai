@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { loadGameData } from "../../src/engine/data.js";
 import type { Pos } from "../../src/engine/environment.js";
 import { startFloorCombat } from "../../src/game/battle.js";
-import { descend } from "../../src/game/explore.js";
+import { descend } from "../../src/game/travel.js";
 import { newGame } from "../../src/game/newgame.js";
 import { standardArrayFor } from "../../src/game/party.js";
 import { bearing, describeScene, directionVector, perceptionCheck } from "../../src/game/scene.js";

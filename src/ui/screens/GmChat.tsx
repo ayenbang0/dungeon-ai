@@ -35,7 +35,7 @@ export function statusLines(data: GameData, gs: GameState): string[] {
   const s: CombatState | null = gs.phase === "combat" ? gs.combat : null;
   const at = s ? pcCombatant(s).pos : (gs.floor.positions[0] ?? { x: 0, y: 0 });
   const room = roomAt(gs.floor.layout, at);
-  const place = gs.depth === 0 ? "Town" : `Floor ${gs.depth}`;
+  const place = gs.depth === 0 ? "Surface" : `${gs.site ?? "Floor"} ${gs.depth}`;
   const where = `${place}${room ? `, ${room.role}` : ""} (${at.x},${at.y})`;
   const lines = [`${hero.name}  HP ${hero.hp.current}/${hero.hp.max}  AC ${armorClass(data, hero)}  ${where}`];
   if (s) {

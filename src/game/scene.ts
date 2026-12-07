@@ -81,6 +81,13 @@ export function heroPos(g: GameState): Pos {
 
 const inFight = (g: GameState): CombatState | null => (g.combat && !g.combat.over ? g.combat : null);
 
+/** What a landmark offers, for the GM: a dungeon entrance (floors, whether its lair is cleared), a teleportation circle or a planar gate. */
+export function landmarkKind(l: Landmark): string {
+  if (l.dungeon) return `; ${l.portal ? "planar gate" : "dungeon entrance"}, ${l.dungeon.floors} floor${l.dungeon.floors === 1 ? "" : "s"} (${l.dungeon.purpose})${l.dungeon.cleared ? ", its lair is cleared" : ""}; stand on it and descend`;
+  if (l.portal) return `; teleportation circle${l.portal.destination ? ` to ${l.portal.destination}` : ""}; stand on it and use_portal`;
+  return "";
+}
+
 /** Spoken place of a landmark relative to the viewer. */
 export function landmarkWhere(l: Landmark): string {
   switch (l.domain) {
@@ -153,22 +160,22 @@ export function describeScene(data: GameData, g: GameState): string {
   const me = s ? pcCombatant(s) : null;
   const pos = me ? me.pos : (g.floor.positions[0] as Pos);
   const lines: string[] = [];
-  lines.push(`Location: ${g.depth === 0 ? "the surface town (open air, no dungeon yet)" : `dungeon floor ${g.depth} of ${g.finalDepth}`}; ${env.theme} setting, weather ${env.weather}.`);
+  lines.push(`Location: ${g.depth === 0 ? "the open surface (open air; dungeons, ruins and circles lie scattered across it)" : `${g.site ?? "a dungeon"}, floor ${g.depth} of ${g.finalDepth}`}; ${env.theme} setting, weather ${env.weather}.`);
   lines.push(`Hero ${pc(g).name} at (${pos.x},${pos.y}) in ${placeWord(g, pos)}; standing on ${TERRAIN[terrainAt(env, pos)].label}; ${lightAt(s ? lightField(s) : floorField(data, g), pos)} light.`);
   g.party.forEach((ch, i) => {
     if (i === 0) return;
     const p = s ? (s.combatants.find((c) => c.ref === ch.id)?.pos ?? (g.floor.positions[i] as Pos)) : (g.floor.positions[i] as Pos);
     lines.push(`Companion ${ch.name} (${ch.className}) at (${p.x},${p.y}), ${placeFrom(pos, p)}, HP ${ch.hp.current}/${ch.hp.max}.`);
   });
-  const hasStairsDown = g.depth < g.finalDepth;
-  const exit = g.floor.layout.exit;
-  if (hasStairsDown && (g.depth === 0 || isExplored(g, exit) || hasLineOfSight(env, pos, exit))) {
-    lines.push(`${g.depth === 0 ? "Dungeon entrance (the stairs down)" : "Stairs down"}: ${placeFrom(pos, exit)}.`);
+  if (g.depth > 0) {
+    const exit = g.floor.layout.exit;
+    if (g.depth < g.finalDepth && (isExplored(g, exit) || hasLineOfSight(env, pos, exit))) lines.push(`Stairs down: ${placeFrom(pos, exit)}.`);
+    lines.push(`Arrival stairs (the way up to the surface, ascend): ${placeFrom(pos, g.floor.layout.start)}.`);
   }
   for (const l of landmarksOf(g)) {
     const here = distanceFeet(pos, l.pos);
     if (l.discovered) {
-      lines.push(`Landmark ${l.name} (${landmarkWhere(l)}): ${here === 0 ? "you stand at it" : placeFrom(pos, l.pos)}. ${trim(l.summary, 240)}`);
+      lines.push(`Landmark ${l.name} (${landmarkWhere(l)}${landmarkKind(l)}): ${here === 0 ? "you stand at it" : placeFrom(pos, l.pos)}. ${trim(l.summary, 240)}`);
     } else if (here <= 60 && hasLineOfSight(env, pos, l.pos)) {
       lines.push(`Something of interest lies ${placeFrom(pos, l.pos)} (not yet identified).`);
     }
@@ -297,14 +304,14 @@ export function perceptionCheck(data: GameData, g: GameState): PerceptionResult 
       add(`something glints ${placeFrom(pos, t.pos)}`, `Something glints ${placeFrom(pos, t.pos)} (not yet taken).`);
     }
   }
-  if (total >= 12 && g.depth < g.finalDepth && !isExplored(g, g.floor.layout.exit)) {
+  if (total >= 12 && g.depth > 0 && g.depth < g.finalDepth && !isExplored(g, g.floor.layout.exit)) {
     const e = g.floor.layout.exit;
-    add(`${g.depth === 0 ? "dungeon entrance" : "stairs down"} ${placeFrom(pos, e)}`, `You work out where the ${g.depth === 0 ? "dungeon entrance" : "stairs down"} lie: ${placeFrom(pos, e)}.`);
+    add(`stairs down ${placeFrom(pos, e)}`, `You work out where the stairs down lie: ${placeFrom(pos, e)}.`);
   }
   for (const l of landmarksOf(g)) {
     if (l.discovered || total < 8 || distanceFeet(pos, l.pos) > 60) continue;
     l.discovered = true;
-    add(`landmark ${l.name}`, `${l.name} (${landmarkWhere(l)}) comes into view ${placeFrom(pos, l.pos)}: ${trim(l.summary, 240)}`);
+    add(`landmark ${l.name}`, `${l.name} (${landmarkWhere(l)}${landmarkKind(l)}) comes into view ${placeFrom(pos, l.pos)}: ${trim(l.summary, 240)}`);
   }
   if (total >= 8) {
     const feats = nearbyFeatures(g, pos, 6).filter((f) => f.kind !== "door-open");

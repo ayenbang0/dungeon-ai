@@ -5,14 +5,15 @@
 import type { Monster } from "../data/schema.js";
 import type { Character } from "../engine/character.js";
 import type { GameData } from "../engine/data.js";
-import { type Layout, type Room, generateLayout, generateTown, roomCenter } from "../engine/dungeon.js";
+import { type Layout, type Room, generateLayout, generateWorld, roomCenter } from "../engine/dungeon.js";
 import { adjustedXp, monsterXp } from "../engine/encounters.js";
 import { type Environment, type Pos, TERRAIN, type TerrainKind, posKey } from "../engine/environment.js";
 import { populate } from "../engine/populate.js";
 import type { Rng } from "../engine/rng.js";
 import { classifyEncounter, crValue, partyThreshold } from "../engine/tables.js";
 import type { FloorEncounter, FloorState, Trap } from "./state.js";
-import { landmarksFor, surfaceLocations } from "./landmarks.js";
+import { landmarksFor } from "./landmarks.js";
+import { planSurface } from "./world.js";
 
 export const FLOOR_WIDTH = 64;
 export const FLOOR_HEIGHT = 32;
@@ -134,6 +135,8 @@ export interface FloorOptions {
   campaignId?: string;
   /** The run's last floor, used to pick the campaign chapter for this floor. */
   finalDepth?: number;
+  /** The dungeon's look (a side dungeon's or gate's own theme); alternates with depth when omitted. */
+  theme?: "dungeon" | "cave";
 }
 
 /**
@@ -141,7 +144,7 @@ export interface FloorOptions {
  * standable cell per monster inside or near its room; the final floor's exit room is the boss lair (no stairs lead further).
  */
 export function makeFloor(data: GameData, rng: Rng, party: readonly Character[], depth: number, opts: FloorOptions): FloorState {
-  const layout = generateLayout(rng, { width: FLOOR_WIDTH, height: FLOOR_HEIGHT, rooms: 8 + Math.min(4, depth), theme: depth % 2 === 0 ? "cave" : "dungeon" });
+  const layout = generateLayout(rng, { width: FLOOR_WIDTH, height: FLOOR_HEIGHT, rooms: 8 + Math.min(4, depth), theme: opts.theme ?? (depth % 2 === 0 ? "cave" : "dungeon") });
   const levels = party.map((c) => c.level);
   const pop = populate(data, rng, layout, levels, depth);
   const taken = new Set<string>([posKey(layout.start), posKey(layout.exit)]);
@@ -198,19 +201,20 @@ export function makeFloor(data: GameData, rng: Rng, party: readonly Character[],
 }
 
 /**
- * Builds the surface town (depth 0) for `party`: an open, bright overland map with a plaza, buildings, wilderness and the campaign's
- * non-underground book landmarks, with no monsters, treasure or traps. Post: the party stands on distinct free plaza cells around
- * `layout.start`; `layout.exit` is the ruin whose stairs lead down to floor 1; `landmarks` holds the town and every surface location.
- * Throws RangeError when the map cannot fit the landmarks (see `generateTown`).
+ * Builds the surface world (depth 0) for `party`: a 128x64 open, bright overland map with a town in the middle, biomes, roads and
+ * the planned places (see `planSurface`): dungeon entrances (exactly one main, whose boss is `o.mainBoss`), teleportation circle
+ * pairs, an optional gate, sea and sky places and, in a campaign, the book's places. No monsters, treasure or traps.
+ * Post: the party stands on distinct free plaza cells around `layout.start`; `layout.exit` is the main dungeon's entrance cell;
+ * `landmarks` holds the town first and then every planned place. Throws RangeError when the map cannot fit the places.
  */
-export function makeTown(data: GameData, rng: Rng, party: readonly Character[], campaignId?: string): FloorState {
-  const wishes = surfaceLocations(data, campaignId).map((l) => ({ name: l.name, domain: l.domain }));
-  const layout = generateTown(rng, { landmarks: wishes });
+export function makeSurface(data: GameData, rng: Rng, party: readonly Character[], o: { campaignId?: string; mainBoss: string }): FloorState {
+  const plan = planSurface(data, rng, { ...(o.campaignId ? { campaignId: o.campaignId } : {}), party, mainBoss: o.mainBoss });
+  const layout = generateWorld(rng, { sites: plan.wishes });
   const positions = cellsAround(layout.env, layout.start, party.length, new Set());
   if (positions.length < party.length) throw new Error("the town plaza has no room for the party");
   return {
     depth: 0, layout, encounters: [], treasures: [], explored: "0".repeat(layout.env.width * layout.env.height),
-    positions, visitedRooms: [], traps: [], landmarks: landmarksFor(data, { ...(campaignId ? { campaignId } : {}), finalDepth: 1 }, 0, layout),
+    positions, visitedRooms: [], traps: [], landmarks: plan.landmarks(layout),
   };
 }
 

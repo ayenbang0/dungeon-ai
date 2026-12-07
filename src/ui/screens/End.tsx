@@ -44,9 +44,9 @@ export function EndScreen(props: { api: GameApi; onExit: () => void }): ReactNod
   const eulogy = gs.messages.filter((m) => m.kind === "gm").slice(-1)[0]?.text ?? "";
   return (
     <Frame title={won ? "Victory" : "You have died"} g={g} width={width} height={height} color={won ? "greenBright" : "red"} footer={[["Enter", "return to the title"]]}>
-      <Text color={won ? "greenBright" : "redBright"} bold>{won ? `${hero.name} has conquered the dungeon and slain ${gs.bossName}.` : `${hero.name} is dead.`}</Text>
+      <Text color={won ? "greenBright" : "redBright"} bold>{won ? `${hero.name} has ended the threat and slain ${gs.bossName}${gs.story ? `: ${gs.story.title}` : ""}.` : `${hero.name} is dead.`}</Text>
       {!won ? <Text color="red">{`Cause: ${gs.deathCause ?? "unknown"}`}</Text> : null}
-      <Text>{`Level ${hero.level} ${hero.raceName} ${hero.className}. Floor ${gs.depth} of ${gs.finalDepth}, ${clock(gs.seconds)}. ${gs.kills} foes slain.`}</Text>
+      <Text>{`Level ${hero.level} ${hero.raceName} ${hero.className}. ${gs.depth === 0 ? "On the surface" : `${gs.site ?? "Dungeon"}, floor ${gs.depth} of ${gs.finalDepth}`}, ${clock(gs.seconds)}. ${gs.kills} foes slain.`}</Text>
       <Box flexDirection="column" marginTop={1}>
         <Text bold>Deeds</Text>
         {(gs.deeds.length ? gs.deeds : ["none recorded"]).slice(-Math.max(1, height - 16)).map((d, i) => <Text key={`${i}`} color="gray" wrap="truncate">{`${g.bullet} ${d}`}</Text>)}

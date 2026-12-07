@@ -9,20 +9,24 @@ import { alive } from "../src/engine/combat.js";
 import { awaitingPlayer, runOtherTurn, startFloorCombat } from "../src/game/battle.js";
 import { IMPROV_TOOLS, runImprovTool } from "../src/game/improv.js";
 import { newGame } from "../src/game/newgame.js";
+import { descend } from "../src/game/travel.js";
 import { standardArrayFor } from "../src/game/party.js";
 import { pc, type GameState } from "../src/game/state.js";
 import { Narrator } from "../src/gm/narrator.js";
 
 const data = loadGameData("data");
 
-/** A level-1 Human Wizard with no companions. */
+/** A level-1 Human Wizard with no companions, standing on floor 1 of the main dungeon. */
 function wizard(seed: string): GameState {
   const cls = data.classes.require("Wizard");
-  return newGame(data, {
+  const g = newGame(data, {
     seed, name: "El", raceName: "Human", className: "Wizard", backgroundName: "Sage",
     abilities: standardArrayFor(cls), classSkills: cls.skillChoices.from.slice(0, cls.skillChoices.count),
     racialChoices: [], companions: 0,
   });
+  g.floor.positions[0] = { ...g.floor.layout.exit };
+  expect(descend(data, g)).toBeNull();
+  return g;
 }
 
 /** A fresh hero cantrip and a prepared leveled spell (both guaranteed by starting loadout). */

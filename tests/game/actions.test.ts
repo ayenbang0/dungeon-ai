@@ -4,7 +4,8 @@ import { loadGameData } from "../../src/engine/data.js";
 import { distanceFeet, type Pos } from "../../src/engine/environment.js";
 import { runActionTool } from "../../src/game/actions.js";
 import { awaitingPlayer, startFloorCombat } from "../../src/game/battle.js";
-import { descend } from "../../src/game/explore.js";
+import { descend } from "../../src/game/travel.js";
+import { dungeonAt } from "../../src/game/world.js";
 import { newGame } from "../../src/game/newgame.js";
 import { standardArrayFor } from "../../src/game/party.js";
 import { type GameState } from "../../src/game/state.js";
@@ -64,13 +65,14 @@ describe("action tools", () => {
       classSkills: cls.skillChoices.from.slice(0, cls.skillChoices.count), racialChoices: [], companions: 0, campaignId: "lost-mine-of-phandelver",
     });
     expect(g.depth).toBe(0);
-    for (let i = 0; i < 40 && g.phase === "explore"; i++) {
+    for (const l of g.floor.landmarks ?? []) if (l.dungeon) l.discovered = true;
+    for (let i = 0; i < 400 && g.phase === "explore"; i++) {
       run(g, "move", { toward: "stairs", confirm: true });
       const p = g.floor.positions[0] as Pos;
-      if (p.x === g.floor.layout.exit.x && p.y === g.floor.layout.exit.y) break;
+      if (dungeonAt(g, p)) break;
     }
     expect(g.phase).toBe("explore");
-    expect(g.floor.positions[0]).toEqual(g.floor.layout.exit);
+    expect(dungeonAt(g, g.floor.positions[0] as Pos)).toBeDefined();
   });
 
   // If this fails: a combat action is accepted when it is not the hero's turn, breaking turn order.

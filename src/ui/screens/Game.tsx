@@ -213,6 +213,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
       if (e.kind === "room") narrate({ kind: "room", role: e.role, roomId: e.roomId });
       else if (e.kind === "treasure" && e.items.length > 0) narrate({ kind: "treasure", items: e.items });
       else if (e.kind === "combat") beginFight(e.index, e.surprised);
+      else if (e.kind === "event") narrate({ kind: "event", title: e.title, text: e.text });
     }
     if (r.moved && (steps.current += 1) % AUTOSAVE_STEPS === 0) save();
     flush();
@@ -353,7 +354,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const logW = Math.floor(W * 0.56);
   const gmW = W - logW;
   const bottomInner = bottomH - 2;
-  const place = gs.depth === 0 ? "Town" : `Floor ${gs.depth}`;
+  const place = gs.depth === 0 ? "Surface" : `${gs.site ?? "Floor"} ${gs.depth}`;
   const title = inCombat ? `Battle - ${place.toLowerCase()}` : `${place}${gs.depth > 0 && gs.depth === gs.finalDepth ? " (lair)" : ""}`;
 
   return (

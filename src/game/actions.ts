@@ -14,9 +14,10 @@ import {
 import { type GameData, campaignById } from "../engine/data.js";
 import { roomCenter } from "../engine/dungeon.js";
 import { type Pos, distanceFeet, inBounds, posKey, terrainAt, TERRAIN, findPath } from "../engine/environment.js";
+import { ascend, descend, usePortal } from "./travel.js";
 import { awaitingPlayer, combatPotion, drainLog, endPlayerTurn, pcCombatant, playerAct, startFloorCombat, startWanderingCombat } from "./battle.js";
 import {
-  ambushRoll, descend, describeFoes, drinkPotion, isExplored, longRest, passTime, runOver, shortRest, step, toggleLight, unawareSpotted,
+  ambushRoll, describeFoes, drinkPotion, isExplored, longRest, passTime, runOver, shortRest, step, toggleLight, unawareSpotted,
   visibleNow,
 } from "./explore.js";
 import { describeScene, directionVector, landmarksOf, partySight, perceptionCheck, sceneSummary } from "./scene.js";
@@ -159,11 +160,16 @@ function resolveExploreDestination(data: GameData, g: GameState, raw: string): D
     if (!inBounds(env, p)) return `(${p.x},${p.y}) is off the map`;
     return { pos: p, label: `(${p.x},${p.y})`, within: 0 };
   }
-  if (/^(stairs|stair|stairway|exit|dungeon|dungeon entrance|stairs down|way down|down)$/.test(q)) {
+  if (g.depth > 0 && /^(up|upstairs|stairs up|way up|arrival stairs|back up|surface)$/.test(q)) return { pos: g.floor.layout.start, label: "the arrival stairs (up)", within: 0 };
+  if (/^(stairs|stair|stairway|exit|dungeon|dungeon entrance|entrance|stairs down|way down|down)$/.test(q)) {
+    if (g.depth === 0) {
+      const found = (g.floor.landmarks ?? []).filter((l) => l.dungeon && l.discovered && !l.distant).sort((a, b) => distanceFeet(leader, a.pos) - distanceFeet(leader, b.pos))[0];
+      return found ? { pos: found.pos, label: found.name, within: 0 } : "you know of no dungeon entrance yet; explore the surface or ask about rumours";
+    }
     if (g.depth >= g.finalDepth) return "there are no stairs down from here";
     const e = g.floor.layout.exit;
-    if (g.depth > 0 && !isExplored(g, e)) return "you do not know where the stairs are yet; look around or explore";
-    return { pos: e, label: g.depth === 0 ? "the dungeon entrance" : "the stairs down", within: 0 };
+    if (!isExplored(g, e)) return "you do not know where the stairs are yet; look around or explore";
+    return { pos: e, label: "the stairs down", within: 0 };
   }
   const lm = findLandmark(data, g, q);
   if (typeof lm === "string") return lm;
@@ -207,11 +213,14 @@ function resolveExploreDestination(data: GameData, g: GameState, raw: string): D
 
 /** Describes one step event for the report (generic so new event kinds from other changes still read sensibly). */
 function describeEvent(g: GameState, e: { kind: string }): string {
-  const ev = e as { kind: string; role?: string; items?: string[]; cp?: number; name?: string; index?: number };
+  const ev = e as { kind: string; role?: string; items?: string[]; cp?: number; name?: string; index?: number; text?: string };
   switch (ev.kind) {
     case "room": return `You enter a new area (${ev.role ?? "room"}).`;
     case "treasure": return `You pick up treasure: ${[...(ev.cp ? [`${ev.cp} cp`] : []), ...(ev.items ?? [])].join(", ") || "something"}.`;
-    case "stairs": return g.depth === 0 ? "You stand at the dungeon entrance (the stairs down)." : "You stand on the stairs down.";
+    case "stairs": return g.depth === 0 ? `You stand at ${ev.name ?? "a dungeon entrance"} (the way down).` : "You stand on the stairs down.";
+    case "upstairs": return "You stand on the arrival stairs (the way up).";
+    case "portal": return `You stand on ${ev.name ?? "a teleportation circle"}.`;
+    case "event": return ev.text ?? "Something happens.";
     case "spotted": {
       const enc = ev.index === undefined ? undefined : g.floor.encounters[ev.index];
       return enc ? `You spot ${describeFoes(enc)} ahead; they have not noticed you.` : "You spot enemies ahead.";
@@ -488,12 +497,31 @@ export function actLight(data: GameData, g: GameState, args: ActionArgs): Action
   return r === "none" ? fail(lines || "Nothing to light.") : done(lines || (r === "lit" ? "The light is lit." : "The light is out."));
 }
 
-/** Takes the stairs down (the hero must stand on them). */
+/** Takes the stairs down (the hero must stand on a dungeon entrance or the stairs). */
 export function actDescend(data: GameData, g: GameState): ActionResult {
   if (g.combat && !g.combat.over) return fail("You cannot take the stairs during a fight.");
+  const last = g.messages[g.messages.length - 1];
   const err = descend(data, g);
-  if (err) return fail(`${err} (move toward "stairs" first)`);
-  return done(`You descend to ${g.depth === 0 ? "the surface" : `floor ${g.depth}`}.\n${sceneSummary(data, g)}`);
+  if (err) return fail(`${err} (move toward "stairs" or a dungeon entrance first)`);
+  return done(`${messagesSince(g, last).join(" ")}\n${sceneSummary(data, g)}`);
+}
+
+/** Climbs from the dungeon floor's arrival stairs back to the surface. */
+export function actAscend(data: GameData, g: GameState): ActionResult {
+  if (g.combat && !g.combat.over) return fail("You cannot take the stairs during a fight.");
+  const last = g.messages[g.messages.length - 1];
+  const err = ascend(data, g);
+  if (err) return fail(`${err} (move toward "up" first)`);
+  return done(`${messagesSince(g, last).join(" ")}\n${sceneSummary(data, g)}`);
+}
+
+/** Steps through the teleportation circle the hero stands on. */
+export function actUsePortal(data: GameData, g: GameState): ActionResult {
+  if (g.combat && !g.combat.over) return fail("You cannot use a portal during a fight.");
+  const last = g.messages[g.messages.length - 1];
+  const err = usePortal(data, g);
+  if (err) return fail(err);
+  return done(`${messagesSince(g, last).join(" ")}\n${sceneSummary(data, g)}`);
 }
 
 /** Sneak attack on a spotted, unaware group: a group Stealth check decides whether the foes are surprised, then combat begins. */
@@ -562,6 +590,8 @@ export function runAction(data: GameData, g: GameState, name: string, args: Acti
       case "rest": return actRest(data, g, args);
       case "light": return actLight(data, g, args);
       case "descend": return actDescend(data, g);
+      case "ascend": return actAscend(data, g);
+      case "use_portal": return actUsePortal(data, g);
       case "ambush": return actAmbush(data, g, args);
       case "wait": return actWait(data, g, args);
       default: return null;
@@ -594,7 +624,9 @@ export const ACTION_TOOLS: readonly ToolSpec[] = [
   { name: "use_potion", description: "Drink or give a healing potion from the pack (in combat an action; the target must be within 5 ft). target defaults to the hero.", parameters: obj({ item: { type: "string" }, target: { type: "string" } }, ["item"]) },
   { name: "rest", description: "Exploration only: a short (1 hour) or long (8 hours) rest. A wandering monster may interrupt it and start a fight.", parameters: obj({ kind: { type: "string", enum: ["short", "long"] } }, ["kind"]) },
   { name: "light", description: "Light or snuff the party's carried light (on=true/false; omit to toggle). Free in combat.", parameters: obj({ on: { type: "boolean" } }) },
-  { name: "descend", description: "Exploration only: take the stairs down (the hero must stand on them; use move toward 'stairs' first).", parameters: obj({}) },
+  { name: "descend", description: "Exploration only: go down into a dungeon (the hero must stand on a dungeon entrance or planar gate on the surface, or on the stairs down inside a dungeon; use move toward the entrance's name or 'stairs' first).", parameters: obj({}) },
+  { name: "ascend", description: "Exploration only: climb from a dungeon floor's arrival stairs straight back up to the surface entrance (use move toward 'up' first). The floors are forgotten.", parameters: obj({}) },
+  { name: "use_portal", description: "Exploration only: step through the teleportation circle the hero stands on to its partner circle elsewhere on the surface (use move toward the circle's name first).", parameters: obj({}) },
   { name: "ambush", description: "Exploration only: sneak attack a spotted group that has not noticed the party (group Stealth check; success surprises them). Starts combat.", parameters: obj({ target: { type: "string" } }) },
   { name: "wait", description: "Exploration only: let time pass (default 6 seconds).", parameters: obj({ seconds: { type: "number" } }) },
 ];

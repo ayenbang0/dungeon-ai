@@ -51,6 +51,9 @@ export interface Landmark {
   /** Condensed book text of the location. */
   summary: string;
   domain: LandmarkDomain;
+  kind?: LandmarkKind;
+  dungeon?: DungeonInfo;
+  portal?: PortalInfo;
   /** Cell on the current floor (sky/sea: the cell it is viewed from, its shore or dock). */
   pos: Pos;
   /** Underground landmarks: the room that is this place. */
@@ -60,6 +63,64 @@ export interface Landmark {
   distant: boolean;
   /** The party has seen or reached it (the GM may name it; unknown ones are only hinted). */
   discovered: boolean;
+}
+
+/** What a landmark is, beyond where it lies. Absent on campaign-book landmarks from before the open world. */
+export type LandmarkKind = "town" | "dungeon" | "portal" | "site";
+
+/** A dungeon whose entrance is a landmark of the surface. Floors are generated on entry and are not kept when the party leaves. */
+export interface DungeonInfo {
+  /** Stable id, unique on the surface (used to remember what was cleared). */
+  id: string;
+  /** Floors from the entrance down to the lair. */
+  floors: number;
+  theme: "dungeon" | "cave";
+  /** The monster (catalog name) that lairs on the last floor. */
+  bossName: string;
+  /** The campaign's/story's final dungeon: clearing it wins the run. Exactly one landmark of the surface has this. */
+  main: boolean;
+  /** One line on what the place is (history/purpose), from the DMG tables or the book. */
+  purpose: string;
+  /** The lair's boss is dead. A cleared dungeon can still be entered but its boss is gone. */
+  cleared: boolean;
+}
+
+/** A portal on the surface: a teleportation circle linked to its partner, or a gate into a demiplane (which carries `dungeon`). */
+export interface PortalInfo {
+  kind: "circle" | "gate";
+  /** Circles: the other end shares this id; gates: unused. */
+  pairId: string;
+  /** What lies beyond, in one line (a place name for a circle, the plane for a gate). */
+  destination: string;
+}
+
+/** The GM's high-level plan of the run, made at the start and used to steer it toward the ending. */
+export interface StoryAct {
+  /** Short act title, e.g. "The missing caravan". */
+  name: string;
+  /** What the party must learn or do in this act. */
+  goal: string;
+  /** Landmark name or region the act points at (a place that exists on the surface), if any. */
+  where?: string;
+  done: boolean;
+}
+
+export interface Story {
+  title: string;
+  /** Two or three sentences shown to the player: the situation and the hook. */
+  premise: string;
+  /** Who/what is behind it (the main dungeon's boss, by name or title). */
+  villain: string;
+  /** What happens if the party fails. */
+  stakes: string;
+  /** Ordered acts leading to the ending (3 to 5). */
+  acts: StoryAct[];
+  /** Rumours and hooks the GM can seed in the first scenes. */
+  hooks: string[];
+  /** How it ends when the party wins (one or two sentences, hidden from the player until the end). */
+  ending: string;
+  /** Who wrote the plan: the AI game master or the offline tables. */
+  source: "gm" | "tables";
 }
 
 export interface FloorState {
@@ -120,6 +181,14 @@ export interface GameState {
   kills: number;
   phase: Phase;
   deathCause?: string;
+  /** The surface map while the party is in a dungeon (depth > 0); `floor` is the dungeon floor then. Absent in older saves. */
+  surface?: FloorState;
+  /** Name of the surface landmark whose dungeon the party is in (depth > 0). */
+  site?: string;
+  /** The GM's plan of the run (absent in older saves). */
+  story?: Story;
+  /** Ids of the latest random surface events (so the same event does not repeat at once). Absent in older saves. */
+  recentEvents?: string[];
 }
 
 export const MAX_MESSAGES = 200;
@@ -131,6 +200,16 @@ export function say(g: GameState, text: string, kind: Msg["kind"] = "info"): voi
 }
 
 export const pc = (g: GameState): Character => g.party[0] as Character;
+
+/** The surface landmark whose dungeon the party is in (depth > 0), if any. Absent at the surface and in saves from before the open world. */
+export function siteLandmark(g: GameState): Landmark | undefined {
+  return g.site ? g.surface?.landmarks?.find((l) => l.name === g.site) : undefined;
+}
+
+/** Where the party is, for titles: "the surface", or the dungeon's name with its floor ("Hollow Barrow, floor 2"). */
+export function placeName(g: GameState): string {
+  return g.depth === 0 ? "the surface" : `${g.site ?? "Dungeon"}, floor ${g.depth}`;
+}
 
 export function savePath(dir: string = resolveDataDir()): string { return join(dir, SAVE_FILE); }
 

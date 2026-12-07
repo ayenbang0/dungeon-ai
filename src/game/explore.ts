@@ -17,9 +17,11 @@ import {
 } from "../engine/environment.js";
 import { type Rng, createRng } from "../engine/rng.js";
 import { formatCopper } from "../engine/tables.js";
-import { cellsAround, makeFloor, roomAt } from "./floor.js";
+import { cellsAround, roomAt } from "./floor.js";
+import { type SurfaceEvent, rollSurfaceEvent, surfaceEncounter, travelCheck } from "./events.js";
 import { chapterIndex } from "./landmarks.js";
 import { type FloorEncounter, type GameState, pc, say } from "./state.js";
+import { dungeonAt, portalPartner } from "./world.js";
 
 // ------------------------------------------------------------------ rng
 
@@ -314,7 +316,10 @@ export type StepEvent =
   | { kind: "room"; roomId: number; role: string }
   | { kind: "spotted"; index: number }
   | { kind: "treasure"; items: string[]; cp: number }
-  | { kind: "stairs" }
+  | { kind: "stairs"; name?: string }
+  | { kind: "upstairs" }
+  | { kind: "portal"; name: string }
+  | { kind: "event"; id: string; title: string; text: string }
   | { kind: "landmark"; name: string }
   | { kind: "combat"; index: number; surprised?: "party" | "foes" };
 
@@ -421,13 +426,147 @@ export function step(data: GameData, g: GameState, dx: number, dy: number, opts:
     g.floor.visitedRooms.push(room.id);
     res.events.push({ kind: "room", roomId: room.id, role: room.role });
   }
-  if (to.x === g.floor.layout.exit.x && to.y === g.floor.layout.exit.y && g.depth < g.finalDepth) {
-    say(g, "Stairs lead down into the dark. Tell the GM you want to descend.", "info");
-    res.events.push({ kind: "stairs" });
+  if (g.depth === 0) {
+    const entrance = dungeonAt(g, to);
+    if (entrance) {
+      say(g, `${entrance.name}: a way down into the dark. Tell the GM you want to descend.`, "info");
+      res.events.push({ kind: "stairs", name: entrance.name });
+    }
+    const circle = g.floor.landmarks?.find((l) => l.portal?.kind === "circle" && l.pos.x === to.x && l.pos.y === to.y);
+    if (circle && portalPartner(g, circle)) {
+      say(g, `${circle.name}: a circle of standing power hums under your feet. Tell the GM you want to use the portal.`, "info");
+      res.events.push({ kind: "portal", name: circle.name });
+    }
+  } else {
+    if (to.x === g.floor.layout.exit.x && to.y === g.floor.layout.exit.y && g.depth < g.finalDepth) {
+      say(g, "Stairs lead down into the dark. Tell the GM you want to descend.", "info");
+      res.events.push({ kind: "stairs" });
+    }
+    if (to.x === g.floor.layout.start.x && to.y === g.floor.layout.start.y) {
+      say(g, "The arrival stairs lead back up to the surface. Tell the GM you want to ascend.", "info");
+      res.events.push({ kind: "upstairs" });
+    }
   }
   for (const name of discoverLandmarks(g)) res.events.push({ kind: "landmark", name });
+  if (g.depth === 0) surfaceTravel(data, g, res, t.moveCost);
   checkNotice(data, g, res);
   return res;
+}
+
+// ------------------------------------------------------------------ surface events and encounters
+
+
+/** The terrain kind most common within two cells of the leader (what the surface events and encounters are drawn for). */
+function surfaceTerrain(g: GameState): TerrainKind {
+  const env = g.floor.layout.env;
+  const p = g.floor.positions[0] as Pos;
+  const tally = new Map<TerrainKind, number>();
+  for (let y = p.y - 2; y <= p.y + 2; y++) for (let x = p.x - 2; x <= p.x + 2; x++) {
+    if (x < 0 || y < 0 || x >= env.width || y >= env.height) continue;
+    const k = terrainAt(env, { x, y });
+    tally.set(k, (tally.get(k) ?? 0) + 1);
+  }
+  return [...tally.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? terrainAt(env, p);
+}
+
+/**
+ * Free cells for a group of `count` creatures 30-70 ft from the leader (any distance when the area is cramped), clear of the party and
+ * of living foes. Post: at most `count` distinct standable cells, maybe none.
+ */
+function placeGroup(g: GameState, rng: Rng, count: number, minFt: number, maxFt: number): Pos[] {
+  const env = g.floor.layout.env;
+  const leader = g.floor.positions[0] as Pos;
+  const taken = new Set<string>([...g.floor.positions.map(posKey), ...g.floor.encounters.flatMap((e) => (e.cleared ? [] : e.foes.map((f) => posKey(f.pos))))]);
+  const all = cellsAround(env, leader, 500, taken);
+  const ring = all.filter((p) => distanceFeet(p, leader) >= minFt && distanceFeet(p, leader) <= maxFt);
+  const anchor = ring.length > 0 ? rng.pick(ring) : (all[all.length - 1] ?? leader);
+  return cellsAround(env, anchor, count, taken);
+}
+
+/** Puts a group of surface monsters (catalog names) on the map as an unspotted encounter near the party; false when no cell fits. */
+function addSurfaceEncounter(data: GameData, g: GameState, rng: Rng, names: readonly string[]): boolean {
+  const known = names.filter((n) => data.monsters.find(n));
+  const cells = placeGroup(g, rng, known.length, 30, 70);
+  if (cells.length === 0) return false;
+  g.floor.encounters = g.floor.encounters.filter((e) => !e.cleared);
+  g.floor.encounters.push({ roomId: -1, difficulty: "wandering", foes: known.slice(0, cells.length).map((name, i) => ({ name, pos: cells[i] as Pos })), cleared: false, boss: false, spotted: false });
+  return true;
+}
+
+/** Applies a random surface event's engine effect to the party. Pre: depth 0, exploring. Post: messages say what happened; the run may end if the hero dies. */
+function applyEvent(data: GameData, g: GameState, rng: Rng, ev: SurfaceEvent): void {
+  g.recentEvents = [...(g.recentEvents ?? []), ev.id].slice(-6);
+  say(g, `${ev.title}. ${ev.text}`, "gm");
+  const fx = ev.effect;
+  if (!fx) return;
+  const hero = pc(g);
+  if (fx.gold) { hero.cp += fx.gold * 100; say(g, `You gain ${fx.gold} gp.`, "loot"); }
+  if (fx.item && data.items.find(fx.item)) { addItem(data, hero, fx.item, 1); say(g, `You gain ${fx.item}.`, "loot"); }
+  if (fx.heal) for (const ch of g.party) if (ch.hp.current > 0 && ch.hp.current < ch.hp.max) ch.hp.current = Math.min(ch.hp.max, ch.hp.current + fx.heal);
+  if (fx.heal) say(g, `The party is soothed: up to ${fx.heal} HP restored each.`, "good");
+  if (fx.rest === "short") recoverShort(data, g, rng);
+  if (fx.damage) {
+    const dmg = fx.damage;
+    for (let i = g.party.length - 1; i >= 0; i--) {
+      const ch = g.party[i] as Character;
+      if (ch.hp.current <= 0) continue;
+      const r = roll(dmg.dice, rng);
+      g.rollQueue.push({ kind: "damage", label: `${ev.title}: ${dmg.type} on ${ch.name}`, sides: parseDice(dmg.dice).sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier, total: r.total, outcome: "info" });
+      let amount = r.total;
+      if (dmg.save) {
+        const b = saveBonus(ch, dmg.save.ability);
+        const d = rollD20(rng);
+        g.rollQueue.push(d20Roll("save", `${ch.name} ${dmg.save.ability.toUpperCase()} save vs ${ev.title}`, d, b, dmg.save.dc));
+        if (d.kept + b >= dmg.save.dc) amount = Math.floor(amount / 2);
+      }
+      hurtMember(data, g, rng, i, amount, `${ev.title} (${dmg.type})`);
+      if (runOver(g)) return;
+    }
+  }
+  if (fx.condition) say(g, `The party is left ${fx.condition}.`, "warn");
+  if (fx.hint) {
+    const lm = g.floor.landmarks?.find((l) => l.name === fx.hint);
+    if (lm && !lm.discovered) { lm.discovered = true; say(g, `You learn of ${lm.name}.`, "info"); }
+  }
+  if (fx.encounter && addSurfaceEncounter(data, g, rng, fx.encounter.monsters)) say(g, "Something is coming.", "warn");
+}
+
+/** Context a surface event or encounter is drawn for. */
+function surfaceContext(g: GameState): { levels: number[]; terrain: TerrainKind; hour: number; weather: string } {
+  return { levels: g.party.map((c) => c.level), terrain: surfaceTerrain(g), hour: Math.floor(g.seconds / 3600 + 8) % 24, weather: g.floor.layout.env.weather };
+}
+
+/** One roll for a random event on a surface event check; applies it and returns it. */
+function rollEvent(data: GameData, g: GameState, rng: Rng): SurfaceEvent | null {
+  const names = (g.floor.landmarks ?? []).filter((l) => l.kind !== "town" && !l.discovered).map((l) => l.name);
+  const ev = rollSurfaceEvent(data, rng, { ...surfaceContext(g), landmarkNames: names, recent: g.recentEvents ?? [] });
+  if (ev) applyEvent(data, g, rng, ev);
+  return ev;
+}
+
+/** After a surface step: maybe a random event (applied, reported as a step event) or a wandering group that appears near the party. */
+function surfaceTravel(data: GameData, g: GameState, res: StepResult, moveCost: number): void {
+  withRng(g, (rng) => {
+    const check = travelCheck(rng, 1, moveCost / 3600);
+    if (check === "event") {
+      const ev = rollEvent(data, g, rng);
+      if (ev) res.events.push({ kind: "event", id: ev.id, title: ev.title, text: ev.text });
+    } else if (check === "encounter") {
+      const enc = surfaceEncounter(data, rng, { ...surfaceContext(g), difficulty: rng.next() < 0.6 ? "easy" : "medium" });
+      if (addSurfaceEncounter(data, g, rng, enc.monsters)) say(g, enc.flavor, "warn");
+    }
+  });
+}
+
+/**
+ * The check a rest rolls: in a dungeon one wandering-monster check (1 on d6); in the open the surface travel check over `hours`
+ * (an event is applied and the rest goes on). Returns true when a wandering group interrupts.
+ */
+function restInterrupted(data: GameData, g: GameState, rng: Rng, label: string, hours: number): boolean {
+  if (g.depth > 0) return wanderCheck(g, rng, label);
+  const check = travelCheck(rng, 0, hours);
+  if (check === "event") rollEvent(data, g, rng);
+  return check === "encounter";
 }
 
 function checkNotice(data: GameData, g: GameState, res: StepResult): void {
@@ -483,10 +622,16 @@ export function ambushRoll(data: GameData, g: GameState, index: number): "foes" 
 
 export interface RestResult { ok: boolean; reason?: string; interrupted?: { foes: string[]; positions: Pos[] } }
 
-/** A wandering group placed out of the party's sight, a few rooms' walk away. */
+/** A wandering group a few rooms' walk away out of the party's sight (dungeon) or in the open country 30-70 ft off (surface). */
 function wanderers(data: GameData, g: GameState, rng: Rng): { foes: string[]; positions: Pos[] } {
   const levels = g.party.map((c) => c.level);
-  const enc = buildEncounter(data, rng, levels, rng.next() < 0.6 ? "easy" : "medium", { environments: ["underdark", "dungeon", "any"] });
+  const difficulty = rng.next() < 0.6 ? "easy" : "medium";
+  if (g.depth === 0) {
+    const names = surfaceEncounter(data, rng, { ...surfaceContext(g), difficulty }).monsters.filter((n) => data.monsters.find(n));
+    const cells = placeGroup(g, rng, names.length, 30, 70);
+    return { foes: names.slice(0, cells.length), positions: cells };
+  }
+  const enc = buildEncounter(data, rng, levels, difficulty, { environments: ["underdark", "dungeon", "any"] });
   const env = g.floor.layout.env;
   const visible = visibleNow(data, g);
   const leader = g.floor.positions[0] as Pos;
@@ -513,40 +658,45 @@ function wanderCheck(g: GameState, rng: Rng, label: string): boolean {
 export function shortRest(data: GameData, g: GameState): RestResult {
   if (g.phase !== "explore") return { ok: false, reason: "not now" };
   return withRng(g, (rng) => {
-    if (g.depth > 0 && wanderCheck(g, rng, "Wandering monster check (1 on d6)")) {
+    if (restInterrupted(data, g, rng, "Wandering monster check (1 on d6)", 1)) {
       passTime(data, g, rng.int(5, 50) * 60, { lightBurns: false });
       const w = wanderers(data, g, rng);
       if (w.foes.length > 0) { say(g, "Footsteps! Something finds you before the rest is done.", "bad"); return { ok: false, interrupted: w }; }
     }
     passTime(data, g, 3600, { lightBurns: false });
-    const song = songOfRestDie(g.party);
-    for (const ch of g.party) {
-      const cls = data.classes.require(ch.className);
-      let healed = 0;
-      let spent = false;
-      while (ch.hp.current < ch.hp.max && ch.hitDiceLeft > 0) {
-        const before = ch.hp.current;
-        healed += shortRestHeal(ch, 1, cls.hitDie, rng);
-        spent = true;
-        if (ch.hp.current === before && ch.hitDiceLeft === 0) break;
-      }
-      // Song of Rest: a creature that spends hit dice while the bard performs regains an extra die of hit points.
-      if (song && spent && ch.hp.current < ch.hp.max) {
-        const extra = roll(song, rng).total;
-        const before = ch.hp.current;
-        ch.hp.current = Math.min(ch.hp.max, ch.hp.current + extra);
-        healed += ch.hp.current - before;
-      }
-      if (cls.spellcasting?.kind === "pact") ch.slotsUsed = new Array<number>(9).fill(0);
-      refreshFeatures(data, ch, "short");
-      const recovered = arcaneRecovery(data, ch);
-      if (healed > 0) say(g, `${ch.name} recovers ${healed} HP (${ch.hp.current}/${ch.hp.max}, ${ch.hitDiceLeft} hit dice left).`, "good");
-      if (recovered.length > 0) say(g, `${ch.name}'s Arcane Recovery restores spell slots: ${recovered.map((l) => `level ${l}`).join(", ")}.`, "good");
-    }
-    say(g, "You rest for an hour.", "info");
-    g.turn += 1;
+    recoverShort(data, g, rng);
     return { ok: true };
   });
+}
+
+/** What a short rest gives (hit dice spent, Song of Rest, pact slots, short-rest features, Arcane Recovery); the hour itself is the caller's. */
+function recoverShort(data: GameData, g: GameState, rng: Rng): void {
+  const song = songOfRestDie(g.party);
+  for (const ch of g.party) {
+    const cls = data.classes.require(ch.className);
+    let healed = 0;
+    let spent = false;
+    while (ch.hp.current < ch.hp.max && ch.hitDiceLeft > 0) {
+      const before = ch.hp.current;
+      healed += shortRestHeal(ch, 1, cls.hitDie, rng);
+      spent = true;
+      if (ch.hp.current === before && ch.hitDiceLeft === 0) break;
+    }
+    // Song of Rest: a creature that spends hit dice while the bard performs regains an extra die of hit points.
+    if (song && spent && ch.hp.current < ch.hp.max) {
+      const extra = roll(song, rng).total;
+      const before = ch.hp.current;
+      ch.hp.current = Math.min(ch.hp.max, ch.hp.current + extra);
+      healed += ch.hp.current - before;
+    }
+    if (cls.spellcasting?.kind === "pact") ch.slotsUsed = new Array<number>(9).fill(0);
+    refreshFeatures(data, ch, "short");
+    const recovered = arcaneRecovery(data, ch);
+    if (healed > 0) say(g, `${ch.name} recovers ${healed} HP (${ch.hp.current}/${ch.hp.max}, ${ch.hitDiceLeft} hit dice left).`, "good");
+    if (recovered.length > 0) say(g, `${ch.name}'s Arcane Recovery restores spell slots: ${recovered.map((l) => `level ${l}`).join(", ")}.`, "good");
+  }
+  say(g, "You rest for an hour.", "info");
+  g.turn += 1;
 }
 
 /** Long rest (8 hours, once per 24 h): full HP, half hit dice, all slots. Two wandering checks may interrupt it. */
@@ -556,7 +706,7 @@ export function longRest(data: GameData, g: GameState): RestResult {
   if (g.lastLongRest >= 0 && wait > 0) return { ok: false, reason: `Only one long rest per 24 hours (${Math.ceil(wait / 3600)} h to go).` };
   return withRng(g, (rng) => {
     for (const half of [1, 2]) {
-      if (g.depth > 0 && wanderCheck(g, rng, `Wandering monster check ${half}/2 (1 on d6)`)) {
+      if (restInterrupted(data, g, rng, `Wandering monster check ${half}/2 (1 on d6)`, 4)) {
         passTime(data, g, rng.int(1, 4) * 3600, { lightBurns: false });
         const w = wanderers(data, g, rng);
         if (w.foes.length > 0) { say(g, "Your watch shouts a warning: something approaches the camp!", "bad"); return { ok: false, interrupted: w }; }
@@ -614,30 +764,6 @@ export function chapterFor(data: GameData, g: GameState, depth: number): Chapter
   return ch ? { title: ch.title, encounters: ch.encounters } : undefined;
 }
 
-/**
- * Takes the stairs down: from the town's ruin to floor 1, or from a dungeon floor to the next. Pre: leader on the stairs
- * (`layout.exit`) and not on the final floor. Post: returns null and the party stands on the new floor; otherwise the reason it failed.
- */
-export function descend(data: GameData, g: GameState): string | null {
-  const leader = g.floor.positions[0] as Pos;
-  if (g.phase !== "explore") return "Not now.";
-  if (leader.x !== g.floor.layout.exit.x || leader.y !== g.floor.layout.exit.y) return "You need to stand on the stairs (>).";
-  if (g.depth >= g.finalDepth) return "There is no way further down.";
-  const fromTown = g.depth === 0;
-  g.depth += 1;
-  const chapter = chapterFor(data, g, g.depth);
-  g.floor = withRng(g, (rng) => makeFloor(data, rng, g.party, g.depth, {
-    final: g.depth === g.finalDepth, bossName: g.bossName, campaignEncounters: chapter?.encounters,
-    ...(g.campaign ? { campaignId: g.campaign.id, finalDepth: g.finalDepth } : {}),
-  }));
-  passTime(data, g, 60);
-  g.turn += 1;
-  say(g, `${fromTown ? "You leave the sunlit town and descend into the dark: floor" : "You descend to floor"} ${g.depth} of ${g.finalDepth}${chapter ? `: ${chapter.title}` : ""}.`, "info");
-  if (g.depth === g.finalDepth) say(g, `The air is heavy here. ${g.bossName} waits somewhere on this floor.`, "warn");
-  markExplored(data, g);
-  discoverLandmarks(g);
-  return null;
-}
 
 /**
  * Marks the landmarks the party has now reached (a non-distant one within 15 ft) or sighted (a distant one within 150 ft), each with
