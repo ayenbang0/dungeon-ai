@@ -267,9 +267,32 @@ def create(g, name="Vex"):
     assert g.wait_for("fighting style", 5), "fighting style step missing"
     assert "Archery" in g.text()
     g.send("enter")
-    assert g.wait_for("let fate choose", 5)
-    g.send("enter")
+    # Starting equipment (first choice of each pick), languages (new ones each step), sheet details (skip), name (let fate choose).
+    lang_steps = 0
+    for _ in range(24):
+        g.pump(0.4)
+        text = g.text()
+        if "Press Enter to begin" in text:
+            break
+        assert "New hero (" in text, "left hero creation early"
+        if "Languages" in text:
+            n = 1
+            for w in text.split("choose ", 1)[1:]:
+                n = int(w.split(".")[0].split()[0]) if w[:1].isdigit() else 1
+            for _ in range(lang_steps * 4):
+                g.send("down", delay=0.03)
+            for i in range(n):
+                g.send("space", delay=0.05)
+                g.send("down", delay=0.05)
+            lang_steps += 1
+        elif "Who is your hero?" in text:
+            for _ in range(20):
+                if "› Continue" in g.text():
+                    break
+                g.send("down", delay=0.05)
+        g.send("enter")
     assert g.wait_for("Press Enter to begin", 5)
+    assert "chosen twice" not in g.text(), "a language was picked twice"
     g.send("enter", delay=1.0)
     assert g.wait_for("─ Floor 1", 20), "game screen did not appear"
 

@@ -5,7 +5,7 @@
 import { ancestryOptions, chooseAncestry, chooseFightingStyle, needsFightingStyle, suggestedFightingStyle } from "../engine/featureRules.js";
 import type { Ability, ClassDef, Race } from "../data/schema.js";
 import { ABILITIES } from "../data/schema.js";
-import { type Character, type CharacterProfile, createCharacter, resolveRaceBonuses } from "../engine/character.js";
+import { type Character, type CharacterProfile, createCharacter, raiseAbilities, resolveRaceBonuses } from "../engine/character.js";
 import type { GameData } from "../engine/data.js";
 import { applySpellPicks, autoEquip, autoSpells, grantStartingEquipment, type SpellPicks } from "../engine/loadout.js";
 import { resolveLanguages, languagePlan } from "../engine/languages.js";
@@ -210,8 +210,7 @@ export function autoAdvance(data: GameData, rng: Rng, ch: Character): void {
     const order = abilityPriority(cls);
     const a = order.find((x) => ch.abilities[x] <= 18) ?? order.find((x) => ch.abilities[x] <= 19);
     if (!a) { ch.pendingAsi = 0; break; }
-    ch.abilities[a] += ch.abilities[a] <= 18 ? 2 : 1;
-    if (ch.abilities[a] > 20) ch.abilities[a] = 20;
+    raiseAbilities(ch, { [a]: ch.abilities[a] <= 18 ? 2 : 1 }, 20);
     ch.pendingAsi -= 1;
   }
   if (!ch.subclassName && ch.level >= cls.subclassLevel) {

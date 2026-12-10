@@ -75,21 +75,23 @@ export const INVOCATION_SPELLS: Record<string, { spell: string; mode: "atwill" |
 
 /** Options whose effect the engine plays out in a fight. Everything else is either a spell grant or shown as narrative / not modelled. */
 const COMBAT_OPTIONS = new Set([
-  // Metamagic (Subtle Spell removes components, which nothing in a fight here checks).
-  "Careful Spell", "Distant Spell", "Empowered Spell", "Extended Spell", "Heightened Spell", "Quickened Spell", "Twinned Spell", "Seeking Spell", "Transmuted Spell",
+  // Metamagic (Subtle Spell: no verbal component, so a hidden sorcerer stays hidden when casting).
+  "Subtle Spell", "Careful Spell", "Distant Spell", "Empowered Spell", "Extended Spell", "Heightened Spell", "Quickened Spell", "Twinned Spell", "Seeking Spell", "Transmuted Spell",
   // Invocations.
   "Agonizing Blast", "Repelling Blast", "Eldritch Spear", "Grasp of Hadar", "Lance of Lethargy", "Devil's Sight", "Thirsting Blade", "Lifedrinker",
-  "Improved Pact Weapon", "Eldritch Smite", "Eldritch Mind", "Beguiling Influence",
+  "Improved Pact Weapon", "Eldritch Smite", "Eldritch Mind", "Beguiling Influence", "Cloak of Flies", "Ghostly Gaze", "Gift of the Protectors", "Maddening Hex",
+  "One with Shadows", "Relentless Hex", "Tomb of Levistus", "Protection of the Talisman", "Rebuke of the Talisman",
   // Maneuvers.
   "Disarming Attack", "Distracting Strike", "Goading Attack", "Menacing Attack", "Precision Attack", "Pushing Attack", "Trip Attack", "Sweeping Attack",
-  "Feinting Attack", "Rally", "Riposte", "Parry", "Quick Toss",
-  // Pact boons.
-  "Blade",
+  "Feinting Attack", "Rally", "Riposte", "Parry", "Quick Toss", "Ambush", "Bait and Switch", "Brace", "Commander's Strike", "Evasive Footwork", "Grappling Strike",
+  "Lunging Attack", "Maneuvering Attack",
+  // Pact boons (Talisman: a d4 on a failed ability check, used in grapple contests).
+  "Blade", "Talisman",
 ]);
 /** Options with no tactical meaning: senses, social and exploration effects (shown as narrative on the sheet). */
 const NARRATIVE_OPTIONS = new Set([
-  "Subtle Spell", "Aspect of the Moon", "Book of Ancient Secrets", "Eyes of the Rune Keeper", "Far Scribe", "Gaze of Two Minds", "Voice of the Chain Master",
-  "Witch Sight", "Commanding Presence", "Tactical Assessment", "Chain", "Tome", "Talisman",
+  "Aspect of the Moon", "Book of Ancient Secrets", "Eyes of the Rune Keeper", "Far Scribe", "Gaze of Two Minds", "Voice of the Chain Master",
+  "Witch Sight", "Commanding Presence", "Tactical Assessment", "Chain", "Tome", "Bond of the Talisman",
 ]);
 
 const scopeOf = (name: string): OptionScope =>
@@ -236,9 +238,11 @@ const PREF: Record<OptionKind, readonly string[]> = {
   metamagic: ["Quickened Spell", "Twinned Spell", "Empowered Spell", "Heightened Spell", "Careful Spell", "Distant Spell", "Seeking Spell", "Transmuted Spell", "Extended Spell", "Subtle Spell"],
   invocation: ["Agonizing Blast", "Thirsting Blade", "Eldritch Smite", "Lifedrinker", "Improved Pact Weapon", "Repelling Blast", "Devil's Sight", "Eldritch Spear", "Armor of Shadows",
     "Fiendish Vigor", "Lance of Lethargy", "Eldritch Mind", "Grasp of Hadar", "Thief of Five Fates", "Mire the Mind", "Sign of Ill Omen", "Shroud of Shadow", "Chains of Carceri",
-    "Dreadful Word", "Sculptor of Flesh", "Beguiling Influence"],
+    "Maddening Hex", "Relentless Hex", "Cloak of Flies", "Tomb of Levistus", "Gift of the Protectors", "Ghostly Gaze", "One with Shadows", "Rebuke of the Talisman",
+    "Protection of the Talisman", "Dreadful Word", "Sculptor of Flesh", "Beguiling Influence"],
   maneuver: ["Precision Attack", "Trip Attack", "Menacing Attack", "Riposte", "Pushing Attack", "Goading Attack", "Distracting Strike", "Parry", "Sweeping Attack", "Rally",
-    "Disarming Attack", "Feinting Attack", "Quick Toss"],
+    "Disarming Attack", "Feinting Attack", "Quick Toss", "Maneuvering Attack", "Commander's Strike", "Lunging Attack", "Grappling Strike", "Brace",
+    "Bait and Switch", "Evasive Footwork", "Ambush"],
   pact: ["Blade", "Tome", "Chain", "Talisman"],
 };
 
@@ -280,6 +284,12 @@ export function optionPools(ch: Character): Record<string, { max: number; per: "
   const sup = superiorityDice(ch);
   if (sup) p["Superiority Dice"] = { max: sup.count, per: "short" };
   for (const inv of ch.invocations ?? []) { const g = INVOCATION_SPELLS[inv]; if (g && g.mode !== "atwill") p[inv] = { max: 1, per: "long" }; }
+  // Invocations with their own uses (XGtE p.56-57, TCE p.71): once per short rest, once per long rest, or proficiency-bonus times per long rest.
+  const inv = ch.invocations ?? [];
+  for (const n of ["Cloak of Flies", "Ghostly Gaze", "Tomb of Levistus"]) if (inv.includes(n)) p[n] = { max: 1, per: "short" };
+  if (inv.includes("Gift of the Protectors")) p["Gift of the Protectors"] = { max: 1, per: "long" };
+  if (inv.includes("Protection of the Talisman")) p["Protection of the Talisman"] = { max: proficiencyBonus(ch.level), per: "long" };
+  if (ch.pactBoon === "Talisman") p["Pact of the Talisman"] = { max: proficiencyBonus(ch.level), per: "long" };
   return p;
 }
 

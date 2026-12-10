@@ -176,13 +176,15 @@ export function skillBonus(ch: Character, skill: string): number {
   const ab = SKILLS[key];
   if (!ab) throw new Error(`unknown skill "${skill}"`);
   const pb = proficiency(ch);
-  const prof = ch.expertise.includes(key) ? 2 * pb : ch.skillProficiencies.includes(key) ? pb : 0;
+  // Jack of All Trades (PHB p.54): half the proficiency bonus, rounded down, on checks with skills the bard is not proficient in.
+  const prof = ch.expertise.includes(key) ? 2 * pb : ch.skillProficiencies.includes(key) ? pb : ch.features.includes("Jack of All Trades") ? Math.floor(pb / 2) : 0;
   return abilityMod(ch.abilities[ab]) + prof;
 }
 
-/** Saving throw bonus. */
+/** Saving throw bonus. Diamond Soul (PHB p.79) adds proficiency to every save; Slippery Mind (PHB p.96) to Wisdom saves. */
 export function saveBonus(ch: Character, ability: Ability): number {
-  return abilityMod(ch.abilities[ability]) + (ch.saveProficiencies.includes(ability) ? proficiency(ch) : 0);
+  const proficient = ch.saveProficiencies.includes(ability) || ch.features.includes("Diamond Soul") || (ability === "wis" && ch.features.includes("Slippery Mind"));
+  return abilityMod(ch.abilities[ability]) + (proficient ? proficiency(ch) : 0);
 }
 
 export function maxSlots(data: GameData, ch: Character): number[] {
@@ -330,7 +332,21 @@ export function levelUp(data: GameData, ch: Character): LevelUpResult {
   for (const f of feats) ch.features.push(f.name);
   const asi = feats.some((f) => /ability score improvement/i.test(f.name));
   if (asi) ch.pendingAsi += 1;
+  // Primal Champion (PHB p.49): Strength and Constitution +4, maximum 24.
+  if (feats.some((f) => f.name === "Primal Champion")) raiseAbilities(ch, { str: 4, con: 4 }, 24);
   return { newLevel: ch.level, hpGained, newFeatures: feats.map((f) => f.name), asiEarned: asi };
+}
+
+/**
+ * Raises ability scores up to `cap`. A higher Constitution modifier raises the hit point maximum by the change for every level
+ * (PHB p.15, "your hit point maximum increases" retroactively).
+ */
+export function raiseAbilities(ch: Character, inc: Partial<Record<Ability, number>>, cap: number): void {
+  const conBefore = abilityMod(ch.abilities.con);
+  // Only the raised scores move; a score already above `cap` (Primal Champion's 24) is never lowered.
+  for (const a of ABILITIES) if (inc[a]) ch.abilities[a] = Math.max(ch.abilities[a], Math.min(cap, ch.abilities[a] + (inc[a] as number)));
+  const gain = (abilityMod(ch.abilities.con) - conBefore) * ch.level;
+  if (gain > 0) { ch.hp.max += gain; ch.hp.current += gain; }
 }
 
 /** Spends one pending ASI as +2 / +1+1 (max 20 each). Throws if none pending or the result would exceed 20. */
@@ -338,8 +354,8 @@ export function applyAsi(ch: Character, increases: Partial<Record<Ability, numbe
   if (ch.pendingAsi < 1) throw new Error("no Ability Score Improvement pending");
   const total = Object.values(increases).reduce((a, b) => a + (b ?? 0), 0);
   if (total !== 2) throw new Error("an Ability Score Improvement totals +2");
-  for (const a of ABILITIES) if ((ch.abilities[a] + (increases[a] ?? 0)) > 20) throw new Error(`${a} would exceed 20`);
-  for (const a of ABILITIES) ch.abilities[a] += increases[a] ?? 0;
+  for (const a of ABILITIES) if ((increases[a] ?? 0) > 0 && (ch.abilities[a] + (increases[a] ?? 0)) > 20) throw new Error(`${a} would exceed 20`);
+  raiseAbilities(ch, increases, 20);
   ch.pendingAsi -= 1;
 }
 

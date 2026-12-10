@@ -59,7 +59,7 @@ export function metamagicBlock(c: Combatant, sp: Spell, name: string, castLevel 
     case "Empowered Spell": return (sp.mechanics.damage ?? []).length > 0 ? undefined : "the spell rolls no damage";
     case "Extended Spell": return (rounds(sp.duration) ?? 0) >= 10 ? undefined : "the spell lasts less than 1 minute";
     case "Quickened Spell": return /^1 action/i.test(sp.castingTime) ? undefined : "the casting time is not 1 action";
-    case "Subtle Spell": return undefined;
+    case "Subtle Spell": return sp.components.v || sp.components.s ? undefined : "the spell has no verbal or somatic component";
     case "Twinned Spell": return singleTargetSpell(sp, castLevel) ? undefined : "the spell can target more than one creature or has a range of self";
     case "Seeking Spell": return sp.mechanics.attack ? undefined : "the spell makes no attack roll";
     case "Transmuted Spell": return damageTypes(sp).some((t) => (TRANSMUTE_TYPES as readonly string[]).includes(t)) ? undefined : "no acid, cold, fire, lightning, poison or thunder damage";

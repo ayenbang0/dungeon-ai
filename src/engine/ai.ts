@@ -17,6 +17,7 @@ import { type Pos, COVER_RANK, distanceFeet, posKey } from "./environment.js";
 import { castKind, castSpell, castableSpells, parseArea, resolveTargeting, scaledDamage } from "./spellcast.js";
 import { carefulCount, grantFor, knownMetamagic, singleTargetSpell, sorceryPoints, validateMetamagic } from "./metamagic.js";
 import { aiFeaturesAfter, aiFeaturesBefore, isTurned } from "./features.js";
+import { escapeGrapple } from "./classCombat.js";
 import { riderSpec, scaleRiderDice } from "./riders.js";
 import { abilityMod } from "./tables.js";
 
@@ -217,6 +218,13 @@ function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly 
     }
     if (!offensive) {
       if (spell.concentration && c.concentration) continue;
+      const lname = spell.name.toLowerCase();
+      if (lname === "hex" || lname === "hunter's mark") {
+        // Hex and Hunter's Mark: worth a bonus action on a foe that will take a few hits.
+        const t = foes.filter((f) => f.hp >= 15 && legal(() => resolveTargeting(s, c, spell, { targetIds: [f.id] })) !== null).sort((a, b) => b.hp - a.hp)[0];
+        if (t) out.push({ score: 6 - resourcePenalty, label: `${spell.name} on ${t.name}`, run: () => cast({ targetIds: [t.id] }) });
+        continue;
+      }
       if (spell.name.toLowerCase() === "bless" && !c.effects.some((e) => e.startsWith("bless"))) {
         const allies = [c, ...alliesOf(s, c)].filter((x) => conscious(x)).slice(0, 3);
         out.push({ score: 7 + allies.length - resourcePenalty, label: "Bless", run: () => cast({ targetIds: allies.map((a) => a.id) }) });
@@ -345,12 +353,16 @@ export function playAiTurn(ctx: Ctx, s: CombatState): void {
   const c = currentActor(s);
   if (s.over || c.dead || isIncapacitated(c)) return;
   // Adjacent enemies are felt even in darkness; attacking them unseen only costs disadvantage, so a mutual-blindness standoff cannot stall a fight.
-  const foes = (): Combatant[] => enemiesOf(s, c).filter((e) => conscious(e) && (canSee(s, c, e) || distanceFeet(c.pos, e.pos) <= 5));
+  // Blindsense (PHB p.96): a rogue who can hear knows where hidden and invisible creatures within 10 ft are.
+  const felt = c.effects.includes("blindsense") && !hasCondition(c, "deafened") ? 10 : 5;
+  const foes = (): Combatant[] => enemiesOf(s, c).filter((e) => conscious(e) && (canSee(s, c, e) || distanceFeet(c.pos, e.pos) <= felt));
   const known = (): Combatant[] => enemiesOf(s, c).filter((e) => conscious(e));
   if (hasCondition(c, "prone") && c.turn.movement >= Math.floor(c.speed / 2) && known().some((e) => distanceFeet(c.pos, e.pos) <= 10)) standUp(s, c);
   if (isTurned(c)) { flee(ctx, s, c); return; }
   aiFeaturesBefore(ctx, s, c);
   if (s.over) return;
+  // Grappled with nobody to hit: spend the action breaking free (PHB p.195).
+  if (hasCondition(c, "grappled") && c.turn.action && !foes().some((e) => c.attacks.some((o) => attackBlockedReason(s, c, e, o) === null))) escapeGrapple(ctx, s, c);
   const act = (): boolean => {
     for (let guard = 0; guard < 4; guard++) {
       const best = bestCandidate(ctx, s, c, foes());

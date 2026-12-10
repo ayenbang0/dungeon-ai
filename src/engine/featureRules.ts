@@ -138,6 +138,9 @@ export function featurePools(data: GameData, ch: Character): Record<string, Pool
   if (characterAncestry(data, ch)) p["Breath Weapon"] = { max: 1, per: "short" };
   // Wild Shape (PHB p.66): twice per short or long rest; Archdruid (PHB p.68) makes it unlimited.
   if (ch.className === "Druid" && hasFeature(ch, "Wild Shape")) p["Wild Shape"] = { max: hasFeature(ch, "Archdruid") ? 99 : 2, per: "short" };
+  if (hasFeature(ch, "Stroke of Luck")) p["Stroke of Luck"] = { max: 1, per: "short" };
+  if (hasFeature(ch, "Cleansing Touch")) p["Cleansing Touch"] = { max: Math.max(1, abilityMod(ch.abilities.cha)), per: "long" };
+  if (hasFeature(ch, "Flash of Genius")) p["Flash of Genius"] = { max: Math.max(1, abilityMod(ch.abilities.int)), per: "long" };
   // Superiority dice and once-per-long-rest invocation spells (classOptions.ts).
   Object.assign(p, optionPools(ch));
   return p;
@@ -170,6 +173,11 @@ export function refreshFeatures(data: GameData, ch: Character, rest: "short" | "
   for (const name of Object.keys(ch.featureUses)) {
     const pool = pools[name];
     if (rest === "long" || !pool || pool.per === "short" || name === "Relentless Rage") delete ch.featureUses[name];
+  }
+  // Sorcerous Restoration (PHB p.102): a short rest restores 4 expended sorcery points.
+  const sp = ch.featureUses["Sorcery Points"];
+  if (rest === "short" && sp !== undefined && hasFeature(ch, "Sorcerous Restoration")) {
+    if (sp <= 4) delete ch.featureUses["Sorcery Points"]; else ch.featureUses["Sorcery Points"] = sp - 4;
   }
 }
 
@@ -256,6 +264,20 @@ export function combatEffects(data: GameData, ch: Character): string[] {
   }
   if (holdsShield(data, ch)) e.push("shield");
   if (heavyArmor(data, ch)) e.push("heavy-armor");
+  // A hand free to grapple with (Grappling Strike): nothing in the off hand and no two-handed weapon in the main hand.
+  const main = ch.equipment.mainHand ? data.items.find(ch.equipment.mainHand) : undefined;
+  if (!ch.equipment.offHand && !main?.weapon?.properties.some((p) => /two-handed/i.test(p))) e.push("free-hand");
+  // Core features handled in a fight by classFeatureCombat.ts, classCombat.ts and combat.ts.
+  for (const [feat, tag] of [
+    ["Persistent Rage", "persistent-rage"], ["Indomitable Might", "indomitable-might"], ["Superior Inspiration", "superior-inspiration"], ["Countercharm", "countercharm"],
+    ["Slow Fall", "slow-fall"], ["Stillness of Mind", "stillness-of-mind"], ["Purity of Body", "purity-of-body"], ["Diamond Soul", "diamond-soul"], ["Empty Body", "empty-body"],
+    ["Perfect Self", "perfect-self"], ["Land's Stride", "lands-stride"], ["Feral Senses", "feral-senses"], ["Blindsense", "blindsense"], ["Elusive", "elusive"],
+    ["Flash of Genius", "flash-of-genius"],
+  ] as const) if (hasFeature(ch, feat)) e.push(tag);
+  // Jack of All Trades (PHB p.54) also covers initiative, a Dexterity check the bard is not proficient in.
+  if (hasFeature(ch, "Jack of All Trades")) e.push(`jack:${Math.floor(prof / 2)}`);
+  if (hasFeature(ch, "Aura of Courage")) e.push(`aura-courage:${L >= 18 ? 30 : 10}`);
+  if (hasFeature(ch, "Reliable Talent")) e.push(`reliable:${ch.skillProficiencies.join(",")}`);
   return e;
 }
 

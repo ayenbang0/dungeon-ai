@@ -453,6 +453,8 @@ export interface PathOptions {
   avoidHazards: boolean;
   /** Stop exploring beyond this many feet. */
   maxFeet: number;
+  /** Nonmagical difficult terrain costs no extra movement (Land's Stride). */
+  ignoreDifficult?: boolean;
 }
 
 export interface PathResult { cells: Pos[]; feet: number }
@@ -460,11 +462,13 @@ export interface PathResult { cells: Pos[]; feet: number }
 const isHazard = (t: TerrainProps): boolean => Boolean(t.onEnter?.damage || t.onEnter?.fallFeet);
 
 /** Feet it costs to enter a cell. */
-export function enterFeet(env: Environment, p: Pos, o: Pick<PathOptions, "flying" | "swims">): number { return enterUnits(propsAt(env, p), o as PathOptions) * FEET_PER_CELL; }
+export function enterFeet(env: Environment, p: Pos, o: Pick<PathOptions, "flying" | "swims" | "ignoreDifficult">): number { return enterUnits(propsAt(env, p), o as PathOptions) * FEET_PER_CELL; }
 
 function enterUnits(t: TerrainProps, o: PathOptions): number {
   if (o.flying) return 1;
   if (t.swim) return o.swims ? 1 : 2;
+  // Land's Stride: difficult ground costs nothing extra; a closed door's cost is opening it, not difficult terrain.
+  if (o.ignoreDifficult && t.moveCost > 1 && /\(difficult\)/.test(t.label)) return 1;
   return t.moveCost;
 }
 

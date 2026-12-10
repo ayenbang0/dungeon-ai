@@ -22,7 +22,8 @@ import { abilityMod } from "./tables.js";
 import { chaliceHeal, formSpellBlock } from "./wildshape.js";
 import { castRangeFeet, carefulCount, empowerBudget, empowerRolls, extendedRounds, grantFor, knownMetamagic, sorceryPoints, validateMetamagic } from "./metamagic.js";
 import { INVOCATION_SPELLS, TRANSMUTE_TYPES } from "./classOptions.js";
-import { consumeAttackTags, eldritchBlastDice, eldritchBlastHit } from "./classCombat.js";
+import { breakShadows, consumeAttackTags, curseOn, eldritchBlastDice, eldritchBlastHit, optionCurseDamage, optionWhenHit } from "./classCombat.js";
+import { strokeOfLuck } from "./classFeatureCombat.js";
 
 export interface CastRequest {
   spell: string;
@@ -155,7 +156,10 @@ function chooseResource(caster: Combatant, spell: Spell, requestedSlot: number |
   }
   const hasAnySlots = caster.slots.some((n) => n > 0) || caster.kind !== "monster";
   if (caster.kind === "monster" && !hasAnySlots) return { kind: "free" }; // innate at-will
-  const level = requestedSlot ?? spell.level;
+  // With no slot named, the lowest slot that can hold the spell: a warlock's pact slots are all of one higher level (PHB p.107), and
+  // anyone whose slots of the spell's own level are spent casts it with a higher one (PHB p.201).
+  const lowest = caster.slots.findIndex((n, i) => n > 0 && i + 1 >= spell.level) + 1;
+  const level = requestedSlot ?? (lowest > 0 ? lowest : spell.level);
   need(Number.isInteger(level) && level >= spell.level && level <= 9, `${spell.name} needs a slot of level ${spell.level} or higher`);
   need((caster.slots[level - 1] ?? 0) > 0, `${caster.name} has no level ${level} spell slot left`);
   return { kind: "slot", level };
@@ -385,10 +389,16 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Com
     total = d.kept + opt.toHit;
     hit = d.kept === 20 || (d.kept !== 1 && total >= ac);
   }
+  // Stroke of Luck (PHB p.96): a miss becomes a hit, once per short rest.
+  const lucky = !hit && strokeOfLuck(s, caster, target);
+  if (lucky) hit = true;
   const crit = d.kept === 20 || (hit && m.autoCrit);
   delete caster.hiddenStealth;
-  log(s, `${caster.name} casts ${spell.name} at ${target.name}: ${total} vs AC ${ac} — ${hit ? (crit ? "CRITICAL HIT" : "hit") : "miss"}.`, hit ? "hit" : "miss", [evOf()]);
+  log(s, `${caster.name} casts ${spell.name} at ${target.name}: ${total} vs AC ${ac} — ${hit ? (crit ? "CRITICAL HIT" : "hit") : "miss"}${lucky ? " (Stroke of Luck)" : ""}.`, hit ? "hit" : "miss", [evOf()]);
   if (hit && parts.length > 0) rollAndApplyDamage(ctx, s, caster, target, parts, crit, true, spell.name, empowerOpt(ctx, mc));
+  // Hex (PHB p.251) adds to any attack that hits; Rebuke of the Talisman (XGtE p.57) answers any attack that hits its wearer.
+  if (hit && alive(target)) optionCurseDamage(ctx, s, caster, target, opt, crit);
+  if (hit) optionWhenHit(ctx, s, target, caster);
   return hit;
 }
 
@@ -400,6 +410,8 @@ function buffEffect(caster: Combatant, target: Combatant, spell: Spell): boolean
   if (name === "shield of faith") { target.ac += 2; target.effects.push(`ac+2:shield-of-faith@${caster.id}`); return true; }
   if (name === "mage armor") { const ac = 13 + abilityMod(target.abilities.dex); if (ac > target.ac) target.ac = ac; target.effects.push("mage-armor"); return true; }
   if (name === "faerie fire") { target.effects.push(tag("faerie-fire")); return true; }
+  // Hex and Hunter's Mark (PHB p.251): the curse adds 1d6 to the caster's hits on the creature (combat.ts, classCombat.ts).
+  if ((name === "hex" || name === "hunter's mark") && target.side !== caster.side) { curseOn(caster, target, name === "hex" ? "hex" : "mark"); return true; }
   return false;
 }
 
@@ -474,7 +486,10 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
   if (kind === "action" && spell.level > 0) caster.flags.push("levelled-spell");
   const slotUsed = spend(caster, resource);
   if (points > 0) caster.uses["feat:Sorcery Points"] = sorceryPoints(caster) - points;
-  delete caster.hiddenStealth;
+  // Speaking a verbal component gives a hidden caster away; Subtle Spell (PHB p.102) casts without it. A spell attack still reveals
+  // the caster (castAttackRoll). One with Shadows ends on an action or a reaction, not a bonus action (XGtE p.57).
+  if (spell.components.v && !chosen.includes("Subtle Spell")) delete caster.hiddenStealth;
+  if (kind !== "bonus") breakShadows(s, caster, "casts a spell");
   if (spell.concentration && caster.concentration) endConcentration(s, caster);
   const upcast = slotUsed !== null && slotUsed > spell.level ? ` at level ${slotUsed}` : "";
   const metaNote = chosen.length > 0 ? ` (${chosen.map((n) => n === "Transmuted Spell" && req.transmute ? `${n}: ${req.transmute}` : n).join(", ")}${points > 0 ? `; ${points} sorcery point${points > 1 ? "s" : ""}` : ""})` : "";

@@ -9,7 +9,13 @@ import type { Ability, Monster } from "../data/schema.js";
 import { type Character, armorClass, maxSlots, proficiency, saveBonus, skillBonus } from "./character.js";
 import { breathWeapon, combatEffects, featurePools, featureSpeedBonus, racialResistances } from "./featureRules.js";
 import { classOptionTags, devilsSightFeet, grantedSpells, pactWeapon, thirstingBlade } from "./classOptions.js";
-import { optionAfterMiss, optionAttackMods, optionDefend, optionOnHit, optionPrecision, optionSpeedPenalty, optionTurnEnd, optionTurnStart } from "./classCombat.js";
+import {
+  optionAfterMiss, optionAttackMods, optionBrace, optionCommanderSteps, optionCommanderStrike, optionDefend, optionInitiative, optionLunge, optionLungeSpend, optionMoveEnd, optionMoveStart,
+  optionOnHit, optionPrecision, optionSpeedPenalty, optionTurnEnd, optionTurnStart, optionWhenHit, breakShadows, optionDamageReaction, optionShrugOff, optionStealthBonus, optionConcentrationEnd, optionCurseDamage,
+} from "./classCombat.js";
+import {
+  featureAuras, featureInitiative, featureSaveAdvantage, featureSaveBonus, featureSaveReroll, featureTurnEnd, featureTurnStart, reliableIn, slowFall, strokeOfLuck,
+} from "./classFeatureCombat.js";
 import type { GameData } from "./data.js";
 import { critDice, parseDice, roll, rollD20 } from "./dice.js";
 import { type RiderSpec, parseRiderTag, riderSpec, scaleRiderDice } from "./riders.js";
@@ -471,11 +477,13 @@ export function characterCombatant(data: GameData, ch: Character, id: string, po
     save: { ability: breath.ancestry.save, dc: breath.dc, halfOnSave: true, areaFeet: breath.ancestry.shape === "line" ? 30 : 15, shape: breath.ancestry.shape },
   });
   if (ch.featureUses?.["Relentless Rage"]) uses["relentless-rage"] = ch.featureUses["Relentless Rage"];
+  const purity = ch.features.includes("Purity of Body");
   return {
     id, name: ch.name, side: "party", kind: ch.companion ? "companion" : "pc", ref: ch.id, size: (race?.size ?? "medium").toLowerCase(), pos, ac: armorClass(data, ch), hp: ch.hp.current, maxHp: ch.hp.max, temp: ch.hp.temp,
     abilities: { ...ch.abilities }, saves, skills, senses: characterSenses(data, ch), speed: (race?.speed ?? 30) + featureSpeedBonus(data, ch), flySpeed: 0, swimSpeed: race?.speedOther["swim"] ?? 0, flying: false,
     ...(lightKind ? { light: { kind: lightKind, lit: false } } : {}),
-    resist: racialResistances(data, ch), vuln: [], immune: [], conditionImmune: [], conditions: [], exhaustion: 0,
+    // Purity of Body (PHB p.79): immune to disease and poison.
+    resist: racialResistances(data, ch), vuln: [], immune: purity ? ["poison"] : [], conditionImmune: purity ? ["poisoned"] : [], conditions: [], exhaustion: 0,
     deathSaves: { success: 0, failure: 0 }, dead: false, stable: false, initiative: 0,
     turn: { action: true, bonus: true, reaction: true, movement: 0, dodging: false, disengaged: false }, attacks, uses, slots: maxSlots(data, ch).map((m, i) => Math.max(0, m - (ch.slotsUsed[i] ?? 0))),
     spells: [...new Set([...cantrips, ...ch.preparedSpells, ...grantedSpells(ch)])], effects: [...combatEffects(data, ch), ...classOptionTags(ch)], level: ch.level, proficiency: proficiency(ch), spellAbility: sc?.ability, spellDc: dc, spellAttack: dc === undefined ? undefined : dc - 8, flags: [],
@@ -557,9 +565,13 @@ export function startCombat(ctx: Ctx, party: readonly Character[], foes: readonl
   const rolls: RollEvent[] = [];
   for (const c of combatants) {
     const r = rollD20(ctx.rng, c.effects.includes("feral-instinct") ? "advantage" : "normal");
-    const mod = abilityMod(c.abilities.dex);
+    // Jack of All Trades (PHB p.54): half proficiency on initiative, a Dexterity check without proficiency.
+    const mod = abilityMod(c.abilities.dex) + Number(c.effects.find((e) => e.startsWith("jack:"))?.slice(5) ?? 0);
     c.initiative = r.kept + mod;
     rolls.push(d20Event("initiative", `${c.name} initiative`, r, mod));
+    // Ambush (Tasha's p.42): a superiority die on initiative; Superior Inspiration and Perfect Self refill an empty pool.
+    c.initiative += optionInitiative(ctx, s, c);
+    featureInitiative(s, c);
     if (opts.surprised === c.side) c.flags.push("surprised");
     // Anyone with a light source who is in the dark lights it before the fight starts.
     if (c.light && env.ambient !== "bright" && c.senses.darkvision < 60) c.light.lit = true;
@@ -601,6 +613,8 @@ export function applyDamage(ctx: Ctx, s: CombatState, target: Combatant, amount:
     else if (vul && !res) dmg *= 2;
   }
   if (dmg === 0) { log(s, `${target.name} takes no ${t} damage.`, "damage"); return 0; }
+  // Tomb of Levistus (XGtE p.57): a reaction that wraps the warlock in ice and temporary hit points before the damage lands.
+  if (!opts.carried) optionDamageReaction(s, target, dmg);
   const absorbed = Math.min(target.temp, dmg);
   target.temp -= absorbed;
   // Symbiotic Entity ends once its temporary hit points are gone (TCE p.37).
@@ -658,7 +672,9 @@ function shrugOffDeath(ctx: Ctx, s: CombatState, c: Combatant): boolean {
     log(s, `${c.name} drops to 1 HP instead (Relentless Endurance)!`, "heal");
     return true;
   }
-  return false;
+  // Gift of the Protectors (XGtE p.56): a name in the warlock's Book of Shadows drops to 1 HP instead, once per long rest. Checked
+  // last so the creature's own once-per-rest features are used first.
+  return optionShrugOff(s, c);
 }
 
 export const isRaging = (c: Combatant): boolean => c.effects.some((e) => e === "rage" || e.startsWith("rage:"));
@@ -697,6 +713,7 @@ export function acEffectBonus(effect: string): number { return Number(/^ac([+-]\
 export function endConcentration(s: CombatState, c: Combatant, ended?: string): void {
   if (!c.concentration) return;
   log(s, ended ?? `${c.name} loses concentration on ${c.concentration.spell}.`, "spell");
+  optionConcentrationEnd(c);
   c.effects = c.effects.filter((e) => !e.startsWith("rider:"));
   for (const id of c.concentration.lights ?? []) {
     const gone = s.env.lights.find((l) => l.id === id);
@@ -801,6 +818,8 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
   if (vs.includes("frightened") && c.effects.includes("brave")) adv = true;
   if (vs.includes("charmed") && c.effects.includes("fey-ancestry")) adv = true;
   if (vs.includes("poison") || vs.includes("poisoned")) { if (c.effects.includes("poison-resilience")) adv = true; }
+  // Countercharm (PHB p.54): a performing bard's allies within 30 ft have advantage against being charmed or frightened.
+  if (featureSaveAdvantage(s, c, vs)) adv = true;
   const mode = adv && !opts.disadvantage ? "advantage" : opts.disadvantage && !adv ? "disadvantage" : "normal";
   const once = (): { d: ReturnType<typeof rollD20>; lucky: boolean } => {
     let d = rollD20(ctx.rng, mode);
@@ -821,6 +840,15 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
   if (aura) notes.push(`aura +${aura}`);
   if (cover) notes.push(`cover +${cover}`);
   if (!success && d.kept !== 1) { const add = useInspiration(ctx, s, c, dc - total); if (add) { total += add; success = total >= dc; notes.push(`inspired +${add}`); } }
+  // Protection of the Talisman (XGtE p.57) and Flash of Genius (TCE p.13): a bonus added to a failed save.
+  if (!success && d.kept !== 1) { const add = featureSaveBonus(ctx, s, c, dc - total); if (add) { total += add; success = total >= dc; notes.push(`+${add}`); } }
+  // Diamond Soul (PHB p.79): 1 ki to reroll a failed save.
+  if (!success && featureSaveReroll(s, c, label, total, dc)) {
+    ({ d } = once());
+    total = d.kept + mod;
+    success = d.kept !== 1 && total >= dc;
+    notes.push("Diamond Soul reroll");
+  }
   if (!success && (c.uses["feat:Indomitable"] ?? 0) > 0) {
     c.uses["feat:Indomitable"] = (c.uses["feat:Indomitable"] as number) - 1;
     log(s, `${label}: ${total} vs DC ${dc} — failure. ${c.name} is Indomitable and rerolls.`, "info", [d20Event("save", label, d, mod, { against: { label: "DC", value: dc }, outcome: "failure" })]);
@@ -863,6 +891,7 @@ export function attackModifiers(s: CombatState, attacker: Combatant, target: Com
   const D = (why: string): void => { dis = true; reasons.push(`-${why}`); };
   const dist = distance(attacker.pos, target.pos);
   const meleeNow = opt.melee && dist <= opt.reach;
+  featureAuras(s);
   for (const n of ["blinded", "poisoned", "frightened", "prone", "restrained"] as const) if (hasCondition(attacker, n)) D(n);
   if (attacker.exhaustion >= 3) D("exhausted");
   for (const n of ["blinded", "restrained", "stunned", "paralyzed", "unconscious", "petrified"] as const) if (hasCondition(target, n)) A(`target ${n}`);
@@ -882,7 +911,8 @@ export function attackModifiers(s: CombatState, attacker: Combatant, target: Com
   // Vision: an attacker who cannot see the target guesses (disadvantage); a target who cannot see the attacker is vulnerable (advantage).
   const aSees = canSee(s, attacker, target);
   const tSees = canSee(s, target, attacker);
-  if (!aSees) D("cannot see target");
+  // Feral Senses (PHB p.92): not seeing the target imposes no disadvantage.
+  if (!aSees && !(attacker.effects.includes("feral-senses") && !hasCondition(attacker, "blinded"))) D("cannot see target");
   if (!tSees) A("unseen by target");
   if (!meleeNow) {
     if (enemiesOf(s, attacker).some((e) => conscious(e) && !isIncapacitated(e) && distance(attacker.pos, e.pos) <= 5)) D("hostile within 5 ft");
@@ -890,6 +920,8 @@ export function attackModifiers(s: CombatState, attacker: Combatant, target: Com
     if (opt.ranged && !opt.magical && weatherHindersRanged(s.env.weather)) D(`${s.env.weather} hampers ranged attacks`);
   }
   const cover = coverFor(s, attacker.pos, target);
+  // Elusive (PHB p.96): no attack roll has advantage against the rogue while it is not incapacitated.
+  if (adv && target.effects.includes("elusive") && !isIncapacitated(target)) { adv = false; reasons.push("~elusive: no advantage"); }
   if (adv && dis) { adv = false; dis = false; }
   return { advantage: adv, disadvantage: dis, autoCrit, cover, reasons };
 }
@@ -996,6 +1028,9 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
   let hit = d.kept >= critMin || (d.kept !== 1 && total >= ac);
   if (!hit && d.kept !== 1) { const add = useInspiration(ctx, s, attacker, ac - total); if (add) { mod += add; total += add; hit = total >= ac; } }
   if (!hit && d.kept !== 1) { const add = optionPrecision(ctx, s, attacker, target, opt, ac - total); if (add) { mod += add; total += add; hit = total >= ac; m.reasons.push(`+Precision Attack ${add}`); } }
+  // Stroke of Luck (PHB p.96): a miss becomes a hit, once per short rest.
+  if (!hit && strokeOfLuck(s, attacker, target)) { hit = true; m.reasons.push("+Stroke of Luck"); }
+  breakShadows(s, attacker, "attacks");
   const crit = d.kept >= critMin || (hit && m.autoCrit);
   delete attacker.turn.helpedBy;
   const wasHidden = attacker.hiddenStealth !== undefined;
@@ -1048,8 +1083,12 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
   if (spores && meleeWeapon && !target.dead) damage += rollAndApplyDamage(ctx, s, attacker, target, [{ dice: "1d6", type: spores }], crit, true, "Symbiotic Entity", { halve });
   if (meleeWeapon && !target.dead && target.hp > 0) stunningStrike(ctx, s, attacker, target);
   if (rider && alive(target)) damage += fireRider(ctx, s, attacker, target, rider, crit);
+  // Hex and Hunter's Mark (PHB p.251): 1d6 more on each hit against the cursed creature.
+  if (!target.dead) damage += optionCurseDamage(ctx, s, attacker, target, opt, crit, halve);
   if (!target.dead) damage += optionOnHit(ctx, s, attacker, target, opt, crit, total);
   if (opt.extra && !target.dead) applyExtra(ctx, s, attacker, target, opt);
+  // Rebuke of the Talisman (XGtE p.57): the hit warlock lashes back with its reaction.
+  optionWhenHit(ctx, s, target, attacker);
   return { hit, crit, roll: d.kept, total, damage };
 }
 
@@ -1315,7 +1354,11 @@ function applyExtra(ctx: Ctx, s: CombatState, attacker: Combatant, target: Comba
     if (r.success) return;
     for (const c of conds) if (addCondition(target, { name: c, sourceId: attacker.id, saveEnd: { ability: ab, dc } })) log(s, `${target.name} is ${c}.`, "condition");
   } else if (text.includes("grappled")) {
-    if (addCondition(target, { name: "grappled", sourceId: attacker.id })) log(s, `${target.name} is grappled by ${attacker.name}.`, "condition");
+    if (addCondition(target, { name: "grappled", sourceId: attacker.id })) {
+      log(s, `${target.name} is grappled by ${attacker.name}.`, "condition");
+      const esc = /escape dc (\d+)/.exec(text)?.[1];
+      if (esc) { target.effects = target.effects.filter((e) => !e.endsWith(`@${attacker.id}`) || !e.startsWith("escape-dc:")); target.effects.push(`escape-dc:${esc}@${attacker.id}`); }
+    }
   }
 }
 
@@ -1327,12 +1370,15 @@ export function applyFall(ctx: Ctx, s: CombatState, c: Combatant, feet: number):
   if (dice < 1) return;
   const r = roll(`${dice}d6`, ctx.rng);
   log(s, `${c.name} falls ${feet} ft for ${r.total} bludgeoning damage!`, "damage", [{ kind: "fall", label: `${c.name} falls ${feet} ft`, sides: 6, dice: [...r.rolls], kept: [...r.rolls], modifier: 0, total: r.total, outcome: "info" }]);
-  applyDamage(ctx, s, c, r.total, "bludgeoning", { source: "a fall" });
-  if (!c.dead && c.hp > 0) addCondition(c, { name: "prone" });
+  // Slow Fall (PHB p.78): the monk's reaction cuts the damage by five times its level.
+  const cut = slowFall(s, c, r.total);
+  if (r.total - cut > 0) applyDamage(ctx, s, c, r.total - cut, "bludgeoning", { source: "a fall" });
+  // A creature lands prone unless it avoids all the damage (PHB p.183).
+  if (!c.dead && c.hp > 0 && r.total - cut > 0) addCondition(c, { name: "prone" });
 }
 
 /** Resolves what a creature suffers on entering a cell's terrain (fire, lava, falls, slippery ice, webs). Flyers ignore ground effects. */
-function applyEnterEffects(ctx: Ctx, s: CombatState, c: Combatant): void {
+export function applyEnterEffects(ctx: Ctx, s: CombatState, c: Combatant): void {
   if (c.flying) return;
   const t = propsAt(s.env, c.pos);
   const e = t.onEnter;
@@ -1365,7 +1411,8 @@ export function beginTurn(ctx: Ctx, s: CombatState): void {
   c.turn = { action: true, bonus: true, reaction: true, movement: effectiveSpeed(c), dodging: false, disengaged: false };
   c.flags = c.flags.filter((f) => f !== "sneak-used" && f !== "bonus-spell" && f !== "levelled-spell" && !f.startsWith("turn:"));
   c.effects = c.effects.filter((e) => e !== "reckless" && e !== "patient-defense");
-  optionTurnStart(s, c);
+  optionTurnStart(ctx, s, c);
+  featureTurnStart(s, c);
   const rageUntil = Number(/^rage-until:(\d+)/.exec(c.effects.find((e) => e.startsWith("rage-until:")) ?? "")?.[1] ?? Infinity);
   if (s.round > rageUntil) endRage(s, c, "a minute has passed");
   for (const e of c.effects.filter((x) => x.startsWith("ac+") && x.includes(":until-turn"))) { c.ac -= acEffectBonus(e); c.effects.splice(c.effects.indexOf(e), 1); }
@@ -1411,7 +1458,9 @@ export function endTurn(ctx: Ctx, s: CombatState): void {
   c.flags = c.flags.filter((f) => f !== "surprised");
   optionTurnEnd(s, c);
   if (c.effects.includes("staggered")) { c.effects = c.effects.filter((e) => e !== "staggered"); log(s, `${c.name} steadies.`, "condition"); }
-  if (isRaging(c)) { if (!c.flags.includes("rage-kept")) endRage(s, c, "no attack or damage since last turn"); else c.flags = c.flags.filter((f) => f !== "rage-kept"); }
+  // Persistent Rage (PHB p.49): rage ends early only by falling unconscious or by choice.
+  if (isRaging(c)) { if (!c.flags.includes("rage-kept") && !c.effects.includes("persistent-rage")) endRage(s, c, "no attack or damage since last turn"); else c.flags = c.flags.filter((f) => f !== "rage-kept"); }
+  featureTurnEnd(s, c);
   for (const cond of [...c.conditions]) {
     if (cond.expiresRound !== undefined && s.round >= cond.expiresRound) { removeCondition(c, cond.name); log(s, `${c.name} is no longer ${cond.name}.`, "condition"); continue; }
     if (cond.saveEnd) {
@@ -1462,7 +1511,7 @@ export function pathOptions(s: CombatState, c: Combatant, maxFeet: number, avoid
     flying: c.flying, swims: c.swimSpeed > 0 || c.flying,
     blocked: s.combatants.filter((o) => o.id !== c.id && alive(o) && o.side !== c.side).map((o) => o.pos),
     allies: s.combatants.filter((o) => o.id !== c.id && alive(o) && o.side === c.side).map((o) => o.pos),
-    avoidHazards, maxFeet,
+    avoidHazards, maxFeet, ...(c.effects.includes("lands-stride") ? { ignoreDifficult: true } : {}),
   };
 }
 
@@ -1485,37 +1534,62 @@ export function moveTo(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, opts: 
   assertTurn(s, c);
   need(!isIncapacitated(c), `${c.name} cannot move`);
   need(dest.x >= 0 && dest.y >= 0 && dest.x < s.env.width && dest.y < s.env.height, "destination outside the battlefield");
+  // Evasive Footwork (PHB p.74): a superiority die added to AC while this move lasts.
+  const reachable = findPath(s.env, c.pos, dest, pathOptions(s, c, Math.floor(c.turn.movement / (hasCondition(c, "prone") ? 2 : 1)), !opts.allowHazards)) !== null;
+  const footwork = reachable ? optionMoveStart(ctx, s, c, dest) : 0;
+  try {
+    return walk(ctx, s, c, dest, { budget: c.turn.movement, spend: true, oa: c.turn.disengaged ? () => false : () => true, allowHazards: opts.allowHazards });
+  } finally { optionMoveEnd(s, c, footwork); }
+}
+
+/**
+ * A move a creature makes with its reaction outside its own turn (Maneuvering Attack): up to `feet` along the cheapest path,
+ * provoking opportunity attacks only from enemies `oaFrom` accepts. Does not touch the mover's movement budget.
+ * Pre: `c` alive, not incapacitated, `dest` on the battlefield. Throws when `dest` is out of reach within `feet`.
+ */
+export function reactionMove(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, feet: number, oaFrom: (e: Combatant) => boolean): MoveResult {
+  need(alive(c) && !isIncapacitated(c), `${c.name} cannot move`);
+  return walk(ctx, s, c, dest, { budget: feet, spend: false, oa: oaFrom });
+}
+
+interface WalkOptions { budget: number; spend: boolean; oa: (e: Combatant) => boolean; allowHazards?: boolean }
+
+/** Walks `c` to `dest` along the cheapest path within `budget` feet (shared by moveTo and reactionMove). */
+function walk(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, o: WalkOptions): MoveResult {
   const mult = hasCondition(c, "prone") ? 2 : 1;
-  const po = pathOptions(s, c, Math.floor(c.turn.movement / mult), !opts.allowHazards);
+  const po = pathOptions(s, c, Math.floor(o.budget / mult), !o.allowHazards);
   const path = findPath(s.env, c.pos, dest, po);
-  need(path !== null, `${c.name} cannot reach ${posKey(dest)} with ${c.turn.movement} ft of movement`);
+  need(path !== null, `${c.name} cannot reach ${posKey(dest)} with ${o.budget} ft of movement`);
   let spent = 0;
   let steps = 0;
   let stopped: string | undefined;
   for (const cell of (path as { cells: Pos[] }).cells) {
     const prev = c.pos;
-    if (!c.turn.disengaged) {
-      for (const e of enemiesOf(s, c)) {
-        const opt = e.attacks.find((a) => a.kind === "attack" && a.melee && a.reach > 0);
-        if (!opt || !conscious(e) || !e.turn.reaction || isIncapacitated(e) || !canSee(s, e, c)) continue;
-        if (distance(e.pos, prev) <= opt.reach && distance(e.pos, cell) > opt.reach) {
-          e.turn.reaction = false;
-          log(s, `${e.name} makes an opportunity attack!`, "info");
-          resolveAttack(ctx, s, e, c, opt);
-          if (c.hp <= 0 || c.dead) { stopped = "knocked down"; break; }
-        }
+    for (const e of enemiesOf(s, c)) {
+      if (!o.oa(e)) continue;
+      const opt = e.attacks.find((a) => a.kind === "attack" && a.melee && a.reach > 0);
+      if (!opt || !conscious(e) || !e.turn.reaction || isIncapacitated(e) || !canSee(s, e, c)) continue;
+      if (distance(e.pos, prev) <= opt.reach && distance(e.pos, cell) > opt.reach) {
+        e.turn.reaction = false;
+        log(s, `${e.name} makes an opportunity attack!`, "info");
+        resolveAttack(ctx, s, e, c, opt);
+        if (c.hp <= 0 || c.dead) { stopped = "knocked down"; break; }
       }
-      if (stopped) break;
     }
+    if (stopped) break;
     if (terrainAt(s.env, cell) === "door-closed") { setTerrain(s.env, cell, "door-open"); log(s, `${c.name} opens a door.`, "move"); emitFx({ kind: "terrain", cells: [{ ...cell }], from: "door-closed", to: "door-open", cause: "door opens", seed: hashSeed(`door|${posKey(cell)}`) }); }
-    const feet = enterFeet(s.env, cell, { flying: c.flying, swims: c.swimSpeed > 0 || c.flying }) * mult;
+    const feet = enterFeet(s.env, cell, po) * mult;
     spent += feet;
     steps += 1;
-    c.turn.movement -= feet;
+    if (o.spend) c.turn.movement -= feet;
     c.pos = { ...cell };
+    breakShadows(s, c, "moves");
     applyEnterEffects(ctx, s, c);
     if (c.dead || c.hp <= 0) { stopped = "downed by terrain"; break; }
     if (hasCondition(c, "restrained") || hasCondition(c, "prone") && terrainAt(s.env, cell) === "ice") { stopped = hasCondition(c, "restrained") ? "restrained" : "slipped"; break; }
+    // Brace (PHB p.74 / Tasha's p.42): a creature stepping into a Battle Master's reach can be struck with its reaction.
+    optionBrace(ctx, s, c, prev);
+    if (c.dead || c.hp <= 0) { stopped = "knocked down"; break; }
   }
   if (spent > 0) { delete c.hiddenStealth; log(s, `${c.name} moves ${spent} ft${stopped ? ` and stops (${stopped})` : ""}.`, "move"); }
   return { feet: spent, steps, stoppedBecause: stopped };
@@ -1539,7 +1613,7 @@ export function relocate(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, opts
   let stopped: string | undefined;
   for (const cell of (path as { cells: Pos[] }).cells) {
     if (terrainAt(s.env, cell) === "door-closed") { setTerrain(s.env, cell, "door-open"); log(s, `${c.name} opens a door.`, "move"); emitFx({ kind: "terrain", cells: [{ ...cell }], from: "door-closed", to: "door-open", cause: "door opens", seed: hashSeed(`door|${posKey(cell)}`) }); }
-    spent += enterFeet(s.env, cell, { flying: c.flying, swims: c.swimSpeed > 0 || c.flying }) * mult;
+    spent += enterFeet(s.env, cell, { flying: c.flying, swims: c.swimSpeed > 0 || c.flying, ignoreDifficult: c.effects.includes("lands-stride") }) * mult;
     steps += 1;
     c.pos = { ...cell };
     applyEnterEffects(ctx, s, c);
@@ -1561,34 +1635,47 @@ export function attackAction(ctx: Ctx, s: CombatState, c: Combatant, targetId: s
   const target = byId(s, targetId);
   need(alive(target), `${target.name} is already dead`);
   const steps = opt.kind === "multiattack" ? (opt.plan ?? []).flatMap((p) => Array.from({ length: p.count }, () => p.option)) : [opt.name];
-  const first = c.attacks.find((a) => a.name === steps[0]) as AttackOption;
+  // Lunging Attack (PHB p.74): an armed lunge adds 5 ft of reach to the first melee weapon attack.
+  const optionFor = (i: number): AttackOption => {
+    const o = c.attacks.find((a) => a.name === steps[i]) as AttackOption;
+    return i === 0 && distance(c.pos, target.pos) > o.reach ? optionLunge(c, o) : o;
+  };
+  const first = optionFor(0);
   const blocked = attackBlockedReason(s, c, target, first);
   if (blocked) throw new Error(blocked);
+  // Commander's Strike (PHB p.74): one of these attacks is given up for an ally's reaction attack.
+  const commander = optionCommanderSteps(s, c, target);
+  if (commander) steps.pop();
   c.turn.action = false;
   addFlag(c, "turn:attacked");
   if (opt.monk || (opt.kind === "multiattack" && steps.some((x) => c.attacks.find((a) => a.name === x)?.monk))) addFlag(c, "turn:monk-attacked");
   if (steps.some((x) => c.attacks.find((a) => a.name === x)?.melee)) addFlag(c, "turn:melee-attacked");
   const results: AttackResult[] = [];
-  for (const step of steps) {
+  for (let i = 0; i < steps.length; i++) {
     if (target.dead || (target.hp <= 0 && target.kind === "monster")) break;
-    const o = c.attacks.find((a) => a.name === step) as AttackOption;
+    const o = optionFor(i);
     if (attackBlockedReason(s, c, target, o)) break;
+    const lunge = i === 0 && o.reach > (c.attacks.find((a) => a.name === steps[0])?.reach ?? o.reach);
+    if (lunge) optionLungeSpend(ctx, s, c);
     results.push(resolveAttack(ctx, s, c, target, o));
+    // The lunge's die rides on this attack only, even when the hit kills and no on-hit step ran.
+    if (lunge) c.effects = c.effects.filter((e) => !e.startsWith("sup-bonus:"));
   }
+  if (commander && !s.over) optionCommanderStrike(ctx, s, c, commander, target);
   evaluateOutcome(s);
   return results;
 }
 
 export function dodge(s: CombatState, c: Combatant): void {
-  assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; c.turn.dodging = true; log(s, `${c.name} takes the Dodge action.`, "info");
+  assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; breakShadows(s, c, "acts"); c.turn.dodging = true; log(s, `${c.name} takes the Dodge action.`, "info");
   emitMoveFx(s, c, "Dodge", "defend");
 }
 export function dash(s: CombatState, c: Combatant): void {
-  assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; c.turn.movement += effectiveSpeed(c); log(s, `${c.name} dashes.`, "move");
+  assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; breakShadows(s, c, "acts"); c.turn.movement += effectiveSpeed(c); log(s, `${c.name} dashes.`, "move");
   emitMoveFx(s, c, "Dash", "move");
 }
 export function disengage(s: CombatState, c: Combatant): void {
-  assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; c.turn.disengaged = true; log(s, `${c.name} disengages.`, "move");
+  assertTurn(s, c); need(c.turn.action, "no action left"); c.turn.action = false; breakShadows(s, c, "acts"); c.turn.disengaged = true; log(s, `${c.name} disengages.`, "move");
   emitMoveFx(s, c, "Disengage", "move");
 }
 
@@ -1596,7 +1683,7 @@ export function disengage(s: CombatState, c: Combatant): void {
 function emitMoveFx(s: CombatState, c: Combatant, name: string, category: "move" | "defend"): void {
   emitFx({ kind: "ability", name, source: c.kind === "monster" ? "monster" : "class", category, from: { ...c.pos }, to: { ...c.pos }, cells: [], impacts: [], damageType: "", seed: hashSeed(`${name}|${s.round}|${c.id}`) });
 }
-export function help(s: CombatState, c: Combatant, allyId: string): void { assertTurn(s, c); need(c.turn.action, "no action left"); const a = byId(s, allyId); c.turn.action = false; a.turn.helpedBy = c.id; log(s, `${c.name} helps ${a.name}.`, "info"); }
+export function help(s: CombatState, c: Combatant, allyId: string): void { assertTurn(s, c); need(c.turn.action, "no action left"); const a = byId(s, allyId); c.turn.action = false; breakShadows(s, c, "acts"); a.turn.helpedBy = c.id; log(s, `${c.name} helps ${a.name}.`, "info"); }
 export function standUp(s: CombatState, c: Combatant): void { assertTurn(s, c); need(hasCondition(c, "prone"), "not prone"); const cost = Math.floor(c.speed / 2); need(c.turn.movement >= cost, "not enough movement"); c.turn.movement -= cost; removeCondition(c, "prone"); log(s, `${c.name} stands up.`, "move"); }
 
 /** Lights or snuffs the creature's carried light (free object interaction, once per turn). Throws if there is no light to toggle. */
@@ -1616,7 +1703,7 @@ export function toggleLight(s: CombatState, c: Combatant): void {
  */
 export function hide(ctx: Ctx, s: CombatState, c: Combatant, opts: { disadvantage?: boolean; bonusAction?: boolean } = {}): boolean {
   assertTurn(s, c);
-  if (opts.bonusAction) { need(c.turn.bonus, "no bonus action left"); c.turn.bonus = false; } else { need(c.turn.action, "no action left"); c.turn.action = false; }
+  if (opts.bonusAction) { need(c.turn.bonus, "no bonus action left"); c.turn.bonus = false; } else { need(c.turn.action, "no action left"); c.turn.action = false; breakShadows(s, c, "acts"); }
   delete c.hiddenStealth;
   const exposed = enemiesOf(s, c).filter((e) => conscious(e)).filter((e) => {
     const sight = sightOf(s, e, c).sight;
@@ -1626,10 +1713,13 @@ export function hide(ctx: Ctx, s: CombatState, c: Combatant, opts: { disadvantag
     return !(cover === "three-quarters" || cover === "total");
   });
   const mode = opts.disadvantage ? "disadvantage" : "normal";
-  const d = rollD20(ctx.rng, mode);
+  let d = rollD20(ctx.rng, mode);
+  // Reliable Talent (PHB p.96): a proficient check's d20 of 9 or lower counts as 10.
+  if (d.kept < 10 && reliableIn(c, "stealth")) d = { ...d, kept: 10 };
   const mod = c.skills["stealth"] ?? 0;
-  const total = d.kept + mod;
   if (exposed.length > 0) { log(s, `${c.name} tries to hide but ${exposed.map((e) => e.name).join(", ")} can plainly see them.`, "info"); return false; }
+  // Ambush (Tasha's p.42): a superiority die on the Stealth check.
+  const total = d.kept + mod + optionStealthBonus(ctx, s, c);
   c.hiddenStealth = total;
   log(s, `${c.name} slips out of sight (Stealth ${total}).`, "info", [d20Event("check", `${c.name} Stealth`, d, mod, { outcome: "info" })]);
   return true;
@@ -1655,7 +1745,8 @@ export function syncBack(data: GameData, s: CombatState, chars: readonly Charact
     // A druid leaves the battle in normal form, with the hit points that form had (PHB p.67).
     if (c.wildShape) revertWildShape(s, c, "the fight is over");
     ch.hp.current = c.dead ? 0 : c.hp;
-    ch.hp.temp = c.temp;
+    // Tomb of Levistus melts when the fight ends; its temporary hit points go with the ice (XGtE p.57).
+    ch.hp.temp = c.effects.some((e) => e === "tomb:wait" || e === "tomb:melt") ? 0 : c.temp;
     maxSlots(data, ch).forEach((m, i) => { ch.slotsUsed[i] = Math.max(0, m - (c.slots[i] ?? 0)); });
     const used: Record<string, number> = {};
     for (const [name, pool] of Object.entries(featurePools(data, ch))) {

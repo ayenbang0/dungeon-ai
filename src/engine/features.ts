@@ -21,7 +21,8 @@ import { areaCells } from "./environment.js";
 import { type AbilityFxCategory, type FxImpact, emitFx } from "./fx.js";
 import { hashSeed } from "./rng.js";
 import { aiWildShapeAfter, aiWildShapeBefore, featureTargetsArrow, useWildShapeFeature, wildShapeRows } from "./wildshape.js";
-import { aiOptionBonus, aiOptionFeint, optionFeatureRows, optionFeatureTargets, useOptionFeature } from "./classCombat.js";
+import { aiOptionBonus, aiOptionFeint, breakShadows, optionFeatureRows, optionFeatureTargets, useOptionFeature } from "./classCombat.js";
+import { aiClassFeatures, classFeatureRows, classFeatureTargets, useClassFeature } from "./classFeatureCombat.js";
 
 const need = (cond: boolean, msg: string): void => { if (!cond) throw new Error(msg); };
 
@@ -119,6 +120,8 @@ export function featureRows(ctx: Ctx, s: CombatState, c: Combatant): FeatureRow[
   rows.push(...wildShapeRows(ctx, s, c, why));
   // Eldritch Smite, Repelling Blast, Grasp of Hadar, Battle Master maneuvers (classCombat.ts).
   rows.push(...optionFeatureRows(s, c, why));
+  // Countercharm, Empty Body, Stillness of Mind, Cleansing Touch, Stroke of Luck, Flash of Genius (classFeatureCombat.ts).
+  rows.push(...classFeatureRows(s, c, why));
   return rows;
 }
 
@@ -132,7 +135,7 @@ export function featureTargets(s: CombatState, c: Combatant, id: string): Combat
     case "off-hand": { const o = offHand(c); return o ? enemiesOf(s, c).filter((e) => alive(e) && attackBlockedReason(s, c, e, o) === null) : []; }
     case "martial-arts": case "flurry": { const u = unarmed(c); return u ? enemiesOf(s, c).filter((e) => alive(e) && attackBlockedReason(s, c, e, u) === null) : []; }
     case "starry-arrow": return featureTargetsArrow(s, c);
-    default: return id.startsWith("opt-") ? optionFeatureTargets(s, c, id) : [];
+    default: return id.startsWith("opt-") ? optionFeatureTargets(s, c, id) : id.startsWith("feat-") ? classFeatureTargets(s, c, id) : [];
   }
 }
 
@@ -146,6 +149,8 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
   if (r.target === "ally" || r.target === "foe") need(aim.targetId !== undefined && featureTargets(s, c, id).some((t) => t.id === aim.targetId), `${r.name} needs a target in range`);
   const pay = (): void => { if (r.cost === "action") c.turn.action = false; else if (r.cost === "bonus") c.turn.bonus = false; };
   const target = aim.targetId ? byId(s, aim.targetId) : undefined;
+  // One with Shadows (XGtE p.57) ends when the warlock takes an action.
+  if (r.cost === "action") breakShadows(s, c, "acts");
   switch (id) {
     case "second-wind": {
       spend(c, "Second Wind"); pay();
@@ -259,6 +264,7 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
   }
   if (useWildShapeFeature(ctx, s, c, id, r, aim)) { emitClassFx(s, c, r.name, "shape"); return; }
   if (id.startsWith("opt-")) { useOptionFeature(ctx, s, c, id, aim.targetId); return; }
+  if (id.startsWith("feat-")) { useClassFeature(s, c, id, target); return; }
   const font = /^font-(slot|points)-(\d)$/.exec(id);
   if (font) {
     const lvl = Number(font[2]);
@@ -307,6 +313,7 @@ const feetTo = (a: Combatant, b: Combatant): number => Math.max(Math.abs(a.pos.x
  */
 export function aiFeaturesBefore(ctx: Ctx, s: CombatState, c: Combatant): boolean {
   if (c.kind !== "companion" || isIncapacitated(c)) return false;
+  if (aiClassFeatures(s, c)) return true;
   const foes = enemiesOf(s, c).filter((e) => conscious(e));
   if (usable(ctx, s, c, "second-wind") && c.hp <= c.maxHp / 2) tryUse(ctx, s, c, "second-wind");
   if (usable(ctx, s, c, "lay-on-hands")) {
