@@ -31,7 +31,7 @@ import { endStarryForm, endSymbiotic, formsOnCondition, formsTurnStart, revertWi
 import {
   type SubInfo, subAfterDamage, subAfterRoll, subAttackMods, subBeforeRoll, subBuild, subDamageTaken, subDefend, subInitiative, subInitiativeAdvantage,
   subAttackOptions, subInfo, subOnDrop, subOnHit, subOnMiss, subPierces, subResists, subSaveAdvantage, subSaveDisadvantage, subSaveFail, subSaveMod, subShrugOff,
-  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells, subAttackWasted, subInspirationUsed, subAttackDamage, subAfterSave, subBeforeSave, subMoveStep, subInterceptDamage,
+  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells, subAttackWasted, subInspirationUsed, subAttackDamage, subAfterSave, subBeforeSave, subMoveStep, subInterceptDamage, subKeepConcentration, subPresetD20, subRedirectAttack,
 } from "./subclass/index.js";
 // Druid circles (subclass/druid.ts): movement triggers and attacks that miss before the roll.
 import { subAutoMiss, subMoved } from "./subclass/index.js";
@@ -785,6 +785,8 @@ export function endConcentration(s: CombatState, c: Combatant, ended?: string): 
 }
 
 function concentrationCheck(ctx: Ctx, s: CombatState, c: Combatant, dmg: number): void {
+  // Focused Conjuration (PHB p.116): damage cannot break the wizard's concentration on a conjuration spell (subclass/wizard.ts).
+  if (subKeepConcentration(ctx, s, c, dmg)) return;
   const dc = Math.max(10, Math.floor(dmg / 2));
   // Starry Form, Dragon (TCE p.39): a d20 of 9 or lower on this save counts as 10.
   const dragon = c.effects.includes("starry:dragon") && !isIncapacitated(c);
@@ -902,10 +904,14 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
   const aura = auraBonus(s, c);
   const subMod = subSaveMod(ctx, s, c, ability, info);
   const mod = c.saves[ability] + bless + cover + aura + subMod;
-  let { d, lucky } = once();
+  // Portent (PHB p.116): a d20 foretold before the roll replaces it (subclass/wizard.ts).
+  const preset = subPresetD20(ctx, s, c, { kind: "save", ability, dc, mod, info });
+  const presetKept = preset === undefined ? 0 : Math.max(preset, minD20);
+  let { d, lucky } = preset !== undefined ? { d: { kept: presetKept, dice: [preset] as readonly number[] }, lucky: false } : once();
   let total = d.kept + mod;
   let success = d.kept !== 1 && total >= dc;
   const notes: string[] = [];
+  if (preset !== undefined) notes.push(`foretold d20 ${preset}`);
   if (lucky) notes.push("Lucky reroll");
   if (aura) notes.push(`aura +${aura}`);
   if (cover) notes.push(`cover +${cover}`);
@@ -1075,7 +1081,9 @@ export function rollAndApplyDamage(ctx: Ctx, s: CombatState, attacker: Combatant
  * Executes one attack roll + damage. Pre: attack legal per attackBlockedReason (throws otherwise).
  * Nat 1 always misses; nat 20 always hits and crits. Cover raises AC; attacking from hiding grants advantage and reveals the attacker.
  */
-export function resolveAttack(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption): AttackResult {
+export function resolveAttack(ctx: Ctx, s: CombatState, attacker: Combatant, aimed: Combatant, opt: AttackOption): AttackResult {
+  // Instinctive Charm (PHB p.118) may divert a legal attack to another creature (subclass/wizard.ts).
+  const target = opt.kind === "attack" && attackBlockedReason(s, attacker, aimed, opt) === null ? subRedirectAttack(ctx, s, attacker, aimed, opt) : aimed;
   const result = resolveAttackRoll(ctx, s, attacker, target, opt);
   const down = target.dead || (target.kind === "monster" && target.hp <= 0);
   emitFx({
@@ -1117,8 +1125,10 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
   // Subclass reactions before the roll (Warding Flare).
   subBeforeRoll(ctx, s, attacker, target, opt, m);
   const mode = m.advantage && !m.disadvantage ? "advantage" : m.disadvantage && !m.advantage ? "disadvantage" : "normal";
-  let d = rollD20(ctx.rng, mode);
-  if (d.kept === 1 && attacker.effects.includes("lucky")) { const re = rollD20(ctx.rng); d = { kept: re.kept, dice: [...d.dice, ...re.dice] }; m.reasons.push("+Lucky reroll"); }
+  // Portent and Illusory Self (PHB p.116, p.118): a d20 set before the roll (subclass/wizard.ts).
+  const preset = subPresetD20(ctx, s, attacker, { kind: "attack", target, opt, mod: opt.toHit });
+  let d: { kept: number; dice: readonly number[] } = preset !== undefined ? { kept: preset, dice: [preset] } : rollD20(ctx.rng, mode);
+  if (preset === undefined && d.kept === 1 && attacker.effects.includes("lucky")) { const re = rollD20(ctx.rng); d = { kept: re.kept, dice: [...d.dice, ...re.dice] }; m.reasons.push("+Lucky reroll"); }
   // Added for the Sorcerer: a d20 of 9 or lower counts as a 10 (Trance of Order).
   { const minA = subAttackMinD20(s, attacker, target, opt); if (minA > 0 && d.kept < minA) d = { ...d, kept: minA }; }
   const bless = attacker.effects.some((e) => e.startsWith("bless")) ? roll("1d4", ctx.rng).total : 0;

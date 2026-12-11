@@ -13,6 +13,7 @@ import type { Pos } from "../environment.js";
 import type { FeatureRow } from "../features.js";
 import type {
   Aim, CastInfo, DamageInfo, HitInfo, InspirationUse, RollChange, RollInfo, SaveFail, SaveInfo, SpellSaveChange, SubclassHooks, SubclassModule, SubInfo, TryUse, Usable, Why, SpellDiceRoll,
+  PresetRoll,
 } from "./hooks.js";
 import { artificer } from "./artificer.js";
 import { barbarian } from "./barbarian.js";
@@ -325,3 +326,17 @@ export function subAttackMinD20(s: CombatState, attacker: Combatant, target: Com
   for (const [h, k] of holders(s)) n = Math.max(n, k.attackMinD20?.(s, h, attacker, target, opt) ?? 0);
   return n;
 }
+// ---------------------------------------------------------------- added for the Wizard (subclass/wizard.ts)
+
+/** The d20 a holder sets before `roller` rolls (Portent, Illusory Self), or undefined to roll normally. */
+export function subPresetD20(ctx: Ctx, s: CombatState, roller: Combatant, r: PresetRoll): number | undefined {
+  for (const [h, k] of holders(s)) { const n = k.presetD20?.(ctx, s, h, roller, r); if (n !== undefined) return n; }
+  return undefined;
+}
+/** The creature an attack is actually made against (Instinctive Charm may divert it). Call only for an attack legal against `target`. */
+export function subRedirectAttack(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption): Combatant {
+  for (const [h, k] of holders(s)) { const t = k.redirectAttack?.(ctx, s, h, attacker, target, opt); if (t) return t; }
+  return target;
+}
+/** True when damage cannot break `c`'s concentration right now (Focused Conjuration). */
+export const subKeepConcentration = (ctx: Ctx, s: CombatState, c: Combatant, dmg: number): boolean => combatantHooks(c)?.keepConcentration?.(ctx, s, c, dmg) ?? false;

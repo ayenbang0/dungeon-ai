@@ -24,7 +24,7 @@ import { castRangeFeet, carefulCount, empowerBudget, empowerRolls, extendedRound
 import { INVOCATION_SPELLS, TRANSMUTE_TYPES } from "./classOptions.js";
 import { breakShadows, consumeAttackTags, curseOn, eldritchBlastDice, eldritchBlastHit, optionCurseDamage, optionWhenHit } from "./classCombat.js";
 import { strokeOfLuck } from "./classFeatureCombat.js";
-import { subAfterCast, subAfterRoll, subAttackWasted, subCastKind, subHealing, subOnHit, subSpellDamage, subSpellMaxDamage, subSpellSave, subToHit, subWhenHit, subSpellFails, subBeforeRoll } from "./subclass/index.js";
+import { subAfterCast, subAfterRoll, subAttackWasted, subCastKind, subHealing, subOnHit, subSpellDamage, subSpellMaxDamage, subSpellSave, subToHit, subWhenHit, subSpellFails, subBeforeRoll, subPresetD20, subRedirectAttack } from "./subclass/index.js";
 // Added for the Sorcerer (subclass/sorcerer.ts): reactions before a spell attack roll and hooks on a spell's dice.
 import { subAttackMinD20, subSpellDice } from "./subclass/index.js";
 import { late as sorcererLate } from "./subclass/sorcerer/late.js";
@@ -375,13 +375,15 @@ function empowerRoll(ctx: Ctx, mc: MetaCast, r: ReturnType<typeof roll>, dice: s
 // ---------------------------------------------------------------- generic resolution
 
 /** One spell attack roll against `target`; damages on hit. Returns whether it hit. Seeking Spell rerolls a miss (2 sorcery points). */
-function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Combatant, spell: Spell, parts: readonly DamagePart[], mc: MetaCast = NO_META): boolean {
+function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, aimed: Combatant, spell: Spell, parts: readonly DamagePart[], mc: MetaCast = NO_META): boolean {
   const melee = spell.mechanics.attack === "melee";
   const range = mc.rangeFeet ?? castRangeFeet(caster, spell, []);
   const opt: AttackOption = {
     name: spell.name, kind: "attack", melee, ranged: !melee, reach: melee ? Math.max(5, mc.rangeFeet ?? 5) : 0, rangeNormal: melee ? 0 : range, rangeLong: melee ? 0 : range,
     toHit: caster.spellAttack ?? caster.proficiency + abilityMod(caster.abilities[caster.spellAbility ?? "int"]), damage: [...parts], magical: true,
   };
+  // Instinctive Charm (PHB p.118) may divert the attack to another creature (subclass/wizard.ts).
+  const target = subRedirectAttack(ctx, s, caster, aimed, opt);
   // Subclass effects that stop an attack before it is rolled (Unbreakable Majesty): the attack is wasted.
   const wasted = subAttackWasted(ctx, s, caster, target, opt);
   if (wasted) { log(s, `${caster.name}'s ${spell.name} attack on ${target.name} is wasted (${wasted}).`, "miss"); return false; }
@@ -394,7 +396,9 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Com
   const mode = m.advantage && !m.disadvantage ? "advantage" : m.disadvantage && !m.advantage ? "disadvantage" : "normal";
   // Added for the Sorcerer: a d20 of 9 or lower counts as a 10 (Trance of Order).
   const floorD20 = (r: { kept: number; dice: readonly number[] }): { kept: number; dice: readonly number[] } => { const min = subAttackMinD20(s, caster, target, opt); return min > 0 && r.kept < min ? { ...r, kept: min } : r; };
-  let d = floorD20(rollD20(ctx.rng, mode));
+  // Portent and Illusory Self (PHB p.116, p.118): a d20 set before the roll (subclass/wizard.ts).
+  const preset = subPresetD20(ctx, s, caster, { kind: "attack", target, opt, mod: opt.toHit });
+  let d: { kept: number; dice: readonly number[] } = floorD20(preset !== undefined ? { kept: preset, dice: [preset] } : rollD20(ctx.rng, mode));
   let total = d.kept + opt.toHit;
   const ac = target.ac + COVER_AC[m.cover];
   let hit = d.kept === 20 || (d.kept !== 1 && total >= ac);

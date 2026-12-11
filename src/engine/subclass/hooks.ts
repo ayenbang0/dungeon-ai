@@ -238,6 +238,15 @@ export interface SubclassHooks {
   saveMinD20?(s: CombatState, h: Combatant, c: Combatant, ability: Ability, info: SaveInfo): number | void;
   /** Sorcerer: a d20 below this number counts as this number on an attack roll of `attacker` (Trance of Order). Called for every holder. */
   attackMinD20?(s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): number | void;
+  // ---------------------------------------------------------------- added for the Wizard (subclass/wizard.ts)
+  /** Wizard: the d20 of an attack roll or saving throw, set before it is rolled (Portent; Illusory Self's automatic miss sets a 1).
+   * Called for every holder before `roller` rolls; the first number returned is the d20 (no advantage or disadvantage, no Lucky). */
+  presetD20?(ctx: Ctx, s: CombatState, h: Combatant, roller: Combatant, r: PresetRoll): number | undefined;
+  /** Wizard: an attack about to be made against `target` is made against another creature instead (Instinctive Charm). Called for
+   * every holder, only for an attack that is legal against `target`; return the new target (it must be a legal target too). */
+  redirectAttack?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): Combatant | undefined;
+  /** Wizard: damage cannot break the holder's concentration right now (Focused Conjuration). Own-only. */
+  keepConcentration?(ctx: Ctx, s: CombatState, h: Combatant, dmg: number): boolean;
 }
 
 /** Sorcerer: dice of a spell's damage part or healing roll (spellDice). */
@@ -259,3 +268,8 @@ export interface InspirationUse {
   /** The attack's target (attack rolls only). */
   target?: Combatant;
 }
+/** Wizard: a roll about to be made, for `presetD20`. `mod` is the modifier known before the roll (an attack's to-hit bonus without
+ * Bless or subclass bonuses; a save's full modifier). */
+export type PresetRoll =
+  | { kind: "attack"; target: Combatant; opt: AttackOption; mod: number }
+  | { kind: "save"; ability: Ability; dc: number; mod: number; info: SaveInfo };
