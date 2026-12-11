@@ -220,6 +220,13 @@ export interface SubclassHooks {
    * holder, the mover included. Return true to stop the mover where it stands (speed reduced to 0, knocked down).
    */
   moveStep?(ctx: Ctx, s: CombatState, h: Combatant, mover: Combatant, from: Pos, to: Pos, provokes: boolean): boolean | void;
+  // ---------------------------------------------------------------- added by the Cleric module
+  /**
+   * Cleric (Peace Domain, Protective Bond): `target` is about to take `amount` damage of `type` (before immunity, resistance and
+   * temporary hit points). Return true when the holder's feature had another creature take it instead; the hook applies that damage
+   * itself (with applyDamage) and the target takes none. Called for every holder; the first that returns true wins.
+   */
+  interceptDamage?(ctx: Ctx, s: CombatState, h: Combatant, target: Combatant, amount: number, type: string, info: DamageInfo): boolean;
 }
 
 export type SubclassModule = Record<string, SubclassHooks>;

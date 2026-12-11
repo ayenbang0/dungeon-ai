@@ -31,7 +31,7 @@ import { endStarryForm, endSymbiotic, formsOnCondition, formsTurnStart, revertWi
 import {
   type SubInfo, subAfterDamage, subAfterRoll, subAttackMods, subBeforeRoll, subBuild, subDamageTaken, subDefend, subInitiative, subInitiativeAdvantage,
   subAttackOptions, subInfo, subOnDrop, subOnHit, subOnMiss, subPierces, subResists, subSaveAdvantage, subSaveDisadvantage, subSaveFail, subSaveMod, subShrugOff,
-  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells, subAttackWasted, subInspirationUsed, subAttackDamage, subAfterSave, subBeforeSave, subMoveStep,
+  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells, subAttackWasted, subInspirationUsed, subAttackDamage, subAfterSave, subBeforeSave, subMoveStep, subInterceptDamage,
 } from "./subclass/index.js";
 // Druid circles (subclass/druid.ts): movement triggers and attacks that miss before the roll.
 import { subAutoMiss, subMoved } from "./subclass/index.js";
@@ -621,6 +621,8 @@ function damageMatches(entry: string, type: string, magical: boolean): boolean {
  */
 export function applyDamage(ctx: Ctx, s: CombatState, target: Combatant, amount: number, type: string, opts: DamageOpts = {}): number {
   if (target.dead) return 0;
+  // Subclass features that have another creature take the damage instead (Protective Bond, Cleric).
+  if (!opts.carried && amount > 0 && subInterceptDamage(ctx, s, target, amount, type.toLowerCase(), opts)) return 0;
   const before = target.hp;
   const dealt = applyDamageInner(ctx, s, target, amount, type, opts);
   if (!opts.carried) {

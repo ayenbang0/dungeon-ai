@@ -24,7 +24,7 @@ import { castRangeFeet, carefulCount, empowerBudget, empowerRolls, extendedRound
 import { INVOCATION_SPELLS, TRANSMUTE_TYPES } from "./classOptions.js";
 import { breakShadows, consumeAttackTags, curseOn, eldritchBlastDice, eldritchBlastHit, optionCurseDamage, optionWhenHit } from "./classCombat.js";
 import { strokeOfLuck } from "./classFeatureCombat.js";
-import { subAfterCast, subAfterRoll, subAttackWasted, subCastKind, subHealing, subOnHit, subSpellDamage, subSpellMaxDamage, subSpellSave, subToHit, subWhenHit, subSpellFails } from "./subclass/index.js";
+import { subAfterCast, subAfterRoll, subAttackWasted, subCastKind, subHealing, subOnHit, subSpellDamage, subSpellMaxDamage, subSpellSave, subToHit, subWhenHit, subSpellFails, subBeforeRoll } from "./subclass/index.js";
 
 export interface CastRequest {
   spell: string;
@@ -377,6 +377,8 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Com
   if (wasted) { log(s, `${caster.name}'s ${spell.name} attack on ${target.name} is wasted (${wasted}).`, "miss"); return false; }
   const m = attackModifiers(s, caster, target, opt);
   consumeAttackTags(caster, target);
+  // Subclass reactions before the roll apply to spell attacks too (Warding Flare, Cleric).
+  subBeforeRoll(ctx, s, caster, target, opt, m);
   // Subclass bonuses to the attack roll (Sacred Weapon, Emboldening Bond...).
   opt.toHit += subToHit(ctx, s, caster, target, opt);
   const mode = m.advantage && !m.disadvantage ? "advantage" : m.disadvantage && !m.advantage ? "disadvantage" : "normal";

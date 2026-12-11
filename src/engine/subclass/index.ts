@@ -11,7 +11,6 @@ import type { Ability, Spell } from "../../data/schema.js";
 import type { Pool } from "../featureRules.js";
 import type { Pos } from "../environment.js";
 import type { FeatureRow } from "../features.js";
-import type { Pos } from "../environment.js";
 import type {
   Aim, CastInfo, DamageInfo, HitInfo, InspirationUse, RollChange, RollInfo, SaveFail, SaveInfo, SpellSaveChange, SubclassHooks, SubclassModule, SubInfo, TryUse, Usable, Why,
 } from "./hooks.js";
@@ -301,3 +300,8 @@ export function subMoveStep(ctx: Ctx, s: CombatState, mover: Combatant, from: Po
   }
   return false;
 }
+// ---------------------------------------------------------------- added by the Cleric module
+
+/** Cleric (Protective Bond): another creature takes this damage instead of `target`. True when a holder intercepted it. */
+export const subInterceptDamage = (ctx: Ctx, s: CombatState, target: Combatant, amount: number, type: string, info: DamageInfo): boolean =>
+  holders(s).some(([h, k]) => k.interceptDamage?.(ctx, s, h, target, amount, type, info) ?? false);
