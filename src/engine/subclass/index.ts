@@ -365,3 +365,18 @@ export function subAfterSneakAttack(ctx: Ctx, s: CombatState, attacker: Combatan
 export const subBlocksOpportunity = (s: CombatState, enemy: Combatant, mover: Combatant): boolean => holders(s).some(([h, k]) => k.blocksOpportunity?.(s, h, enemy, mover) ?? false);
 export const subStealthAdvantage = (s: CombatState, c: Combatant): boolean => combatantHooks(c)?.stealthAdvantage?.(s, c) ?? false;
 export const subCheckAdvantage = (s: CombatState, c: Combatant, skill: string): boolean => combatantHooks(c)?.checkAdvantage?.(s, c, skill) ?? false;
+// ---------------------------------------------------------------- added for the Paladin module (paladin.ts)
+
+/** Paladin: the first holder's reason to stop `c` before its next willing step (Champion Challenge, Aura of Conquest), if any. */
+export function subMoveBlocked(s: CombatState, c: Combatant, from: Combatant["pos"], to: Combatant["pos"]): string | undefined {
+  for (const [h, k] of holders(s)) { const r = k.moveBlocked?.(s, h, c, from, to); if (r) return r; }
+  return undefined;
+}
+/** Paladin: initiative bonuses holders give to any combatant (Aura of the Sentinel). */
+export function subInitiativeAura(ctx: Ctx, s: CombatState, c: Combatant): number {
+  let n = 0;
+  for (const [h, k] of holders(s)) n += k.initiativeAura?.(ctx, s, h, c) ?? 0;
+  return n;
+}
+/** Paladin: some holder gives `c` advantage on its death saving throw (Exalted Champion). */
+export const subDeathSaveAdvantage = (s: CombatState, c: Combatant): boolean => holders(s).some(([h, k]) => k.deathSaveAdvantage?.(s, h, c) ?? false);

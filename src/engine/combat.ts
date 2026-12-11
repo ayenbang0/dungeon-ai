@@ -41,6 +41,8 @@ import { subRageEnd } from "./subclass/index.js";
 import { subAttackMinD20, subSaveMinD20 } from "./subclass/index.js";
 // Rogue subclass rules (subclass/rogue.ts): Sneak Attack, opportunity attacks, Misdirection, Supreme Sneak.
 import { subAfterSneakAttack, subBlocksOpportunity, subSneakAttack, subStealthAdvantage } from "./subclass/index.js";
+// Willing-move limits, initiative auras and death-save advantage of subclasses (added for the Paladin module).
+import { subDeathSaveAdvantage, subInitiativeAura, subMoveBlocked } from "./subclass/index.js";
 
 /** Catalogue kind whose bright and dim radii match `l` (falls back to a light spell). Pure. */
 export function lightKindOf(l: LightSource): LightKind {
@@ -601,6 +603,8 @@ export function startCombat(ctx: Ctx, party: readonly Character[], foes: readonl
     featureInitiative(s, c);
     // Subclass initiative bonuses (Gloom Stalker's Dread Ambusher, Swashbuckler's Rakish Audacity...).
     c.initiative += subInitiative(ctx, s, c);
+    // Initiative auras of other holders (Aura of the Sentinel, TCE p.55).
+    c.initiative += subInitiativeAura(ctx, s, c);
     if (opts.surprised === c.side) c.flags.push("surprised");
     // Anyone with a light source who is in the dark lights it before the fight starts.
     if (c.light && env.ambient !== "bright" && c.senses.darkvision < 60) c.light.lit = true;
@@ -1582,7 +1586,8 @@ export function beginTurn(ctx: Ctx, s: CombatState): void {
 
 function deathSave(ctx: Ctx, s: CombatState, c: Combatant): void {
   if (c.stable) { log(s, `${c.name} is stable but unconscious.`, "death"); return; }
-  const r = rollD20(ctx.rng);
+  // Death saves with advantage from a subclass (Exalted Champion, SCAG p.133; added for the Paladin module).
+  const r = rollD20(ctx.rng, subDeathSaveAdvantage(s, c) ? "advantage" : "normal");
   const v = r.kept;
   let outcome: RollEvent["outcome"];
   if (v === 20) {
@@ -1714,6 +1719,9 @@ function walk(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, o: WalkOptions)
   let stopped: string | undefined;
   for (const cell of (path as { cells: Pos[] }).cells) {
     const prev = c.pos;
+    // A willing step a subclass forbids (Champion Challenge, Aura of Conquest): the creature stops before it.
+    const held = subMoveBlocked(s, c, prev, cell);
+    if (held) { stopped = held; break; }
     for (const e of enemiesOf(s, c)) {
       if (!o.oa(e)) continue;
       const opt = e.attacks.find((a) => a.kind === "attack" && a.melee && a.reach > 0);

@@ -269,8 +269,17 @@ export interface SubclassHooks {
   blocksOpportunity?(s: CombatState, h: Combatant, enemy: Combatant, mover: Combatant): boolean;
   /** Rogue, own-only: the holder's Stealth check to Hide has advantage (Supreme Sneak). */
   stealthAdvantage?(s: CombatState, h: Combatant): boolean;
-  /** Rogue, own-only: the holder's check in a contest (grapple, escape) with `skill` has advantage (Elegant Maneuver); may use the effect up. */
+  /** Rogue, own-only: the holder's check in a contest (grapple, escape) with `skill` has advantage (Elegant Maneuver; Paladin: Peerless
+   * Athlete); may use the effect up. */
   checkAdvantage?(s: CombatState, h: Combatant, skill: string): boolean;
+  // ---------------------------------------------------------------- added for the Paladin module (paladin.ts)
+  /** Paladin: `c` is about to take one step of a willing move (moveTo, reactionMove) from `from` to `to`. Return a short reason to
+   * stop it before that step, or undefined (Champion Challenge, Aura of Conquest's speed 0). Called for every holder. */
+  moveBlocked?(s: CombatState, h: Combatant, c: Combatant, from: Pos, to: Pos): string | undefined;
+  /** Paladin: added to any combatant's initiative roll, for every holder (Aura of the Sentinel reaches allies). */
+  initiativeAura?(ctx: Ctx, s: CombatState, h: Combatant, c: Combatant): number;
+  /** Paladin: `c` rolls its death saving throw with advantage (Exalted Champion's allies). Called for every holder. */
+  deathSaveAdvantage?(s: CombatState, h: Combatant, c: Combatant): boolean;
 }
 
 /** Sorcerer: dice of a spell's damage part or healing roll (spellDice). */

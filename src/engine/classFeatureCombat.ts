@@ -17,7 +17,7 @@ import type { FeatureRow } from "./features.js";
 import { emitFx } from "./fx.js";
 import { hashSeed } from "./rng.js";
 import { abilityMod } from "./tables.js";
-// Elegant Maneuver (subclass/rogue.ts).
+// Contest advantage from a subclass: Elegant Maneuver (subclass/rogue.ts), Peerless Athlete (subclass/paladin.ts).
 import { subCheckAdvantage } from "./subclass/index.js";
 
 const tag = (c: Combatant, prefix: string): string | undefined => c.effects.find((e) => e.startsWith(prefix))?.slice(prefix.length);
