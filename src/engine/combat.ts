@@ -33,6 +33,8 @@ import {
   subAttackOptions, subInfo, subOnDrop, subOnHit, subOnMiss, subPierces, subResists, subSaveAdvantage, subSaveDisadvantage, subSaveFail, subSaveMod, subShrugOff,
   subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells,
 } from "./subclass/index.js";
+// Druid circles (subclass/druid.ts): movement triggers and attacks that miss before the roll.
+import { subAutoMiss, subMoved } from "./subclass/index.js";
 
 /** Catalogue kind whose bright and dim radii match `l` (falls back to a light spell). Pure. */
 export function lightKindOf(l: LightSource): LightKind {
@@ -1064,6 +1066,17 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
   if (opt.kind !== "attack") throw new Error(`${opt.name} is not a single attack`);
   const blocked = attackBlockedReason(s, attacker, target, opt);
   if (blocked) throw new Error(blocked);
+  // Subclass effects that make the attack miss before any roll (Nature's Sanctuary, subclass/druid.ts).
+  if (subAutoMiss(ctx, s, attacker, target, opt)) {
+    breakShadows(s, attacker, "attacks");
+    delete attacker.turn.helpedBy;
+    delete attacker.hiddenStealth;
+    if (isRaging(attacker) && target.side !== attacker.side) addFlag(attacker, "rage-kept");
+    log(s, `${attacker.name} attacks ${target.name} with ${opt.name} — it automatically misses.`, "miss");
+    optionAfterMiss(ctx, s, attacker, target, opt);
+    subOnMiss(ctx, s, attacker, target, opt);
+    return { hit: false, crit: false, roll: 0, total: 0, damage: 0 };
+  }
   const m = attackModifiers(s, attacker, target, opt);
   // Protection fighting style: an ally with a shield next to the target spends its reaction to impose disadvantage.
   const protector = s.combatants.find((p) => p.side === target.side && p.id !== target.id && p.effects.includes("style:protection") && p.effects.includes("shield")
@@ -1667,6 +1680,9 @@ function walk(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, o: WalkOptions)
     if (hasCondition(c, "restrained") || hasCondition(c, "prone") && terrainAt(s.env, cell) === "ice") { stopped = hasCondition(c, "restrained") ? "restrained" : "slipped"; break; }
     // Brace (PHB p.74 / Tasha's p.42): a creature stepping into a Battle Master's reach can be struck with its reaction.
     optionBrace(ctx, s, c, prev);
+    if (c.dead || c.hp <= 0) { stopped = "knocked down"; break; }
+    // Subclass reactions to a creature moving into a space (Halo of Spores, Spreading Spores, Cauterizing Flames).
+    subMoved(ctx, s, c, prev);
     if (c.dead || c.hp <= 0) { stopped = "knocked down"; break; }
   }
   if (spent > 0) { delete c.hiddenStealth; log(s, `${c.name} moves ${spent} ft${stopped ? ` and stops (${stopped})` : ""}.`, "move"); }

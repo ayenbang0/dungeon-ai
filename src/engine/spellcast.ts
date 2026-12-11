@@ -327,7 +327,8 @@ const empowerOpt = (ctx: Ctx, mc: MetaCast): { rerollDice?: (rolls: number[], si
 function grantSource(caster: Combatant, spell: Spell): string {
   const slugs = new Set(caster.effects.filter((e) => e.startsWith("inv:")).map((e) => e.slice(4)));
   const name = Object.entries(INVOCATION_SPELLS).find(([inv, g]) => g.spell.toLowerCase() === spell.name.toLowerCase() && slugs.has(inv.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")))?.[0];
-  return name ?? "";
+  // A subclass grant (Star Map's free Guiding Bolt, subclass/druid.ts) names its pool.
+  return name ?? grantFor(caster, spell)?.pool ?? "";
 }
 
 const TRANSMUTABLE = new Set<string>(TRANSMUTE_TYPES);

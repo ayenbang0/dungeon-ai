@@ -153,6 +153,14 @@ export interface SubclassHooks {
   aiBefore?(ctx: Ctx, s: CombatState, h: Combatant, usable: Usable, tryUse: TryUse): boolean;
   /** Companion: after acting (bonus actions). */
   aiAfter?(ctx: Ctx, s: CombatState, h: Combatant, usable: Usable, tryUse: TryUse): void;
+
+  // ---------------------------------------------------------------- added for the Druid circles (subclass/druid.ts)
+  /** A creature moved one space under its own power (walking, a reaction move) from `from` to `mover.pos`. Called for every
+   * holder (Druid: Halo of Spores, Spreading Spores, Cauterizing Flames). */
+  moved?(ctx: Ctx, s: CombatState, h: Combatant, mover: Combatant, from: Pos): void;
+  /** Before the attack roll: return true and the attack automatically misses, with no roll (Druid: Nature's Sanctuary). Called for
+   * every holder. */
+  autoMiss?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): boolean;
 }
 
 export type SubclassModule = Record<string, SubclassHooks>;

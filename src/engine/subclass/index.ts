@@ -10,6 +10,7 @@ import type { GameData } from "../data.js";
 import type { Ability, Spell } from "../../data/schema.js";
 import type { Pool } from "../featureRules.js";
 import type { FeatureRow } from "../features.js";
+import type { Pos } from "../environment.js";
 import type {
   Aim, CastInfo, DamageInfo, HitInfo, RollChange, RollInfo, SaveFail, SaveInfo, SpellSaveChange, SubclassHooks, SubclassModule, SubInfo, TryUse, Usable, Why,
 } from "./hooks.js";
@@ -229,3 +230,13 @@ export function subUse(ctx: Ctx, s: CombatState, c: Combatant, id: string, targe
 }
 export const subAiBefore = (ctx: Ctx, s: CombatState, c: Combatant, usable: Usable, tryUse: TryUse): boolean => combatantHooks(c)?.aiBefore?.(ctx, s, c, usable, tryUse) ?? false;
 export function subAiAfter(ctx: Ctx, s: CombatState, c: Combatant, usable: Usable, tryUse: TryUse): void { combatantHooks(c)?.aiAfter?.(ctx, s, c, usable, tryUse); }
+
+// ---------------------------------------------------------------- added for the Druid circles (subclass/druid.ts)
+
+/** A creature moved one space (Halo of Spores, Spreading Spores, Cauterizing Flames). */
+export function subMoved(ctx: Ctx, s: CombatState, mover: Combatant, from: Pos): void {
+  for (const [h, k] of holders(s)) { if (mover.dead || mover.hp <= 0) break; k.moved?.(ctx, s, h, mover, from); }
+}
+/** The attack automatically misses before it is rolled (Nature's Sanctuary). */
+export const subAutoMiss = (ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption): boolean =>
+  holders(s).some(([h, k]) => k.autoMiss?.(ctx, s, h, attacker, target, opt) ?? false);
