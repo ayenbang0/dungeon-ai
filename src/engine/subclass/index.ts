@@ -246,3 +246,7 @@ export const subAutoMiss = (ctx: Ctx, s: CombatState, attacker: Combatant, targe
 export function subRageStart(ctx: Ctx, s: CombatState, c: Combatant): void { combatantHooks(c)?.rageStart?.(ctx, s, c); }
 /** The combatant's rage just ended (combat.ts endRage, features.ts "end-rage"). */
 export function subRageEnd(s: CombatState, c: Combatant): void { combatantHooks(c)?.rageEnd?.(s, c); }
+// ---------------------------------------------------------------- Monk (added for subclass/monk.ts)
+
+/** Flurry of Blows was used (features.ts): Drunken Technique, Intoxicated Frenzy. True when the subclass made the strikes itself. */
+export const subFlurry = (ctx: Ctx, s: CombatState, c: Combatant, target: Combatant | undefined): boolean => combatantHooks(c)?.flurry?.(ctx, s, c, target) ?? false;

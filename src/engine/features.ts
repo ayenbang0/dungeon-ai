@@ -26,9 +26,9 @@ import { aiClassFeatures, classFeatureRows, classFeatureTargets, useClassFeature
 
 const need = (cond: boolean, msg: string): void => { if (!cond) throw new Error(msg); };
 
-import { subAiAfter, subAiBefore, subRows, subTargets, subUse } from "./subclass/index.js";
 // Rage start and end reach the Barbarian subclass module (subclass/barbarian.ts).
 import { subRageEnd, subRageStart } from "./subclass/index.js";
+import { subAiAfter, subAiBefore, subFlurry, subRows, subTargets, subUse } from "./subclass/index.js";
 export type FeatureCost = "action" | "bonus" | "free";
 /** "beast": the player picks a form (wildshape.ts beastOptions). */
 export type FeatureTarget = "none" | "ally" | "foe" | "point" | "beast";
@@ -199,16 +199,28 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
       pay(); c.turn.disengaged = true; log(s, `${c.name} disengages (${r.name}).`, "move"); emitClassFx(s, c, r.name, "move"); return;
     }
     case "cunning-hide": hide(ctx, s, c, { bonusAction: true }); return;
-    case "martial-arts": pay(); resolveAttack(ctx, s, c, target as Combatant, unarmed(c) as NonNullable<ReturnType<typeof unarmed>>); return;
+    case "martial-arts": {
+      pay();
+      // The bonus strike carries the "martial-arts-strike" flag, so subclass features can tell it from the Attack action (Agile Parry,
+      // subclass/monk/kensei.ts).
+      addFlag(c, "martial-arts-strike");
+      try { resolveAttack(ctx, s, c, target as Combatant, unarmed(c) as NonNullable<ReturnType<typeof unarmed>>); } finally { c.flags = c.flags.filter((f) => f !== "martial-arts-strike"); }
+      return;
+    }
     case "flurry": {
       spend(c, "Ki"); pay();
       log(s, `${c.name} unleashes a Flurry of Blows (1 ki).`, "info");
       const u = unarmed(c) as NonNullable<ReturnType<typeof unarmed>>;
-      for (let i = 0; i < 2; i++) {
-        const t = target && alive(target) && attackBlockedReason(s, c, target, u) === null ? target : featureTargets(s, c, "flurry")[0];
-        if (!t || s.over) break;
-        resolveAttack(ctx, s, c, t, u);
-      }
+      // The strikes carry the "flurry" flag for subclass riders (Open Hand Technique, Hand of Harm); a subclass may change the flurry
+      // or make the strikes itself (Drunken Technique, Intoxicated Frenzy: subclass/monk.ts).
+      addFlag(c, "flurry");
+      try {
+        if (!subFlurry(ctx, s, c, target)) for (let i = 0; i < 2; i++) {
+          const t = target && alive(target) && attackBlockedReason(s, c, target, u) === null ? target : featureTargets(s, c, "flurry")[0];
+          if (!t || s.over) break;
+          resolveAttack(ctx, s, c, t, u);
+        }
+      } finally { c.flags = c.flags.filter((f) => f !== "flurry"); }
       return;
     }
     case "patient-defense": spend(c, "Ki"); pay(); c.turn.dodging = true; log(s, `${c.name} takes a defensive stance (Patient Defense).`, "info"); emitClassFx(s, c, "Patient Defense", "defend"); return;

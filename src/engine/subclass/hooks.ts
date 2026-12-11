@@ -168,6 +168,13 @@ export interface SubclassHooks {
   /** Own-only. The holder's rage has just ended, for any reason (combat.ts endRage, features.ts "end-rage"): what lasts "until
    * your rage ends" is cleaned up here (Frenzy's exhaustion, natural weapons, Mindless Rage's suspended conditions...). */
   rageEnd?(s: CombatState, h: Combatant): void;
+  // ---------------------------------------------------------------- Monk (added for subclass/monk.ts)
+  /**
+   * Monk: Flurry of Blows was just used (its ki and bonus action are paid), before its strikes; while they resolve the holder carries
+   * the flag "flurry" (Open Hand Technique, Hand of Harm). Return true when the hook made the strikes itself (Intoxicated Frenzy).
+   * Own-only. `target` is the creature the flurry was aimed at, if any.
+   */
+  flurry?(ctx: Ctx, s: CombatState, h: Combatant, target: Combatant | undefined): boolean;
 }
 
 export type SubclassModule = Record<string, SubclassHooks>;

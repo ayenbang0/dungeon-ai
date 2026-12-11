@@ -115,11 +115,12 @@ export function durationRounds(duration: string): number | undefined {
   return unit === "round" ? n : unit === "minute" ? n * 10 : unit === "hour" ? n * 600 : n * 14400;
 }
 
-const HARMFUL: readonly ConditionName[] = CONDITIONS.filter((c) => c !== "invisible");
+// Read when called, not at load: subclass/monk casts spells with ki, so this module can load while combat.ts is still loading.
+const isHarmful = (c: string): c is ConditionName => c !== "invisible" && (CONDITIONS as readonly string[]).includes(c);
 
 /** The condition a failed save imposes: the first listed harmful one (spells list the alternatives their text offers). */
 function imposedCondition(spell: Spell): ConditionName | undefined {
-  return (spell.mechanics.conditions ?? []).map((c) => c.toLowerCase()).find((c): c is ConditionName => (HARMFUL as readonly string[]).includes(c));
+  return (spell.mechanics.conditions ?? []).map((c) => c.toLowerCase()).find(isHarmful);
 }
 
 function spellSaveEnds(spell: Spell): boolean {
