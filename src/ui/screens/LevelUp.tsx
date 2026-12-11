@@ -32,7 +32,7 @@ export function LevelUp(props: { api: GameApi }): ReactNode {
   const [picks, setPicks] = useState<Ability[]>([]);
   const [note, setNote] = useState<{ text: string; color: Color } | null>(null);
   const [, setV] = useState(0);
-  const styles = fightingStyleOptions(data, hero.className);
+  const styles = fightingStyleOptions(data, hero.className, hero.subclassName);
   const optKind: OptionKind | undefined = (["pact", "metamagic", "invocation", "maneuver"] as const).find((k) => pend.options[k] > 0);
   const stage: "style" | "subclass" | "option" | "asi" | "done" = pend.fightingStyle ? "style" : pend.subclass ? "subclass" : optKind ? "option" : pend.asi ? "asi" : "done";
   // Every option of the kind, ones the hero cannot take yet greyed out with the reason (prerequisites, already known).

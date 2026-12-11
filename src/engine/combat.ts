@@ -31,7 +31,7 @@ import { endStarryForm, endSymbiotic, formsOnCondition, formsTurnStart, revertWi
 import {
   type SubInfo, subAfterDamage, subAfterRoll, subAttackMods, subBeforeRoll, subBuild, subDamageTaken, subDefend, subInitiative, subInitiativeAdvantage,
   subAttackOptions, subInfo, subOnDrop, subOnHit, subOnMiss, subPierces, subResists, subSaveAdvantage, subSaveDisadvantage, subSaveFail, subSaveMod, subShrugOff,
-  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells,
+  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells, subAttackWasted, subInspirationUsed,
 } from "./subclass/index.js";
 // Druid circles (subclass/druid.ts): movement triggers and attacks that miss before the roll.
 import { subAutoMiss, subMoved } from "./subclass/index.js";
@@ -822,8 +822,9 @@ export interface SaveOptions {
 /** Bardic Inspiration die the creature holds ("inspired:d8@p2"), if any. */
 const inspirationDie = (c: Combatant): string | undefined => c.effects.find((e) => e.startsWith("inspired:"));
 
-/** Spends a held Bardic Inspiration die when adding it turns a failure into a success. Returns the amount added (0 if not used). */
-function useInspiration(ctx: Ctx, s: CombatState, c: Combatant, shortBy: number): number {
+/** Spends a held Bardic Inspiration die when adding it turns a failure into a success. Returns the amount added (0 if not used).
+ * Bard subclasses hear of the roll (subInspirationUsed: Mote of Potential, Unfailing Inspiration...) and may let the creature keep it. */
+function useInspiration(ctx: Ctx, s: CombatState, c: Combatant, shortBy: number, use: "attack" | "save", target?: Combatant): number {
   const tag = inspirationDie(c);
   if (!tag || shortBy <= 0) return 0;
   const die = (/^inspired:(d\d+)/.exec(tag)?.[1] ?? "d6");
@@ -831,6 +832,8 @@ function useInspiration(ctx: Ctx, s: CombatState, c: Combatant, shortBy: number)
   c.effects = c.effects.filter((e) => e !== tag);
   const r = roll(`1${die}`, ctx.rng);
   log(s, `${c.name} uses Bardic Inspiration (+${r.total}).`, "info", [{ kind: "check", label: "Bardic Inspiration", sides: parseDice(`1${die}`).sides, dice: [...r.rolls], kept: [...r.rolls], modifier: 0, total: r.total, outcome: "info" }]);
+  const giver = /@(.+)$/.exec(tag)?.[1] ?? "";
+  if (subInspirationUsed(ctx, s, c, { die, giver, rolled: r.total, success: r.total >= shortBy, roll: use, ...(target ? { target } : {}) }) && !c.effects.includes(tag)) c.effects.push(tag);
   return r.total;
 }
 
@@ -892,7 +895,7 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
   if (aura) notes.push(`aura +${aura}`);
   if (cover) notes.push(`cover +${cover}`);
   if (subMod) notes.push(`${subMod > 0 ? "+" : ""}${subMod}`);
-  if (!success && d.kept !== 1) { const add = useInspiration(ctx, s, c, dc - total); if (add) { total += add; success = total >= dc; notes.push(`inspired +${add}`); } }
+  if (!success && d.kept !== 1) { const add = useInspiration(ctx, s, c, dc - total, "save"); if (add) { total += add; success = total >= dc; notes.push(`inspired +${add}`); } }
   // Protection of the Talisman (XGtE p.57) and Flash of Genius (TCE p.13): a bonus added to a failed save.
   if (!success && d.kept !== 1) { const add = featureSaveBonus(ctx, s, c, dc - total); if (add) { total += add; success = total >= dc; notes.push(`+${add}`); } }
   // Subclass help with a failed save: a bonus (Emboldening Bond) or one reroll (Fanatical Focus).
@@ -1081,6 +1084,9 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
     subOnMiss(ctx, s, attacker, target, opt);
     return { hit: false, crit: false, roll: 0, total: 0, damage: 0 };
   }
+  // Subclass effects that stop an attack before it is rolled (Unbreakable Majesty): the attack is wasted.
+  const wasted = subAttackWasted(ctx, s, attacker, target, opt);
+  if (wasted) { log(s, `${attacker.name}'s attack on ${target.name} is wasted (${wasted}).`, "miss"); return { hit: false, crit: false, roll: 0, total: 0, damage: 0 }; }
   const m = attackModifiers(s, attacker, target, opt);
   // Protection fighting style: an ally with a shield next to the target spends its reaction to impose disadvantage.
   const protector = s.combatants.find((p) => p.side === target.side && p.id !== target.id && p.effects.includes("style:protection") && p.effects.includes("shield")
@@ -1111,7 +1117,7 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
     if (rc.add) { mod += rc.add; total += rc.add; hit = d.kept >= critMin || (d.kept !== 1 && total >= ac); }
     if (rc.cancelCrit) critCancelled = true;
   }
-  if (!hit && d.kept !== 1) { const add = useInspiration(ctx, s, attacker, ac - total); if (add) { mod += add; total += add; hit = total >= ac; } }
+  if (!hit && d.kept !== 1) { const add = useInspiration(ctx, s, attacker, ac - total, "attack", target); if (add) { mod += add; total += add; hit = total >= ac; } }
   if (!hit && d.kept !== 1) { const add = optionPrecision(ctx, s, attacker, target, opt, ac - total); if (add) { mod += add; total += add; hit = total >= ac; m.reasons.push(`+Precision Attack ${add}`); } }
   // Stroke of Luck (PHB p.96): a miss becomes a hit, once per short rest.
   if (!hit && strokeOfLuck(s, attacker, target)) { hit = true; m.reasons.push("+Stroke of Luck"); }

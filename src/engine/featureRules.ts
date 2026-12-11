@@ -57,9 +57,11 @@ export function tableValue(data: GameData, ch: Character, column: string): strin
 
 // ---------------------------------------------------------------- fighting style, draconic ancestry
 
-/** Fighting styles a class may adopt, as its Fighting Style feature lists them. */
-export function fightingStyleOptions(data: GameData, className: string): FightingStyle[] {
-  const f = data.classes.find(className)?.features.find((x) => x.name === "Fighting Style");
+/** Fighting styles a class may adopt, as its Fighting Style feature lists them; a class without one may get it from its subclass
+ * (College of Swords, XGtE p.15: Dueling or Two-Weapon Fighting). */
+export function fightingStyleOptions(data: GameData, className: string, subclassName?: string): FightingStyle[] {
+  const f = data.classes.find(className)?.features.find((x) => x.name === "Fighting Style")
+    ?? (subclassName ? data.subclasses.find(subclassName)?.features.find((x) => x.name === "Fighting Style") : undefined);
   return f ? FIGHTING_STYLES.filter((s) => f.text.includes(s)) : [];
 }
 
@@ -69,7 +71,7 @@ export function needsFightingStyle(ch: Character): boolean { return hasFeature(c
 /** Adopts a fighting style. Throws when the class does not offer it or the character has no Fighting Style feature. */
 export function chooseFightingStyle(data: GameData, ch: Character, style: string): void {
   if (!hasFeature(ch, "Fighting Style")) throw new Error(`${ch.name} has no Fighting Style feature`);
-  const opts = fightingStyleOptions(data, ch.className);
+  const opts = fightingStyleOptions(data, ch.className, ch.subclassName);
   const pick = opts.find((o) => o.toLowerCase() === style.toLowerCase());
   if (!pick) throw new Error(`${ch.className}s cannot adopt ${style} (choose from ${opts.join(", ")})`);
   ch.fightingStyle = pick;
@@ -77,7 +79,7 @@ export function chooseFightingStyle(data: GameData, ch: Character, style: string
 
 /** The style that suits the character's equipped weapons (companions choose this way). */
 export function suggestedFightingStyle(data: GameData, ch: Character): FightingStyle | undefined {
-  const opts = fightingStyleOptions(data, ch.className);
+  const opts = fightingStyleOptions(data, ch.className, ch.subclassName);
   if (opts.length === 0) return undefined;
   const main = ch.equipment.mainHand ? data.items.find(ch.equipment.mainHand) : undefined;
   const off = ch.equipment.offHand ? data.items.find(ch.equipment.offHand) : undefined;

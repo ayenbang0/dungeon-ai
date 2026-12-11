@@ -175,6 +175,33 @@ export interface SubclassHooks {
    * Own-only. `target` is the creature the flurry was aimed at, if any.
    */
   flurry?(ctx: Ctx, s: CombatState, h: Combatant, target: Combatant | undefined): boolean;
+  // ---------------------------------------------------------------- added for the Bard subclasses (bard.ts)
+  /**
+   * Bard (Mote of Potential, Unfailing Inspiration, Infectious Inspiration): a creature (`user`) just rolled a Bardic Inspiration die
+   * it held to add to an attack roll or a saving throw. Called for every holder; `use.giver` is the id of the bard whose die it was.
+   * Return `{ keep: true }` to let the creature keep the die.
+   */
+  inspirationUsed?(ctx: Ctx, s: CombatState, h: Combatant, user: Combatant, use: InspirationUse): { keep?: boolean } | void;
+  /**
+   * Bard (Unbreakable Majesty): `attacker` tries to attack `target` (weapon, natural or spell attack), before anything is rolled.
+   * Called for every holder. Return a reason to waste the attack: it is not rolled and has no effect.
+   */
+  attackWasted?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): string | void;
+}
+
+/** A Bardic Inspiration die just rolled (inspirationUsed). Added for the Bard subclasses. */
+export interface InspirationUse {
+  /** The die ("d8"). */
+  die: string;
+  /** Id of the bard who gave it. */
+  giver: string;
+  /** The number rolled. */
+  rolled: number;
+  /** The roll succeeds now (the attack hits, the save succeeds). */
+  success: boolean;
+  roll: "attack" | "save";
+  /** The attack's target (attack rolls only). */
+  target?: Combatant;
 }
 
 export type SubclassModule = Record<string, SubclassHooks>;

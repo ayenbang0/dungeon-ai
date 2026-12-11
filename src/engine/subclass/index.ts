@@ -12,7 +12,7 @@ import type { Pool } from "../featureRules.js";
 import type { FeatureRow } from "../features.js";
 import type { Pos } from "../environment.js";
 import type {
-  Aim, CastInfo, DamageInfo, HitInfo, RollChange, RollInfo, SaveFail, SaveInfo, SpellSaveChange, SubclassHooks, SubclassModule, SubInfo, TryUse, Usable, Why,
+  Aim, CastInfo, DamageInfo, HitInfo, InspirationUse, RollChange, RollInfo, SaveFail, SaveInfo, SpellSaveChange, SubclassHooks, SubclassModule, SubInfo, TryUse, Usable, Why,
 } from "./hooks.js";
 import { artificer } from "./artificer.js";
 import { barbarian } from "./barbarian.js";
@@ -250,3 +250,16 @@ export function subRageEnd(s: CombatState, c: Combatant): void { combatantHooks(
 
 /** Flurry of Blows was used (features.ts): Drunken Technique, Intoxicated Frenzy. True when the subclass made the strikes itself. */
 export const subFlurry = (ctx: Ctx, s: CombatState, c: Combatant, target: Combatant | undefined): boolean => combatantHooks(c)?.flurry?.(ctx, s, c, target) ?? false;
+// ---------------------------------------------------------------- added for the Bard subclasses (bard.ts)
+
+/** A held Bardic Inspiration die was just rolled for an attack roll or a save. Returns true when the creature keeps the die. */
+export function subInspirationUsed(ctx: Ctx, s: CombatState, user: Combatant, use: InspirationUse): boolean {
+  let keep = false;
+  for (const [h, k] of holders(s)) if (k.inspirationUsed?.(ctx, s, h, user, use)?.keep) keep = true;
+  return keep;
+}
+/** The first holder's reason to waste an attack before it is rolled (Unbreakable Majesty), or undefined. */
+export function subAttackWasted(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption): string | undefined {
+  for (const [h, k] of holders(s)) { const r = k.attackWasted?.(ctx, s, h, attacker, target, opt); if (r) return r; }
+  return undefined;
+}
