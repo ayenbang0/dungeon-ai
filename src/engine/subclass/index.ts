@@ -9,6 +9,7 @@ import type { AttackContext, AttackOption, Combatant, CombatState, Ctx } from ".
 import type { GameData } from "../data.js";
 import type { Ability, Spell } from "../../data/schema.js";
 import type { Pool } from "../featureRules.js";
+import type { Pos } from "../environment.js";
 import type { FeatureRow } from "../features.js";
 import type { Pos } from "../environment.js";
 import type {
@@ -129,11 +130,15 @@ export function subBeforeRoll(ctx: Ctx, s: CombatState, attacker: Combatant, tar
 /** Reactions after the d20: each holder sees the roll as changed by the ones before it. */
 export function subAfterRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption, r: RollInfo): RollChange {
   const out: RollChange = { add: 0, cancelCrit: false };
+  // Fighter (Runic Shield): a replaced d20 counts for the holders after it, with the attack's own crit range.
+  const critMin = opt.weapon ? Number(/^crit:(\d+)/.exec(attacker.effects.find((e) => e.startsWith("crit:")) ?? "")?.[1] ?? 20) : 20;
   for (const [h, k] of holders(s)) {
-    const now: RollInfo = { ...r, total: r.total + (out.add ?? 0), crit: r.crit && !out.cancelCrit };
-    now.hit = now.crit || (r.d20 !== 1 && now.total >= r.ac) || (r.hit && r.d20 === 20);
+    const d20 = out.d20 ?? r.d20;
+    const base = out.d20 === undefined ? r : { ...r, d20, total: r.total - r.d20 + d20, crit: d20 >= critMin, hit: d20 >= critMin };
+    const now: RollInfo = { ...base, total: base.total + (out.add ?? 0), crit: base.crit && !out.cancelCrit };
+    now.hit = now.crit || (d20 !== 1 && now.total >= r.ac) || (base.hit && d20 === 20);
     const c = k.afterRoll?.(ctx, s, h, attacker, target, opt, now);
-    if (c) { out.add = (out.add ?? 0) + (c.add ?? 0); if (c.cancelCrit) out.cancelCrit = true; }
+    if (c) { out.add = (out.add ?? 0) + (c.add ?? 0); if (c.cancelCrit) out.cancelCrit = true; if (c.d20 !== undefined) out.d20 = c.d20; }
   }
   return out;
 }
@@ -282,3 +287,17 @@ export function subAfterSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Ab
 /** True when a holder foils a spell just cast (Magic-User's Nemesis). */
 export const subSpellFails = (ctx: Ctx, s: CombatState, caster: Combatant, spell: Spell): boolean =>
   holders(s).some(([h, k]) => k.spellFails?.(ctx, s, h, caster, spell) ?? false);
+// ---------------------------------------------------------------- movement (Fighter)
+
+/**
+ * Fighter (Hold the Line, Vigilant Defender, Ferocious Charger, Grasping Arrow): every holder sees `mover` about to step from `from`
+ * to `to`. `oa` says whether this move can provoke opportunity attacks from a creature. Returns true when the mover must stop (a
+ * holder stopped it, or it dropped).
+ */
+export function subMoveStep(ctx: Ctx, s: CombatState, mover: Combatant, from: Pos, to: Pos, oa: (e: Combatant) => boolean): boolean {
+  for (const [h, k] of holders(s)) {
+    if (k.moveStep?.(ctx, s, h, mover, from, to, oa(h))) return true;
+    if (mover.dead || mover.hp <= 0) return true;
+  }
+  return false;
+}

@@ -37,9 +37,18 @@ export interface HitInfo {
 }
 
 export interface RollInfo { d20: number; total: number; ac: number; hit: boolean; crit: boolean }
-export interface RollChange { add?: number; cancelCrit?: boolean }
+export interface RollChange {
+  add?: number;
+  cancelCrit?: boolean;
+  /** Fighter (Runic Shield): the attacker rerolls the d20 and must use this new roll (crit and natural 1 follow the new roll). */
+  d20?: number;
+}
 
-export interface SaveInfo { dc: number; magic?: boolean; against: readonly string[]; label: string }
+export interface SaveInfo {
+  dc: number; magic?: boolean; against: readonly string[]; label: string;
+  /** Fighter (Bulwark of Force): origin of an area effect, when the save gets cover against it (SaveOptions.coverFrom). */
+  coverFrom?: Pos;
+}
 export interface SaveFail { add?: number; reroll?: boolean; note?: string }
 
 export interface SpellSaveChange {
@@ -203,6 +212,14 @@ export interface SubclassHooks {
    * make it fail and be wasted, with no effect. Called for every holder.
    */
   spellFails?(ctx: Ctx, s: CombatState, h: Combatant, caster: Combatant, spell: Spell): boolean;
+  // ---------------------------------------------------------------- movement (Fighter)
+  /**
+   * Fighter (Hold the Line, Vigilant Defender, Ferocious Charger, Grasping Arrow): `mover` is about to step from `from` into the
+   * adjacent cell `to` while walking (its own move or a reaction move; not teleports or pushes), after the ordinary opportunity
+   * attacks of that step. `provokes`: this move can provoke opportunity attacks from `h` (false when Disengaged). Called for every
+   * holder, the mover included. Return true to stop the mover where it stands (speed reduced to 0, knocked down).
+   */
+  moveStep?(ctx: Ctx, s: CombatState, h: Combatant, mover: Combatant, from: Pos, to: Pos, provokes: boolean): boolean | void;
 }
 
 export type SubclassModule = Record<string, SubclassHooks>;

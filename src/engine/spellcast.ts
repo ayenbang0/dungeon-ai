@@ -387,6 +387,8 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Com
   let critCancelled = false;
   const afterRoll = (): void => {
     const rc = subAfterRoll(ctx, s, caster, target, opt, { d20: d.kept, total, ac, hit, crit: d.kept === 20 });
+    // Runic Shield (Fighter): the attacker rerolls the d20 and uses the new roll.
+    if (rc.d20 !== undefined) { d = { kept: rc.d20, dice: [...d.dice, rc.d20] }; total = d.kept + opt.toHit; hit = d.kept === 20 || (d.kept !== 1 && total >= ac); }
     if (rc.add) { total += rc.add; hit = d.kept === 20 || (d.kept !== 1 && total >= ac); }
     if (rc.cancelCrit) critCancelled = true;
   };

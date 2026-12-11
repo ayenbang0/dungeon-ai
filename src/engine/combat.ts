@@ -31,7 +31,7 @@ import { endStarryForm, endSymbiotic, formsOnCondition, formsTurnStart, revertWi
 import {
   type SubInfo, subAfterDamage, subAfterRoll, subAttackMods, subBeforeRoll, subBuild, subDamageTaken, subDefend, subInitiative, subInitiativeAdvantage,
   subAttackOptions, subInfo, subOnDrop, subOnHit, subOnMiss, subPierces, subResists, subSaveAdvantage, subSaveDisadvantage, subSaveFail, subSaveMod, subShrugOff,
-  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells, subAttackWasted, subInspirationUsed, subAttackDamage, subAfterSave, subBeforeSave,
+  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells, subAttackWasted, subInspirationUsed, subAttackDamage, subAfterSave, subBeforeSave, subMoveStep,
 } from "./subclass/index.js";
 // Druid circles (subclass/druid.ts): movement triggers and attacks that miss before the roll.
 import { subAutoMiss, subMoved } from "./subclass/index.js";
@@ -880,7 +880,7 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
   if (vs.includes("poison") || vs.includes("poisoned")) { if (c.effects.includes("poison-resilience")) adv = true; }
   // Countercharm (PHB p.54): a performing bard's allies within 30 ft have advantage against being charmed or frightened.
   if (featureSaveAdvantage(s, c, vs)) adv = true;
-  const info = { dc, magic: opts.magic, against: vs, label };
+  const info = { dc, magic: opts.magic, against: vs, label, coverFrom: opts.coverFrom };
   if (subSaveAdvantage(s, c, ability, info)) adv = true;
   const disadv = Boolean(opts.disadvantage) || subSaveDisadvantage(s, c, ability, info);
   const mode = adv && !disadv ? "advantage" : disadv && !adv ? "disadvantage" : "normal";
@@ -1125,6 +1125,8 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
   let critCancelled = false;
   {
     const rc = subAfterRoll(ctx, s, attacker, target, opt, { d20: d.kept, total, ac, hit, crit: d.kept >= critMin });
+    // Runic Shield (Fighter): the attacker rerolls the d20 and uses the new roll.
+    if (rc.d20 !== undefined) { d = { kept: rc.d20, dice: [...d.dice, rc.d20] }; total = d.kept + mod; hit = d.kept >= critMin || (d.kept !== 1 && total >= ac); m.reasons.push("~d20 rerolled"); }
     if (rc.add) { mod += rc.add; total += rc.add; hit = d.kept >= critMin || (d.kept !== 1 && total >= ac); }
     if (rc.cancelCrit) critCancelled = true;
   }
@@ -1593,7 +1595,8 @@ export function endTurn(ctx: Ctx, s: CombatState): void {
 
 /** "victory" when every foe is dead; "defeat" when every party member is dead (permadeath: unconscious members may still be saved). */
 export function evaluateOutcome(s: CombatState): void {
-  if (s.combatants.filter((c) => c.side === "foes").every((c) => !alive(c))) s.over = "victory";
+  // A foe banished for a short while (Banishing Arrow, Fighter) comes back, so it still counts as being in the fight.
+  if (s.combatants.filter((c) => c.side === "foes").every((c) => !alive(c) && !(c.flags.includes("banished-returns") && !c.dead))) s.over = "victory";
   else if (s.combatants.filter((c) => c.side === "party").every((c) => c.dead || (c.hp <= 0 && !conscious(c) && c.stable && false))) s.over = "defeat";
   else if (s.combatants.filter((c) => c.side === "party").every((c) => c.dead || c.hp <= 0)) {
     // Everyone left is down: the fight is lost unless an unstable member could still be revived by a conscious ally (none exist).
@@ -1691,6 +1694,8 @@ function walk(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, o: WalkOptions)
       }
     }
     if (stopped) break;
+    // Subclass reactions to the step (Fighter: Hold the Line, Vigilant Defender, Ferocious Charger, Grasping Arrow).
+    if (subMoveStep(ctx, s, c, prev, cell, o.oa)) { stopped = c.dead || c.hp <= 0 ? "knocked down" : "held in place"; break; }
     if (terrainAt(s.env, cell) === "door-closed") { setTerrain(s.env, cell, "door-open"); log(s, `${c.name} opens a door.`, "move"); emitFx({ kind: "terrain", cells: [{ ...cell }], from: "door-closed", to: "door-open", cause: "door opens", seed: hashSeed(`door|${posKey(cell)}`) }); }
     const feet = enterFeet(s.env, cell, po) * mult;
     spent += feet;
