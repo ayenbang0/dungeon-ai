@@ -72,7 +72,17 @@ class Game:
             os.kill(self.pid, signal.SIGTERM)
         except ProcessLookupError:
             pass
+        # Wait up to 5 s for a clean exit, then kill it, so a game that ignores SIGTERM cannot hang the test.
+        end = time.time() + 5
+        while time.time() < end:
+            try:
+                if os.waitpid(self.pid, os.WNOHANG)[0] != 0:
+                    return
+            except ChildProcessError:
+                return
+            self.pump(0.1)
         try:
+            os.kill(self.pid, signal.SIGKILL)
             os.waitpid(self.pid, 0)
-        except ChildProcessError:
+        except (ProcessLookupError, ChildProcessError):
             pass
