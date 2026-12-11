@@ -35,6 +35,8 @@ import {
 } from "./subclass/index.js";
 // Druid circles (subclass/druid.ts): movement triggers and attacks that miss before the roll.
 import { subAutoMiss, subMoved } from "./subclass/index.js";
+// Rage endings reach the Barbarian subclass module (subclass/barbarian.ts).
+import { subRageEnd } from "./subclass/index.js";
 
 /** Catalogue kind whose bright and dim radii match `l` (falls back to a light spell). Pure. */
 export function lightKindOf(l: LightSource): LightKind {
@@ -730,6 +732,8 @@ export function endRage(s: CombatState, c: Combatant, why: string): void {
   c.effects = c.effects.filter((e) => !(e === "rage" || e.startsWith("rage:") || e.startsWith("rage-until:")));
   c.flags = c.flags.filter((f) => f !== "rage-kept");
   log(s, `${c.name}'s rage ends${why ? ` (${why})` : ""}.`, "condition");
+  // What lasts until the rage ends (subclass/barbarian.ts).
+  subRageEnd(s, c);
 }
 
 function dropToZero(s: CombatState, target: Combatant): void {

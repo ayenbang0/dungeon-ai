@@ -161,6 +161,13 @@ export interface SubclassHooks {
   /** Before the attack roll: return true and the attack automatically misses, with no roll (Druid: Nature's Sanctuary). Called for
    * every holder. */
   autoMiss?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): boolean;
+  // ---------------------------------------------------------------- rage (added for the Barbarian module, barbarian.ts)
+  /** Own-only. The holder has just entered its rage (features.ts "rage", rage tags already on): "when you rage" features such as
+   * Frenzy, Storm Aura, Wild Surge, Form of the Beast and Call the Hunt. */
+  rageStart?(ctx: Ctx, s: CombatState, h: Combatant): void;
+  /** Own-only. The holder's rage has just ended, for any reason (combat.ts endRage, features.ts "end-rage"): what lasts "until
+   * your rage ends" is cleaned up here (Frenzy's exhaustion, natural weapons, Mindless Rage's suspended conditions...). */
+  rageEnd?(s: CombatState, h: Combatant): void;
 }
 
 export type SubclassModule = Record<string, SubclassHooks>;

@@ -27,6 +27,8 @@ import { aiClassFeatures, classFeatureRows, classFeatureTargets, useClassFeature
 const need = (cond: boolean, msg: string): void => { if (!cond) throw new Error(msg); };
 
 import { subAiAfter, subAiBefore, subRows, subTargets, subUse } from "./subclass/index.js";
+// Rage start and end reach the Barbarian subclass module (subclass/barbarian.ts).
+import { subRageEnd, subRageStart } from "./subclass/index.js";
 export type FeatureCost = "action" | "bonus" | "free";
 /** "beast": the player picks a form (wildshape.ts beastOptions). */
 export type FeatureTarget = "none" | "ally" | "foe" | "point" | "beast";
@@ -175,12 +177,16 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
       if (c.concentration) endConcentration(s, c);
       log(s, `${c.name} flies into a rage!`, "condition");
       emitClassFx(s, c, "Rage", "rage");
+      // "When you rage" subclass features (Frenzy, Storm Aura, Wild Surge, Form of the Beast...): subclass/barbarian.ts.
+      subRageStart(ctx, s, c);
       return;
     }
     case "end-rage":
       pay();
       c.effects = c.effects.filter((e) => !(e === "rage" || e.startsWith("rage:") || e.startsWith("rage-until:")));
       log(s, `${c.name} calms down.`, "condition");
+      // What lasts until the rage ends (subclass/barbarian.ts).
+      subRageEnd(s, c);
       return;
     case "reckless": c.effects.push("reckless"); log(s, `${c.name} attacks recklessly.`, "info"); emitClassFx(s, c, "Reckless Attack", "buff"); return;
     case "off-hand": { pay(); resolveAttack(ctx, s, c, target as Combatant, offHand(c) as NonNullable<ReturnType<typeof offHand>>); return; }

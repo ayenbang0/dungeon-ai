@@ -240,3 +240,9 @@ export function subMoved(ctx: Ctx, s: CombatState, mover: Combatant, from: Pos):
 /** The attack automatically misses before it is rolled (Nature's Sanctuary). */
 export const subAutoMiss = (ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption): boolean =>
   holders(s).some(([h, k]) => k.autoMiss?.(ctx, s, h, attacker, target, opt) ?? false);
+// ---------------------------------------------------------------- rage (added for the Barbarian module, barbarian.ts)
+
+/** The combatant just entered its rage (features.ts "rage"). */
+export function subRageStart(ctx: Ctx, s: CombatState, c: Combatant): void { combatantHooks(c)?.rageStart?.(ctx, s, c); }
+/** The combatant's rage just ended (combat.ts endRage, features.ts "end-rage"). */
+export function subRageEnd(s: CombatState, c: Combatant): void { combatantHooks(c)?.rageEnd?.(s, c); }
