@@ -338,5 +338,15 @@ export function subRedirectAttack(ctx: Ctx, s: CombatState, attacker: Combatant,
   for (const [h, k] of holders(s)) { const t = k.redirectAttack?.(ctx, s, h, attacker, target, opt); if (t) return t; }
   return target;
 }
-/** True when damage cannot break `c`'s concentration right now (Focused Conjuration). */
+/** True when damage cannot break `c`'s concentration right now (Focused Conjuration, Grasping Tentacles). */
 export const subKeepConcentration = (ctx: Ctx, s: CombatState, c: Combatant, dmg: number): boolean => combatantHooks(c)?.keepConcentration?.(ctx, s, c, dmg) ?? false;
+// ---------------------------------------------------------------- added for the Warlock subclasses (warlock.ts)
+
+/** Lowest natural d20 that crits on this attack (20 unless a holder lowers it: Hexblade's Curse). */
+export function subCritRange(s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption): number {
+  let n = 20;
+  for (const [h, k] of holders(s)) { const r = k.critRange?.(s, h, attacker, target, opt); if (typeof r === "number") n = Math.min(n, r); }
+  return n;
+}
+/** After `c`'s own death saving throw (Defy Death). */
+export function subAfterDeathSave(ctx: Ctx, s: CombatState, c: Combatant, success: boolean, natural: number): void { combatantHooks(c)?.afterDeathSave?.(ctx, s, c, success, natural); }

@@ -31,7 +31,7 @@ import { endStarryForm, endSymbiotic, formsOnCondition, formsTurnStart, revertWi
 import {
   type SubInfo, subAfterDamage, subAfterRoll, subAttackMods, subBeforeRoll, subBuild, subDamageTaken, subDefend, subInitiative, subInitiativeAdvantage,
   subAttackOptions, subInfo, subOnDrop, subOnHit, subOnMiss, subPierces, subResists, subSaveAdvantage, subSaveDisadvantage, subSaveFail, subSaveMod, subShrugOff,
-  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells, subAttackWasted, subInspirationUsed, subAttackDamage, subAfterSave, subBeforeSave, subMoveStep, subInterceptDamage, subKeepConcentration, subPresetD20, subRedirectAttack,
+  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells, subAttackWasted, subInspirationUsed, subAttackDamage, subAfterSave, subBeforeSave, subMoveStep, subInterceptDamage, subKeepConcentration, subPresetD20, subRedirectAttack, subAfterDeathSave, subCritRange,
 } from "./subclass/index.js";
 // Druid circles (subclass/druid.ts): movement triggers and attacks that miss before the roll.
 import { subAutoMiss, subMoved } from "./subclass/index.js";
@@ -785,7 +785,8 @@ export function endConcentration(s: CombatState, c: Combatant, ended?: string): 
 }
 
 function concentrationCheck(ctx: Ctx, s: CombatState, c: Combatant, dmg: number): void {
-  // Focused Conjuration (PHB p.116): damage cannot break the wizard's concentration on a conjuration spell (subclass/wizard.ts).
+  // Focused Conjuration (PHB p.116, subclass/wizard.ts) and Grasping Tentacles (TCE p.73, warlock.ts): damage cannot break the
+  // holder's concentration right now. The hook logs why.
   if (subKeepConcentration(ctx, s, c, dmg)) return;
   const dc = Math.max(10, Math.floor(dmg / 2));
   // Starry Form, Dragon (TCE p.39): a d20 of 9 or lower on this save counts as 10.
@@ -1137,7 +1138,8 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
   let mod = opt.toHit + bless + subHit;
   let total = d.kept + mod;
   const ac = target.ac + COVER_AC[m.cover];
-  const critMin = opt.weapon ? Number(/^crit:(\d+)/.exec(attacker.effects.find((e) => e.startsWith("crit:")) ?? "")?.[1] ?? 20) : 20;
+  // Improved Critical (crit:N tags) for weapon attacks; Hexblade's Curse (subclass critRange) for any attack against the cursed creature.
+  const critMin = Math.min(opt.weapon ? Number(/^crit:(\d+)/.exec(attacker.effects.find((e) => e.startsWith("crit:")) ?? "")?.[1] ?? 20) : 20, subCritRange(s, attacker, target, opt));
   let hit = d.kept >= critMin || (d.kept !== 1 && total >= ac);
   // Subclass reactions once the d20 is known (Guided Strike, Cutting Words, Sentinel at Death's Door).
   let critCancelled = false;
@@ -1575,12 +1577,15 @@ function deathSave(ctx: Ctx, s: CombatState, c: Combatant): void {
   if (v === 20) {
     c.hp = 1; c.deathSaves = { success: 0, failure: 0 }; removeCondition(c, "unconscious");
     log(s, `${c.name} rolls a natural 20 and rises with 1 HP!`, "heal", [d20Event("death-save", `${c.name} death save`, r, 0, { outcome: "crit" })]);
+    // Subclass reactions to a successful death save (Defy Death).
+    subAfterDeathSave(ctx, s, c, true, v);
     return;
   }
   if (v === 1) { c.deathSaves.failure += 2; outcome = "fumble"; } else if (v >= 10) { c.deathSaves.success += 1; outcome = "success"; } else { c.deathSaves.failure += 1; outcome = "failure"; }
   log(s, `${c.name} death save: ${v} (successes ${c.deathSaves.success}, failures ${c.deathSaves.failure}).`, "death", [d20Event("death-save", `${c.name} death save`, r, 0, { against: { label: "DC", value: 10 }, outcome })]);
   if (c.deathSaves.failure >= 3) killCombatant(s, c, "dies");
   else if (c.deathSaves.success >= 3) { c.stable = true; log(s, `${c.name} stabilizes.`, "death"); }
+  if (!c.dead) subAfterDeathSave(ctx, s, c, v >= 10, v);
 }
 
 /** Ends the current turn: repeat saves and expiry for conditions, then advances to the next living combatant and begins its turn. */

@@ -245,8 +245,15 @@ export interface SubclassHooks {
   /** Wizard: an attack about to be made against `target` is made against another creature instead (Instinctive Charm). Called for
    * every holder, only for an attack that is legal against `target`; return the new target (it must be a legal target too). */
   redirectAttack?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): Combatant | undefined;
-  /** Wizard: damage cannot break the holder's concentration right now (Focused Conjuration). Own-only. */
+  /** Wizard, Warlock: damage cannot break the holder's concentration right now (Focused Conjuration, Grasping Tentacles). Own-only.
+   * The hook logs why when it returns true. */
   keepConcentration?(ctx: Ctx, s: CombatState, h: Combatant, dmg: number): boolean;
+  // ---------------------------------------------------------------- added for the Warlock subclasses (warlock.ts)
+  /** Lowest natural d20 that is a critical hit on this attack roll, weapon or spell (Hexblade's Curse: 19 against the cursed
+   * creature). Called for every holder; the lowest answer wins. Return nothing for no change. */
+  critRange?(s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): number | void;
+  /** Own-only: after the holder's own death saving throw; `success` for a roll of 10 or higher (Defy Death). */
+  afterDeathSave?(ctx: Ctx, s: CombatState, h: Combatant, success: boolean, natural: number): void;
 }
 
 /** Sorcerer: dice of a spell's damage part or healing roll (spellDice). */

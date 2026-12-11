@@ -24,7 +24,7 @@ import { castRangeFeet, carefulCount, empowerBudget, empowerRolls, extendedRound
 import { INVOCATION_SPELLS, TRANSMUTE_TYPES } from "./classOptions.js";
 import { breakShadows, consumeAttackTags, curseOn, eldritchBlastDice, eldritchBlastHit, optionCurseDamage, optionWhenHit } from "./classCombat.js";
 import { strokeOfLuck } from "./classFeatureCombat.js";
-import { subAfterCast, subAfterRoll, subAttackWasted, subCastKind, subHealing, subOnHit, subSpellDamage, subSpellMaxDamage, subSpellSave, subToHit, subWhenHit, subSpellFails, subBeforeRoll, subPresetD20, subRedirectAttack } from "./subclass/index.js";
+import { subAfterCast, subAfterRoll, subAttackWasted, subCastKind, subHealing, subOnHit, subSpellDamage, subSpellMaxDamage, subSpellSave, subToHit, subWhenHit, subSpellFails, subBeforeRoll, subPresetD20, subRedirectAttack, subCritRange } from "./subclass/index.js";
 // Added for the Sorcerer (subclass/sorcerer.ts): reactions before a spell attack roll and hooks on a spell's dice.
 import { subAttackMinD20, subSpellDice } from "./subclass/index.js";
 import { late as sorcererLate } from "./subclass/sorcerer/late.js";
@@ -393,6 +393,8 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, aimed: Comb
   subBeforeRoll(ctx, s, caster, target, opt, m);
   // Subclass bonuses to the attack roll (Sacred Weapon, Emboldening Bond...).
   opt.toHit += subToHit(ctx, s, caster, target, opt);
+  // Hexblade's Curse (XGtE p.55): any attack roll against the cursed creature crits on a 19 or 20 (subclass critRange).
+  const critMin = subCritRange(s, caster, target, opt);
   const mode = m.advantage && !m.disadvantage ? "advantage" : m.disadvantage && !m.advantage ? "disadvantage" : "normal";
   // Added for the Sorcerer: a d20 of 9 or lower counts as a 10 (Trance of Order).
   const floorD20 = (r: { kept: number; dice: readonly number[] }): { kept: number; dice: readonly number[] } => { const min = subAttackMinD20(s, caster, target, opt); return min > 0 && r.kept < min ? { ...r, kept: min } : r; };
@@ -401,19 +403,19 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, aimed: Comb
   let d: { kept: number; dice: readonly number[] } = floorD20(preset !== undefined ? { kept: preset, dice: [preset] } : rollD20(ctx.rng, mode));
   let total = d.kept + opt.toHit;
   const ac = target.ac + COVER_AC[m.cover];
-  let hit = d.kept === 20 || (d.kept !== 1 && total >= ac);
+  let hit = d.kept >= critMin || (d.kept !== 1 && total >= ac);
   let critCancelled = false;
   const afterRoll = (): void => {
-    const rc = subAfterRoll(ctx, s, caster, target, opt, { d20: d.kept, total, ac, hit, crit: d.kept === 20 });
+    const rc = subAfterRoll(ctx, s, caster, target, opt, { d20: d.kept, total, ac, hit, crit: d.kept >= critMin });
     // Runic Shield (Fighter): the attacker rerolls the d20 and uses the new roll.
-    if (rc.d20 !== undefined) { d = { kept: rc.d20, dice: [...d.dice, rc.d20] }; total = d.kept + opt.toHit; hit = d.kept === 20 || (d.kept !== 1 && total >= ac); }
-    if (rc.add) { total += rc.add; hit = d.kept === 20 || (d.kept !== 1 && total >= ac); }
+    if (rc.d20 !== undefined) { d = { kept: rc.d20, dice: [...d.dice, rc.d20] }; total = d.kept + opt.toHit; hit = d.kept >= critMin || (d.kept !== 1 && total >= ac); }
+    if (rc.add) { total += rc.add; hit = d.kept >= critMin || (d.kept !== 1 && total >= ac); }
     if (rc.cancelCrit) critCancelled = true;
   };
   afterRoll();
   const evOf = (): RollEvent => ({
     kind: "attack", label: `${caster.name} → ${target.name} (${spell.name})`, sides: 20, dice: [...d.dice], kept: [d.kept], modifier: opt.toHit, total,
-    against: { label: "AC", value: ac }, outcome: d.kept === 20 ? "crit" : d.kept === 1 ? "fumble" : hit ? "hit" : "miss", ...(mode !== "normal" ? { mode } : {}),
+    against: { label: "AC", value: ac }, outcome: d.kept >= critMin ? "crit" : d.kept === 1 ? "fumble" : hit ? "hit" : "miss", ...(mode !== "normal" ? { mode } : {}),
   });
   if (!hit && mc.seeking && sorceryPoints(caster) >= 2) {
     // Seeking Spell (Tasha's p.66): after a miss, spend 2 sorcery points to reroll the d20 and use the new roll; once per casting.
@@ -422,13 +424,13 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, aimed: Comb
     mc.seeking = false;
     d = floorD20(rollD20(ctx.rng));
     total = d.kept + opt.toHit;
-    hit = d.kept === 20 || (d.kept !== 1 && total >= ac);
+    hit = d.kept >= critMin || (d.kept !== 1 && total >= ac);
     afterRoll();
   }
   // Stroke of Luck (PHB p.96): a miss becomes a hit, once per short rest.
   const lucky = !hit && strokeOfLuck(s, caster, target);
   if (lucky) hit = true;
-  const crit = !critCancelled && (d.kept === 20 || (hit && m.autoCrit));
+  const crit = !critCancelled && (d.kept >= critMin || (hit && m.autoCrit));
   delete caster.hiddenStealth;
   log(s, `${caster.name} casts ${spell.name} at ${target.name}: ${total} vs AC ${ac} — ${hit ? (crit ? "CRITICAL HIT" : "hit") : "miss"}${lucky ? " (Stroke of Luck)" : ""}.`, hit ? "hit" : "miss", [evOf()]);
   let damage = 0;
@@ -540,7 +542,8 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
   if (spell.concentration && caster.concentration) endConcentration(s, caster);
   const upcast = slotUsed !== null && slotUsed > spell.level ? ` at level ${slotUsed}` : "";
   const metaNote = chosen.length > 0 ? ` (${chosen.map((n) => n === "Transmuted Spell" && req.transmute ? `${n}: ${req.transmute}` : n).join(", ")}${points > 0 ? `; ${points} sorcery point${points > 1 ? "s" : ""}` : ""})` : "";
-  const grantNote = grant ? ` via ${grantSource(caster, spell)}` : "";
+  // A subclass grant has no invocation behind it (Grasping Tentacles, warlock.ts): its pool names it.
+  const grantNote = grant ? ` via ${grantSource(caster, spell) || grant.pool || "a feature"}` : "";
   log(s, `${caster.name} casts ${spell.name}${upcast}${grantNote}${metaNote}.`, "spell");
   // A reaction that foils the spell once cast (Monster Slayer's Magic-User's Nemesis, subclass/ranger.ts): action and slot are wasted.
   if (subSpellFails(ctx, s, caster, spell)) return { spell: spell.name, slotUsed, affected: [], narrativeOnly: false };
