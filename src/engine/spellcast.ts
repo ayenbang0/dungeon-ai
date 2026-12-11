@@ -25,6 +25,16 @@ import { INVOCATION_SPELLS, TRANSMUTE_TYPES } from "./classOptions.js";
 import { breakShadows, consumeAttackTags, curseOn, eldritchBlastDice, eldritchBlastHit, optionCurseDamage, optionWhenHit } from "./classCombat.js";
 import { strokeOfLuck } from "./classFeatureCombat.js";
 import { subAfterCast, subAfterRoll, subAttackWasted, subCastKind, subHealing, subOnHit, subSpellDamage, subSpellMaxDamage, subSpellSave, subToHit, subWhenHit, subSpellFails, subBeforeRoll } from "./subclass/index.js";
+// Added for the Sorcerer (subclass/sorcerer.ts): reactions before a spell attack roll and hooks on a spell's dice.
+import { subAttackMinD20, subSpellDice } from "./subclass/index.js";
+import { late as sorcererLate } from "./subclass/sorcerer/late.js";
+import type { DamageOptions } from "./combat.js";
+
+/** Sorcerer: lets the subclass spellDice hooks see (and change) a spell's damage dice after any earlier reroll (Empowered Spell). */
+function withSpellDice(ctx: Ctx, s: CombatState, caster: Combatant, spell: Spell, target: Combatant, parts: readonly DamagePart[], o: DamageOptions): DamageOptions {
+  const prev = o.rerollDice;
+  return { ...o, rerollDice: (rolls, sides, i) => subSpellDice(ctx, s, caster, spell, { kind: "damage", rolls: prev ? prev(rolls, sides, i) : rolls, sides, target, type: parts[i]?.type }) };
+}
 
 export interface CastRequest {
   spell: string;
@@ -282,7 +292,7 @@ function castMultiProjectile(ctx: Ctx, s: CombatState, caster: Combatant, spell:
     if (!alive(t)) continue;
     if (spec.autoHit) {
       log(s, `${caster.name}'s dart strikes ${t.name}.`, "spell");
-      rollAndApplyDamage(ctx, s, caster, t, [{ dice: spec.dice, type }], false, true, spell.name, empowerOpt(ctx, mc));
+      rollAndApplyDamage(ctx, s, caster, t, [{ dice: spec.dice, type }], false, true, spell.name, withSpellDice(ctx, s, caster, spell, t, [{ dice: spec.dice, type }], empowerOpt(ctx, mc)));
     } else castAttackRoll(ctx, s, caster, t, spell, [{ dice: spec.dice, type }], mc);
   }
   return true;
@@ -377,12 +387,14 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Com
   if (wasted) { log(s, `${caster.name}'s ${spell.name} attack on ${target.name} is wasted (${wasted}).`, "miss"); return false; }
   const m = attackModifiers(s, caster, target, opt);
   consumeAttackTags(caster, target);
-  // Subclass reactions before the roll apply to spell attacks too (Warding Flare, Cleric).
+  // Subclass reactions before the roll apply to spell attacks too (Warding Flare, Restore Balance, Trance of Order).
   subBeforeRoll(ctx, s, caster, target, opt, m);
   // Subclass bonuses to the attack roll (Sacred Weapon, Emboldening Bond...).
   opt.toHit += subToHit(ctx, s, caster, target, opt);
   const mode = m.advantage && !m.disadvantage ? "advantage" : m.disadvantage && !m.advantage ? "disadvantage" : "normal";
-  let d = rollD20(ctx.rng, mode);
+  // Added for the Sorcerer: a d20 of 9 or lower counts as a 10 (Trance of Order).
+  const floorD20 = (r: { kept: number; dice: readonly number[] }): { kept: number; dice: readonly number[] } => { const min = subAttackMinD20(s, caster, target, opt); return min > 0 && r.kept < min ? { ...r, kept: min } : r; };
+  let d = floorD20(rollD20(ctx.rng, mode));
   let total = d.kept + opt.toHit;
   const ac = target.ac + COVER_AC[m.cover];
   let hit = d.kept === 20 || (d.kept !== 1 && total >= ac);
@@ -404,7 +416,7 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Com
     log(s, `${caster.name} casts ${spell.name} at ${target.name}: ${total} vs AC ${ac} — miss. Seeking Spell rerolls (2 sorcery points).`, "miss", [evOf()]);
     caster.uses["feat:Sorcery Points"] = sorceryPoints(caster) - 2;
     mc.seeking = false;
-    d = rollD20(ctx.rng);
+    d = floorD20(rollD20(ctx.rng));
     total = d.kept + opt.toHit;
     hit = d.kept === 20 || (d.kept !== 1 && total >= ac);
     afterRoll();
@@ -422,7 +434,7 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Com
     const dealt = bonus > 0 ? parts.map((p, i) => (i === 0 ? { ...p, dice: `${p.dice}+${bonus}` } : p)) : parts;
     const o = empowerOpt(ctx, mc);
     if (subSpellMaxDamage(ctx, s, caster, spell, parts[0]?.type ?? "")) o.rerollDice = (rolls, sides) => rolls.map(() => sides);
-    damage = rollAndApplyDamage(ctx, s, caster, target, dealt, crit, true, spell.name, o);
+    damage = rollAndApplyDamage(ctx, s, caster, target, dealt, crit, true, spell.name, withSpellDice(ctx, s, caster, spell, target, dealt, o));
   }
   // Hex (PHB p.251) adds to any attack that hits; Rebuke of the Talisman (XGtE p.57) answers any attack that hits its wearer.
   if (hit && alive(target)) optionCurseDamage(ctx, s, caster, target, opt, crit);
@@ -587,7 +599,13 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
       // Destructive Wrath (PHB p.62) and the like: maximum damage instead of rolling.
       if (subSpellMaxDamage(ctx, s, caster, spell, p.type) && r.rolls.length > 0) {
         const sides = parseDice(p.dice).sides;
-        const rolls = r.rolls.map(() => sides);
+        const rolls = subSpellDice(ctx, s, caster, spell, { kind: "damage", rolls: r.rolls.map(() => sides), sides, type: p.type });
+        return { type: p.type, total: { ...r, rolls, total: rolls.reduce((a, b) => a + b, 0) + r.modifier } };
+      }
+      // Subclass dice hooks (Spell Bombardment: added for the Sorcerer).
+      const sides = parseDice(p.dice).sides;
+      if (sides > 0 && r.rolls.length > 0) {
+        const rolls = subSpellDice(ctx, s, caster, spell, { kind: "damage", rolls: r.rolls, sides, type: p.type });
         return { type: p.type, total: { ...r, rolls, total: rolls.reduce((a, b) => a + b, 0) + r.modifier } };
       }
       return { type: p.type, total: r };
@@ -629,7 +647,11 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
       const sh = subHealing(ctx, s, caster, spell, t, slotLevel);
       const rolled = roll(healDice, ctx.rng);
       const maxRolls = sh.max ? rolled.rolls.map(() => parseDice(healDice).sides) : undefined;
-      const r = maxRolls ? { ...rolled, rolls: maxRolls, total: maxRolls.reduce((a, b) => a + b, 0) + rolled.modifier } : rolled;
+      const r0 = maxRolls ? { ...rolled, rolls: maxRolls, total: maxRolls.reduce((a, b) => a + b, 0) + rolled.modifier } : rolled;
+      // Subclass dice hooks on healing (Empowered Healing: added for the Sorcerer).
+      const hSides = parseDice(healDice).sides;
+      const hRolls = hSides > 0 && r0.rolls.length > 0 ? subSpellDice(ctx, s, caster, spell, { kind: "healing", rolls: r0.rolls, sides: hSides, target: t }) : r0.rolls;
+      const r = { ...r0, rolls: hRolls, total: hRolls.reduce((a, b) => a + b, 0) + r0.modifier };
       const amount = r.total + mod + sh.add;
       const sides = parseDice(healDice).sides;
       log(s, `${spell.name} restores ${amount} HP to ${t.name}.`, "heal", sides > 0 ? [{ kind: "damage", label: `${spell.name} healing`, sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier + mod, total: amount, outcome: "info" }] : undefined);
@@ -690,3 +712,5 @@ export function castableSpells(ctx: Ctx, caster: Combatant): { name: string; lev
   return out.sort((a, b) => a.level - b.level || a.name.localeCompare(b.name));
 }
 
+// Added for the Sorcerer: hooks that cast spells (Psionic Sorcery, Eyes of the Dark) reach castSpell through this (subclass/sorcerer/late.ts).
+sorcererLate.castSpell = castSpell as (...args: never[]) => unknown;

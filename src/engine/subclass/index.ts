@@ -12,7 +12,7 @@ import type { Pool } from "../featureRules.js";
 import type { Pos } from "../environment.js";
 import type { FeatureRow } from "../features.js";
 import type {
-  Aim, CastInfo, DamageInfo, HitInfo, InspirationUse, RollChange, RollInfo, SaveFail, SaveInfo, SpellSaveChange, SubclassHooks, SubclassModule, SubInfo, TryUse, Usable, Why,
+  Aim, CastInfo, DamageInfo, HitInfo, InspirationUse, RollChange, RollInfo, SaveFail, SaveInfo, SpellSaveChange, SubclassHooks, SubclassModule, SubInfo, TryUse, Usable, Why, SpellDiceRoll,
 } from "./hooks.js";
 import { artificer } from "./artificer.js";
 import { barbarian } from "./barbarian.js";
@@ -305,3 +305,23 @@ export function subMoveStep(ctx: Ctx, s: CombatState, mover: Combatant, from: Po
 /** Cleric (Protective Bond): another creature takes this damage instead of `target`. True when a holder intercepted it. */
 export const subInterceptDamage = (ctx: Ctx, s: CombatState, target: Combatant, amount: number, type: string, info: DamageInfo): boolean =>
   holders(s).some(([h, k]) => k.interceptDamage?.(ctx, s, h, target, amount, type, info) ?? false);
+// ---------------------------------------------------------------- added for the Sorcerer (subclass/sorcerer.ts)
+
+/** Sorcerer: the dice of a spell's damage part or healing roll after every holder's spellDice hook (Empowered Healing, Spell Bombardment). */
+export function subSpellDice(ctx: Ctx, s: CombatState, caster: Combatant, spell: Spell, r: SpellDiceRoll): number[] {
+  let rolls = [...r.rolls];
+  for (const [h, k] of holders(s)) { const out = k.spellDice?.(ctx, s, h, caster, spell, { ...r, rolls }); if (out) rolls = [...out]; }
+  return rolls;
+}
+/** Sorcerer: the lowest d20 a saving throw of `c` can count as (0 when no holder sets one; Trance of Order). */
+export function subSaveMinD20(s: CombatState, c: Combatant, ability: Ability, info: SaveInfo): number {
+  let n = 0;
+  for (const [h, k] of holders(s)) n = Math.max(n, k.saveMinD20?.(s, h, c, ability, info) ?? 0);
+  return n;
+}
+/** Sorcerer: the lowest d20 an attack roll of `attacker` can count as (0 when no holder sets one; Trance of Order). */
+export function subAttackMinD20(s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption): number {
+  let n = 0;
+  for (const [h, k] of holders(s)) n = Math.max(n, k.attackMinD20?.(s, h, attacker, target, opt) ?? 0);
+  return n;
+}

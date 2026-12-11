@@ -37,6 +37,8 @@ import {
 import { subAutoMiss, subMoved } from "./subclass/index.js";
 // Rage endings reach the Barbarian subclass module (subclass/barbarian.ts).
 import { subRageEnd } from "./subclass/index.js";
+// Added for the Sorcerer (subclass/sorcerer.ts).
+import { subAttackMinD20, subSaveMinD20 } from "./subclass/index.js";
 
 /** Catalogue kind whose bright and dim radii match `l` (falls back to a light spell). Pure. */
 export function lightKindOf(l: LightSource): LightKind {
@@ -886,11 +888,13 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
   if (subSaveAdvantage(s, c, ability, info)) adv = true;
   const disadv = Boolean(opts.disadvantage) || subSaveDisadvantage(s, c, ability, info);
   const mode = adv && !disadv ? "advantage" : disadv && !adv ? "disadvantage" : "normal";
+  // Sorcerer (subclass/sorcerer.ts): Trance of Order (TCE p.69) counts a d20 of 9 or lower on the sorcerer's saves as 10.
+  const minD20 = Math.max(opts.minD20 ?? 0, subSaveMinD20(s, c, ability, info));
   const once = (): { d: ReturnType<typeof rollD20>; lucky: boolean } => {
     let d = rollD20(ctx.rng, mode);
     let lucky = false;
     if (d.kept === 1 && c.effects.includes("lucky")) { const re = rollD20(ctx.rng); d = { kept: re.kept, dice: [...d.dice, ...re.dice] }; lucky = true; }
-    if (opts.minD20 !== undefined && d.kept < opts.minD20) d = { ...d, kept: opts.minD20 };
+    if (minD20 > 0 && d.kept < minD20) d = { ...d, kept: minD20 };
     return { d, lucky };
   };
   const bless = c.effects.some((e) => e.startsWith("bless")) ? roll("1d4", ctx.rng).total : 0;
@@ -1115,6 +1119,8 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
   const mode = m.advantage && !m.disadvantage ? "advantage" : m.disadvantage && !m.advantage ? "disadvantage" : "normal";
   let d = rollD20(ctx.rng, mode);
   if (d.kept === 1 && attacker.effects.includes("lucky")) { const re = rollD20(ctx.rng); d = { kept: re.kept, dice: [...d.dice, ...re.dice] }; m.reasons.push("+Lucky reroll"); }
+  // Added for the Sorcerer: a d20 of 9 or lower counts as a 10 (Trance of Order).
+  { const minA = subAttackMinD20(s, attacker, target, opt); if (minA > 0 && d.kept < minA) d = { ...d, kept: minA }; }
   const bless = attacker.effects.some((e) => e.startsWith("bless")) ? roll("1d4", ctx.rng).total : 0;
   // Subclass bonuses decided before the roll (Sacred Weapon, Emboldening Bond...).
   const subHit = subToHit(ctx, s, attacker, target, opt);

@@ -227,7 +227,21 @@ export interface SubclassHooks {
    * itself (with applyDamage) and the target takes none. Called for every holder; the first that returns true wins.
    */
   interceptDamage?(ctx: Ctx, s: CombatState, h: Combatant, target: Combatant, amount: number, type: string, info: DamageInfo): boolean;
+  // ---------------------------------------------------------------- added for the Sorcerer (subclass/sorcerer.ts)
+  /**
+   * Sorcerer: the dice just rolled for a spell's damage or healing (one damage part, or the healing roll), before they are totalled.
+   * Return the dice to keep: rerolled dice (Empowered Healing), or one more die appended (Spell Bombardment). Called for every holder,
+   * each seeing the dice as left by the ones before it. A save spell rolls its damage once for every target (`target` absent then).
+   */
+  spellDice?(ctx: Ctx, s: CombatState, h: Combatant, caster: Combatant, spell: Spell, roll: SpellDiceRoll): number[] | void;
+  /** Sorcerer: a d20 below this number counts as this number on a saving throw of `c` (Trance of Order). Called for every holder. */
+  saveMinD20?(s: CombatState, h: Combatant, c: Combatant, ability: Ability, info: SaveInfo): number | void;
+  /** Sorcerer: a d20 below this number counts as this number on an attack roll of `attacker` (Trance of Order). Called for every holder. */
+  attackMinD20?(s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): number | void;
 }
+
+/** Sorcerer: dice of a spell's damage part or healing roll (spellDice). */
+export interface SpellDiceRoll { kind: "damage" | "healing"; rolls: readonly number[]; sides: number; target?: Combatant; type?: string }
 
 export type SubclassModule = Record<string, SubclassHooks>;
 
