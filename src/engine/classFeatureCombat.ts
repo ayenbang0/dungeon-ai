@@ -17,6 +17,8 @@ import type { FeatureRow } from "./features.js";
 import { emitFx } from "./fx.js";
 import { hashSeed } from "./rng.js";
 import { abilityMod } from "./tables.js";
+// Elegant Maneuver (subclass/rogue.ts).
+import { subCheckAdvantage } from "./subclass/index.js";
 
 const tag = (c: Combatant, prefix: string): string | undefined => c.effects.find((e) => e.startsWith(prefix))?.slice(prefix.length);
 const left = (c: Combatant, pool: string): number => c.uses[`feat:${pool}`] ?? 0;
@@ -41,8 +43,9 @@ const SKILL_ABILITY: Record<string, "str" | "dex"> = { athletics: "str", acrobat
 function checkRoll(ctx: Ctx, s: CombatState, c: Combatant, skills: readonly string[]): { total: number; skill: string; d20: number; note: string } {
   const skill = [...skills].sort((a, b) => (c.skills[b] ?? 0) - (c.skills[a] ?? 0))[0] as string;
   const ab = SKILL_ABILITY[skill];
-  // Giant's Might (Fighter, TCE p.45) carries "adv:str-checks": advantage on Strength checks, like rage.
-  const adv = ab === "str" && (isRaging(c) || c.effects.includes("adv:str-checks"));
+  // Giant's Might (Fighter, TCE p.45) carries "adv:str-checks": advantage on Strength checks, like rage. Elegant Maneuver (SCAG
+  // p.136): advantage on the next Acrobatics or Athletics check this turn (subclass/rogue.ts).
+  const adv = (ab === "str" && (isRaging(c) || c.effects.includes("adv:str-checks"))) || subCheckAdvantage(s, c, skill);
   const dis = c.exhaustion >= 1 || (ab !== undefined && c.effects.some((e) => e.startsWith(`hexcheck:${ab}@`)));
   const d = rollD20(ctx.rng, adv && !dis ? "advantage" : dis && !adv ? "disadvantage" : "normal");
   let kept = d.kept;

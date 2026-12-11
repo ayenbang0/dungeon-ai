@@ -623,7 +623,7 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
       const sc = subSpellSave(ctx, s, caster, spell, t);
       if (mc.careful.has(t.id) || sc.autoSuccess) {
         // Careful Spell (PHB p.102) and Sculpt Spells (PHB p.117): the chosen creature automatically succeeds on its saving throw.
-        log(s, `${t.name} is shielded by ${mc.careful.has(t.id) ? "Careful Spell" : "the caster's sculpting"} and automatically succeeds on the save.`, "spell");
+        log(s, `${t.name} is shielded by ${mc.careful.has(t.id) ? "Careful Spell" : sc.note ?? "the caster's sculpting"} and automatically succeeds on the save.`, "spell");
         r = { success: true };
       } else r = rollSave(ctx, s, t, m.save as Ability, dc, { magic: true, coverFrom: targeting.area ? targeting.origin : undefined, label: `${t.name} ${(m.save as string).toUpperCase()} save vs ${spell.name}`, against: [...(cond ? [cond] : []), ...rolled.map((d) => d.type)], ...(mc.heightened === t.id || sc.disadvantage ? { disadvantage: true } : {}) });
       affected.push(t.id);

@@ -60,6 +60,8 @@ export interface SpellSaveChange {
   halfOnSuccess?: boolean;
   /** The target saves with disadvantage (Magical Ambush, Eldritch Strike, Corona of Light). */
   disadvantage?: boolean;
+  /** Rogue (Spell Thief): what shields the target, for the log line of an automatic success. */
+  note?: string;
 }
 
 export interface CastInfo { slotLevel: number; targets: readonly Combatant[]; kind: "action" | "bonus" | "reaction"; slotUsed: number | null }
@@ -242,7 +244,7 @@ export interface SubclassHooks {
   /** Wizard: the d20 of an attack roll or saving throw, set before it is rolled (Portent; Illusory Self's automatic miss sets a 1).
    * Called for every holder before `roller` rolls; the first number returned is the d20 (no advantage or disadvantage, no Lucky). */
   presetD20?(ctx: Ctx, s: CombatState, h: Combatant, roller: Combatant, r: PresetRoll): number | undefined;
-  /** Wizard: an attack about to be made against `target` is made against another creature instead (Instinctive Charm). Called for
+  /** Wizard: an attack about to be made against `target` is made against another creature instead (Instinctive Charm; Rogue: Misdirection, the holder paying its own reaction). Called for
    * every holder, only for an attack that is legal against `target`; return the new target (it must be a legal target too). */
   redirectAttack?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): Combatant | undefined;
   /** Wizard, Warlock: damage cannot break the holder's concentration right now (Focused Conjuration, Grasping Tentacles). Own-only.
@@ -254,6 +256,21 @@ export interface SubclassHooks {
   critRange?(s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): number | void;
   /** Own-only: after the holder's own death saving throw; `success` for a roll of 10 or higher (Defy Death). */
   afterDeathSave?(ctx: Ctx, s: CombatState, h: Combatant, success: boolean, natural: number): void;
+  // ---------------------------------------------------------------- added for the Rogue subclasses (rogue.ts)
+  /**
+   * Rogue, own-only: the holder's Sneak Attack (combat.ts sneakAttack) on a finesse or ranged weapon hit without disadvantage.
+   * `allow`: it applies without advantage or an ally next to the target (Rakish Audacity, Insightful Fighting); `dice`: extra d6s
+   * rolled with it (Eye for Weakness).
+   */
+  sneakAttack?(s: CombatState, h: Combatant, target: Combatant, opt: AttackOption, mode: "normal" | "advantage" | "disadvantage"): { allow?: boolean; dice?: number } | void;
+  /** Rogue, own-only: right after the holder dealt its Sneak Attack damage to `target` (Wails from the Grave, Rend Mind, Sudden Strike). */
+  afterSneakAttack?(ctx: Ctx, s: CombatState, h: Combatant, target: Combatant, opt: AttackOption, info: { crit: boolean; dealt: number }): void;
+  /** Rogue, every holder: true keeps `enemy` from making an opportunity attack against `mover` (Fancy Footwork, Panache). */
+  blocksOpportunity?(s: CombatState, h: Combatant, enemy: Combatant, mover: Combatant): boolean;
+  /** Rogue, own-only: the holder's Stealth check to Hide has advantage (Supreme Sneak). */
+  stealthAdvantage?(s: CombatState, h: Combatant): boolean;
+  /** Rogue, own-only: the holder's check in a contest (grapple, escape) with `skill` has advantage (Elegant Maneuver); may use the effect up. */
+  checkAdvantage?(s: CombatState, h: Combatant, skill: string): boolean;
 }
 
 /** Sorcerer: dice of a spell's damage part or healing roll (spellDice). */

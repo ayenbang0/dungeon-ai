@@ -202,6 +202,7 @@ export function subSpellSave(ctx: Ctx, s: CombatState, caster: Combatant, spell:
     if (r.noneOnSuccess) out.noneOnSuccess = true;
     if (r.halfOnSuccess) out.halfOnSuccess = true;
     if (r.disadvantage) out.disadvantage = true;
+    if (r.note && !out.note) out.note = r.note;
   }
   return out;
 }
@@ -350,3 +351,17 @@ export function subCritRange(s: CombatState, attacker: Combatant, target: Combat
 }
 /** After `c`'s own death saving throw (Defy Death). */
 export function subAfterDeathSave(ctx: Ctx, s: CombatState, c: Combatant, success: boolean, natural: number): void { combatantHooks(c)?.afterDeathSave?.(ctx, s, c, success, natural); }
+// ---------------------------------------------------------------- added for the Rogue subclasses (rogue.ts)
+
+/** The attacker's subclass rules for its Sneak Attack: allowed without advantage or an adjacent ally, and extra d6s. */
+export function subSneakAttack(s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption, mode: "normal" | "advantage" | "disadvantage"): { allow: boolean; dice: number } {
+  const r = combatantHooks(attacker)?.sneakAttack?.(s, attacker, target, opt, mode);
+  return { allow: Boolean(r?.allow), dice: r?.dice ?? 0 };
+}
+export function subAfterSneakAttack(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption, info: { crit: boolean; dealt: number }): void {
+  combatantHooks(attacker)?.afterSneakAttack?.(ctx, s, attacker, target, opt, info);
+}
+/** True when some holder keeps `enemy` from making an opportunity attack against `mover`. */
+export const subBlocksOpportunity = (s: CombatState, enemy: Combatant, mover: Combatant): boolean => holders(s).some(([h, k]) => k.blocksOpportunity?.(s, h, enemy, mover) ?? false);
+export const subStealthAdvantage = (s: CombatState, c: Combatant): boolean => combatantHooks(c)?.stealthAdvantage?.(s, c) ?? false;
+export const subCheckAdvantage = (s: CombatState, c: Combatant, skill: string): boolean => combatantHooks(c)?.checkAdvantage?.(s, c, skill) ?? false;

@@ -39,6 +39,8 @@ import { subAutoMiss, subMoved } from "./subclass/index.js";
 import { subRageEnd } from "./subclass/index.js";
 // Added for the Sorcerer (subclass/sorcerer.ts).
 import { subAttackMinD20, subSaveMinD20 } from "./subclass/index.js";
+// Rogue subclass rules (subclass/rogue.ts): Sneak Attack, opportunity attacks, Misdirection, Supreme Sneak.
+import { subAfterSneakAttack, subBlocksOpportunity, subSneakAttack, subStealthAdvantage } from "./subclass/index.js";
 
 /** Catalogue kind whose bright and dim radii match `l` (falls back to a light spell). Pure. */
 export function lightKindOf(l: LightSource): LightKind {
@@ -136,7 +138,11 @@ export interface Combatant {
   dead: boolean;
   stable: boolean;
   initiative: number;
-  turn: { action: boolean; bonus: boolean; reaction: boolean; movement: number; dodging: boolean; disengaged: boolean; helpedBy?: string };
+  turn: {
+    action: boolean; bonus: boolean; reaction: boolean; movement: number; dodging: boolean; disengaged: boolean; helpedBy?: string;
+    /** Feet of movement spent on this turn (Supreme Sneak). */
+    moved?: number;
+  };
   attacks: AttackOption[];
   /** Remaining uses of limited abilities ("recharge:<name>", "day:<spell>", "legendary", "legendaryResistance"). */
   uses: Record<string, number>;
@@ -1083,7 +1089,8 @@ export function rollAndApplyDamage(ctx: Ctx, s: CombatState, attacker: Combatant
  * Nat 1 always misses; nat 20 always hits and crits. Cover raises AC; attacking from hiding grants advantage and reveals the attacker.
  */
 export function resolveAttack(ctx: Ctx, s: CombatState, attacker: Combatant, aimed: Combatant, opt: AttackOption): AttackResult {
-  // Instinctive Charm (PHB p.118) may divert a legal attack to another creature (subclass/wizard.ts).
+  // Instinctive Charm (PHB p.118, subclass/wizard.ts) and Misdirection (SCAG p.136, subclass/rogue.ts) may divert a legal attack to
+  // another creature.
   const target = opt.kind === "attack" && attackBlockedReason(s, attacker, aimed, opt) === null ? subRedirectAttack(ctx, s, attacker, aimed, opt) : aimed;
   const result = resolveAttackRoll(ctx, s, attacker, target, opt);
   const down = target.dead || (target.kind === "monster" && target.hp <= 0);
@@ -1461,8 +1468,11 @@ function sneakAttack(ctx: Ctx, s: CombatState, attacker: Combatant, target: Comb
   if (!(opt.finesse || (opt.ranged && !opt.melee) || (opt.ranged && opt.weapon))) return 0;
   if (mode === "disadvantage") return 0;
   const ally = alliesOf(s, attacker).some((a) => conscious(a) && distance(a.pos, target.pos) <= 5 && !isIncapacitated(a));
-  if (!(mode === "advantage" || ally)) return 0;
-  const dice = attacker.effects.find((e) => e.startsWith("sneak:"))?.split(":")[1] ?? "1d6";
+  // Subclass Sneak Attack rules (Rakish Audacity, Insightful Fighting, Eye for Weakness: subclass/rogue.ts).
+  const sub = subSneakAttack(s, attacker, target, opt, mode);
+  if (!(mode === "advantage" || ally || sub.allow)) return 0;
+  const base = attacker.effects.find((e) => e.startsWith("sneak:"))?.split(":")[1] ?? "1d6";
+  const dice = sub.dice > 0 ? `${parseDice(base).count + sub.dice}d${parseDice(base).sides}` : base;
   attacker.flags.push("sneak-used");
   const expr = crit ? critDice(dice) : dice;
   const r = roll(expr, ctx.rng);
@@ -1470,6 +1480,7 @@ function sneakAttack(ctx: Ctx, s: CombatState, attacker: Combatant, target: Comb
   log(s, `${attacker.name} lands a Sneak Attack for ${amount}!`, "hit", [{ kind: "damage", label: "Sneak Attack", sides: parseDice(expr).sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier, total: r.total, outcome: "crit" }]);
   const dealt = applyDamage(ctx, s, target, amount, opt.damage[0]?.type ?? "piercing", { crit, magical: opt.magical, source: "Sneak Attack", by: attacker });
   emitClassHit(s, attacker, target, "Sneak Attack", "strike", opt.damage[0]?.type ?? "piercing");
+  subAfterSneakAttack(ctx, s, attacker, target, opt, { crit, dealt });
   return dealt;
 }
 
@@ -1708,6 +1719,8 @@ function walk(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, o: WalkOptions)
       const opt = e.attacks.find((a) => a.kind === "attack" && a.melee && a.reach > 0);
       if (!opt || !conscious(e) || !e.turn.reaction || isIncapacitated(e) || !canSee(s, e, c)) continue;
       if (distance(e.pos, prev) <= opt.reach && distance(e.pos, cell) > opt.reach) {
+        // Fancy Footwork and Panache (subclass/rogue.ts) keep some enemies from making this attack.
+        if (subBlocksOpportunity(s, e, c)) continue;
         e.turn.reaction = false;
         log(s, `${e.name} makes an opportunity attack!`, "info");
         // "opportunity" marks the attack as an opportunity attack for the hooks that care (Eagle Totem Spirit, Sentinel-like features).
@@ -1723,7 +1736,7 @@ function walk(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, o: WalkOptions)
     const feet = enterFeet(s.env, cell, po) * mult;
     spent += feet;
     steps += 1;
-    if (o.spend) c.turn.movement -= feet;
+    if (o.spend) { c.turn.movement -= feet; c.turn.moved = (c.turn.moved ?? 0) + feet; }
     c.pos = { ...cell };
     breakShadows(s, c, "moves");
     applyEnterEffects(ctx, s, c);
@@ -1857,7 +1870,9 @@ export function hide(ctx: Ctx, s: CombatState, c: Combatant, opts: { disadvantag
     const cover = coverFor(s, e.pos, c);
     return !(cover === "three-quarters" || cover === "total");
   });
-  const mode = opts.disadvantage ? "disadvantage" : "normal";
+  // Supreme Sneak (PHB p.97): advantage on the Stealth check after moving no more than half speed (subclass/rogue.ts).
+  const adv = subStealthAdvantage(s, c);
+  const mode = adv && !opts.disadvantage ? "advantage" : opts.disadvantage && !adv ? "disadvantage" : "normal";
   let d = rollD20(ctx.rng, mode);
   // Reliable Talent (PHB p.96): a proficient check's d20 of 9 or lower counts as 10.
   if (d.kept < 10 && reliableIn(c, "stealth")) d = { ...d, kept: 10 };
