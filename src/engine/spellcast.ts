@@ -24,7 +24,7 @@ import { castRangeFeet, carefulCount, empowerBudget, empowerRolls, extendedRound
 import { INVOCATION_SPELLS, TRANSMUTE_TYPES } from "./classOptions.js";
 import { breakShadows, consumeAttackTags, curseOn, eldritchBlastDice, eldritchBlastHit, optionCurseDamage, optionWhenHit } from "./classCombat.js";
 import { strokeOfLuck } from "./classFeatureCombat.js";
-import { subAfterCast, subAfterRoll, subAttackWasted, subCastKind, subHealing, subOnHit, subSpellDamage, subSpellMaxDamage, subSpellSave, subToHit, subWhenHit } from "./subclass/index.js";
+import { subAfterCast, subAfterRoll, subAttackWasted, subCastKind, subHealing, subOnHit, subSpellDamage, subSpellMaxDamage, subSpellSave, subToHit, subWhenHit, subSpellFails } from "./subclass/index.js";
 
 export interface CastRequest {
   spell: string;
@@ -522,6 +522,8 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
   const metaNote = chosen.length > 0 ? ` (${chosen.map((n) => n === "Transmuted Spell" && req.transmute ? `${n}: ${req.transmute}` : n).join(", ")}${points > 0 ? `; ${points} sorcery point${points > 1 ? "s" : ""}` : ""})` : "";
   const grantNote = grant ? ` via ${grantSource(caster, spell)}` : "";
   log(s, `${caster.name} casts ${spell.name}${upcast}${grantNote}${metaNote}.`, "spell");
+  // A reaction that foils the spell once cast (Monster Slayer's Magic-User's Nemesis, subclass/ranger.ts): action and slot are wasted.
+  if (subSpellFails(ctx, s, caster, spell)) return { spell: spell.name, slotUsed, affected: [], narrativeOnly: false };
   if (grant && /chains of carceri/i.test(grantSource(caster, spell))) for (const t of targeting.targets) caster.effects.push(`carceri:${t.id}`);
   const mc = metaCastFor(s, caster, spell, chosen, req.transmute, targeting);
   if (spell.concentration) caster.concentration = { spell: spell.name, targets: [] };

@@ -31,7 +31,7 @@ import { endStarryForm, endSymbiotic, formsOnCondition, formsTurnStart, revertWi
 import {
   type SubInfo, subAfterDamage, subAfterRoll, subAttackMods, subBeforeRoll, subBuild, subDamageTaken, subDefend, subInitiative, subInitiativeAdvantage,
   subAttackOptions, subInfo, subOnDrop, subOnHit, subOnMiss, subPierces, subResists, subSaveAdvantage, subSaveDisadvantage, subSaveFail, subSaveMod, subShrugOff,
-  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells, subAttackWasted, subInspirationUsed,
+  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells, subAttackWasted, subInspirationUsed, subAttackDamage, subAfterSave, subBeforeSave,
 } from "./subclass/index.js";
 // Druid circles (subclass/druid.ts): movement triggers and attacks that miss before the roll.
 import { subAutoMiss, subMoved } from "./subclass/index.js";
@@ -861,6 +861,15 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
     log(s, `${c.name} automatically fails the ${ability.toUpperCase()} save.`, "condition");
     return { success: false, total: 0, natural: 0 };
   }
+  // Subclass reactions just before the roll that make the save succeed (Monster Slayer's Slayer's Counter, ranger.ts).
+  {
+    const pre = { dc, magic: opts.magic, against: (opts.against ?? []).map((x) => x.toLowerCase()), label };
+    if (subBeforeSave(ctx, s, c, ability, pre)) {
+      log(s, `${label}: succeeds automatically.`, "info");
+      subAfterSave(ctx, s, c, ability, { ...pre, success: true, total: dc });
+      return { success: true, total: dc, natural: 0 };
+    }
+  }
   let adv = Boolean(opts.advantage);
   if (opts.magic && c.kind === "monster" && ctx.data.monsters.find(c.ref)?.traits.some((t) => /magic resistance/i.test(t.name))) adv = true;
   if (ability === "str" && isRaging(c)) adv = true;
@@ -926,6 +935,8 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
     text += ` ${c.name} uses Legendary Resistance and succeeds.`;
   }
   log(s, text, "info", [ev]);
+  // Subclass reactions to a save's outcome (Fey Wanderer's Beguiling Twist, ranger.ts).
+  subAfterSave(ctx, s, c, ability, { ...info, success, total });
   return { success, total, natural: d.kept };
 }
 
@@ -1167,7 +1178,9 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
   if (rider?.spec.effect === "lightning") return { hit, crit, roll: d.kept, total, damage: lightningArrow(ctx, s, attacker, target, rider, true, crit) };
   const weaponDie = parseDice(opt.damage[0]?.dice ?? "1").sides;
   const brutal = meleeWeapon && weaponDie > 0 ? Number(/^brutal:(\d+)/.exec(attacker.effects.find((e) => e.startsWith("brutal:")) ?? "")?.[1] ?? 0) + (attacker.effects.includes("savage-attacks") ? 1 : 0) : 0;
-  let damage = rollAndApplyDamage(ctx, s, attacker, target, opt.damage, crit, opt.magical, opt.name, {
+  // Subclass change of the hit's damage type (Horizon Walker's Planar Warrior: force, ranger.ts).
+  const dmgOpt = subAttackDamage(s, attacker, target, opt);
+  let damage = rollAndApplyDamage(ctx, s, attacker, target, dmgOpt.damage, crit, opt.magical, opt.name, {
     rage: isRaging(attacker) && meleeWeapon && opt.ability === "str", rerollLow: opt.rerollLow, extraDice: brutal, halve, reduce,
   });
   damage += sneakAttack(ctx, s, attacker, target, opt, mode, crit, halve);
@@ -1178,7 +1191,7 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
   if (meleeWeapon && !target.dead && target.hp > 0) stunningStrike(ctx, s, attacker, target);
   if (rider && alive(target)) damage += fireRider(ctx, s, attacker, target, rider, crit);
   // Hex and Hunter's Mark (PHB p.251): 1d6 more on each hit against the cursed creature.
-  if (!target.dead) damage += optionCurseDamage(ctx, s, attacker, target, opt, crit, halve);
+  if (!target.dead) damage += optionCurseDamage(ctx, s, attacker, target, dmgOpt, crit, halve);
   if (!target.dead) damage += optionOnHit(ctx, s, attacker, target, opt, crit, total);
   // Subclass on-hit damage and riders (Divine Strike, Divine Fury, Psychic Blades...).
   if (!target.dead) damage += subOnHit(ctx, s, attacker, target, opt, { crit, total, meleeWeapon, halve });

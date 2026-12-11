@@ -263,3 +263,22 @@ export function subAttackWasted(ctx: Ctx, s: CombatState, attacker: Combatant, t
   for (const [h, k] of holders(s)) { const r = k.attackWasted?.(ctx, s, h, attacker, target, opt); if (r) return r; }
   return undefined;
 }
+// ---------------------------------------------------------------- added for Ranger subclasses (ranger.ts)
+
+/** The attack option with its weapon damage retyped by a subclass (Planar Warrior: force), or `opt` itself when nothing changes. */
+export function subAttackDamage(s: CombatState, attacker: Combatant, target: Combatant, opt: AttackOption): AttackOption {
+  for (const [h, k] of holders(s)) {
+    const t = k.attackDamageType?.(s, h, attacker, target, opt);
+    if (t) return { ...opt, damage: opt.damage.map((p) => ({ ...p, type: t })) };
+  }
+  return opt;
+}
+/** True when a holder makes `c`'s save succeed automatically before it is rolled (Slayer's Counter). */
+export const subBeforeSave = (ctx: Ctx, s: CombatState, c: Combatant, ability: Ability, info: SaveInfo): boolean =>
+  holders(s).some(([h, k]) => k.beforeSave?.(ctx, s, h, c, ability, info) ?? false);
+export function subAfterSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Ability, info: SaveInfo & { success: boolean; total: number }): void {
+  for (const [h, k] of holders(s)) k.afterSave?.(ctx, s, h, c, ability, info);
+}
+/** True when a holder foils a spell just cast (Magic-User's Nemesis). */
+export const subSpellFails = (ctx: Ctx, s: CombatState, caster: Combatant, spell: Spell): boolean =>
+  holders(s).some(([h, k]) => k.spellFails?.(ctx, s, h, caster, spell) ?? false);

@@ -187,7 +187,25 @@ export interface SubclassHooks {
    * Called for every holder. Return a reason to waste the attack: it is not rolled and has no effect.
    */
   attackWasted?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): string | void;
+  // ---------------------------------------------------------------- added for Ranger subclasses (ranger.ts)
+  /**
+   * Ranger (Horizon Walker's Planar Warrior): the damage type every part of this hit's weapon damage becomes (undefined: unchanged).
+   * Called once per hit that deals damage, after defensive reactions and before the damage is rolled, for every holder; the first
+   * answer wins.
+   */
+  attackDamageType?(s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): string | undefined;
+  /** Ranger (Monster Slayer's Slayer's Counter): just before `c` rolls a save; return true when the save succeeds automatically. */
+  beforeSave?(ctx: Ctx, s: CombatState, h: Combatant, c: Combatant, ability: Ability, info: SaveInfo): boolean;
+  /** Ranger (Fey Wanderer's Beguiling Twist): after a save is decided (success or failure), for every holder. */
+  afterSave?(ctx: Ctx, s: CombatState, h: Combatant, c: Combatant, ability: Ability, info: SaveInfo & { success: boolean; total: number }): void;
+  /**
+   * Ranger (Monster Slayer's Magic-User's Nemesis): a spell has just been cast and paid for (action and slot spent); return true to
+   * make it fail and be wasted, with no effect. Called for every holder.
+   */
+  spellFails?(ctx: Ctx, s: CombatState, h: Combatant, caster: Combatant, spell: Spell): boolean;
 }
+
+export type SubclassModule = Record<string, SubclassHooks>;
 
 /** A Bardic Inspiration die just rolled (inspirationUsed). Added for the Bard subclasses. */
 export interface InspirationUse {
@@ -203,5 +221,3 @@ export interface InspirationUse {
   /** The attack's target (attack rolls only). */
   target?: Combatant;
 }
-
-export type SubclassModule = Record<string, SubclassHooks>;
