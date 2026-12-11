@@ -260,7 +260,7 @@ describe("Battle Smith", () => {
     const im = abilityMod(ch.abilities.int);
     const sword = characterCombatant(data, ch, "p1", { x: 0, y: 0 }).attacks.find((o) => o.name === "Silver Sword");
     expect(sword).toMatchObject({ toHit: im + 3 + 3, ability: "int" });
-    expect(sword?.damage[0]?.dice).toBe(String(1 + 3 + im));
+    expect(sword?.damage[0]?.dice).toBe(`2d6+${3 + im}`);
     const before = hero("Artificer", "Alchemist", 5, ["Silver Sword"], SMART);
     expect(characterCombatant(data, before, "p1", { x: 0, y: 0 }).attacks.find((o) => o.name === "Silver Sword")?.toHit).toBe(abilityMod(before.abilities.str) + 3);
   });
@@ -273,7 +273,7 @@ describe("Battle Smith", () => {
     expect(featurePools(data, ch)["Arcane Jolt"]).toEqual({ max: uses, per: "long" });
     const ally = hero("Fighter", undefined, 3);
     ally.id = "ally"; ally.name = "Ally";
-    const { ctx, s } = arena([ch, ally], ["Ogre"], "jolt");
+    const { ctx, s } = arena([ch, ally], ["Ogre"], "jolt-2");
     bright(s);
     const me = byId(s, "p1"), friend = byId(s, "p2"), ogre = byId(s, "m1");
     dummy(ogre);

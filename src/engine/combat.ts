@@ -404,7 +404,12 @@ export function characterAttackOptions(data: GameData, ch: Character): AttackOpt
     if (!name) continue;
     const item = data.items.find(name);
     if (!item?.weapon) continue;
-    const w = item.weapon;
+    // Some magic weapons give only their base weapon (Silver Sword: greatsword); they fight with its damage and properties.
+    const baseW = !item.weapon.damage && item.magic?.baseItem ? data.items.find(item.magic.baseItem)?.weapon : undefined;
+    const w = baseW
+      ? { ...item.weapon, damage: baseW.damage, versatile: item.weapon.versatile ?? baseW.versatile, range: item.weapon.range ?? baseW.range,
+        properties: item.weapon.properties.length > 0 ? item.weapon.properties : baseW.properties }
+      : item.weapon;
     const props = lowerProps(w);
     const finesse = props.some((p) => p.includes("finesse"));
     const thrown = props.some((p) => p.includes("thrown"));
@@ -417,7 +422,8 @@ export function characterAttackOptions(data: GameData, ch: Character): AttackOpt
     const pact = pactWeapon(data, ch, slot, item.name);
     const bonus = (item.magic?.bonus ?? 0) + (pact?.plus ?? 0);
     const prof = weaponProficient(data, ch, item.name) || pact ? proficiency(ch) : 0;
-    const dmg = w.damage ?? { dice: "1", type: "bludgeoning" };
+    // A weapon without damage dice (a Net) deals no damage when it hits.
+    const dmg = w.damage ?? { dice: "0", type: "bludgeoning" };
     const twoHanded = props.some((p) => p.includes("two-handed")) || (w.versatile !== undefined && !ch.equipment.offHand && slot === "mainHand");
     let dice = twoHanded && w.versatile ? w.versatile : dmg.dice;
     if (monk && maDie && parseDice(`1${maDie}`).sides > (parseDice(dice).sides || 0) && parseDice(dice).count <= 1) dice = `1${maDie}`;
@@ -425,7 +431,8 @@ export function characterAttackOptions(data: GameData, ch: Character): AttackOpt
     const dueling = style("dueling") && w.melee && !twoHanded && !otherIsWeapon ? 2 : 0;
     const archery = style("archery") && !w.melee ? 2 : 0;
     const flat = mod + bonus + dueling;
-    const expr = flat === 0 ? dice : `${dice}${flat > 0 ? "+" : ""}${flat}`;
+    const noDamage = parseDice(dice).sides === 0;
+    const expr = noDamage ? dice : flat === 0 ? dice : `${dice}${flat > 0 ? "+" : ""}${flat}`;
     const base: AttackOption = {
       name: item.name, kind: "attack", melee: w.melee, ranged, reach: w.melee ? (props.some((p) => p.includes("reach")) ? 10 : 5) : 0, rangeNormal: ranged ? (rn || 20) : 0, rangeLong: ranged ? (rl || 60) : 0,
       toHit: mod + prof + bonus + archery, damage: [{ dice: expr, type: String(dmg.type).toLowerCase() }, ...(pact?.lifedrinker ? [{ dice: String(pact.lifedrinker), type: "necrotic" }] : [])],
@@ -436,7 +443,7 @@ export function characterAttackOptions(data: GameData, ch: Character): AttackOpt
     // Two-weapon fighting: the off-hand light melee weapon attacks as a bonus action, adding no positive ability modifier unless the style says so.
     if (slot === "offHand" && w.melee && mainItem?.weapon?.melee && isLight(props) && isLight(lowerProps(mainItem.weapon))) {
       const offFlat = (style("twf") ? mod : Math.min(0, mod)) + bonus;
-      out.push({ ...base, name: `${item.name} (off hand)`, offHand: true, damage: [{ dice: offFlat === 0 ? dice : `${dice}${offFlat > 0 ? "+" : ""}${offFlat}`, type: String(dmg.type).toLowerCase() }] });
+      out.push({ ...base, name: `${item.name} (off hand)`, offHand: true, damage: [{ dice: noDamage || offFlat === 0 ? dice : `${dice}${offFlat > 0 ? "+" : ""}${offFlat}`, type: String(dmg.type).toLowerCase() }] });
     }
   }
   const uMod = martial ? Math.max(strMod, dexMod) : strMod;

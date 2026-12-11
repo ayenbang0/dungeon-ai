@@ -15,6 +15,7 @@ import {
 import { averageDice } from "./dice.js";
 import { type Pos, COVER_RANK, distanceFeet, posKey } from "./environment.js";
 import { castKind, castSpell, castableSpells, parseArea, resolveTargeting, scaledDamage } from "./spellcast.js";
+import { subCastKind } from "./subclass/index.js";
 import { carefulCount, grantFor, knownMetamagic, singleTargetSpell, sorceryPoints, validateMetamagic } from "./metamagic.js";
 import { aiFeaturesAfter, aiFeaturesBefore, isTurned } from "./features.js";
 import { escapeGrapple } from "./classCombat.js";
@@ -144,7 +145,8 @@ function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly 
     const spell = ctx.data.spells.find(name);
     if (!spell || seenSpell.has(spell.name)) continue;
     seenSpell.add(spell.name);
-    const kind = legal(() => castKind(spell));
+    // The kind castSpell will use: a subclass can make a spell a bonus action (Wild Magic's quick casting, Soul of Deceit...).
+    const kind = legal(() => subCastKind(s, c, spell, castKind(spell)));
     if (kind === null || (kind === "reaction")) continue;
     const quick = kind === "action" && !c.turn.action && quickable.has(spell.name.toLowerCase());
     if (!quick && (kind === "action" ? !c.turn.action : !c.turn.bonus)) continue;
@@ -226,8 +228,9 @@ function spellCandidates(ctx: Ctx, s: CombatState, c: Combatant, foes: readonly 
         continue;
       }
       if (spell.name.toLowerCase() === "bless" && !c.effects.some((e) => e.startsWith("bless"))) {
-        const allies = [c, ...alliesOf(s, c)].filter((x) => conscious(x)).slice(0, 3);
-        out.push({ score: 7 + allies.length - resourcePenalty, label: "Bless", run: () => cast({ targetIds: allies.map((a) => a.id) }) });
+        // Only creatures the caster can target now (in range, seen): a far or unseen ally would make the cast fail.
+        const allies = [c, ...alliesOf(s, c)].filter((x) => conscious(x) && legal(() => resolveTargeting(s, c, spell, { targetIds: [x.id] })) !== null).slice(0, 3);
+        if (allies.length > 0) out.push({ score: 7 + allies.length - resourcePenalty, label: "Bless", run: () => cast({ targetIds: allies.map((a) => a.id) }) });
       }
       continue;
     }
@@ -365,6 +368,8 @@ export function playAiTurn(ctx: Ctx, s: CombatState): void {
   if (hasCondition(c, "grappled") && c.turn.action && !foes().some((e) => c.attacks.some((o) => attackBlockedReason(s, c, e, o) === null))) escapeGrapple(ctx, s, c);
   const act = (): boolean => {
     for (let guard = 0; guard < 4; guard++) {
+      // The creature may have dropped or been incapacitated by a reaction to what it just did (an opportunity attack, a riposte).
+      if (!alive(c) || c.hp <= 0 || isIncapacitated(c)) return guard > 0;
       const best = bestCandidate(ctx, s, c, foes());
       if (!best) return guard > 0;
       best.run();
@@ -373,15 +378,17 @@ export function playAiTurn(ctx: Ctx, s: CombatState): void {
     }
     return true;
   };
+  // A creature that dropped or was incapacitated partway through its turn (a reaction, a hazard) does nothing more.
+  const down = (): boolean => !alive(c) || c.hp <= 0 || isIncapacitated(c);
   let acted = act();
-  if (s.over) return;
+  if (s.over || down()) return;
   if (!acted || c.turn.action) {
     const targets = foes().length > 0 ? foes() : known();
     if (advance(ctx, s, c, targets)) acted = act() || acted;
   }
-  if (s.over) return;
+  if (s.over || down()) return;
   aiFeaturesAfter(ctx, s, c, () => { acted = act() || acted; });
-  if (s.over) return;
+  if (s.over || down()) return;
   if (c.turn.action && !isIncapacitated(c) && known().some((e) => distanceFeet(c.pos, e.pos) <= 5)) dodge(s, c);
   else if (!acted && c.turn.action) log(s, `${c.name} bides their time.`, "info");
 }
