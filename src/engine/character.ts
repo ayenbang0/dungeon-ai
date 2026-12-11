@@ -7,6 +7,7 @@ import { ABILITIES } from "../data/schema.js";
 import { type GameData } from "./data.js";
 import type { Rng } from "./rng.js";
 import { SKILLS, abilityMod, levelForXp, proficiencyBonus, toCopper } from "./tables.js";
+import { hasSubFeature, subArmorClass } from "./subclass/index.js";
 
 export interface InventoryEntry { name: string; qty: number }
 export interface Equipment { mainHand?: string; offHand?: string; armor?: string }
@@ -188,7 +189,46 @@ export function saveBonus(ch: Character, ability: Ability): number {
 }
 
 export function maxSlots(data: GameData, ch: Character): number[] {
-  return slotRow(data.classes.require(ch.className), ch.level);
+  return slotRow(castingClass(data, ch), ch.level);
+}
+
+/** Eldritch Knight (PHB p.74) and Arcane Trickster (PHB p.97): Intelligence third casters from the wizard spell list, mostly from two schools. */
+export interface ThirdCaster { subclass: string; schools: readonly string[]; cantrips: (level: number) => number; required: readonly string[] }
+const THIRD_CASTERS: Record<string, { cls: string; spec: ThirdCaster }> = {
+  "eldritch knight": { cls: "fighter", spec: { subclass: "Eldritch Knight", schools: ["abjuration", "evocation"], cantrips: (l) => (l >= 10 ? 3 : 2), required: [] } },
+  "arcane trickster": { cls: "rogue", spec: { subclass: "Arcane Trickster", schools: ["enchantment", "illusion"], cantrips: (l) => (l >= 10 ? 4 : 3), required: ["Mage Hand"] } },
+};
+// The Eldritch Knight and Arcane Trickster tables (PHB p.75, p.98), class levels 1..20.
+const THIRD_SLOTS: number[][] = [
+  [], [], [2], [3], [3], [3], [4, 2], [4, 2], [4, 2], [4, 3], [4, 3], [4, 3], [4, 3, 2], [4, 3, 2], [4, 3, 2], [4, 3, 3], [4, 3, 3], [4, 3, 3], [4, 3, 3, 1], [4, 3, 3, 1],
+];
+const THIRD_KNOWN = [0, 0, 3, 4, 4, 4, 5, 6, 6, 7, 8, 8, 9, 10, 10, 11, 11, 11, 12, 13];
+
+/** The character's third-caster spellcasting (Eldritch Knight, Arcane Trickster) once it has it at 3rd level. */
+export function thirdCaster(ch: Character): ThirdCaster | undefined {
+  const t = ch.subclassName ? THIRD_CASTERS[ch.subclassName.trim().toLowerCase()] : undefined;
+  return t && t.cls === ch.className.toLowerCase() && ch.level >= 3 ? t.spec : undefined;
+}
+
+/** Spells of the third caster's list it may learn freely beyond its two schools: one at 3rd, 8th, 14th and 20th level. */
+export function thirdCasterFreePicks(level: number): number {
+  return level < 3 ? 0 : 1 + Number(level >= 8) + Number(level >= 14) + Number(level >= 20);
+}
+
+/** The character's class with the spellcasting it casts with: the class's own, or an Eldritch Knight's or Arcane Trickster's. */
+export function castingClass(data: GameData, ch: Character): ClassDef {
+  const cls = data.classes.require(ch.className);
+  if (cls.spellcasting && cls.spellcasting.kind !== "none") return cls;
+  const t = thirdCaster(ch);
+  if (!t) return cls;
+  const levels = Array.from({ length: 20 }, (_, i) => i + 1);
+  return {
+    ...cls,
+    spellcasting: {
+      ability: "int", kind: "third", prepared: false,
+      cantripsKnown: levels.map((l) => (l >= 3 ? t.cantrips(l) : 0)), spellsKnown: [...THIRD_KNOWN], slotsByLevel: THIRD_SLOTS.map((r) => [...r]),
+    },
+  };
 }
 
 /** Remaining slots per level (9 entries). */
@@ -198,7 +238,7 @@ export function slotsRemaining(data: GameData, ch: Character): number[] {
 }
 
 export function spellSaveDc(data: GameData, ch: Character): number {
-  const sc = data.classes.require(ch.className).spellcasting;
+  const sc = castingClass(data, ch).spellcasting;
   if (!sc || sc.kind === "none") throw new Error(`${ch.className} is not a spellcaster`);
   return 8 + proficiency(ch) + abilityMod(ch.abilities[sc.ability]);
 }
@@ -293,7 +333,8 @@ export function armorClass(data: GameData, ch: Character): number {
   else ac = 10 + dex;
   // Fighting Style: Defense, +1 AC while wearing armor.
   const defense = ch.fightingStyle === "Defense" && armor?.armor ? 1 : 0;
-  return ac + shieldBonus + defense;
+  // Subclass armor (Draconic Resilience, Bladesong is in combat...): subclass/*.ts.
+  return subArmorClass(data, ch, ac + shieldBonus + defense);
 }
 
 /** Money helpers. Throws when funds are insufficient. */
@@ -330,11 +371,14 @@ export function levelUp(data: GameData, ch: Character): LevelUpResult {
   ch.hitDiceLeft += 1;
   const feats = cls.features.filter((f) => f.level === ch.level);
   for (const f of feats) ch.features.push(f.name);
+  // Draconic Resilience (PHB p.102): the hit point maximum rises by 1 more for every sorcerer level.
+  const resilience = hasSubFeature(data, ch, "Draconic Resilience") ? 1 : 0;
+  ch.hp.max += resilience; ch.hp.current += resilience;
   const asi = feats.some((f) => /ability score improvement/i.test(f.name));
   if (asi) ch.pendingAsi += 1;
   // Primal Champion (PHB p.49): Strength and Constitution +4, maximum 24.
   if (feats.some((f) => f.name === "Primal Champion")) raiseAbilities(ch, { str: 4, con: 4 }, 24);
-  return { newLevel: ch.level, hpGained, newFeatures: feats.map((f) => f.name), asiEarned: asi };
+  return { newLevel: ch.level, hpGained: hpGained + resilience, newFeatures: feats.map((f) => f.name), asiEarned: asi };
 }
 
 /**

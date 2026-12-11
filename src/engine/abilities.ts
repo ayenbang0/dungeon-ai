@@ -90,7 +90,7 @@ export function useSaveAbility(ctx: Ctx, s: CombatState, c: Combatant, optionNam
       if (amount <= 0) continue;
       const sides = parseDice(d.dice).sides;
       log(s, `${o.name} deals ${amount} ${d.type} to ${t.name}.`, "damage", sides > 0 ? [{ kind: "damage", label: `${o.name} ${d.type}`, sides, dice: [...d.result.rolls], kept: [...d.result.rolls], modifier: d.result.modifier, total: d.result.total, outcome: "info" }] : undefined);
-      applyDamage(ctx, s, t, amount, d.type, { magical: o.magical, source: o.name });
+      applyDamage(ctx, s, t, amount, d.type, { magical: o.magical, source: o.name, by: c });
     }
     if (!r.success && alive(t)) for (const name of conds) {
       if (addCondition(t, { name, sourceId: c.id, ...(repeats ? { saveEnd: { ability: sv.ability as Ability, dc: sv.dc } } : {}) })) log(s, `${t.name} is ${name}.`, "condition");

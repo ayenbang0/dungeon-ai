@@ -1,0 +1,158 @@
+/**
+ * The hook points a subclass plugs into. Each class module (barbarian.ts, bard.ts...) maps subclass names to a SubclassHooks object;
+ * index.ts finds the hooks of a character or combatant by its subclass and calls them from the engine (combat.ts, spellcast.ts,
+ * features.ts, featureRules.ts, character.ts).
+ *
+ * Conventions:
+ * - `h` is the combatant holding the subclass. Hooks that can matter to other creatures (auras, reactions, saves) are called for
+ *   every holder on the battlefield, so a hook checks for itself whether `h` is the attacker, the target, or a nearby ally.
+ * - Character-level hooks (pools, tags, armorClass...) run outside combat too and get the Character.
+ * - Feature rows use ids that start with "sub-" so features.ts can route them here.
+ */
+import type { Character } from "../character.js";
+import type { AttackContext, AttackOption, Combatant, CombatState, Ctx } from "../combat.js";
+import type { GameData } from "../data.js";
+import type { Ability, Spell } from "../../data/schema.js";
+import type { Pool } from "../featureRules.js";
+import type { FeatureRow } from "../features.js";
+import type { Pos } from "../environment.js";
+
+/** The subclass a combatant fights with: the class, the subclass name, the class level and the subclass features reached. */
+export interface SubInfo { cls: string; name: string; level: number; features: string[] }
+
+export interface DamageInfo { crit?: boolean; magical?: boolean; source?: string; carried?: boolean; by?: Combatant }
+
+export interface HitInfo {
+  crit: boolean;
+  /** The attack roll's total. */
+  total: number;
+  /** A melee weapon attack against a target within reach. */
+  meleeWeapon: boolean;
+  /** Damage of this hit is halved (Uncanny Dodge). */
+  halve: boolean;
+  /** The attack is a spell attack (castAttackRoll), not a weapon or natural attack. */
+  spell?: Spell;
+  /** Damage the attack dealt so far (whenHit only). */
+  damage?: number;
+}
+
+export interface RollInfo { d20: number; total: number; ac: number; hit: boolean; crit: boolean }
+export interface RollChange { add?: number; cancelCrit?: boolean }
+
+export interface SaveInfo { dc: number; magic?: boolean; against: readonly string[]; label: string }
+export interface SaveFail { add?: number; reroll?: boolean; note?: string }
+
+export interface SpellSaveChange {
+  /** The target succeeds automatically (Sculpt Spells). */
+  autoSuccess?: boolean;
+  /** A successful save takes no damage instead of half (Sculpt Spells). */
+  noneOnSuccess?: boolean;
+  /** A successful save against a cantrip still takes half damage (Potent Cantrip). */
+  halfOnSuccess?: boolean;
+  /** The target saves with disadvantage (Magical Ambush, Eldritch Strike, Corona of Light). */
+  disadvantage?: boolean;
+}
+
+export interface CastInfo { slotLevel: number; targets: readonly Combatant[]; kind: "action" | "bonus" | "reaction"; slotUsed: number | null }
+
+export type Why = (...checks: [boolean, string][]) => string | undefined;
+export interface Aim { targetId?: string; point?: Pos }
+export type Usable = (id: string) => boolean;
+export type TryUse = (id: string, aim?: Aim) => boolean;
+
+export interface SubclassHooks {
+  // ---------------------------------------------------------------- character level (outside combat too)
+  /** Limited-use pools ("Wrath of the Storm": Wis mod per long rest). Merged into featurePools. */
+  pools?(data: GameData, ch: Character): Record<string, Pool>;
+  /** Passive tags the combatant carries into a fight (see Combatant.effects). */
+  tags?(data: GameData, ch: Character): string[];
+  /** Spells always prepared or known beyond the subclass's grantedSpells table. */
+  spells?(data: GameData, ch: Character): string[];
+  /** Armor class after the base calculation (Soul of the Forge, Draconic Resilience). */
+  armorClass?(data: GameData, ch: Character, ac: number): number;
+  /** Changes the character's attack options (Hex Warrior, Battle Ready, Kensei weapons). */
+  attackOptions?(data: GameData, ch: Character, out: AttackOption[]): void;
+  /** Walking speed bonus. */
+  speedBonus?(data: GameData, ch: Character): number;
+  /** Final touches on the combatant built from the character (resistances, senses, fly speed). */
+  build?(data: GameData, ch: Character, c: Combatant): void;
+
+  // ---------------------------------------------------------------- turns
+  /** Added to the holder's initiative roll. */
+  initiative?(ctx: Ctx, s: CombatState, h: Combatant): number;
+  /** The holder rolls initiative with advantage. */
+  initiativeAdvantage?(h: Combatant): boolean;
+  /** Start of the holder's own turn. */
+  turnStart?(ctx: Ctx, s: CombatState, h: Combatant): void;
+  /** End of the holder's own turn (before conditions expire). */
+  turnEnd?(ctx: Ctx, s: CombatState, h: Combatant): void;
+  /** Start of anyone's turn (`actor`), for every holder. */
+  anyTurnStart?(ctx: Ctx, s: CombatState, h: Combatant, actor: Combatant): void;
+  /** End of anyone's turn (`actor`), for every holder. */
+  anyTurnEnd?(ctx: Ctx, s: CombatState, h: Combatant, actor: Combatant): void;
+
+  // ---------------------------------------------------------------- attacks (weapon, natural and spell attacks)
+  /** Advantage/disadvantage reasons for an attack. */
+  attackMods?(s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): { adv?: string[]; dis?: string[] } | void;
+  /** Flat bonus to the attack roll, decided before rolling. */
+  toHit?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): number;
+  /** A reaction before the roll (Warding Flare); may change `m`. */
+  beforeRoll?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption, m: AttackContext): void;
+  /** After the d20 is known but before the outcome (Cutting Words, Guided Strike, Sentinel at Death's Door). */
+  afterRoll?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption, r: RollInfo): RollChange | void;
+  /** The target or an ally reacts to a hit before damage (reduce the damage or halve it). */
+  defend?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): { reduce?: number; halve?: boolean } | void;
+  /** On a hit, after the attack's own damage: extra damage and riders. Returns damage dealt. */
+  onHit?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption, info: HitInfo): number;
+  /** After a hit has fully resolved: retaliation and reactions to being hit. */
+  whenHit?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption, info: HitInfo): void;
+  /** After a miss. */
+  onMiss?(ctx: Ctx, s: CombatState, h: Combatant, attacker: Combatant, target: Combatant, opt: AttackOption): void;
+
+  // ---------------------------------------------------------------- damage
+  /** The target resists this damage (Bear Totem, Shielding Storm). */
+  resists?(s: CombatState, h: Combatant, target: Combatant, type: string, info: DamageInfo): boolean;
+  /** This damage ignores the target's resistance (Inescapable Destruction, Elemental Affinity at 18th...). */
+  pierces?(s: CombatState, h: Combatant, target: Combatant, type: string, info: DamageInfo): boolean;
+  /** Damage after resistance, before temporary hit points: may reduce it (Spirit Shield, Arcane Ward) or raise it. */
+  damageTaken?(ctx: Ctx, s: CombatState, h: Combatant, target: Combatant, amount: number, type: string, info: DamageInfo): number;
+  /** After damage was applied (Retaliation needs it to have been dealt). */
+  afterDamage?(ctx: Ctx, s: CombatState, h: Combatant, target: Combatant, dealt: number, type: string, info: DamageInfo): void;
+  /** A creature dropped to 0 hit points or died (`by` dealt the damage, if known). */
+  onDrop?(ctx: Ctx, s: CombatState, h: Combatant, victim: Combatant, by: Combatant | undefined): void;
+  /** The holder would drop to 0: return true to stay up (it has set its own hit points). */
+  shrugOff?(ctx: Ctx, s: CombatState, h: Combatant): boolean;
+
+  // ---------------------------------------------------------------- saves
+  saveAdvantage?(s: CombatState, h: Combatant, c: Combatant, ability: Ability, info: SaveInfo): boolean;
+  saveDisadvantage?(s: CombatState, h: Combatant, c: Combatant, ability: Ability, info: SaveInfo): boolean;
+  /** Flat modifier always applied to the save (auras; negative for penalties like Unsettling Words). */
+  saveMod?(ctx: Ctx, s: CombatState, h: Combatant, c: Combatant, ability: Ability, info: SaveInfo): number;
+  /** A failed save (not a natural 1): add to the total, or reroll it once (Fanatical Focus). */
+  saveFail?(ctx: Ctx, s: CombatState, h: Combatant, c: Combatant, ability: Ability, info: SaveInfo & { total: number }): SaveFail | void;
+
+  // ---------------------------------------------------------------- spells
+  /** How a target saves against the caster's spell. Called for every holder. */
+  spellSave?(ctx: Ctx, s: CombatState, h: Combatant, caster: Combatant, spell: Spell, target: Combatant): SpellSaveChange | void;
+  /** Flat damage added to a spell's first damage part against one target (Potent Spellcasting, Empowered Evocation). */
+  spellDamage?(ctx: Ctx, s: CombatState, h: Combatant, caster: Combatant, spell: Spell, target: Combatant, type: string): number;
+  /** Spell damage dice of `type` deal maximum damage instead of being rolled (Destructive Wrath). Decided once per cast. */
+  spellMaxDamage?(ctx: Ctx, s: CombatState, h: Combatant, caster: Combatant, spell: Spell, type: string): boolean;
+  /** A healing spell: maximize its dice and/or add to it (Supreme Healing, Disciple of Life). */
+  healing?(ctx: Ctx, s: CombatState, h: Combatant, caster: Combatant, spell: Spell, target: Combatant, slotLevel: number): { max?: boolean; add?: number } | void;
+  /** After a spell resolved. */
+  afterCast?(ctx: Ctx, s: CombatState, h: Combatant, caster: Combatant, spell: Spell, info: CastInfo): void;
+  /** Change a spell's casting time this cast (Embodiment of the Law): return "bonus" to cast it as a bonus action. */
+  castKind?(s: CombatState, h: Combatant, spell: Spell, kind: "action" | "bonus" | "reaction"): "action" | "bonus" | "reaction";
+
+  // ---------------------------------------------------------------- feature actions (ids start with "sub-")
+  rows?(ctx: Ctx, s: CombatState, h: Combatant, why: Why): FeatureRow[];
+  targets?(s: CombatState, h: Combatant, id: string): Combatant[];
+  use?(ctx: Ctx, s: CombatState, h: Combatant, id: string, target: Combatant | undefined, aim: Aim): void;
+  /** Companion: before acting. Return true when it spent its action. */
+  aiBefore?(ctx: Ctx, s: CombatState, h: Combatant, usable: Usable, tryUse: TryUse): boolean;
+  /** Companion: after acting (bonus actions). */
+  aiAfter?(ctx: Ctx, s: CombatState, h: Combatant, usable: Usable, tryUse: TryUse): void;
+}
+
+export type SubclassModule = Record<string, SubclassHooks>;

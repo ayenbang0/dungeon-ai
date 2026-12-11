@@ -230,7 +230,11 @@ export function chooseSubclass(data: GameData, ch: Character, subclassName: stri
   if (sub.className.toLowerCase() !== ch.className.toLowerCase()) throw new Error(`${sub.name} is not a ${ch.className} subclass`);
   ch.subclassName = sub.name;
   // Battle Master maneuvers are listed as subclass features but are choices (learnOption), not features every Battle Master has.
-  for (const f of sub.features) if (f.level <= ch.level && !ch.features.includes(f.name) && !isManeuverName(data, f.name)) ch.features.push(f.name);
+  for (const f of sub.features) if (f.level <= ch.level && !ch.features.includes(f.name) && !isManeuverName(data, f.name)) {
+    ch.features.push(f.name);
+    // Draconic Resilience (PHB p.102): 1 more hit point for every sorcerer level so far (levelUp adds 1 for each later level).
+    if (f.name === "Draconic Resilience") { ch.hp.max += ch.level; ch.hp.current += ch.level; }
+  }
 }
 
 /** Adds the subclass features the character has reached but not yet gained. Returns their names. */

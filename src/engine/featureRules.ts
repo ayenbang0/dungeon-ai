@@ -12,6 +12,7 @@ import type { Character } from "./character.js";
 import type { GameData } from "./data.js";
 import { abilityMod, proficiencyBonus } from "./tables.js";
 import { optionPools } from "./classOptions.js";
+import { subPools, subSpeedBonus, subTags } from "./subclass/index.js";
 
 export const FIGHTING_STYLES = ["Archery", "Defense", "Dueling", "Great Weapon Fighting", "Protection", "Two-Weapon Fighting"] as const;
 export type FightingStyle = (typeof FIGHTING_STYLES)[number];
@@ -131,6 +132,8 @@ export function featurePools(data: GameData, ch: Character): Record<string, Pool
   if (hasFeature(ch, "Ki")) p["Ki"] = { max: Number(tableValue(data, ch, "Ki Points")) || L, per: "short" };
   if (hasFeature(ch, "Lay on Hands")) p["Lay on Hands"] = { max: 5 * L, per: "long" };
   if (ch.className === "Cleric" && hasFeature(ch, "Channel Divinity")) p["Channel Divinity"] = { max: L >= 18 ? 3 : L >= 6 ? 2 : 1, per: "short" };
+  // Sacred Oath (PHB p.85): a paladin's oath grants Channel Divinity at 3rd level, once per short or long rest.
+  if (ch.className === "Paladin" && ch.subclassName && L >= 3) p["Channel Divinity"] = { max: 1, per: "short" };
   if (hasFeature(ch, "Bardic Inspiration")) p["Bardic Inspiration"] = { max: Math.max(1, abilityMod(ch.abilities.cha)), per: hasFeature(ch, "Font of Inspiration") ? "short" : "long" };
   if (hasFeature(ch, "Arcane Recovery")) p["Arcane Recovery"] = { max: 1, per: "long" };
   if (hasFeature(ch, "Font of Magic")) p["Sorcery Points"] = { max: Number(tableValue(data, ch, "Sorcery Points")) || L, per: "long" };
@@ -143,6 +146,8 @@ export function featurePools(data: GameData, ch: Character): Record<string, Pool
   if (hasFeature(ch, "Flash of Genius")) p["Flash of Genius"] = { max: Math.max(1, abilityMod(ch.abilities.int)), per: "long" };
   // Superiority dice and once-per-long-rest invocation spells (classOptions.ts).
   Object.assign(p, optionPools(ch));
+  // Subclass pools (Psionic Energy dice, Wrath of the Storm, Hand of Healing...): subclass/*.ts.
+  Object.assign(p, subPools(data, ch));
   return p;
 }
 
@@ -211,6 +216,8 @@ export function featureSpeedBonus(data: GameData, ch: Character): number {
   let bonus = 0;
   if (hasFeature(ch, "Fast Movement") && !heavyArmor(data, ch)) bonus += 10;
   if (hasFeature(ch, "Unarmored Movement") && !wearsArmor(data, ch) && !holdsShield(data, ch)) bonus += Number(/(\d+)/.exec(tableValue(data, ch, "Unarmored Movement") ?? "")?.[1] ?? 0);
+  // Subclass speed (Roving, Elk Totem, Fleet of Step...).
+  bonus += subSpeedBonus(data, ch);
   return bonus;
 }
 
@@ -278,6 +285,8 @@ export function combatEffects(data: GameData, ch: Character): string[] {
   if (hasFeature(ch, "Jack of All Trades")) e.push(`jack:${Math.floor(prof / 2)}`);
   if (hasFeature(ch, "Aura of Courage")) e.push(`aura-courage:${L >= 18 ? 30 : 10}`);
   if (hasFeature(ch, "Reliable Talent")) e.push(`reliable:${ch.skillProficiencies.join(",")}`);
+  // Subclass passives that reuse the engine's tags (subclass/*.ts).
+  e.push(...subTags(data, ch));
   return e;
 }
 

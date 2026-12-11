@@ -24,6 +24,7 @@ import { castRangeFeet, carefulCount, empowerBudget, empowerRolls, extendedRound
 import { INVOCATION_SPELLS, TRANSMUTE_TYPES } from "./classOptions.js";
 import { breakShadows, consumeAttackTags, curseOn, eldritchBlastDice, eldritchBlastHit, optionCurseDamage, optionWhenHit } from "./classCombat.js";
 import { strokeOfLuck } from "./classFeatureCombat.js";
+import { subAfterCast, subAfterRoll, subCastKind, subHealing, subOnHit, subSpellDamage, subSpellMaxDamage, subSpellSave, subToHit, subWhenHit } from "./subclass/index.js";
 
 export interface CastRequest {
   spell: string;
@@ -371,11 +372,20 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Com
   };
   const m = attackModifiers(s, caster, target, opt);
   consumeAttackTags(caster, target);
+  // Subclass bonuses to the attack roll (Sacred Weapon, Emboldening Bond...).
+  opt.toHit += subToHit(ctx, s, caster, target, opt);
   const mode = m.advantage && !m.disadvantage ? "advantage" : m.disadvantage && !m.advantage ? "disadvantage" : "normal";
   let d = rollD20(ctx.rng, mode);
   let total = d.kept + opt.toHit;
   const ac = target.ac + COVER_AC[m.cover];
   let hit = d.kept === 20 || (d.kept !== 1 && total >= ac);
+  let critCancelled = false;
+  const afterRoll = (): void => {
+    const rc = subAfterRoll(ctx, s, caster, target, opt, { d20: d.kept, total, ac, hit, crit: d.kept === 20 });
+    if (rc.add) { total += rc.add; hit = d.kept === 20 || (d.kept !== 1 && total >= ac); }
+    if (rc.cancelCrit) critCancelled = true;
+  };
+  afterRoll();
   const evOf = (): RollEvent => ({
     kind: "attack", label: `${caster.name} → ${target.name} (${spell.name})`, sides: 20, dice: [...d.dice], kept: [d.kept], modifier: opt.toHit, total,
     against: { label: "AC", value: ac }, outcome: d.kept === 20 ? "crit" : d.kept === 1 ? "fumble" : hit ? "hit" : "miss", ...(mode !== "normal" ? { mode } : {}),
@@ -388,17 +398,29 @@ function castAttackRoll(ctx: Ctx, s: CombatState, caster: Combatant, target: Com
     d = rollD20(ctx.rng);
     total = d.kept + opt.toHit;
     hit = d.kept === 20 || (d.kept !== 1 && total >= ac);
+    afterRoll();
   }
   // Stroke of Luck (PHB p.96): a miss becomes a hit, once per short rest.
   const lucky = !hit && strokeOfLuck(s, caster, target);
   if (lucky) hit = true;
-  const crit = d.kept === 20 || (hit && m.autoCrit);
+  const crit = !critCancelled && (d.kept === 20 || (hit && m.autoCrit));
   delete caster.hiddenStealth;
   log(s, `${caster.name} casts ${spell.name} at ${target.name}: ${total} vs AC ${ac} — ${hit ? (crit ? "CRITICAL HIT" : "hit") : "miss"}${lucky ? " (Stroke of Luck)" : ""}.`, hit ? "hit" : "miss", [evOf()]);
-  if (hit && parts.length > 0) rollAndApplyDamage(ctx, s, caster, target, parts, crit, true, spell.name, empowerOpt(ctx, mc));
+  let damage = 0;
+  if (hit && parts.length > 0) {
+    // Subclass additions to spell damage (Empowered Evocation, Potent Spellcasting...) and maximized dice (Destructive Wrath).
+    const bonus = subSpellDamage(ctx, s, caster, spell, target, parts[0]?.type ?? "");
+    const dealt = bonus > 0 ? parts.map((p, i) => (i === 0 ? { ...p, dice: `${p.dice}+${bonus}` } : p)) : parts;
+    const o = empowerOpt(ctx, mc);
+    if (subSpellMaxDamage(ctx, s, caster, spell, parts[0]?.type ?? "")) o.rerollDice = (rolls, sides) => rolls.map(() => sides);
+    damage = rollAndApplyDamage(ctx, s, caster, target, dealt, crit, true, spell.name, o);
+  }
   // Hex (PHB p.251) adds to any attack that hits; Rebuke of the Talisman (XGtE p.57) answers any attack that hits its wearer.
   if (hit && alive(target)) optionCurseDamage(ctx, s, caster, target, opt, crit);
+  // Subclass riders on a spell attack hit (Grave Domain's Path to the Grave, Hexblade's Curse...).
+  if (hit && alive(target)) damage += subOnHit(ctx, s, caster, target, opt, { crit, total, meleeWeapon: false, halve: false, spell });
   if (hit) optionWhenHit(ctx, s, target, caster);
+  if (hit) subWhenHit(ctx, s, caster, target, opt, { crit, total, meleeWeapon: false, halve: false, spell, damage });
   return hit;
 }
 
@@ -449,7 +471,7 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
   const spell = ctx.data.spells.require(req.spell);
   const chosen = req.metamagic ?? [];
   // Quickened Spell (PHB p.102): a spell with a casting time of 1 action is cast as a bonus action.
-  const kind: CastKind = chosen.includes("Quickened Spell") ? "bonus" : castKind(spell);
+  const kind: CastKind = chosen.includes("Quickened Spell") ? "bonus" : subCastKind(s, caster, spell, castKind(spell));
   if (kind !== "reaction") assertTurn(s, caster);
   need(!s.over, "combat is over");
   need(alive(caster), `${caster.name} is dead`);
@@ -549,22 +571,35 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
     const cond = imposedCondition(spell);
     if (parts.length === 0 && !cond) narrativeOnly = true;
     // Damage is rolled once per cast and shared by every target (5e: one roll for an area).
-    const rolled = parts.map((p) => ({ type: p.type, total: empowerRoll(ctx, mc, roll(p.dice, ctx.rng), p.dice) }));
+    const rolled = parts.map((p) => {
+      const r = empowerRoll(ctx, mc, roll(p.dice, ctx.rng), p.dice);
+      // Destructive Wrath (PHB p.62) and the like: maximum damage instead of rolling.
+      if (subSpellMaxDamage(ctx, s, caster, spell, p.type) && r.rolls.length > 0) {
+        const sides = parseDice(p.dice).sides;
+        const rolls = r.rolls.map(() => sides);
+        return { type: p.type, total: { ...r, rolls, total: rolls.reduce((a, b) => a + b, 0) + r.modifier } };
+      }
+      return { type: p.type, total: r };
+    });
     for (const t of hostileTargets) {
       let r: { success: boolean };
-      if (mc.careful.has(t.id)) {
-        // Careful Spell (PHB p.102): the chosen creature automatically succeeds on its saving throw.
-        log(s, `${t.name} is shielded by Careful Spell and automatically succeeds on the save.`, "spell");
+      // Subclass changes to this target's save (Sculpt Spells, Potent Cantrip, Magical Ambush...).
+      const sc = subSpellSave(ctx, s, caster, spell, t);
+      if (mc.careful.has(t.id) || sc.autoSuccess) {
+        // Careful Spell (PHB p.102) and Sculpt Spells (PHB p.117): the chosen creature automatically succeeds on its saving throw.
+        log(s, `${t.name} is shielded by ${mc.careful.has(t.id) ? "Careful Spell" : "the caster's sculpting"} and automatically succeeds on the save.`, "spell");
         r = { success: true };
-      } else r = rollSave(ctx, s, t, m.save as Ability, dc, { magic: true, coverFrom: targeting.area ? targeting.origin : undefined, label: `${t.name} ${(m.save as string).toUpperCase()} save vs ${spell.name}`, against: [...(cond ? [cond] : []), ...rolled.map((d) => d.type)], ...(mc.heightened === t.id ? { disadvantage: true } : {}) });
+      } else r = rollSave(ctx, s, t, m.save as Ability, dc, { magic: true, coverFrom: targeting.area ? targeting.origin : undefined, label: `${t.name} ${(m.save as string).toUpperCase()} save vs ${spell.name}`, against: [...(cond ? [cond] : []), ...rolled.map((d) => d.type)], ...(mc.heightened === t.id || sc.disadvantage ? { disadvantage: true } : {}) });
       affected.push(t.id);
       outcomes.set(t.id, r.success ? "saved" : "failed-save");
       for (const d of rolled) {
-        const amount = saveDamage(t, m.save as Ability, r.success, d.total.total, half);
+        const first = rolled.indexOf(d) === 0;
+        const base = d.total.total + (first ? subSpellDamage(ctx, s, caster, spell, t, d.type) : 0);
+        const amount = r.success && sc.noneOnSuccess ? 0 : saveDamage(t, m.save as Ability, r.success, base, half || Boolean(sc.halfOnSuccess));
         if (amount > 0) {
           const sides = parseDice(parts[rolled.indexOf(d)]?.dice ?? "1d1").sides;
           log(s, `${spell.name} deals ${amount} ${d.type} to ${t.name}.`, "damage", sides > 0 ? [{ kind: "damage", label: `${spell.name} ${d.type}`, sides, dice: [...d.total.rolls], kept: [...d.total.rolls], modifier: d.total.modifier, total: d.total.total, outcome: "info" }] : undefined);
-          applyDamage(ctx, s, t, amount, d.type, { magical: true, source: spell.name });
+          applyDamage(ctx, s, t, amount, d.type, { magical: true, source: spell.name, by: caster });
         }
       }
       if (!r.success && cond && alive(t)) {
@@ -579,8 +614,12 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
     const mod = spell.level > 0 && parseDice(healDice).sides > 0 ? abilityMod(caster.abilities[caster.spellAbility ?? "wis"]) : 0;
     heals = true;
     for (const t of hostileTargets) {
-      const r = roll(healDice, ctx.rng);
-      const amount = r.total + mod;
+      // Disciple of Life adds to the healing; Supreme Healing uses the dice's maximum (PHB p.60).
+      const sh = subHealing(ctx, s, caster, spell, t, slotLevel);
+      const rolled = roll(healDice, ctx.rng);
+      const maxRolls = sh.max ? rolled.rolls.map(() => parseDice(healDice).sides) : undefined;
+      const r = maxRolls ? { ...rolled, rolls: maxRolls, total: maxRolls.reduce((a, b) => a + b, 0) + rolled.modifier } : rolled;
+      const amount = r.total + mod + sh.add;
       const sides = parseDice(healDice).sides;
       log(s, `${spell.name} restores ${amount} HP to ${t.name}.`, "heal", sides > 0 ? [{ kind: "damage", label: `${spell.name} healing`, sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier + mod, total: amount, outcome: "info" }] : undefined);
       healCombatant(s, t, amount);
@@ -600,6 +639,8 @@ export function castSpell(ctx: Ctx, s: CombatState, caster: Combatant, req: Cast
   for (const id of affected) if (spell.concentration && caster.concentration && !caster.concentration.targets.includes(id) && id !== caster.id) caster.concentration.targets.push(id);
   const fxDamage = parts[0]?.type ?? MULTI_PROJECTILE[spell.name.toLowerCase()]?.type ?? (spell.name.toLowerCase() === "eldritch blast" ? "force" : "");
   emitSpellFx(s, caster, spell, targeting, req, { slotLevel: slotUsed ?? spell.level, damageType: fxDamage, heals, hpBefore, outcomes });
+  // Subclass reactions to a finished cast (Arcane Deflection's limit, War Magic, Blessed Healer, Inspiring Smite...).
+  subAfterCast(ctx, s, caster, spell, { slotLevel, targets: hostileTargets, kind, slotUsed });
   return { spell: spell.name, slotUsed, affected: [...new Set(affected)], narrativeOnly, ...(narrativeOnly ? { note: spell.summary } : {}) };
 }
 

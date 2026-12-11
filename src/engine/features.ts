@@ -26,6 +26,7 @@ import { aiClassFeatures, classFeatureRows, classFeatureTargets, useClassFeature
 
 const need = (cond: boolean, msg: string): void => { if (!cond) throw new Error(msg); };
 
+import { subAiAfter, subAiBefore, subRows, subTargets, subUse } from "./subclass/index.js";
 export type FeatureCost = "action" | "bonus" | "free";
 /** "beast": the player picks a form (wildshape.ts beastOptions). */
 export type FeatureTarget = "none" | "ally" | "foe" | "point" | "beast";
@@ -122,6 +123,8 @@ export function featureRows(ctx: Ctx, s: CombatState, c: Combatant): FeatureRow[
   rows.push(...optionFeatureRows(s, c, why));
   // Countercharm, Empty Body, Stillness of Mind, Cleansing Touch, Stroke of Luck, Flash of Genius (classFeatureCombat.ts).
   rows.push(...classFeatureRows(s, c, why));
+  // Subclass actions (Channel Divinity options, Wrath of the Storm, Psionic Power...): subclass/*.ts.
+  rows.push(...subRows(ctx, s, c, why));
   return rows;
 }
 
@@ -135,7 +138,7 @@ export function featureTargets(s: CombatState, c: Combatant, id: string): Combat
     case "off-hand": { const o = offHand(c); return o ? enemiesOf(s, c).filter((e) => alive(e) && attackBlockedReason(s, c, e, o) === null) : []; }
     case "martial-arts": case "flurry": { const u = unarmed(c); return u ? enemiesOf(s, c).filter((e) => alive(e) && attackBlockedReason(s, c, e, u) === null) : []; }
     case "starry-arrow": return featureTargetsArrow(s, c);
-    default: return id.startsWith("opt-") ? optionFeatureTargets(s, c, id) : id.startsWith("feat-") ? classFeatureTargets(s, c, id) : [];
+    default: return id.startsWith("opt-") ? optionFeatureTargets(s, c, id) : id.startsWith("feat-") ? classFeatureTargets(s, c, id) : id.startsWith("sub-") ? subTargets(s, c, id) : [];
   }
 }
 
@@ -265,6 +268,8 @@ export function useFeature(ctx: Ctx, s: CombatState, c: Combatant, id: string, a
   if (useWildShapeFeature(ctx, s, c, id, r, aim)) { emitClassFx(s, c, r.name, "shape"); return; }
   if (id.startsWith("opt-")) { useOptionFeature(ctx, s, c, id, aim.targetId); return; }
   if (id.startsWith("feat-")) { useClassFeature(s, c, id, target); return; }
+  // Subclass features pay their own cost (subclass/*.ts).
+  if (id.startsWith("sub-")) { subUse(ctx, s, c, id, target, aim); return; }
   const font = /^font-(slot|points)-(\d)$/.exec(id);
   if (font) {
     const lvl = Number(font[2]);
@@ -325,6 +330,7 @@ export function aiFeaturesBefore(ctx: Ctx, s: CombatState, c: Combatant): boolea
     if (undead.length >= 2 || (undead.length === 1 && (undead[0] as Combatant).hp >= 15)) { if (tryUse(ctx, s, c, "turn-undead")) return true; }
   }
   if (aiWildShapeBefore(ctx, s, c, (id) => usable(ctx, s, c, id), (id, aim) => tryUse(ctx, s, c, id, aim))) return true;
+  if (subAiBefore(ctx, s, c, (id) => usable(ctx, s, c, id), (id, aim) => tryUse(ctx, s, c, id, aim))) return true;
   const close = foes.some((e) => feetTo(c, e) <= c.turn.movement + 5);
   if (close && usable(ctx, s, c, "rage")) tryUse(ctx, s, c, "rage");
   if (close && usable(ctx, s, c, "reckless") && c.hp > c.maxHp / 2) tryUse(ctx, s, c, "reckless");
@@ -342,6 +348,7 @@ export function aiFeaturesAfter(ctx: Ctx, s: CombatState, c: Combatant, again: (
   const hard = foes.reduce((sum, e) => sum + e.hp, 0) > 25 || s.combatants.some((a) => a.side === c.side && !a.dead && a.hp <= 0);
   if (hard && !c.turn.action && usable(ctx, s, c, "action-surge") && tryUse(ctx, s, c, "action-surge")) again();
   if (!s.over) aiWildShapeAfter(ctx, s, c, (id) => usable(ctx, s, c, id), (id, aim) => tryUse(ctx, s, c, id, aim));
+  if (!s.over) subAiAfter(ctx, s, c, (id) => usable(ctx, s, c, id), (id, aim) => tryUse(ctx, s, c, id, aim));
   if (s.over || !c.turn.bonus) return;
   for (const id of [(c.uses["feat:Ki"] ?? 0) >= 2 ? "flurry" : "", "martial-arts", "off-hand"]) {
     if (!id || !usable(ctx, s, c, id)) continue;

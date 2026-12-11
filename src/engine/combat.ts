@@ -6,7 +6,7 @@
  * Spells live in spellcast.ts and monster decisions in monsterAi.ts; both build on the primitives exported here.
  */
 import type { Ability, Monster } from "../data/schema.js";
-import { type Character, armorClass, maxSlots, proficiency, saveBonus, skillBonus } from "./character.js";
+import { type Character, armorClass, castingClass, maxSlots, proficiency, saveBonus, skillBonus } from "./character.js";
 import { breathWeapon, combatEffects, featurePools, featureSpeedBonus, racialResistances } from "./featureRules.js";
 import { classOptionTags, devilsSightFeet, grantedSpells, pactWeapon, thirstingBlade } from "./classOptions.js";
 import {
@@ -28,6 +28,11 @@ import { emitFx } from "./fx.js";
 import { hashSeed, type Rng } from "./rng.js";
 import { SKILLS, XP_BY_CR, abilityMod, crValue } from "./tables.js";
 import { endStarryForm, endSymbiotic, formsOnCondition, formsTurnStart, revertWildShape, symbioticType } from "./wildshape.js";
+import {
+  type SubInfo, subAfterDamage, subAfterRoll, subAttackMods, subBeforeRoll, subBuild, subDamageTaken, subDefend, subInitiative, subInitiativeAdvantage,
+  subAttackOptions, subInfo, subOnDrop, subOnHit, subOnMiss, subPierces, subResists, subSaveAdvantage, subSaveDisadvantage, subSaveFail, subSaveMod, subShrugOff,
+  subToHit, subTurnEnd, subTurnStart, subWhenHit, subclassSpells,
+} from "./subclass/index.js";
 
 /** Catalogue kind whose bright and dim radii match `l` (falls back to a light spell). Pure. */
 export function lightKindOf(l: LightSource): LightKind {
@@ -145,6 +150,8 @@ export interface Combatant {
   flags: string[];
   /** A druid in a Wild Shape form, with the normal form's statistics to restore (wildshape.ts). */
   wildShape?: WildShapeState;
+  /** The character's subclass and the subclass features it has reached (subclass/index.ts). */
+  sub?: SubInfo;
 }
 
 /** Wild Shape in effect: the form taken and the druid's own statistics, restored on reverting (PHB p.67). */
@@ -421,6 +428,8 @@ export function characterAttackOptions(data: GameData, ch: Character): AttackOpt
   const uMod = martial ? Math.max(strMod, dexMod) : strMod;
   const uDice = martial && maDie ? `1${maDie}${uMod === 0 ? "" : uMod > 0 ? `+${uMod}` : `${uMod}`}` : String(Math.max(1, 1 + strMod));
   out.push({ name: "Unarmed Strike", kind: "attack", melee: true, ranged: false, reach: 5, rangeNormal: 0, rangeLong: 0, toHit: uMod + proficiency(ch), damage: [{ dice: uDice, type: "bludgeoning" }], magical: tags.includes("ki-strikes"), weapon: true, ability: martial && dexMod > strMod ? "dex" : "str", ...(martial ? { monk: true } : {}) });
+  // Subclass attacks (Psychic Blades, Shadow Blade-like weapons, Pact weapons...): subclass/*.ts.
+  subAttackOptions(data, ch, out);
   return out;
 }
 
@@ -454,7 +463,8 @@ export function carriedLightKind(ch: Character): LightKind | undefined {
 
 /** Creates a combatant from a character, translating equipment, prepared spells and slots. */
 export function characterCombatant(data: GameData, ch: Character, id: string, pos: Pos): Combatant {
-  const cls = data.classes.require(ch.className);
+  // An Eldritch Knight or Arcane Trickster casts with a third-caster table its class lacks (character.ts castingClass).
+  const cls = castingClass(data, ch);
   const saves = {} as Record<Ability, number>;
   for (const a of ["str", "dex", "con", "int", "wis", "cha"] as const) saves[a] = saveBonus(ch, a);
   const skills: Record<string, number> = {};
@@ -478,7 +488,8 @@ export function characterCombatant(data: GameData, ch: Character, id: string, po
   });
   if (ch.featureUses?.["Relentless Rage"]) uses["relentless-rage"] = ch.featureUses["Relentless Rage"];
   const purity = ch.features.includes("Purity of Body");
-  return {
+  const sub = subInfo(data, ch);
+  const c: Combatant = {
     id, name: ch.name, side: "party", kind: ch.companion ? "companion" : "pc", ref: ch.id, size: (race?.size ?? "medium").toLowerCase(), pos, ac: armorClass(data, ch), hp: ch.hp.current, maxHp: ch.hp.max, temp: ch.hp.temp,
     abilities: { ...ch.abilities }, saves, skills, senses: characterSenses(data, ch), speed: (race?.speed ?? 30) + featureSpeedBonus(data, ch), flySpeed: 0, swimSpeed: race?.speedOther["swim"] ?? 0, flying: false,
     ...(lightKind ? { light: { kind: lightKind, lit: false } } : {}),
@@ -486,8 +497,12 @@ export function characterCombatant(data: GameData, ch: Character, id: string, po
     resist: racialResistances(data, ch), vuln: [], immune: purity ? ["poison"] : [], conditionImmune: purity ? ["poisoned"] : [], conditions: [], exhaustion: 0,
     deathSaves: { success: 0, failure: 0 }, dead: false, stable: false, initiative: 0,
     turn: { action: true, bonus: true, reaction: true, movement: 0, dodging: false, disengaged: false }, attacks, uses, slots: maxSlots(data, ch).map((m, i) => Math.max(0, m - (ch.slotsUsed[i] ?? 0))),
-    spells: [...new Set([...cantrips, ...ch.preparedSpells, ...grantedSpells(ch)])], effects: [...combatEffects(data, ch), ...classOptionTags(ch)], level: ch.level, proficiency: proficiency(ch), spellAbility: sc?.ability, spellDc: dc, spellAttack: dc === undefined ? undefined : dc - 8, flags: [],
+    spells: [...new Set([...cantrips, ...ch.preparedSpells, ...grantedSpells(ch), ...subclassSpells(data, ch)])], effects: [...combatEffects(data, ch), ...classOptionTags(ch)], level: ch.level, proficiency: proficiency(ch), spellAbility: sc?.ability, spellDc: dc, spellAttack: dc === undefined ? undefined : dc - 8, flags: [],
+    ...(sub ? { sub } : {}),
   };
+  // Resistances, senses and other passive traits of the subclass (subclass/*.ts).
+  subBuild(data, ch, c);
+  return c;
 }
 
 // ---------------------------------------------------------------- vision, light, cover
@@ -564,7 +579,7 @@ export function startCombat(ctx: Ctx, party: readonly Character[], foes: readonl
   const s: CombatState = { env, combatants, order: [], turnIndex: 0, round: 1, log: [], over: null };
   const rolls: RollEvent[] = [];
   for (const c of combatants) {
-    const r = rollD20(ctx.rng, c.effects.includes("feral-instinct") ? "advantage" : "normal");
+    const r = rollD20(ctx.rng, c.effects.includes("feral-instinct") || subInitiativeAdvantage(c) ? "advantage" : "normal");
     // Jack of All Trades (PHB p.54): half proficiency on initiative, a Dexterity check without proficiency.
     const mod = abilityMod(c.abilities.dex) + Number(c.effects.find((e) => e.startsWith("jack:"))?.slice(5) ?? 0);
     c.initiative = r.kept + mod;
@@ -572,6 +587,8 @@ export function startCombat(ctx: Ctx, party: readonly Character[], foes: readonl
     // Ambush (Tasha's p.42): a superiority die on initiative; Superior Inspiration and Perfect Self refill an empty pool.
     c.initiative += optionInitiative(ctx, s, c);
     featureInitiative(s, c);
+    // Subclass initiative bonuses (Gloom Stalker's Dread Ambusher, Swashbuckler's Rakish Audacity...).
+    c.initiative += subInitiative(ctx, s, c);
     if (opts.surprised === c.side) c.flags.push("surprised");
     // Anyone with a light source who is in the dark lights it before the fight starts.
     if (c.light && env.ambient !== "bright" && c.senses.darkvision < 60) c.light.lit = true;
@@ -598,8 +615,27 @@ function damageMatches(entry: string, type: string, magical: boolean): boolean {
  * their HP maximum; damage while already at 0 is a death-save failure (two on a crit, instant death on massive damage).
  * Returns HP actually removed.
  */
-export function applyDamage(ctx: Ctx, s: CombatState, target: Combatant, amount: number, type: string, opts: { crit?: boolean; magical?: boolean; source?: string; carried?: boolean } = {}): number {
+export function applyDamage(ctx: Ctx, s: CombatState, target: Combatant, amount: number, type: string, opts: DamageOpts = {}): number {
   if (target.dead) return 0;
+  const before = target.hp;
+  const dealt = applyDamageInner(ctx, s, target, amount, type, opts);
+  if (!opts.carried) {
+    // Subclass reactions to damage, then to a creature dropping (Retaliation, Dark One's Blessing, Keeper of Souls...).
+    if (dealt > 0) subAfterDamage(ctx, s, target, dealt, type.toLowerCase(), opts);
+    if (before > 0 && (target.hp <= 0 || target.dead)) subOnDrop(ctx, s, target, opts.by);
+  }
+  return dealt;
+}
+
+export interface DamageOpts {
+  crit?: boolean; magical?: boolean; source?: string;
+  /** Damage carried over from a Wild Shape form that dropped to 0. */
+  carried?: boolean;
+  /** Who dealt the damage, when a creature did. */
+  by?: Combatant;
+}
+
+function applyDamageInner(ctx: Ctx, s: CombatState, target: Combatant, amount: number, type: string, opts: DamageOpts): number {
   const t = type.toLowerCase();
   const magical = opts.magical ?? false;
   let dmg = Math.max(0, amount);
@@ -607,10 +643,14 @@ export function applyDamage(ctx: Ctx, s: CombatState, target: Combatant, amount:
   if (opts.carried) { /* applied as is */ } else if (target.immune.some((e) => damageMatches(e, t, magical))) dmg = 0;
   else {
     const physical = ["bludgeoning", "piercing", "slashing"].includes(t);
-    const res = target.resist.some((e) => damageMatches(e, t, magical)) || (physical && target.effects.some((e) => e === "rage" || e.startsWith("rage:")));
+    // Some subclass damage ignores resistance (Inescapable Destruction); some subclasses grant it (Bear Totem Spirit).
+    const res = (target.resist.some((e) => damageMatches(e, t, magical)) || (physical && target.effects.some((e) => e === "rage" || e.startsWith("rage:"))) || subResists(s, target, t, opts))
+      && !subPierces(s, target, t, opts);
     const vul = target.vuln.some((e) => damageMatches(e, t, magical));
     if (res && !vul) dmg = Math.floor(dmg / 2);
     else if (vul && !res) dmg *= 2;
+    // Subclass reductions and absorptions (Spirit Shield, Arcane Ward) after resistance, before temporary hit points.
+    if (dmg > 0) dmg = subDamageTaken(ctx, s, target, dmg, t, opts);
   }
   if (dmg === 0) { log(s, `${target.name} takes no ${t} damage.`, "damage"); return 0; }
   // Tomb of Levistus (XGtE p.57): a reaction that wraps the warlock in ice and temporary hit points before the damage lands.
@@ -637,7 +677,7 @@ export function applyDamage(ctx: Ctx, s: CombatState, target: Combatant, amount:
     // knocked out only if that damage reduces it to 0. One concentration check covers the whole hit.
     const overflow = real - hpBefore;
     revertWildShape(s, target, `the ${target.wildShape.form.toLowerCase()} form drops to 0 HP`);
-    const carried = overflow > 0 ? applyDamage(ctx, s, target, overflow, t, { ...opts, carried: true }) : 0;
+    const carried = overflow > 0 ? applyDamageInner(ctx, s, target, overflow, t, { ...opts, carried: true }) : 0;
     if (target.hp > 0 && target.concentration) concentrationCheck(ctx, s, target, dmg);
     return hpBefore + carried;
   }
@@ -672,6 +712,8 @@ function shrugOffDeath(ctx: Ctx, s: CombatState, c: Combatant): boolean {
     log(s, `${c.name} drops to 1 HP instead (Relentless Endurance)!`, "heal");
     return true;
   }
+  // Subclass features that keep a creature up (Rage Beyond Death, Undying's Defy Death...).
+  if (subShrugOff(ctx, s, c)) return true;
   // Gift of the Protectors (XGtE p.56): a name in the warlock's Book of Shadows drops to 1 HP instead, once per long rest. Checked
   // last so the creature's own once-per-rest features are used first.
   return optionShrugOff(s, c);
@@ -738,7 +780,7 @@ function concentrationCheck(ctx: Ctx, s: CombatState, c: Combatant, dmg: number)
   const dragon = c.effects.includes("starry:dragon") && !isIncapacitated(c);
   // Eldritch Mind (Tasha's p.71): advantage on Constitution saves to keep concentrating.
   const mind = c.effects.includes("inv:eldritch-mind") ? { advantage: true } : {};
-  const r = rollSave(ctx, s, c, "con", dc, dragon ? { minD20: 10, label: `${c.name} CON save (concentration, Dragon)`, ...mind } : mind);
+  const r = rollSave(ctx, s, c, "con", dc, dragon ? { minD20: 10, label: `${c.name} CON save (concentration, Dragon)`, against: ["concentration"], ...mind } : { against: ["concentration"], ...mind });
   if (!r.success) endConcentration(s, c);
 }
 
@@ -820,7 +862,10 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
   if (vs.includes("poison") || vs.includes("poisoned")) { if (c.effects.includes("poison-resilience")) adv = true; }
   // Countercharm (PHB p.54): a performing bard's allies within 30 ft have advantage against being charmed or frightened.
   if (featureSaveAdvantage(s, c, vs)) adv = true;
-  const mode = adv && !opts.disadvantage ? "advantage" : opts.disadvantage && !adv ? "disadvantage" : "normal";
+  const info = { dc, magic: opts.magic, against: vs, label };
+  if (subSaveAdvantage(s, c, ability, info)) adv = true;
+  const disadv = Boolean(opts.disadvantage) || subSaveDisadvantage(s, c, ability, info);
+  const mode = adv && !disadv ? "advantage" : disadv && !adv ? "disadvantage" : "normal";
   const once = (): { d: ReturnType<typeof rollD20>; lucky: boolean } => {
     let d = rollD20(ctx.rng, mode);
     let lucky = false;
@@ -831,7 +876,8 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
   const bless = c.effects.some((e) => e.startsWith("bless")) ? roll("1d4", ctx.rng).total : 0;
   const cover = ability === "dex" && opts.coverFrom ? COVER_AC[coverFor(s, opts.coverFrom, c)] : 0;
   const aura = auraBonus(s, c);
-  const mod = c.saves[ability] + bless + cover + aura;
+  const subMod = subSaveMod(ctx, s, c, ability, info);
+  const mod = c.saves[ability] + bless + cover + aura + subMod;
   let { d, lucky } = once();
   let total = d.kept + mod;
   let success = d.kept !== 1 && total >= dc;
@@ -839,9 +885,16 @@ export function rollSave(ctx: Ctx, s: CombatState, c: Combatant, ability: Abilit
   if (lucky) notes.push("Lucky reroll");
   if (aura) notes.push(`aura +${aura}`);
   if (cover) notes.push(`cover +${cover}`);
+  if (subMod) notes.push(`${subMod > 0 ? "+" : ""}${subMod}`);
   if (!success && d.kept !== 1) { const add = useInspiration(ctx, s, c, dc - total); if (add) { total += add; success = total >= dc; notes.push(`inspired +${add}`); } }
   // Protection of the Talisman (XGtE p.57) and Flash of Genius (TCE p.13): a bonus added to a failed save.
   if (!success && d.kept !== 1) { const add = featureSaveBonus(ctx, s, c, dc - total); if (add) { total += add; success = total >= dc; notes.push(`+${add}`); } }
+  // Subclass help with a failed save: a bonus (Emboldening Bond) or one reroll (Fanatical Focus).
+  if (!success && d.kept !== 1) {
+    const f = subSaveFail(ctx, s, c, ability, { ...info, total });
+    if (f?.reroll) { ({ d } = once()); total = d.kept + mod; success = d.kept !== 1 && total >= dc; notes.push(f.note ?? "reroll"); }
+    else if (f?.add) { total += f.add; success = total >= dc; notes.push(f.note ?? `+${f.add}`); }
+  }
   // Diamond Soul (PHB p.79): 1 ki to reroll a failed save.
   if (!success && featureSaveReroll(s, c, label, total, dc)) {
     ({ d } = once());
@@ -907,6 +960,10 @@ export function attackModifiers(s: CombatState, attacker: Combatant, target: Com
   const om = optionAttackMods(s, attacker, target);
   for (const r of om.adv) A(r);
   for (const r of om.dis) D(r);
+  // Subclass auras and marks (Totemic Attunement, Ancestral Protectors, Vow of Enmity...).
+  const sm = subAttackMods(s, attacker, target, opt);
+  for (const r of sm.adv) A(r);
+  for (const r of sm.dis) D(r);
   if (["paralyzed", "unconscious"].some((n) => hasCondition(target, n as ConditionName)) && dist <= 5) autoCrit = true;
   // Vision: an attacker who cannot see the target guesses (disadvantage); a target who cannot see the attacker is vulnerable (advantage).
   const aSees = canSee(s, attacker, target);
@@ -983,7 +1040,7 @@ export function rollAndApplyDamage(ctx: Ctx, s: CombatState, attacker: Combatant
     if (reduceLeft > 0) { const cut = Math.min(amount, reduceLeft); amount -= cut; reduceLeft -= cut; notes.push(`-${cut} deflected`); }
     const ev: RollEvent = { kind: "damage", label: `${source} ${p.type} damage`, sides: r.sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier + rage, total: r.total + rage, outcome: crit ? "crit" : "info" };
     log(s, `${attacker.name}'s ${source} deals ${amount} ${p.type}${crit ? " (crit)" : ""}${rage ? " (rage)" : ""}${notes.length ? ` (${notes.join(", ")})` : ""}.`, "damage", r.sides > 0 ? [ev] : undefined);
-    if (amount > 0) sum += applyDamage(ctx, s, target, amount, p.type, { crit, magical, source });
+    if (amount > 0) sum += applyDamage(ctx, s, target, amount, p.type, { crit, magical, source, by: attacker });
   });
   return sum;
 }
@@ -1017,21 +1074,32 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
     m.reasons.push(`-${protector.name} protects`);
     if (m.advantage) { m.advantage = false; m.disadvantage = false; }
   }
+  // Subclass reactions before the roll (Warding Flare).
+  subBeforeRoll(ctx, s, attacker, target, opt, m);
   const mode = m.advantage && !m.disadvantage ? "advantage" : m.disadvantage && !m.advantage ? "disadvantage" : "normal";
   let d = rollD20(ctx.rng, mode);
   if (d.kept === 1 && attacker.effects.includes("lucky")) { const re = rollD20(ctx.rng); d = { kept: re.kept, dice: [...d.dice, ...re.dice] }; m.reasons.push("+Lucky reroll"); }
   const bless = attacker.effects.some((e) => e.startsWith("bless")) ? roll("1d4", ctx.rng).total : 0;
-  let mod = opt.toHit + bless;
+  // Subclass bonuses decided before the roll (Sacred Weapon, Emboldening Bond...).
+  const subHit = subToHit(ctx, s, attacker, target, opt);
+  let mod = opt.toHit + bless + subHit;
   let total = d.kept + mod;
   const ac = target.ac + COVER_AC[m.cover];
   const critMin = opt.weapon ? Number(/^crit:(\d+)/.exec(attacker.effects.find((e) => e.startsWith("crit:")) ?? "")?.[1] ?? 20) : 20;
   let hit = d.kept >= critMin || (d.kept !== 1 && total >= ac);
+  // Subclass reactions once the d20 is known (Guided Strike, Cutting Words, Sentinel at Death's Door).
+  let critCancelled = false;
+  {
+    const rc = subAfterRoll(ctx, s, attacker, target, opt, { d20: d.kept, total, ac, hit, crit: d.kept >= critMin });
+    if (rc.add) { mod += rc.add; total += rc.add; hit = d.kept >= critMin || (d.kept !== 1 && total >= ac); }
+    if (rc.cancelCrit) critCancelled = true;
+  }
   if (!hit && d.kept !== 1) { const add = useInspiration(ctx, s, attacker, ac - total); if (add) { mod += add; total += add; hit = total >= ac; } }
   if (!hit && d.kept !== 1) { const add = optionPrecision(ctx, s, attacker, target, opt, ac - total); if (add) { mod += add; total += add; hit = total >= ac; m.reasons.push(`+Precision Attack ${add}`); } }
   // Stroke of Luck (PHB p.96): a miss becomes a hit, once per short rest.
   if (!hit && strokeOfLuck(s, attacker, target)) { hit = true; m.reasons.push("+Stroke of Luck"); }
   breakShadows(s, attacker, "attacks");
-  const crit = d.kept >= critMin || (hit && m.autoCrit);
+  const crit = !critCancelled && (d.kept >= critMin || (hit && m.autoCrit));
   delete attacker.turn.helpedBy;
   const wasHidden = attacker.hiddenStealth !== undefined;
   delete attacker.hiddenStealth;
@@ -1051,6 +1119,7 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
     log(s, `${head} — miss.${notes ? ` [${notes}]` : ""}`, "miss", [ev]);
     const dmg = rider?.spec.effect === "lightning" ? lightningArrow(ctx, s, attacker, target, rider, false, false) : 0;
     optionAfterMiss(ctx, s, attacker, target, opt);
+    subOnMiss(ctx, s, attacker, target, opt);
     return { hit, crit: false, roll: d.kept, total, damage: dmg };
   }
   log(s, `${head} — ${crit ? "CRITICAL HIT" : "hit"}.${notes ? ` [${notes}]` : ""}`, "hit", [ev]);
@@ -1069,6 +1138,8 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
     halve = true;
     log(s, `${target.name} uses Uncanny Dodge.`, "info");
   } else if (canReact) reduce += optionDefend(ctx, s, target, attacker, opt);
+  // Subclass defenses against a hit (the target's own or an ally's reaction).
+  { const sd = subDefend(ctx, s, attacker, target, opt); reduce += sd.reduce; if (sd.halve) halve = true; }
   const meleeWeapon = Boolean(opt.weapon && reachNow);
   if (rider?.spec.effect === "lightning") return { hit, crit, roll: d.kept, total, damage: lightningArrow(ctx, s, attacker, target, rider, true, crit) };
   const weaponDie = parseDice(opt.damage[0]?.dice ?? "1").sides;
@@ -1086,9 +1157,12 @@ function resolveAttackRoll(ctx: Ctx, s: CombatState, attacker: Combatant, target
   // Hex and Hunter's Mark (PHB p.251): 1d6 more on each hit against the cursed creature.
   if (!target.dead) damage += optionCurseDamage(ctx, s, attacker, target, opt, crit, halve);
   if (!target.dead) damage += optionOnHit(ctx, s, attacker, target, opt, crit, total);
+  // Subclass on-hit damage and riders (Divine Strike, Divine Fury, Psychic Blades...).
+  if (!target.dead) damage += subOnHit(ctx, s, attacker, target, opt, { crit, total, meleeWeapon, halve });
   if (opt.extra && !target.dead) applyExtra(ctx, s, attacker, target, opt);
   // Rebuke of the Talisman (XGtE p.57): the hit warlock lashes back with its reaction.
   optionWhenHit(ctx, s, target, attacker);
+  subWhenHit(ctx, s, attacker, target, opt, { crit, total, meleeWeapon, halve, damage });
   return { hit, crit, roll: d.kept, total, damage };
 }
 
@@ -1293,7 +1367,7 @@ function smite(ctx: Ctx, s: CombatState, attacker: Combatant, target: Combatant,
   const r = roll(expr, ctx.rng);
   const amount = halve ? Math.floor(r.total / 2) : r.total;
   log(s, `${attacker.name}'s blade blazes with radiance for ${amount}${note}!`, "hit", [{ kind: "damage", label: note ? "Divine Smite" : "Improved Divine Smite", sides: 8, dice: [...r.rolls], kept: [...r.rolls], modifier: 0, total: r.total, outcome: crit ? "crit" : "info" }]);
-  const dealt = applyDamage(ctx, s, target, amount, "radiant", { crit, magical: true, source: "Divine Smite" });
+  const dealt = applyDamage(ctx, s, target, amount, "radiant", { crit, magical: true, source: "Divine Smite", by: attacker });
   emitClassHit(s, attacker, target, "Divine Smite", "smite", "radiant");
   return dealt;
 }
@@ -1336,7 +1410,7 @@ function sneakAttack(ctx: Ctx, s: CombatState, attacker: Combatant, target: Comb
   const r = roll(expr, ctx.rng);
   const amount = halve ? Math.floor(r.total / 2) : r.total;
   log(s, `${attacker.name} lands a Sneak Attack for ${amount}!`, "hit", [{ kind: "damage", label: "Sneak Attack", sides: parseDice(expr).sides, dice: [...r.rolls], kept: [...r.rolls], modifier: r.modifier, total: r.total, outcome: "crit" }]);
-  const dealt = applyDamage(ctx, s, target, amount, opt.damage[0]?.type ?? "piercing", { crit, magical: opt.magical, source: "Sneak Attack" });
+  const dealt = applyDamage(ctx, s, target, amount, opt.damage[0]?.type ?? "piercing", { crit, magical: opt.magical, source: "Sneak Attack", by: attacker });
   emitClassHit(s, attacker, target, "Sneak Attack", "strike", opt.damage[0]?.type ?? "piercing");
   return dealt;
 }
@@ -1413,6 +1487,7 @@ export function beginTurn(ctx: Ctx, s: CombatState): void {
   c.effects = c.effects.filter((e) => e !== "reckless" && e !== "patient-defense");
   optionTurnStart(ctx, s, c);
   featureTurnStart(s, c);
+  subTurnStart(ctx, s, c);
   const rageUntil = Number(/^rage-until:(\d+)/.exec(c.effects.find((e) => e.startsWith("rage-until:")) ?? "")?.[1] ?? Infinity);
   if (s.round > rageUntil) endRage(s, c, "a minute has passed");
   for (const e of c.effects.filter((x) => x.startsWith("ac+") && x.includes(":until-turn"))) { c.ac -= acEffectBonus(e); c.effects.splice(c.effects.indexOf(e), 1); }
@@ -1461,6 +1536,7 @@ export function endTurn(ctx: Ctx, s: CombatState): void {
   // Persistent Rage (PHB p.49): rage ends early only by falling unconscious or by choice.
   if (isRaging(c)) { if (!c.flags.includes("rage-kept") && !c.effects.includes("persistent-rage")) endRage(s, c, "no attack or damage since last turn"); else c.flags = c.flags.filter((f) => f !== "rage-kept"); }
   featureTurnEnd(s, c);
+  subTurnEnd(ctx, s, c);
   for (const cond of [...c.conditions]) {
     if (cond.expiresRound !== undefined && s.round >= cond.expiresRound) { removeCondition(c, cond.name); log(s, `${c.name} is no longer ${cond.name}.`, "condition"); continue; }
     if (cond.saveEnd) {
@@ -1572,7 +1648,9 @@ function walk(ctx: Ctx, s: CombatState, c: Combatant, dest: Pos, o: WalkOptions)
       if (distance(e.pos, prev) <= opt.reach && distance(e.pos, cell) > opt.reach) {
         e.turn.reaction = false;
         log(s, `${e.name} makes an opportunity attack!`, "info");
-        resolveAttack(ctx, s, e, c, opt);
+        // "opportunity" marks the attack as an opportunity attack for the hooks that care (Eagle Totem Spirit, Sentinel-like features).
+        e.flags.push("opportunity");
+        try { resolveAttack(ctx, s, e, c, opt); } finally { e.flags = e.flags.filter((f) => f !== "opportunity"); }
         if (c.hp <= 0 || c.dead) { stopped = "knocked down"; break; }
       }
     }

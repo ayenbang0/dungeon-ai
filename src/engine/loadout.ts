@@ -4,7 +4,7 @@
  * Never invents data: every item and spell comes from the loaded catalogs; phrases it cannot resolve are returned, not hidden.
  */
 import type { ClassDef, Item, Spell } from "../data/schema.js";
-import { addItem, equip, slotRow, type Character } from "./character.js";
+import { addItem, castingClass, equip, slotRow, thirdCaster, thirdCasterFreePicks, type Character, type ThirdCaster } from "./character.js";
 import type { GameData } from "./data.js";
 import type { Rng } from "./rng.js";
 import { abilityMod } from "./tables.js";
@@ -224,6 +224,8 @@ const pickBest = (pool: Spell[], have: Set<string>, count: number, rng: Rng): st
  * Idempotent. No-op for non-casters.
  */
 export function autoSpells(data: GameData, rng: Rng, ch: Character): void {
+  const third = thirdCaster(ch);
+  if (third) { autoThirdCasterSpells(data, rng, ch, third); return; }
   const cls = data.classes.require(ch.className);
   const sc = cls.spellcasting;
   if (!sc || sc.kind === "none") return;
@@ -261,6 +263,34 @@ export function autoSpells(data: GameData, rng: Rng, ch: Character): void {
     for (const n of pickBest(leveled(), known, wanted - have, rng)) { known.add(n); ch.knownSpells.push(n); }
     ch.preparedSpells = ch.knownSpells.filter((n) => (data.spells.find(n)?.level ?? 0) > 0);
   }
+}
+
+/**
+ * Eldritch Knight and Arcane Trickster spells (PHB p.74-75, p.97-98): cantrips from the wizard list (an Arcane Trickster's include Mage
+ * Hand), and known spells from the wizard list of its two schools, except one free pick at 3rd, 8th, 14th and 20th level.
+ */
+function autoThirdCasterSpells(data: GameData, rng: Rng, ch: Character, t: ThirdCaster): void {
+  const cls = castingClass(data, ch);
+  const wizard = data.classes.require("Wizard");
+  const sc = cls.spellcasting as NonNullable<ClassDef["spellcasting"]>;
+  const known = new Set(ch.knownSpells);
+  for (const n of t.required) { const sp = data.spells.find(n); if (sp && !known.has(sp.name)) { known.add(sp.name); ch.knownSpells.push(sp.name); } }
+  const cantripCount = sc.cantripsKnown?.[ch.level - 1] ?? 0;
+  const haveCantrips = ch.knownSpells.filter((n) => data.spells.find(n)?.level === 0).length;
+  for (const n of pickBest(classList(data, wizard, 0), known, cantripCount - haveCantrips, rng)) { known.add(n); ch.knownSpells.push(n); }
+  const row = slotRow(cls, ch.level);
+  const maxSpellLevel = row.reduce((m, n, i) => (n > 0 ? i + 1 : m), 0);
+  const all: Spell[] = [];
+  for (let l = 1; l <= maxSpellLevel; l++) all.push(...classList(data, wizard, l));
+  const inSchool = all.filter((s) => t.schools.includes(s.school.toLowerCase()));
+  const leveledKnown = (): string[] => ch.knownSpells.filter((n) => (data.spells.find(n)?.level ?? 0) > 0);
+  const wanted = sc.spellsKnown?.[ch.level - 1] ?? 0;
+  const freeUsed = leveledKnown().filter((n) => !t.schools.includes((data.spells.find(n)?.school ?? "").toLowerCase())).length;
+  const free = Math.max(0, thirdCasterFreePicks(ch.level) - freeUsed);
+  const schoolCount = Math.max(0, wanted - leveledKnown().length - free);
+  for (const n of pickBest(inSchool, known, schoolCount, rng)) { known.add(n); ch.knownSpells.push(n); }
+  for (const n of pickBest(all, known, wanted - leveledKnown().length, rng)) { known.add(n); ch.knownSpells.push(n); }
+  ch.preparedSpells = leveledKnown();
 }
 
 // ---------------------------------------------------------------- player choices at creation

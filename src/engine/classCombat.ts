@@ -81,12 +81,12 @@ function onHitManeuver(ctx: Ctx, s: CombatState, a: Combatant, t: Combatant, opt
     const other = enemiesOf(s, a).filter((o) => o.id !== t.id && alive(o) && distance(o.pos, t.pos) <= 5 && distance(a.pos, o.pos) <= Math.max(5, opt.reach) && total >= o.ac)[0];
     if (!other) return 0;
     const v = spendDie(ctx, s, a, "Sweeping Attack");
-    applyDamage(ctx, s, other, v, dmgType, { magical: opt.magical, source: "Sweeping Attack" });
+    applyDamage(ctx, s, other, v, dmgType, { magical: opt.magical, source: "Sweeping Attack", by: a });
     classFx(s, a, "Sweeping Attack", "strike", other, !alive(other) || other.hp <= 0 ? "killed" : "hit", dmgType.toLowerCase());
     return 0;
   }
   const v = spendDie(ctx, s, a, name);
-  const dealt = applyDamage(ctx, s, t, v, dmgType, { crit: false, magical: opt.magical, source: name });
+  const dealt = applyDamage(ctx, s, t, v, dmgType, { crit: false, magical: opt.magical, source: name, by: a });
   classFx(s, a, name, "strike", t, !alive(t) || t.hp <= 0 ? "killed" : "hit", dmgType.toLowerCase());
   if (!alive(t) || t.hp <= 0) return dealt;
   switch (name) {
@@ -186,13 +186,13 @@ export function optionAfterMiss(ctx: Ctx, s: CombatState, a: Combatant, t: Comba
 export function optionOnHit(ctx: Ctx, s: CombatState, a: Combatant, t: Combatant, opt: AttackOption, crit: boolean, total: number): number {
   let extra = 0;
   const feintDie = consumeAttackTags(a, t);
-  if (feintDie > 0 && alive(t)) extra += applyDamage(ctx, s, t, feintDie, opt.damage[0]?.type ?? "bludgeoning", { magical: opt.magical, source: "Feinting Attack" });
+  if (feintDie > 0 && alive(t)) extra += applyDamage(ctx, s, t, feintDie, opt.damage[0]?.type ?? "bludgeoning", { magical: opt.magical, source: "Feinting Attack", by: a });
   // A die already spent on this attack (Riposte, Quick Toss): add it; only one maneuver per attack (PHB p.74).
   const bonus = a.effects.find((e) => e.startsWith("sup-bonus:"));
   if (bonus && alive(t)) {
     a.effects = a.effects.filter((e) => e !== bonus);
     const [, v, src] = bonus.split(":");
-    extra += applyDamage(ctx, s, t, Number(v), opt.damage[0]?.type ?? "bludgeoning", { magical: opt.magical, source: src ?? "maneuver" });
+    extra += applyDamage(ctx, s, t, Number(v), opt.damage[0]?.type ?? "bludgeoning", { magical: opt.magical, source: src ?? "maneuver", by: a });
   }
   if (opt.pact && alive(t) && t.hp > 0) extra += eldritchSmite(ctx, s, a, t, crit);
   if (bonus || !opt.weapon || !alive(t) || diceLeft(a) < 1) return extra;
@@ -251,7 +251,7 @@ function eldritchSmite(ctx: Ctx, s: CombatState, a: Combatant, t: Combatant, cri
   const n = (1 + level) * (crit ? 2 : 1);
   const r = roll(`${n}d8`, ctx.rng);
   log(s, `${a.name}'s pact weapon erupts with eldritch force (Eldritch Smite, level ${level} slot)!`, "hit", [{ kind: "damage", label: "Eldritch Smite", sides: 8, dice: [...r.rolls], kept: [...r.rolls], modifier: 0, total: r.total, outcome: crit ? "crit" : "info" }]);
-  const dealt = applyDamage(ctx, s, t, r.total, "force", { crit, magical: true, source: "Eldritch Smite" });
+  const dealt = applyDamage(ctx, s, t, r.total, "force", { crit, magical: true, source: "Eldritch Smite", by: a });
   if (alive(t) && t.hp > 0 && t.size !== "gargantuan" && addCondition(t, { name: "prone" })) log(s, `${t.name} is knocked prone.`, "condition");
   classFx(s, a, "Eldritch Smite", "smite", t, !alive(t) || t.hp <= 0 ? "killed" : "hit", "force");
   return dealt;
@@ -439,7 +439,7 @@ function maddeningHex(ctx: Ctx, s: CombatState, c: Combatant): void {
   const dmg = Math.max(1, abilityMod(c.abilities.cha));
   log(s, `${c.name} twists the hex on ${t.name} (Maddening Hex).`, "spell");
   const near = enemiesOf(s, c).filter((e) => e.id !== t.id && alive(e) && distance(e.pos, t.pos) <= 5);
-  for (const v of [t, ...near]) if (alive(v)) applyDamage(ctx, s, v, dmg, "psychic", { magical: true, source: "Maddening Hex" });
+  for (const v of [t, ...near]) if (alive(v)) applyDamage(ctx, s, v, dmg, "psychic", { magical: true, source: "Maddening Hex", by: c });
   classFx(s, c, "Maddening Hex", "strike", t, !alive(t) || t.hp <= 0 ? "killed" : "hit", "psychic");
 }
 
@@ -476,7 +476,7 @@ export function optionWhenHit(ctx: Ctx, s: CombatState, w: Combatant, attacker: 
   w.turn.reaction = false;
   breakShadows(s, w, "reacts");
   log(s, `${w.name}'s talisman lashes out at ${attacker.name} (Rebuke of the Talisman).`, "spell");
-  applyDamage(ctx, s, attacker, w.proficiency, "psychic", { magical: true, source: "Rebuke of the Talisman" });
+  applyDamage(ctx, s, attacker, w.proficiency, "psychic", { magical: true, source: "Rebuke of the Talisman", by: w });
   if (alive(attacker) && attacker.hp > 0) { const f = pushAway(s, w.pos, attacker, 10); if (f > 0) log(s, `${attacker.name} is pushed ${f} ft.`, "move"); }
   classFx(s, w, "Rebuke of the Talisman", "strike", attacker, !alive(attacker) || attacker.hp <= 0 ? "killed" : "hit", "psychic");
 }
@@ -581,7 +581,7 @@ export function optionTurnStart(ctx: Ctx, s: CombatState, c: Combatant): void {
     const cha = cloakOf(w);
     if (cha === undefined) continue;
     if (!alive(w) || isIncapacitated(w)) { endCloak(s, w, "incapacitated"); continue; }
-    if (w.id !== c.id && alive(c) && distance(w.pos, c.pos) <= 5 && cha > 0) applyDamage(ctx, s, c, cha, "poison", { magical: true, source: `${w.name}'s Cloak of Flies` });
+    if (w.id !== c.id && alive(c) && distance(w.pos, c.pos) <= 5 && cha > 0) applyDamage(ctx, s, c, cha, "poison", { magical: true, source: `${w.name}'s Cloak of Flies`, by: w });
   }
 }
 
