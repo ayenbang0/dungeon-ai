@@ -63,10 +63,18 @@ export function lightKindOf(l: { id: string; brightFeet: number; dimFeet: number
 export const isOutdoors = (env: Pick<Environment, "theme">): boolean => env.theme === "forest" || env.theme === "street" || env.theme === "open";
 
 /**
- * What the continuous atmosphere needs for `env` inside `view`. Pre: `view` is in cell units. Post: only lights inside the view
- * (plus a one-cell margin) are listed so a big dungeon does not make every frame pay for far-away torches.
+ * What the continuous atmosphere needs for `env` inside `wanted`. Pre: `wanted` is in cell units. Post: the view is `wanted` cut to
+ * the map, so `terrainAt` is only ever asked about real cells; only lights inside it (plus a one-cell margin) are listed so a big
+ * dungeon does not make every frame pay for far-away torches.
  */
-export function ambientInputFor(env: Environment, view: AmbientInput["view"]): AmbientInput {
+export function ambientInputFor(env: Environment, wanted: AmbientInput["view"]): AmbientInput {
+  // A viewport wider or taller than the map (a big terminal at a wide zoom, a small arena) still only animates the map itself.
+  const x0 = Math.max(0, wanted.x0), y0 = Math.max(0, wanted.y0);
+  const view = {
+    x0, y0,
+    w: Math.max(0, Math.min(wanted.x0 + wanted.w, env.width) - x0),
+    h: Math.max(0, Math.min(wanted.y0 + wanted.h, env.height) - y0),
+  };
   const near = (p: Pos): boolean => p.x >= view.x0 - 1 && p.x <= view.x0 + view.w && p.y >= view.y0 - 1 && p.y <= view.y0 + view.h;
   return {
     weather: env.weather,

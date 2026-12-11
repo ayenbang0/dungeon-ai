@@ -7,7 +7,7 @@ import { useSvc } from "../services.js";
 const EXPLORE: [string, string][] = [
   ["WASD, arrows", "step one square (also 1-9 numpad compass; Home/PgUp/End/PgDn are diagonals); only very local movement is on keys"],
   ["Enter / Z", "open the GM chat: attacks, spells, resting, searching, travel, everything else is said to the GM"],
-  ["g, / or t", "also open the GM chat"], ["X / Esc", "go back (from the map: save and return to the title)"],
+  ["g or t", "also open the GM chat"], ["/", "open the command line"], ["X / Esc", "go back (from the map: save and return to the title)"],
   ["i", "inventory and equipment (item sigils)"], ["b", "spellbook"], ["C", "character sheet"], ["L", "level-up choices (subclass, ability scores) when waiting"],
   ["+ / -", "zoom the map closer / wider (default is wide so a lot is in view)"], ["S", "save"], ["q", "save and return to the title"], ["?", "this help"],
 ];

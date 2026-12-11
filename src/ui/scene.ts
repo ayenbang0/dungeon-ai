@@ -11,7 +11,8 @@ import { type Environment, type LightField, type Pos, type Viewer, posKey, terra
 import { floorField, isExplored, noticeBetween, visibleNow } from "../game/explore.js";
 import type { GameState } from "../game/state.js";
 import {
-  type PixelBuf, TRANSPARENT, blit, desaturateBuf, darkenBuf, downsample2x, mapBuf, mix, newBuf, toSegments, type Segment,
+  type PixelBuf, TRANSPARENT, blit, colorDistance, desaturateBuf, darkenBuf, downsample2x, downsampleDetailed, mapBuf, mix, newBuf, shade, toSegments,
+  type Segment,
 } from "./pixel.js";
 import {
   BIG_SIZES, corpseSprite, cursorSprite, heroSprite, landmarkSprite, monsterSprite, npcSprite, reticleSprite,
@@ -141,19 +142,30 @@ function meanBlock(b: PixelBuf, x0: number, y0: number, n: number, pick: (i: num
   return count === 0 ? BLACK : (Math.round(r / count) << 16) | (Math.round(g / count) << 8) | Math.round(bl / count);
 }
 
-/** Shrunk bare-terrain cells by terrain sprite, indexed by light state and size. */
+/** Shrunk bare-terrain cells by terrain sprite, indexed by light state, size and texture variant (see `shrinkCell`). */
 const PLAIN_SHRUNK = new WeakMap<PixelBuf, (PixelBuf | undefined)[]>();
 
+/** Size of a shrunk cell side: 4 (compact), 2 (far) or 1 (wide). */
+type SmallPx = 1 | 2 | 4;
+
 /**
- * A cell shrunk to `px` x `px` (px 2 or 1) by averaging. What stands on the terrain (creatures, loot, stairs...) is averaged on its
- * own, without its dark outline, so a hero stays a bright dot instead of dissolving into the grass. Unknown cells are black.
+ * Texture variant of a cell when shrunk: which of its blocks (far) or whether its single dot (wide) carries the cell's accent colour.
+ * Stable per cell, so the speckle never flickers as the party moves.
  */
-/* shrinkCell: see above. */
-function shrinkCell(s: SceneInput, x: number, y: number, px: 1 | 2): PixelBuf {
+const textureVariant = (x: number, y: number, px: SmallPx): number => (px === 4 ? 0 : px === 2 ? hashCell(x, y) % 4 : hashCell(x, y) % 3 === 0 ? 1 : 0);
+const hashCell = (x: number, y: number): number => (Math.imul(x | 0, 0x9e3779b1) ^ Math.imul(y | 0, 0x85ebca6b) ^ 0x2c1b3c6d) >>> 0;
+
+/**
+ * A cell shrunk to `px` x `px`. Bare terrain keeps its texture (see `plainSmall`); what stands on it (creatures, loot, stairs...) is
+ * shrunk on its own, so a hero stays a bright dot or a readable token instead of dissolving into the grass. Unknown cells are black.
+ */
+function shrinkCell(s: SceneInput, x: number, y: number, px: SmallPx): PixelBuf {
   const k = posKey({ x, y });
   const marked = s.remembered.has(k) || s.live.has(k) || (s.mark?.x === x && s.mark.y === y) || (s.cursor?.x === x && s.cursor.y === y);
-  if (marked || s.highlight?.get(k) !== undefined) return shrinkCellUncached(s, x, y, px);
-  // Bare terrain: the result depends only on the terrain sprite and how it is lit, so it is computed once per (sprite, light state, size).
+  const variant = textureVariant(x, y, px);
+  if (marked) return markedSmall(s, x, y, px, variant);
+  if (s.highlight?.get(k) !== undefined) return plainSmall(composeCell(s, x, y), px, variant);
+  // Bare terrain: the result depends only on the terrain sprite, how it is lit, the size and the variant, so it is computed once each.
   const seen = s.visible.has(k);
   if (!seen && !s.explored({ x, y })) return newBuf(px, px, BLACK);
   const light = seen ? lightAt(s.field, { x, y }) : "memory";
@@ -161,23 +173,59 @@ function shrinkCell(s: SceneInput, x: number, y: number, px: 1 | 2): PixelBuf {
   const sprite = terrainBuf(terrainAt(s.env, { x, y }), s.env.theme, x, y);
   let slots = PLAIN_SHRUNK.get(sprite);
   if (!slots) { slots = []; PLAIN_SHRUNK.set(sprite, slots); }
-  const slot = state * 2 + (px - 1);
-  return (slots[slot] ??= shrinkCellUncached(s, x, y, px));
+  const slot = state * 16 + (px === 4 ? 2 : px - 1) * 4 + variant;
+  return (slots[slot] ??= plainSmall(composeCell(s, x, y), px, variant));
 }
 
-function shrinkCellUncached(s: SceneInput, x: number, y: number, px: 1 | 2): PixelBuf {
-  const k = posKey({ x, y });
-  const marked = s.remembered.has(k) || s.live.has(k) || (s.mark?.x === x && s.mark.y === y) || (s.cursor?.x === x && s.cursor.y === y);
-  const cell = composeCell(s, x, y);
-  if (!marked) {
-    // Nothing stands here, so the cell equals the bare terrain: plain block means (unknown cells are transparent, hence black).
-    const plain = newBuf(px, px, BLACK);
-    const m = 8 / px;
-    for (let by = 0; by < px; by++) for (let bx = 0; bx < px; bx++) plain.px[by * px + bx] = meanBlock(cell, bx * m, by * m, m, ALWAYS);
-    return plain;
+/** The pixel of `cell` that best stands for its texture: the rare colour (at most 8 of 64 pixels) farthest from `from`, or null. */
+function accentOf(cell: PixelBuf, from: number): number | null {
+  const counts = new Map<number, number>();
+  for (const c of cell.px) counts.set(c, (counts.get(c) ?? 0) + 1);
+  let best: number | null = null, bestD = 39;
+  for (const [c, n] of counts) {
+    if (c === TRANSPARENT || n > 8) continue;
+    const d = colorDistance(c, from);
+    if (d > bestD) { best = c; bestD = d; }
   }
-  const base = composeCell(s, x, y, false);
+  return best;
+}
+
+/**
+ * Bare terrain shrunk without going flat. Compact keeps its specks (`downsampleDetailed`). Far and wide average each block, as a plain
+ * average would, then let the cell's accent colour (a flower, a pebble, a ripple) tint one block (far) or shade a third of the dots (wide),
+ * so open ground reads as grass or stone instead of one smooth colour. Wide dots only get lighter or darker, never a new hue,
+ * so creatures stay the only coloured dots. Unknown pixels count as black.
+ */
+function plainSmall(cell: PixelBuf, px: SmallPx, variant: number): PixelBuf {
+  const opaque = { w: 8, h: 8, px: cell.px.map((c) => (c === TRANSPARENT ? BLACK : c)) };
+  if (px === 4) return downsampleDetailed(opaque);
   const out = newBuf(px, px, BLACK);
+  const m = 8 / px;
+  for (let by = 0; by < px; by++) for (let bx = 0; bx < px; bx++) out.px[by * px + bx] = meanBlock(opaque, bx * m, by * m, m, ALWAYS);
+  const whole = meanBlock(opaque, 0, 0, 8, ALWAYS);
+  const accent = accentOf(opaque, whole);
+  if (accent !== null) {
+    if (px === 2) out.px[variant] = mix(out.px[variant] as number, accent, 0.4);
+    // A wide dot only takes the accent's brightness, not its hue: a coloured speck one cell wide would look like a creature.
+    else if (variant === 1) out.px[0] = shade(out.px[0] as number, luma(accent) >= luma(whole) ? 1.12 : 0.88);
+  }
+  return out;
+}
+
+/** A cell with something on it, shrunk: the bare ground as `plainSmall` gives it, with the marks shrunk on their own on top. */
+function markedSmall(s: SceneInput, x: number, y: number, px: SmallPx, variant: number): PixelBuf {
+  const cell = composeCell(s, x, y);
+  const base = composeCell(s, x, y, false);
+  const ground = plainSmall(base, px, variant);
+  if (px === 4) {
+    // Blocks the marks touch take the majority vote of the full cell (outline included, so tokens stay crisp); the rest is ground.
+    const marks = downsample2x({ w: 8, h: 8, px: cell.px.map((c) => (c === TRANSPARENT ? BLACK : c)) });
+    for (let by = 0; by < 4; by++) for (let bx = 0; bx < 4; bx++) {
+      const i = 2 * by * 8 + 2 * bx;
+      if ([i, i + 1, i + 8, i + 9].some((j) => cell.px[j] !== base.px[j])) ground.px[by * 4 + bx] = marks.px[by * 4 + bx] as number;
+    }
+    return ground;
+  }
   const n = 8 / px;
   // Marks are the pixels that differ from the bare terrain; the brightest ones are the sprite's body, not its outline.
   let top = 0;
@@ -185,12 +233,15 @@ function shrinkCellUncached(s: SceneInput, x: number, y: number, px: 1 | 2): Pix
   const isMark = (i: number): boolean => cell.px[i] !== base.px[i] && luma(cell.px[i] as number) >= top * 0.45;
   for (let by = 0; by < px; by++) for (let bx = 0; bx < px; bx++) {
     let marks = 0;
-    for (let y = by * n; y < (by + 1) * n; y++) for (let x = bx * n; x < (bx + 1) * n; x++) if (isMark(y * 8 + x) && cell.px[y * 8 + x] !== TRANSPARENT) marks++;
+    for (let yy = by * n; yy < (by + 1) * n; yy++) for (let xx = bx * n; xx < (bx + 1) * n; xx++) if (isMark(yy * 8 + xx) && cell.px[yy * 8 + xx] !== TRANSPARENT) marks++;
     // A sprite counts for a block once it covers a few pixels of it (one for 1x1 would let outlines win).
     const needed = px === 1 ? 4 : 2;
-    out.px[by * px + bx] = marks >= needed ? meanBlock(cell, bx * n, by * n, n, isMark) : meanBlock(cell, bx * n, by * n, n, () => true);
+    if (marks >= needed) ground.px[by * px + bx] = meanBlock(cell, bx * n, by * n, n, isMark);
+    else if (marks > 0 || [...Array(n * n).keys()].some((j) => { const yy = by * n + Math.floor(j / n), xx = bx * n + (j % n); return cell.px[yy * 8 + xx] !== base.px[yy * 8 + xx]; })) {
+      ground.px[by * px + bx] = meanBlock(cell, bx * n, by * n, n, () => true);
+    }
   }
-  return out;
+  return ground;
 }
 
 /** The whole viewport as pixels, each cell `zoomPx` pixels square. Pre: for "wide", `v.h` is even (half-block rows). */
@@ -203,8 +254,7 @@ export function renderScene(s: SceneInput, v: Viewport): PixelBuf {
       let cell: PixelBuf;
       if (x >= s.env.width || y >= s.env.height) cell = newBuf(cs, cs, BLACK);
       else if (cs === 8) cell = composeCell(s, x, y);
-      else if (cs === 4) cell = downsample2x(composeCell(s, x, y));
-      else cell = shrinkCell(s, x, y, cs as 1 | 2);
+      else cell = shrinkCell(s, x, y, cs as SmallPx);
       blit(out, cell, vx * cs, vy * cs);
     }
   }

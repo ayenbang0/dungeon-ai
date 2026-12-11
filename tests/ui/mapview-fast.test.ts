@@ -4,7 +4,9 @@ import { MaskedCells, perceives, scanCells, visibleCells } from "../../src/engin
 import { floorField, markExplored, partyViewers, visibleNow } from "../../src/game/explore.js";
 import { newGame } from "../../src/game/newgame.js";
 import { standardArrayFor } from "../../src/game/party.js";
-import { rowAnsi } from "../../src/ui/MapView.js";
+import { type PixelBuf, ansiRows, newBuf, toSegments } from "../../src/ui/pixel.js";
+import { exploreScene, renderScene, viewportAround, ZOOMS } from "../../src/ui/scene.js";
+import type { Pos } from "../../src/engine/environment.js";
 
 const data = loadGameData("data");
 const cls = data.classes.require("Fighter");
@@ -53,17 +55,58 @@ describe("fast fog of war", () => {
   });
 });
 
+/** Reads ansiRows output back into pixels: tracks the foreground and background SGR state and the glyph of every cell. */
+function decode(rows: readonly string[], w: number): number[] {
+  const top: number[] = [], bottom: number[] = [];
+  for (const row of rows) {
+    let fg = -1, bg = -1, x = 0;
+    for (let i = 0; i < row.length;) {
+      if (row[i] === "\u001b") {
+        const end = row.indexOf("m", i);
+        const parts = row.slice(i + 2, end).split(";").map(Number);
+        for (let j = 0; j < parts.length;) {
+          if (parts[j] === 0) { fg = -1; bg = -1; j++; continue; }
+          const c = ((parts[j + 2] as number) << 16) | ((parts[j + 3] as number) << 8) | (parts[j + 4] as number);
+          if (parts[j] === 38) fg = c; else bg = c;
+          j += 5;
+        }
+        i = end + 1;
+        continue;
+      }
+      const ch = row[i] as string;
+      const [t, b] = ch === "▀" ? [fg, bg] : ch === "▄" ? [bg, fg] : ch === "█" ? [fg, fg] : [bg, bg];
+      top.push(t); bottom.push(b);
+      x++; i++;
+    }
+    expect(x).toBe(w);
+  }
+  const px: number[] = [];
+  for (let r = 0; r < rows.length; r++) px.push(...top.slice(r * w, (r + 1) * w), ...bottom.slice(r * w, (r + 1) * w));
+  return px;
+}
+
 describe("map row ANSI", () => {
-  // If this fails: the single-string row loses a colour or run, so the map draws wrong colours.
-  it("encodes truecolor foreground and background per segment", () => {
-    expect(rowAnsi([{ text: "▀", color: "#102030", bg: "#405060" }, { text: "  ", color: "#000000" }])).toBe(
-      "\u001b[38;2;16;32;48;48;2;64;80;96m▀\u001b[38;2;0;0;0m  \u001b[0m",
-    );
+  // If this fails: the compact encoding draws a different picture from the pixels (wrong colour, glyph or width).
+  it("decodes back to exactly the same pixels, at every zoom and for noisy buffers", () => {
+    const bufs: PixelBuf[] = [];
+    for (const z of ZOOMS) bufs.push(renderScene(exploreScene(data, game, z), viewportAround(game.floor.layout.env, game.floor.positions[0] as Pos, 20, 10)));
+    const noisy = newBuf(13, 6);
+    for (let i = 0; i < noisy.px.length; i++) noisy.px[i] = [0x102030, 0x405060, 0xffffff][(i * 7 + (i >> 2)) % 3] as number;
+    bufs.push(noisy);
+    for (const b of bufs) expect(decode(ansiRows(b), b.w)).toEqual(Array.from(b.px));
   });
 
-  // If this fails: a styled or named-colour row is flattened to raw ANSI and loses styling Ink must apply.
-  it("falls back for rows needing Ink styling", () => {
-    expect(rowAnsi([{ text: "x", color: "white" }])).toBeNull();
-    expect(rowAnsi([{ text: "x", color: "#ffffff", bold: true }])).toBeNull();
+  // If this fails: the encoder re-sends colours it already set, and the terminal library spends its time parsing escape codes again.
+  it("sends far fewer escape codes than one per run", () => {
+    const b = renderScene(exploreScene(data, game, "normal"), viewportAround(game.floor.layout.env, game.floor.positions[0] as Pos, 19, 9));
+    const codes = ansiRows(b).join("").split("\u001b[").length;
+    const runs = toSegments(b).reduce((n, r) => n + r.length, 0);
+    expect(codes).toBeLessThan(runs * 0.8);
+  });
+
+  // If this fails: a transparent pixel or an odd height reaches the encoder and draws garbage instead of failing loudly.
+  it("rejects transparent pixels and odd heights", () => {
+    expect(() => ansiRows(newBuf(2, 2))).toThrow();
+    expect(() => ansiRows(newBuf(2, 3, 0))).toThrow();
   });
 });

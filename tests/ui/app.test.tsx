@@ -85,6 +85,28 @@ describe("Ink app", () => {
     expect(game).toContain("Log");
   });
 
+  // Bug caught: on a big terminal the widest zoom shows more cells than the map has, and the first atmosphere tick crashed the game.
+  // Bug caught: on an 80x24 terminal the side panel squashed the party lines together and lost the hero's name.
+  it("keeps drawing the map and the party on very large and minimum-size terminals", async () => {
+    const { app } = await startGame();
+    const resize = (columns: number, rows: number): void => {
+      Object.defineProperty(app.stdout, "rows", { value: rows, configurable: true });
+      Object.defineProperty(app.stdout, "columns", { value: columns, configurable: true });
+      app.stdout.emit("resize");
+    };
+    resize(250, 70);
+    await tick(1200);
+    let f = app.lastFrame() ?? "";
+    expect(f).not.toMatch(/RangeError|TypeError|ERROR/);
+    expect(f).toContain("Party");
+    resize(80, 24);
+    await tick(400);
+    f = app.lastFrame() ?? "";
+    expect(f).not.toMatch(/RangeError|TypeError|ERROR/);
+    expect(f).toContain("Surface");
+    expect(f).toContain("Ash");
+  });
+
   // Bug caught: slash commands only worked inside the GM chat; they must run from the map and from other screens, with the screen below kept.
   it("opens the command line with / on the map and on the item screen, and keeps the screen underneath", async () => {
     const { app } = await startGame();

@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { FxPlayer, MAX_RUNNING_EFFECTS, lightKindOf, paintFx } from "../../src/ui/fx/compose.js";
+import { FxPlayer, MAX_RUNNING_EFFECTS, ambientInputFor, lightKindOf, paintFx } from "../../src/ui/fx/compose.js";
+import { ambientFrame } from "../../src/ui/fx/ambientFx.js";
+import { generateArena } from "../../src/engine/environment.js";
+import { createRng } from "../../src/engine/rng.js";
 import { type PixelBuf, newBuf } from "../../src/ui/pixel.js";
 import type { FxFrame } from "../../src/ui/fx/types.js";
 import type { FxEvent } from "../../src/engine/fx.js";
@@ -69,5 +72,21 @@ describe("lightKindOf", () => {
     expect(lightKindOf({ id: "lantern-3", brightFeet: 1, dimFeet: 1 })).toBe("lantern");
     expect(lightKindOf({ id: "x", brightFeet: 30, dimFeet: 60 })).toBe("lantern");
     expect(lightKindOf({ id: "x", brightFeet: 1, dimFeet: 1 })).toBe("torch");
+  });
+});
+
+describe("atmosphere on a view bigger than the map", () => {
+  // If this fails: a big terminal at the widest zoom (or a small arena) shows more cells than the map has, and the first
+  // atmosphere tick crashes the game asking for terrain outside the map.
+  it("animates only the map and never looks outside it", () => {
+    const env = generateArena(createRng("wide"), { width: 20, height: 12, weather: "rain", theme: "forest" });
+    const input = ambientInputFor(env, { x0: 0, y0: 0, w: 158, h: 76 });
+    expect(input.view).toEqual({ x0: 0, y0: 0, w: 20, h: 12 });
+    for (let t = 0; t < 5; t++) {
+      for (const key of ambientFrame(input, t).cells.keys()) {
+        const [x, y] = key.split(",").map(Number) as [number, number];
+        expect(x < 20 && y < 12).toBe(true);
+      }
+    }
   });
 });

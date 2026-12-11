@@ -5,7 +5,7 @@ import { NPC_ROLES } from "../../src/game/state.js";
 import { dieLines } from "../../src/ui/diceAnim.js";
 import { generateSigil } from "../../src/sigil/sigil.js";
 import {
-  downsample2x, fromRows, hex, iconSegments, mix, newBuf, outline, toSegments, TRANSPARENT,
+  downsample2x, downsampleDetailed, fromRows, hex, iconSegments, mix, newBuf, outline, toSegments, TRANSPARENT,
 } from "../../src/ui/pixel.js";
 import {
   heroSprite, itemSprite, landmarkSprite, monsterSprite, npcSprite, reticleSprite,
@@ -113,5 +113,26 @@ describe("sprite families", () => {
   it("keeps dice fixed-width", () => {
     const widths = new Set(dieLines(10).map((l) => l.length));
     expect(widths.size).toBe(1);
+  });
+});
+
+describe("detailed halving", () => {
+  const G = 0x4a7a4a, Y = 0xdad45e, D = 0x2a2f3a;
+  // If this fails: shrinking erases every speck again and zoomed-out grass turns into one flat colour.
+  it("keeps the rare specks that a majority vote erases", () => {
+    const b = newBuf(8, 8, G);
+    b.px[2 * 8 + 2] = Y; // one flower
+    expect(Array.from(downsample2x(b).px).includes(Y)).toBe(false);
+    expect(Array.from(downsampleDetailed(b).px).filter((c) => c === Y)).toHaveLength(1);
+  });
+
+  // If this fails: common structure (a mortar line) is treated as a speck, or too many specks survive and the cell turns noisy.
+  it("leaves common colours to the vote and keeps at most two specks", () => {
+    const b = newBuf(8, 8, G);
+    for (let x = 0; x < 8; x++) { b.px[7 * 8 + x] = D; b.px[6 * 8 + x] = D; }
+    for (const i of [1, 12, 21, 26, 35]) b.px[i] = Y;
+    const out = downsampleDetailed(b);
+    expect(Array.from(out.px.slice(12, 16))).toEqual([D, D, D, D]);
+    expect(Array.from(out.px).filter((c) => c === Y)).toHaveLength(2);
   });
 });

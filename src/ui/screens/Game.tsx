@@ -28,7 +28,7 @@ import { drainFx, clearFx } from "../../engine/fx.js";
 import { FxPlayer, ambientInputFor, paintFx } from "../fx/compose.js";
 import { ambientFrame } from "../fx/ambientFx.js";
 import { FX_TICK_MS } from "../fx/types.js";
-import { cloneBuf, toSegments } from "../pixel.js";
+import { ansiRows, cloneBuf } from "../pixel.js";
 import { useSvc } from "../services.js";
 import { type Color, clip } from "../theme.js";
 import { CommandBar } from "./CommandBar.js";
@@ -80,6 +80,11 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const outerSuspended = useContext(SuspendContext);
   const viewRef = useRef<View>("main");
   viewRef.current = view;
+  /** The map is covered (command line open) or the whole app is suspended (terminal too small): the effect clock rests. */
+  const hiddenRef = useRef(false);
+  hiddenRef.current = cmdOpen || outerSuspended;
+  /** The last atmosphere frame drew nothing, so idle ticks would redraw the same picture. */
+  const ambientStillRef = useRef(false);
   const flushRef = useRef<() => void>(() => undefined);
   const ended = useRef(false);
   const steps = useRef(0);
@@ -90,11 +95,14 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
 
   // ---------------------------------------------------------------- plumbing
 
-  const save = useCallback((): void => {
+  /** Saves the run. Post: true when it was written (or nothing needs saving); false after showing why it could not be. */
+  const save = useCallback((): boolean => {
     const st = gsRef.current;
-    if (st.phase === "dead" || st.phase === "won") return;
-    try { saveGame(st, svc.saveDir); } catch (e) { setPrompt({ text: `Could not save: ${(e as Error).message}`, color: "red" }); }
+    if (st.phase === "dead" || st.phase === "won") return true;
+    try { saveGame(st, svc.saveDir); return true; } catch (e) { setPrompt({ text: `Could not save: ${(e as Error).message}`, color: "red" }); return false; }
   }, [svc.saveDir]);
+  /** Leaves to the title screen, unless the save failed: then the error stays on screen so no progress is lost silently. */
+  const saveAndExit = (): void => { if (save()) props.onExit(); else setView("main"); };
 
   /** Starts a GM narration. Post: when it finishes (GM tools may have changed the game) the screen is flushed. */
   const narrate = useCallback((e: NarrationEvent): void => {
@@ -154,14 +162,16 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
 
   const say2 = (text: string, color: Color = "gray"): void => setPrompt({ text, color });
 
-  // Effect clock: effects advance every FX_TICK_MS; the weather and light atmosphere redraws about 4 times a second.
+  // Effect clock: effects advance every FX_TICK_MS; the weather and light atmosphere redraws about 3 times a second. It only runs
+  // while the map is on screen, and an idle atmosphere with nothing to animate (clear daylight, no lights) causes no redraw at all.
   useEffect(() => {
     clearFx();
     let n = 0;
     const timer = setInterval(() => {
       n++;
       if (viewRef.current === "gm") { fxRef.current.clear(); return; }
-      if (fxRef.current.busy) { fxRef.current.advance(); setFxTick((t) => t + 1); } else if (n % 3 === 0) setFxTick((t) => t + 1);
+      if (viewRef.current !== "main" || hiddenRef.current) return;
+      if (fxRef.current.busy) { fxRef.current.advance(); setFxTick((t) => t + 1); } else if (n % 3 === 0 && !ambientStillRef.current) setFxTick((t) => t + 1);
     }, FX_TICK_MS);
     return () => clearInterval(timer);
   }, []);
@@ -246,7 +256,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
     flush();
   };
 
-  const quit = (): void => { save(); props.onExit(); };
+  const quit = saveAndExit;
 
   /**
    * Keys shared by exploration and combat: the view hotkeys (inventory, spells, sheet, help, save, level-up, quit) and the ones
@@ -258,7 +268,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
     if (input === "b") { setView("spells"); return true; }
     if (input === "C") { setView("sheet"); return true; }
     if (input === "?") { setView("help"); return true; }
-    if (input === "S") { save(); say2("Game saved.", "green"); return true; }
+    if (input === "S") { if (save()) say2("Game saved.", "green"); return true; }
     if (input === "L") {
       const p = pendingChoices(data, gs);
       if (p.asi || p.subclass || p.fightingStyle || p.option) setView("levelup"); else say2("No level-up choices waiting.");
@@ -331,9 +341,10 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   const mapW = W - sideW;
   const mapH = H - bottomH;
   // The map area counts cells, not columns: a cell is 8x4 (normal), 4x2 (compact), 2x1 (far) or 1x0.5 (wide) terminal cells.
-  const viewW = Math.max(9, Math.floor((mapW - 2) / zoomCols(zoom)));
-  const rawViewH = Math.max(7, Math.floor((mapH - 3) / zoomRows(zoom)));
-  const viewH = zoom === "wide" ? rawViewH - (rawViewH % 2) : rawViewH; // two map rows share one terminal row
+  // At least one cell (two for "wide"), never more than fits: a bigger floor would draw past the panel and hide the hero.
+  const viewW = Math.max(1, Math.floor((mapW - 2) / zoomCols(zoom)));
+  const rawViewH = Math.max(1, Math.floor((mapH - 3) / zoomRows(zoom)));
+  const viewH = zoom === "wide" ? Math.max(2, rawViewH - (rawViewH % 2)) : rawViewH; // two map rows share one terminal row
 
   const inCombat = gs.phase === "combat" && gs.combat !== null;
   const s = gs.combat;
@@ -359,18 +370,19 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   // the cheap overlay is redone on each effect tick (never the scene composition).
   const mapRows = useMemo(() => {
     const ambient = ambientFrame(ambientInputFor(scene.env, scene.vp), fxTick);
+    ambientStillRef.current = ambient.cells.size === 0 && !ambient.wash;
     const frames = [...fxRef.current.frames(), ambient];
-    if (frames.every((f) => f.cells.size === 0 && !f.wash)) return toSegments(scene.px);
+    if (frames.every((f) => f.cells.size === 0 && !f.wash)) return ansiRows(scene.px);
     const out = cloneBuf(scene.px);
     paintFx(out, scene.vp, zoomPx(zoom), scene.visible, frames);
-    return toSegments(out);
+    return ansiRows(out);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [scene, fxTick]);
 
   // ---------------------------------------------------------------- sub-screens
 
   const api: GameApi = {
-    gs, flush, close: () => { setView("main"); flush(); }, narrate, gmPending: gmPending > 0, gmError, exit: () => { save(); props.onExit(); },
+    gs, flush, close: () => { setView("main"); flush(); }, narrate, gmPending: gmPending > 0, gmError, exit: saveAndExit,
   };
   /** Keeps `screen` mounted (state intact) but hidden and key-silent while the command line is open over it. */
   const withCommandBar = (screen: ReactNode): ReactNode => (
@@ -408,11 +420,11 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
   })();
 
   const side = inCombat && s ? (
-    <CombatSide gs={gs} g={g} width={sideW} maxRows={Math.max(3, Math.floor((mapH - 4) / 2))}>
+    <CombatSide gs={gs} g={g} width={sideW} maxRows={mapH - 2} extraRows={(myTurn && me ? 1 : 0) + (myTurn && me && me.slots.some((n) => n > 0) ? 1 : 0)}>
       {myTurn && me ? <Box marginTop={0}><TurnLine me={me} g={g} /></Box> : null}
       {myTurn && me && me.slots.some((n) => n > 0) ? <Text color="magenta" wrap="truncate">{`Slots ${me.slots.map((n, i) => (n > 0 ? `${i + 1}:${n}` : "")).filter(Boolean).join(" ")}`}</Text> : null}
     </CombatSide>
-  ) : <ExploreSide data={data} gs={gs} g={g} width={sideW} />;
+  ) : <ExploreSide data={data} gs={gs} g={g} width={sideW} maxRows={mapH - 2} />;
 
   const logW = Math.floor(W * 0.56);
   const gmW = W - logW;
@@ -424,7 +436,7 @@ export function Game(props: { initial: GameState; fresh: boolean; onExit: () => 
     <Box flexDirection="column" width={W} height={H}>
       <Box flexDirection="row" height={mapH}>
         <Panel title={title} g={g} width={mapW} height={mapH} color={inCombat ? "red" : "gray"}>
-          <MapView rows={mapRows} />
+          <MapView lines={mapRows} />
           <Text color={promptLine.color} wrap="truncate">{clip(promptLine.text, mapW - 2)}</Text>
         </Panel>
         <Panel title={inCombat ? "Initiative" : "Party"} g={g} width={sideW} height={mapH} color={inCombat ? "red" : "gray"}>

@@ -42,19 +42,23 @@ export function EndScreen(props: { api: GameApi; onExit: () => void }): ReactNod
   const hero = pc(gs);
   const won = gs.phase === "won";
   const eulogy = gs.messages.filter((m) => m.kind === "gm").slice(-1)[0]?.text ?? "";
+  const eulogyLines = api.gmPending ? [] : wrap(eulogy, width - 6).slice(0, 6);
+  // Inner rows (border and key line off) minus every fixed line, so the deeds list never squeezes the rest together.
+  const fixed = 1 + (won ? 0 : 1) + 1 + 2 + 1 + Math.max(1, eulogyLines.length) + 1;
+  const deedRows = Math.max(1, height - 3 - fixed);
   return (
     <Frame title={won ? "Victory" : "You have died"} g={g} width={width} height={height} color={won ? "greenBright" : "red"} footer={[["Enter", "return to the title"]]}>
-      <Text color={won ? "greenBright" : "redBright"} bold>{won ? `${hero.name} has ended the threat and slain ${gs.bossName}${gs.story ? `: ${gs.story.title}` : ""}.` : `${hero.name} is dead.`}</Text>
-      {!won ? <Text color="red">{`Cause: ${gs.deathCause ?? "unknown"}`}</Text> : null}
-      <Text>{`Level ${hero.level} ${hero.raceName} ${hero.className}. ${gs.depth === 0 ? "On the surface" : `${gs.site ?? "Dungeon"}, floor ${gs.depth} of ${gs.finalDepth}`}, ${clock(gs.seconds)}. ${gs.kills} foes slain.`}</Text>
-      <Box flexDirection="column" marginTop={1}>
+      <Text color={won ? "greenBright" : "redBright"} bold wrap="truncate">{won ? `${hero.name} has ended the threat and slain ${gs.bossName}${gs.story ? `: ${gs.story.title}` : ""}.` : `${hero.name} is dead.`}</Text>
+      {!won ? <Text color="red" wrap="truncate">{`Cause: ${gs.deathCause ?? "unknown"}`}</Text> : null}
+      <Text wrap="truncate">{`Level ${hero.level} ${hero.raceName} ${hero.className}. ${gs.depth === 0 ? "On the surface" : `${gs.site ?? "Dungeon"}, floor ${gs.depth} of ${gs.finalDepth}`}, ${clock(gs.seconds)}. ${gs.kills} foes slain.`}</Text>
+      <Box flexDirection="column" marginTop={1} flexShrink={0}>
         <Text bold>Deeds</Text>
-        {(gs.deeds.length ? gs.deeds : ["none recorded"]).slice(-Math.max(1, height - 16)).map((d, i) => <Text key={`${i}`} color="gray" wrap="truncate">{`${g.bullet} ${d}`}</Text>)}
+        {(gs.deeds.length ? gs.deeds : ["none recorded"]).slice(-deedRows).map((d, i) => <Text key={`${i}`} color="gray" wrap="truncate">{`${g.bullet} ${d}`}</Text>)}
       </Box>
-      <Box flexDirection="column" marginTop={1}>
-        {api.gmPending ? <Spinner g={g} label="The GM speaks..." /> : wrap(eulogy, width - 6).slice(0, 6).map((l, i) => <Text key={`${i}`} color="magentaBright">{l}</Text>)}
+      <Box flexDirection="column" marginTop={1} flexShrink={0}>
+        {api.gmPending ? <Spinner g={g} label="The GM speaks..." /> : eulogyLines.map((l, i) => <Text key={`${i}`} color="magentaBright" wrap="truncate">{l}</Text>)}
       </Box>
-      <Text color="gray">{won ? "Your victory is written into the Legacy Hall." : "Permadeath: the save is gone. Your legacy is written into the Legacy Hall."}</Text>
+      <Text color="gray" wrap="truncate">{won ? "Your victory is written into the Legacy Hall." : "Permadeath: the save is gone. Your legacy is written into the Legacy Hall."}</Text>
     </Frame>
   );
 }

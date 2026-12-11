@@ -105,7 +105,7 @@ export function Inventory(props: { api: GameApi }): ReactNode {
     }
     if (input === "u") {
       if (!healingDice(data, cur.name)) { setNote({ text: "Only healing potions can be used from here.", color: "yellow" }); return; }
-      if (!canAct) { setNote({ text: "In a fight, use p on your turn.", color: "yellow" }); return; }
+      if (!canAct) { setNote({ text: "In a fight, type /potion on your turn.", color: "yellow" }); return; }
       if (member !== gs.party[0]) { setNote({ text: "Only the hero's pack holds usable potions here.", color: "yellow" }); return; }
       setUsing(cur.name);
     }

@@ -168,6 +168,45 @@ export function downsample2x(b: PixelBuf): PixelBuf {
   return out;
 }
 
+/** Colour distance (sum of channel differences, 0..765). */
+export function colorDistance(a: Rgb, b: Rgb): number {
+  return Math.abs(((a >> 16) & 255) - ((b >> 16) & 255)) + Math.abs(((a >> 8) & 255) - ((b >> 8) & 255)) + Math.abs((a & 255) - (b & 255));
+}
+
+/** How many accents survive a halving, and how different from its block an accent must be to count. */
+const KEPT_ACCENTS = 2;
+const ACCENT_MIN_DISTANCE = 40;
+
+/**
+ * Halves an opaque buffer like `downsample2x`, but keeps its texture: a plain majority vote erases every speck (a flower in the grass,
+ * a pebble on the floor) because the base colour always wins. Here the `KEPT_ACCENTS` blocks whose rarest colour stands out most
+ * (a colour used on at most 1/8 of the buffer, at least ACCENT_MIN_DISTANCE from its block's majority) show that colour instead, so
+ * the small picture keeps about the same share of detail pixels as the big one. Structural colours (mortar lines, borders) are common
+ * and keep the majority vote. Pre: opaque, even width and height. Post: (w/2) x (h/2), deterministic.
+ */
+export function downsampleDetailed(b: PixelBuf): PixelBuf {
+  const out = downsample2x(b);
+  const counts = new Map<Rgb, number>();
+  for (const c of b.px) counts.set(c, (counts.get(c) ?? 0) + 1);
+  const rare = b.px.length / 8;
+  const picks: { i: number; c: Rgb; d: number }[] = [];
+  for (let y = 0; y < out.h; y++) for (let x = 0; x < out.w; x++) {
+    const i = 2 * y * b.w + 2 * x;
+    const base = out.px[y * out.w + x] as number;
+    let best: Rgb = TRANSPARENT, bestD = ACCENT_MIN_DISTANCE - 1;
+    for (const j of [i, i + 1, i + b.w, i + b.w + 1]) {
+      const c = b.px[j] as number;
+      if (c === TRANSPARENT || (counts.get(c) ?? 0) > rare) continue;
+      const d = colorDistance(c, base);
+      if (d > bestD) { best = c; bestD = d; }
+    }
+    if (best !== TRANSPARENT) picks.push({ i: y * out.w + x, c: best, d: bestD });
+  }
+  picks.sort((a, z) => z.d - a.d || a.i - z.i);
+  for (const p of picks.slice(0, KEPT_ACCENTS)) out.px[p.i] = p.c;
+  return out;
+}
+
 /**
  * Terminal rows for an opaque buffer: row r joins pixel rows 2r (foreground of "▀") and 2r+1 (its background). Runs of identical
  * cells merge so the Ink tree stays small. Pre: opaque everywhere, even height. Throws Error otherwise.
@@ -190,6 +229,49 @@ export function toSegments(b: PixelBuf): Segment[][] {
       else { cur = { text: ch, color: solid ? bg : fg, bg }; row.push(cur); }
     }
     rows.push(row);
+  }
+  return rows;
+}
+
+/** "r;g;b" for a packed colour (SGR truecolor parameters). */
+const sgrRgb = (c: Rgb): string => `${(c >> 16) & 255};${(c >> 8) & 255};${c & 255}`;
+
+/**
+ * Terminal rows for an opaque buffer as ready-made truecolor ANSI strings, one per pair of pixel rows. Pixel-for-pixel the same picture
+ * as `toSegments`, but each cell picks the glyph that reuses the colours already set: "▀" (top in front) or "▄" (bottom in front) for
+ * two colours, a space on the current background or "█" in the current foreground for one. Colours are only re-sent when they change,
+ * so a row carries far fewer escape codes and the terminal library spends far less time parsing them.
+ * Pre: opaque everywhere, even height. Post: each string ends with a reset and is exactly `b.w` columns wide. Throws Error otherwise.
+ */
+export function ansiRows(b: PixelBuf): string[] {
+  if (b.h % 2 !== 0) throw new Error(`half-block rendering needs an even height, got ${b.h}`);
+  const rows: string[] = [];
+  for (let r = 0; r < b.h / 2; r++) {
+    let out = "";
+    let fg = TRANSPARENT, bg = TRANSPARENT;
+    const set = (f: Rgb, g: Rgb): void => {
+      const parts: string[] = [];
+      if (f !== fg) { parts.push(`38;2;${sgrRgb(f)}`); fg = f; }
+      if (g !== bg) { parts.push(`48;2;${sgrRgb(g)}`); bg = g; }
+      if (parts.length > 0) out += `\u001b[${parts.join(";")}m`;
+    };
+    const top0 = 2 * r * b.w, bottom0 = (2 * r + 1) * b.w;
+    for (let x = 0; x < b.w; x++) {
+      const top = b.px[top0 + x] as number;
+      const bottom = b.px[bottom0 + x] as number;
+      if (top === TRANSPARENT || bottom === TRANSPARENT) throw new Error("cannot draw a transparent pixel; composite onto a background first");
+      if (top === bottom) {
+        if (top === bg) out += " ";
+        else if (top === fg) out += "█";
+        else { set(fg, top); out += " "; }
+        continue;
+      }
+      // Changes needed for each glyph; ties keep the upper half block.
+      const upper = (fg !== top ? 1 : 0) + (bg !== bottom ? 1 : 0);
+      const lower = (fg !== bottom ? 1 : 0) + (bg !== top ? 1 : 0);
+      if (lower < upper) { set(bottom, top); out += "▄"; } else { set(top, bottom); out += "▀"; }
+    }
+    rows.push(`${out}\u001b[0m`);
   }
   return rows;
 }

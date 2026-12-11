@@ -42,6 +42,19 @@ describe("map zoom", () => {
     }
   });
 
+  // If this fails: the compact map throws the ground's texture away (a majority vote keeps only the base colour of the grass),
+  // so zooming out one step turns the land into one flat colour.
+  it("keeps as much texture at compact zoom as at full size", () => {
+    const share = (z: "normal" | "compact"): number => {
+      const b = renderScene(exploreScene(data, game, z), viewportAround(game.floor.layout.env, hero, 24, 16));
+      const counts = new Map<number, number>();
+      let lit = 0;
+      for (const c of b.px) if (c !== 0) { counts.set(c, (counts.get(c) ?? 0) + 1); lit++; }
+      return (lit - Math.max(...counts.values())) / lit;
+    };
+    expect(share("compact")).toBeGreaterThan(share("normal") * 0.8);
+  });
+
   // If this fails: zoom keys run off the ends of the list.
   it("steps one level and stops at the ends", () => {
     expect(stepZoom("normal", -1)).toBe("normal");
